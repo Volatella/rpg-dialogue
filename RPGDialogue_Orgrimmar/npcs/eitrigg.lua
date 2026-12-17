@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "A warrior should hear the hard truths, not the songs.", next = "BACK", reply = "I believe it too, and it's why I send the others off disappointed. The truth will keep you alive longer than any song.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Songs keep warriors fighting. The truth can wait.", next = "BACK", reply = "They do, and I've sung them too, in my time. But the truth catches up eventually, and it's better to meet it early.", fx = { align = { honor = -1 } } },
+        { text = "Songs keep warriors fighting. The truth can wait.", next = "BACK", reply = "I've sung them too, in my time, around more fires than I can count. But the truth catches up eventually, and it's better to meet it early.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Eitrigg.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
         { id = "eio_default", narr = "The old orc leans on the haft of his axe and is quiet for a breath.", text = "I marched under him when he was still Blackhand's second, and I watched him put Blackhand in the ground and take the Horde. He was the best warchief the old Horde ever had, and the only one who ever looked ashamed of what we were becoming." },
       },
       choices = {
-        { text = "Why ashamed?", next = "ei_or_shame" },
+        { text = "Ashamed? What did he have to be ashamed of?", next = "ei_or_shame" },
         { text = "How did he die?", next = "ei_or_death" },
         { text = "He killed his chieftain. That's no kind of honor.", next = "ei_or_traitor", fx = { align = { honor = 1 } } },
         { text = "Blackhand was a puppet. Orgrim did what had to be done.", next = "ei_or_needed", fx = { align = { honor = -1 } } },
@@ -152,7 +152,7 @@ P:NPC {
     },
     ei_or_traitor = {
       lines = {
-        { id = "eiot_default", narr = "He snorts.", text = "Plenty said the same, back then. But Blackhand was Gul'dan's hound, and Orgrim knew it. Sometimes honor means killing the chieftain before he kills the clan. I've had years in the mountains to think on that." },
+        { id = "eiot_default", narr = "He snorts.", text = "It was a common enough view, back then. But Blackhand was Gul'dan's hound, and Orgrim knew it. Sometimes honor means killing the chieftain before he kills the clan. I've had years in the mountains to think on that." },
       },
       choices = {
         { text = "Fair enough, old one.", next = "BACK" },
@@ -179,7 +179,7 @@ P:NPC {
     garona = {
       lines = { { id = "ga_default", text = "She served Gul'dan and the council, and she knew what they were before any of us. Most orcs remember her as a traitor or a tool, and I remember that she told the truth when it could have cost her everything." } },
       choices = {
-        { text = "Truth told at a cost is worth the most.", next = "BACK", reply = "It is, and she paid for it, more than most will ever know. I hope you'll remember that when you hear her name.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Truth told at a cost is worth the most.", next = "BACK", reply = "She paid for it, more than most will ever know. I hope you'll remember that when you hear her name.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A spy who switches masters is still a spy.", next = "BACK", reply = "Maybe, but a spy who tells the truth at the end is worth more than a loyal liar. I'll not judge her harshly.", fx = { align = { honor = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -282,7 +282,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "In front of you, where your enemy can see it. If you ever have to hide what you did with your axe, then you did the wrong thing with it, and I learned that one far too late." } },
       choices = {
         { text = "I'll keep it in front, then.", next = "BACK", reply = "Keep it there, and you'll never lie awake wondering whether you did right. I've done enough of that for both of us.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Winning matters more than how it looks.", next = "BACK", reply = "It does, until you have to live with how you won. I learned that one far too late, and I hope you don't.", fx = { align = { honor = -1 } } },
+        { text = "Winning matters more than how it looks.", next = "BACK", reply = "Until you have to live with how you won. I learned that one far too late, and I hope you don't.", fx = { align = { honor = -1 } } },
       },
     },
     jaina_op = {
@@ -364,7 +364,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are a better soldier than I was at your age, {class}, because you seem to know what you fight for. I had to lose everything before I learned that much." },
+      { id = "rg_1", text = "You're a better soldier than I was at your age, {class}, because you seem to know what you fight for. I had to lose everything before I learned that much." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have done right by me and asked nothing for it. A human did the same for me once in Lordaeron, and I have measured people by that ever since." },
       { id = "rg_3", when = { fondness = "values" }, text = "You keep your honor where I can see it, and you don't make a show of it. That is the kind of orc Thrall hoped to raise from the camps, whatever blood you carry." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "Your word holds, {name}, and the hall knows it. In the old Horde we had strength to spare and no word worth anything, so I value yours above most things here." },
@@ -412,7 +412,7 @@ P:NPC {
       { id = "am_wronged", when = { grudge = "wronged" }, text = "Speak to me as one soldier speaks to another, plainly and without the sneer. I will hear you if you do." },
     },
     spite = {
-      { id = "sp1", text = "I think you are what I was at your age, strong and blind and pleased with yourself. It took me years in the hills to undo it, and I doubt you have the patience." },
+      { id = "sp1", text = "You remind me of myself at your age: strong and blind and pleased with yourself. It took me years in the hills to undo it, and I doubt you have the patience." },
       { id = "sp_values", when = { grudge = { worst = "values" } }, text = "I think Rend Blackhand would have found a place for you in his Spire. That is the worst thing I know how to say about anyone." },
     },
     _gated = {

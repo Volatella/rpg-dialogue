@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_zg_default", text = "Safer, maybe, but this jungle never forgets anything, and a troll empire doesn't go quiet because one god dies. Kurzen came here to fight trolls, remember, and somewhere along the way the jungle turned him into something I had to walk away from." } },
       choices = {
-        { text = "Then strike the trolls while they're reeling. Stormwind should march now.", next = "BACK", reply = "Spoken like someone who's never had to bury the men who marched. Stormwind can't spare an army for this jungle, and I won't ask it to.", fx = { align = { honor = -1 } } },
+        { text = "Then strike the trolls while they're reeling. Stormwind should march now.", next = "BACK", reply = "Bury the men who marched first, then tell me that. Stormwind can't spare an army for this jungle, and I won't ask it to.", fx = { align = { honor = -1 } } },
         { text = "Let them bury their dead. We came here for Kurzen, not a slaughter.", next = "BACK", reply = "Thank you, because that's what I've been trying to tell my own men. Kurzen first, and let the trolls mourn in peace.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Do you think the trolls had a hand in Kurzen's madness?", next = "xcl_zg2" },
       },
@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of Nesingwary's hunting camp?", next = "do_nes" },
-        { text = "Why fight a war in a jungle that doesn't want you?", next = "druid_talk", when = { class = "DRUID" } },
+        { text = "Is it worth fighting a war in a jungle that doesn't want you?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "What happened to Kurzen?", next = "mind" },
         { text = "Why walk away? Why not stop him then and there?", next = "left" },
         { text = "Has anyone betrayed your camp?", next = "informant" },
@@ -407,7 +407,7 @@ P:NPC {
     },
     herod = {
       lines = {
-        { id = "hr_default", text = "I do, and I can't prove it. Bookie Herod takes wagers in Booty Bay, and half my men have placed a bet with him at one time or another, and a man who keeps a ledger of everyone's debts knows exactly who can be bought." },
+        { id = "hr_default", text = "One name, and I can't prove it. Bookie Herod takes wagers in Booty Bay, and half my men have placed a bet with him at one time or another, and a man who keeps a ledger of everyone's debts knows exactly who can be bought." },
         { id = "hr_secrets", when = { questDone = TODO_QUEST("Jungle Secrets") },
           text = "You've earned it, so here it is: Bookie Herod, in Booty Bay. My men bet with him, and a man who keeps a ledger of everyone's debts knows exactly who can be bought, but I've no proof yet, so it stays between us." },
       },
@@ -500,7 +500,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're one of the few who've come into this clearing and done what they said they would. After Kurzen, I don't give that sort of trust easily, so take it for what it's worth." },
+      { id = "rg_1", text = "You're one of the few who've come into this clearing and done what they said they would. After Kurzen, I don't give that sort of trust easily, so take it for what it's worth." },
       { id = "rg_town", when = { fondness = "town" }, text = "My men speak well of you around the fire, and they've been through too much to be easy to impress. I listen to them, so I listen to that." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep to your duty and respect a chain of command, even out here where there's barely one left. That's the first thing the Colonel lost, and it's the first thing I look for now." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's something steady in you, something the Brother would call the Light. I don't know much about that, but I know I sleep better when you're in camp." },
@@ -551,7 +551,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Do right by my men. When they stop muttering your name, I'll stop with them." },
     },
     spite = {
-      { id = "sp1", text = "I think you're the kind of soldier who'd have stayed with Kurzen and never asked a single question. That's the worst thing I can say of anyone." },
+      { id = "sp1", text = "Kurzen would have loved a soldier like you, one who never asks a single question. That's the worst thing I can say of anyone." },
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think whatever you've bound to yourself will have you in the end, the way it had the Colonel. I only hope I'm not standing beside you when it does." },
     },
     knows = {
@@ -678,8 +678,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It took the discipline out of them first, which in a soldier is the most frightening thing to watch, and then it took their loyalty. Good men who had drilled together for years turned on each other almost overnight, and I am still trying to understand why." } },
       choices = {
-        { text = "Discipline is a soldier's armor. Without it, anything gets in.", next = "BACK", reply = "It is, and you've put it better than I could. Once the armor cracks, the jungle gets in and the madness follows.", fx = { align = { order = 1 } } },
-        { text = "Discipline only holds so long. Every soldier breaks eventually.", next = "BACK", reply = "They do, and I've seen enough of them break to know you're right. That's why I keep trying to find what breaks them first.", fx = { align = { order = -1 } } },
+        { text = "Discipline is a soldier's armor. Without it, anything gets in.", next = "BACK", reply = "You've put it better than I could. Once the armor cracks, the jungle gets in and the madness follows.", fx = { align = { order = 1 } } },
+        { text = "Discipline only holds so long. Every soldier breaks eventually.", next = "BACK", reply = "I've seen enough of them break to know you're right. That's why I keep trying to find what breaks them first.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -691,7 +691,7 @@ P:NPC {
       },
       choices = {
         { text = "If it's poison, it can be cured. I'll help you find it.", next = "BACK", reply = "Thank you, friend, I'll take any help I can get. A poison has a cure, but madness has only prayers.", fx = { align = { light = 1 } } },
-        { text = "Mad soldiers are dangerous. Better to put them down than cure them.", next = "BACK", reply = "They are, and I'd not ask you to risk your life for them. But every soldier I can bring back is one less we have to bury.", fx = { align = { light = -1 } } },
+        { text = "Mad soldiers are dangerous. Better to put them down than cure them.", next = "BACK", reply = "Dangerous, yes, and I'd not ask you to risk your life for them. But every soldier I can bring back is one less we have to bury.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

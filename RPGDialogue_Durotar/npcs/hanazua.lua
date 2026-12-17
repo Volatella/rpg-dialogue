@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened up on the plateau?", next = "fight" },
-        { text = "Why does a scorpid matter so much to you?", next = "honor" },
+        { text = "What makes a scorpid matter so much to you?", next = "honor" },
         { text = "Why did the Darkspear come to the valley?", next = "darkspear" },
         { text = "Nobody seems to look after the wounded here.", next = "gornek" },
         { text = "Let me look at that wound, Hana'zua.", next = "heal", when = { class = { "PRIEST", "SHAMAN", "DRUID", "PALADIN" } } },

@@ -163,7 +163,7 @@ P:NPC {
     cenarius = {
       lines = { { id = "ce_default", text = "I remember antlers against the moon and a voice like wind through old oaks. He came to Maraudon once, when it was still green, and he wept over my father's grave, though he would not go below to face Theradras." } },
       choices = {
-        { text = "Why wouldn't he face her?", next = "cenarius_why" },
+        { text = "He never faced her?", next = "cenarius_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Take only what you need from Maraudon, and do not mock the dead there. I will know if you do." },
     },
     spite = {
-      { id = "sp1", text = "I think you are as hard as Theradras' stone, and as blind to what grows around you." },
+      { id = "sp1", text = "You are as hard as Theradras' stone, and as blind to what grows around you." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you would rob my father's grave if the gems were large enough, and the earth-mother would welcome you as one of her own." },
     },
     maraudon = { { id = "tp_mar", text = "Maraudon is my father's tomb and Theradras' house. It was holy once." } },

@@ -54,7 +54,7 @@ P:NPC {
         { id = "x8_ring_1", text = "My wedding ring, mon, a nose-ring of bone and silver dat Thal'trak carved himself, badly, because he be a soldier and not a carver. It be crooked and too heavy and it pinched, and I'd give anything to have it back on my face where it belongs." },
       },
       choices = {
-        { text = "Why does the ogre wear it?", next = "x8_ring2" },
+        { text = "How did the ogre come by it?", next = "x8_ring2" },
         { text = "A crooked ring carved with love. That's the best kind.", next = "x8_ring2" },
       },
     },
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see you all freed. Vengeance can come after.", next = "BACK", reply = "You'd put us before your own blood-price? My platoon would have liked you, mon, and I think I do too, for whatever a ghost's liking be worth.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Vengeance first. The dead can wait a little longer.", next = "BACK", reply = "Spoken like a true soldier, mon, and I can't fault it. We've waited this long under the drums, so a little more won't break us.", fx = { align = { light = -1 } } },
+        { text = "Vengeance first. The dead can wait a little longer.", next = "BACK", reply = "A soldier's answer, mon, and I can't fault it. We've waited this long under the drums, so a little more won't break us.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

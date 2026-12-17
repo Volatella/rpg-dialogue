@@ -31,7 +31,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If they do, they get their own back; one's flattened Curly twice this month. Turner says trees don't have feelings, but Turner's never had one fall on him." } },
       choices = {
-        { text = "Thank the trees before you cut them.", next = "BACK", reply = "I do, quietly, when Turner isn't looking. It feels daft, but it feels dafter not to.", fx = { align = { light = 1 } } },
+        { text = "Thank the trees before you cut them.", next = "BACK", reply = "Quietly, when Turner isn't looking. It feels daft, but it feels dafter not to.", fx = { align = { light = 1 } } },
         { text = "Trees are timber. Cut them and be done.", next = "BACK", reply = "That's Turner's view, word for word. I'll keep my quiet thanks to myself, then.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -66,7 +66,7 @@ P:NPC {
         { text = "What kind of odd smell?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Shall I keep an eye on the woodpiles at night?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Someone at the camp must be hurt.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why are you short on luck?", next = "xmage", when = { class = "MAGE" } },
+        { text = "You seem short on luck, Hurley.", next = "xmage", when = { class = "MAGE" } },
         { text = "Does my companion frighten you, Hurley?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do the trees here mind being cut, Hurley?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Good luck, Hurley.", next = "END" },
@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdr_default", text = "Not mine, no, they're Turner's, or the Brotherhood's, or Stormwind's if anyone there remembers us. But the keep needs walls and the walls need timber, and every tree I fell is a soldier I don't have to bury." } },
       choices = {
-        { text = "Walls first. The forest will grow back.", next = "BACK", reply = "Turner says so, and he's the one paying. The forest's patient, I suppose.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Walls first. The forest will grow back.", next = "BACK", reply = "Turner's the one paying, so walls it is. The forest's patient, I suppose.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Take what you need, and not one tree more.", next = "BACK", reply = "I'd like that, and so would the deer. Tell Turner, though, not me.", fx = { align = { order = -1 } } },
       },
     },
@@ -254,7 +254,7 @@ P:NPC {
         { text = "Something's been raiding your meat store.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Worried about your payroll, Turner?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Are your loggers well looked after?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why fear fire so much?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Fire frightens you that much?", next = "xmage", when = { class = "MAGE" } },
         { text = "You'd really put my pet to work, Turner?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "I'd hope you replant what you cut.", next = "xdruid", when = { class = "DRUID" } },
         { text = "Do you mind a shaman in your camp, Turner?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -291,7 +291,7 @@ P:NPC {
       },
     },
     bh_ask_pay = {
-      lines = { { id = "bqp_default", text = "My head says so, and my purse says otherwise, every month. Fine; Brant gets his silver, and I get to complain about it, which is half the pleasure." } },
+      lines = { { id = "bqp_default", text = "Sensible, though my purse argues otherwise every month. Fine; Brant gets his silver, and I get to complain about it, which is half the pleasure." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     bh_ask_peace = {
@@ -346,7 +346,7 @@ P:NPC {
       },
       choices = {
         { text = "Your silver's safe from me, Turner.", next = "BACK", reply = "Glad to hear it. I'll still count the box twice tonight, mind.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A box like that wants a better lock.", next = "BACK", reply = "It does, and so do I, but Farholde's locks are dear. I'll make do with counting.", fx = { align = { honor = -1 } } },
+        { text = "A box like that wants a better lock.", next = "BACK", reply = "Wants one and won't get one, like me; Farholde's locks are dear. I'll make do with counting.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -453,7 +453,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Reaper", min = 20 } }, text = "The clicking's quieter at night, and I've counted fewer reapers in the near rows this week. Somebody's been breaking them, and I've a fair idea who." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Can you hear the reapers in the rows? The ground has to feel that clicking too." },
       },
-      again = { { id = "h_again", text = "Anything else? I've a fence to mend." } },
+      again = { { id = "h_again", text = "That fence won't mend itself, but it can wait a breath." } },
       choices = {
         { text = "Where did the reapers come from?", next = "reapers" },
         { text = "Why stay?", next = "stay" },
@@ -464,7 +464,7 @@ P:NPC {
         { text = "Could the Light drive the reapers off?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Where did the deer go?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do the reapers ever leave the fields?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why did folk stop walking to the chapel?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Folk don't walk to the chapel any more?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What are the reapers made of?", next = "xmage", when = { class = "MAGE" } },
         { text = "Afraid of my companion, Benjy? You should be.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "The soil looks good under all this.", next = "xdruid", when = { class = "DRUID" } },
@@ -710,7 +710,7 @@ P:NPC {
     },
     shore_port = {
       lines = {
-        { id = "sp_default", text = "They do, and they charge a docking fee, a mooring fee, a fee for standing on the pier and a fee for looking at it. I buy from the goblins when I must, but I'll not tie up under their noses and pay them for the privilege." },
+        { id = "sp_default", text = "A harbour and a fee for everything: a docking fee, a mooring fee, a fee for standing on the pier and a fee for looking at it. I buy from the goblins when I must, but I'll not tie up under their noses and pay them for the privilege." },
       },
       choices = {
         { text = "They'd say you're cutting into their trade.", next = "BACK", reply = "And they'd be right, which is why I do it from down here. A goblin respects a man who undercuts him, mostly, after he's done shouting." },
@@ -759,7 +759,7 @@ P:NPC {
       },
       choices = {
         { text = "Selling to both sides keeps the war going.", next = "BACK", reply = "The war was going long before I got here, friend, and it'll keep going long after. I just see it doesn't go hungry.", fx = { align = { honor = 1 } } },
-        { text = "Both sides need feeding. That's only business.", next = "BACK", reply = "Spoken like a proper merchant! You'd do well on the water, friend, if you can stand the smell of fish.", fx = { align = { honor = -1 } } },
+        { text = "Both sides need feeding. That's only business.", next = "BACK", reply = "Now there's a merchant's head! You'd do well on the water, friend, if you can stand the smell of fish.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -771,11 +771,11 @@ P:NPC {
     },
     job = {
       lines = {
-        { id = "j_default", text = "I do, and I call it my special, because it needs a special sort of person: quick, quiet and not too curious. The details are between you and me, friend, so lean in and keep your voice down." },
+        { id = "j_default", text = "My special, I call it, because it needs a special sort of person: quick, quiet and not too curious. The details are between you and me, friend, so lean in and keep your voice down." },
         { id = "j_active", when = { questActive = TODO_QUEST("Smuggler's Special") }, text = "You've already got the job, friend, so stop talking to me about it out here in the open. Finish it quietly and come back to me." },
       },
       choices = {
-        { text = "Why not do it yourself?", next = "job_why" },
+        { text = "You won't do it yourself?", next = "job_why" },
         { text = "Quick and quiet suits me. Tell me the rest.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Smuggler's Special") } },
         { text = "Let me think on it.", next = "BACK" },
       },

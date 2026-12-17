@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "eldre_d", text = "They did, and some of them still do, shut up behind their walls in the forest with magic they would not give up even after it broke the world. Every enchanter on this isle can see those ruins on a clear day, and I think that is a good thing for a student." } },
       choices = {
         { text = "A warning in stone, then.", next = "eldre_lesson" },
-        { text = "Why would anyone stay behind those walls?", next = "eldre_why" },
+        { text = "What could keep anyone behind those walls?", next = "eldre_why" },
         { text = "Let us speak of something else.", next = "BACK" },
       },
     },
@@ -93,7 +93,7 @@ P:NPC {
       },
     },
     fmoon_hard = {
-      lines = { { id = "fmoon_hard_d", text = "It is, and they would not thank you for saying so. Our sisters came here because the Horde's camp to the east and the Grimtotem beyond it would take this coast if we left it, and so we do not leave it." } },
+      lines = { { id = "fmoon_hard_d", text = "Hard, and they would not thank you for saying so. Our sisters came here because the Horde's camp to the east and the Grimtotem beyond it would take this coast if we left it, and so we do not leave it." } },
       choices = {
         { text = "Then I'm glad you stand here.", next = "BACK" },
         { text = "Let me ask something else.", next = "BACK" },
@@ -229,7 +229,7 @@ P:NPC {
     naga = {
       lines = { { id = "ng_default", text = "The Hatecrest, who swim up from the south and the west and take what they please. My nets come back torn more often than I like, and twice they have come back with a trident tangled in them." } },
       choices = {
-        { text = "Why do they come here?", next = "naga_why" },
+        { text = "What draws them to this shore?", next = "naga_why" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
         { text = "A soaked companion deserves dry straw and kindness.", next = "BACK", reply = "It does. That is why I am here.", fx = { align = { light = 1 } } },
         { text = "Companions should be tough enough to handle the rain.", next = "BACK", reply = "They are tough. That does not mean they should suffer.", fx = { align = { light = -1 } } },
         { text = "I need to stable a companion.", next = "BUSINESS", when = { class = "HUNTER" } },
-        { text = "Why are the beasts so angry when they arrive?", next = "crossing" },
+        { text = "The beasts arrive in a foul temper, don't they?", next = "crossing" },
         { text = "What beasts does Feralas offer a hunter?", next = "beasts" },
         { text = "A tamed beast has lost its freedom.", next = "freedom" },
         { text = "That nightsaber in the far pen looks very old.", next = "saber" },
@@ -411,7 +411,7 @@ P:NPC {
       lines = { { id = "fr_default", text = "Some druids say so, and I have heard them argue it long into the night. I have seen tamed beasts that loved their hunters, though, and wild ones that starved in the winter." } },
       choices = {
         { text = "A loyal companion chooses its bond. That's no cage.", next = "BACK", reply = "That is what I have come to believe, after many years with them. I am glad to hear a hunter say it.", fx = { align = { order = 1 } } },
-        { text = "The wild is harsh, but it belongs to them.", next = "BACK", reply = "Spoken like a druid, and perhaps you are right. I will still feed the ones that come to me.", fx = { align = { order = -1 } } },
+        { text = "The wild is harsh, but it belongs to them.", next = "BACK", reply = "Perhaps you are right. I will still feed the ones that come to me.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -546,7 +546,7 @@ P:NPC {
         { id = "w7_supply2_l2", when = { class = { "MAGE", "PRIEST", "SHAMAN", "WARLOCK" } }, text = "Salts for your rites and a pale shining moss that the mages in Darnassus prize. You might try it yourself, crushed into a candle; it burns cleaner than wax and the light does not flicker in the sea wind." },
       },
       choices = {
-        { text = "Dock-light suits it.", next = "BACK", reply = "It does, though I would never say so to the mages." },
+        { text = "Dock-light suits it.", next = "BACK", reply = "Though I would never say so to the mages." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -584,7 +584,7 @@ P:NPC {
     },
     bow = {
       lines = {
-        { id = "b_bow_default", text = "I do, and it is strung. A dock is the first part of any stronghold to learn that trouble has arrived, and I would rather meet it with an arrow than with a pouch of rune dust." },
+        { id = "b_bow_default", text = "Strung, too. A dock is the first part of any stronghold to learn that trouble has arrived, and I would rather meet it with an arrow than with a pouch of rune dust." },
       },
       choices = {
         { text = "Have you ever had to use it?", next = "bow_used" },
@@ -711,7 +711,7 @@ P:NPC {
     },
     w7_feast3 = {
       lines = {
-        { id = "w7_feast3_l1", text = "It is, and it is worth it. A camp this far from home needs one day when it tastes Mulgore again, or it starts to forget why it came." },
+        { id = "w7_feast3_l1", text = "Three days of trouble, and worth it. A camp this far from home needs one day when it tastes Mulgore again, or it starts to forget why it came." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -847,7 +847,7 @@ P:NPC {
         { text = "Show me your reagents.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "What does the forest give you?", next = "forest" },
         { text = "Does Feralas feel different from Mulgore?", next = "home" },
-        { text = "Why gather it yourself? The kodo could carry it.", next = "gather" },
+        { text = "Surely the kodo could carry it for you?", next = "gather" },
         { text = "You dry your herbs under the open sky.", next = "drying" },
         { text = "Who in camp uses what you gather?", next = "users" },
         { text = "Do the spirits of this forest speak to you?", next = "spirits", when = { class = { "SHAMAN", "DRUID" }, faction = "Horde" } },
@@ -1022,7 +1022,7 @@ P:NPC {
         { id = "w7_hard_l1", text = "A raptor a troll left with me last moon, a red one with a split crest. It bites everything, the bars, the bowl, my boots, and it has decided it hates kodo more than anything alive, which in a tauren camp is a problem." },
       },
       choices = {
-        { text = "Why did the troll leave it?", next = "w7_hard2" },
+        { text = "What made the troll leave it behind?", next = "w7_hard2" },
         { text = "Raptors are just bad-tempered.", next = "w7_hard3" },
         { text = "Let's speak of something else, Shyrka.", next = "BACK" },
       },
@@ -1071,7 +1071,7 @@ P:NPC {
     },
     kodos = {
       lines = {
-        { id = "b_kodos_default", text = "They are, though the tauren hardly need me for them. A kodo does as it pleases, slowly, and the tauren wait until what pleases it is also what they wanted." },
+        { id = "b_kodos_default", text = "In name, though the tauren hardly need me for them. A kodo does as it pleases, slowly, and the tauren wait until what pleases it is also what they wanted." },
       },
       choices = {
         { text = "That would drive an orc mad.", next = "kodos_mad" },
@@ -1309,7 +1309,7 @@ P:NPC {
         { id = "b_moonglade_default", text = "I have, and I sat among the kaldorei there without a harsh word passing between us. The Cenarion Circle asks only that you serve the wild, and it does not ask whose banner you were born under." },
       },
       choices = {
-        { text = "That's rare in this world.", next = "BACK", reply = "It is, and it should be guarded. Go there when you can, and take your quarrels off at the gate." },
+        { text = "That's rare in this world.", next = "BACK", reply = "Rare, and it should be guarded. Go there when you can, and take your quarrels off at the gate." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1572,7 +1572,7 @@ P:NPC {
         { id = "telmius_default", text = "He was an elven master of the eastern kingdom, learned and by every account insufferable. When the Scourge broke Quel'Thalas he took what he could carry and ran, west across the sea, which is the last place that anyone thought to look." },
       },
       choices = {
-        { text = "Why run to Kalimdor?", next = "telmius_why" },
+        { text = "What sent him running to Kalimdor?", next = "telmius_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1687,7 +1687,7 @@ P:NPC {
           reply = "That is the most sensible thing anyone has said to me on this island, and the General would hate it. I may borrow it.",
           fx = { align = { order = -1 }, opinion = { highborne = "study" } } },
         { text = "The Sentinels are right. Highborne who still cling to magic are a threat.", next = "BACK",
-          reply = "They are, and I will not pretend otherwise. I only ask that we burn them knowing what we burn, and not out of habit.",
+          reply = "I will not pretend otherwise. I only ask that we burn them knowing what we burn, and not out of habit.",
           fx = { align = { order = 1 }, opinion = { highborne = "destroy" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1860,7 +1860,7 @@ P:NPC {
         { id = "guard_default", text = "The elves of the island came and asked. They were polite, and they did not throw anything, and so Rockbiter said yes. Rockbiter's kin in the south are not asked for things, because they are angry now and do not listen." },
       },
       choices = {
-        { text = "Why are your kin angry?", next = "guard_kin" },
+        { text = "What has made your kin so angry?", next = "guard_kin" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1952,7 +1952,7 @@ P:NPC {
         { text = "Patience is the first ingredient of alchemy.", next = "BACK", reply = "Yes. You have learned it well, I see.", fx = { align = { order = 1 } } },
         { text = "Alchemy is just mixing things until they work.", next = "BACK", reply = "Before the year is out, you will poison yourself.", fx = { align = { order = -1 } } },
         { text = "Teach me what you know.", next = "BUSINESS", when = { faction = "Alliance" } },
-        { text = "Why teach here, and not in Darnassus?", next = "here" },
+        { text = "I'd have thought Darnassus a better place to teach.", next = "here" },
         { text = "These herbs are not from Teldrassil.", next = "herbs" },
         { text = "An elixir could win a battle before it starts.", next = "power" },
         { text = "What is the hardest thing you brew?", next = "hardest", when = { profession = "Alchemy" } },
@@ -2209,7 +2209,7 @@ P:NPC {
       },
       choices = {
         { text = "He's right. A soldier's place is on the wall.", next = "BACK", reply = "He'd agree with you. I shall keep a plank free for you, all the same, for the day you change your mind.", fx = { align = { order = 1 } } },
-        { text = "You're right. Rest makes better soldiers than drilling does.", next = "BACK", reply = "I think so, and so do the ones who come back to me. Sit a while yourself, and see.", fx = { align = { order = -1 } } },
+        { text = "You're right. Rest makes better soldiers than drilling does.", next = "BACK", reply = "The ones who come back to me prove it. Sit a while yourself, and see.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2224,7 +2224,7 @@ P:NPC {
     },
     rest = {
       lines = {
-        { id = "b_rest_default", text = "They do, though none of them will call it resting. They say that they are watching the western approach, and it happens that the western approach is best watched from my dock with a line in the water." },
+        { id = "b_rest_default", text = "Often, though none of them will call it resting. They say that they are watching the western approach, and it happens that the western approach is best watched from my dock with a line in the water." },
       },
       choices = {
         { text = "Does the General know?", next = "rest_general" },
@@ -2379,7 +2379,7 @@ P:NPC {
         { id = "plain_default", text = "Some of the older Sentinels say the same, and they eat my honeyed bread while they say it. A warm meal reminds a soldier that there is something behind the wall worth guarding." },
       },
       choices = {
-        { text = "Comfort is worth fighting for. Feed them well.", next = "BACK", reply = "I think so, and I shall go on thinking so with a clear conscience.", fx = { align = { light = 1 } } },
+        { text = "Comfort is worth fighting for. Feed them well.", next = "BACK", reply = "Then I shall go on feeding them with a clear conscience.", fx = { align = { light = 1 } } },
         { text = "Hardship keeps them sharp. Give them less.", next = "BACK", reply = "Tell them so yourself, friend. I shall stand well back while you do it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2464,7 +2464,7 @@ P:NPC {
         { text = "A hide should become something worthy of the beast.", next = "BACK", reply = "Yes. That is the heart of the craft.", fx = { align = { honor = 1 } } },
         { text = "A hide's worth whatever it sells for.", next = "BACK", reply = "Nothing worth keeping comes of that.", fx = { align = { honor = -1 } } },
         { text = "Teach me your craft.", next = "BUSINESS", when = { faction = "Horde" } },
-        { text = "Why teach here, so far from Thunder Bluff?", next = "here" },
+        { text = "Thunder Bluff is a long way off. Don't you miss it?", next = "here" },
         { text = "Those are yeti hides on your frames.", next = "yeti" },
         { text = "A hide is a hide. The beast is past caring.", next = "respect" },
         { text = "What is the hardest hide to work?", next = "hardest", when = { profession = { "Leatherworking", "Skinning" } } },
@@ -2485,12 +2485,12 @@ P:NPC {
     mojache_ogres = {
       lines = { { id = "mojache_ogres_d", text = "The Gordunni come out of the hills to the north and west, and they are bolder every season since they took the outer courts of the old elven city. Krueg sends the young ones after their camps, and some of them bring back ogre hide, which is thick and foul and very nearly unworkable." } },
       choices = {
-        { text = "Very nearly is not quite never.", next = "BACK", reply = "Spoken like a leatherworker, and you are right. I have made a belt of it once, and I will not make another." },
+        { text = "Very nearly is not quite never.", next = "BACK", reply = "You are right, and you know your leather. I have made a belt of it once, and I will not make another." },
         { text = "Let us speak of other things.", next = "BACK" },
       },
     },
     woodpaw = {
-      lines = { { id = "woodpaw_d", text = "They do, for a gnoll skins with whatever edge it has to hand and tears more than it cuts. The Woodpaw hold the hills south of the camp, and when the braves bring me what the gnolls left of a beast, I can tell how hungry the pack was by how badly it was done." } },
+      lines = { { id = "woodpaw_d", text = "Torn to rags, for a gnoll skins with whatever edge it has to hand and tears more than it cuts. The Woodpaw hold the hills south of the camp, and when the braves bring me what the gnolls left of a beast, I can tell how hungry the pack was by how badly it was done." } },
       choices = {
         { text = "Can anything be saved from such a hide?", next = "woodpaw_save" },
         { text = "You read a pelt like a tracker reads ground.", next = "woodpaw_read" },
@@ -2500,7 +2500,7 @@ P:NPC {
     woodpaw_save = {
       lines = { { id = "woodpaw_save_d", text = "Strips and scraps, for lacing and patching, and nothing more. I keep them anyway, because a hide that was wasted once should not be wasted twice, and the young ones need something to practise their stitches on." } },
       choices = {
-        { text = "Nothing wasted. That's the old way.", next = "BACK", reply = "It is, and the oldest ways are usually the ones that kept us alive." },
+        { text = "Nothing wasted. That's the old way.", next = "BACK", reply = "The oldest ways are usually the ones that kept us alive." },
         { text = "Another question, then.", next = "BACK" },
       },
     },
@@ -2523,7 +2523,7 @@ P:NPC {
         { id = "here_default", text = "Thunder Bluff has very good company, and very few yetis. A master should live beside her materials, and Feralas has yetis in the caves and great cats in the forest, and hippogryphs whose hides I will not touch." },
       },
       choices = {
-        { text = "Why not the hippogryph hides?", next = "here_hippo" },
+        { text = "You won't touch hippogryph hides?", next = "here_hippo" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

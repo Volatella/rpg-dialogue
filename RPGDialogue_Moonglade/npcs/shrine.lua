@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "dr_tjs_default", text = "The shrine marks nothing; I do. Every druid who joins the pendant here is a druid I have watched struggle in that lake, and I remember each of them, because the water shows a person's patience more honestly than any trial on land." } },
       choices = {
         { text = "Then I'll honour the lake by swimming it gently.", next = "BACK", reply = "Good. The lake has drowned the careless before, druid or not, and it will again, so stay gentle.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The trial's done. The sea is mine to roam now.", next = "BACK", reply = "It is, and the sea is wider and far less forgiving than Elune'ara. Roam it, then, but remember who watched you learn.", fx = { align = { order = -1 } } },
+        { text = "The trial's done. The sea is mine to roam now.", next = "BACK", reply = "Yours, and the sea is wider and far less forgiving than Elune'ara. Roam it, then, but remember who watched you learn.", fx = { align = { order = -1 } } },
         { text = "I'll leave the shrine in peace.", next = "END" },
       },
     },
@@ -79,7 +79,7 @@ P:NPC {
         { id = "s_default", text = "Keeper Remulos's, son of Cenarius, who guards Moonglade and the druids who sleep beneath it. He walks here sometimes, when the Circle's business lets him, and the water by the shrine runs clearer when he does." },
       },
       choices = {
-        { text = "Why is Moonglade so peaceful?", next = "peace" },
+        { text = "How does Moonglade stay so peaceful?", next = "peace" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

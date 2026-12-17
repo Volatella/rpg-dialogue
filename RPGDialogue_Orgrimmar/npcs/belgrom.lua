@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "You'd break the Warchief's peace?", next = "hu_stance" },
-        { text = "They have Northwatch in the Barrens too.", next = "BACK", reply = "They do, and they march out of it to harry the Crossroads whenever they like. That's what their truce looks like up close, {class}.", fx = { opinion = { humans = "distrust" } } },
+        { text = "They have Northwatch in the Barrens too.", next = "BACK", reply = "And they march out of it to harry the Crossroads whenever they like. That's what their truce looks like up close, {class}.", fx = { opinion = { humans = "distrust" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -113,7 +113,7 @@ P:NPC {
       big = true,
       lines = { { id = "ed_default", text = "Once her diggers had what they wanted, she turned her spells on my warriors, and the survivors at Valormok are counting graves. I want her dead, {name}, and I want it before the whole Valley knows how badly she played me." } },
       choices = {
-        { text = "Those warriors deserve justice, not your reputation.", next = "BACK", reply = "They do, and I'll not pretend my pride isn't in it too. But dead is dead, and justice and my name both end at her throat.", fx = { affinity = -1, align = { honor = 1 }, learn = { "rimtori" } } },
+        { text = "Those warriors deserve justice, not your reputation.", next = "BACK", reply = "I'll not pretend my pride isn't in it too. But dead is dead, and justice and my name both end at her throat.", fx = { affinity = -1, align = { honor = 1 }, learn = { "rimtori" } } },
         { text = "Vengeance is vengeance. I'll see her dead.", next = "BACK", reply = "Good, that's the answer I wanted. Bring me proof she's gone, and Valormok will have its graves avenged.", fx = { affinity = 1, align = { honor = -1 }, learn = { "rimtori" } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "rimtori" } } },
       },

@@ -36,7 +36,7 @@ P:Pool {
       },
       again = {
         { id = "a_heat", text = "Talk fast, pal, before we both melt and somebody has to mop us up." },
-        { id = "a_clock", text = "Anything else? I'm paid by the day, not by the chat, and not much by the day either." },
+        { id = "a_clock", text = "I'm paid by the day, not by the chat, and not much by the day either." },
       },
       choices = {
         { text = "What are the rules in this town?", next = "rules" },

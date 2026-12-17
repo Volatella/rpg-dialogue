@@ -86,7 +86,7 @@ P:Pool {
   choices = {
     { text = "A room, please.", next = "BUSINESS" },
     { text = "The refugees should pay like anyone else.", next = "END", reply = "When they can, they do. When they can't, I'll not turn them into the wind.", fx = { align = { honor = -1 } } },
-    { text = "Keep sheltering the refugees. That's a true host.", next = "END", reply = "Bless you. My grandmother would have said the same, louder.", fx = { align = { honor = 1 } } },
+    { text = "Keep sheltering the refugees. That's a true host.", next = "END", reply = "Bless you. That's the old way of the isles, and I'll not be the one to break it.", fx = { align = { honor = 1 } } },
     { text = "Just warming up.", next = "END" },
   },
   topics = {
@@ -124,7 +124,7 @@ P:Pool {
   },
   choices = {
     { text = "Show me.", next = "BUSINESS" },
-    { text = "Hoard your windstones. Prices will only rise.", next = "END", reply = "The smart money says so. I hate that the smart money is right.", fx = { align = { order = -1 } } },
+    { text = "Hoard your windstones. Prices will only rise.", next = "END", reply = "Smart money, that. I hate that the smart money is right.", fx = { align = { order = -1 } } },
     { text = "Sell them fairly. The isle needs them circulating.", next = "END", reply = "Fairly it is, then; the Council agrees, and so does my conscience, more's the pity.", fx = { align = { order = 1 } } },
   },
   topics = {

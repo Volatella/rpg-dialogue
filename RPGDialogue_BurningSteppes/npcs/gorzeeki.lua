@@ -88,11 +88,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've got potions, inks, opinions, and a beetle I was saving, pal, and only one of those is free." },
-        { id = "h_again2", text = "Anything else? Ask quick, chum, because the candle wax is coolin' and cold wax is wasted stock." },
+        { id = "h_again2", text = "Quick, chum, because the candle wax is coolin' and cold wax is wasted stock." },
         { id = "h_again3", text = "Still here, pal? Lovely, because the imp's been watching you, and he only watches paying customers." },
       },
       choices = {
-        { text = "Why do you work for Mor'zul?", next = "master" },
+        { text = "How did you come to work for Mor'zul?", next = "master" },
         { text = "Do you keep any demons of your own?", next = "jar" },
         { text = "You really eat bugs?", next = "bugs" },
         { text = "What do you brew for warlocks who need to pass unnoticed?", next = "xpotion", when = { class = "WARLOCK" } },

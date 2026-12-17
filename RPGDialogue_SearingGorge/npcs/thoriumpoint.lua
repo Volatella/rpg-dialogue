@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "If the Firelord ever stops breathin' under it, aye, maybe. Our forefathers called him up an' burned this land tae ash, so I reckon the Brotherhood owes it somethin', though I couldnae tell ye what." } },
       choices = {
         { text = "Then pay that debt by mending what you can.", next = "BACK", reply = "Aye, maybe, an' I'd like tae think we've started. Every slave we free is a stone put back.", fx = { align = { light = 1 } } },
-        { text = "The past is ash. Forge what you need.", next = "BACK", reply = "Spoken like a smith, an' I'll no' argue. But some ash still stings the eyes.", fx = { align = { light = -1 } } },
+        { text = "The past is ash. Forge what you need.", next = "BACK", reply = "I'll no' argue wi' that. But some ash still stings the eyes.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The mountain did, an' the masters who served it, an' we stole the learnin' a scrap at a time, at night, the same way we built our road out. Every enchanted plate we sell now is a theft from Ragnaros, an' I'll no' pretend that doesnae warm me." } },
       choices = {
         { text = "Steal everything the tyrant taught you. You owe him nothing.", next = "BACK", reply = "I'll no' argue wi' that, an' I'll go on stealin' till there's nothin' left o' him in my forge.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Craft learned under a tyrant needs careful keeping.", next = "BACK", reply = "It does, an' we keep it careful, believe me. We know better than anyone what it was made for.", fx = { align = { order = 1 } } },
+        { text = "Craft learned under a tyrant needs careful keeping.", next = "BACK", reply = "An' we keep it careful, believe me. We know better than anyone what it was made for.", fx = { align = { order = 1 } } },
         { text = "Let's talk of other things.", next = "BACK" },
       },
     },
@@ -221,7 +221,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Aye? Speak up over the forge." } },
       choices = {
-        { text = "Why does the Brotherhood trust me now?", next = "dd_of_rep", when = { reputation = { faction = "Thorium Brotherhood", min = "honored" } } },
+        { text = "The Brotherhood trusts me now? What changed?", next = "dd_of_rep", when = { reputation = { faction = "Thorium Brotherhood", min = "honored" } } },
         { text = "Could the Gorge ever heal, Overseer?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Not many slaves ever get free of the Dark Irons.", next = "escape" },
         { text = "What does the Brotherhood make?", next = "trade" },
@@ -415,7 +415,7 @@ P:NPC {
         { text = "The Brotherhood earned their freedom. Ironforge should see that.", next = "BACK", reply = "Kind o' ye, an' I'll believe it when they do. Sit a while, if ye like.", fx = { align = { order = -1 } } },
         { text = "The Dark Irons burned Ironforge's lands. Distrust is earned.", next = "BACK", reply = "Aye, it is, an' I'll no' argue it. I'll just keep sittin' till they see the difference.", fx = { align = { order = 1 } } },
         { text = "I'm not here to throw rocks. Sit down, Hansel.", next = "prej_ok", fx = { affinity = 1 } },
-        { text = "Why did you leave the Dark Irons?", next = "prej_why" },
+        { text = "What drove you to leave the Dark Irons?", next = "prej_why" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -569,7 +569,7 @@ P:NPC {
       },
       choices = {
         { text = "That chair is the least you've earned, Hansel.", next = "BACK", reply = "Kind o' ye, friend. I'll sit in it till the cliff falls.", fx = { align = { order = -1 }, affinity = 3, trait = { kind = 1 } } },
-        { text = "And now the Point needs that back working again.", next = "BACK", reply = "It does, an' it'll get it, when the back's willin'. Give it a day or two.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "And now the Point needs that back working again.", next = "BACK", reply = "An' it'll get it, when the back's willin'. Give it a day or two.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -671,7 +671,7 @@ P:NPC {
       lines = { { id = "xpt_hunter_default", text = "Dark Iron patrols out of the Cauldron, mostly, and the odd fire elemental that wanders off from wherever they boil up. A good hunter sees the dust before the army, and that's all a lookout really is, a hunter who never gets to shoot." } },
       choices = {
         { text = "Better to watch and warn than charge in blind.", next = "BACK", reply = "That's the job, an' ye've the eyes for it, which is more than I can say. Stay an' watch wi' me a while, an' tell me what the dust is doin'.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Better to hunt them down before they reach the ridge.", next = "BACK", reply = "Spoken like a hunter who's never had tae watch an army come up the road. Hold the ridge first, an' hunt after.", fx = { align = { order = -1 } } },
+        { text = "Better to hunt them down before they reach the ridge.", next = "BACK", reply = "Ye've never had tae watch an army come up the road, then. Hold the ridge first, an' hunt after.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

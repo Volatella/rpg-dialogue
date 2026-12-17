@@ -252,7 +252,7 @@ P:NPC {
       big = true,
       lines = { { id = "xs2_default", text = "Some do, and they're mostly the ones who never left the wall long enough to learn anything. But I'll ask ye what I ask every Stormpike who comes back down the road: now that ye've seen the world, is that valley still worth the blood we pour into it?" } },
       choices = {
-        { text = "It's ours. We built Dun Baldar, and we'll keep it.", next = "BACK", reply = "Spoken like yer kin, and I'll tell the captain a Stormpike's coming home to stand on the bridge. The clan never asked to be loved in that valley, only to hold it.", fx = { opinion = { alterac_valley = "stormpike" }, align = { order = 1 }, affinity = 1 } },
+        { text = "It's ours. We built Dun Baldar, and we'll keep it.", next = "BACK", reply = "That's yer kin talkin', and I'll tell the captain a Stormpike's coming home to stand on the bridge. The clan never asked to be loved in that valley, only to hold it.", fx = { opinion = { alterac_valley = "stormpike" }, align = { order = 1 }, affinity = 1 } },
         { text = "I'm not sure. The Frostwolves fight for their homes too.", next = "BACK", reply = "Aye, they do, and ye're not the first of us to say it quietly. Say it a bit quieter at Dun Baldar, mind, but I'll not think less of ye for having the eyes to see it.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { order = -1 } } },
         { text = "Ask me again when I've stood on the bridge myself.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -275,7 +275,7 @@ P:NPC {
       big = true,
       lines = { { id = "ke_default", text = "Ye'll not be the first Sentinel to tell me that, and it's true that dwarves don't always know when to stop digging. But the Frostwolves have no love for any of the Alliance, and if the valley falls to them, ye'll be fighting them a good deal closer to Ashenvale." } },
       choices = {
-        { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "Spoken like a true {g:brother|sister} o' the Alliance, an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
+        { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "Now that's an Alliance heart, an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
         { text = "I'll fight the orcs. Your digging stays your own affair.", next = "BACK", reply = "Fair enough, an' I'll take a Sentinel's bow on any terms ye like. Just keep the orcs off my miners, an' I'll keep my miners out o' your forest.", fx = { opinion = { dwarves = "wary" }, align = { order = -1 } } },
         { text = "Ashenvale has orcs enough already.", next = "BACK", fx = { learn = { "warsong" } } },
       },
@@ -581,7 +581,7 @@ P:NPC {
 
     -- Class
     xsham = {
-      lines = { { id = "xs_default", text = "They do, and they are angry, for the dwarves crack the mountain open and the earth spirits feel every blow of the pick. Drek'Thar says the valley has not been so restless since the clan first came there in exile." } },
+      lines = { { id = "xs_default", text = "Loudly, and they are angry, for the dwarves crack the mountain open and the earth spirits feel every blow of the pick. Drek'Thar says the valley has not been so restless since the clan first came there in exile." } },
       choices = {
         { text = "Then I'll stand with the spirits.", next = "BACK", fx = { affinity = 2 } },
         { text = "Can the spirits drive the dwarves out themselves?", next = "drek_lokholar" },

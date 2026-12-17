@@ -32,7 +32,7 @@ P:Pool {
   choices = {
     { text = "The Galak should be driven from the canyons.", next = "END", reply = "Many braves agree with you, and they sharpen their spears for it.", fx = { align = { light = -1 } } },
     { text = "Hold the mesas, and leave the canyons in peace.", next = "END", reply = "The elders say the same. Patience is the tauren way.", fx = { align = { light = 1 } } },
-    { text = "The Grimtotem must answer to Cairne.", next = "END", reply = "Spoken like a Bloodhoof. The Grimtotem answer to no one, and that is the trouble.", fx = { align = { order = 1 } } },
+    { text = "The Grimtotem must answer to Cairne.", next = "END", reply = "A Bloodhoof answer. The Grimtotem answer to no one, and that is the trouble.", fx = { align = { order = 1 } } },
     { text = "Let the Grimtotem keep their own mesa.", next = "END", reply = "Their own mesa, perhaps. But they want ours too.", fx = { align = { order = -1 } } },
     { text = "Keep watching, Brave.", next = "END", fx = { standing = { freewind = 1 } } },
   },

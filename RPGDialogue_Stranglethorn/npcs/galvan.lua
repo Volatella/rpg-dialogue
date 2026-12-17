@@ -71,7 +71,7 @@ P:NPC {
         { id = "h_again2", text = "The iron's not hot yet, so there's time for talk." },
       },
       choices = {
-        { text = "Why do you call truesilver a liar?", next = "silver" },
+        { text = "Truesilver a liar? What do you mean by that?", next = "silver" },
         { text = "I've heard of the Mithril Order.", next = "order" },
         { text = "Why set up a forge here, by Zul'Gurub?", next = "camp" },
         { text = "Can you really forge fel steel?", next = "fel", when = { questDone = TODO_QUEST("The Formation of Felbane") } },

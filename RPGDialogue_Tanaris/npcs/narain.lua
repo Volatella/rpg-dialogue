@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Indeed! I was a perfectly ordinary engineer until I crashed my gyrocopter on Land's End Beach, and when I came to, I had super-gnomish psychic powers. Also a concussion, but mostly the powers." } },
       choices = {
         { text = "Are you sure it wasn't just the concussion?", next = "so_conc" },
-        { text = "Why were you flying out there?", next = "so_why" },
+        { text = "What were you doing flying out there?", next = "so_why" },
       },
     },
     so_conc = {

@@ -96,7 +96,7 @@ P:NPC {
     healed = {
       lines = { { id = "hd_default", text = "I tried, for a year, and I lost two friends to it. Whatever the nightmare did to them goes deeper than the flesh, and the kindest thing left is to end them cleanly and give the land back its quiet." } },
       choices = {
-        { text = "A clean end is a mercy. I'll give it.", next = "BACK", reply = "It is, though it took me that whole year to believe it. Be quick with them, friend, and remember they were druids and beasts of the land before the dream twisted them.", fx = { align = { order = 1 } } },
+        { text = "A clean end is a mercy. I'll give it.", next = "BACK", reply = "That took me a whole year to believe. Be quick with them, friend, and remember they were druids and beasts of the land before the dream twisted them.", fx = { align = { order = 1 } } },
         { text = "Killing them is giving up. Keep trying.", next = "BACK", reply = "You sound the way I did a year ago, and I wish you better luck than I had. Try if your heart demands it, but don't let the caverns take you while you're trying.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -198,7 +198,7 @@ P:NPC {
         { id = "h_hides_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Deviate Hides"), days = 3 } }, text = "The hides you brought are fascinating, and horrible. The scales have grown through the fur in places, as if the beast couldn't decide what it was meant to be." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've hides to scrape." },
+        { id = "h_again", text = "Was there more? I've hides to scrape." },
         { id = "h_again2", text = "Is there more, {class}?" },
         { id = "h_again3", text = "The hide will not get any worse for waiting, and neither will I." },
       },
@@ -282,7 +282,7 @@ P:NPC {
     cave = {
       lines = { { id = "ca_default", text = "It is. We came to the Barrens with tents and seed and a plan for an orchard at the cave mouth. Now we've a hole in a hillside, the entrance to the caverns below us, and every so often something crawls up out of it that used to be a raptor." } },
       choices = {
-        { text = "Why not leave?", next = "cave2" },
+        { text = "Have you ever thought of leaving?", next = "cave2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -394,7 +394,7 @@ P:NPC {
       choices = {
         { text = "What do the elders say he should have done?", next = "tauren2" },
         { text = "Good intentions don't excuse the harm done.", next = "BACK", reply = "No, they don't, and Naralex would say so himself if he could wake. Still, I'd rather judge his heart kindly and judge his deeds honestly, both at once.", fx = { align = { light = -1 } } },
-        { text = "He meant well. That counts for something.", next = "BACK", reply = "It does, to me, and to the land too, I think. The Earth Mother forgives those who love her clumsily, as long as they keep trying to set it right.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "He meant well. That counts for something.", next = "BACK", reply = "To me, and to the land too, I think. The Earth Mother forgives those who love her clumsily, as long as they keep trying to set it right.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -440,10 +440,10 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     disciples = {
-      lines = { { id = "di_default", text = "They do, in the cave on the hillside, and they carry a heavier grief than mine. Ebru hopes and Nalpak counts. I climb up when the moon is new and we share what we have heard, and I tell them that Thunder Bluff does not all wish them gone. It is a small comfort, and I give it anyway." } },
+      lines = { { id = "di_default", text = "In the cave on the hillside, and they carry a heavier grief than mine. Ebru hopes and Nalpak counts. I climb up when the moon is new and we share what we have heard, and I tell them that Thunder Bluff does not all wish them gone. It is a small comfort, and I give it anyway." } },
       choices = {
         { text = "They wronged your land, and you comfort them.", next = "BACK", reply = "They are frightened people who meant the land well. The Earthmother has room for that, and so must I.", fx = { align = { light = 1 } } },
-        { text = "They owe your people more than tears.", next = "BACK", reply = "They do, and they know it. The debt will be paid by the waking, if it comes, and not by my hardness.", fx = { align = { light = -1 } } },
+        { text = "They owe your people more than tears.", next = "BACK", reply = "They know it well. The debt will be paid by the waking, if it comes, and not by my hardness.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -460,7 +460,7 @@ P:NPC {
       choices = { { text = "Hope, then, for both of us. Something else.", next = "BACK" } },
     },
     shaman = {
-      lines = { { id = "shm_default", text = "They are, and I thank you for hearing it. The water has been turned from its own course by a will that is not its own, and it cries out in the only voice it has. That is the wailing. When Naralex wakes, I believe the water will be the first to forgive him." } },
+      lines = { { id = "shm_default", text = "Thank you for hearing it. The water has been turned from its own course by a will that is not its own, and it cries out in the only voice it has. That is the wailing. When Naralex wakes, I believe the water will be the first to forgive him." } },
       choices = { { text = "May it be soon. Something else.", next = "BACK" } },
     },
   },
@@ -625,7 +625,7 @@ P:NPC {
       choices = { { text = "I'll hold to the waking world. Something else.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "It was, and we did not ask your people's leave. We told ourselves that a gift needs no permission. If he wakes, the first thing I will counsel him is to walk to Thunder Bluff on his own feet and say so to your chieftain." } },
+      lines = { { id = "ta_default", text = "We did not ask your people's leave. We told ourselves that a gift needs no permission. If he wakes, the first thing I will counsel him is to walk to Thunder Bluff on his own feet and say so to your chieftain." } },
       choices = { { text = "Cairne would hear him. Something else.", next = "BACK" } },
     },
     forsaken = {

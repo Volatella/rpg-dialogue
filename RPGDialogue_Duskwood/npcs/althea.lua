@@ -88,7 +88,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_2 = {
-      lines = { { id = "op_dead_r2", text = "The burying side says so, and I can't say it's wrong, only that it's harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
+      lines = { { id = "op_dead_r2", text = "Maybe so, and I can't call it wrong, only harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_3 = {
@@ -194,7 +194,7 @@ P:NPC {
         { text = "Humans wouldn't understand our ways, Commander.", next = "BACK",
           reply = "Maybe not, but I'd like to try, and you'll find most of us will if you give us longer than a sentence.",
           fx = { align = { honor = -1 } } },
-        { text = "Why does it matter so much to you?", next = "al_xnelf_2" },
+        { text = "It matters a great deal to you, doesn't it?", next = "al_xnelf_2" },
       },
     },
     al_xnelf_2 = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn the dead and be done. Sentiment gets watchers killed.", next = "BACK",
-          reply = "It does, and I've buried watchers who hesitated. Even so, I'll not have it said Darkshire burns its own like the north had to.",
+          reply = "I've buried watchers who hesitated. Even so, I'll not have it said Darkshire burns its own like the north had to.",
           fx = { align = { light = -1 }, opinion = { undeath = "burn" } } },
         { text = "Bury them again, with their names. They were ours.", next = "BACK",
           reply = "I tell the watch so, and some nights I even believe it's worth the shovel. Thank you for saying it.",
@@ -645,8 +645,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the sort I'd put on the roster without a second look, {name}, and I put very few on it that way. You stand your shift and you don't complain about the dark." },
-      { id = "rg_2", text = "I think you've done more for Darkshire than the Army has, which isn't saying much, but it's saying something. My watchers ask after you, and they don't ask after anyone." },
+      { id = "rg_1", text = "I'd put you on the roster without a second look, {name}, and I put very few on it that way. You stand your shift and you don't complain about the dark." },
+      { id = "rg_2", text = "Darkshire owes you more than it owes the Army, which isn't saying much, but it's saying something. My watchers ask after you, and they don't ask after anyone." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've kept watchmen alive who'd otherwise be in the cemetery, and every one of them knows your name. That's the only currency this town has left, and you've earned a fortune." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "You carry a light into these woods, and I don't mean a lantern. The dead don't like it, and neither do the things that raise them, which suits me perfectly." },
       { id = "rg_order", when = { alignment = { axis = "order", max = -30 } }, text = "You don't follow orders well, and I'd have you on latrine duty for a month if you were mine. But you come back alive and so does whoever you went with, so I'll overlook it." },
@@ -730,7 +730,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Show me some discipline. I don't need you to like me, but I need to know you'll hold when the dead come up the road." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're a liability, and I've no room on my roster for one. Stay out of my watchers' way." },
+      { id = "sp_1", text = "I've no room on my roster for a liability, and that's what you are. Stay out of my watchers' way." },
       { id = "sp_town", when = { grudge = { worst = "town" } }, text = "I think Darkshire would sleep easier without you in it, and so would I. That's not a small thing in this town." },
     },
   },

@@ -150,7 +150,7 @@ P:NPC {
           reply = "I said the cards say it, dear, and I'm paid to say what the cards say. Whether you listen to them is your own affair, and always has been.",
           fx = { align = { order = 1 }, opinion = { humans = "doomed" } } },
         { text = "Cards don't decide anything. People do.", next = "BACK",
-          reply = "Spoken like a true human, and that, my dear, is exactly the card I'd have drawn for you.",
+          reply = "Oh, how very human of you, and that, my dear, is exactly the card I'd have drawn for you.",
           fx = { align = { order = -1 }, opinion = { humans = "free" } } },
         { text = "And the card after the Grave?", next = "hu_eva_3" },
       },
@@ -374,7 +374,7 @@ P:NPC {
     granddaughter = {
       big = true,
       lines = {
-        { id = "gd_default", text = "It does, because of Alyssa, my granddaughter. Death lay on the table for her, and after a long trance I found one name beside it, Stalvan, so bring me proof he can harm no one." },
+        { id = "gd_default", text = "Because of Alyssa, my granddaughter. Death lay on the table for her, and after a long trance I found one name beside it, Stalvan, so bring me proof he can harm no one." },
       },
       choices = {
         { text = "I'd guess she doesn't know.", next = "granddaughter_know" },

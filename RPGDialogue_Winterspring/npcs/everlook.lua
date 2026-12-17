@@ -97,7 +97,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not in my inn, sugar, because the Cartel's bruisers stand at the gate and every goblin in town counts their coin twice, and I count mine three times. Pick a pocket in Everlook and you'll be walking back to Felwood in your smallclothes, and that's a long, cold walk." } },
       choices = {
-        { text = "Good. A neutral town needs rules.", next = "BACK", reply = "It does, sugar, and it keeps the riffraff honest, which keeps my rooms full. You'd be surprised how polite folks get with a bruiser leaning on the doorframe.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good. A neutral town needs rules.", next = "BACK", reply = "Sure does, sugar, and it keeps the riffraff honest, which keeps my rooms full. You'd be surprised how polite folks get with a bruiser leaning on the doorframe.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Bruisers can't watch every pocket, though.", next = "BACK", reply = "Oh, don't you say that, sugar, don't even think it in here! If anything goes missing under my roof, it's me who has to answer for it, and I'm a terrible liar.", fx = { align = { order = -1 } } },
         { text = "I'll behave myself, then.", next = "BACK" },
       },
@@ -412,7 +412,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "I do, I really do, because you've tracked the yetis out in the Ice Thistle Hills, and I've only ever seen their fur on a skinner's table. If a hunter can't tell mine from the real thing at twenty paces, then Legacki certainly won't." },
+        { id = "xhuntcl_default", text = "Oh, I really do, because you've tracked the yetis out in the Ice Thistle Hills, and I've only ever seen their fur on a skinner's table. If a hunter can't tell mine from the real thing at twenty paces, then Legacki certainly won't." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I do, I really do, because if a hunter can't tell mine from a real yeti at twenty paces, Legacki certainly won't. Just keep {pet} away from the bench, please, because the last animal that sniffed this fur bit the yeti's leg off." },
       },
       choices = {
@@ -518,13 +518,13 @@ P:NPC {
         { text = "Does the cold up here trouble your machines, Umi?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Somebody in Everlook is in for a fright.", next = "prank" },
         { text = "Teach me.", next = "BUSINESS", when = { profession = "Engineering" } },
-        { text = "Why a yeti?", next = "yeti" },
+        { text = "Of all beasts, a yeti?", next = "yeti" },
         { text = "A gnome scaring goblins? Count me in.", next = "gnome_um", when = { race = "Gnome" } },
         { text = "A mechanical yeti? What possessed you to build one?", next = "xmage", when = { class = "MAGE" } },
         { text = "Slip a part into someone's shop? Whose?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "All this mischief hardly seems worth the trouble, Umi.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Is your mechanical yeti really just a harmless prank, Umi?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why measure your yeti against a warrior, Umi?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "You'd measure your yeti against a warrior, Umi?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do you want a hunter's opinion of your yeti, Umi?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "A mechanical yeti seems a strange thing to build, Umi.", next = "xdruid", when = { class = "DRUID" } },
         { text = "Why would a holy sort make your yeti's eyes glow, Umi?", next = "xapala", when = { class = "PALADIN" } },
@@ -624,7 +624,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "It does, and the Dawn will not, and you've my word on that much, for whatever an old soldier's word is worth." } },
+      lines = { { id = "op_r4_default", text = "The Dawn will not, and you've my word on that much, for whatever an old soldier's word is worth." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r5 = {
@@ -686,7 +686,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "It is, in the Plaguelands at least, where the very soil has gone grey and the rivers carry it downstream. Some in the Dawn think it can be scrubbed clean in a generation, and others say it must be burned out and begun again." } },
+      lines = { { id = "dq_default", text = "In the Plaguelands at least, where the very soil has gone grey and the rivers carry it downstream. Some in the Dawn think it can be scrubbed clean in a generation, and others say it must be burned out and begun again." } },
       choices = {
         { text = "The land can be healed with patience.", next = "BACK", reply = "I hope so, with all my heart, and the Cenarion folk say the same. It will take longer than any of us will live, but patience is cheaper than fire.", fx = { align = { light = 1 } } },
         { text = "Burn it out. Some sickness can't be cured.", next = "BACK", reply = "Some in the Dawn would agree with you, and on the worst days I'm one of them. But burning the sickness out of a land leaves nothing for anyone to come home to.", fx = { align = { light = -1 } } },

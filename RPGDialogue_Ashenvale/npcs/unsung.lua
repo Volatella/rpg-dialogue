@@ -32,7 +32,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They are, more each week, but I keep the shelves stocked all the same. A shaman's lightning would help the carts get through." } },
+      lines = { { id = "xdsham_default", text = "More each week, but I keep the shelves stocked all the same. A shaman's lightning would help the carts get through." } },
       choices = {
         { text = "Then I'll guard the carts, Haljan.", next = "BACK", reply = "Thank you, friend. The drivers will sleep better knowing it, and so will I.", fx = { align = { order = 1 } } },
         { text = "Let the soldiers guard carts. I'm not a wagon guard.", next = "BACK", reply = "Fair enough, and I'll not hold it against you. The soldiers are stretched thin, but they'll manage.", fx = { align = { order = -1 } } },
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I'd settle for someone who could ride beside them and turn the Warsong's arrows, because my drivers are carters and not soldiers. The Sentinels can't guard every cart, and the hippogryphs carry too little to feed a whole town." } },
       choices = {
         { text = "I'll ride with your next cart and keep it safe.", next = "BACK", reply = "Thank you, and the driver will be glad of it. He's a carter, not a hero.", fx = { align = { light = 1 } } },
-        { text = "Carts are your trouble, Haljan, not mine.", next = "BACK", reply = "They are, and I'll keep carrying them. But I'll remember who helped and who didn't.", fx = { align = { light = -1 } } },
+        { text = "Carts are your trouble, Haljan, not mine.", next = "BACK", reply = "Mine to carry, then, and I'll keep carrying them. But I'll remember who helped and who didn't.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -100,7 +100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'd not say no, though I can't pay a paladin's worth for it. It's plain work, keeping bread on the shelves, but a village under siege lives or dies by it." } },
       choices = {
-        { text = "I'll ride escort. Plain work is still good work.", next = "BACK", reply = "It is, and I'm glad someone says so. Thank you, paladin.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll ride escort. Plain work is still good work.", next = "BACK", reply = "You're the first to offer. Thank you, paladin.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I didn't come here to guard bread carts.", next = "BACK", reply = "Few do, but someone has to, and the bread doesn't care who guards it. I'll find someone.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde should pay for every cart.", next = "BACK", reply = "It should, and I'd send them the bill if I could. But they'd laugh at it.", fx = { align = { light = -1 }, learn = { "warsong" } } },
-        { text = "Lives first. You chose rightly.", next = "BACK", reply = "I think so too, and it helps to hear it. Flour can be bought again; drivers can't.", fx = { align = { light = 1 }, affinity = 1, learn = { "warsong" } } },
+        { text = "Lives first. You chose rightly.", next = "BACK", reply = "It helps to hear it. Flour can be bought again; drivers can't.", fx = { align = { light = 1 }, affinity = 1, learn = { "warsong" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -283,7 +283,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I do, and I've said so to their faces, because the Circle talks of balance while the orcs chop down trees older than Astranaar. A bear can break an orc's back as well as any blade I sell, so I don't see why your kind should hold back." } },
+      lines = { { id = "xdruid_default", text = "Far too gentle, and I've said so to their faces, because the Circle talks of balance while the orcs chop down trees older than Astranaar. A bear can break an orc's back as well as any blade I sell, so I don't see why your kind should hold back." } },
       choices = {
         { text = "We fight when we must, but we won't become butchers.", next = "BACK", reply = "That's the Circle's answer, and I've heard it before. Butchers or not, the orcs are cutting.", fx = { align = { honor = 1 } } },
         { text = "You're right. Every axe-swinger in this forest should fear us.", next = "BACK", reply = "There, a druid with sense at last. I'll forge you something for it.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -558,7 +558,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll help bring those mornings back.", next = "BACK", reply = "Thank you. I'd like to see a stag in the market again before I die.", fx = { align = { light = 1 } } },
-        { text = "The past is gone. I hunt what's here now.", next = "BACK", reply = "It is, and I suppose you're right. But I'll keep hoping, all the same.", fx = { align = { light = -1 } } },
+        { text = "The past is gone. I hunt what's here now.", next = "BACK", reply = "Gone, and I suppose you're right. But I'll keep hoping, all the same.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -779,7 +779,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Never well enough, because they're always in a hurry and they think hunger keeps them sharp. I tell them an empty stomach makes them slow, and the ones who listen come back to tell me I was right." } },
       choices = {
         { text = "You're right. I'll eat before I fight.", next = "BACK", reply = "Good, dear, and come back for seconds. You'll fight better for it.", fx = { align = { order = 1 } } },
-        { text = "Hunger keeps me sharp. I'll eat later.", next = "BACK", reply = "You'll fight slower, dear, and that's the truth. Take a roll at least.", fx = { align = { order = -1 } } },
+        { text = "Hunger keeps me sharp. I'll eat later.", next = "BACK", reply = "Hunger slows a fighter, dear, and that's the truth. Take a roll at least.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -799,7 +799,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "All of them, and they come back from the eastern woods so hungry I could weep, though they never say where they've been. I pack them honey cakes for the road, because a scout lying still in the ferns from dawn to dusk needs more than water." } },
       choices = {
-        { text = "A scout's work is hard. They deserve every cake.", next = "BACK", reply = "They do, and they get them, every one. Thank you, dear.", fx = { align = { light = 1 } } },
+        { text = "A scout's work is hard. They deserve every cake.", next = "BACK", reply = "They get them, every one. Thank you, dear.", fx = { align = { light = 1 } } },
         { text = "Scouts should learn to go hungry. It keeps them sharp.", next = "BACK", reply = "Hungry scouts are slow scouts, dear. I'll keep packing the cakes.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -808,7 +808,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It fills the stomach and does nothing for the heart, dear, because nobody kneaded it and nobody waited for it to rise. The Sentinels eat my bread on the bridge and think of home for a moment, and I don't believe a spell can do that." } },
       choices = {
-        { text = "You're right. Bread made by hand is worth more.", next = "BACK", reply = "It is, dear, and the Sentinels know it. Thank you for seeing it.", fx = { align = { light = 1 } } },
+        { text = "You're right. Bread made by hand is worth more.", next = "BACK", reply = "The Sentinels know it too, dear. Thank you for seeing it.", fx = { align = { light = 1 } } },
         { text = "Bread is bread, and mine never goes stale.", next = "BACK", reply = "Never stale, maybe, but never warm either. Come and have a proper loaf, dear.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -894,7 +894,7 @@ P:NPC {
         { id = "se2_default", text = "It's the least I can do, when they're the ones standing between us and the Warsong. I can't hold a glaive, but I can make sure the ones who do aren't fighting on an empty stomach." },
       },
       choices = {
-        { text = "Every part matters in a war.", next = "BACK", reply = "It does, dear, and I'm glad someone sees it. Bread is a weapon, in its way.", fx = { align = { light = 1 }, affinity = 1, learn = { "sentinels" } } },
+        { text = "Every part matters in a war.", next = "BACK", reply = "Bread is a weapon in its way, dear, and the Sentinels march on it.", fx = { align = { light = 1 }, affinity = 1, learn = { "sentinels" } } },
         { text = "Wars are won by soldiers, not cooks.", next = "BACK", reply = "Soldiers who've eaten, dear. Don't forget that part.", fx = { align = { light = -1 }, affinity = -1, learn = { "sentinels" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

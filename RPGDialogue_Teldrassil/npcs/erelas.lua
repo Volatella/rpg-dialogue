@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do the hippogryph eggs come from?", next = "eggs" },
-        { text = "Why study the wildkin?", next = "wildkin" },
+        { text = "What draws you to the wildkin?", next = "wildkin" },
         { text = "Who is Ranshalla to you, Erelas?", next = "ranshalla", when = { any = { { questActive = TODO_QUEST("Find Ranshalla") }, { questDone = TODO_QUEST("Moontouched Wildkin") } } } },
         { text = "What did the altar tell you?", next = "altar", when = { questDone = TODO_QUEST("Wildkin of Elune") } },
         { text = "Can I hold one of the chicks?", next = "chick" },
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should stop hunting them.", next = "BACK", reply = "I would like that, and I think Elune might too. Tell the Sentinels, if you can make them listen.", fx = { align = { light = 1 } } },
-        { text = "Guardians or not, they attack travellers.", next = "BACK", reply = "They do, and I can't pretend they don't. Defend yourself, but don't go looking for more of them than you must.", fx = { align = { light = -1 } } },
+        { text = "Guardians or not, they attack travellers.", next = "BACK", reply = "I can't pretend they don't. Defend yourself, but don't go looking for more of them than you must.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

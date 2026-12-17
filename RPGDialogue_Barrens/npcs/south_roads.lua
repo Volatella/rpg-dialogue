@@ -62,7 +62,7 @@ P:NPC {
       },
     },
     gf_gu_kind = {
-      lines = { { id = "gf_gu_kind_l", text = "I think so too, though I'd never say it in front of his captain. Orders keep a fort standing, but a little bread in the dark keeps a prisoner sane. He'll make a better officer than any of them, if they let him." } },
+      lines = { { id = "gf_gu_kind_l", text = "He's right, though I'd never say it in front of his captain. Orders keep a fort standing, but a little bread in the dark keeps a prisoner sane. He'll make a better officer than any of them, if they let him." } },
       choices = {
         { text = "Let's hope they do.", next = "BACK", reply = "Let's hope he lives long enough to try. This coast is hard on kind men." },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -77,11 +77,11 @@ P:NPC {
           text = "You're Horde, and you got this far inside, so you must be good at this. Please, I've been in this cell for weeks, and if you can get me as far as Ratchet, Captain Brightsun will see you rewarded." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quickly, though, because I can hear boots on the stair." },
+        { id = "h_again", text = "Quickly, though, if there's more. I can hear boots on the stair." },
         { id = "h_again2", text = "I'm listening. It's not as if I have anywhere to be." },
       },
       choices = {
-        { text = "Why are they holding you?", next = "why" },
+        { text = "Who's holding you, and on what charge?", next = "why" },
         { text = "Do any of the guards treat you kindly?", next = "gf_guard" },
         { text = "What was your ship carrying?", next = "cargo" },
         { text = "Who is Captain Brightsun?", next = "captain" },

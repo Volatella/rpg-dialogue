@@ -95,7 +95,7 @@ P:NPC {
     },
     nelf_pg = {
       lines = {
-        { id = "npg_default", text = "They do, and your Sentinels make very sure we know whose trees they are. The Circle's keepers share this ridge with us, and we get on, mostly because they ignore me and I'm careful not to cut anything down." },
+        { id = "npg_default", text = "Through your forests, yes, and your Sentinels make very sure we know whose trees they are. The Circle's keepers share this ridge with us, and we get on, mostly because they ignore me and I'm careful not to cut anything down." },
       },
       choices = {
         { text = "That's wise of you, Captain.", next = "BACK", fx = { affinity = 1 } },
@@ -171,12 +171,12 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Kolkar", min = 40 } }, text = "The Kolkar have been licking their wounds since you went through their camps, and the other clans have noticed. I'd call that a useful kind of message." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. The centaur hold their ancestors close, and if they see a dwarf calling on the earth, I've no idea whether they'll respect you or come at you twice as hard." },
       },
-      again = { { id = "h_again", text = "Anything else? Make it count; the drums are starting." } },
+      again = { { id = "h_again", text = "Make it count; the drums are starting." } },
       choices = {
         { text = "You heard about Dalinda Malem, Captain?", next = "dd_dalinda", when = { questDone = TODO_QUEST("Return to Vahlarriel") } },
         { text = "Must you set the centaur clans against each other, Captain?", next = "druid_q", when = { class = "DRUID" } },
         { text = "So you play the clans against each other.", next = "clans" },
-        { text = "Why is Stormwind even out here?", next = "stakes" },
+        { text = "Stormwind, all the way out here?", next = "stakes" },
         { text = "Who's who at the Point?", next = "point" },
         { text = "Stormwind remembers you, Captain.", next = "home", when = { race = "Human" } },
         { text = "I could handle the betraying part.", next = "rogue", when = { class = "ROGUE" } },
@@ -199,7 +199,7 @@ P:NPC {
         { id = "c_default", text = "Kolkar, Magram, Gelkis: three clans, three grudges, one valley. If they spend their arrows on each other, they don't spend them on us, and that suits me better than a war I can't win." },
       },
       choices = {
-        { text = "Clever.", next = "BACK", reply = "It is, and it's kept my men alive this long, which is the only kind of clever that matters out here.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Clever.", next = "BACK", reply = "Clever enough to keep my men alive this long, which is the only kind of clever that matters out here.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Turning them on each other is a coward's way to win.", next = "BACK", reply = "Maybe so, but the cowards are still breathing on my ridge, and the brave ones are buried in the pass.", fx = { align = { honor = 1 } } },
         { text = "And when they find out?", next = "clans_after" },
       },
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "r_default", text = "I don't doubt it, and that's exactly why I'll be watching you while you do it. No offence; it's the job." } },
       choices = {
         { text = "None taken.", next = "BACK", reply = "We'll get along, then, and you'll understand when I still check the gate after you've passed.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Watch all you like, because I've nothing to hide.", next = "BACK", reply = "You'll not mind me watching, then, and I'll not mind being wrong about you.", fx = { align = { honor = 1 } } },
+        { text = "Watch all you like, because I've nothing to hide.", next = "BACK", reply = "Then you won't mind me watching, and I'll not mind being wrong about you.", fx = { align = { honor = 1 } } },
       },
     },
     anton = {
@@ -898,7 +898,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some brothers do, and loudly. I've seen what the Scourge does with the souls of the dead, so I can't blame them for distrusting anyone who speaks to spirits, but I'm willing to be proven wrong." } },
       choices = {
-        { text = "The Crusade's zeal has its place against the Scourge.", next = "BACK", reply = "It does, and I am glad you see it, though I pray it never has to be turned against anyone but the dead.", fx = { align = { order = 1 } } },
+        { text = "The Crusade's zeal has its place against the Scourge.", next = "BACK", reply = "I am glad you see it, though I pray it never has to be turned against anyone but the dead.", fx = { align = { order = 1 } } },
         { text = "Your Crusade's zeal frightens me more than the dead.", next = "BACK", reply = "I hear that often out here, and I am beginning to wonder whether the people who say it are right.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -995,7 +995,7 @@ P:NPC {
         { text = "Raleigh read your letter, Brother.", next = "raleigh",
           when = { thread = { id = "scarlet_path", beat = "b3_raleigh", state = { "stirring", "unfolding" } } } },
         { text = "I doubt the Crusade welcomes those who don't follow the Light.", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why should a paladin join the Scarlet Crusade, Brother?", next = "xpt_anton", when = { party = { class = "PALADIN" }, faction = "Alliance" } },
+        { text = "What can the Scarlet Crusade offer a paladin, Brother?", next = "xpt_anton", when = { party = { class = "PALADIN" }, faction = "Alliance" } },
         { text = "I'll go to the valley.", next = "END", reply = "Then the Light go with you, friend, and may you find only quiet graves and nothing walking among them.", fx = { affinity = 1, align = { light = 1 } }, when = { ["not"] = { questDone = TODO_QUEST("Down the Scarlet Path") } } },
         { text = "Is there anything the Crusade refuses to forgive, Brother?", next = "warlock_an", when = { class = "WARLOCK" } },
         { text = "What would the Crusade want with someone like me, Brother?", next = "xrogue", when = { class = "ROGUE" } },
@@ -1210,7 +1210,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Twice, on the worst storm nights, when the wind came up from the Kodo Graveyard and filled the chimney with grit. I sat everyone round a single lamp and told stories until morning, and I'd choose that over any spell, though I'm glad to see a mage all the same." } },
       choices = {
-        { text = "A good story warms better than any fire I could conjure.", next = "BACK", reply = "I think so too, and the guests seemed to agree, because not one of them complained about the cold.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A good story warms better than any fire I could conjure.", next = "BACK", reply = "The guests seemed to agree, because not one of them complained about the cold.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Next storm, let a mage keep the hearth lit. Power is for using.", next = "BACK", reply = "Perhaps next time I will ask, and perhaps you will be here, and the stories will be warmer for it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1348,7 +1348,7 @@ P:NPC {
         { id = "dd_sp_default", text = "I trust that Keldran sent him, and Keldran sent me too, so we're on the same side. But Maurin knows the Blade's magic a little too well for my comfort, and I watch him the way I'd watch any blade I didn't forge myself. Do you think a weapon that cuts both ways is worth carrying?" },
       },
       choices = {
-        { text = "Yes. You use every weapon you have against the Blade.", next = "BACK", reply = "Keldran says the same, and maybe he's right. I'll keep watching, but I'll keep using him too.", fx = { align = { light = -1 } } },
+        { text = "Yes. You use every weapon you have against the Blade.", next = "BACK", reply = "Maybe you're right. I'll keep watching him, but I'll keep using him too.", fx = { align = { light = -1 } } },
         { text = "No. Some weapons cost more than the victory.", next = "BACK", reply = "Then we agree, though I can't send him home without Keldran's leave. Watch him for me when I'm not around.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind, Takata.", next = "BACK" },
       },
@@ -1468,7 +1468,7 @@ P:NPC {
         { text = "Maurin's magic is strange, Takata. Do you trust him?", next = "dd_spirits", when = { questDone = TODO_QUEST("The Burning of Spirits") } },
         { text = "Do the satyrs poison the land, Takata?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Who are the Burning Blade?", next = "blade" },
-        { text = "Why kill every satyr?", next = "satyrs" },
+        { text = "Every satyr? Is that truly necessary?", next = "satyrs" },
         { text = "Does the Horde have other worries out here?", next = "relations" },
         { text = "You must miss home, out here.", next = "home" },
         { text = "The night elves say orcs still carry the demons' taint.", next = "taint" },
@@ -1632,7 +1632,7 @@ P:NPC {
         { id = "c_default", text = "An apparition of a demon lord called Azrethoc came against him, and even as a shadow it had more power than my warlock companion. I wonder if Maurin is equal to the task, though I'd never say so to his face." },
       },
       choices = {
-        { text = "Why not fight it yourself?", next = "corrupter_honor" },
+        { text = "Wouldn't you rather fight it yourself?", next = "corrupter_honor" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1849,7 +1849,7 @@ P:NPC {
     },
     hunter_nt = {
       lines = {
-        { id = "hnt_default", text = "You'll weep at the kodo graveyard, as I did. The old kodo come all the way out here to die, and the centaur pick at their bones, and I've never once heard a good reason why they walk so far." },
+        { id = "hnt_default", text = "The kodo graveyard will make you weep, as it did me. The old kodo come all the way out here to die, and the centaur pick at their bones, and I've never once heard a good reason why they walk so far." },
         { id = "hnt_run", when = { origin = "tauren_plains_runner" },
           text = "A plains runner! You'll find no grass to run in here, cousin, only sand and bones. Your legs will hate it for a week, and then you'll love it like I do." },
       },
@@ -1861,7 +1861,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Heal? I don't know. But it fights, I think. The centaur fight, the land fights, even the fish fight harder here than anywhere in Mulgore, and there's something to love in a place that won't lie down." } },
       choices = {
-        { text = "Then help it fight. The Earth Mother hasn't left it.", next = "BACK", reply = "I think so too, and I am glad to hear someone else say it.", fx = { align = { light = 1 } } },
+        { text = "Then help it fight. The Earth Mother hasn't left it.", next = "BACK", reply = "It hasn't, and I am glad to hear someone else say it.", fx = { align = { light = 1 } } },
         { text = "It's a dying land. Fondness won't save it.", next = "BACK", reply = "Perhaps it won't, but fondness keeps me here, and I am glad of it most days.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1931,7 +1931,7 @@ P:NPC {
         { id = "h_again", text = "Something else? Sit; nothing out here is in a hurry except the centaur, and the Earth Mother taught us not to be like them." },
       },
       choices = {
-        { text = "Why have you grown fond of Desolace, Nataka?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "Can a land this wounded ever heal, Nataka?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What's to like about Desolace?", next = "fond" },
         { text = "Do you have family elsewhere, Nataka?", next = "brother" },
         { text = "Is there anything good to eat out here?", next = "fish" },
@@ -2033,7 +2033,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll walk softly and leave the land as I found it.", next = "BACK", reply = "Thank you, that is all the land asks, and more than most who come through here give it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The Burning Blade need burning, whatever it costs the ground.", next = "BACK", reply = "They do, and I will not argue, but the land will remember the fire as well as the cult.", fx = { align = { honor = -1 } } },
+        { text = "The Burning Blade need burning, whatever it costs the ground.", next = "BACK", reply = "I will not argue, but the land will remember the fire as well as the cult.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

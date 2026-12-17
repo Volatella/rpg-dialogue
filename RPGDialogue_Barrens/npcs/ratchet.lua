@@ -330,7 +330,7 @@ P:NPC {
       lines = { { id = "p_default", text = "The Southsea Freebooters think anything floating off my coast belongs to them, pal. They've cost me cargo, crews and two very nice boats, and I've run out of patience, polite words and insurance, in that order." } },
       choices = {
         { text = "I'll handle them.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Why not just pay them off?", next = "pirates_op" },
+        { text = "Couldn't you just pay them off?", next = "pirates_op" },
       },
     },
     pirates_op = {
@@ -586,7 +586,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're good for business, pal, and from me that's the highest compliment going. You pay, you work, and you don't break my docks." },
+      { id = "rg_1", text = "Good for business, that's you, pal, and from me that's the highest compliment going. You pay, you work, and you don't break my docks." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You did right by Ratchet when there wasn't a copper in it for you, and that's an investment I notice. I keep a ledger on everybody, and yours is in the black." },
       { id = "rg_3", when = { fondness = "tone" }, text = "You talk straight and fast, which saves us both time, and time's money. I like a customer who gets to the point." },
       { id = "rg_al", when = { alignment = { axis = "honor", max = -30 } }, text = "You know when to bend the rules and when to bend the truth, and you don't get caught at either. Honestly, kid, you'd do fine in the Cartel." },
@@ -920,7 +920,7 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "They do, though they never tell me what for, and I never ask, because that's how a goblin stays in business. Bring me a few raptor horns and I'll mix you something to keep your hands steady while you're shouting at a demon." },
+        { id = "xwarlock_default", text = "Regular as rain, though they never tell me what for, and I never ask, because that's how a goblin stays in business. Bring me a few raptor horns and I'll mix you something to keep your hands steady while you're shouting at a demon." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, though they never tell me what for, and that demon of yours is reading my labels like it knows better. Bring me a few raptor horns and I'll mix you something to keep your hands steady, and tell it the bottles on the top shelf cost extra to sniff." },
       },
       choices = {

@@ -43,7 +43,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not these, not since the Lady made her peace, though I'd wager their grandsires flew against the Horde. They carry officers and post now, and I'd like it to stay that way, because a gryphon shot down over Brackenwall is a gryphon I don't get back." } },
       choices = {
-        { text = "Good. The Lady's peace is worth keeping your birds home.", next = "BACK", reply = "It is, an' I'll keep them home as long as she asks. They've earned a quiet life, the old ones, even if it's a damp one.", fx = { align = { order = 1 } } },
+        { text = "Good. The Lady's peace is worth keeping your birds home.", next = "BACK", reply = "I'll keep them home as long as she asks. They've earned a quiet life, the old ones, even if it's a damp one.", fx = { align = { order = 1 } } },
         { text = "A war gryphon carrying the post. That's a waste.", next = "BACK", reply = "Aye, it near breaks my heart some days tae see them carry letters. Still, a bored gryphon is better than a dead one, an' I've buried enough.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -61,7 +61,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "They do, and they won't fly within a mile of the Wyrmbog no matter how I coax them. I don't blame them, mind; Onyxia's brood nests down there, and a gryphon knows a bigger predator when it smells one." } },
+      lines = { { id = "dq_default", text = "Smell them, more like, and they won't fly within a mile of the Wyrmbog no matter how I coax them. I don't blame them, mind; Onyxia's brood nests down there, and a gryphon knows a bigger predator when it smells one." } },
       choices = {
         { text = "Train them out of it. A mount must obey.", next = "BACK", reply = "Ye cannae train a gryphon out o' knowin' what a dragon smells like, {g:lad|lass}, an' I wouldnae want to. A bird that ignores its nose is a dead bird.", fx = { align = { order = 1 } } },
         { text = "Trust their noses. They know the marsh better than we do.", next = "BACK", reply = "Aye, an' I've stopped arguin' with them about it. If they say the Wyrmbog's a bad place, I believe them.", fx = { align = { order = -1 } } },
@@ -141,7 +141,7 @@ P:NPC {
         { id = "b_default", text = "They take it badly, and they'll tell you so at the top of their lungs. Gryphons are mountain birds, and every morning I'm out here oiling feathers and scraping mold off the perches so they don't take sick." },
       },
       choices = {
-        { text = "Why keep them here at all?", next = "birds_why" },
+        { text = "Are the birds really needed out here?", next = "birds_why" },
         { text = "Hard work, and you do it well.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It couldn't hurt, and it might help. The marsh feeds this whole island, so if the spirits want a word of thanks before supper, I'll put a bowl aside." } },
       choices = {
         { text = "Thank the land that feeds you. Always.", next = "BACK", reply = "My mother always said so, and she never went hungry. A bowl for the spirits, then, and I'll put it by the window.", fx = { align = { light = 1 } } },
-        { text = "The marsh feeds us because we take from it.", next = "BACK", reply = "It does, and it gets tired of being taken from, I'd wager. A little thanks never cost the kitchen anything.", fx = { align = { light = -1 } } },
+        { text = "The marsh feeds us because we take from it.", next = "BACK", reply = "Because we take, and it gets tired of being taken from, I'd wager. A little thanks never cost the kitchen anything.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -273,7 +273,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every week, and they're always soldiers who've worked a double watch and can't wait for supper. I don't report them, I just feed them, because a man who steals bread is a man who's hungry, and hunger I can fix." } },
       choices = {
-        { text = "That's kind. Hunger makes thieves of honest folk.", next = "BACK", reply = "It does, and I've been hungry myself. Fix the hunger, and you'll find most thieves go back to being soldiers.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's kind. Hunger makes thieves of honest folk.", next = "BACK", reply = "I've been hungry myself. Fix the hunger, and you'll find most thieves go back to being soldiers.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Feed them and they'll steal more. Report them.", next = "BACK", reply = "Then I'd have half the garrison in the stocks, and nobody to stand the walls. I'll keep feeding them, thank you.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Morgan.", next = "BACK" },
       },
@@ -282,7 +282,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I resent that it's always on hand when the supply ships are late, and nobody ever asks me for tortoise soup when there's free bread to be had. It's good for a soldier in the field, I'll grant, but you can't build a garrison on it." } },
       choices = {
-        { text = "You're right. Good food keeps morale up.", next = "BACK", reply = "It does, and I've watched it happen a hundred times. Serve the watch cold porridge three days running, and see how they look on the fourth.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right. Good food keeps morale up.", next = "BACK", reply = "I've watched it happen a hundred times. Serve the watch cold porridge three days running, and see how they look on the fourth.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Free food is free food. A garrison should take what's easiest.", next = "BACK", reply = "Easiest, maybe, but not best, and you can taste the difference. Come by when the boats are in, and I'll show you.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -301,7 +301,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Crab and crocolisk, mostly, and tubers from the wet ground north of the city that taste like dirt until you boil them twice. When the boats are late, it's the marsh that feeds this island, and I don't let anyone forget it." } },
       choices = {
         { text = "Take only what you need. The marsh must last.", next = "BACK", reply = "That's the rule in my kitchen, and I'll not break it. A basket of crabs a day and not a claw more, whatever the quartermaster says.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Feed the city first. The marsh has plenty.", next = "BACK", reply = "It does, but it's not endless, and I've seen the crabs grow scarce. The city first, yes, but the marsh second.", fx = { align = { light = -1 } } },
+        { text = "Feed the city first. The marsh has plenty.", next = "BACK", reply = "Plenty, but not endless, and I've seen the crabs grow scarce. The city first, yes, but the marsh second.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -309,8 +309,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Nobody, if I can help it, though the boats come late and the marsh only gives so much. The refugees from Lordaeron eat first in my kitchen, and the officers grumble about it, but they grumble about everything, so I don't mind." } },
       choices = {
-        { text = "Feeding the refugees first is right.", next = "BACK", reply = "It is, and I'm glad to hear someone say so. The officers can grumble all they like.", fx = { align = { light = 1 } } },
-        { text = "Officers keep this city safe. They should eat first.", next = "BACK", reply = "They do, and they eat well enough, believe me. But the refugees came with nothing, and they'll eat first while I hold the ladle.", fx = { align = { light = -1 } } },
+        { text = "Feeding the refugees first is right.", next = "BACK", reply = "I'm glad to hear someone say so. The officers can grumble all they like.", fx = { align = { light = 1 } } },
+        { text = "Officers keep this city safe. They should eat first.", next = "BACK", reply = "They eat well enough, believe me. But the refugees came with nothing, and they'll eat first while I hold the ladle.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -488,7 +488,7 @@ P:NPC {
       lines = { { id = "xpt_vanhowzen_default", text = "Sometimes, and I've seen a priest close a wound I'd given up on, so I don't scoff at it. But prayer won't tell you why a whole patrol came back from the Wyrmbog with the same rash, and a good physician will, so I'd want both of us in the room." } },
       choices = {
         { text = "The Light should come first, Doctor. Medicine is only a crutch.", next = "BACK", reply = "The Light has saved men I'd given up on, I'll not deny it. But a crutch has carried many a soldier home, and I'll keep my bandages.", fx = { align = { light = 1 } } },
-        { text = "Trust what you can test, Doctor. Faith can come second.", next = "BACK", reply = "Spoken like a physician, and I'm glad to hear it from a priest. Faith in the room is welcome, so long as the notes are kept too.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Trust what you can test, Doctor. Faith can come second.", next = "BACK", reply = "Now that I'm glad to hear from a priest. Faith in the room is welcome, so long as the notes are kept too.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "What's ailing the soldiers now, Doctor?", next = "xpt_vanhowzen2" },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -584,7 +584,7 @@ P:NPC {
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You've died more than once, and recently, by the look of your color. I don't treat that sort of thing, but I can tell you the spirit healer is not a substitute for a bandage." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quickly, I've dressings to change." },
+        { id = "h_again", text = "Quickly, I've dressings to change." },
         { id = "h_again2", text = "Keep washing while you talk." },
       },
       choices = {
@@ -627,7 +627,7 @@ P:NPC {
     triage_hard = {
       big = true,
       lines = {
-        { id = "th_default", text = "It is, and it should be. The day it stops being hard is the day you should put the needle down, because you've stopped seeing them as men." },
+        { id = "th_default", text = "Hard, and it should be. The day it stops being hard is the day you should put the needle down, because you've stopped seeing them as men." },
       },
       choices = {
         { text = "Every life should be fought for, whatever the odds.", next = "BACK", reply = "That's how I was trained, and how I try to work. Some days the odds win, but I'll not stop fighting them.", fx = { affinity = 1, align = { light = 1 } } },

@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "It keeps to heel when I tell it to. Your beard's safe.", next = "BACK", reply = "Good, because I've had my beard set alight enough this year. Keep it on its leash an' we'll be friends.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little fel never hurt anyone's ale, John.", next = "BACK", reply = "The Dark Irons said the same, an' look at their mountain now. Keep it away from my jug, please.", fx = { align = { order = -1 } } },
+        { text = "A little fel never hurt anyone's ale, John.", next = "BACK", reply = "Look at the Dark Irons' mountain now, an' tell me that again. Keep it away from my jug, please.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
         { text = "A dwarf is an odd sight in a goblin camp.", next = "crest" },
         { text = "Maxwell calls you a coward.", next = "coward", when = { heardLine = "maxwell.wc_default" } },
         { text = "Pour me one, cousin.", next = "dwarf_drink", when = { race = "Dwarf" } },
-        { text = "Why does an Alliance dwarf drink with the Horde's goblins?", next = "neutral", when = { faction = "Horde" } },
+        { text = "An Alliance dwarf, drinking with the Horde's goblins?", next = "neutral", when = { faction = "Horde" } },
         { text = "Running was the smart play, John. I'd have done the same.", next = "k_rogue", when = { class = "ROGUE", heardLine = "ragged_john.st3_default" } },
         { text = "Those Blackrock orcs aren't my Horde, dwarf.", next = "k_orc", when = { race = "Orc" } },
         { text = "Is your ale for the living or the dead, John?", next = "k_scourge", when = { race = "Scourge" } },
@@ -271,7 +271,7 @@ P:NPC {
         { text = "Thank you, John. That was certainly... informative.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } },
           journal = { first = "Ragged John finally told me what became of Marshal Windsor: taken alive by the Dark Irons, into Blackrock Depths.",
                       third = "{name} sat through Ragged John's whole tale: Windsor was taken alive into Blackrock Depths." } },
-        { text = "Why didn't you go after him?", next = "coward" },
+        { text = "You didn't go after him?", next = "coward" },
         { text = "Enough stories, John. What did you actually see?", tag = "Intimidate", next = "st_truth",
           check = { pass = { any = { { power = { "above", "far_above" } }, { trait = "stern" }, { deed = "dungeon:Blackrock Depths" } } } },
           fail = { next = "st_huff", fx = { affinity = -1 } } },
@@ -427,7 +427,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think ye're all right, {g:lad|lass}, an' I don't say that tae many sober folk. Ye've never once looked at me like I'm somethin' the goblins forgot tae sweep up." },
+      { id = "rg_1", text = "Ye're all right, {g:lad|lass}, an' I don't say that tae many sober folk. Ye've never once looked at me like I'm somethin' the goblins forgot tae sweep up." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "Ye've done more for Windsor than anybody in Stormwind has, an' ye've done it for an old drunk's say-so. I'll no' forget that, no' even at the bottom o' a cask." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "Ye're a slippery one, an' ye know when tae duck an' when tae talk yer way round a thing. I respect that more than all the charging in the world, because it's how I'm still breathin'." },
       { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a {g:son|daughter} o' the mountain, or near enough, an' ye've no' once told me I'm a disgrace tae Ironforge. My own cousins cannae manage that, so ye're ahead o' them." },
@@ -653,7 +653,7 @@ P:NPC {
       lines = { { id = "he_default", fx = { learn = { "blackrock_depths" } },
         text = "A gem the size of your fist, locked in the Dark Iron vault under Blackrock Depths, and I've wanted it for years. To me its value is beyond any price, which is a strange thing for a goblin to say, so you know I mean it, on my mother's ledger." } },
       choices = {
-        { text = "Why that gem?", next = "heart_why" },
+        { text = "What's so special about that gem?", next = "heart_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -793,7 +793,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "That they're cleverer than anybody gives them credit for, and that the black ones nest in the mountain and send their whelps to bother everybody else. I'd love to know whether your Circle studies dragons too, pal, because I've a few notes I'd trade, though only note for note, and only for good ones." } },
       choices = {
         { text = "Dragons should be studied carefully, not provoked. Mind your experiments.", next = "BACK", reply = "Oh, I'm careful, very careful, I promise, pal! It's the provoking part that happens by accident.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Dragons are beasts like any other. Study them however you like.", next = "BACK", reply = "My patron says so, and he's very sure of himself. I'll keep studying, then.", fx = { align = { order = -1 } } },
+        { text = "Dragons are beasts like any other. Study them however you like.", next = "BACK", reply = "Beasts that pay very well to be studied, according to my patron. I'll keep studying, then.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -801,7 +801,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "For science, and for my patron, who pays for every measurement I send him and never says what he does with them, which is fine, a customer's a customer. I'd rather be studying the dragons, but fire is fire, and if I understand how it moves, I might keep my eyebrows a little longer this time." } },
       choices = {
-        { text = "If he pays, that's his business, Tinkee.", next = "BACK", reply = "Every single time the payment comes in, pal, I tell myself so. It's very good coin.", fx = { align = { order = 1 } } },
+        { text = "If he pays, that's his business, Tinkee.", next = "BACK", reply = "That's what the gold keeps telling me, pal, every time the payment comes in. It's very good coin.", fx = { align = { order = 1 } } },
         { text = "Ask your patron what he wants with it, Tinkee.", next = "BACK", reply = "Ask him? Oh, I couldn't, pal, he gets very quiet when I ask things. Very, very quiet.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -876,13 +876,13 @@ P:NPC {
         { text = "I'd like a look at those schematics.", next = "engineer", when = { profession = "Engineering" } },
         { text = "Leonid told me who your patron really serves.", next = "leonid", when = { questDone = TODO_QUEST("Leonid Barthalomew") } },
         { text = "I could tame one of those whelps, I think.", next = "k_hunter", when = { class = "HUNTER" } },
-        { text = "Why freeze dragon eggs at all, Tinkee?", next = "xmage", when = { class = "MAGE" } },
+        { text = "What's the point of freezing dragon eggs, Tinkee?", next = "xmage", when = { class = "MAGE" } },
         { text = "Who else wants your schematics, Tinkee?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Why do you care whether dragons have souls, Tinkee?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Who pays for your gadgets, Tinkee, and what do they want?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Those whelps don't look so dangerous to me.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What have you learned about the dragons of the Steppes, Tinkee?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why do you want to measure fire elementals, Tinkee?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What do you hope to learn by measuring fire elementals, Tinkee?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "I don't trust you near my imp with that furnace.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "I've been to the top of Blackrock Spire, Tinkee.", next = "xcl_ubrs", when = { cleared = "Upper Blackrock Spire" } },
         { text = "Good luck with the dragons.", next = "END" },
@@ -894,7 +894,7 @@ P:NPC {
         text = "The black dragonkin of the Steppes: the whelps, the broodlings, the drakes, and how they grow. If I could learn to capture a living whelp, or an egg, I'd be the envy of every dragon scholar in the world, and I could charge admission." } },
       choices = {
         { text = "That sounds like dangerous work for a scholar.", next = "study_danger" },
-        { text = "Why eggs?", next = "study_eggs" },
+        { text = "Eggs, of all things?", next = "study_eggs" },
       },
     },
     study_danger = {
@@ -1061,7 +1061,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He's paying it now, a little every month, through his cousin in Booty Bay, with interest compounded. The Screwspigots never forget a debt, friend, and that's why we're still in business while everybody else in Flame Crest is on their third shop." } },
       choices = {
-        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "They do, pal, every last copper, and that mage is learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "Every last copper, pal, and that mage is learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He blew up a crate. Call it a lesson and move on.", next = "BACK", reply = "A lesson, pal? It was a very expensive crate. The Screwspigots don't do free lessons.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Yuka.", next = "BACK" },
       },
@@ -1125,7 +1125,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your wares.", next = "BUSINESS" },
-        { text = "Why sell supplies in a volcano?", next = "shop" },
+        { text = "A supply shop in a volcano? Who buys here?", next = "shop" },
         { text = "Do you have family in the business, Yuka?", next = "ribbly" },
         { text = "Your sister Yorba says hello.", next = "yorba", when = { questDone = TODO_QUEST("Yuka Screwspigot") } },
         { text = "An engineer could use some of this stock.", next = "engineer", when = { profession = "Engineering" } },
@@ -1136,7 +1136,7 @@ P:NPC {
         { text = "Would a paladin collect Ribbly's bounty, Yuka?", next = "xapala", when = { ["not"] = { questDone = TODO_QUEST("Ribbly Screwspigot") }, class = "PALADIN", heardLine = "yuka.r_default" } },
         { text = "The Dark Irons must give you trouble, Yuka.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Why is your shot so expensive, Yuka?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why did the last druid frown at your wares, Yuka?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "The last druid frowned at your wares, Yuka. What was wrong?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Does a shaman make you nervous, Yuka?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Goodbye, Yuka.", next = "END" },
       },
@@ -1302,7 +1302,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_lbrs_default", text = "You've seen where my best stock comes from, buddy, and where most of my suppliers stop coming back from! The Blackrock raise those worgs for war and the poor things never hear a kind word, so every pup I gentle is one less beast that ends up eatin' a scout." } },
       choices = {
-        { text = "You're giving those pups a kinder life, Kibler. Keep at it.", next = "BACK", reply = "I tell myself so, buddy, and it helps. Opus says I'm a softy.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're giving those pups a kinder life, Kibler. Keep at it.", next = "BACK", reply = "It helps to hear it, buddy. Opus says I'm a softy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A worg's a beast of war. Train them mean and sell them dear.", next = "BACK", reply = "Mean sells, but kind sells longer, buddy. I'll keep gentling 'em.", fx = { align = { light = -1 } } },
         { text = "Where do the pups end up after you sell them?", next = "xcl_lbrs2" },
       },
@@ -1492,7 +1492,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Very little, I'm afraid, though my people's rangers held the forests of Quel'Thalas for thousands of years with nothing more than bow and blade. They held right up until the Scourge came, which I suppose makes my point for me." } },
       choices = {
-        { text = "Your rangers fought with honour to the end. That counts for something.", next = "BACK", reply = "It does, and I would like to believe it counts for more than I fear. Thank you.", fx = { align = { honor = 1 } } },
+        { text = "Your rangers fought with honour to the end. That counts for something.", next = "BACK", reply = "I would like to believe it counts for more than I fear. Thank you.", fx = { align = { honor = 1 } } },
         { text = "Then I'll let others face the spells, and strike when they're spent.", next = "BACK", reply = "Wiser than my people's rangers were. I hope it serves you better than it served them.", fx = { align = { honor = -1 } } },
         { text = "I will ask something else.", next = "BACK" },
       },
@@ -1768,14 +1768,14 @@ P:NPC {
       lines = { { id = "xmage_default", text = "A mage who has flown over this valley spends fire more carefully. You see how far the Blackrock reach, right to the edge of the mountain, and how few of us hold Flame Crest." } },
       choices = {
         { text = "Careful fire wins wars. I'll remember that.", next = "BACK", reply = "It does. Every mage I've flown out of here who burned through his mana in the first camp came back strapped across the saddle.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll burn every Blackrock between here and the Spire.", next = "BACK", reply = "You'll burn yourself out before the Spire, mage. I hope I'm wrong.", fx = { align = { order = -1 } } },
+        { text = "I'll burn every Blackrock between here and the Spire.", next = "BACK", reply = "The Spire's a long way off, mage, and you'll burn out first. I hope I'm wrong.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They do, and they've no Thrall to tell them no, which is the difference that matters. Keep whatever you carry on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's." },
+        { id = "xlock_default", text = "Course they do, and they've no Thrall to tell them no, which is the difference that matters. Keep whatever you carry on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they've no Thrall to tell them no, and a demon at your side on this perch looks exactly like one of theirs from the air. Keep it on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's and puts a spear through you both." },
       },
       choices = {
@@ -1789,7 +1789,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Ash in their wings and heat rising off the lava, and the black whelps that come out of the mountain to snap at them. They'll fly for anyone I tell them to, but they settle for druids, and I've stopped asking why." } },
       choices = {
         { text = "Rest them more often, Vahgruk. They carry too much here.", next = "BACK", reply = "I would if I could, druid, but the Horde needs the flights. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "They're riders' beasts. They fly where the Horde needs them.", next = "BACK", reply = "They do, and they will. But they're not just beasts, whatever the Horde says.", fx = { align = { order = 1 } } },
+        { text = "They're riders' beasts. They fly where the Horde needs them.", next = "BACK", reply = "They will. But they're not just beasts, whatever the Horde says.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1822,11 +1822,11 @@ P:NPC {
     },
     dd_vg_krom = {
       lines = {
-        { id = "dd_vg_krom1", text = "They are, and each time they tell it the ogre grows a head taller. Thal'trak will hear it in Kargath soon, and I hope it brings him some peace, because her ring is all he has left of her." },
+        { id = "dd_vg_krom1", text = "By the fire, and each time they tell it the ogre grows a head taller. Thal'trak will hear it in Kargath soon, and I hope it brings him some peace, because her ring is all he has left of her." },
       },
       choices = {
         { text = "Good. Thal'trak deserves to know she's avenged.", next = "BACK", reply = "He does. Too many of us lost our families in the camps and never got them back.", fx = { align = { light = 1 } } },
-        { text = "Let them tell it. Fear of the Horde serves us.", next = "BACK", reply = "It does, out here. The ogres will think twice about taking Horde scouts again.", fx = { align = { light = -1 } } },
+        { text = "Let them tell it. Fear of the Horde serves us.", next = "BACK", reply = "Out here it does. The ogres will think twice about taking Horde scouts again.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Vahgruk.", next = "BACK" },
       },
     },
@@ -1856,7 +1856,7 @@ P:NPC {
         { text = "Where do your riders fly?", next = "routes" },
         { text = "What do you make of the Blackrock?", next = "rend" },
         { text = "Show me the routes.", next = "BUSINESS" },
-        { text = "Why should I see the Steppes from above?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "What would I gain from seeing the Steppes from above?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "The Blackrock still keep the old dark casters, I'd guess.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "What do you make of Rend's warriors, Vahgruk?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Do wind riders and hunters' beasts get along?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },

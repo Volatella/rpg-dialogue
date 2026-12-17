@@ -54,7 +54,7 @@ P:NPC {
         { text = "Aerie Peak's rules keep the trolls out and the riders safe.", next = "BACK", reply = "Aye, they do, an' it's a rare stranger who says so tae a sentry's face.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The Wildhammer never cared for rules, so I won't either.", next = "BACK", reply = "We care for our own, stranger, an' if ye break one on my watch, ye'll learn how much.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "How often do the trolls attack?", next = "trolls" },
-        { text = "Why do Wildhammer live up here?", next = "why" },
+        { text = "How did the Wildhammer come to live up here?", next = "why" },
         { text = "Your tattoos are striking.", next = "tattoos" },
         { text = "Who is Falstad?", next = "xfalstad" },
         { text = "What's the worst troll tribe out here?", next = "xworst" },
@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the drum say?", next = "say" },
-        { text = "Why do the Vilebranch matter?", next = "vilebranch" },
+        { text = "Who are the Vilebranch to you?", next = "vilebranch" },
         { text = "Who leads the Revantusk?", next = "xlead" },
         { text = "Why did the Revantusk join the Horde?", next = "xhorde" },
         { text = "What do you think of the Wildhammer?", next = "xwild" },

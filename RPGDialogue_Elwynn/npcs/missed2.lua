@@ -75,7 +75,7 @@ P:NPC {
       narr = "He scuffs a wood chip with his boot and doesn't look up.",
       lines = { { id = "ywd_default", text = "He won't say, but he sharpens his axe twice now, once for trees and once for something else. Some of the men want to burn back the woods so the wolves have nowhere to hide. Dad says the forest was here first. Who's right?" } },
       choices = {
-        { text = "Burn it back. The camp must be safe.", next = "BACK", reply = "Mister Fenwick says so too. He's very loud about it.", fx = { align = { light = -1 } } },
+        { text = "Burn it back. The camp must be safe.", next = "BACK", reply = "You sound just like Mister Fenwick. He's very loud about it.", fx = { align = { light = -1 } } },
         { text = "Your dad. Don't burn the forest.", next = "BACK", reply = "I'll tell him you said so. He'll like that.", fx = { align = { light = 1 } } },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the men think happened?", next = "q7_wagon2" },
-        { text = "Cleaning axes in rivers is a fine habit.", next = "BACK", reply = "Ormin said the same, and nobody believed him, but they were nice about it." },
+        { text = "Cleaning axes in rivers is a fine habit.", next = "BACK", reply = "Ormin did it every day, and nobody believed it helped, but they were nice about it." },
       },
     },
     q7_wagon2 = {
@@ -209,7 +209,7 @@ P:NPC {
       },
     },
     herself = {
-      lines = { { id = "hs_default", text = "I think so as well. I'm going to buy her when I'm grown, if nobody else has, and I count the people who come to look at her and hope they all choose the pinto." } },
+      lines = { { id = "hs_default", text = "She's the best one, isn't she? I'm going to buy her when I'm grown, if nobody else has, and I count the people who come to look at her and hope they all choose the pinto." } },
       choices = { { text = "I'll choose the pinto, then. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     help = {
@@ -376,7 +376,7 @@ P:NPC {
     yout = {
       lines = { { id = "yo_default", text = "Run all the way to the river and back without stopping, and then climb the woodpile, and then go and look at the sawmill blade, which I'm not allowed near. Then I'll probably come back in for supper, if I'm honest." } },
       choices = {
-        { text = "Why aren't you allowed near the blade?", next = "yblade" },
+        { text = "Who keeps you away from the blade?", next = "yblade" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
       lines = { { id = "yc_default", text = "His mother is my aunt, and they lived on a farm near the Brackwell pumpkin patch till the Defias burned the barn. They came here with only one cart. Kevin doesn't remember much, and nobody tells him, and I'm not sure if I should." } },
       choices = {
         { text = "Tell him. He deserves the truth.", next = "ycousin2", reply = "Maybe when he's older. When he stops climbing things.", fx = { align = { honor = 1 } } },
-        { text = "Let him be. Some truths can wait.", next = "ycousin2", reply = "Aunt says the same. I'll keep it, then.", fx = { align = { honor = -1 } } },
+        { text = "Let him be. Some truths can wait.", next = "ycousin2", reply = "All right. I'll keep it, then, like a grown-up would.", fx = { align = { honor = -1 } } },
       },
     },
     ycousin2 = {
@@ -598,7 +598,7 @@ P:NPC {
     },
     q7_light = {
       lines = {
-        { id = "q7_light_l0", text = "I think so, but I've only seen it once, on the logger's arm. Do you think it's real?" },
+        { id = "q7_light_l0", text = "Maybe, but I've only seen it once, on the logger's arm. Do you think it's real?" },
       },
       choices = {
         { text = "I carry it in my hands, Kyle.", next = "q7_light2", when = { class = { "PRIEST", "PALADIN" } }, fx = { trait = { pious = 1 } }, reply = "You do? Then I wasn't imagining it, and Kevin owes me an apology." },
@@ -740,7 +740,7 @@ P:NPC {
         { id = "q7_far_l0", text = "The best oaks in Eastvale, and the wolf dens, because the cutting's opened the woods right up to their hill. My father's out there, and he says the wolves watch the men work like they're waiting their turn." },
       },
       choices = {
-        { text = "Why not stop cutting there?", next = "q7_far2" },
+        { text = "Couldn't they stop cutting there?", next = "q7_far2" },
         { text = "Wolves waiting their turn. That's grim.", next = "BACK" },
       },
     },
@@ -851,7 +851,7 @@ P:NPC {
     ylearn = {
       lines = { { id = "yle_default", text = "In the Mage Quarter of Stormwind, under a tailor who dressed half the Kirin Tor's visitors before the war. He used to say a mage judges a robe by its pockets and a noble by its buttons, and he was right on both counts." } },
       choices = {
-        { text = "Why leave the city for a tower?", next = "yleave" },
+        { text = "Tell me what took you from the city to a tower.", next = "yleave" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -859,7 +859,7 @@ P:NPC {
       lines = { { id = "ylv_default", text = "A steady wage and silence, which the city offered neither of. Some of my old guild think it a waste, a master clothier hemming robes in the woods. I think honest quiet work beats flattering lords. What say you?" } },
       choices = {
         { text = "Quiet honest work. You chose well.", next = "BACK", reply = "Thank you. I'll tell my guild a stranger approves.", fx = { align = { honor = 1 } } },
-        { text = "A master should go where the money is.", next = "BACK", reply = "Spoken like my old master, and he died rich and miserable.", fx = { align = { honor = -1 } } },
+        { text = "A master should go where the money is.", next = "BACK", reply = "My old master said that, and he died rich and miserable.", fx = { align = { honor = -1 } } },
       },
     },
     ygrey = {

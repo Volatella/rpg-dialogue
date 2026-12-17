@@ -41,7 +41,7 @@ P:NPC {
       },
       again = { { id = "dr_ghr_again", text = "The well's quiet tonight, and so am I, mostly." } },
       choices = {
-        { text = "Why does the Emerald Circle hold the south while you keep the north?", next = "d_emerald" },
+        { text = "The Emerald Circle holds the south, and you the north?", next = "d_emerald" },
         { text = "I saw corrupted bears out there. They looked like me.", next = "d_bears" },
         { text = "Moonglade is just north of here. Why not teach there?", next = "d_moon" },
         { text = "You remember this forest as Ashenvale. Did you fight here?", next = "d_old", when = { race = "NightElf" } },
@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Your Light has seen the Scourge, I'd guess, so you already know what sickness looks like. A druid who only knows healthy places hasn't learned much, and this forest punishes anyone who comes here expecting kindness." } },
       choices = {
-        { text = "Hard lessons make strong hearts. You're right.", next = "BACK", reply = "They do, though I wish the lessons were gentler. Two of my students cried for a week after their first trip to the river.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Hard lessons make strong hearts. You're right.", next = "BACK", reply = "Though I wish the lessons were gentler. Two of my students cried for a week after their first trip to the river.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A sick forest is no place to teach the young.", next = "BACK", reply = "I've thought that too, more often than I'd admit. But the young ones who learn here will be the ones who mend it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I teach druids, not warriors, but I've watched warriors learn this forest anyway, and they learn it faster than the young druids, because they don't expect it to be kind. A druid comes here hoping, a warrior comes here ready, and the forest punishes hope first." } },
       choices = {
         { text = "Hope isn't weakness. I fight because there's still something to save.", next = "BACK", reply = "The rarest kind of warrior, and the forest needs you. Felwood will try to take that hope from you, so guard it.", fx = { align = { light = 1 } } },
-        { text = "Then I'll expect nothing from this forest and spare nothing in it.", next = "BACK", reply = "You'll survive it, I suppose, but you'll leave it worse than you found it. I'd ask you to spare what you can.", fx = { align = { light = -1 } } },
+        { text = "Then I'll expect nothing from this forest and spare nothing in it.", next = "BACK", reply = "Then you'd survive it, I suppose, and leave it worse than you found it. I'd ask you to spare what you can.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -167,7 +167,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The Highborne thought the arcane could do anything, and the sea that swallowed their city is answer enough to that. Elune keeps this water clean, and I would rather trust her than a spell." } },
       choices = {
-        { text = "Elune's way is the right one here.", next = "BACK", reply = "It is, and I'm glad you see it. The arcane demanded everything from the Highborne, and Elune has only ever asked us to listen.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Elune's way is the right one here.", next = "BACK", reply = "Here, of all places. The arcane demanded everything from the Highborne, and Elune has only ever asked us to listen.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Highborne failed. That doesn't mean all mages will.", next = "BACK", reply = "No, it doesn't, and I hope you're the one who proves it. But the sea is a long memory.", fx = { align = { order = -1 } } },
         { text = "I'll leave the well alone.", next = "BACK" },
       },
@@ -176,7 +176,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Holy is a priest's word, and I'm no priest, but the water remembers what the forest was before the demons came. I trust that memory more than any blessing I could give, and every year it's fainter." } },
       choices = {
-        { text = "Then it should be guarded above everything else here.", next = "BACK", reply = "It is, and the Sentinels guard it as closely as they guard Darnassus. Its memory is all we have left.", fx = { align = { order = 1 } } },
+        { text = "Then it should be guarded above everything else here.", next = "BACK", reply = "The Sentinels guard it as closely as they guard Darnassus. Its memory is all we have left.", fx = { align = { order = 1 } } },
         { text = "Then pour it on the forest now, before it fades.", next = "BACK", reply = "If it were enough, I would, and gladly. But the well would be gone in a day, and the forest would forget it ever was.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -387,8 +387,8 @@ P:NPC {
         { id = "gn_default", text = "Each year the moonwell's light reaches a step less far into the trees. One day it will reach only the water's edge, and then we'll have to choose whether to stay and keep it, or carry what we can south and let the forest have the glade." },
       },
       choices = {
-        { text = "Stay. Abandoning the well is giving Felwood to the demons.", next = "BACK", reply = "My heart says the same, and I'll likely listen to it. I've kept this well three hundred years, and I'm not ready to hand it to the satyrs.", fx = { align = { honor = 1 } } },
-        { text = "Go south. A druid alive does more good than a dead one.", next = "BACK", reply = "My head says the same, and it's a hard thing to hear. Perhaps when the light reaches only the water, I'll know.", fx = { align = { honor = -1 } } },
+        { text = "Stay. Abandoning the well is giving Felwood to the demons.", next = "BACK", reply = "I'll likely stay, then. I've kept this well three hundred years, and I'm not ready to hand it to the satyrs.", fx = { align = { honor = 1 } } },
+        { text = "Go south. A druid alive does more good than a dead one.", next = "BACK", reply = "It's a hard thing to hear, and harder to argue with. Perhaps when the light reaches only the water, I'll know.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

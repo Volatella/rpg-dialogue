@@ -51,7 +51,7 @@ P:NPC {
       choices = { { text = "That's a fair difference.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     an_stare = {
-      lines = { { id = "an_stare_l", text = "They do, and he lets them, which surprises everyone who knew him as a young wolf. He used to growl at anyone who came within an axe's length of me, and now he lies in the sun and lets children count his scars." } },
+      lines = { { id = "an_stare_l", text = "All day, and he lets them, which surprises everyone who knew him as a young wolf. He used to growl at anyone who came within an axe's length of me, and now he lies in the sun and lets children count his scars." } },
       choices = {
         { text = "Age has made him gentle.", next = "an_stare2" },
         { text = "How many scars does he have?", next = "an_stare2" },
@@ -109,7 +109,7 @@ P:NPC {
         { id = "h_again2", text = "He's listening too, believe it or not." },
       },
       choices = {
-        { text = "Why is he called Evermore?", next = "name" },
+        { text = "Evermore? Who gave him that name?", next = "name" },
         { text = "How did you find him?", next = "found" },
         { text = "How old is he?", next = "age" },
         { text = "Any advice for a hunter and a beast?", next = "x_hunter", when = { class = "HUNTER" } },
@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "Who are we fighting there?", next = "enemy" },
         { text = "What's the ground like?", next = "ground" },
-        { text = "Why are you wearing a Warsong tabard?", next = "tabard" },
+        { text = "Isn't that a Warsong tabard you're wearing?", next = "tabard" },
         { text = "Send me to the islands.", next = "BUSINESS", when = { minLevel = 30 } },
         { text = "What does the Horde gain from those islands?", next = "xgain" },
         { text = "Who were the Darkspear before Thrall came?", next = "xpast" },
@@ -444,7 +444,7 @@ P:NPC {
       choices = {
         { text = "How does the weaving work?", next = "how" },
         { text = "Why should anyone care how armor looks?", next = "why" },
-        { text = "Why work in the Cleft of Shadow?", next = "cleft" },
+        { text = "Doesn't the Cleft of Shadow put off customers?", next = "cleft" },
         { text = "You're from Sen'jin, then?", next = "senjin" },
         { text = "What would you dress me in?", next = "suggest" },
         { text = "Did the witch doctors mind you selling their tricks?", next = "witch", when = { race = "Troll" } },
@@ -496,7 +496,7 @@ P:NPC {
       lines = { { id = "sj_default", text = "Sen'jin Village, on the Durotar coast, where the Darkspear been living since the Warchief gave us a home. Mon'ye grew up between the huts and the surf, watching the witch doctors paint their faces and make a hut vanish into the trees." },
       },
       choices = {
-        { text = "Why did the Darkspear need a home?", next = "senjin_isles" },
+        { text = "What happened to the Darkspear's old home?", next = "senjin_isles" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

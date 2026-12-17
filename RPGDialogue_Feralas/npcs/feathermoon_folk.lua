@@ -343,7 +343,7 @@ P:NPC {
         { id = "b_darnassus_default", text = "Eventually, and politely, and usually to ask for more reports. The Temple cares a great deal about Feathermoon, because the General is the High Priestess's own daughter in all but blood, but Darnassus is a long way off." },
       },
       choices = {
-        { text = "So the isle mostly looks after itself.", next = "BACK", reply = "It does, and it does it well. I only wish it didn't have to do it with one courier fewer." },
+        { text = "So the isle mostly looks after itself.", next = "BACK", reply = "Better than any of us could. I only wish it didn't have to do it with one courier fewer." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

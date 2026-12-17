@@ -40,7 +40,7 @@ P:NPC {
         { id = "h_again2", text = "I've nothing but time and a little water." },
       },
       choices = {
-        { text = "Why study water where there is none?", next = "dry" },
+        { text = "How do you study water where there is none?", next = "dry" },
         { text = "Aren't you afraid, alone among the quilboar?", next = "alone" },
         { text = "What gives you hope out here?", next = "hope" },
         { text = "What must I do to hear the water?", next = "task", when = { class = "SHAMAN" } },
@@ -92,7 +92,7 @@ P:NPC {
       choices = { { text = "That's worth climbing a hill for. Something else.", next = "BACK" } },
     },
     task = {
-      lines = { { id = "t_default", text = "You'll carry water for me, from three places that are a long way apart. The first is the old well below this hill, and after that the spirits will send you north to Ashenvale and then across the sea to Tarren Mill." } },
+      lines = { { id = "t_default", text = "I need water carried from three places that are a long way apart. The first is the old well below this hill, and after that the spirits will send you north to Ashenvale and then across the sea to Tarren Mill." } },
       choices = {
         { text = "Why those three, and not any water?", next = "task2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -184,7 +184,7 @@ P:NPC {
         { id = "h_again3", when = { class = "WARLOCK" }, text = "There's more you want to know about her, I expect. Every one of Gakin's students asks the same three things, though not always in the same order." },
       },
       choices = {
-        { text = "Why would a seer live out here, among the Horde?", next = "why" },
+        { text = "A seer, living out here among the Horde?", next = "why" },
         { text = "What do you see when you look?", next = "see" },
         { text = "The tauren camp is close. Do they trouble you?", next = "tauren" },
         { text = "Where is this symbol of love?", next = "heart", when = { questActive = TODO_QUEST("Devourer of Souls") } },
@@ -253,7 +253,7 @@ P:NPC {
     },
     heart2 = {
       big = true,
-      lines = { { id = "h3_default", text = "It is, and I'm glad that it troubles you, because a warlock it didn't trouble is one I'd not have helped. The demon you're after feeds on exactly this, so see that you remain the one holding the bait." } },
+      lines = { { id = "h3_default", text = "I'm glad that it troubles you, because a warlock it didn't trouble is one I'd not have helped. The demon you're after feeds on exactly this, so see that you remain the one holding the bait." } },
       choices = {
         { text = "The lovers are long dead. Their tree can serve the living.", next = "BACK", reply = "That's very nearly what Gakin said, and he's lived a long while on that sort of sense. I only hope the tree sees it the same way.", fx = { align = { light = -1 } } },
         { text = "I'll take only what I need, and leave the rest of the tree.", next = "BACK", reply = "Few come back from Ordil'Aran better than they went, but that's how you'll do it. I've watched worse students take an axe to the whole trunk.", fx = { affinity = 1, align = { light = 1 } } },
@@ -435,7 +435,7 @@ P:NPC {
       lines = { { id = "w5_buyers2_l", text = "They pay very well, and I could use the coin. This leg won't heal on its own, and a healer costs. But I know where those axes would go, and whose throats they'd be for. I've never owed anyone, and I won't owe the Burning Blade either." } },
       choices = {
         { text = "Turn them away. Your steel shouldn't arm traitors.", next = "BACK", reply = "Aye. A smith answers for his blades, even after they leave his hands.", fx = { align = { honor = 1 } } },
-        { text = "Coin is coin. Let the Horde deal with traitors.", next = "BACK", reply = "Spoken like a goblin. Maybe that's wisdom. I still won't do it.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin. Let the Horde deal with traitors.", next = "BACK", reply = "Maybe that's wisdom. I still won't do it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -565,7 +565,7 @@ P:NPC {
         { text = "What's wrong with the pigs?", next = "pigs" },
         { text = "How close do the Kolkar come?", next = "kolkar" },
         { text = "Regthar says you'd spare the centaur who run.", next = "spare" },
-        { text = "Why do you stay with Regthar?", next = "ystay" },
+        { text = "How long have you been with Regthar?", next = "ystay" },
         { text = "Which pig opens the gate?", next = "ypig" },
         { text = "What do you think of the Kolkar khans?", next = "ykhans" },
         { text = "What do the Darkspear here do for fun?", next = "ytroll" },
@@ -614,7 +614,7 @@ P:NPC {
         { id = "yystay_d", text = "He saved my life in the camps, when a guard had his boot on my neck. Regthar broke the man's arm and never once mentioned it afterwards. So I sweep his bunker and let him shout." },
       },
       choices = {
-        { text = "That's a debt worth paying.", next = "BACK", reply = "It is, though I'd not say it within his hearing.", fx = { affinity = 1 } },
+        { text = "That's a debt worth paying.", next = "BACK", reply = "Though I'd not say it within his hearing.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -632,7 +632,7 @@ P:NPC {
       },
       choices = {
         { text = "Talk to them. Peace is cheaper than war.", next = "BACK", reply = "Cheaper, aye, and quieter, which suits a sweeper.", fx = { align = { honor = 1 } } },
-        { text = "Centaur only understand strength.", next = "BACK", reply = "Regthar says the same, and he's got the scars to prove it.", fx = { align = { honor = -1 } } },
+        { text = "Centaur only understand strength.", next = "BACK", reply = "Strength, and scars. Regthar's got plenty of both.", fx = { align = { honor = -1 } } },
       },
     },
     ytroll = {
@@ -724,7 +724,7 @@ P:NPC {
       choices = {
         { text = "Jorb guards little boss well.", next = "BACK", reply = "Jorb does. Thank you.", fx = { align = { order = 1 } } },
         { text = "Jorb should find a better boss.", next = "BACK", reply = "Jorb does not like that. Go away.", fx = { align = { order = -1 } } },
-        { text = "Why does an ogre work for a goblin?", next = "why" },
+        { text = "How does an ogre end up working for a goblin?", next = "why" },
         { text = "Have you ever had to fight for him?", next = "fight" },
         { text = "Where does an ogre come from, out here?", next = "from" },
         { text = "Is Jorb happy, walking the road?", next = "yhappy" },
@@ -871,7 +871,7 @@ P:NPC {
         { id = "x4_others2_1", text = "I'm a pilot, pal, not a hero. But Sputtervalve says the Union might find work for a goblin who knows how the Company's rigs work, and if there's work, there's a way out. Should I try and pull 'em out, you think?" },
       },
       choices = {
-        { text = "Yes. You know what the Company does to them.", next = "BACK", reply = "Yeah, yeah, my conscience says the same thing, and it's got a louder voice than I'd like.", fx = { align = { light = 1 } } },
+        { text = "Yes. You know what the Company does to them.", next = "BACK", reply = "Yeah, yeah, my conscience has been nagging me about that, and it's got a louder voice than I'd like.", fx = { align = { light = 1 } } },
         { text = "No. Look after yourself first.", next = "BACK", reply = "Now that's goblin sense. I hate how right it sounds.", fx = { align = { light = -1 } } },
         { text = "I'd ask them first.", next = "BACK" },
       },
@@ -885,7 +885,7 @@ P:NPC {
       choices = {
         { text = "Turning your life around takes courage.", next = "BACK", reply = "Thanks, pal. It's harder than it looks.", fx = { align = { honor = 1 } } },
         { text = "Once a crook, always a crook.", next = "BACK", reply = "Hey, that's not fair, pal.", fx = { align = { honor = -1 } } },
-        { text = "Why turn on the Venture Company?", next = "why" },
+        { text = "What turned you against the Venture Company?", next = "why" },
         { text = "What happens to the shredder?", next = "shredder" },
         { text = "Where do the plans go now?", next = "plans" },
         { text = "A shredder's a fine machine. Who built yours?", next = "built", when = { profession = "Engineering" } },

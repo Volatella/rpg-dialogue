@@ -48,7 +48,7 @@ P:NPC {
         { text = "Pulling sailors from the wreck was the right thing to do.", next = "BACK", reply = "It was! And they'll need rope, so if you see any more, send them my way.", fx = { align = { light = 1 } } },
         { text = "I helped them because they'd pay me.", next = "BACK", reply = "Well, I can't argue with paying. Still, I'd hoped for a nicer answer.", fx = { align = { light = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why live on a beach in Azshara?", next = "beach" },
+        { text = "What brought you to live on a beach in Azshara?", next = "beach" },
         { text = "Aren't you afraid of the naga?", next = "naga" },
         { text = "You test rockets out here?", next = "rocket" },
         { text = "How is Ironforge? It's been a while for me too.", next = "tinkertown", when = { race = "Gnome" } },
@@ -128,7 +128,7 @@ P:NPC {
         { id = "w_best_default", text = "A clockwork songbird, for Blimo, on our hundredth anniversary. It sang every hour on the hour, and it only exploded twice, and both times it was a very small explosion. Blimo keeps it on the mantle and won't let me fix it." },
       },
       choices = {
-        { text = "Why won't he let you fix it?", next = "w_best2" },
+        { text = "He won't let you fix it?", next = "w_best2" },
         { text = "Only twice! Impressive.", next = "w_best2" },
       },
     },
@@ -197,7 +197,7 @@ P:NPC {
           text = "Oh, a crafter, I can tell by the needle calluses! Thread, dye and good salt, right this way, and I'm so glad, because nobody upstairs ever wants anything that doesn't go bang." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've time; nobody else is coming." },
+        { id = "h_again", text = "Take your time; nobody else is coming." },
         { id = "h_again2", text = "I don't mind at all. It's nice to talk to someone who isn't on fire." },
       },
       choices = {
@@ -268,7 +268,7 @@ P:NPC {
       },
     },
     meet_after = {
-      lines = { { id = "ma_default", text = "It is, isn't it? I've had a quiet life, mostly, except for the parts with Jubie in them, and the parts with Jubie in them are the only ones I'd tell anyone about. Please don't repeat that upstairs; she'd never let me forget it." } },
+      lines = { { id = "ma_default", text = "Isn't it, though? I've had a quiet life, mostly, except for the parts with Jubie in them, and the parts with Jubie in them are the only ones I'd tell anyone about. Please don't repeat that upstairs; she'd never let me forget it." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK", fx = { trait = { discreet = 1 } } } },
     },
     fishing = {

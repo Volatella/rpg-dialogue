@@ -143,9 +143,9 @@ P:NPC {
       },
     },
     dawn = {
-      lines = { { id = "dw_default", text = "It does, though most of its strength is with the Plaguelands far to the north. The Dawn believes any darkness left to grow will one day join the rest, so we watch even the quiet corners." } },
+      lines = { { id = "dw_default", text = "As far as Ashenvale, though most of its strength is with the Plaguelands far to the north. The Dawn believes any darkness left to grow will one day join the rest, so we watch even the quiet corners." } },
       choices = {
-        { text = "Why would a Sentinel join the Dawn?", next = "joined" },
+        { text = "How did a Sentinel come to join the Argent Dawn?", next = "joined" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

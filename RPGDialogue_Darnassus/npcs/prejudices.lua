@@ -89,7 +89,7 @@ P:NPC {
           text = "To Renzik in Stormwind, and one day I'll send you. He works for SI:7, the king's spies, and he'll teach you things about cities that a forest can't." },
       },
       choices = {
-        { text = "Why send them to a human city, if you distrust humans?", next = "behest_why" },
+        { text = "You distrust humans, yet send them to a human city?", next = "behest_why" },
         { text = "You trust a goblin more than a human?", next = "behest_goblin" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "What made you so certain of it?", next = "humans_why" },
         { text = "Those are a few kings. Judge each person by their own deeds.", next = "BACK", reply = "A pleasant idea for someone with a lifetime to judge in. I have watched too many of their lifetimes to keep starting fresh with each one.", fx = { align = { light = 1 } } },
-        { text = "You're right. Their history speaks for itself.", next = "BACK", reply = "It does, and loudly, though most of them would rather you didn't read it aloud. Remember that when they ask you for something.", fx = { align = { light = -1 } } },
+        { text = "You're right. Their history speaks for itself.", next = "BACK", reply = "Loudly, though most of them would rather you didn't read it aloud. Remember that when they ask you for something.", fx = { align = { light = -1 } } },
       },
     },
     humans_why = {
@@ -244,7 +244,7 @@ P:NPC {
 
     xrogue = {
       lines = {
-        { id = "xr_default", text = "You'll hear it anyway, because it is the training. Trust the coin you can see, the door you've checked yourself, and the friend you've watched for a year, in that order, and humans most of all." },
+        { id = "xr_default", text = "It is the training, so you hear it anyway. Trust the coin you can see, the door you've checked yourself, and the friend you've watched for a year, in that order, and humans most of all." },
       },
       choices = {
         { text = "Even a rogue needs friends he can't watch.", next = "BACK", reply = "He does, and that's the hardest lesson of all for us. Find one or two, and guard them more closely than your purse.", fx = { align = { honor = 1 } } },

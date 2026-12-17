@@ -357,7 +357,7 @@ P:NPC {
         { id = "x8_shan_1", text = "Her cloak, the one she wears at ceremonies, when the Sentinels stand for the fallen. She sends it to me after each one with a note asking that I mend nothing that has meaning, and so I clean it and leave every tear exactly where it is." },
       },
       choices = {
-        { text = "Why keep the tears?", next = "x8_shan2" },
+        { text = "The General keeps the tears on purpose?", next = "x8_shan2" },
         { text = "A cloak that remembers. That's fitting for a general.", next = "x8_shan2" },
         { text = "I'll leave the General's cloak to you. Something else.", next = "BACK" },
       },
@@ -417,7 +417,7 @@ P:NPC {
         { id = "w7_dye_l1", text = "The blues, always. Moonlight blue fades to grey in a single season here, and the Sentinels' tabards come back to me looking like the sky over Desolace. Greens hold better, as though the forest approves of them." },
       },
       choices = {
-        { text = "Why do the blues fade?", next = "w7_dye2" },
+        { text = "What makes the blues fade so quickly?", next = "w7_dye2" },
         { text = "Dye them green, then.", next = "w7_dye3" },
         { text = "Can we turn to something else, Dulciea?", next = "BACK" },
       },
@@ -474,7 +474,7 @@ P:NPC {
         { id = "yydul_patterns_d", text = "Crescents and stars and the shapes of leaves, each one with a meaning. The Highborne wove their own patterns too, grander and colder, and some of the young tailors want to bring those back because they are beautiful. I will not teach them." },
       },
       choices = {
-        { text = "Why won't you teach the Highborne patterns?", next = "ydul_why" },
+        { text = "Is it true you refuse to teach the Highborne patterns?", next = "ydul_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -633,7 +633,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     thin = {
-      lines = { { id = "t_default", text = "They are, and you are observant to see it. There are naga on our own island, ogres in the highlands and gnolls on the road, and only so many glaives to send against all three." } },
+      lines = { { id = "t_default", text = "Thinner every season, and you are observant to see it. There are naga on our own island, ogres in the highlands and gnolls on the road, and only so many glaives to send against all three." } },
       choices = { { text = "Then they can use my help. Something else.", next = "BACK", reply = "They can, and they will say so less gracefully than I do. Speak with the General's officers.", fx = { affinity = 1 } } },
     },
     yfar_out = {
@@ -657,7 +657,7 @@ P:NPC {
     },
     yfar_weigh = {
       lines = {
-        { id = "yyfar_weigh_d", text = "It does, every day, though the General has never once mentioned it. Some of the younger Sentinels want me to send them out light, so they can move faster, and every time they ask I see Nyreth's face." },
+        { id = "yyfar_weigh_d", text = "Like a stone, though the General has never once mentioned it. Some of the younger Sentinels want me to send them out light, so they can move faster, and every time they ask I see Nyreth's face." },
       },
       choices = {
         { text = "Send them full. Better slow than dead.", next = "BACK", reply = "Yes. That is what I will do, whatever they say.", fx = { align = { order = 1 } } },
@@ -785,7 +785,7 @@ P:NPC {
     },
     w7_pack3 = {
       lines = {
-        { id = "w7_pack3_l1", text = "It is, until the vials arrive whole. Then it is simply enough." },
+        { id = "w7_pack3_l1", text = "Until the vials arrive whole. Then it is simply enough." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -807,7 +807,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     students = {
-      lines = { { id = "s_default", text = "They do, and they are always so sorry about it. I tell them that every master began by dropping things, which is true, and it sends them back to the cauldron with a steadier hand." } },
+      lines = { { id = "s_default", text = "Constantly, and they are always so sorry about it. I tell them that every master began by dropping things, which is true, and it sends them back to the cauldron with a steadier hand." } },
       choices = { { text = "That's kindly done. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     ylog_follow = {
@@ -895,7 +895,7 @@ P:NPC {
         { id = "x8_meat2_1", text = "The stag is very good, and the bear is acceptable if you stew it long enough, and the ape is something I refuse to cook, whatever the hunters say. Sentinels will eat nearly anything after a long patrol, but I have standards." },
       },
       choices = {
-        { text = "Standards are good.", next = "BACK", reply = "They are, and an ape is below them. Sit down, and I will find you something better." },
+        { text = "Standards are good.", next = "BACK", reply = "And an ape is below them. Sit down, and I will find you something better." },
       },
     },
     x8_cook = {
@@ -928,7 +928,7 @@ P:NPC {
       },
       choices = {
         { text = "A well-fed soldier fights well.", next = "BACK", reply = "Exactly! You understand what keeps the Sentinels on their feet.", fx = { align = { order = 1 } } },
-        { text = "Soldiers should toughen up and eat dried fruit.", next = "BACK", reply = "They do, far too often. That is why I bake.", fx = { align = { order = -1 } } },
+        { text = "Soldiers should toughen up and eat dried fruit.", next = "BACK", reply = "Far too often. That is why I bake.", fx = { align = { order = -1 } } },
         { text = "How many wars have you cooked through?", next = "ymar_wars" },
         { text = "A cook to a cook: what's the secret?", next = "ymar_cook", when = { profession = "Cooking" } },
         { text = "What does the island put on your table?", next = "table" },
@@ -945,7 +945,7 @@ P:NPC {
         { id = "w7_fav_l1", text = "Moonberry tart, the way my mother made it before the Sundering, with the crust pressed by hand and the berries picked at dusk when they are sweetest. I make it once a year, on the night the Sentinels remember the fallen." },
       },
       choices = {
-        { text = "Why that night?", next = "w7_fav2" },
+        { text = "What's special about that night?", next = "w7_fav2" },
         { text = "A tart seems a small thing for the fallen.", next = "w7_fav3" },
         { text = "I had something else on my mind, Mardrack.", next = "BACK" },
       },
@@ -976,7 +976,7 @@ P:NPC {
       },
     },
     students = {
-      lines = { { id = "s_default", text = "They do, though the early catches are small and sorry things. I cook them all the same and tell each student it was delicious, and Brannock pretends he does not know that I do it." } },
+      lines = { { id = "s_default", text = "After a fashion, though the early catches are small and sorry things. I cook them all the same and tell each student it was delicious, and Brannock pretends he does not know that I do it." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     merry = {
@@ -1071,7 +1071,7 @@ P:NPC {
         { id = "x8_road2_1", text = "Sometimes, and then I write it down very carefully, because the Sentinels like to know who started it. Kalin says I should stop writing who started it, because I always forget halfway through the fight." },
       },
       choices = {
-        { text = "That's a fair complaint from Kalin.", next = "BACK", reply = "It is, and I have written it down, so that I remember to be annoyed about it." },
+        { text = "That's a fair complaint from Kalin.", next = "BACK", reply = "Fair, and I have written it down, so that I remember to be annoyed about it." },
       },
     },
     x8_count = {
@@ -1102,7 +1102,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? I am listening, mostly, though the wind keeps trying to tell me something too." },
       },
       choices = {
-        { text = "Watching over Feralas is a worthy duty.", next = "BACK", reply = "It is, though Kalin does the harder half. Thank you.", fx = { align = { order = 1 } } },
+        { text = "Watching over Feralas is a worthy duty.", next = "BACK", reply = "Thank you, though Kalin does the harder half.", fx = { align = { order = 1 } } },
         { text = "Watching from a rock does nothing for anyone.", next = "BACK", reply = "We see what you cannot. Mind the wind.", fx = { align = { order = -1 } } },
         { text = "How old are you, Marli?", next = "ymarl_old" },
         { text = "My people remember the old days too.", next = "ymarl_elf", when = { race = "NightElf" } },
@@ -1121,7 +1121,7 @@ P:NPC {
       },
       choices = {
         { text = "Do any reach him?", next = "w7_quiet2" },
-        { text = "Why not just climb up and tell him?", next = "w7_quiet3" },
+        { text = "Wouldn't it be quicker to climb up and tell him?", next = "w7_quiet3" },
         { text = "Let's speak of something else, Marli.", next = "BACK" },
       },
     },

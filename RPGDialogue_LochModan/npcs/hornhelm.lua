@@ -42,7 +42,7 @@ P:NPC {
         { text = "Older than Ironforge? Who made them?", next = "w2_hope_who" },
         { text = "Does any of it get sold off?", next = "w2_hope_rob" },
         { text = "It's grave-robbing with better manners.", next = "BACK", reply = "Now that's unkind, an' I'll write it down so I can be cross about it later. We dig for the knowin', no' for the gold.", fx = { align = { honor = -1 } } },
-        { text = "Knowing where we came from is worth the digging.", next = "BACK", reply = "Spoken like a proper League hand. I'll tell Stormpike ye said it.", fx = { align = { honor = 1 } } },
+        { text = "Knowing where we came from is worth the digging.", next = "BACK", reply = "That's the League's whole creed. I'll tell Stormpike ye said it.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

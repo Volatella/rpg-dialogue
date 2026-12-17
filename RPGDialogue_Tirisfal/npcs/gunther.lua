@@ -82,7 +82,7 @@ P:NPC {
         { id = "h_again2", text = "The zombies won't interrupt; I've taught them that much." },
       },
       choices = {
-        { text = "Why do you live out here alone?", next = "alone" },
+        { text = "How did you come to live out here alone?", next = "alone" },
         { text = "Did you have friends, before all this?", next = "bethor" },
         { text = "You have the look of a scholar.", next = "dalaran" },
         { text = "Who was Lillith Nefara?", next = "lillith", when = { questDone = TODO_QUEST("Proving Allegiance") } },
@@ -98,7 +98,7 @@ P:NPC {
     m_towers = {
       lines = { { id = "mt_default", text = "Fire and frost and the polite parts of the arcane, I expect, with a lecture on why the rest is wicked. Did your teachers ever once mention that the line between life and death is only a line, and that somebody drew it?" } },
       choices = {
-        { text = "A line drawn for good reason. I'll respect it.", next = "BACK", reply = "Bethor says the same, and he's the better man of us, so I'll not argue with you both.", fx = { align = { light = 1 } } },
+        { text = "A line drawn for good reason. I'll respect it.", next = "BACK", reply = "You sound like Bethor, and he's the better man of us, so I'll not argue with you both.", fx = { align = { light = 1 } } },
         { text = "Lines can be redrawn. I'd like to learn how.", next = "BACK", reply = "Careful. That's very nearly the sentence I said in a cellar, forty years ago, and look at my island.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -107,7 +107,7 @@ P:NPC {
       big = true,
       lines = { { id = "mf_default", text = "Nothing you'd thank me for, I suspect. I could show you how a dead man's hand remembers a spell after the mind has gone, but any Kirin Tor tutor who saw it would burn this island to the waterline, and they'd be half right." } },
       choices = {
-        { text = "Then keep it. Some lessons should die with you.", next = "BACK", reply = "Spoken like a sensible mage. I'm rather relieved, if I'm honest, and a little disappointed.", fx = { align = { light = 1 } } },
+        { text = "Then keep it. Some lessons should die with you.", next = "BACK", reply = "A sensible choice. I'm rather relieved, if I'm honest, and a little disappointed.", fx = { align = { light = 1 } } },
         { text = "Show me. Knowledge is never wicked, only its use.", next = "BACK", reply = "Ha! Come back when you've buried a friend, and ask me again. If you still want it then, we'll talk.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -176,7 +176,7 @@ P:NPC {
       },
     },
     necro = {
-      lines = { { id = "ne_default", text = "It is, so I studied it in a cellar, by candlelight, like every other interesting thing in Dalaran. The irony is not lost on me that it's the forbidden work that's kept me alive, in a manner of speaking." } },
+      lines = { { id = "ne_default", text = "Forbidden, so I studied it in a cellar, by candlelight, like every other interesting thing in Dalaran. The irony is not lost on me that it's the forbidden work that's kept me alive, in a manner of speaking." } },
       choices = {
         { text = "And the servants on the shore?", next = "necro_servants" },
         { text = "Is it wrong, what you do with the dead?", next = "op_necromancy" },

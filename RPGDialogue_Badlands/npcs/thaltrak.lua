@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Tell me about your wife.", next = "shani" },
         { text = "What took her out there?", next = "mission" },
-        { text = "Why don't you go after her yourself?", next = "post", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") } } },
+        { text = "Can't you go after her yourself?", next = "post", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") } } },
         { text = "What will you do now?", next = "after", when = { questDone = TODO_QUEST("Krom'Grul") } },
         { text = "The spirits might know where she is.", next = "xspirit", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") }, class = { "SHAMAN", "PRIEST" } } },
         { text = "Rest a while, Thal'trak.", next = "END", when = { questDone = TODO_QUEST("Krom'Grul") } },

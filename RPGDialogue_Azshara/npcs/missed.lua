@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Do you think Xylem is dangerous?", next = "danger" },
         { text = "What was this coast, before?", next = "coast" },
-        { text = "Why not go up and ask him yourself?", next = "ask" },
+        { text = "Have you tried asking him yourself?", next = "ask" },
         { text = "Who were you before you came here?", next = "ylife" },
         { text = "What would you do if Xylem woke something?", next = "ywoke" },
         { text = "Do you watch the naga too?", next = "ynaga" },

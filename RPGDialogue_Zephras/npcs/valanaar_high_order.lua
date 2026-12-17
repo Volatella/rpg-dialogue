@@ -115,7 +115,7 @@ P:NPC {
     stones = {
       big = true,
       lines = {
-        { id = "so_default", text = "They are, and they've made sure everyone knows it. I'm sorry to tread on their feelings, but the stones sit where the energies converge, and I can't move the energies to suit a Windshaper's sense of reverence. Which matters more to you, their ground or our people's road home?" },
+        { id = "so_default", text = "Sacred, and they've made sure everyone knows it. I'm sorry to tread on their feelings, but the stones sit where the energies converge, and I can't move the energies to suit a Windshaper's sense of reverence. Which matters more to you, their ground or our people's road home?" },
       },
       choices = {
         { text = "Our people's road. The stones will survive a few readings.", next = "BACK", reply = "Good, that's the answer I'd hoped for. The stones will be no worse for a little reading.", fx = { affinity = 2, align = { honor = -1 } } },
@@ -205,7 +205,7 @@ P:NPC {
         { id = "b2_default", text = "Lorthuna had him killed at a meeting on the road to the Shrine of Akir. The Windshapers would like everyone to forget that their own people were there to frighten him, and I'll not let anyone forget it." },
       },
       choices = {
-        { text = "Why was he meeting Lorthuna at all?", tag = "Persuade", next = "blame",
+        { text = "What was he doing meeting Lorthuna at all?", tag = "Persuade", next = "blame",
           check = { pass = { any = { { disposition = { min = 65 } }, { origin = "skyborne_high_order" }, { origin = "skyborne_sky_enclave_student" }, { trait = "kind" } } } },
           fail = { next = "belathaan_fail", fx = { affinity = -1 } } },
         { text = "I'm sorry for your loss, Supreme Magister.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -325,7 +325,7 @@ P:NPC {
       { id = "am_wronged", when = { grudge = "wronged" }, text = "Honour Belathaan's name, and see his death answered. That is the only apology I'll accept for it." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a tourist in a dying land, gawking at our ruins and calling it adventure. When the isles fall you'll have a fine story, and we'll have nothing." },
+      { id = "sp1", text = "A tourist in a dying land, gawking at our ruins and calling it adventure. When the isles fall you'll have a fine story, and we'll have nothing." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think the Windshapers chose their friends badly, and you're the proof of it. Tell them I said so, if you see them in Mulgore." },
     },
     _gated = {
@@ -340,7 +340,7 @@ P:NPC {
     windstones = { { id = "tp_stones", text = "Concentrated power, and our people spend them like coin. One day I hope we'll understand them well enough to make more." } },
     _none = { { id = "tp_none", text = "That's outside my study, I'm afraid. Ask one of the scholars; they'll be delighted to bore you." } },
     regard = {
-      { id = "rg_1", text = "I think you have a mind worth training, {name}, and I don't say that to many outside the Order. Don't let it go to waste on swordplay." },
+      { id = "rg_1", text = "Yours is a mind worth training, {name}, and I don't say that to many outside the Order. Don't let it go to waste on swordplay." },
       { id = "rg_2", text = "You've served Zephras without asking what it would pay, and I've watched you do it. The High Order remembers its friends, whatever the Windshapers say of us." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "A mage who actually studies, rather than merely throwing fire about. If you were Skyborne, I'd have you in the Sky Enclave by spring." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect discipline and you keep your word, which is more than I can say for half the Council. I find that very restful." },
@@ -464,7 +464,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you think is to blame?", next = "blame" },
-        { text = "Why not send the Peacekeepers?", next = "peacekeepers" },
+        { text = "Can't the Peacekeepers see to it?", next = "peacekeepers" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -542,7 +542,7 @@ P:NPC {
     },
     name = {
       lines = {
-        { id = "na_default", text = "It is, and I've been told some of the kaldorei below the clouds carry it too, including someone rather important. Whether that makes us family, nobody can say, and I've decided I'd rather wonder than be disappointed." },
+        { id = "na_default", text = "Old, and I've been told some of the kaldorei below the clouds carry it too, including someone rather important. Whether that makes us family, nobody can say, and I've decided I'd rather wonder than be disappointed." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -631,13 +631,13 @@ P:NPC {
           text = "It's quiet again, thanks to you, and I've had three good days of work in a row. That's a record on this isle lately." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quickly, please, before this tincture turns the wrong shade of blue." },
+        { id = "h_again", text = "Quickly, please, before this tincture turns the wrong shade of blue." },
         { id = "h_again2", text = "I'll answer while I stir." },
       },
       choices = {
         { text = "I'd like to train in alchemy.", next = "BUSINESS" },
         { text = "What can alchemy do for Zephras?", next = "alchemy" },
-        { text = "Why are some of your vials so costly?", next = "vials" },
+        { text = "Some of your vials cost a fortune. What makes them different?", next = "vials" },
         { text = "Who are these unwelcome visitors?", next = "visitors" },
         { text = "What did the Highborne know that you don't?", next = "highborne" },
         { text = "What do you need from an herbalist?", next = "xherb", when = { profession = { "Herbalism" } } },
@@ -861,7 +861,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Othesia Evengale, tailor, and yes, this is my house, and yes, I teach here, because a workshop costs windstones I'd rather spend on thread. What can I do for you?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm only hemming." },
+        { id = "h_again", text = "I'm only hemming, so sit and talk." },
         { id = "h_again2", text = "My needle can listen." },
       },
       choices = {
@@ -870,7 +870,7 @@ P:NPC {
         { text = "What makes Skyborne cloth different?", next = "cloth" },
         { text = "Are you related to the Supreme Magister?", next = "name" },
         { text = "Who designed the Al'Aketh's robes?", next = "robes" },
-        { text = "Why do so many people wear feathers in their hair?", next = "feathers" },
+        { text = "So many people wear feathers in their hair. What's the custom?", next = "feathers" },
         { text = "How do you dye with windstones?", next = "oth_dye1" },
         { text = "Your thread is finer than any on the mainland.", next = "oth_fine1", when = { ["not"] = { race = "Skyborne" } } },
         { text = "Who comes to you for lessons?", next = "oth_les1" },
@@ -889,7 +889,7 @@ P:NPC {
     cloth2 = {
       big = true,
       lines = {
-        { id = "c2_default", text = "It does, and the High Order thinks that's sentimental nonsense from someone who should be studying runes. I think a people that's lost as much as we have needs small comforts as much as it needs spells." },
+        { id = "c2_default", text = "More than the High Order thinks, and they call it sentimental nonsense from someone who should be studying runes. I think a people that's lost as much as we have needs small comforts as much as it needs spells." },
       },
       choices = {
         { text = "Keep making it. A warm cloak matters on a cold island.", next = "BACK", reply = "Thank you, and I will, whatever the High Order says. Feel the cloth before you go.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },

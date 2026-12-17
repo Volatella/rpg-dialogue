@@ -99,7 +99,7 @@ P:NPC {
         { text = "Does cloth sell well here?", next = "cloth", when = { profession = "Tailoring" } },
         { text = "Is Lympkin a gnome from Gnomeregan too?", next = "BACK", when = { race = "Gnome" }, reply = "Aye, came up wi' the first refugees and walked straight to the counter. She's the quickest pair of hands in the hall, and she knows it." },
         { text = "What's the oddest thing you've ever called a lot for?", next = "w2_odd" },
-        { text = "Why does the hall take a deposit from sellers?", next = "q4_deposit" },
+        { text = "What's the deposit for, when I list something?", next = "q4_deposit" },
         { text = "Have you ever had to stop a bidding war turning into a brawl?", next = "q4_brawl" },
         { text = "I'll look over the lots.", next = "END" },
       },
@@ -414,7 +414,7 @@ P:NPC {
         { text = "How does a family keep a trust so long?", next = "xn_trust" },
         { text = "A dwarf should know how the Vault was built.", next = "xn_dwarf", when = { race = "Dwarf" } },
         { text = "What would you do if a coin ever went missing?", next = "w2_missing" },
-        { text = "Why count everything twice?", next = "q4_twice" },
+        { text = "You count everything twice?", next = "q4_twice" },
         { text = "What would I keep in a box, do you think?", next = "q4_box" },
         { text = "My box, please.", next = "END" },
       },
@@ -522,7 +522,7 @@ P:NPC {
         { id = "q4_prize2_l", text = "A fortune, aye, an' that's why every goblin, pirate an' Horde angler on the coast turns up for it. The one who wins is never the one wi' the best pole, but the one who knew where the shoals would be before the horn blew." },
       },
       choices = {
-        { text = "Then I'll study the shore first.", next = "BACK", reply = "Spoken like a winner, or at least like someone who'll come second." },
+        { text = "Then I'll study the shore first.", next = "BACK", reply = "A winner's plan, or at least the plan of someone who'll come second." },
         { text = "I'll leave it to the goblins.", next = "BACK", reply = "Never! Ironforge sends its best, an' ye might be it." },
       },
     },
@@ -718,7 +718,7 @@ P:NPC {
       choices = {
         { text = "A merchant should tell you a staff's flaws before you buy it.", next = "BACK", reply = "Exactly, which is why every staff here has a little card listing them, including the one about the knot.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Never mention the flaws. Let the buyer find out in battle.", next = "BACK", reply = "Finding out in battle is how customers stop being customers, and I'd like to keep mine alive.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why would a wizard need a weapon?", next = "why" },
+        { text = "What use is a weapon to a wizard?", next = "why" },
         { text = "How do you choose a staff?", next = "staff" },
         { text = "A gnome and a dwarf sharing a shop?", next = "harick" },
         { text = "Which wand pairs best with a staff?", next = "xg_pair" },

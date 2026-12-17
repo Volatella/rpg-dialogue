@@ -62,7 +62,7 @@ P:NPC {
       },
       choices = {
         { text = "Arnak's dead, Lakota. He won't hurt you again.", next = "dd_arnak", when = { questDone = TODO_QUEST("Wanted - Arnak Grimtotem") } },
-        { text = "Why did Arnak take you?", next = "arnak" },
+        { text = "What did Arnak want with you?", next = "arnak" },
         { text = "Tell me about your brother.", next = "brother" },
         { text = "Someone must be waiting for you at Freewind.", next = "thalia", when = { ["not"] = { questDone = TODO_QUEST("Free at Last") } } },
         { text = "I can get us past the guards unseen.", next = "sneak", when = { ["not"] = { questDone = TODO_QUEST("Free at Last") }, class = { "ROGUE", "DRUID" } } },

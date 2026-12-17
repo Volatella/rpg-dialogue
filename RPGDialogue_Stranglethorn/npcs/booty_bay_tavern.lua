@@ -111,7 +111,7 @@ P:NPC {
         { text = "Who comes to you for lessons?", next = "students" },
         { text = "The trade must work differently down here.", next = "trade", when = { class = "ROGUE" } },
         { text = "Is there more to learn than you can teach?", next = "higher", when = { class = "ROGUE", minLevel = 20 } },
-        { text = "Why would a Stormwind man train Horde rogues?", next = "horde_students", when = { class = "ROGUE", faction = "Horde" } },
+        { text = "A Stormwind man training Horde rogues? How did that happen?", next = "horde_students", when = { class = "ROGUE", faction = "Horde" } },
         { text = "The Watchers taught me to move unseen.", next = "k_nelf", when = { class = "ROGUE", race = "NightElf" } },
         { text = "I've been dead. Moving quietly comes easy now.", next = "k_undead", when = { class = "ROGUE", race = "Scourge" } },
         { text = "They say my kind can't be quiet.", next = "k_short", when = { class = "ROGUE", race = { "Dwarf", "Gnome" } } },
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "A trainer should serve his own people first.", next = "BACK", reply = "That's the argument I heard in Stormwind, right before they ran me out of it. My people are whoever pays and listens.", fx = { align = { order = 1 } } },
-        { text = "Skill shouldn't wear colors. You've got the right of it.", next = "BACK", reply = "You'll do well here, and better in the trade. A sharp blade has no flag, only an edge.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Skill shouldn't wear colors. You've got the right of it.", next = "BACK", reply = "Booty Bay will suit you, and the trade better. A sharp blade has no flag, only an edge.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -439,7 +439,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Only the ones who've been turned into a sheep in front of their friends. A rogue who can't see a polymorph coming learns to love grass very quickly, and I've a student who still won't eat mutton." } },
       choices = {
-        { text = "A thief caught in the act deserves the wool.", next = "BACK", reply = "Spoken like a mage with a fondness for sheep, and the Bay's thieves fear your kind. I've only my bad memories of the wool.", fx = { align = { order = 1 } } },
+        { text = "A thief caught in the act deserves the wool.", next = "BACK", reply = "You've a fondness for sheep, I see, and the Bay's thieves fear your kind. I've only my bad memories of the wool.", fx = { align = { order = 1 } } },
         { text = "I'd let a hungry thief run. Sheeping him's cruel.", next = "BACK", reply = "You've a kinder heart than most mages, friend. I'll tell my students to rob you first, since you'll forgive them.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -575,7 +575,7 @@ P:NPC {
         { text = "So what happened in Desolace?", next = "desolace", when = { questDone = TODO_QUEST("Cherry for Your Thoughts?") } },
         { text = "Tell me about Illari Duskfeather.", next = "illari", when = { questDone = TODO_QUEST("Cherry for Your Thoughts?") } },
         { text = "What do you make of the folk in this tavern?", next = "bay" },
-        { text = "Why not go home to Orgrimmar?", next = "orcs" },
+        { text = "Do you ever think of going home to Orgrimmar?", next = "orcs" },
         { text = "What's so special about Cherry Grog?", next = "grog", when = { any = { { questActive = TODO_QUEST("Cherry for Your Thoughts?") }, { questDone = TODO_QUEST("Cherry for Your Thoughts?") } } } },
         { text = "Give me one reason not to fetch the marshal.", next = "k_alliance", when = { faction = "Alliance" } },
         { text = "Raiders like you give the Horde a bad name.", next = "k_horde", when = { faction = "Horde" } },
@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     illari_why = {
-      lines = { { id = "iw_default", text = "I think a night elf who sends orcs to rob Alliance camps can't afford to have those orcs talking afterward. Hand us to the marshal and her hands stay clean and her other friends never learn what she's been about, so it's tidy, and I hate how tidy it is." } },
+      lines = { { id = "iw_default", text = "A night elf who sends orcs to rob Alliance camps can't afford to have those orcs talking afterward. Hand us to the marshal and her hands stay clean and her other friends never learn what she's been about, so it's tidy, and I hate how tidy it is." } },
       choices = {
         { text = "Then bring her to justice, not just to your grudge.", next = "BACK", reply = "Justice would be nice, if anyone in Kalimdor cared for an orc's word against an elf's. I'll settle for answers.", fx = { align = { honor = 1 } } },
         { text = "Then find her before she decides to find you.", next = "BACK", reply = "That's my worry, and why I sleep with my axe these days. She has a long reach for someone who never comes to the Bay.", fx = { align = { honor = -1 } } },
@@ -815,7 +815,7 @@ P:NPC {
     k_alliance = {
       lines = { { id = "ka_default", text = "You'd have to get him here first, and Booty Bay hands nobody over to anybody without the Baron's say-so. And what I did, I didn't do for the Horde. That ought to count for something with you, even if not much." } },
       choices = {
-        { text = "The law still matters, even in Booty Bay.", next = "BACK", reply = "It does, and I'll answer to it someday, but not to some goblin's bounty hunter. Let the law find me if it wants me that badly.", fx = { align = { order = 1 } } },
+        { text = "The law still matters, even in Booty Bay.", next = "BACK", reply = "I'll answer to it someday, but not to some goblin's bounty hunter. Let the law find me if it wants me that badly.", fx = { align = { order = 1 } } },
         { text = "I'm no marshal's hound. Your secret stays here.", next = "BACK", reply = "That's a kindness, and I'll remember it. Keep your mouth shut and your purse close, and we'll get along.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -824,7 +824,7 @@ P:NPC {
       lines = { { id = "kh_default", text = "Maybe so, but the Horde shamed me first, and I've decided we're even. You can carry that back to Orgrimmar if you like, though I doubt anyone there will thank you for reminding them I exist." } },
       choices = {
         { text = "Honor's worth more than any grudge, Tokal.", next = "BACK", reply = "Maybe it is, and I'd like to believe it. But honor never fed my crew, and the Horde never asked why we were hungry.", fx = { align = { honor = 1 } } },
-        { text = "Grudges keep you alive. Honor gets you killed.", next = "BACK", reply = "Spoken like a raider, and you're not wrong. Honor's a fine thing for orcs with full bellies.", fx = { align = { honor = -1 } } },
+        { text = "Grudges keep you alive. Honor gets you killed.", next = "BACK", reply = "A raider's answer, and you're not wrong. Honor's a fine thing for orcs with full bellies.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -852,7 +852,7 @@ P:NPC {
         { id = "xrogue_told", when = { questDone = TODO_QUEST("Cherry for Your Thoughts?") }, text = "A little, the kind where you go in at night and come out before the dogs wake. Illari was better at it than any of us, which I should have taken as a warning instead of a recommendation." },
       },
       choices = {
-        { text = "Quiet work is still theft, Tokal.", next = "BACK", reply = "It is, and I'll not pretend otherwise. But the boss made sure we never took from anyone who couldn't spare it, mostly.", fx = { align = { honor = 1 } } },
+        { text = "Quiet work is still theft, Tokal.", next = "BACK", reply = "Theft's theft, I'll not pretend otherwise. But the boss made sure we never took from anyone who couldn't spare it, mostly.", fx = { align = { honor = 1 } } },
         { text = "Quiet work's honest enough if you pay your crew.", next = "BACK", reply = "We paid, when we could, and that's more than most crews manage. Quiet work feeds the hungry better than loud work.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1056,7 +1056,7 @@ P:NPC {
       },
       choices = {
         { text = "So you are one!", next = "paladin_tease" },
-        { text = "Why does everyone in the Bay think so?", next = "paladin_why" },
+        { text = "What makes everyone in the Bay think so?", next = "paladin_why" },
         { text = "Come on, Elril. You can tell me the truth.", tag = "Persuade", next = "paladin_almost",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "PALADIN" }, { race = "NightElf" } } } },
           fail = { next = "paladin_no", fx = { affinity = -1 } } },
@@ -1114,7 +1114,7 @@ P:NPC {
       lines = { { id = "mn_default", text = "Very little and very much: to keep watch, to keep faith, and to remember that the night is no enemy to anyone who carries her light. I pray to her every evening from the end of the pier, and the sailors have learned to step round me." } },
       choices = {
         { text = "Will you teach me a prayer to Elune?", next = "moon_prayer" },
-        { text = "The night holds a goddess, not just shadows.", next = "BACK", reply = "It does, and I'm glad someone else sees it. The night is Elune's gift, and she shares it with anyone who looks up.", fx = { align = { light = 1 }, learn = { "sisterhood_of_elune" } } },
+        { text = "The night holds a goddess, not just shadows.", next = "BACK", reply = "Someone else sees it, then. The night is Elune's gift, and she shares it with anyone who looks up.", fx = { align = { light = 1 }, learn = { "sisterhood_of_elune" } } },
         { text = "Faith is fine for those who need it. I don't.", next = "BACK", reply = "Then I'll keep faith enough for us both. The moon doesn't mind, she shines on the doubters too.", fx = { align = { light = -1 } } },
       },
     },
@@ -1129,7 +1129,7 @@ P:NPC {
     hammer = {
       lines = { { id = "hm_default", text = "The salt air eats an edge in a week, so I spend my evenings oiling this sword, which is more care than I give most people. As for the plate, a lady in Booty Bay ought to have a little mystery, and plate hides it wonderfully." } },
       choices = {
-        { text = "Why not a glaive, like the Sentinels?", next = "sentinels" },
+        { text = "You never took up a glaive, like the Sentinels?", next = "sentinels" },
         { text = "Plate that fits a night elf can't be easy to find.", next = "hammer_dwarf" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1153,7 +1153,7 @@ P:NPC {
     who = {
       lines = { { id = "wo_default", text = "A child of Elune who spent many years at a temple in Ashenvale learning the rites without ever taking the vows, and many more years walking away from it. I'm not a priestess, nor a Sentinel, nor a druid, and when people ask what I am instead, I tell them a traveler and let them argue about the rest." } },
       choices = {
-        { text = "Why didn't you take the vows?", next = "who_vows" },
+        { text = "You never took the vows?", next = "who_vows" },
         { text = "How long have you been traveling?", next = "who_long" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1193,7 +1193,7 @@ P:NPC {
     bay = {
       lines = { { id = "ba_default", text = "Kind, in their way, if you don't count the pickpockets, and I don't, since they've never found anything worth stealing on me. Ian Strom nods to me every evening, Tokal glares at me from the tavern door, and Skindle has finally stopped asking me to bless the cellar." } },
       choices = {
-        { text = "Why does Tokal glare at you?", next = "bay_tokal" },
+        { text = "Tokal keeps glaring at you. Did you wrong her somehow?", next = "bay_tokal" },
         { text = "I'd like to hear what you make of Ian Strom.", next = "bay_ian" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1234,7 +1234,7 @@ P:NPC {
         { id = "ta_horde", when = { faction = "Horde" }, text = "You'll have heard the Warsong's side of it, so here's mine: the most beautiful forest in the world, cut for lumber, and my people killing for every tree. I've seen both sides bury their dead under the same branches, and I've stopped being sure the trees are on anyone's side." },
       },
       choices = {
-        { text = "Every grave there is a loss. Both sides need peace.", next = "BACK", reply = "They do, and I pray for it every night. I've seen Ashenvale glades burned by both sides, and the trees never asked who lit the fire.", fx = { align = { light = 1 }, learn = { "warsong" } } },
+        { text = "Every grave there is a loss. Both sides need peace.", next = "BACK", reply = "I pray for it every night. I've seen Ashenvale glades burned by both sides, and the trees never asked who lit the fire.", fx = { align = { light = 1 }, learn = { "warsong" } } },
         { text = "The forest belongs to whoever can hold it.", next = "BACK", reply = "Then the forest belongs to nobody, and that's the saddest thought I've heard all week. I'll keep praying for it anyway.", fx = { align = { light = -1 }, learn = { "warsong" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1256,7 +1256,7 @@ P:NPC {
     t_humans = {
       lines = { { id = "th_default", text = "Busy, brave and in a terrible hurry, as if each of them can count exactly how few years they've got. I like Stormwind's bakers and Ironforge's smiths, and I've learned never to tell a human a building looks new when it's two hundred years old." } },
       choices = {
-        { text = "Humans build to last. That's their wisdom.", next = "BACK", reply = "They do, and their stone will outlast many of my people's trees. Hurry has its own wisdom, I suppose.", fx = { align = { order = 1 } } },
+        { text = "Humans build to last. That's their wisdom.", next = "BACK", reply = "Their stone will outlast many of my people's trees. Hurry has its own wisdom, I suppose.", fx = { align = { order = 1 } } },
         { text = "They rush everything. Your patience is the better way.", next = "BACK", reply = "Patience has its own costs, and my people have paid them. I'd not trade the humans' fire for all of it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1279,7 +1279,7 @@ P:NPC {
     k_pala = {
       lines = { { id = "kp_default", text = "Do you, now? Then you'll know a paladin can't tell a lie, so if I were one, I'd have to keep very quiet about it, wouldn't I? I've met a few of the Silver Hand on the road and liked them better than I expected, and not one of them has ever caught me glowing." } },
       choices = {
-        { text = "The Light chooses whom it will. Ears and all.", next = "BACK", reply = "It does, and I'll thank it for that, ears and all. But I'll not confirm or deny, if you'll forgive me.", fx = { align = { light = 1 }, affinity = 1, learn = { "silver_hand" } } },
+        { text = "The Light chooses whom it will. Ears and all.", next = "BACK", reply = "Ears and all, and I thank it for that. But I'll not confirm or deny, if you'll forgive me.", fx = { align = { light = 1 }, affinity = 1, learn = { "silver_hand" } } },
         { text = "Plate and a sword don't make a paladin.", next = "BACK", reply = "No, they don't, and I've never claimed otherwise. Plate and a sword make a good guard, and that's all I am.", fx = { align = { light = -1 }, learn = { "silver_hand" } } },
         { text = "So that's a yes, then?", next = "paladin_tease" },
       },
@@ -1308,7 +1308,7 @@ P:NPC {
         { id = "kdr_tauren", when = { race = "Tauren" }, text = "I know some of its druids, and you're proof the Circle is wiser than the war in Ashenvale. I've slept in Moonglade's grass on a night I needed to, and I'd guess you have too." },
       },
       choices = {
-        { text = "Nature's balance comes before any war.", next = "BACK", reply = "It does, and the druids have kept it for ten thousand years. War is a passing thing, and the forest remains.", fx = { align = { order = 1 }, learn = { "cenarion_circle" } } },
+        { text = "Nature's balance comes before any war.", next = "BACK", reply = "The druids have kept it for ten thousand years. War is a passing thing, and the forest remains.", fx = { align = { order = 1 }, learn = { "cenarion_circle" } } },
         { text = "Even druids must pick a side sometimes.", next = "BACK", reply = "Sometimes, and I've seen them do it in Ashenvale. But even then they try to choose the forest's side.", fx = { align = { order = -1 }, learn = { "cenarion_circle" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1332,7 +1332,7 @@ P:NPC {
     k_war = {
       lines = { { id = "kw_default", text = "The same way you do, I expect: by standing where the blow is coming and refusing to move. Whether anything mends my dents afterward is my own business, though I'll admit they do heal rather quickly." } },
       choices = {
-        { text = "Stand your ground and let them come. That's honest fighting.", next = "BACK", reply = "It is, and I'd stand beside you any day. The Bloodsail never expect a wall that smiles.", fx = { align = { honor = 1 } } },
+        { text = "Stand your ground and let them come. That's honest fighting.", next = "BACK", reply = "I'd stand beside you any day. The Bloodsail never expect a wall that smiles.", fx = { align = { honor = 1 } } },
         { text = "Better to sidestep a blow than catch it.", next = "BACK", reply = "Sometimes it is, and a good sidestep has saved me more than once. Plate makes it harder, though.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1350,7 +1350,7 @@ P:NPC {
     k_rogue = {
       lines = { { id = "kr_default", text = "Strom is wrong, which pleases me, because it so rarely happens. I watch the cove for Bloodsail sails and tell the Bruisers when I see them, and in return they let me stand where I like and don't ask what I'm waiting for." } },
       choices = {
-        { text = "Keeping watch for a town is honest work.", next = "BACK", reply = "It is, and I'm glad someone else thinks so. The Bay is safer for a few watchers on the docks.", fx = { align = { honor = 1 }, learn = { "bloodsail" } } },
+        { text = "Keeping watch for a town is honest work.", next = "BACK", reply = "Not many say so. The Bay is safer for a few watchers on the docks.", fx = { align = { honor = 1 }, learn = { "bloodsail" } } },
         { text = "Watchers see plenty. I'd sell what you see.", next = "BACK", reply = "You'd sell the Bay's safety to its enemies, and I'd have to stop telling you anything. I'll keep my sightings for the Baron.", fx = { align = { honor = -1 }, learn = { "bloodsail" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

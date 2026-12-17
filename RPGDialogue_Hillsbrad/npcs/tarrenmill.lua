@@ -42,7 +42,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_honor = {
-      lines = { { id = "dd_honor_default", text = "They do, and they'll go on doing it while Southshore stands, because they think this valley is still theirs. Each one you send back to their graveyard costs them more than it costs us, and that is how the Forsaken win wars." } },
+      lines = { { id = "dd_honor_default", text = "Again and again, and they'll go on while Southshore stands, because they think this valley is still theirs. Each one you send back to their graveyard costs them more than it costs us, and that is how the Forsaken win wars." } },
       choices = {
         { text = "Then I'll keep the road red until Southshore breaks.", next = "BACK", reply = "That is the Dark Lady's work, and you do it well. Mind their paladins; they come back up just as stubbornly as we do.", fx = { align = { honor = -1 } } },
         { text = "I fight them fairly. I'll not ambush their wounded.", next = "BACK", reply = "Fair is a living word, {class}. Keep it if you like, but don't let it slow your blade when they come over that hill.", fx = { align = { honor = 1 } } },
@@ -54,7 +54,7 @@ P:NPC {
       lines = { { id = "prej_default", text = "Experience. The living run, in the end, or they ask to pitch their tents upwind of us. The orcs call us allies in Orgrimmar and corpses in the field. I stopped waiting for the difference to close." } },
       choices = {
         { text = "The Horde stands together. Your contempt only widens the gap.", next = "BACK", reply = "The gap was dug by others, and I only refuse to pretend it isn't there. When the orcs stand at our side in the field and not just in speeches, I'll mind my tongue.", fx = { align = { order = 1 } } },
-        { text = "Then stop waiting. The Forsaken need nobody's approval.", next = "BACK", reply = "Spoken like one of the Dark Lady's own. We earned our freedom in the Undercity's mud, and we owe no one an apology for surviving.", fx = { align = { order = -1 } } },
+        { text = "Then stop waiting. The Forsaken need nobody's approval.", next = "BACK", reply = "Precisely. We earned our freedom in the Undercity's mud, and we owe no one an apology for surviving.", fx = { align = { order = -1 } } },
         { text = "I'll camp where you tell me and keep my nose to myself.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What happened to make you say that?", next = "prej_why" },
         { text = "I had something else on my mind, High Executor.", next = "BACK" },
@@ -76,7 +76,7 @@ P:NPC {
     },
     opn_sylvanas = {
       lines = {
-        { id = "opn_sylvanas_q", text = "I think she freed us from the Lich King's voice, and I would follow her into the sea for it. I am more curious what you think, since you walk under the Horde's banner beside us, and the Horde's opinions of her are seldom said to our faces." },
+        { id = "opn_sylvanas_q", text = "She freed us from the Lich King's voice, and I would follow her into the sea for it. I am more curious what you think, since you walk under the Horde's banner beside us, and the Horde's opinions of her are seldom said to our faces." },
       },
       choices = {
         { text = "She broke the Lich King's hold. She has my loyalty.", next = "opn_sylvanas_r_loyal", fx = { affinity = 2, align = { order = 1 }, opinion = { sylvanas = "loyal" } } },
@@ -184,7 +184,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The living still cower before fire and frost, and the Kirin Tor's survivors hide in their half-rebuilt city while we take their old lands. Burn the fields around Southshore and you'll do more for the front than a hundred Deathguards." } },
       choices = {
-        { text = "I'll serve the front, but not by burning farms.", next = "BACK", reply = "You'll serve the front however I tell you to serve it, but I'll find you soldiers to burn instead. Mind you don't disappoint me.", fx = { align = { light = 1 } } },
+        { text = "I'll serve the front, but not by burning farms.", next = "BACK", reply = "The front is served however I say it is served, but I'll find you soldiers to burn instead. Mind you don't disappoint me.", fx = { align = { light = 1 } } },
         { text = "Point me at the fields. They'll burn.", next = "BACK", reply = "Excellent. The smoke will be seen from Southshore's walls, and the Marshal will have a long night ahead of him.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -284,7 +284,7 @@ P:NPC {
         { id = "daa_default", narr = "She turns toward the snow-capped peaks to the north, her voice as cold as they are.", text = "War, as always. The Stormpike dwarves have come digging into the valley, and the Frostwolf clan, who have lived there since before Thrall was born, refuse to be dug out. The Dark Lady sends what she can spare to the Frostwolves. Every corpse in that valley is one less Alliance soldier at my gates." },
       },
       choices = {
-        { text = "Why do the Stormpike want the valley?", next = "da_al_why" },
+        { text = "What do the Stormpike want with the valley?", next = "da_al_why" },
         { text = "Do the Frostwolves welcome the Forsaken?", next = "da_al_welcome" },
         { text = "Then send more. Crush the Stormpike.", next = "da_al_crush", fx = { align = { honor = -1 } } },
         { text = "The Frostwolves' home is worth defending for its own sake.", next = "da_al_home", fx = { align = { honor = 1 } } },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "or_default", text = "Quell the human settlements of Hillsbrad until the Society's plague is ready: the farms first, then the smith who arms them, then Southshore." },
       },
       choices = {
-        { text = "Why the farms first?", next = "farms" },
+        { text = "The farms first? Not the town?", next = "farms" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -524,7 +524,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are useful to the front, which is the only measure I keep. You measure well, and I have noted it." },
+      { id = "rg_1", text = "The front is the only measure I keep, and you measure well. I have noted it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have taken fields from Southshore for the Dark Lady and come back to report it. That is more than most of my Deathguards manage in a season." },
       { id = "rg_scourge", when = { race = "Scourge" }, text = "You were taken by the Lich King as I was, and you came back as I did, and now you serve the Dark Lady's front. I do not need to know more of you than that." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you do not argue them in front of the Deathguards. That is discipline, and I value it above courage." },
@@ -592,7 +592,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Look at us without flinching for a season. Then I may stop expecting it." },
     },
     spite = {
-      { id = "sp_1", text = "I think you are a waste of the Dark Lady's time, and she has a great deal of it to waste." },
+      { id = "sp_1", text = "You waste the Dark Lady's time, and she has a great deal of it to waste." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think you are as squeamish as the rest of the living Horde, and I think you will die badly because of it." },
     },
   },
@@ -709,7 +709,7 @@ P:NPC {
       },
       choices = {
         { text = "Beasts don't deserve your plague. Test it on the enemy.", next = "BACK", reply = "The enemy is busy fighting me, unfortunately, so the boars will have to do for now. I'll keep your preference in my notes.", fx = { align = { light = 1 } } },
-        { text = "Whatever serves the Dark Lady. Test on anything that breathes.", next = "BACK", reply = "Spoken like a true Society man, though you're not one, I think. Rats breathe, and so do boars, and so does a good deal of Southshore.", fx = { align = { light = -1 } } },
+        { text = "Whatever serves the Dark Lady. Test on anything that breathes.", next = "BACK", reply = "The Society would like you, though you're not one of us, I think. Rats breathe, and so do boars, and so does a good deal of Southshore.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Lydon.", next = "BACK" },
       },
     },
@@ -1063,7 +1063,7 @@ P:NPC {
           text = "You've been carried back to the graveyard so often I've started keeping a stool by the door for you. It's not a kindness, mind; it's just that you keep turning up." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've all night, and every night after it." },
+        { id = "h_again", text = "Pull up a chair. I've all night, and every night after it." },
         { id = "h_again2", text = "The bar won't polish itself... well, it might, in this town." },
       },
       choices = {

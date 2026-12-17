@@ -153,7 +153,7 @@ P:NPC {
       lines = { { id = "fr_default", text = "It's how Demar wants it, and I agree, mostly. Though I sneak a bit extra to the sick ones in Sister Rowland's chapel, and if she notices, she hasn't said." } },
       choices = {
         { text = "Good. The sick need it more than the rules do.", next = "BACK", reply = "Hush, now, Demar counts the sacks and I tell myself the same. Don't tell him, mind, or I'll be cooking for the riders alone.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Orders are orders, even in a kitchen.", next = "BACK", reply = "They are, and I follow them, mostly. The sick ones only get the scrapings, honest.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders, even in a kitchen.", next = "BACK", reply = "Mostly, I follow them. The sick ones only get the scrapings, honest.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

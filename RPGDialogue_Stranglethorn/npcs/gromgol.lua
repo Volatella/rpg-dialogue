@@ -98,7 +98,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The old ones remember, and they don't talk about it much, because the warlocks led us to the demon's blood and called it strength. Thrall brought the shamans back so we'd never need that sort of strength again, and I mean to keep it that way." } },
       choices = {
-        { text = "The elements give strength without that price. That's the better way.", next = "BACK", reply = "It is, and Thrall proved it when he walked out of the camps with the storm at his back. We will not drink that blood again, not while I command.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The elements give strength without that price. That's the better way.", next = "BACK", reply = "Thrall proved it when he walked out of the camps with the storm at his back. We will not drink that blood again, not while I command.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Strength is strength, Commander, however it's bought.", next = "BACK", reply = "No, shaman, and you should know better than any of us. We bought our strength once with demon blood, and we are still paying the debt.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -106,7 +106,7 @@ P:NPC {
     druid_talk = {
       lines = { { id = "dt_default", text = "They fight it, mostly. The jungle bites back, and they bite harder. But I have told them not to burn what they cannot eat, and they listen, because I am the one who feeds them." } },
       choices = {
-        { text = "That is wise. The land remembers who burned it.", next = "BACK", reply = "It does, and so do the orcs who remember Draenor's red dust. I will keep the axes off the old trees, as long as the trolls let me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That is wise. The land remembers who burned it.", next = "BACK", reply = "So do the orcs who remember Draenor's red dust. I will keep the axes off the old trees, as long as the trolls let me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A war camp has no room for such worries.", next = "BACK", reply = "I've seen a camp burn because a grunt chopped the wrong tree, druid. Worries keep us alive, and I keep mine close.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -195,7 +195,7 @@ P:NPC {
         { text = "Give me a post on the wall, Commander.", next = "k_warrior", when = { class = "WARRIOR" } },
         { text = "The living sweat in this jungle. I don't.", next = "k_scourge", when = { race = "Scourge" } },
         { text = "I can keep the raptors off your caravans.", next = "k_hunter", when = { class = "HUNTER" } },
-        { text = "Why are the Bloodscalp watching Grom'gol, Commander?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "The Bloodscalp are watching Grom'gol, Commander. What are they after?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "The trolls must fear what I keep, Commander.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Can a Forsaken paladin serve at Grom'gol, Commander?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll get to work.", next = "END", fx = { affinity = 1, standing = { gromgol = 1 } } },
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Holding is a soldier's honor. I'll take dawn.", next = "BACK", reply = "Lok'tar, warrior! Dawn is yours, and the raptors will learn what a real wall looks like.", fx = { align = { order = 1 }, affinity = 2, standing = { gromgol = 1 } } },
-        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "Spoken like a young warrior, and I was one once. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "I was a young warrior once too. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Somebody must be raiding the caravans.", next = "road_raiders" },
       },
     },
@@ -493,7 +493,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "You can't, not while you wear the Alliance's colours. The best you can do is leave my camp before the next watch changes." },
     },
     spite = {
-      { id = "sp1", text = "I think you're the kind who comes to the jungle for glory and leaves the burying to someone else. I've buried enough grunts to know your sort on sight." },
+      { id = "sp1", text = "Glory-seekers like you come to the jungle and leave the burying to someone else. I've buried enough grunts to know your sort on sight." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think the Alliance sent you here to count my walls. Count them, then, and tell Stormwind there are more than enough for you." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you'd have been right at home in the old Horde, drunk on blood and proud of it. My grandfather died of that, and I've no patience left for it." },
     },
@@ -890,7 +890,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, mon, and a hunter who take only what he need be left alone, but one who kill for fun get bad luck on the trail. The beasts out here got old spirits, and they remember who thanked them." },
+        { id = "xhuntcl_default", text = "Dey watch, mon, and a hunter who take only what he need be left alone, but one who kill for fun get bad luck on the trail. The beasts out here got old spirits, and they remember who thanked them." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, mon, and a hunter who take only what he need be left alone, but one who kill for fun get bad luck on the trail. The beasts out here got old spirits, and they remember who thanked them. Your {pet} got a strong spirit in it, mon, and it like you, so treat it right and it never let you down." },
       },
       choices = {
@@ -974,7 +974,7 @@ P:NPC {
         { text = "Do the jungle's spirits trust Horde shamans, or only the Darkspear?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What dark magic stirs in this jungle, Kin'weelay?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "What can't be seen?", next = "unseen" },
-        { text = "Why fight the Bloodscalp, witch doctor?", next = "trophies" },
+        { text = "What set you against the Bloodscalp, witch doctor?", next = "trophies" },
         { text = "Are there old troll places on this coast?", next = "reef" },
         { text = "Is there hope for the boy Nimboya seeks?", next = "hope" },
         { text = "I carry an orc's head from Dustwallow.", next = "marg", when = { questActive = TODO_QUEST("The Troll Witchdoctor") } },
@@ -983,7 +983,7 @@ P:NPC {
         { text = "Do the loa have anything to say about the dead, witch doctor?", next = "k_scourge", when = { race = "Scourge" } },
         { text = "Do the spirits really notice rogues, Kin'weelay?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Why don't the spirits like a mage's magic, Kin'weelay?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why would the spirits like a warrior, Kin'weelay?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "Do the spirits really favor warriors, Kin'weelay?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "The beasts' spirits must watch the hunters, Kin'weelay.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "What do the spirits say about me, Kin'weelay?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Farewell, witch doctor.", next = "END" },
@@ -1348,14 +1348,14 @@ P:NPC {
         { text = "The jungle spirits are angry here. The trolls stir them.", next = "druid_talk", when = { class = "DRUID" } },
         { text = "What kind of power?", next = "power" },
         { text = "Whatever you're making looks like fine work.", next = "ench" },
-        { text = "Why send a far seer to a supply camp?", next = "why" },
+        { text = "Isn't a far seer wasted at a supply camp?", next = "why" },
         { text = "What do you make of the trolls' magic?", next = "trolls" },
         { text = "What do you make of the night elves' grudge, Far Seer?", next = "grudge" },
         { text = "The elements speak to me as well.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "I'm an orc who studies the arcane.", next = "orc_mage", when = { race = "Orc", class = "MAGE" } },
         { text = "My people honor the elements too.", next = "skyborne", when = { race = "Skyborne" } },
         { text = "I took the warlock's path, far seer. Like our grandfathers.", next = "k_lock", when = { race = "Orc", class = "WARLOCK" } },
-        { text = "Why do you want the old power out of the beasts, Far Seer?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "What do you want with the old power in the beasts, Far Seer?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Can a mage learn wisdom from the elements, Far Seer?", next = "xmage", when = { class = "MAGE", race = { "Troll", "Scourge" } } },
         { text = "How do I keep hold of the fury, Far Seer?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "You seem to draw your power from the beasts, Far Seer.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
@@ -1420,7 +1420,7 @@ P:NPC {
         { id = "e_default", text = "A ceremonial choker, enchanted for a defender of the Horde. Shadowmaw claws and a pristine tigress fang for its strength, stalker feathers for its speed, and a sinew from an old gorilla east of Booty Bay to tie it all together." },
       },
       choices = {
-        { text = "Why must the fang be pristine?", next = "ench_fang" },
+        { text = "Does it matter if the fang is chipped?", next = "ench_fang" },
         { text = "Is that everything?", next = "ench_spring" },
       },
     },
@@ -1495,7 +1495,7 @@ P:NPC {
           text = "You learned in the Cleft of Shadow, in Orgrimmar's own belly, where the Warchief lets your kind work in the dark. I will not send you from this fire, but I will ask what you know that Gul'dan's warlocks did not." },
       },
       choices = {
-        { text = "That the fel can be mastered, not served.", next = "BACK", reply = "Mastered, you say. Our grandfathers said the same word, warlock, so I will watch you, and you will prove it to me with years, not words.", fx = { align = { light = -1 }, affinity = -1 } },
+        { text = "That the fel can be mastered, not served.", next = "BACK", reply = "Mastered, you say. Every warlock believes that, so I will watch you, and you will prove it to me with years, not words.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "That it must never rule us again. I watch it.", next = "BACK", reply = "That is the only answer I would accept from you. Watch it as a sentry watches the dark, and never let it see you blink.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "What do you make of the trolls' magic?", next = "trolls" },
       },
@@ -1639,7 +1639,7 @@ P:NPC {
         { text = "Somebody else must keep this camp running.", next = "keepers" },
         { text = "This jungle was my people's home once.", next = "k_troll", when = { race = "Troll" } },
         { text = "What sort of stories do you like best, Thulbek?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why would you rather a story than a spell, Thulbek?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "You'd rather a story than a spell, Thulbek?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "What story would you want from a warrior, Thulbek?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What does the jungle do to Grom'gol at night, Thulbek?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Would you like to hear how the Light found me, Thulbek?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -1688,7 +1688,7 @@ P:NPC {
     },
     k_troll = {
       lines = {
-        { id = "xtr_default", text = "It was, and you'd know better than I do what's out there in the green. Tell me a story about it, since the grunts only know the jungle as the thing that bites them." },
+        { id = "xtr_default", text = "Then you'd know better than I do what's out there in the green. Tell me a story about it, since the grunts only know the jungle as the thing that bites them." },
         { id = "xtr_sailed", when = { origin = "troll_sailed_with_thrall" },
           text = "You sailed with Thrall, so you left this coast long before Grom'gol had a wall. It must be strange to come back and find an orc cooking stew where your people used to hunt." },
       },

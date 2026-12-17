@@ -30,7 +30,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think spirits are orc business, and I'd sooner folk left them to the orcs. But you're polite, so I'll overlook it." } },
+      lines = { { id = "xdsham_default", text = "Spirits are orc business to my mind, and I'd sooner folk left them to the orcs. But you're polite, so I'll overlook it." } },
       choices = {
         { text = "I'll respect your land and your vines, Pa.", next = "BACK", reply = "That's all I ask of anybody who sets foot up here. Mind the bottom rows, the boars have the trellis half down already.", fx = { align = { order = 1 } } },
         { text = "Your opinions aren't the only ones worth having.", next = "BACK", reply = "Maybe they aren't, but they're the only ones that count on this hill. Say your piece and get off my land politely.", fx = { align = { order = -1 } } },
@@ -264,7 +264,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "He always does, because he has opinions about everything, especially the Stonefields. I'd rather pour wine and keep the peace." } },
       choices = {
-        { text = "Wine should be sold for what it is, and no better.", next = "BACK", reply = "It is, from this house. Pa would sooner pour it on the ground than lie about it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Wine should be sold for what it is, and no better.", next = "BACK", reply = "From this house it is. Pa would sooner pour it on the ground than lie about it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the wine; folk here can't tell Maclure from vinegar.", next = "BACK", reply = "They can, and they'd tell Pa, and I'd never hear the end of it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Peace is worth pouring for, Joshua.", next = "BACK", reply = "Thank you, and I wish more folk felt the same, Pa especially. Have a glass and forget the feud for a moment.", fx = { align = { light = 1 } } },
         { text = "Your father's right to grumble. The Stonefields cause trouble.", next = "BACK", reply = "He'd be glad to hear you say it, so do me a kindness and don't. He's loud enough already.", fx = { align = { light = -1 } } },
@@ -297,7 +297,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty, and they drink it faster than anyone. A warrior coming back from Fargodeep wants a bottle to forget the kobolds, and I'm happy to sell it, though I'd not say so in front of Pa." } },
       choices = {
         { text = "I'll drink to the ones who didn't come back.", next = "BACK", reply = "I'll pour a glass to that, and one for them besides. Half the lads who bought a bottle on their way to Fargodeep never came back for a second.", fx = { align = { light = 1 } } },
-        { text = "I'll drink to forget the lot of them.", next = "BACK", reply = "You'll want two bottles, and I'll not ask what you're forgetting. Don't tell Pa where you got them.", fx = { align = { light = -1 } } },
+        { text = "I'll drink to forget the lot of them.", next = "BACK", reply = "Two bottles, then, and I'll not ask what you're forgetting. Don't tell Pa where you got them.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Have a taste of the wine, and don't mind Pa's grumbling; your spirits might like it even if he doesn't." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Pa's watching, so I'd best look busy." },
+        { id = "h_again", text = "Pa's watching, so I'd best look busy while we talk." },
         { id = "h_again2", text = "I've a moment before the next cart comes up, so ask away." },
       },
       choices = {
@@ -401,7 +401,7 @@ P:NPC {
       lines = { { id = "py_default", text = "I've never had cause to. Their boy Tommy Joe seems decent, but I'd never say that where Pa could hear it, and you didn't hear it from me either." } },
       choices = {
         { text = "Then say it to him one day.", next = "BACK", reply = "Maybe one day, when Pa's in a good mood, which I've not seen in years. I'll hold on to the thought.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Wise to keep the peace at home.", next = "BACK", reply = "It is, and I'm good at it by now. Pa shouts, I pour, and the vines don't care.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "Wise to keep the peace at home.", next = "BACK", reply = "Wise and practised, by now. Pa shouts, I pour, and the vines don't care.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

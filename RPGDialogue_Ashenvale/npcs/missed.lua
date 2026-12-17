@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the Foulweald?", next = "foulweald" },
-        { text = "Why did the madness spare you?", next = "spared" },
+        { text = "How did the madness spare you?", next = "spared" },
         { text = "Who keeps the sickness strong?", next = "names" },
         { text = "You are lonely out here.", next = "lonely" },
         { text = "A druid grieves with you, Krolg.", next = "druid", when = { class = "DRUID" } },

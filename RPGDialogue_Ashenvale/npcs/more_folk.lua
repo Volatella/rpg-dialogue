@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "Tell me about Ruul.", next = "ruul" },
         { text = "Who are the Thistlefur?", next = "thistlefur" },
-        { text = "Why are you at Splintertree?", next = "why" },
+        { text = "How did you end up at Splintertree?", next = "why" },
         { text = "How is Ruul now?", next = "after", when = { questDone = TODO_QUEST("Freedom to Ruul") } },
         { text = "How do you pass the days at Splintertree?", next = "days" },
         { text = "The night elves must not welcome a tauren here.", next = "elves" },
@@ -283,7 +283,7 @@ P:NPC {
       },
     },
     elves2 = {
-      lines = { { id = "ev2_default", text = "I think the Earth Mother does not draw lines between her children the way chieftains do. But I have seen what the Sentinels leave of a lumber crew, and I have seen what the lumber crews leave of the trees, and I cannot make myself choose." } },
+      lines = { { id = "ev2_default", text = "The Earth Mother does not draw lines between her children the way chieftains do. But I have seen what the Sentinels leave of a lumber crew, and I have seen what the lumber crews leave of the trees, and I cannot make myself choose." } },
       choices = {
         { text = "I'm a druid. Ruul and I walk the same path.", next = "BACK", reply = "Then watch over him for me, if you meet him in the deep woods. He listens better to druids than to sisters.", when = { class = "DRUID" } },
         { text = "Let me ask you about something else, Yama.", next = "BACK" },
@@ -388,7 +388,7 @@ P:NPC {
       },
     },
     road = {
-      lines = { { id = "rd_default", text = "It has, friend. The plate is hammered in Orgrimmar, carried by kodo across the Barrens, and brought up the southern road past the elves' ruins, where the wagons are watched from every branch. By the time a breastplate reaches my rack, it has already survived more ambushes than most grunts." } },
+      lines = { { id = "rd_default", text = "A long and bloody one, friend. The plate is hammered in Orgrimmar, carried by kodo across the Barrens, and brought up the southern road past the elves' ruins, where the wagons are watched from every branch. By the time a breastplate reaches my rack, it has already survived more ambushes than most grunts." } },
       choices = {
         { text = "The kodo caravans keep Splintertree supplied.", next = "BACK", reply = "They do. Every plate comes a long way.", fx = { align = { order = 1 } } },
         { text = "The Horde should forge its own armor here.", next = "BACK", reply = "With what? The elves won't sell us iron.", fx = { align = { order = -1 } } },
@@ -603,7 +603,7 @@ P:NPC {
     group = {
       lines = { { id = "gr_default", text = "One that doesn't like questions. Let's say we're less fond of rules and more fond of getting things done, and leave it at that." } },
       choices = {
-        { text = "Rules exist for a reason. Mind them.", next = "BACK", reply = "Spoken like a Sentinel. I'll mind them when they start winning battles.", fx = { align = { order = 1 } } },
+        { text = "Rules exist for a reason. Mind them.", next = "BACK", reply = "Our Sentinels say the same. I'll mind them when they start winning battles.", fx = { align = { order = 1 } } },
         { text = "Results matter more than rules.", next = "BACK", reply = "Ha! You and I will get along, I think.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -628,7 +628,7 @@ P:NPC {
         { id = "w_who2_w1", when = { class = "ROGUE" }, text = "You understand how these things go. The fighters need supplies, and supplies don't care whose hands they pass through." },
       },
       choices = {
-        { text = "Rules matter, even in war.", next = "BACK", fx = { align = { order = 1 } }, reply = "They do, darling, until the bandages run out. Then they matter a bit less." },
+        { text = "Rules matter, even in war.", next = "BACK", fx = { align = { order = 1 } }, reply = "Until the bandages run out, darling. Then they matter a bit less." },
         { text = "Whatever keeps the fighters alive.", next = "BACK", fx = { align = { order = -1 } }, reply = "Now you're speaking my language. Come and see me after your next match." },
         { text = "Let me take this another way, Illiyana.", next = "BACK" },
       },
@@ -680,7 +680,7 @@ P:NPC {
   start = "hello",
   nodes = {
     before = {
-      lines = { { id = "be_default", text = "I do, and it is not so long ago. A few years past, this grove was a place where the young came to learn the bow, and the only strife beyond that tunnel was between stags in autumn. Then the Warsong found the valley, and now I count stumps where I used to count nests." } },
+      lines = { { id = "be_default", text = "Not so long ago, either. A few years past, this grove was a place where the young came to learn the bow, and the only strife beyond that tunnel was between stags in autumn. Then the Warsong found the valley, and now I count stumps where I used to count nests." } },
       choices = {
         { text = "What became of the Sentinels who trained here?", next = "before2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -749,7 +749,7 @@ P:NPC {
     outriders = {
       lines = { { id = "ou_default", text = "They are. They ride wolves and they cut fast, and they're led by orcs who remember Grom Hellscream as a hero. I remember him as the one who slew Cenarius." } },
       choices = {
-        { text = "Their hero, our tragedy. The war goes on.", next = "BACK", reply = "It does, and it will until one of us stops. It won't be us.", fx = { align = { honor = 1 } } },
+        { text = "Their hero, our tragedy. The war goes on.", next = "BACK", reply = "Until one of us stops. It won't be us.", fx = { align = { honor = 1 } } },
         { text = "Grom freed them in the end. Maybe they've changed.", next = "BACK", reply = "Changed? Their axes haven't. Go and see in the Gulch if you don't believe me.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -873,7 +873,7 @@ P:NPC {
       },
     },
     crafters = {
-      lines = { { id = "cr_default", text = "They do, and I know every one of them by what they run out of. Aeolynn the clothier wants thread and dye, Xai'ander wants flux for his forge, and Nantar comes for salt and stays to complain about the price of flour." } },
+      lines = { { id = "cr_default", text = "Busy enough that I know every one of them by what they run out of. Aeolynn the clothier wants thread and dye, Xai'ander wants flux for his forge, and Nantar comes for salt and stays to complain about the price of flour." } },
       choices = {
         { text = "A good trader knows what the crafters need.", next = "BACK", reply = "I do. Every one of them, by what they run out of.", fx = { align = { honor = 1 } } },
         { text = "I'd sell the rare stock to the highest bidder.", next = "BACK", reply = "So would I, but not to you. What do you need?", fx = { align = { honor = -1 } } },
@@ -888,7 +888,7 @@ P:NPC {
     war = {
       lines = { { id = "wa_default", text = "I am troubled by it every morning, when I count what did not come in on the cart. But a long face never sold a spool of thread, and Astranaar has enough solemn Sentinels without my adding to them." } },
       choices = {
-        { text = "Good. A town needs someone who can still laugh.", next = "BACK", reply = "It does, and I've appointed myself. The pay is poor, but there's no one to dismiss me.", fx = { align = { light = 1 } } },
+        { text = "Good. A town needs someone who can still laugh.", next = "BACK", reply = "I've appointed myself. The pay is poor, but there's no one to dismiss me.", fx = { align = { light = 1 } } },
         { text = "You should take it more seriously than that.", next = "BACK", reply = "I take it seriously enough to keep a packed bag under the counter. I simply refuse to frown about it as well.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -911,7 +911,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Nobody else in this town has asked me anything all day but the price of salt." },
-        { id = "h_again", text = "Anything else? I have a few rarer things behind the counter." },
+        { id = "h_again", text = "I have a few rarer things behind the counter, if you're curious." },
         { id = "h_again2", text = "Shall I dig something more out of the crates for you?" },
       },
       choices = {
@@ -932,7 +932,7 @@ P:NPC {
     rare = {
       lines = { { id = "ra_default", text = "A couple of enchanting formulas, for the bracer and the cloak, that an old enchanter left with me. I keep only a few copies, and when they're gone, they're gone." } },
       choices = {
-        { text = "Why not copy more?", next = "copy" },
+        { text = "Couldn't you copy more?", next = "copy" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -964,7 +964,7 @@ P:NPC {
         { id = "w_refuse2_w1", when = { race = "Human" }, text = "No offence to your people, friend. Most of the humans who come through are honest and loud, and I like them well enough." },
       },
       choices = {
-        { text = "Loyalty over profit. Wise.", next = "BACK", fx = { align = { order = 1 } }, reply = "Wise, or old-fashioned. My mother would have said the same." },
+        { text = "Loyalty over profit. Wise.", next = "BACK", fx = { align = { order = 1 } }, reply = "Wise, or old-fashioned. In my family the two were always the same word." },
         { text = "I'd have taken the gold.", next = "BACK", fx = { align = { order = -1 } }, reply = "A fine goblin you'd make, and a lonely shopkeeper." },
         { text = "Let me take this another way, Dalria.", next = "BACK" },
       },
@@ -1462,7 +1462,7 @@ P:NPC {
     },
     xnelf = {
       lines = {
-        { id = "xnelf_default", text = "It is, and I have said so to Astranaar until they are tired of reading it. There is Sentinel Selarin on the Darkshore side and my post here, and a long empty stretch between where the furbolgs and the cult do as they like." },
+        { id = "xnelf_default", text = "Badly guarded, and I have said so to Astranaar until they are tired of reading it. There is Sentinel Selarin on the Darkshore side and my post here, and a long empty stretch between where the furbolgs and the cult do as they like." },
       },
       choices = {
         { text = "Then I'll say it in Darnassus too. Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
@@ -1580,7 +1580,7 @@ P:NPC {
         { id = "supplies_default", text = "Bandages, lamp oil, arrowheads and a few things from Delgren that he's not told me the use of. Auberdine's a small town with a great many troubles on its doorstep, and every cart that gets through means the Sentinels there can hold a little longer." },
       },
       choices = {
-        { text = "Why does the cult care about a supply cart?", next = "supplies2" },
+        { text = "Surely the cult doesn't care about a supply cart?", next = "supplies2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1780,7 +1780,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's buying satyr horns?", next = "horns" },
-        { text = "Why are the saw blades still on your wagon?", next = "blades" },
+        { text = "The saw blades are still on your wagon?", next = "blades" },
         { text = "What's a goblin doing this deep in the forest?", next = "goblin" },
         { text = "The Warsong fight for the Horde, and you'd charge them?", next = "xorc", when = { race = "Orc" } },
         { text = "I know machines. Those blades aren't for hand saws.", next = "xeng", when = { profession = "Engineering" } },
@@ -2122,12 +2122,12 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Tandaan Lightmane, and I sell leather armor to anyone heading out past the bridges. Aayndia Floralwind teaches the making of it, Lardan sells the makings, and I sell the finished thing to people who haven't a month to spare." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've all afternoon, unless a patrol comes in." },
+        { id = "h_again", text = "I've all afternoon, unless a patrol comes in." },
         { id = "h_again2", text = "I'll mend this strap while we talk." },
         { id = "h_again3", text = "Is there more you'd like to know about the hides on my racks?" },
       },
       choices = {
-        { text = "Good armor keeps a traveler alive.", next = "BACK", reply = "It does, and I've seen too many come back without it.", fx = { align = { order = 1 } } },
+        { text = "Good armor keeps a traveler alive.", next = "BACK", reply = "Too many come back without it.", fx = { align = { order = 1 } } },
         { text = "Armor slows you down. Better to be quick.", next = "BACK", reply = "Then be quick, and come back for armor when you're wounded.", fx = { align = { order = -1 } } },
         { text = "Show me your armor.", next = "BUSINESS" },
         { text = "You can tell what I've fought from my armor?", next = "read" },
@@ -2156,7 +2156,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Thistlefur must be driven back, hard.", next = "BACK", reply = "That's Raene's view, and she's kept this town alive. I only wish I remembered them less fondly.", fx = { align = { light = -1 } } },
-        { text = "They're sick, not wicked. Someone should find the cause.", next = "BACK", reply = "Pelturas Whitemoon says the same, and he's looking. I hope he's quick about it.", fx = { align = { light = 1 } } },
+        { text = "They're sick, not wicked. Someone should find the cause.", next = "BACK", reply = "Pelturas Whitemoon is looking for the cause now. I hope he's quick about it.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
@@ -2179,7 +2179,7 @@ P:NPC {
     },
     sentinels = {
       lines = {
-        { id = "sentinels_default", text = "They do, and theirs is better than mine, I'll say it before you do. But a Sentinel's kit is issued once, and the war wears it out faster than Darnassus replaces it. So they come to me between issues, at night, and ask me not to mention it." },
+        { id = "sentinels_default", text = "Better than mine, too, I'll say it before you do. But a Sentinel's kit is issued once, and the war wears it out faster than Darnassus replaces it. So they come to me between issues, at night, and ask me not to mention it." },
       },
       choices = {
         { text = "You should mention it. Darnassus ought to know.", next = "BACK", reply = "Raene's told them, more than once. I'll leave it to her; she writes a sharper letter than I do.", fx = { align = { order = 1 } } },
@@ -2320,7 +2320,7 @@ P:NPC {
         { id = "x5_haljan_default", text = "Haljan sells the general goods, and he knows more about the Darnassus carts than I do. I ask him when the next one is coming, and he says soon, and he is never right." },
       },
       choices = {
-        { text = "Why does he always say soon?", next = "x5_haljan2" },
+        { text = "Does he always say soon?", next = "x5_haljan2" },
       },
     },
     x5_haljan2 = {
@@ -2359,7 +2359,7 @@ P:NPC {
     },
     curious = {
       lines = {
-        { id = "curious_default", text = "I do, and most are kind enough to tell me. A druid explained the wild thornroot to me one evening, and a dwarf priest spent an hour on why a candle must be blessed and not merely lit. I write it all in a little book, which nobody but me will ever want to read." },
+        { id = "curious_default", text = "Always, and most are kind enough to tell me. A druid explained the wild thornroot to me one evening, and a dwarf priest spent an hour on why a candle must be blessed and not merely lit. I write it all in a little book, which nobody but me will ever want to read." },
       },
       choices = {
         { text = "Why keep the book at all?", next = "curious2" },
@@ -2523,7 +2523,7 @@ P:NPC {
         { id = "x5_thenysil2_default", text = "Not at all. A town that watches its own merchants is a town that will last, and Thenysil has kept Astranaar safe longer than I've been selling here." },
       },
       choices = {
-        { text = "Watchfulness keeps everyone safe.", next = "BACK", reply = "It does, and I'm glad of it.", fx = { align = { order = 1 } } },
+        { text = "Watchfulness keeps everyone safe.", next = "BACK", reply = "It keeps me in business, too.", fx = { align = { order = 1 } } },
         { text = "A free merchant shouldn't be watched.", next = "BACK", reply = "I'm not free, I'm useful, and that's better.", fx = { align = { order = -1 } } },
         { text = "Understood. What else should I know?", next = "BACK" },
       },
@@ -2533,7 +2533,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Fahran Silentblade. I sell what a traveler needs to mend, climb, light and sharpen, and for those in a certain line of work I keep vials that are better not left open. Astranaar is a small town with large enemies, and it cannot afford to fight every battle in daylight." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Speak low, if it is that sort of question." },
+        { id = "h_again", text = "Speak low, if it is that sort of question." },
         { id = "h_again2", text = "Nothing you say here will be repeated, and I hear well." },
         { id = "h_again3", text = "Say it plainly; I dislike guessing." },
       },
@@ -2554,7 +2554,7 @@ P:NPC {
     },
     poison = {
       lines = {
-        { id = "poison_default", text = "I do, and I do not use a softer word for it. Our people have tipped arrows since before the Sundering, for the hunt and for the demon alike. What I sell slows a limb or clouds a mind, and it is bought by those whose work is to end a fight before it becomes a battle." },
+        { id = "poison_default", text = "Poisons, and I do not use a softer word for it. Our people have tipped arrows since before the Sundering, for the hunt and for the demon alike. What I sell slows a limb or clouds a mind, and it is bought by those whose work is to end a fight before it becomes a battle." },
       },
       choices = {
         { text = "That's a cold trade.", next = "poison2" },
@@ -2784,9 +2784,9 @@ P:NPC {
       choices = { { text = "A dangerous stump. Something else.", next = "BACK" } },
     },
     road = {
-      lines = { { id = "ro_default", text = "It does, the road between Splintertree and the orcs' camps in the east. Their caravans pass within bowshot, and Sentinel Velene's archers watch every one. So far neither side has started anything on this stretch, and I'd like it to stay that way, since my cauldron is very flammable." } },
+      lines = { { id = "ro_default", text = "Within bowshot, the road between Splintertree and the orcs' camps in the east. Their caravans pass close, and Sentinel Velene's archers watch every one. So far neither side has started anything on this stretch, and I'd like it to stay that way, since my cauldron is very flammable." } },
       choices = {
-        { text = "Why hasn't anyone started anything?", next = "road2" },
+        { text = "Has nobody started anything yet?", next = "road2" },
         { text = "The Sentinels could ambush those caravans.", next = "road2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2974,7 +2974,7 @@ P:NPC {
     old2 = {
       lines = { { id = "od2_default", text = "When the next one comes up from Orgrimmar to replace him, and not a day before, because we'd be cut off without him. He knows it, I think. He still flies every haul I give him, and he still bites me every morning, so he's not done yet." } },
       choices = {
-        { text = "I'm a hunter. A beast like that deserves its rest.", next = "BACK", reply = "It does, and it'll get it. You tell Orgrimmar to hurry, if you're going that way.", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. A beast like that deserves its rest.", next = "BACK", reply = "It'll get it, too. You tell Orgrimmar to hurry, if you're going that way.", when = { class = "HUNTER" } },
         { text = "I'd like to talk about something else, Andruk.", next = "BACK" },
       },
     },
@@ -3289,7 +3289,7 @@ P:NPC {
         { text = "How do you ask the sea with respect?", next = "respect" },
         { text = "Wik'Tar says the fish come when you call.", next = "call" },
         { text = "What does this sea want that a river doesn't?", next = "xfish", when = { profession = "Fishing" } },
-        { text = "Why are my people better at it than orcs?", next = "xtauren", when = { race = "Tauren" } },
+        { text = "Are my people really better at it than orcs?", next = "xtauren", when = { race = "Tauren" } },
         { text = "Who taught you to read the water?", next = "w_teach" },
         { text = "You watch the water. What does it say about me?", next = "x5_ask" },
         { text = "Marukai glares at the water all day.", next = "x5_marukai" },
@@ -3474,7 +3474,7 @@ P:NPC {
         { text = "A good supplier keeps the crafters happy.", next = "BACK", reply = "I do. Aayndia sends her students to me, and I keep them stocked.", fx = { align = { honor = 1 } } },
         { text = "I'd skip the supplier and gather my own.", next = "BACK", reply = "A long time gathering, I'd say.", fx = { align = { honor = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why is everyone short of salt?", next = "salt" },
+        { text = "Where has all the salt gone?", next = "salt" },
         { text = "How has the war changed your trade?", next = "war" },
         { text = "You three seem to share the work well.", next = "three" },
         { text = "What thread holds past the bridges?", next = "xlw", when = { profession = "Leatherworking" } },
@@ -3500,7 +3500,7 @@ P:NPC {
       },
       choices = {
         { text = "The old evils are worse. Fight them first.", next = "BACK", reply = "So Raene Wolfrunner says, and she has hunted both sorts.", fx = { align = { light = 1 } } },
-        { text = "The orcs are the ones taking your forest.", next = "BACK", reply = "They are, and I do not forget it. I only say that they are not alone.", fx = { align = { light = -1 } } },
+        { text = "The orcs are the ones taking your forest.", next = "BACK", reply = "I do not forget it. I only say that they are not alone.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -3648,7 +3648,7 @@ P:NPC {
         { id = "x5_velene2_default", text = "I plant reeds at the stream mouths, to catch what I can, and I pray the lake can heal itself. Velene would rather fight, and perhaps she's right, but I'll keep planting." },
       },
       choices = {
-        { text = "Planting is a kind of fighting too.", next = "BACK", reply = "It is, though Velene doesn't see it that way.", fx = { align = { honor = -1 } } },
+        { text = "Planting is a kind of fighting too.", next = "BACK", reply = "Velene doesn't see it that way, but I do.", fx = { align = { honor = -1 } } },
         { text = "Velene's right. Drive out the polluters.", next = "BACK", reply = "Then go with her, and come back and help me plant.", fx = { align = { honor = 1 } } },
         { text = "I'll keep that in mind. Another question.", next = "BACK" },
       },
@@ -3758,7 +3758,7 @@ P:NPC {
     },
     w_rare2 = {
       lines = {
-        { id = "w_rare2_default", text = "It is, and it has seeded twice. There are three now, in a little line, like soldiers. I go and see them every new moon. If the forest can grow something beautiful out of a dead man's helmet, it is not yet lost." },
+        { id = "w_rare2_default", text = "For a week, she was. It's still there, and it has seeded twice. There are three now, in a little line, like soldiers. I go and see them every new moon. If the forest can grow something beautiful out of a dead man's helmet, it is not yet lost." },
         { id = "w_rare2_w1", when = { profession = "Herbalism" }, text = "You gather; I can see it in your hands. If you find them, leave them. That is all I ask of anyone." },
       },
       choices = {
@@ -3855,7 +3855,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? I will listen while I sharpen." },
       },
       choices = {
-        { text = "A clean kill honors the beast.", next = "BACK", reply = "It does, and a beast taken cleanly gives a cleaner hide. The forest notices how we hunt.", fx = { align = { honor = 1 } } },
+        { text = "A clean kill honors the beast.", next = "BACK", reply = "A beast taken cleanly gives a cleaner hide, too. The forest notices how we hunt.", fx = { align = { honor = 1 } } },
         { text = "A kill's a kill, however it's done.", next = "BACK", reply = "Nothing to learn from me, then.", fx = { align = { honor = -1 } } },
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "I use what I kill.", next = "use" },
@@ -4016,7 +4016,7 @@ P:NPC {
         { text = "What beasts do the hunters here keep?", next = "beasts" },
         { text = "Has the war changed the animals?", next = "war" },
         { text = "What does my companion need from me?", next = "xhunter", when = { class = "HUNTER" } },
-        { text = "Why is that bear watching me?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "That bear keeps watching me. Should I worry?", next = "xdruid", when = { class = "DRUID" } },
         { text = "My companion seems unhappy lately.", next = "hnt_unhappy", when = { class = "HUNTER", pet = { type = "Beast" } } },
         { text = "How does a beast learn to bite harder?", next = "hnt_learn", when = { class = "HUNTER" } },
         { text = "I had to let a companion go, Caelyb.", next = "hnt_release", when = { class = "HUNTER", minLevel = 15 } },
@@ -4231,7 +4231,7 @@ P:NPC {
         { id = "cart2_default", text = "Less than it was. We have Sentinels as far as the fork, and after that we move quickly. I was stopped once, by a Warsong scout on a wolf. He looked into the crates and saw empty glass, and he laughed and rode on. I have never been so glad to be thought worthless." },
       },
       choices = {
-        { text = "The glass he spared has killed more orcs than swords.", next = "BACK", reply = "I think of that at the lake fork, each time. It gets me past the root.", fx = { trait = { witty = 1 }, learn = { "warsong" } } },
+        { text = "The glass he spared has killed more orcs than swords.", next = "BACK", reply = "That's what gets me past the root at the lake fork, each time.", fx = { trait = { witty = 1 }, learn = { "warsong" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -4388,7 +4388,7 @@ P:NPC {
       },
       choices = {
         { text = "No. Hard drill is a kindness, in a war.", next = "BACK", reply = "At my mark you would have done well. Few of them think so until afterward.", fx = { align = { order = 1 } } },
-        { text = "Yes. Fear of the teacher dulls a student.", next = "BACK", reply = "Danlaar says so. Between his way and mine we lose fewer than either would alone.", fx = { align = { order = -1 } } },
+        { text = "Yes. Fear of the teacher dulls a student.", next = "BACK", reply = "It does. Danlaar's gentler than I am, and between his way and mine we lose fewer than either would alone.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -4719,7 +4719,7 @@ P:NPC {
     },
     x5_lake = {
       lines = {
-        { id = "x5_lake_default", text = "I do, every evening. Mystral Lake gave the best fish in Ashenvale, fat silver ones that roasted on the shore at sundown, and now the water is fouled and the elementals rise when you wade in." },
+        { id = "x5_lake_default", text = "Every evening. Mystral Lake gave the best fish in Ashenvale, fat silver ones that roasted on the shore at sundown, and now the water is fouled and the elementals rise when you wade in." },
       },
       choices = {
         { text = "Will it ever be clean again?", next = "x5_lake2" },
@@ -4796,7 +4796,7 @@ P:NPC {
     },
     jayla = {
       lines = {
-        { id = "jayla_default", text = "I do, and she is the best that I have known at it. She can have a hide off a stag before I have my knives laid out, and without a nick in the meat. She gives the beast its breath of thanks first. I used to think that was a waste of time, and I do it myself now." },
+        { id = "jayla_default", text = "Every day, and she is the best that I have known at it. She can have a hide off a stag before I have my knives laid out, and without a nick in the meat. She gives the beast its breath of thanks first. I used to think that was a waste of time, and I do it myself now." },
       },
       choices = {
         { text = "What changed your mind?", next = "jayla2" },
@@ -4903,7 +4903,7 @@ P:NPC {
       choices = {
         { text = "What are you planning?", next = "plan" },
         { text = "Tell me about Torek.", next = "torek" },
-        { text = "Why does the Horde need this forest?", next = "forest" },
+        { text = "Tell me what the Horde needs this forest for.", next = "forest" },
         { text = "How do the elves fight?", next = "elves" },
         { text = "Torek's assault went as you planned.", next = "after", when = { questDone = TODO_QUEST("Torek's Assault") } },
         { text = "Put me to that better use, then.", next = "xorc", when = { race = "Orc" } },
@@ -4916,7 +4916,7 @@ P:NPC {
         { id = "plan_default", text = "The elves hold an outpost south of here that they call Silverwing. From it they watch our lumber road and put arrows into our peons. While it stands, every wagon needs a guard that I do not have. So it must fall. Torek will lead the assault, and he needs strong arms beside him." },
       },
       choices = {
-        { text = "Why not march the whole post on it?", next = "plan2" },
+        { text = "Couldn't you march the whole post on it?", next = "plan2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -5106,7 +5106,7 @@ P:NPC {
         { id = "sister2_default", text = "She says that it is for going in a straight line without looking where you are putting your feet, and that she does not approve. But she came home with a ribbon that one of the children had given her. She wears it still. She is not afraid of anyone, which is exactly the trouble." },
       },
       choices = {
-        { text = "Why go to see a sword in the earth?", next = "sister3" },
+        { text = "A sword in the earth? What's worth seeing there?", next = "sister3" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

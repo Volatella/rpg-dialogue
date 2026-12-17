@@ -114,7 +114,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more? He's still busy with Travist, and by the sound of it, so is the dummy." },
-        { id = "h_again2", text = "I think better when I'm talking, which is half my trouble." },
+        { id = "h_again2", text = "Talking helps me think, which is half my trouble." },
       },
       choices = {
         { text = "What is there to think about in a sword stroke?", next = "think" },
@@ -124,7 +124,7 @@ P:NPC {
         { text = "What did you do in life?", next = "ylife" },
         { text = "What worries you about the front?", next = "yworry" },
         { text = "Does Houser ever praise anyone?", next = "yhouser" },
-        { text = "Why does the sergeant shout at Travist so much?", next = "w3_travist" },
+        { text = "What has Travist done to earn all that shouting?", next = "w3_travist" },
         { text = "What are you reading between drills?", next = "x3_manual" },
         { text = "Have you been back to Brill since you rose?", next = "x3_brill" },
         { text = "Back to it, recruit.", next = "END" },
@@ -143,7 +143,7 @@ P:NPC {
     },
     life = {
       lines = { { id = "l_default", text = "I kept the parish records in Brill, and I wrote down the births and the burials. Then the burials outran the births, and one morning I found that my own name belonged in the second column." } },
-      choices = { { text = "And now you fight for the Dark Lady.", next = "BACK", reply = "I do, and gladly. She gave me back the pen in my own head, and a sword seems a small thing to carry in return.", fx = { affinity = 1 } } },
+      choices = { { text = "And now you fight for the Dark Lady.", next = "BACK", reply = "Gladly. She gave me back the pen in my own head, and a sword seems a small thing to carry in return.", fx = { affinity = 1 } } },
     },
     alyssa = {
       lines = { { id = "a_default", text = "Alyssa Blaye hits first and thinks never, and she is very good at it. I've decided to stand next to her in any real fight, because whatever I'm still considering, she will already have killed." } },
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "A dial made from a spoon? Show me.", next = "w3_spoon" },
-        { text = "Four in a hundred sounds like good news.", next = "BACK", reply = "It does, doesn't it? At this rate I'll be safe to hug in about twenty-five years, give or take a spoon." },
+        { text = "Four in a hundred sounds like good news.", next = "BACK", reply = "Doesn't it? At this rate I'll be safe to hug in about twenty-five years, give or take a spoon." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -445,7 +445,7 @@ P:NPC {
       },
     },
     ga_wi_take = {
-      lines = { { id = "ga_wi_take_l", text = "Spoken like someone who has never built anything delicate. If I tear it from her, I learn nothing except that I can tear things, which I knew already. No, I'll leave the pocket alone and watch, and I'll thank you not to meddle with my subject." } },
+      lines = { { id = "ga_wi_take_l", text = "Tear it from her and I learn nothing except that I can tear things, which I knew already. You've never built anything delicate, I see. No, I'll leave the pocket alone and watch, and I'll thank you not to meddle with my subject." } },
       choices = {
         { text = "Your subject, your choice.", next = "BACK", reply = "Quite so. Now stand back; she dislikes crowds, or she would, if she could." },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -497,7 +497,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     vile = {
-      lines = { { id = "v_default", text = "It is, by the standards of the people who burned us in our homes and called it mercy. I owe the living nothing, and the Dark Lady has uses for any method that turns an enemy into a servant." } },
+      lines = { { id = "v_default", text = "Vile by whose measure? By the standards of the people who burned us in our homes and called it mercy, perhaps. I owe the living nothing, and the Dark Lady has uses for any method that turns an enemy into a servant." } },
       choices = {
         { text = "The Lich King did the same to you.", next = "BACK", reply = "You're hardly the first to say so, and I've stopped hearing it. He took a kingdom, and I've taken one farm girl, and I think the scale excuses me." },
         { text = "I'll not argue with you.", next = "BACK" },
@@ -576,7 +576,7 @@ P:NPC {
       lines = { { id = "ychild_x", text = "Small prints, bare, and fresh. They went toward the Apothecarium and they didn't come back. I've told nobody. Would you have me report it, or follow the track myself and see?" } },
       choices = {
         { text = "Report it. The city guards its own business.", next = "BACK", reply = "Aye. The city will deal with it, one way or another. I'll go now.", fx = { align = { order = 1 } } },
-        { text = "Follow it yourself. Don't trust the Society.", next = "BACK", reply = "My gut said the same. I'll go quietly, and you never heard it.", fx = { align = { order = -1 } } },
+        { text = "Follow it yourself. Don't trust the Society.", next = "BACK", reply = "That's where my gut was leaning anyway. I'll go quietly, and you never heard it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -595,7 +595,7 @@ P:NPC {
       },
       choices = {
         { text = "What can you read from this floor?", next = "floor" },
-        { text = "Why don't you track game any more?", next = "game" },
+        { text = "You don't track game any more?", next = "game" },
         { text = "Why keep to the Rogues' Quarter?", next = "quarter" },
         { text = "Teach me something about reading sign.", next = "sign", when = { class = "HUNTER" } },
         { text = "Where did you hunt, in life?", next = "ylife" },
@@ -618,7 +618,7 @@ P:NPC {
     },
     game = {
       lines = { { id = "g2_default", text = "Ever seen a hound put its tail between its legs at its own master? Mine won't work for a dead man, and a deer winds me from half a mile off. I can find a trail as well as ever I could, but everything on the other end of it is gone before I arrive." } },
-      choices = { { text = "That's a hard loss for a woodsman.", next = "BACK", reply = "It is, and I thank you for seeing it. I miss the dogs more than I miss breathing.", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
+      choices = { { text = "That's a hard loss for a woodsman.", next = "BACK", reply = "Harder than you'd think, and I thank you for seeing it. I miss the dogs more than I miss breathing.", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     quarter = {
       lines = { { id = "q_default", text = "It's the one part of the city where people care how they walk. The Trade Quarter is all couriers and shufflers, with nothing in it worth reading, whereas down here every second set of prints is trying not to be one." } },
@@ -662,7 +662,7 @@ P:NPC {
   nodes = {
     w3_count = {
       lines = {
-        { id = "w3_count_1", text = "I do, because on the walls you lose track of how many you have left, and the one you didn't count is the one that isn't there when a ghoul comes over the parapet. It's an old soldier's habit, and I learned it from a dead man who didn't learn it in time." },
+        { id = "w3_count_1", text = "On the walls you lose track of how many you have left, and the one you didn't count is the one that isn't there when a ghoul comes over the parapet. It's an old soldier's habit, and I learned it from a dead man who didn't learn it in time." },
       },
       choices = {
         { text = "Who taught you that?", next = "w3_teacher" },
@@ -721,7 +721,7 @@ P:NPC {
         { id = "h_again2", text = "Talk between shots, and don't flinch at the next one." },
       },
       choices = {
-        { text = "Why the rifle, and not a bow?", next = "rifle" },
+        { text = "A rifle, rather than a bow? I'd not have guessed that.", next = "rifle" },
         { text = "Nicholas is the gun merchant?", next = "nicholas" },
         { text = "What are you practising for?", next = "purpose" },
         { text = "You're pulling right. Ease your grip.", next = "grip", when = { class = "HUNTER" } },
@@ -875,7 +875,7 @@ P:NPC {
         { id = "h_again2", text = "I've a way to go before I've anyone to call on, so you may as well fill it." },
       },
       choices = {
-        { text = "Why fist weapons, and not a blade?", next = "fists" },
+        { text = "You chose fist weapons over a blade?", next = "fists" },
         { text = "You collect debts, then.", next = "debts" },
         { text = "What's the Trade Quarter to you?", next = "trade" },
         { text = "Daggers are quicker than fists, surely.", next = "daggers", when = { class = "ROGUE" } },

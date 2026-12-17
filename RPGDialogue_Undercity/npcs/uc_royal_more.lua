@@ -65,7 +65,7 @@ P:NPC {
       },
     },
     ct_use = {
-      lines = { { id = "ct_use_d", text = "Spoken like one of us. Do not say it so plainly above ground, where the orcs have ears and very little sense of humour. The Dark Lady does what serves the Forsaken, and for now the Horde serves us well, and I see no reason to say more than that." } },
+      lines = { { id = "ct_use_d", text = "Now you sound like one of us. Do not say it so plainly above ground, where the orcs have ears and very little sense of humour. The Dark Lady does what serves the Forsaken, and for now the Horde serves us well, and I see no reason to say more than that." } },
       choices = {
         { text = "For now, then.", next = "BACK", reply = "For now is the only time the dead concern themselves with." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -73,7 +73,7 @@ P:NPC {
     },
     d2_ruin = {
       lines = {
-        { id = "d2_ruin_1", text = "It does, and the Dark Lady prefers it so. The prince walked in to the cheers of the city and killed his father on that floor, and she would rather rule from the crypts beneath than sit in a chair with that much blood under it." },
+        { id = "d2_ruin_1", text = "The Dark Lady prefers it so. The prince walked in to the cheers of the city and killed his father on that floor, and she would rather rule from the crypts beneath than sit in a chair with that much blood under it." },
       },
       choices = {
         { text = "Does she ever go up there?", next = "d2_ruin2" },
@@ -111,7 +111,7 @@ P:NPC {
     },
     d2_mind = {
       lines = {
-        { id = "d2_mind_1", text = "It is, and your kind practice it while calling it holy. The difference is that you let go after a moment, and we have no intention of letting go at all." },
+        { id = "d2_mind_1", text = "Your kind practice it too, while calling it holy. The difference is that you let go after a moment, and we have no intention of letting go at all." },
       },
       choices = {
         { text = "That difference matters.", next = "BACK", reply = "To you. To the ogre, I suspect it is much the same." },
@@ -165,7 +165,7 @@ P:NPC {
       big = true,
       lines = { { id = "po_default", text = "We possessed their chieftain, which is far more efficient than persuading two hundred ogres one at a time. The living use whips and coin to make others serve them, and we use what we have." } },
       choices = {
-        { text = "Bending the will of brutes serves the Dark Lady well.", next = "BACK", reply = "It does, and the ogres have never been more useful. The Dark Lady rewards results, and that was a very good result.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Bending the will of brutes serves the Dark Lady well.", next = "BACK", reply = "The ogres have never been more useful. The Dark Lady rewards results, and that was a very good result.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Possession is a cruelty, even done to ogres.", next = "BACK", reply = "Perhaps it is, but so was the plague, and nobody offered us a choice in it either. I'll not lose sleep over ogres.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

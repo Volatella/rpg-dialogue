@@ -126,7 +126,7 @@ P:NPC {
     },
     opn_goblins_r_distrust = {
       lines = {
-        { id = "opn_goblins_r_distrust", text = "Exactly so! I've said the same to the council for years, and now I can say a well-travelled adventurer agrees with me, which sounds much better in the minutes." },
+        { id = "opn_goblins_r_distrust", text = "Now that goes in the minutes! I've warned the council for years, and 'a well-travelled adventurer agrees' sounds far better than 'Overspark again'." },
       },
       choices = {
         { text = "Let's speak of something else, Tinkmaster.", next = "BACK" },
@@ -169,7 +169,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They poured up from the deep in their thousands, and our defenders fell back level by level until there was nothing left to do but flee. I'll not pretend I fought, for I'm an engineer, but I watched a great many brave gnomes hold doorways while the rest of us ran, and I'll never forget them." } },
       choices = {
-        { text = "Those who held the doorways deserve to be honoured.", next = "BACK", reply = "They do, every one of them, and I've drawn up plans for a memorial with eleven moving parts, though the Assembly says ten would be more dignified.", fx = { align = { honor = 1 } } },
+        { text = "Those who held the doorways deserve to be honoured.", next = "BACK", reply = "Every one of them, and I've drawn up plans for a memorial with eleven moving parts, though the Assembly says ten would be more dignified.", fx = { align = { honor = 1 } } },
         { text = "Running was the clever choice. I don't blame you.", next = "BACK", reply = "That's generous of you, though it doesn't stop me feeling like a coward every time I pass the gate, but I'll try to hear it your way.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -235,7 +235,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "I think anyone would, for gnomish secrets are the finest in the world, and since Gnomeregan fell they're nearly all we have left! Forgive me, I'm being dramatic again, but some of those plans are the only copies, and I'd sooner lose my beard." },
+        { id = "xrogue_default", text = "Anyone would, for gnomish secrets are the finest in the world, and since Gnomeregan fell they're nearly all we have left! Forgive me, I'm being dramatic again, but some of those plans are the only copies, and I'd sooner lose my beard." },
       },
       choices = {
         { text = "Your secrets are safe with me, Tinkmaster.", next = "BACK", reply = "Thank you, I knew I could trust you, and I'll sleep much better tonight, unless I start worrying about something else, which I will.", fx = { align = { honor = 1 } } },
@@ -308,7 +308,7 @@ P:NPC {
         { text = "What happened to your city?", next = "city" },
         { text = "Dwarven engineering isn't so bad, Tinkmaster.", next = "k_dwarf", when = { race = "Dwarf" } },
         { text = "What happened to the gnome mages after Gnomeregan fell?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why shouldn't I mention what Gnomeregan sheltered too loudly?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Is it unwise to speak of what Gnomeregan sheltered?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What happened when the troggs reached Gnomeregan, Tinkmaster?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What became of your mechanical hound, Tinkmaster?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Can a machine have something worth praying for, Tinkmaster?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -374,7 +374,7 @@ P:NPC {
         { text = "Would you ever trust a goblin engineer?", next = "opn_goblins" },
         { text = "Making life better is the nobler aim.", next = "BACK", reply = "Exactly what I've always said, and I'll sign you up for the gnomish discipline the moment you're ready, with a little ribbon on top.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "A good explosion solves a lot of problems.", next = "BACK", reply = "It solves them, and then it creates entirely new ones, usually involving the ceiling, but very well, I'll send you to the goblins with my blessing.", fx = { align = { order = -1 }, affinity = -1, trait = { witty = 1 } } },
-        { text = "Why must the choice be permanent?", next = "pledge" },
+        { text = "Must the choice really last for life?", next = "pledge" },
       },
     },
     pledge = {
@@ -569,7 +569,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Leper gnomes, sadly, who were our neighbours once and don't know us now, and some very unhappy machines. Nothing green grows down there anymore, and I doubt it will for a long time." } },
       choices = {
         { text = "Recover your data, then help the lepers too.", next = "BACK", reply = "That's a kind thought, and Ozzie would be grateful, though I'm afraid the lepers rarely let you get near enough to help.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Take the data and seal the place. Some losses can't be mended.", next = "BACK", reply = "Part of me thinks the same, but sealing it means admitting we'll never go home, and I'm not quite ready to sign that form.", fx = { align = { honor = -1 } } },
+        { text = "Take the data and seal the place. Some losses can't be mended.", next = "BACK", reply = "Sensible, yes, but sealing it means admitting we'll never go home, and I'm not quite ready to sign that form.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Most of them, and some don't come back at all, which I write in the ledger beside the data they were sent to fetch. I know it's grim to keep the two together, but I think it's honest, and I'd like the Assembly to read it that way." } },
       choices = {
         { text = "No data is worth a life. I'll heal whoever comes back.", next = "BACK", reply = "Thank you, and I'll write that in the ledger too, beside the names, because it's the kindest thing anyone's said about them in weeks.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The data matters. Gnomeregan's future depends on it.", next = "BACK", reply = "It does, and I tell myself that every day, but I still keep the names beside the data, so I never forget what it cost us.", fx = { align = { light = -1 } } },
+        { text = "The data matters. Gnomeregan's future depends on it.", next = "BACK", reply = "I tell myself that every day, but I still keep the names beside the data, so I never forget what it cost us.", fx = { align = { light = -1 } } },
         { text = "Explain the punch cards instead.", next = "BACK" },
       },
     },
@@ -671,7 +671,7 @@ P:NPC {
         { text = "I've been down there without a team, Castpipe.", next = "k_rogue", when = { race = "Gnome", class = "ROGUE" } },
         { text = "Can you not open the arcane locks yourselves?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What happens if my companion gets irradiated in Gnomeregan?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why do your recovery teams need a warrior, Castpipe?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "What use is a warrior to your recovery teams, Castpipe?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What would a hunter scout in Gnomeregan's tunnels?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "How many of your teams come back hurt, Castpipe?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you send a team down without a paladin, Castpipe?", next = "xapala", when = { class = "PALADIN" } },
@@ -941,7 +941,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "In theory, though the last test melted half my anvil and singed my eyebrows. Still, a mage who understands metal could change everything, and I'd love to try again with someone more careful." } },
       choices = {
         { text = "Then we'll test it carefully, one step at a time.", next = "BACK", reply = "Splendid, and I'll fetch my spare eyebrows, I mean my spare anvil, and we'll proceed very cautiously this time, I promise.", fx = { align = { order = 1 } } },
-        { text = "Melted anvils are a sign of progress, Klockmort.", next = "BACK", reply = "They are, aren't they, and I'm so glad someone else sees it, because Bengus keeps sending me bills for the anvils.", fx = { align = { order = -1 } } },
+        { text = "Melted anvils are a sign of progress, Klockmort.", next = "BACK", reply = "Oh, finally, someone else sees it! Bengus keeps sending me bills for the anvils.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1034,10 +1034,10 @@ P:NPC {
         { text = "What's an essential artificial?", next = "artificial", when = { any = { { questActive = TODO_QUEST("Essential Artificials") }, { questDone = TODO_QUEST("Essential Artificials") } } } },
         { text = "Can you look at my work?", next = "smith", when = { profession = "Blacksmithing" } },
         { text = "Your alloys might make better plate.", next = "k_plate", when = { class = { "WARRIOR", "PALADIN" } } },
-        { text = "Why are Furen's notes so important, Klockmort?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "What makes Furen's notes worth so much, Klockmort?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Could magic really make an alloy stronger than mithril?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Why would you want my broken blades, Klockmort?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why do your rifle barrels keep getting heavier?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "Your rifle barrels seem to get heavier every year, don't they?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Is the greatest invention worth all this searching, Klockmort?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should you test your alloys on living paladins, Klockmort?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What would you build if you found your perfect alloy?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -1114,7 +1114,7 @@ P:NPC {
         { id = "ar_default", text = "A nigh-universal mechanical component! Every tinker and smith in Gnomeregan used them for everything, and in all the panic, not a single one of us remembered to bring any." },
       },
       choices = {
-        { text = "Why need so many?", next = "artificial_why" },
+        { text = "What do you need so many for?", next = "artificial_why" },
         { text = "Panic makes people forget.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -1123,7 +1123,7 @@ P:NPC {
         { id = "aw_default", text = "Experiments! Lots of them, and most will fail, which is the point of experiments. Whoever brings me twelve pushes gnomish research forward by miles." },
       },
       choices = {
-        { text = "Science is worth the risk.", next = "BACK", reply = "It is, and you've said it beautifully, so I'll put you down as an honorary researcher, with a little badge and everything.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Science is worth the risk.", next = "BACK", reply = "Beautifully put! I'll put you down as an honorary researcher, with a little badge and everything.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Experiments should have safeguards.", next = "BACK", reply = "They should, and I've added three new ones since the last experiment, which only melted a very small part of the floor.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
       },
     },

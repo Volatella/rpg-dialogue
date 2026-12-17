@@ -49,7 +49,7 @@ P:NPC {
     },
     lad_watch2 = {
       lines = {
-        { id = "lad_watch2_1", text = "It was, at first, but the Watch is a family whether you want it or not, and Keefer made sure I knew it. She sat with me through my first night on the gate and never said a word, which was exactly what I needed." },
+        { id = "lad_watch2_1", text = "At first, but the Watch is a family whether you want it or not, and Keefer made sure I knew it. She sat with me through my first night on the gate and never said a word, which was exactly what I needed." },
       },
       choices = {
         { text = "Then you're in good company.", next = "BACK" },
@@ -177,7 +177,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Talk to the people you love while you can. I didn't, and I've had years to regret it." } },
     ladimore = {
       { id = "tp_ladimore", text = "Morgan Ladimore was my father, before he was anything else.", next = "father" },
-      { id = "tp_ladimore2", text = "You'll hear a dozen tellings of it in this town. Mine's the shortest, and I'll keep it that way." },
+      { id = "tp_ladimore2", text = "There are a dozen tellings of it in this town. Mine's the shortest, and I'll keep it that way." },
     },
     _none = { { id = "tp_none", text = "I couldn't say. Ask the Commander, or Sirra, if you can stand a long answer." } },
     raven_hill = { { id = "tp_raven_hill", text = "My father's grave is at Raven Hill, and I visit when the dead are quiet, which isn't often. I talk to him there, which I should have done more when he was alive." } },

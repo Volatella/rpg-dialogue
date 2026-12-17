@@ -58,7 +58,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "We hold Nethergarde for the Alliance and the mages, and we keep watch on the Dark Portal in case anything ever tries to come through it again. Most days it's ogres and dust, and most nights it's worse." } },
-      again = { { id = "h_again", text = "Anything else? I'm due back on the wall." } },
+      again = { { id = "h_again", text = "I'm due back on the wall soon, so be quick." } },
       choices = {
         { text = "A soldier who deserts the Portal wall betrays everyone behind it.", next = "BACK", reply = "Aye, and every one of us knows it. That's why the wall still stands.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Better a live deserter than a dead hero on that wall.", next = "BACK", reply = "Maybe, but if we all thought that, the orcs would be in Stormwind by now.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -101,7 +101,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     posting = {
-      lines = { { id = "ps_default", text = "It is, and every soldier here would tell you so, but somebody has to stand between the Portal and Stormwind. My father fought the Horde when they first came through, and I'd not see that happen again." } },
+      lines = { { id = "ps_default", text = "Hard duty, and every soldier here would tell you so, but somebody has to stand between the Portal and Stormwind. My father fought the Horde when they first came through, and I'd not see that happen again." } },
       choices = {
         { text = "That's a duty worth any misery. Stormwind thanks you.", next = "BACK", reply = "Stormwind forgets us, mostly, but I'll take the thanks.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Guarding a dead gate is a waste of good soldiers.", next = "BACK", reply = "Go and explain that to the next demon that walks out of the Scar.", fx = { align = { order = -1 } } },
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn their holds. Teach them to fear us.", next = "BACK", reply = "Aye, I'd like to see it. If we ever get enough men.", fx = { align = { order = -1 } } },
-        { text = "Guard the road. Don't start a war you can't finish.", next = "BACK", reply = "The officer says the same. I suppose he's right.", fx = { align = { order = 1 } } },
+        { text = "Guard the road. Don't start a war you can't finish.", next = "BACK", reply = "Aye, a war we can't finish is the last thing this keep needs.", fx = { align = { order = 1 } } },
       },
     },
     xawake = {
@@ -179,7 +179,7 @@ P:NPC {
         { id = "x8_dread_2", when = { minLevel = 50 }, text = "They have the run of everything we don't stand on, though a {class} of your seasoning could change that. Dreadmaul Hold sits in the northwest and they've taken the old garrison armory on the road, so every supply column has to pass under their noses." },
       },
       choices = {
-        { text = "Why not take the armory back?", next = "x8_dread2" },
+        { text = "Can't you take the armory back?", next = "x8_dread2" },
         { text = "Ogres in an armory. That's an expensive mistake.", next = "x8_dread2" },
         { text = "Leave the ogres. I'd ask about something else.", next = "BACK" },
       },
@@ -296,10 +296,10 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     worn = {
-      lines = { { id = "w_default", text = "They are, and I'll not pretend otherwise to a stranger. Half of them were sent here because someone in Stormwind wanted them out of sight, and they've done better than anyone expected." } },
+      lines = { { id = "w_default", text = "I'll not pretend otherwise to a stranger. Half of them were sent here because someone in Stormwind wanted them out of sight, and they've done better than anyone expected." } },
       choices = {
         { text = "Then give them rest. Exhausted soldiers die.", next = "BACK", reply = "Rest is a luxury I'll give them when the Dreadmaul stop raiding.", fx = { align = { honor = 1 } } },
-        { text = "Push them harder. Discipline holds walls.", next = "BACK", reply = "It does, up to a point. I've found that point twice already.", fx = { align = { honor = -1 } } },
+        { text = "Push them harder. Discipline holds walls.", next = "BACK", reply = "Up to a point. I've found that point twice already.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I tend the wounded of Nethergarde, and I pray over the Portal each night, for whatever good it does. This land was torn by demon magic, and you can feel it in the soil and the air." } },
       again = { { id = "h_again", text = "Is something else troubling you, child?" } },
       choices = {
-        { text = "Even here, beside the Portal, the Light shelters us.", next = "BACK", reply = "It does, though some nights I need you to remind me of it.", fx = { align = { light = 1 } } }, -- dp_stance
+        { text = "Even here, beside the Portal, the Light shelters us.", next = "BACK", reply = "Some nights I need you to remind me of it.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "The Light abandoned this place when the Portal opened.", next = "BACK", reply = "I've heard that said by dying men, and I held their hands anyway. It's still here.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "Can the Light heal this land?", next = "heal" },
         { text = "What wounds do you see most?", next = "wounds" },
@@ -513,7 +513,7 @@ P:NPC {
     nf_shaft = {
       lines = { { id = "nfs_1", text = "The lower shaft, where the seam runs deepest and the rock's rotten with old fel. The timbers there swell and split twice as fast as they should, and I've got half the timber I need, so I'm shoring a mountain with toothpicks." } },
       choices = {
-        { text = "Why is timber so short?", next = "nf_shaft2" },
+        { text = "Is timber really that short here?", next = "nf_shaft2" },
         { text = "I'm a miner. I could look at those supports.", next = "BACK", when = { profession = "Mining" }, reply = "Could you? Then go down and tell me what you see, and if you come back up saying it's fine, I'll know you're lying." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -794,7 +794,7 @@ P:NPC {
         { id = "xxcrystal_0", text = "The old-timers say they make you ill, and the mages want them anyway. Some of us think we should smash them and seal the seam. Others want to sell them to the mages. Which would you do?" },
       },
       choices = {
-        { text = "Seal the seam. Some things belong underground.", next = "BACK", reply = "My gut says the same. I'll talk to the foreman.", fx = { align = { light = 1 } } },
+        { text = "Seal the seam. Some things belong underground.", next = "BACK", reply = "I'd sleep better with it sealed. I'll talk to the foreman.", fx = { align = { light = 1 } } },
         { text = "Sell them. The mages pay well.", next = "BACK", reply = "Aye, and coin's coin. I'll think on it.", fx = { align = { light = -1 } } },
       },
     },
@@ -860,10 +860,10 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "We keep the drills turning in the mines and the machines running in the armoury. The keep needs ore for weapons, and weapons for whatever comes out of the Dark Portal." } },
-      again = { { id = "h_again", text = "Anything else? This valve won't tighten itself." } },
+      again = { { id = "h_again", text = "This valve won't tighten itself, so talk while I work." } },
       choices = {
         { text = "What comes through the Dark Portal?", next = "portal" },
-        { text = "Why gnomes, so far from Ironforge?", next = "gnomes" },
+        { text = "Gnomes, so far from Ironforge?", next = "gnomes" },
         { text = "What's the most useful machine here?", next = "xdrill" },
         { text = "Do the soldiers appreciate your work?", next = "xsoldiers" },
         { text = "What would you build, if funds allowed?", next = "xdream" },

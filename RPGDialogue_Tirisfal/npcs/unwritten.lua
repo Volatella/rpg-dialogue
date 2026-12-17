@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "Your fox is safe with me. Something else, Doreen.", next = "BACK" },
-        { text = "A fox among the dead. That's a good sign.", next = "BACK", reply = "I think so too, though I've learned not to say so too loudly in Brill." },
+        { text = "A fox among the dead. That's a good sign.", next = "BACK", reply = "A good sign, though I've learned not to say so too loudly in Brill." },
       },
     },
     x3_sew = {
@@ -139,7 +139,7 @@ P:NPC {
     returned = {
       lines = { { id = "rt_default", text = "One or two, and they don't visit their own graves. I can't say I blame them, because it's a strange thing to read your name carved in stone and know the mason spelled it wrong." } },
       choices = {
-        { text = "Better to be free than to rot in the ground.", next = "BACK", reply = "Spoken like someone who hasn't tried both. I'll grant you freedom suits me better than the Scourge did.", fx = { align = { order = -1 } } },
+        { text = "Better to be free than to rot in the ground.", next = "BACK", reply = "Have you tried both? I'll grant you freedom suits me better than the Scourge did.", fx = { align = { order = -1 } } },
         { text = "The dead should stay buried.", next = "BACK", reply = "You're standing on the wrong side of the soil to say so, but I take your meaning.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -239,7 +239,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Constance Brisboise, apprentice clothier, though the master I apprenticed under is two years dead and not the useful kind of dead. I sell robes and gloves that will keep the rain off, and very little else." } },
-      again = { { id = "h_again", text = "Anything else? I've hems to finish, and the light is going." }, { id = "h_again2", text = "Well? The hems won't wait forever, and neither will I." } },
+      again = { { id = "h_again", text = "The light is going and the hems aren't done, but go on." }, { id = "h_again2", text = "Well? The hems won't wait forever, and neither will I." } },
       choices = {
         { text = "A clothier should cut her cloth to fit the customer, not the price.", next = "BACK", reply = "Just so. My master taught me that before he died, and I mean the useful kind of teaching.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cut the robes short and charge for the full length.", next = "BACK", reply = "And have them flap about the ankles of every mage in Brill? No, I'll cut them true.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "The old kingdom deserved to fall.", next = "BACK", reply = "There's a sharp tongue. I might have liked you, before.", fx = { align = { order = -1 } } },
-        { text = "Lordaeron was worth something. It's worth remembering.", next = "BACK", reply = "It was, and I remember every stitch of it.", fx = { align = { order = 1 } } },
+        { text = "Lordaeron was worth something. It's worth remembering.", next = "BACK", reply = "Every stitch of it, and I remember them all.", fx = { align = { order = 1 } } },
       },
     },
     xbuyers = {
@@ -420,7 +420,7 @@ P:NPC {
     corpses = {
       lines = { { id = "co_default", text = "Down into the Apothecarium, in carts with blankets over them. I'd not lose sleep over it, except I don't sleep and so I think about it rather a lot." } },
       choices = {
-        { text = "The Society serves the Dark Lady. That's enough for me.", next = "BACK", reply = "You'll go far in the Undercity, and I mean that as a warning as much as praise.", fx = { align = { order = 1 } } },
+        { text = "The Society serves the Dark Lady. That's enough for me.", next = "BACK", reply = "That attitude goes far in the Undercity, and I mean that as a warning as much as praise.", fx = { align = { order = 1 } } },
         { text = "Someone should be watching the Society.", next = "BACK", reply = "Someone is, {class}. Just don't say so in front of an apothecary.", fx = { align = { order = -1 } } },
       },
     },
@@ -521,7 +521,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "I was a shepherd on the hills above Brill. Elise kept the house and the bees, and I kept the sheep, and we had a slow, good life. Then the grain came. She went first, and she didn't stay down." } },
       choices = {
-        { text = "Why keep a grave for someone who left it?", next = "yrise" },
+        { text = "You keep a grave for someone who left it?", next = "yrise" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -542,7 +542,7 @@ P:NPC {
         { id = "h_default", text = "Sahvan. The rest of the name I took after I woke, because the one I was born with belonged to a softer man." },
         { id = "yh_human", when = { race = "Human" }, text = "Sahvan. You're living, and human, and I'll try not to stare. My wife had hair your colour, once, and the rest of my name I took after I woke." },
       },
-      again = { { id = "h_again", text = "Anything else? We're nearly at the gate, and I'll stop at the stone again." } },
+      again = { { id = "h_again", text = "We're nearly at the gate, and I'll stop at the stone again." } },
       choices = {
         { text = "What was your wife's name?", next = "xname" },
         { text = "Why walk so much?", next = "xwalkwhy" },
@@ -584,7 +584,7 @@ P:NPC {
     },
     xthere = {
       lines = {
-        { id = "xt1", text = "I think she's in the Plaguelands, in some rotting army under a banner of bone, and I think one day I'll find her. What I'll do then, I haven't decided." },
+        { id = "xt1", text = "She's in the Plaguelands, I'd wager, in some rotting army under a banner of bone, and one day I'll find her. What I'll do then, I haven't decided." },
       },
       choices = {
         { text = "Set her free. Put her down yourself.", next = "BACK", reply = "That's the kindness I've been telling myself I'm brave enough for.", fx = { align = { light = 1 } } },
@@ -811,7 +811,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else you need pointed at? I know Brill better than its own maps." } },
       choices = {
         { text = "What's the Gallows' End like?", next = "xinn" },
-        { text = "Why do you help newcomers?", next = "xwhy" },
+        { text = "You help every newcomer? What's in it for you?", next = "xwhy" },
         { text = "Any advice for a new Forsaken?", next = "xnew", when = { race = "Scourge" } },
         { text = "A living visitor. Am I safe here?", next = "xliving", when = { race = "Orc" } },
         { text = { normal = "Where should I go first?", polite = "Where would you suggest I go first?", blunt = "Where do I go?" }, next = "where" },
@@ -860,7 +860,7 @@ P:NPC {
       },
       choices = {
         { text = "Kindness is wasted on the dead.", next = "BACK", reply = "Perhaps, but we have so little else to spend our time on.", fx = { align = { light = -1 } } },
-        { text = "Kindness is what keeps us from being Scourge.", next = "BACK", reply = "I think so too, and I'm glad you said it aloud.", fx = { align = { light = 1 } } },
+        { text = "Kindness is what keeps us from being Scourge.", next = "BACK", reply = "Yes, and I'm glad you said it aloud, because so few here will.", fx = { align = { light = 1 } } },
       },
     },
     xnew = {
@@ -932,7 +932,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "A farmer's son from Hillsbrad. I joined the Lordaeron army too late to save anything. When the Argent Dawn formed, I took their tabard because it was the only banner left that fought the dead and not the living." } },
       choices = {
-        { text = "The Argent Dawn's discipline is what holds the plague back.", next = "BACK", reply = "It is, and it's why we've lasted where the Crusade has rotted from within. Discipline, and the Light.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The Argent Dawn's discipline is what holds the plague back.", next = "BACK", reply = "Discipline, and it's why we've lasted where the Crusade has rotted from within. Discipline, and the Light.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Fight the Scourge any way you can, Dawn's rules or no.", next = "BACK", reply = "Any way you can, aye, until your way gets a comrade killed. Our rules exist for a reason.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do the Scarlets ever try to recruit you?", next = "yscarlet" },
         { text = "I have another question for you.", next = "BACK" },
@@ -955,9 +955,9 @@ P:NPC {
         { id = "h_default", key = true, text = "The Argent Dawn sent us to watch the roads where the plague spills over. We don't care whose banner you march under, only that you're no friend of the Scourge." },
         { id = "yh_scourge", when = { race = "Scourge" }, text = "Forsaken. The Dawn stands with any who fight the Scourge. Speak, and I'll listen, though I'll keep my sword where it is." },
       },
-      again = { { id = "h_again", text = "Anything else? I'd rather talk with my eyes on the road, if it's all the same to you." } },
+      again = { { id = "h_again", text = "I'd rather talk with my eyes on the road, if it's all the same to you." } },
       choices = {
-        { text = "Why does the Dawn guard Tirisfal?", next = "xwhy" },
+        { text = "What is the Dawn guarding Tirisfal from?", next = "xwhy" },
         { text = "Do you trust the Forsaken?", next = "xtrust" },
         { text = "I'm a paladin. I'd serve the Dawn.", next = "xpal", when = { class = "PALADIN" } },
         { text = "What is the Argent Dawn?", next = "dawn" },
@@ -1009,7 +1009,7 @@ P:NPC {
       },
       choices = {
         { text = "The Forsaken are allies against the Scourge. Trust them.", next = "BACK", reply = "Perhaps. The Dawn will judge them by their deeds.", fx = { align = { light = -1 } } },
-        { text = "The dead are the dead. Watch them closely.", next = "BACK", reply = "I do, and I'll keep doing it, Light forgive me.", fx = { align = { light = 1 } } },
+        { text = "The dead are the dead. Watch them closely.", next = "BACK", reply = "Closely, and I'll keep doing it, Light forgive me.", fx = { align = { light = 1 } } },
       },
     },
     xpal = {

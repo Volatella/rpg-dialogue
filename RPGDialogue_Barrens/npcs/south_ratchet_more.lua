@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "w5_grain_l", text = "Mulgore barley, when the Thunder Bluff caravans make it through, and Durotar sorghum when they don't. It's the water that gives me grief. The oases used to be sweet, but since the trouble in the Wailing Caverns I boil every bucket three times before it goes near a barrel." } },
       choices = {
         { text = "Is the oasis water truly unsafe?", next = "w5_grain2" },
-        { text = "Mulgore barley is the best there is.", next = "BACK", when = { race = "Tauren" }, reply = "It is, friend, and I'd brew with nothing else if the road let me. Tell your kin to send more." },
+        { text = "Mulgore barley is the best there is.", next = "BACK", when = { race = "Tauren" }, reply = "Best there is, friend, and I'd brew with nothing else if the road let me. Tell your kin to send more." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -184,13 +184,13 @@ P:NPC {
           text = "Superb, superb, and just as I was about to lose my job, too! Gazlowe got his port and never even knew it went walkin', and that's what I call a sound investment, friend." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it quick, the next ship's due and the boom's still wobbly." },
+        { id = "h_again", text = "Make it quick, the next ship's due and the boom's still wobbly." },
         { id = "h_again2", text = "Talk to me, pal, time's money and I'm runnin' a deficit." },
         { id = "h_again3", text = "Still here, pal? Good, good, I say, stand right there, you're blockin' the foreman's view of the pile." },
       },
       choices = {
         { text = "Who is Mad Magglish?", next = "magglish" },
-        { text = "Why does one bottle of port matter so much?", next = "port" },
+        { text = "How can one bottle of port matter so much?", next = "port" },
         { text = "How does this crane work?", next = "crane" },
         { text = "Does Gazlowe know what happened?", next = "gazlowe" },
         { text = "That's a great deal of broken crate for one morning.", next = "crates" },
@@ -258,7 +258,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     docks = {
-      lines = { { id = "do_default", text = "It does, I say, every crate! Booty Bay ships in on the tide, Dizzywig counts it, I lift it, and it's on a cart to Orgrimmar or the Crossroads by noon. The Horde's whole supply of nails comes through this hook, pal. Ya like bein' indoors? Thank a crane operator." } },
+      lines = { { id = "do_default", text = "Every crate, I say, every crate! Booty Bay ships in on the tide, Dizzywig counts it, I lift it, and it's on a cart to Orgrimmar or the Crossroads by noon. The Horde's whole supply of nails comes through this hook, pal. Ya like bein' indoors? Thank a crane operator." } },
       choices = {
         { text = "And when the crane is down?", next = "docks2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -344,7 +344,7 @@ P:NPC {
         { text = "What is that machine?", next = "apparatus" },
         { text = "Who sent the last five thieves?", next = "zando" },
         { text = "What's aboard the Tide Razor?", next = "ship" },
-        { text = "Why do they call you Wretched?", next = "name" },
+        { text = "How did you come by the name Wretched?", next = "name" },
         { text = "Robbing pirates sounds like a short career.", next = "career" },
         { text = "You fence, you invent, you recruit. Who's the customer?", next = "customer" },
         { text = "I'm a rogue. What do you take off the top?", next = "cut", when = { class = "ROGUE" } },

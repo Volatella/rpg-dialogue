@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened in the crash?", next = "crash" },
-        { text = "Why are the beasts so big out here?", next = "beasts" },
+        { text = "Are the beasts always this big out here?", next = "beasts" },
         { text = "I didn't expect a tauren tracker at a goblin raceway.", next = "why" },
         { text = "How do you track on salt?", next = "track", when = { class = { "HUNTER", "DRUID" } } },
         { text = "I'll take the work.", next = "BUSINESS" },

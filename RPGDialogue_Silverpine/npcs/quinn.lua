@@ -148,7 +148,7 @@ P:NPC {
     renferrel = {
       lines = { { id = "re_default", text = "I trust that he means well, and that his potions are very interesting to him. Whether they're interesting to my leg is another question." } },
       choices = {
-        { text = "Why does he keep using hearts?", next = "renferrel_hearts" },
+        { text = "Hearts again? What does he use them for?", next = "renferrel_hearts" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

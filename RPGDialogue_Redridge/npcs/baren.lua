@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "I'll get them back, and take a little extra.", next = "BACK", reply = "I'll not ask what extra means, and I'll not want to know. Just bring the rowboat, and I'll tell the whole dock who did it.", fx = { align = { honor = -1 } } },
         { text = "Your nets and your boat, nothing more.", next = "BACK", reply = "An honest thief, now there's something I'll write in my book. The lads will hardly believe it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Why have the murlocs moved inland?", next = "inland" },
+        { text = "Is it true the murlocs are moving inland?", next = "inland" },
       },
     },
     xmage = {
@@ -129,7 +129,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, on my docks. Mind the loose planks, and if your water spirits can keep the murlocs off my boats, I'll owe you a drink." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'd say the tide's out, but it's a lake, so nothing's ever out. Ask away." },
+        { id = "h_again", text = "I'd say the tide's out, but it's a lake, so nothing's ever out. What's on your mind?" },
         { id = "h_again2", text = "The boats can count themselves for a minute. What is it?" },
       },
       choices = {

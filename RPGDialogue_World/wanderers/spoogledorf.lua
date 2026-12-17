@@ -152,7 +152,7 @@ P:NPC {
         { id = "gd_default", text = "Four young ones and me. A warrior who argues with doors, a rogue who's always somewhere else, a priest who prays more than she heals, and a hunter with a bad-tempered cat called Biscuit. I keep two ledgers for them: one for coin, one for promises. Neither has ever balanced." },
       },
       choices = {
-        { text = "Why call it Uber Town?", next = "guild_name" },
+        { text = "Uber Town? What does that mean?", next = "guild_name" },
         { text = "Two ledgers?", next = "guild_ledger" },
         { text = "How do the four of them get along?", next = "guild_priest" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -171,7 +171,7 @@ P:NPC {
       choices = {
         { text = "Buy it fair or build it. Taking empty land invites trouble.", next = "BACK", reply = "That's my thinking too, and I'll tell the young ones a seasoned adventurer said so, which ought to count for more than an old gnome's grumbling.", fx = { align = { order = 1 } } },
         { text = "If no one's living there, it's yours for the taking.", next = "BACK", reply = "That's just what the young ones say, and I suppose they'll be glad to hear you agree, but I'd want to know whose grandmother's house it was before I moved in.", fx = { align = { order = -1 } } },
-        { text = "Why not just join a town that already exists?", next = "BACK", fx = { trait = { skeptical = 1 } } },
+        { text = "Wouldn't it be easier to join a town that already exists?", next = "BACK", fx = { trait = { skeptical = 1 } } },
       },
     },
     guild_ledger = {

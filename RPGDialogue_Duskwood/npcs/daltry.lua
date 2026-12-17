@@ -43,7 +43,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "It does, and I keep it, and every week I strike a few names off for reasons I'd rather not write. The Night Watch is mostly farmers with borrowed swords, so a trained arm on the roll would be a fine change." } },
+      lines = { { id = "xwarcl_default", text = "I keep it, and every week I strike a few names off for reasons I'd rather not write. The Night Watch is mostly farmers with borrowed swords, so a trained arm on the roll would be a fine change." } },
       choices = {
         { text = "Put my name on it. I'll stand with the Watch.", next = "BACK", reply = "Gladly, and I'll write it neatly, which is the closest thing to bravery I possess. The commander will be very pleased to have a real fighter on the roll.", fx = { align = { order = 1 } } },
         { text = "Keep my name off it. I fight for my own reasons.", next = "BACK", reply = "As you like; I'll leave the line blank and say nothing. Just don't end up in my other ledger, the one with the wolves in it.", fx = { align = { order = -1 } } },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Let me guess: you've come to tell me the spirits know where my missing persons went. I'd mark them found, presumed spirit, if it helped." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a drawer open, so I may as well help." },
+        { id = "h_again", text = "I've a drawer open, so I may as well help." },
         { id = "h_again2", text = "Yes? Do mind the ink, though." },
       },
       choices = {

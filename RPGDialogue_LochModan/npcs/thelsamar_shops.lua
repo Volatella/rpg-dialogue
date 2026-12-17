@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Aye, when the weather over the loch is turnin', an' they're right every time. I never force a bird that refuses, for a gryphon that doesnae want tae fly will find a way tae land ye in the water." } },
       choices = {
         { text = "A trained gryphon should fly when it's ordered.", next = "BACK", reply = "Ordered? Ye've no' flown a gryphon in a storm, then. I've had a bird refuse the sky an' watched the lightning hit the very ledge we'd have crossed.", fx = { align = { order = 1 } } },
-        { text = "Wise of you. A beast's instinct deserves that respect.", next = "BACK", reply = "It does, an' it's kept me alive through two wars. I'd trust a gryphon's nose for weather over any dwarf's almanac.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Wise of you. A beast's instinct deserves that respect.", next = "BACK", reply = "That instinct's kept me alive through two wars. I'd trust a gryphon's nose for weather over any dwarf's almanac.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should deal with the Dragonmaw.", next = "BACK", reply = "Someone should, an' I'd lend them my best bird for it. Until then, we fly high an' fast.", fx = { align = { order = 1 }, trait = { brave = 1 }, learn = { "dragonmaw" } } },
-        { text = "Better to fly around trouble than into it.", next = "BACK", reply = "It is, an' it's what my birds do best. Every rider who's ever cursed me for the long way round is still alive tae do it.", fx = { align = { order = -1 }, trait = { cautious = 1 }, learn = { "dragonmaw" } } },
+        { text = "Better to fly around trouble than into it.", next = "BACK", reply = "Around it, always, an' my birds are good at it. Every rider who's ever cursed me for the long way round is still alive tae do it.", fx = { align = { order = -1 }, trait = { cautious = 1 }, learn = { "dragonmaw" } } },
       },
     },
 
@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "A mace or two, an' mail light enough tae lift yer arms in. A shaman once told me my hammer rang truer near the loch, an' I laughed, an' then I moved my anvil nearer the water anyway. I'll no' say it helped, an' I'll no' say it didnae." } },
       choices = {
         { text = "A smith's skill matters more than where his anvil stands.", next = "BACK", reply = "Ye'd think so, an' I did too, till I moved the anvil. Now I'll no' say either way.", fx = { align = { order = 1 } } },
-        { text = "Listen to the loch, Morhan. The old ways know things.", next = "BACK", reply = "I do, these days, though I'll deny it if ye tell the mountaineers. Ye'll no' catch me movin' the anvil back, put it that way.", fx = { align = { order = -1 } } },
+        { text = "Listen to the loch, Morhan. The old ways know things.", next = "BACK", reply = "These days I do, though I'll deny it if ye tell the mountaineers. Ye'll no' catch me movin' the anvil back, put it that way.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -264,8 +264,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Anyone wi' ears, an' I've talked mountaineers out o' their coats an' intae better ones before they'd finished sayin' no. I'll no' try it on a druid, though, for I suspect the bear would win the argument." } },
       choices = {
-        { text = "Honest advice sells better than clever talk.", next = "BACK", reply = "It does, an' I'm glad tae hear a druid say it. I'll stick tae the honest kind wi' ye, then.", fx = { align = { honor = 1 } } },
-        { text = "A good tongue is just another tool of the trade.", next = "BACK", reply = "It is, an' I've a fine one, so mind I dinnae talk ye intae more than ye came for.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Honest advice sells better than clever talk.", next = "BACK", reply = "Good tae hear a druid say it. I'll stick tae the honest kind wi' ye, then.", fx = { align = { honor = 1 } } },
+        { text = "A good tongue is just another tool of the trade.", next = "BACK", reply = "An' I've a fine one, so mind I dinnae talk ye intae more than ye came for.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "Respect to the forge, then. I'll stay out.", next = "BACK", reply = "Thank ye, an' I'll no' forget the courtesy. My forge has a temper as bad as mine.", fx = { align = { order = 1 } } },
         { text = "Honest heat is only slow heat, Morhan.", next = "BACK", reply = "Slow heat's honest heat, an' a blade knows the difference. Keep yer fire, an' I'll keep mine.", fx = { align = { order = -1 } } },
-        { text = "Why do they call you Coppertongue?", next = "name" },
+        { text = "Coppertongue? There must be a story behind that.", next = "name" },
       },
     },
     xapriest = {
@@ -388,7 +388,7 @@ P:NPC {
         { id = "tb_default", text = "I'd rather the mountaineers didnae need my mail, aye. Every coat I sell is one more dwarf walkin' intae trouble, an' I've buried a few o' my customers." },
       },
       choices = {
-        { text = "Your mail keeps more of them alive than not.", next = "BACK", reply = "They do, an' I tell myself so every night. Thank ye for sayin' it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Your mail keeps more of them alive than not.", next = "BACK", reply = "I need tae hear that some nights. Thank ye for sayin' it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A trade is a trade. Don't think on it.", next = "BACK", reply = "Easy tae say, an' hard tae do when ye've buried the customers. I think on it anyway.", fx = { align = { light = -1 } } },
       },
     },
@@ -577,7 +577,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you two should work together.", next = "BACK", reply = "Work together? Vidra would rather eat her own sausages raw. Though I'd try her pork pie, if she ever offered.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "A friendly rivalry keeps you both sharp.", next = "BACK", reply = "It does, an' it keeps the mountaineers fed besides. She'll never admit it, but she needs me.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "A friendly rivalry keeps you both sharp.", next = "BACK", reply = "Keeps the mountaineers fed besides. She'll never admit it, but she needs me.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
 
@@ -714,7 +714,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Enough that I count my picks when they come back. Some come back wi'out their owners, carried by a friend, an' I give those back tae the families, free." } },
       choices = {
         { text = "That's a kind thing, Karm. They'll remember it.", next = "BACK", reply = "I hope so. It's the least I can do, an' the most, some days.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A pick is a pick, Karm. Sell it again.", next = "BACK", reply = "It is, an' I've a shelf o' them I could. But a pick that went home wi' a dead miner goes back tae his kin.", fx = { align = { light = -1 } } },
+        { text = "A pick is a pick, Karm. Sell it again.", next = "BACK", reply = "I've a shelf o' them I could sell. But a pick that went home wi' a dead miner goes back tae his kin.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Karm.", next = "BACK" },
       },
     },
@@ -746,7 +746,7 @@ P:NPC {
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "These hills must hold good ore somewhere.", next = "where" },
-        { text = "Why isn't it safe?", next = "safe" },
+        { text = "What's out there that makes it unsafe?", next = "safe" },
         { text = "What brings you to Thelsamar?", next = "why" },
         { text = "A good pick opens more than rock, I find.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do you stock anything for a mage?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },

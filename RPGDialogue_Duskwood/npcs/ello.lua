@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_stocks_default", text = "Darkshire cares about one prisoner in that place, and the rest may rot or riot as they please. Dextren Ward sold our dead to a necromancer and I sentenced him for it, and the House of Nobles took him from us on a point of law, which I have not forgiven and do not intend to." } },
       choices = {
-        { text = "The law is the law, my lord, even when it's slow.", next = "BACK", reply = "It is, and I serve it, though my patience grows thin while the House debates. Darkshire is still a loyal town, whatever my mood suggests.", fx = { align = { order = 1 } } },
+        { text = "The law is the law, my lord, even when it's slow.", next = "BACK", reply = "I serve it, my lord or no, though my patience grows thin while the House debates. Darkshire is still a loyal town, whatever my mood suggests.", fx = { align = { order = 1 } } },
         { text = "Darkshire's justice should be Darkshire's, whatever the House says.", next = "BACK", reply = "Careful, friend, such talk has hanged better men than either of us. Though I'll confess I've had the same thought on long nights.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "What would you have done with Ward?", next = "xcl_stocks2" },
       },
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "I've considered every road to Stormwind's ear, including the less respectable ones, and I'm ashamed to say I've written to people I'd never have dined with. If you have such a road, I won't ask what it costs you." } },
       choices = {
         { text = "I'll use the proper channels, my lord.", next = "BACK", reply = "I'd expect nothing less, and I'm glad of it. The respectable roads are slow, but they're still roads.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Shadows open doors that petitions don't.", next = "BACK", reply = "They do, I suppose, and I've no right to judge after what I've tried. I'll not ask what doors, and I'll be grateful if they open.", fx = { align = { honor = -1 } } },
+        { text = "Shadows open doors that petitions don't.", next = "BACK", reply = "I suppose so, and I've no right to judge after what I've tried. I'll not ask what doors, and I'll be grateful if they open.", fx = { align = { honor = -1 } } },
         { text = "What does Darkshire need from Stormwind?", next = "need" },
       },
     },
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Such places need the Kirin Tor's oversight.", next = "BACK", reply = "They would be welcome, if Dalaran ever answered my letters either. I've written to them twice.", fx = { align = { order = 1 } } },
         { text = "Some towers are best left to the brave and curious.", next = "BACK", reply = "The brave and curious seem to go up that pass and stay there. Do come back down, mage, if you can.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Why won't Stormwind send an army?", next = "army" },
+        { text = "Surely Stormwind could send an army?", next = "army" },
       },
     },
     xlock = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Darkshire need?", next = "need" },
-        { text = "Why won't Stormwind send soldiers?", next = "army" },
+        { text = "Has Stormwind sent no soldiers at all?", next = "army" },
         { text = "Tell me about the Night Watch.", next = "watch" },
         { text = "What does the council actually decide?", next = "council" },
         { text = "Who is this Embalmer?", next = "embalmer", when = { questDone = TODO_QUEST("Translation to Ello") } },
@@ -394,7 +394,7 @@ P:NPC {
       },
       choices = {
         { text = "He should have hanged.", next = "BACK", reply = "Darkshire would agree with you, and I'd sign the order myself. The House of Nobles disagreed, as the House does.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Prison is still punishment.", next = "BACK", reply = "It is, though not the punishment the dead deserve. I'll keep that opinion out of my next letter to the House.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Prison is still punishment.", next = "BACK", reply = "Not the punishment the dead deserve, though. I'll keep that opinion out of my next letter to the House.", fx = { affinity = -1, align = { light = 1 } } },
       },
     },
 
@@ -445,7 +445,7 @@ P:NPC {
           fx = { learn = { "ladimore" } } },
       },
       choices = {
-        { text = "Then the graves need a priest more than ever.", next = "BACK", reply = "They do, and you'd be the first priest up there in years. Go carefully, because the knight doesn't care about your robes.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "Then the graves need a priest more than ever.", next = "BACK", reply = "You'd be the first priest up there in years. Go carefully, because the knight doesn't care about your robes.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Those graves are better left alone now.", next = "BACK", reply = "Perhaps they are, and that's a grief in itself. The families who loved them can't even visit.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -563,8 +563,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are a person of quality, {name}, whatever your birth, and I don't say that of many who come through those doors. You have the bearing of someone who could take a seat on any council." },
-      { id = "rg_2", text = "I think you have done more for this town than every noble house in Stormwind combined. I've half a mind to write them a letter saying so, though I suppose they'd not read that one either." },
+      { id = "rg_1", text = "A person of quality, {name}, whatever your birth, and I don't say that of many who come through those doors. You have the bearing of someone who could take a seat on any council." },
+      { id = "rg_2", text = "Between us, you've done more for this town than every noble house in Stormwind combined. I've half a mind to write them a letter saying so, though I suppose they'd not read that one either." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've served Darkshire as if it were your own home, and you asked nothing grand in return. I find that rather humbling, and I'm not easily humbled, as my kinswoman will tell you." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect proper authority, {name}, even in a town where authority has only ink and paper to show for itself. I can't tell you how refreshing that is." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You have, shall we say, an independent attitude to the proprieties. I'd disapprove more if you hadn't done Darkshire so much good with it." },
@@ -649,7 +649,7 @@ P:NPC {
       { id = "am_wr", when = { grudge = "wronged" }, text = "A little courtesy would go a long way, and it costs nothing. Address me properly next time, and we'll begin again." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're the sort Stormwind sends us instead of soldiers, and I'm tired of being grateful for it." },
+      { id = "sp_1", text = "Stormwind sends us your sort instead of soldiers, and I'm tired of being grateful for it." },
       { id = "sp_rival", when = { grudge = "rival" }, text = "I think you've taken the Commander's side, as everyone in this town eventually does. Then go and stand on her wall." },
     },
   },

@@ -280,7 +280,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Make it quick; I've recruits to bruise." },
-        { id = "h_again2", text = "You'll have to raise your voice, friend; the hall's loud tonight." },
+        { id = "h_again2", text = "Raise your voice, friend; the hall's loud tonight." },
       },
       choices = {
         { text = "What is the Skybreaker Bulwark?", next = "bulwark" },
@@ -476,7 +476,7 @@ P:NPC {
       },
       choices = {
         { text = "What did this construct do?", next = "construct" },
-        { text = "Why do the Windshapers guard the constructs?", next = "custody" },
+        { text = "Who decided the Windshapers should guard the constructs?", next = "custody" },
         { text = "Didn't a magister take parts from one?", next = "belathaan" },
         { text = "Is Hanaa Nightwind your kin?", next = "hanaa" },
         { text = "There's an old construct wandering Windfield Orchard.", next = "orchard" },
@@ -510,8 +510,8 @@ P:NPC {
         { id = "p2_default", text = "Would you throw a gift into the lake because it's grown inconvenient? Some of my own order say we should strip the broken ones and be done with it, and some say every one should be mended, whatever it costs, and I've never been able to choose." },
       },
       choices = {
-        { text = "Mend every one you can. They're the spirits' gifts.", next = "BACK", reply = "My heart says so, and it's good to hear it said by someone else. I'll keep my tools out.", fx = { affinity = 2, align = { order = 1 }, trait = { pious = 1 } } },
-        { text = "Strip the broken ones. Keep the working ones alive.", next = "BACK", reply = "My head says so, most mornings, and I'll not pretend it's wrong. It still feels like betrayal.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Mend every one you can. They're the spirits' gifts.", next = "BACK", reply = "Gifts, yes, and it's good to hear someone else call them that. I'll keep my tools out.", fx = { affinity = 2, align = { order = 1 }, trait = { pious = 1 } } },
+        { text = "Strip the broken ones. Keep the working ones alive.", next = "BACK", reply = "Sensible, and I'll not pretend it's wrong. It still feels like betrayal.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -546,7 +546,7 @@ P:NPC {
     },
     belathaan2 = {
       lines = {
-        { id = "b2_default", text = "I think we frightened a man who'd done something foolish, and someone far worse finished him. His mother was one of us, you know. I didn't wish him dead, only away from my constructs, and I'm sorry those turned out to be so close together." },
+        { id = "b2_default", text = "We frightened a man who'd done something foolish, as far as I can tell, and someone far worse finished him. His mother was one of us, you know. I didn't wish him dead, only away from my constructs, and I'm sorry those turned out to be so close together." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -822,7 +822,7 @@ P:NPC {
     },
     w8_hard2 = {
       lines = {
-        { id = "w8_hard2_a", text = "I do, and I teach anyone who'll sit still for an hour, so the next time someone falls on a road, there's a friend beside them who knows what to do. That's the whole of my work, really, making more of me." },
+        { id = "w8_hard2_a", text = "What I can is teach, so I teach anyone who'll sit still for an hour, and the next time someone falls on a road, there's a friend beside them who knows what to do. That's the whole of my work, really, making more of me." },
         { id = "w8_hard2_pr", when = { class = "PRIEST" }, text = "Please do, and don't mind if they flinch, because the only priests they ever knew wore grey. Start with the children by the hearth, and then come and teach me how you do it, because I'd love to know." },
       },
       choices = {
@@ -1033,7 +1033,7 @@ P:NPC {
       },
     },
     windshapers = {
-      lines = { { id = "ws_default", text = "I think a great deal of them, as people. It is their notion that we owe the spirits a debt that I cannot abide, since the spirits left us of their own accord and we survived without them." } },
+      lines = { { id = "ws_default", text = "A great deal of them, as people. It is their notion that we owe the spirits a debt that I cannot abide, since the spirits left us of their own accord and we survived without them." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xmage = {
@@ -1205,7 +1205,7 @@ P:NPC {
       },
     },
     earth = {
-      lines = { { id = "ea_default", text = "It is, and my mother never understood it. But someone has to know the rock we live on, and lately I think that matters more than ever, with the isle drifting and nobody sure what holds it together." } },
+      lines = { { id = "ea_default", text = "Odd enough that my mother never understood it. But someone has to know the rock we live on, and lately I think that matters more than ever, with the isle drifting and nobody sure what holds it together." } },
       choices = {
         { text = "Has the Earthen Ring told you anything?", next = "earth2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1348,7 +1348,7 @@ P:NPC {
       big = true,
       lines = { { id = "or_default", text = "They already do, between you and me, though nobody would call it that. Each order asks my students what the other is saying, and I tell them to answer politely and say nothing useful. Do you think I'm wrong?" } },
       choices = {
-        { text = "Spying on our own kin is beneath us.", next = "BACK", reply = "Spoken like someone who's never been lied to by kin. Still, I hope you keep that.", fx = { align = { honor = 1 } } },
+        { text = "Spying on our own kin is beneath us.", next = "BACK", reply = "You've never been lied to by kin, then. Still, I hope you keep that.", fx = { align = { honor = 1 } } },
         { text = "Know your rival. It's only sense.", next = "BACK", reply = "Now you sound like one of mine. Don't let the elders hear you say it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1361,7 +1361,7 @@ P:NPC {
       },
     },
     xwar = {
-      lines = { { id = "xw_default", text = "They do, until one of my students gets them out of an ambush they walked into with their shields up. Tell Seena's lot I'll still be here when they need me, which they will." } },
+      lines = { { id = "xw_default", text = "Until one of my students gets them out of an ambush they walked into with their shields up. Tell Seena's lot I'll still be here when they need me, which they will." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xsi7 = {
@@ -1420,10 +1420,10 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Belarysa Moonveil. From up here you can see every trainer in the hall and every student who thinks they aren't being watched, and I find it more instructive than any lesson." },
       },
-      again = { { id = "h_again", text = "Anything else? I'll be on this bench watching the doors whether you ask or not." } },
+      again = { { id = "h_again", text = "I'll be on this bench watching the doors whether you ask or not." } },
       choices = {
         { text = "What have you seen from up here?", next = "seen" },
-        { text = "Why not train down there yourself?", next = "why" },
+        { text = "You don't train down there yourself?", next = "why" },
         { text = "Your knees? Did you serve with the Peacekeepers?", next = "past" },
         { text = "Which of the trainers below is the best?", next = "trainers" },
         { text = "And what do students get up to when unwatched?", next = "gossip" },
@@ -1553,7 +1553,7 @@ P:NPC {
     },
     news2 = {
       big = true,
-      lines = { { id = "n2_default", text = "I think they're both too proud to share a table, and the rest of us pay for it. My husband sides with the High Order and I side with the Windshapers, and we've managed to stay married, so it can be done." } },
+      lines = { { id = "n2_default", text = "They're both too proud to share a table, and the rest of us pay for it. My husband sides with the High Order and I side with the Windshapers, and we've managed to stay married, so it can be done." } },
       choices = {
         { text = "The High Order. We have to stand on our own.", next = "BACK", reply = "You and my husband would get on. Don't tell him I said so.", fx = { align = { order = 1 } } },
         { text = "The Windshapers. We owe the spirits more respect.", next = "BACK", reply = "Thank you! I'll quote you at supper.", fx = { align = { order = -1 } } },
@@ -1680,7 +1680,7 @@ P:NPC {
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What's the secret to good leather?", next = "secret" },
         { text = "Jolee Brightmeadows buys from you, doesn't she?", next = "jolee" },
-        { text = "Why sell from your home, rather than the market?", next = "home" },
+        { text = "You sell from your home, rather than the market?", next = "home" },
         { text = "What's turned the beasts wild?", next = "wild" },
         { text = "Your prices are steep, Emerii.", next = "prices" },
         { text = "I'll bring you clean hides, I promise.", next = "xhunter", when = { class = "HUNTER" } },
@@ -1728,7 +1728,7 @@ P:NPC {
       },
     },
     wild2 = {
-      lines = { { id = "w2_default", text = "I think a beast doesn't turn on the hand that fed it without good reason, and I think we don't know the reason. That's not a satisfying answer, but it's the honest one, and I'd rather be honest than satisfying." } },
+      lines = { { id = "w2_default", text = "A beast doesn't turn on the hand that fed it without good reason, and we don't know the reason. That's not a satisfying answer, but it's the honest one, and I'd rather be honest than satisfying." } },
       choices = {
         { text = "Who would know, if anyone?", next = "wild3" },
         { text = "Can we turn to something else?", next = "BACK" },

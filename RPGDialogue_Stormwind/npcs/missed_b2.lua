@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "What's it like, keeping a tavern for mages?", next = "mages" },
         { text = "Angus thinks he's the reason people come?", next = "angus" },
-        { text = "Why the Blue Recluse?", next = "name" },
+        { text = "How did the Blue Recluse get its name?", next = "name" },
         { text = "Does Erich really bring in customers?", next = "x_erich" },
         { text = "Mages should pay for the damage they cause.", next = "x_stance" },
         { text = "A dwarf would want stronger ale than this.", next = "x_dwarf", when = { race = "Dwarf" } },
@@ -74,7 +74,7 @@ P:NPC {
         { id = "x_erich_l0", text = "He does, more than I'd admit to his face, friend, which is why I keep him on the lawns. He promises the moon and I serve them a stew, and somehow they come back for both." },
       },
       choices = {
-        { text = "Why did you give him that job?", next = "x_erich2" },
+        { text = "That job of his, was it your doing?", next = "x_erich2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -114,11 +114,11 @@ P:NPC {
     },
     e3_tips = {
       lines = {
-        { id = "e3_tips_l0", text = "They do, and I keep them in a jar under the counter, because I've learned not to spend anything that might still be enchanted. There's a copper in there that's warm to the touch, a button that hums on rainy days, and a coin from Dalaran nobody in the city will take." },
+        { id = "e3_tips_l0", text = "Strange is the word. I keep them in a jar under the counter, because I've learned not to spend anything that might still be enchanted. There's a copper in there that's warm to the touch, a button that hums on rainy days, and a coin from Dalaran nobody in the city will take." },
         { id = "e3_tips_l1", when = { class = "MAGE" }, text = "They do, and your colleagues are the worst for it, begging your pardon. I've a copper in a jar that's always warm, a button that hums on rainy days, and a Dalaran coin no merchant in the city will take, and I'd be glad if you'd tell me which of them is dangerous." },
       },
       choices = {
-        { text = "Why won't anyone take the Dalaran coin?", next = "e3_tips2" },
+        { text = "Nobody will take the Dalaran coin?", next = "e3_tips2" },
         { text = "A humming button sounds harmless enough.", next = "BACK" },
       },
     },
@@ -587,7 +587,7 @@ P:NPC {
         { id = "x_stance_l0", text = "The shop needs coin, and the guard pays slowly. But I've turned away a man I was sure rode with the Defias, and Osric said I was a fool." },
       },
       choices = {
-        { text = "You were right to refuse him.", next = "BACK", reply = "I think so, though the purse was heavy.", fx = { align = { honor = 1 } } },
+        { text = "You were right to refuse him.", next = "BACK", reply = "I'd do it again, though the purse was heavy.", fx = { align = { honor = 1 } } },
         { text = "Coin is coin. What he does with it isn't your affair.", next = "BACK", reply = "That's Osric's view, and he says it louder than you.", fx = { align = { honor = -1 } } },
       },
     },
@@ -623,7 +623,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Langstons buy mail from you?", next = "q7_nb2" },
-        { text = "Customers standing straight are easier to fit.", next = "BACK", reply = "They are, and I've Master Wood to thank for that, though I'll not tell him." },
+        { text = "Customers standing straight are easier to fit.", next = "BACK", reply = "Much easier, and I've Master Wood to thank for that, though I'll not tell him." },
       },
     },
     q7_nb2 = {

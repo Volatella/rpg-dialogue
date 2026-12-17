@@ -170,7 +170,7 @@ P:NPC {
         { text = "The Timbermaw call me friend.", next = "timbermaw", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } } },
         { text = "My people are kin to yours, I've heard.", next = "tauren_og", when = { race = "Tauren" } },
         { text = "Can someone who carries what I carry help heal the land?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Why hunt the coursers at all?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "What does the Circle want with the coursers?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What do the Ruins of Eldarath need from a healer, Ogtinc?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Some creatures here must deserve the blade, Ogtinc.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "The ghosts in the ruins seem troubled, Ogtinc.", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
@@ -187,7 +187,7 @@ P:NPC {
           text = "Yes. I left my tribe to serve the Circle, because the Circle is fighting the sickness that took my people. The druids did not ask what I had been, only what I would do, and I have been answering that question ever since." },
       },
       choices = {
-        { text = "Why did you leave your tribe?", tag = "Persuade", next = "tribe",
+        { text = "You left your tribe? What happened?", tag = "Persuade", next = "tribe",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "DRUID", "PRIEST" } }, { reputation = { faction = "Timbermaw Hold", min = "friendly" } } } } },
           fail = { next = "tribe_fail", fx = { affinity = -1 } } },
         { text = "What sickness took your people?", next = "who_sickness" },
@@ -243,7 +243,7 @@ P:NPC {
     coursers_names = {
       lines = { { id = "cn_default", text = "If there were, I would have found it. So I give each one I must take a name, and say it to the wind at night, so that something remembers them besides the salve." } },
       choices = {
-        { text = "The needs of the many come first.", next = "BACK", reply = "They do, and Ogtinc knows it, and Ogtinc still names them. The many are made of ones.", fx = { affinity = -1, align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "The needs of the many come first.", next = "BACK", reply = "Ogtinc knows, and Ogtinc still names them. The many are made of ones.", fx = { affinity = -1, align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Then I'll take only what we need.", next = "BACK", reply = "Ogtinc thanks you, and the coursers would thank you if they could. Only what we need.", fx = { affinity = 2, align = { order = -1 }, trait = { kind = 1 } } },
       },
     },
@@ -253,7 +253,7 @@ P:NPC {
         { id = "ci_default", text = "A restorative salve for Felwood, made by the old formula: one part poison and two parts cure. The coursers give the first cure, the Highborne dead give the poison, and the last cure is the hardest of all to win." },
       },
       choices = {
-        { text = "Why use poison at all?", next = "circle_poison" },
+        { text = "Does poison sit well with you, Ogtinc?", next = "circle_poison" },
         { text = "There must be one cure left to find.", next = "circle_drake" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -301,8 +301,8 @@ P:NPC {
       },
       choices = {
         { text = "The Light heals all wounds, even the land's.", next = "BACK", reply = "Ogtinc would like to believe it, and perhaps it does. The land will not mind whose light mends it.", fx = { affinity = 2, align = { light = 2 } } },
-        { text = "I'll help, but this is the Circle's work, not the Light's.", next = "BACK", reply = "It is, and Ogtinc thanks you all the same. The work does not care who claims it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Why does the Circle need a priest?", next = "priest_why" },
+        { text = "I'll help, but this is the Circle's work, not the Light's.", next = "BACK", reply = "Ogtinc thanks you all the same. The work does not care who claims it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Surely the Circle has druids enough without a priest?", next = "priest_why" },
         { text = "I'm ready to begin, Ogtinc.", next = "priest_path" },
       },
     },
@@ -568,7 +568,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Only for the names on my list, and the list grows every season. I'm a Stormwind man and I was raised to the Light, but if your loa, or whatever the Forsaken pray to, will take a few of those names off my hands, I won't argue." } },
       choices = {
         { text = "Give me the names, and I'll say the words.", next = "BACK", reply = "Thank you, friend, truly. I'll write them out for you, and you can say them however your people say them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fools who hunt dragons dig their own graves.", next = "BACK", reply = "They do, and I tell them so before they go. But someone should say their names, all the same.", fx = { align = { light = -1 } } },
+        { text = "Fools who hunt dragons dig their own graves.", next = "BACK", reply = "I tell them so before they go. But someone should say their names, all the same.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -636,7 +636,7 @@ P:NPC {
         { text = "Why shouldn't a warrior hunt dragons, Peter?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Have hunters brought you dragonscale before?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Does it trouble you, working the hides of dragons?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why offer condolences to a shaman, Peter?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Condolences to a shaman, Peter? What for?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The dragons can't think much of demons, Peter.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Farewell, Peter.", next = "END" },
       },
@@ -846,7 +846,7 @@ P:NPC {
         { text = "Funny. A goblin hired by elves, robbed by elves.", next = "gnome_kj", when = { race = "Gnome" } },
         { text = "Did the elves steal your equipment?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "The elf mages seem to have wanted something from you.", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why stay in Azshara after the elves turned on you?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "You stayed in Azshara, even after the elves turned on you?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you want vengeance on the elves, Kim'jael?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Why didn't you fight the elves yourself, Kim'jael?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "How did you lose all your equipment, Kim'jael?", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -869,7 +869,7 @@ P:NPC {
     hired_rage = {
       lines = { { id = "hr_default", text = "Isn't it? You can't trust an elf, partner, I always say, I said it before and I'll say it again. Well, I said it after, mostly, but that's when it counts, and that's when the invoice goes out." } },
       choices = {
-        { text = "Betrayal deserves payback.", next = "BACK", reply = "It does, partner, it does, and Kim'jael is just the goblin to collect. With your help, of course, at reasonable rates.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Betrayal deserves payback.", next = "BACK", reply = "Now you're talking, partner, and Kim'jael is just the goblin to collect. With your help, of course, at reasonable rates.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A bargain's a bargain. They should've paid.", next = "BACK", reply = "They should've, and I'll tell 'em so, from a safe distance. A contract's a contract, partner.", fx = { affinity = 1, align = { honor = 1 } } },
       },
     },
@@ -986,7 +986,7 @@ P:NPC {
         { id = "wbl_default", text = "Gladly, and I'll put my bosun beside you, because he's the only one of my crew who can still swing an axe straight. The naga come up out of the surf at night, so stand with your back to the fire and your eyes on the waves." },
       },
       choices = {
-        { text = "I'll hold until your crew is safe.", next = "BACK", reply = "You'll have my thanks for it, and my bosun's. We'll hold together until dawn.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "I'll hold until your crew is safe.", next = "BACK", reply = "Then you have my thanks, and my bosun's. We'll hold together until dawn.", fx = { align = { honor = 1 }, affinity = 2 } },
         { text = "Better to strike their camp before they come.", next = "BACK", reply = "Bold, and maybe right, but I can't spare the crew for it. If you go, go with my blessing.", fx = { align = { honor = -1 } } },
       },
     },
@@ -995,7 +995,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Food and water would be a blessing, and a fireball for the next naga raid would be better still. My sailors are tough, but they're tired, and every hand that helps us is one less lamp I have to light." } },
       choices = {
         { text = "I'll help your crew however I can.", next = "BACK", reply = "Thank you, and the crew will remember it. Every hand helps us get home.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your crew is your responsibility, Captain.", next = "BACK", reply = "They are, and I carry them every hour. But I'd hoped for a little help, all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Your crew is your responsibility, Captain.", next = "BACK", reply = "I carry them every hour. But I'd hoped for a little help, all the same.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll see what I can do.", next = "BACK" },
       },
     },
@@ -1005,7 +1005,7 @@ P:NPC {
       choices = {
         { text = "I'll get it back quietly.", next = "BACK", reply = "Thank you, and quietly is best. The passengers will be grateful, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What's in those crates you won't discuss?", next = "BACK" },
-        { text = "Tell your passengers they owe me.", next = "BACK", reply = "They do, and I'll tell them so, though I can't promise they'll pay. Most of them lost everything.", fx = { align = { order = -1 } } },
+        { text = "Tell your passengers they owe me.", next = "BACK", reply = "I'll tell them so, though I can't promise they'll pay. Most of them lost everything.", fx = { align = { order = -1 } } },
       },
     },
     xhcast = {
@@ -1013,7 +1013,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Every hour, because I chose the course that brought us past the naga, and I light a lamp for every sailor who didn't make it ashore. A priest of any faith could tell me it wasn't my fault, and I still wouldn't believe it." } },
       choices = {
         { text = "Grief is a burden we can share. Let me help.", next = "BACK", reply = "Thank you, and I'll take that kindness gladly. I haven't said their names aloud since the wreck.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then carry it. Guilt keeps a captain sharp.", next = "BACK", reply = "It does, and I'll carry it. But it's a heavy thing, and some nights I'd like to set it down.", fx = { align = { light = -1 } } },
+        { text = "Then carry it. Guilt keeps a captain sharp.", next = "BACK", reply = "I'll carry it. But it's a heavy thing, and some nights I'd like to set it down.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1049,7 +1049,7 @@ P:NPC {
         { text = "What cargo did the naga take?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You seem to blame yourself for the Horizon Scout, Captain.", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Could a hunter help hold your barricade, Captain?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why are your sailors so afraid, Captain?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Your sailors look terrified, Captain. What happened?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "I'll stand with your crew if they come.", next = "END", fx = { affinity = 1, trait = { brave = 1 } } },
       },
     },
@@ -1276,7 +1276,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Anythin' else, before the naga notice the noise?" } },
       choices = {
-        { text = "Why does Tymor want rubbings?", next = "tymor" },
+        { text = "Tymor wants rubbings? Of the ruins?", next = "tymor" },
         { text = "Aren't the naga a danger here?", next = "naga" },
         { text = "Tell me about your flying machine.", next = "machine" },
         { text = "She must be running on something powerful, Xiggs.", next = "machine_eng", when = { profession = "Engineering" } },
@@ -1297,7 +1297,7 @@ P:NPC {
       lines = { { id = "t_default", fx = { learn = { "highborne" } },
         text = "The Highborne left runes all over Eldarath, with their rules for magic carved right into the stone for anyone to read. Tymor's mad for the stuff, the League wants to know what the old elves knew, and I owe Tymor a favour, so here I am." } },
       choices = {
-        { text = "Why do you owe him a favour?", next = "tymor_favour" },
+        { text = "How did you come to owe him a favour?", next = "tymor_favour" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

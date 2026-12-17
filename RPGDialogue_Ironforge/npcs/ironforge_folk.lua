@@ -93,7 +93,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I think anythin' that tells folk tae be kind tae each other gets along fine, whatever name it answers to. The priests'll argue the details, but I've never seen a sermon stop a trogg." } },
+      lines = { { id = "xdruid_default", text = "Anythin' that tells folk tae be kind tae each other gets along fine wi' me, whatever name it answers to. The priests'll argue the details, but I've never seen a sermon stop a trogg." } },
       choices = {
         { text = "Every faith that guards the weak walks the same road.", next = "BACK", reply = "That's how I see it. The priests up the stair could stand tae hear it from one o' Elune's folk more often.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Elune is not the Light, and the difference matters.", next = "BACK", reply = "Maybe it does, an' I'll no' pretend tae know the moon as well as ye do, but I've never yet seen a difference that stopped a kindness.", fx = { align = { order = 1 } } },
@@ -369,7 +369,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "I think coin is coin, and the children need it badly. What worries me is the children, who've seen enough of shadows already, so give if you like, but give quietly." },
+      lines = { { id = "xlock_default", text = "Coin is coin, and the children need it badly. What worries me is the children, who've seen enough of shadows already, so give if you like, but give quietly." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think coin is coin, and the children need it badly, though I'd rather your demon didn't watch me drop it in the box, if it's all the same to you. What worries me is the children, who've seen enough of shadows already, so give if you like, but don't ever bring that thing near the orphanage." },
       },
       choices = {
@@ -409,7 +409,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I'd heard there were some now. The children in Stormwind would never believe me, so I suppose I'll have to bring them one of you someday." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've time, plenty of it, and a cart that won't fill." },
+        { id = "h_again", text = "Stay a while. I've time, plenty of it, and a cart that won't fill." },
         { id = "h_again2", text = "I'll be here, friend, as the whole of Ironforge will tell you, for another month at least." },
       },
       choices = {
@@ -482,7 +482,7 @@ P:NPC {
     },
     refugee = {
       lines = {
-        { id = "rf_default", text = "You'll know where most of mine come from, then. Lordaeron's children came south with nothing, and some of them still have nothing but us." },
+        { id = "rf_default", text = "Then you know where most of mine come from. Lordaeron's children came south with nothing, and some of them still have nothing but us." },
       },
       choices = {
         { text = "Thank you for them.", next = "BACK", reply = "Thank you for saying it, and I'll tell them a traveller remembered them, because they don't hear that nearly often enough.", fx = { affinity = 2, align = { light = 1 } } },
@@ -568,7 +568,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It's the only kind I'm any good at, so I hope so. Every blade I make goes to someone defending something, and I like to think the Light sees the care in that." } },
       choices = {
         { text = "Honest work done well is worship enough.", next = "BACK", reply = "My father used to say the same, standing in this very cold, and I'm glad to hear it from someone outside the Church.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "A blade is still a blade, whatever prayer goes into it.", next = "BACK", reply = "It is, and I'd never pretend otherwise, but I'd rather the blade that defends somebody was made with care, and care is a kind of prayer.", fx = { align = { honor = -1 } } },
+        { text = "A blade is still a blade, whatever prayer goes into it.", next = "BACK", reply = "I'd never pretend otherwise, but I'd rather the blade that defends somebody was made with care, and care is a kind of prayer.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -669,7 +669,7 @@ P:NPC {
       choices = {
         { text = "What kind of man was he?", next = "verigan_who" },
         { text = "Then I'll remember him.", next = "BACK", reply = "Then he'd be glad, and so am I, because a name remembered is the best memorial a good man could ask for.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Names fade, however many things you put them on.", next = "BACK", reply = "They do, eventually, but not while I'm alive to keep stamping his on my hammers, so I'll keep reminding people as long as I can.", fx = { align = { light = -1 } } },
+        { text = "Names fade, however many things you put them on.", next = "BACK", reply = "Eventually, but not while I'm alive to keep stamping his on my hammers, so I'll keep reminding people as long as I can.", fx = { align = { light = -1 } } },
       },
     },
     verigan_who = {
@@ -717,7 +717,7 @@ P:NPC {
         { id = "dp_default", text = "My wife. She keeps our farm on the Westfall coast while I'm up here, with the Defias prowling the Longshore. She writes that she's killed a few, and I believe her." },
       },
       choices = {
-        { text = "Why leave her alone?", next = "daphne_why" },
+        { text = "You left her all on her own?", next = "daphne_why" },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "defias", "westfall" } } },
       },
     },
@@ -733,7 +733,7 @@ P:NPC {
       },
       choices = {
         { text = "The Order's loss.", next = "BACK", fx = { affinity = 2 } },
-        { text = "You serve it anyway.", next = "BACK", reply = "I do, I suppose, in my way, and it's kind of you to see it, though I still feel the cold more than any paladin ever should.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You serve it anyway.", next = "BACK", reply = "In my way, I suppose, and it's kind of you to see it, though I still feel the cold more than any paladin ever should.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your father's forge mattered more than any vow would have.", next = "BACK", reply = "Mother said so, and I believe her most days, though I still wonder now and then what the vow would have been like.", fx = { align = { order = -1 } } },
       },
     },

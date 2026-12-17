@@ -111,7 +111,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listenin', hic, or at least one ear is, an' it's the better one." },
       },
       choices = {
-        { text = "Why did Aerie Peak let you go?", next = "grounded" },
+        { text = "What happened between you and Aerie Peak?", next = "grounded" },
         { text = "Something must have happened in the swamp.", next = "swamp" },
         { text = "Tell me about your brews.", next = "brews" },
         { text = "What's the elf next door selling?", next = "gilveradin" },

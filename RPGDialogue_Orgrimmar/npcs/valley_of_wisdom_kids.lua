@@ -100,7 +100,7 @@ P:NPC {
       },
     },
     mgh_thrall = {
-      lines = { { id = "mgh_thrall_l", text = "I think so! There was somebody really big talking to the shamans by the fire, and he had a hammer bigger than me, and he looked right at me and he didn't even look angry. Mogra says it was only a guard, but Mogra wasn't there, so she doesn't get to say." } },
+      lines = { { id = "mgh_thrall_l", text = "Maybe! There was somebody really big talking to the shamans by the fire, and he had a hammer bigger than me, and he looked right at me and he didn't even look angry. Mogra says it was only a guard, but Mogra wasn't there, so she doesn't get to say." } },
       choices = {
         { text = "If he had a hammer like that, it may well have been him.", next = "BACK", reply = "I knew it! I'm telling Mogra you said so, and she has to believe a grown-up.", fx = { affinity = 1 } },
         { text = "I'll let you get back to your war.", next = "BACK" },
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you win this game?", next = "rules" },
-        { text = "Why are you in charge?", next = "charge" },
+        { text = "Who decided you were in charge?", next = "charge" },
         { text = "Do you want to be a warrior when you're grown?", next = "grown" },
         { text = "Who else plays the game?", next = "players" },
         { text = "Why is this patch Ashenvale?", next = "board" },
@@ -507,7 +507,7 @@ P:NPC {
     grandma_camps = {
       lines = { { id = "gc_default", fx = { learn = { "internment" } }, text = "She says everybody was tired all the time, and sad, and nobody knew why, and the shamans had all forgotten how to talk to the spirits. Then the Warchief came, and he remembered, and she says that's when she knew things would be all right." } },
       choices = {
-        { text = "Why had the shamans forgotten?", next = "grandma_lesson" },
+        { text = "How could the shamans have forgotten?", next = "grandma_lesson" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -605,7 +605,7 @@ P:NPC {
         { id = "br_h_again2", text = "Nobody's moving till Migi finishes arguing, so you can ask whatever you want." },
       },
       choices = {
-        { text = "Why play the night elves?", next = "br_elves" },
+        { text = "You chose to play the night elves?", next = "br_elves" },
         { text = "Migi says you and Thra argue about the rocks.", next = "br_rocks" },
         { text = "Do trees really walk, Brog?", next = "br_trees" },
         { text = "Puk says the wind talks to him.", next = "br_wind" },
@@ -781,7 +781,7 @@ P:NPC {
           text = "I'm Thra, and I made up the war, mostly, and you're an orc, so you'd be good at it. We've a perfect spot behind the Hold for the figures, but nothing to sit on except the dirt, and it's horrible." },
       },
       again = {
-        { id = "th_h_again", text = "Anything else? I've got lots more ideas if you want one." },
+        { id = "th_h_again", text = "I've got lots more ideas if you want one!" },
         { id = "th_h_again2", text = "What is it? Quick, before Mogra changes something." },
       },
       choices = {
@@ -800,7 +800,7 @@ P:NPC {
       lines = { { id = "th_ne_l", text = "Rocks! Medium ones, smooth enough to sit on when we need a rest, and maybe a flat one for a table, so the figures don't get trodden into the Barrens. There are lots out the front of Grommash Hold, but they're too heavy for us, and Puk tried and nearly squashed his foot." },
       },
       choices = {
-        { text = "Why not just sit in the dirt?", next = "th_need2" },
+        { text = "Couldn't you just sit in the dirt?", next = "th_need2" },
         { text = "How many rocks do you need?", next = "th_need2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -810,7 +810,7 @@ P:NPC {
       choices = {
         { text = "Children ought to learn to make do.", next = "th_need3", reply = "Making do is what we've been doing, and look at Migi's knees.", fx = { align = { order = 1 } } },
         { text = "A good camp needs good seats. Fair enough.", next = "th_need3", reply = "That's exactly what I said! You understand war camps.", fx = { align = { order = -1 } } },
-        { text = "Why a spare for Brog?", next = "th_need3" },
+        { text = "Brog gets a spare one? How come?", next = "th_need3" },
       },
     },
     th_need3 = {
@@ -854,7 +854,7 @@ P:NPC {
       big = true,
       lines = { { id = "th_mo2_l", text = "Brog says that too, and he says I should make a rule that the one with the ideas is in charge. But Mogra's better at telling people what to do, and I'm better at thinking of things, so isn't it best if we both do what we're good at?" } },
       choices = {
-        { text = "Yes. Each to their own strength, like a good warband.", next = "BACK", reply = "I think so too! Mogra can shout, and I'll think, and Migi can charge, and Puk can heal everybody.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Yes. Each to their own strength, like a good warband.", next = "BACK", reply = "Right! Mogra can shout, and I'll think, and Migi can charge, and Puk can heal everybody.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Whoever has the ideas should hold the reins.", next = "BACK", reply = "Maybe, but if I said so, Mogra would shout for a week. I'll keep it as a secret rule.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

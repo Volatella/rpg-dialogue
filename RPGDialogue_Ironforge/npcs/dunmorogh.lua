@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I'll take the spark tonight, gladly. Still, picture me a month from now, up a mountain with damp flint and no mage in sight. I'd sooner burn my fingers on flint than lean on magic I can't take with me." } },
       choices = {
         { text = "That's wise. A traveller should rely on their own hands.", next = "BACK", reply = "It is! A spark from a friend is lovely, but a spark I can strike myself is what keeps me alive out here.", fx = { align = { order = 1 } } },
-        { text = "Magic is a tool like any other. Use what works.", next = "BACK", reply = "It is, I suppose, and I'll use yours tonight with thanks, but tomorrow I'll be up a mountain alone with my flint, so I'll keep practising.", fx = { align = { order = -1 } } },
+        { text = "Magic is a tool like any other. Use what works.", next = "BACK", reply = "I suppose so, and I'll use yours tonight with thanks, but tomorrow I'll be up a mountain alone with my flint, so I'll keep practising.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave your camp as I found it.", next = "BACK", reply = "Good, then you're welcome at my fire any night, and I'll judge you a better guest than the trogg, which isn't saying much but it's true.", fx = { align = { order = 1 } } },
-        { text = "I'll leave my fires as I please.", next = "BACK", reply = "You'll not be welcome back, friend, because a fire left burning out here has taken more lives than the Frostmane ever have.", fx = { align = { order = -1 } } },
+        { text = "I'll leave my fires as I please.", next = "BACK", reply = "Then don't come back, friend, because a fire left burning out here has taken more lives than the Frostmane ever have.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -138,7 +138,7 @@ P:NPC {
         { text = "I work leather. What can I add?", next = "tent", when = { profession = "Leatherworking" } },
         { text = "I've tracked bears through worse snow than this.", next = "k_hunter", when = { class = "HUNTER" } },
         { text = "Have you ever had your camp robbed out here?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why not let a mage light every fire for you?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "A mage could light every fire for you, couldn't they?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Have you fought the Frostmane trolls yourself, Eric?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What sort of prayers do you want said at your fire, Eric?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you want help keeping this road safe, Eric?", next = "xapala", when = { class = "PALADIN" } },
@@ -366,7 +366,7 @@ P:NPC {
         { text = "Anything for a dwarf who hears the elements?", next = "archaic", when = { race = "Dwarf", class = "SHAMAN" } },
         { text = "Many gnomes must come through the valley now.", next = "k_gnome", when = { race = "Gnome" } },
         { text = "Do the Coldridge recruits not see many mages?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why would a letter cough smoke near me?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Who would get a letter that coughs smoke, Sten?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Where are the troggs troubling the post, Sten?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What's worth hunting near Anvilmar, Sten?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What's the post's worst trouble, Sten?", next = "xapala", when = { class = "PALADIN" } },
@@ -453,7 +453,7 @@ P:NPC {
     },
     dw_first = {
       lines = {
-        { id = "dwf_default", text = "It is, for most of us. Every dwarf o' fightin' age in Khaz Modan comes through this valley sooner or later, freezin' an' green, an' goes out the other side wi' a scar or two an' a story about a trogg. Ye'll have yers by the end o' the week, I'd wager." },
+        { id = "dwf_default", text = "For most of us, it's the first day of everything. Every dwarf o' fightin' age in Khaz Modan comes through this valley sooner or later, freezin' an' green, an' goes out the other side wi' a scar or two an' a story about a trogg. Ye'll have yers by the end o' the week, I'd wager." },
       },
       choices = {
         { text = "I'll come back with a better story than most.", next = "BACK", reply = "That's the spirit, an' I'll hold ye tae it, for I've heard every trogg story there is an' I'd like a new one.", fx = { trait = { brave = 1 } } },
@@ -621,7 +621,7 @@ P:NPC {
         { text = "Do the Frostmane have shamans who speak to the beasts?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Something about me makes your beard itch, Grelin. I can tell.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do the Frostmane witch doctors really speak to spirits, Envoy?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Why do dwarves and trolls hate each other so?", next = "dw_trolls" },
+        { text = "How did the feud between dwarves and trolls begin?", next = "dw_trolls" },
         { text = "I'll deal with the trolls.", next = "END", fx = { affinity = 2, standing = { coldridge = 1 } } },
       },
     },
@@ -1200,7 +1200,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Hang them by their beards, if ye ask me, but nobody does, so I'd settle for gettin' the recipe back an' teachin' them it's no' theirs. They've no right tae our ale, an' they've no taste either, so they'd ruin it anyway." } },
       choices = {
         { text = "Get it back fairly, and let the guards do the hanging.", next = "BACK", reply = "Fairly, aye, ye're right, an' I'll let the guards have their fun, but I'd still like tae see the look on their faces when they lose it.", fx = { align = { order = 1 } } },
-        { text = "Thieves who steal from honest dwarves deserve a hard lesson.", next = "BACK", reply = "They do, an' I'll be glad tae see them get it, so go an' teach it, an' bring me back the recipe while ye're at it.", fx = { align = { order = -1 } } },
+        { text = "Thieves who steal from honest dwarves deserve a hard lesson.", next = "BACK", reply = "Hard as an anvil, an' I'll be glad tae see them get it, so go an' teach it, an' bring me back the recipe while ye're at it.", fx = { align = { order = -1 } } },
         { text = "Back to the ribs, Ragnar.", next = "BACK" },
       },
     },
@@ -1210,7 +1210,7 @@ P:NPC {
         { id = "xmage_default", text = "Improve it? Thunder Ale's been brewed the same way since my grandfather's day, an' no gnome or mage has ever made it better, though plenty have tried. Bring me boar ribs instead, for I'm short a supplier an' long on hungry customers." },
       },
       choices = {
-        { text = "Fair. Tradition makes the best ale.", next = "BACK", reply = "Spoken like a proper Kharanos drinker, an' ye'll have the first mug o' the next batch, I mean, ye'll have my thanks along wi' it.", fx = { align = { order = 1 } } },
+        { text = "Fair. Tradition makes the best ale.", next = "BACK", reply = "A drinker after my own heart! Ye'll have the first mug o' the next batch, I mean, ye'll have my thanks along wi' it.", fx = { align = { order = 1 } } },
         { text = "A little frost wouldn't hurt it, Ragnar.", next = "BACK", reply = "Frost, in Thunder Ale? I'll have ye know my grandfather would rise from his grave tae box yer ears, an' I'd hold yer arms for him.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -1268,7 +1268,7 @@ P:NPC {
         { text = "I cook. Will you share the recipe?", next = "cookrecipe", when = { profession = "Cooking" } },
         { text = "Your supplier joined the army? So did half my company.", next = "k_warrior", when = { class = "WARRIOR" } },
         { text = "Have casks gone missing from the distillery?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why worry about my companion and your vats?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Does my companion worry you near the vats?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Would you buy boar ribs from a hunter, Ragnar?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the Thunderbrews really want their ale blessed?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What should be done about the Dark Irons who stole your recipe?", next = "xapala", when = { class = "PALADIN" } },
@@ -1387,7 +1387,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Barleybrews? They say theirs is better.", next = "dw_ale_rival" },
-        { text = "A brew's only as good as the company drinking it.", next = "BACK", reply = "Spoken like a dwarf wi' a heart, an' I'll drink tae it, though I'll add that bad company drinks good ale too, an' I'm glad o' their coin.", fx = { affinity = 1 } },
+        { text = "A brew's only as good as the company drinking it.", next = "BACK", reply = "I'll drink tae that, though I'll add that bad company drinks good ale too, an' I'm glad o' their coin.", fx = { affinity = 1 } },
         { text = "Let me take this another way, Ragnar.", next = "BACK" },
       },
     },

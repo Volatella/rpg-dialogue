@@ -44,7 +44,7 @@ P:NPC {
           text = "Oh! You're Horde, but you're not trying to eat me, so you're the best company I've had all day. I pick for whoever pays, friend, and Mebok Mizzyrix down in Ratchet pays as well as anybody." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Talk quietly, though, because I think they can hear us." },
+        { id = "h_again", text = "Talk quietly, though, because I think they can hear us." },
         { id = "h_again2", text = "I'm listening, and watching the reeds while I do it." },
       },
       choices = {
@@ -108,7 +108,7 @@ P:NPC {
     raptors = {
       lines = { { id = "ra_default", text = "I went a bit further north than I meant to, because the best patches are always just a little further on. Then one raptor turned into three, and three turned into the whole pack, and I've been standing very still ever since." } },
       choices = {
-        { text = "Why not just run for North Point Tower?", next = "raptors_run" },
+        { text = "Is North Point Tower too far to run for?", next = "raptors_run" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -254,7 +254,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about Paval Reethe.", next = "reethe" },
-        { text = "Why did you leave the Guard?", next = "why" },
+        { text = "What happened between you and the Guard?", next = "why" },
         { text = "You wear Theramore's tabard but you're Kul Tiran.", next = "kultiras" },
         { text = "Captain Vimes wants answers from you.", next = "vimes", when = { faction = "Alliance" } },
         { text = "Do you blame Lady Proudmoore, like Reethe does?", next = "kt_jaina" },
@@ -317,7 +317,7 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "Theramore built towers all over this marsh and then couldn't spare the men to hold them. We sat at Lost Point for months on half rations, watching the fog, and one morning we stopped waiting for relief and just stayed." } },
       choices = {
-        { text = "An oath is an oath. You should have held.", next = "BACK", reply = "Spoken like someone who's never eaten swamp turtle three meals running. Still, you're right, and that's the worst of it.", fx = { align = { order = 1 } } },
+        { text = "An oath is an oath. You should have held.", next = "BACK", reply = "Easy to say for someone who's never eaten swamp turtle three meals running. Still, you're right, and that's the worst of it.", fx = { align = { order = 1 } } },
         { text = "Theramore abandoned you first. I don't blame you.", next = "BACK", reply = "You'd be the first who doesn't. Don't say that too loudly in Theramore, though, or they'll find you a tower of your own.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -445,7 +445,7 @@ P:NPC {
     akiris = {
       lines = { { id = "ak_default", text = "Akiris reed, from the coast down south, and it sells here for more than you'd think a bundle of weeds could fetch. Bloads in Booty Bay gathers it, I sell it, and the couriers in between are the reason I'm going grey." } },
       choices = {
-        { text = "Why does a weed sell so well?", next = "akiris_why" },
+        { text = "Who'd pay good coin for a weed?", next = "akiris_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -508,7 +508,7 @@ P:NPC {
     sea = {
       lines = { { id = "se_default", text = "Friends is a strong word. I've got men I'd trust with my rum and not my purse, scattered from Booty Bay to the Baradin coast. Bloads is one of 'em, and the rest are either dead, rich or in irons, and I'd not want to guess the proportions." } },
       choices = {
-        { text = "Why did you leave the sea?", next = "sea2" },
+        { text = "Do you ever miss the sea?", next = "sea2" },
         { text = "Dead, rich or in irons. The privateer's life, I suppose.", next = "sea2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -573,7 +573,7 @@ P:NPC {
         { text = "A horse is a horse. Just pick one.", next = "BACK", reply = "Then go and pick one elsewhere.", fx = { align = { order = -1 } } },
         { text = "Show me the horses.", next = "BUSINESS" },
         { text = "How do you keep horses healthy in a swamp?", next = "swamp" },
-        { text = "Why only sell to Stormwind's friends?", next = "rule" },
+        { text = "You only sell to Stormwind's friends?", next = "rule" },
         { text = "Where do these horses come from?", next = "stock" },
         { text = "A horse is only a beast. I'll pick any.", next = "beast" },
         { text = "Which of your horses would you ride yourself?", next = "favourite" },
@@ -628,7 +628,7 @@ P:NPC {
       big = true,
       lines = { { id = "ru_default", text = "These are the finest steeds you'll find anywhere, and we wouldn't want them in the hands of our enemies. I'm not saying you're an enemy, of course, only that Stormwind decides who's a friend, and I abide by it." } },
       choices = {
-        { text = "That's a sound rule. Trust should be earned.", next = "BACK", reply = "I think so too, though I hate turning away a good rider. Earn their trust, and come back to me.", fx = { align = { order = 1 } } },
+        { text = "That's a sound rule. Trust should be earned.", next = "BACK", reply = "Earned, though I hate turning away a good rider. Earn their trust, and come back to me.", fx = { align = { order = 1 } } },
         { text = "A horse should go to whoever treats it best.", next = "BACK", reply = "My heart says yes, friend, but the kingdom's rules say otherwise. I'll keep to the rules and hope they're right.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
       choices = { { text = "A week of moping. Something else.", next = "BACK" } },
     },
     feed = {
-      lines = { { id = "fd_default", text = "It is, and that's the hardest part of horses on Theramore. The marsh grass is sour and sharp and gives them colic, so I buy oats off the Kul Tiras ships and hay from the farms near the old Shady Rest, when they'll sell it." } },
+      lines = { { id = "fd_default", text = "Farther than you'd think, and that's the hardest part of horses on Theramore. The marsh grass is sour and sharp and gives them colic, so I buy oats off the Kul Tiras ships and hay from the farms near the old Shady Rest, when they'll sell it." } },
       choices = {
         { text = "The Shady Rest burned, I heard.", next = "feed2" },
         { text = "Oats by ship must cost a fortune.", next = "feed2" },
@@ -728,14 +728,14 @@ P:NPC {
           text = "A hunter. I'll keep whatever you leave with me fed, dry and out of the mud, which is more than the marsh will do for it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a cat in the back that needs brushing." },
+        { id = "h_again", text = "Make it quick. I've a cat in the back that needs brushing." },
         { id = "h_again2", text = "Animals don't mind if we talk." },
         { id = "h_again_b1", text = "Something more? The beasts aren't going anywhere, and neither am I." },
         { id = "h_again_b2", text = "This one's finishing her supper, so we've time." },
       },
       choices = {
         { text = "A beast deserves to be brushed and fed.", next = "BACK", reply = "It does. Most folk forget.", fx = { align = { light = 1 } } },
-        { text = "A beast in a pen doesn't need brushing.", next = "BACK", reply = "It does, in this mud. Pay first.", fx = { align = { light = -1 } } },
+        { text = "A beast in a pen doesn't need brushing.", next = "BACK", reply = "In this mud, every one of them does. Pay first.", fx = { align = { light = -1 } } },
         { text = "I need to stable a companion.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "What do people leave with you?", next = "beasts" },
         { text = "How do you keep animals clean in this marsh?", next = "mud" },
@@ -919,7 +919,7 @@ P:NPC {
         { id = "w7_idle_l1", text = "Zulrg sharpens. Zulrg sharpens everything, the axes, the swords, the big sticks, which do not need sharpening, but Zulrg does it anyway. Krak says Zulrg will sharpen Zulrg's own head one day." },
       },
       choices = {
-        { text = "Why sharpen the big sticks?", next = "w7_idle2" },
+        { text = "What are you sharpening those big sticks for?", next = "w7_idle2" },
         { text = "Zulrg works hard.", next = "w7_idle3" },
         { text = "I'd like to talk about something else, Zulrg.", next = "BACK" },
       },
@@ -1066,7 +1066,7 @@ P:NPC {
         { id = "hello_4", when = { questDone = TODO_QUEST("They Call Him Smiling Jim") }, text = "So now you know as much as any of us do. I only hope that Captain Vimes finds whoever lit that fire, for Jim's sake." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? I've an hour before the watch changes." },
+        { id = "hello_again1", text = "Take your time; I've an hour before the watch changes." },
         { id = "hello_again2", text = "I'm listening. It makes the beat go quicker." },
         { id = "hello_again3", text = "Mind the puddle by your left foot, friend; it's deeper than it looks." },
       },
@@ -1103,7 +1103,7 @@ P:NPC {
     },
     w7_off3 = {
       lines = {
-        { id = "w7_off3_l1", text = "It is, but somebody has to carry it, and I'd rather it was me than nobody." },
+        { id = "w7_off3_l1", text = "Somebody has to carry it, and I'd rather it was me than nobody." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1140,7 +1140,7 @@ P:NPC {
     },
     beat = {
       lines = {
-        { id = "beat_default", text = "It is, and I'm glad of it. The lads on the towers get the raptors and the spiders, and I get drunken sailors and the odd lost chicken." },
+        { id = "beat_default", text = "Quiet, and I'm glad of it. The lads on the towers get the raptors and the spiders, and I get drunken sailors and the odd lost chicken." },
       },
       choices = {
         { text = "Do the sailors give you trouble?", next = "beat_sailors" },
@@ -1271,12 +1271,12 @@ P:NPC {
       lines = { { id = "evb_default", text = "Did it, now? Klannoc has his uses, and I've sent him a soldier or two, but I've never put a berserker on these walls. A wall wants men who stay where they're put, and a berserker goes wherever the blood is." } },
       choices = {
         { text = "On a wall, I'd stay where I'm put.", next = "BACK", reply = "You'd be welcome on mine, then. Know which stance is for which day.", fx = { align = { order = 1 } } },
-        { text = "Some fights need a man who goes where the blood is.", next = "BACK", reply = "They do, and those men don't usually see the end of them. I've seen it.", fx = { align = { order = -1 } } },
+        { text = "Some fights need a man who goes where the blood is.", next = "BACK", reply = "Sometimes, but those men don't usually see the end of them. I've seen it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     ev_plate = {
-      lines = { { id = "evp_default", text = "It is, and every soldier in Theramore wears it anyway, because the crocolisks bite through mail and the Brackenwall orcs bring axes. Oil it every night, or the marsh will rust your joints before the Horde gets a chance at them." } },
+      lines = { { id = "evp_default", text = "Madness, and every soldier in Theramore wears it anyway, because the crocolisks bite through mail and the Brackenwall orcs bring axes. Oil it every night, or the marsh will rust your joints before the Horde gets a chance at them." } },
       choices = {
         { text = "Oil every night. I'll remember.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "I'd rather be quick than armoured here.", next = "BACK", reply = "Quick sinks just as fast as slow in this mud. Wear the plate.", fx = { trait = { brave = 1 } } },
@@ -1309,7 +1309,7 @@ P:NPC {
     },
     young = {
       lines = {
-        { id = "young_default", text = "They are, for most were children when Lordaeron fell, and they grew up on this rock hearing about a war they don't remember. They want one of their own, and that's the most dangerous thing about them." },
+        { id = "young_default", text = "Most were children when Lordaeron fell, and they grew up on this rock hearing about a war they don't remember. They want one of their own, and that's the most dangerous thing about them." },
       },
       choices = {
         { text = "What do you tell them?", next = "young_tell" },
@@ -1438,7 +1438,7 @@ P:NPC {
         { id = "w7_pray_l1", text = "For Uther, every night, and for the knights of the Silver Hand who fell at Stratholme and after. For Arthas too, Light help me, though I find it the hardest prayer I say." },
       },
       choices = {
-        { text = "Why pray for Arthas?", next = "w7_pray2" },
+        { text = "You pray for Arthas? After everything?", next = "w7_pray2" },
         { text = "Arthas deserves no prayer.", next = "w7_pray3" },
         { text = "I'd like to talk about something else, Brother.", next = "BACK" },
       },
@@ -1781,7 +1781,7 @@ P:NPC {
         { id = "hello_again3", text = "Don't be shy, friend." },
       },
       choices = {
-        { text = "Gathering without harming the plant is the true art.", next = "BACK", reply = "It is, and you'd be surprised how few people see it. Take a leaf, leave the root, and the marsh will give again next season.", fx = { align = { light = 1 } } },
+        { text = "Gathering without harming the plant is the true art.", next = "BACK", reply = "You'd be surprised how few people see it. Take a leaf, leave the root, and the marsh will give again next season.", fx = { align = { light = 1 } } },
         { text = "Pull the whole plant. It's quicker.", next = "BACK", reply = "Then it won't grow back. Mind the pots.", fx = { align = { light = -1 } } },
         { text = "Teach me herbalism.", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "What's worth picking in the marsh?", next = "picking" },
@@ -1815,7 +1815,7 @@ P:NPC {
     },
     w7_students3 = {
       lines = {
-        { id = "w7_students3_l1", text = "It is, but it's more dangerous to send them out alone after reading a book. Better they learn with me than without me." },
+        { id = "w7_students3_l1", text = "More dangerous to send them out alone after reading a book. Better they learn with me than without me." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1849,7 +1849,7 @@ P:NPC {
     },
     alone = {
       lines = {
-        { id = "alone_default", text = "I do, and Captain Vimes has had words with me about it. But six soldiers in mail frighten off everything, the herbs included, I sometimes think, and one quiet man with a basket walks past a great deal." },
+        { id = "alone_default", text = "Most days, and Captain Vimes has had words with me about it. But six soldiers in mail frighten off everything, the herbs included, I sometimes think, and one quiet man with a basket walks past a great deal." },
       },
       choices = {
         { text = "Has the marsh ever caught you out?", next = "alone_caught" },
@@ -2493,7 +2493,7 @@ P:NPC {
         { text = "A good bow is worth its price in this marsh.", next = "BACK", reply = "It is. The damp rots cheap ones.", fx = { align = { honor = 1 } } },
         { text = "A cheap bow works as well as a dear one.", next = "BACK", reply = "Not here. Look, and be quick.", fx = { align = { honor = -1 } } },
         { text = "Show me your bows.", next = "BUSINESS", when = { faction = "Horde" } },
-        { text = "Why sell bows to ogres at all?", next = "ogres" },
+        { text = "You sell bows to ogres?", next = "ogres" },
         { text = "How do you keep a bow sound in this damp?", next = "damp" },
         { text = "A bow is a coward's weapon.", next = "coward" },
         { text = "What's worth hunting out there?", next = "hunting", when = { class = "HUNTER" } },
@@ -2665,7 +2665,7 @@ P:NPC {
       },
       choices = {
         { text = "What's at Alcaz Prison?", next = "alcaz" },
-        { text = "Why do they call you \"The Pickle\"?", next = "pickle" },
+        { text = "How did you come by the name \"The Pickle\"?", next = "pickle" },
         { text = "SI:7 sends a dwarf? I thought they were all humans.", next = "si7" },
         { text = "That gadget on your knee is gnomish.", next = "gadget" },
         { text = "That rifle's seen some miles.", next = "rifle" },
@@ -2714,7 +2714,7 @@ P:NPC {
     gadget = {
       lines = { { id = "gad_default", text = "Aye, a gnome built it, an' a gnome would've built it twice as complicated as it needed tae be. I've taken out four springs an' it works better than it ever did, though I'll no' tell the gnome." } },
       choices = {
-        { text = "Simple beats clever every time.", next = "BACK", reply = "Spoken like a dwarf, an' I'll drink tae it, when I've somethin' tae drink.", fx = { align = { order = 1 } } },
+        { text = "Simple beats clever every time.", next = "BACK", reply = "Now ye're talkin' like a dwarf, an' I'll drink tae it, when I've somethin' tae drink.", fx = { align = { order = 1 } } },
         { text = "The gnomes might know something you don't.", next = "BACK", reply = "Aye, they might, an' they'd tell ye at great length, too. Still, my way, it doesnae explode.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2827,7 +2827,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Fast now, friend, because I'm billing myself by the hour." },
         { id = "h_again2", text = "I've got a minute, and a minute's cheap today, so spend it." },
-        { id = "h_again3", text = "Anything else? Ask now, because once the walls go up my rates go up with them." },
+        { id = "h_again3", text = "Ask now, because once the walls go up my rates go up with them." },
       },
       choices = {
         { text = "What outpost? I see tents and mud.", next = "outpost" },
@@ -2846,7 +2846,7 @@ P:NPC {
         { id = "o_default", text = "Tents and mud today, pal, but tomorrow it's a dock and a warehouse and an inn with real beds, all of it right here on the south road. We're calling it Mudsprocket, which I'll admit isn't pretty, but it's honest, and the mud was here first." },
       },
       choices = {
-        { text = "Why build here, of all places?", next = "outpost_why" },
+        { text = "A shop out here, between Theramore and Brackenwall?", next = "outpost_why" },
         { text = "Mudsprocket? You could have picked something grander.", next = "outpost_name" },
         { text = "Let's speak of something else, Drazzit.", next = "BACK" },
       },
@@ -2917,7 +2917,7 @@ P:NPC {
       big = true,
       narr = "He stops tapping the stake against his boot for a moment.",
       lines = {
-        { id = "re_default", text = "It is, it really is, and I don't say that just because of what they cost to ship out here. Good kids, both of them, and one of 'em could fix a steam pump blindfolded, and now I've got two empty bunks and a raptor who thinks my crew is a buffet." },
+        { id = "re_default", text = "Terrible, really, and I don't say that just because of what they cost to ship out here. Good kids, both of them, and one of 'em could fix a steam pump blindfolded, and now I've got two empty bunks and a raptor who thinks my crew is a buffet." },
       },
       choices = {
         { text = "I'll kill it for them, not for your bounty.", next = "BACK", reply = "Well, you'll take the bounty anyway, pal, because it's already written down. But thanks, I mean that.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -2990,7 +2990,7 @@ P:NPC {
         { id = "h_healer", when = { any = { { class = "PRIEST" }, { class = "DRUID" }, { class = "SHAMAN" }, { class = "PALADIN" } } }, text = "Gizzix Grimegurgle, the camp medic, and you're a healer, so don't pretend you're not, because I can see it on you. Your sort can close a wound with a word, which is very nice, but I bill by the stitch and I'm out of thread." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it quick, I've got a fella waiting with his foot in a bucket." },
+        { id = "h_again", text = "Make it quick, I've got a fella waiting with his foot in a bucket." },
         { id = "h_again2", text = "I'm listening, friend, and I'm also boiling water, so stand back." },
       },
       choices = {
@@ -3071,7 +3071,7 @@ P:NPC {
         { id = "he_default", text = "Help? Pal, you can heal the whole tent if you like, and I'll even stop talking while you do it, which is a rare gift. Just don't make a habit of it, because if the crew find out a prayer's cheaper than me, I'm out of a job." },
       },
       choices = {
-        { text = "Healing should never cost a thing.", next = "BACK", reply = "Spoken like someone who's never paid for thread, friend. Still, I'll not argue while you're working for free.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Healing should never cost a thing.", next = "BACK", reply = "Never paid for thread, have you, friend? Still, I'll not argue while you're working for free.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll heal them, and you'll owe me one.", next = "BACK", reply = "Now you're talking my language, pal! Put it on the account, and I'll pay you back in stitches.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

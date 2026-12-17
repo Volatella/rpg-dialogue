@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every day I think it, and every day I'm told the Dark Lady's people need me here instead. The Syndicate took my brothers in the very keep where the Warchief was once held prisoner, and I won't rest well until that courtyard is ours." } },
       choices = {
         { text = "Then we go when you're ordered, and not before.", next = "BACK", reply = "You speak like a grunt who has lived long. I hate the waiting, but I would hate a second ambush more.", fx = { align = { order = 1 } } },
-        { text = "Forget orders. Your brothers deserve vengeance now.", next = "BACK", reply = "My heart says the same, every night. But my brothers would not thank me for dying alone in that courtyard a second time.", fx = { align = { order = -1 } } },
+        { text = "Forget orders. Your brothers deserve vengeance now.", next = "BACK", reply = "Every night I want it. But my brothers would not thank me for dying alone in that courtyard a second time.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Krusk.", next = "BACK" },
       },
     },
@@ -100,7 +100,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think any power that once enslaved us could do it again, and Thrall freed us at too high a price to risk it. You may be different from the warlocks of my father's time, but you'll have to prove it, not just tell me." },
+        { id = "xlock_default", text = "Any power that once enslaved us could do it again, and Thrall freed us at too high a price to risk it. You may be different from the warlocks of my father's time, but you'll have to prove it, not just tell me." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think any power that once enslaved us could do it again, and I can feel the old blood stir just standing this close to your demon. Thrall freed us at too high a price to risk it, so you'll have to prove you hold that thing and not the other way round." },
       },
       choices = {
@@ -512,7 +512,7 @@ P:NPC {
         { id = "h_fpaladin", when = { ["not"] = { questDone = TODO_QUEST("Humbert's Sword") }, class = "PALADIN", faction = "Horde" }, text = "A paladin. I'd ask you to bless my borrowed club, only I think it would be wasted on it, and the dwarves of Dun Garok would just steal that too." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm still on watch, technically." },
+        { id = "h_again", text = "I'm still on watch, technically." },
       },
       choices = {
         { text = "The hills are thick with game. Want me to clear some?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
@@ -698,7 +698,7 @@ P:NPC {
           text = "You've been putting Southshore's guards in the dirt, I hear, and doing it close enough to their walls that they can hear the bells. If any of their skulls are still attached, you know where my wall is." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I have nowhere to be." },
+        { id = "h_again", text = "I have nowhere to be." },
         { id = "h_again2", text = "Tell me about the fighting. The most action I've seen this week was a rat in the grain store, and the rat won." },
       },
       choices = {
@@ -709,8 +709,8 @@ P:NPC {
         { text = "You look like you'd rather be out fighting.", next = "post" },
         { text = "Humbert seems to be having a hard time of it.", next = "humbert" },
         { text = "The living Horde find this grim.", next = "living", when = { race = { "Orc", "Tauren", "Troll" } } },
-        { text = "Why do you collect skulls, Samsa?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why won't the apothecaries help with your skulls, Samsa?", next = "xmage", when = { class = "MAGE" } },
+        { text = "What made you start collecting skulls, Samsa?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "The apothecaries won't help with your skulls, Samsa?", next = "xmage", when = { class = "MAGE" } },
         { text = "Do you think hunters really keep trophies, Samsa?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "The dead of these fields should be left in peace.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Would the Light want me collecting skulls for you, Samsa?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -743,7 +743,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "I'm sure they are, and I'm sure you'd enjoy it, but the High Executor wants raids planned, not wandered into. Ask her first, and then go and test them as hard as you like." } },
       choices = {
         { text = "Understood. I'll ask before I strike.", next = "BACK", reply = "Good. Darthalia likes a soldier who asks, and she likes one who comes back even more.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I don't wait for permission to fight humans.", next = "BACK", reply = "You'll answer to the High Executor when you get back, if you get back. Don't say I didn't warn you.", fx = { align = { order = -1 } } },
+        { text = "I don't wait for permission to fight humans.", next = "BACK", reply = "Go, and answer to the High Executor when you get back, if you get back. Don't say I didn't warn you.", fx = { align = { order = -1 } } },
       },
     },
     living = {
@@ -794,7 +794,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I think the orcs there trust a healer, and they won't care what you are as long as you keep them standing. The dead in Tarren Mill can stitch themselves and the living in Hammerfall can't, so go where it counts." } },
+      lines = { { id = "xfpala_default", text = "The orcs there trust a healer, and they won't care what you are as long as you keep them standing. The dead in Tarren Mill can stitch themselves and the living in Hammerfall can't, so go where it counts." } },
       choices = {
         { text = "Then I'll go to Hammerfall. The Horde needs it.", next = "BACK", reply = "Good. The orcs at Hammerfall will be glad of you, and I'll be glad of the quiet.", fx = { align = { order = 1 } } },
         { text = "I'll decide where I'm needed, Tallow, not you.", next = "BACK", reply = "Decide, then, but decide quickly, because the Witherbark don't wait for anybody.", fx = { align = { order = -1 } } },
@@ -852,7 +852,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think anything that keeps an orc alive at Hammerfall belongs there, and I've no sentiment about the rest. The orcs might disagree, given their history, but they're the ones being overrun, so they can argue about it afterward." },
+        { id = "xlock_default", text = "Anything that keeps an orc alive at Hammerfall belongs there, and I've no sentiment about the rest. The orcs might disagree, given their history, but they're the ones being overrun, so they can argue about it afterward." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think anything that keeps an orc alive at Hammerfall belongs there, including the creature lurking at your heel. The orcs will stare at it and mutter about their history, but they're the ones being overrun, so they can argue about it afterward." },
       },
       choices = {
@@ -905,7 +905,7 @@ P:NPC {
       choices = {
         { text = "Honest, at least. I'll prove you wrong.", next = "BACK", reply = "Prove it, then, and I'll admit it. I don't expect to.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Then I'll go when it suits me, not you.", next = "BACK", reply = "Suit yourself. Hammerfall will still be there, and so will the ogres, waiting for you.", fx = { align = { honor = -1 }, affinity = -1 } },
-        { text = "Why not test me here?", next = "why_test" },
+        { text = "Couldn't you test me here?", next = "why_test" },
       },
     },
     why_test = {
@@ -1002,7 +1002,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They mind noise and weight and anyone who grips the harness like it owes them money, so yes, warriors are their least favourite riders. The warriors are also the ones who scream loudest on the way down to the Undercity, which the bats find very satisfying." } },
       choices = {
-        { text = "I'll treat your bats with respect. They're carrying me, after all.", next = "BACK", reply = "They are, and they'll remember it. You'll have a gentle flight, I promise you that.", fx = { align = { honor = 1 } } },
+        { text = "I'll treat your bats with respect. They're carrying me, after all.", next = "BACK", reply = "Bats remember a kind rider. You'll have a gentle flight, I promise you that.", fx = { align = { honor = 1 } } },
         { text = "A mount is a mount. It'll carry me whatever I do.", next = "BACK", reply = "It will carry you, but it may decide to carry you through a tree. Bats remember.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Zarise.", next = "BACK" },
       },
@@ -1014,7 +1014,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "You could try, though {pet} is staring at my bats the way a cat stares at a bird, and the bats are staring back the same way. I'd step between them if I were you, because nobody wins that argument." },
       },
       choices = {
-        { text = "Bats bred and trained in the Undercity serve better.", next = "BACK", reply = "They do, and they know the routes better than I do. Wild bats only know where the next meal is.", fx = { align = { order = 1 } } },
+        { text = "Bats bred and trained in the Undercity serve better.", next = "BACK", reply = "Better, and they know the routes better than I do. Wild bats only know where the next meal is.", fx = { align = { order = 1 } } },
         { text = "Wild beasts are fiercer and freer. I'd take one any day.", next = "BACK", reply = "Take one, then, if you can catch it. Bring it back here and we'll see who bites whom.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1077,7 +1077,7 @@ P:NPC {
           text = "You fell off something tall, didn't you? I can see it in the way you're standing, and my bats would have done the descending for you, more gracefully, for a few coins." },
       },
       again = {
-        { id = "h_again", text = "Anything else? They're restless, and when they're restless they drop things on the roof I'd rather not name." },
+        { id = "h_again", text = "They're restless, and when they're restless they drop things on the roof I'd rather not name." },
       },
       choices = {
         { text = "Do the wind spirits trouble your bats in flight?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1085,7 +1085,7 @@ P:NPC {
         { text = "Show me where I can fly.", next = "BUSINESS" },
         { text = "I'd never have thought to fly on bats.", next = "bats" },
         { text = "I'd hate to be dropped from that height.", next = "drop" },
-        { text = "Why do bats like quiet folk, Zarise?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "Bats prefer quiet folk, Zarise?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Have the bats ever dropped a rude rider, Zarise?", next = "xmage", when = { class = "MAGE" } },
         { text = "Do the bats really mind warriors that much, Zarise?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "I'd like to tame one of your bats, Zarise.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
@@ -1180,7 +1180,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not as often as I'd like, for the living spend more coin than the dead. Your folk are the friendliest of them, and you pay fair and don't stare, and the Deathguards could learn from you." } },
       choices = {
-        { text = "The Horde should stand together, living or dead.", next = "BACK", reply = "I think so too, and I'm glad someone else says it. Come again, and I'll keep the good rope for you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Horde should stand together, living or dead.", next = "BACK", reply = "Not many say so out loud. Come again, and I'll keep the good rope for you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Trust the Forsaken? Not yet, Kayren. Not fully.", next = "BACK", reply = "That's fair, and I'd not trust us fully either, if I were still breathing. Your coin's still welcome.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1257,7 +1257,7 @@ P:NPC {
         { text = "The right shelf looks kept apart from the rest.", next = "shelf" },
         { text = "I'd guess the dead don't buy much.", next = "dead" },
         { text = "Do you sell much to rogues in Tarren Mill, Kayren?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why do candles go so fast in Tarren Mill, Kayren?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Who's burning all the candles in Tarren Mill, Kayren?", next = "xmage", when = { class = "MAGE" } },
         { text = "What do warriors buy from you most, Kayren?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "I've not seen many living Horde in Tarren Mill.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Does a paladin need anything the other dead don't, Kayren?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },

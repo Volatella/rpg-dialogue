@@ -87,7 +87,7 @@ P:NPC {
         { id = "h_again3", text = "You're still here, pal? Then you're either brave or broke, and in Un'Goro those cost about the same." },
       },
       choices = {
-        { text = "Why did you sign on, if you hate it?", next = "why" },
+        { text = "What made you sign on in the first place?", next = "why" },
         { text = "Where do they have you digging?", next = "terror" },
         { text = "What do you think of Dadanga?", next = "dadanga", when = { heardLine = "petra.h_default" } },
         { text = "The Marshals can't know where these bones come from.", next = "marshals", when = { any = { { questActive = TODO_QUEST("Roll the Bones") }, { questDone = TODO_QUEST("Roll the Bones") } } } },
@@ -102,7 +102,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "The pay was good and the brochure was very misleading, pal. It said a land untouched by time, and I thought that meant quiet, not full of lizards that haven't learned they're supposed to be extinct, and there's no refund clause." } },
       choices = {
-        { text = "Why not just leave?", next = "why_leave" },
+        { text = "What's keeping you from leaving?", next = "why_leave" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

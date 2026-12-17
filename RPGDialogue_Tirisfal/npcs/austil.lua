@@ -56,14 +56,14 @@ P:NPC {
       },
       choices = {
         { text = "Sword and shield. Hold the line, then cut.", next = "BACK", when = { class = { "WARRIOR", "PALADIN" } }, reply = "Good. That's how Lordaeron's footmen were taught, and the ones who listened lived long enough to forget it.", fx = { trait = { stern = 1 } } },
-        { text = "Something heavy, swung with both hands.", next = "BACK", reply = "You'll win every fight that's short and lose every one that's long, so see that you make them short.", fx = { trait = { brave = 1 } } },
+        { text = "Something heavy, swung with both hands.", next = "BACK", reply = "That wins every fight that's short and loses every one that's long, so see that you make them short.", fx = { trait = { brave = 1 } } },
         { text = "A spell, drillmaster. I don't need a blade.", next = "BACK", when = { class = { "MAGE", "WARLOCK", "PRIEST" } }, reply = "Carry a dagger anyway, because the spells run out a good while before the Scarlets do." },
         { text = "I'd rather not need one. Is that foolish?", next = "x3_weapon2" },
       },
     },
     x3_weapon2 = {
       lines = {
-        { id = "x3_weapon2_1", text = "Not foolish, only rare, and I've known good soldiers who said the same. Wanting no fight is a fine thing to carry into one, so long as you carry a blade alongside it, because the Scarlets won't ask what you'd rather." },
+        { id = "x3_weapon2_1", text = "Not foolish, only rare. Wanting no fight is a fine thing to carry into one, so long as you carry a blade alongside it, because the Scarlets won't ask what you'd rather." },
       },
       choices = {
         { text = "I'll keep the blade, then. Something else.", next = "BACK" },

@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the Cenarion Circle right to stay neutral?", next = "op_ask" },
-        { text = "Why are the naga on the Zoram Strand?", next = "naga" },
+        { text = "Is it true the naga have taken the Zoram Strand?", next = "naga" },
         { text = "Are we at war with the Horde or not?", next = "horde" },
         { text = "Some in Astranaar want open war with the Warsong.", next = "restraint" },
         { text = "I don't know this Kayneth Stillwind.", next = "kayneth", when = { minLevel = 25 } },

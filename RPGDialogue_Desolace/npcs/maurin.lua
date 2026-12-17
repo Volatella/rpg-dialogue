@@ -108,7 +108,7 @@ P:NPC {
       },
     },
     necro_op = {
-      lines = { { id = "ne_default", text = "It is, and I make no apology for the word. The Scourge use the same arts to chain the dead, and I use them to unmake the Blade, so tell me, {class}: does the tool make the crime, or the hand?" } },
+      lines = { { id = "ne_default", text = "Call it necromancy; I make no apology for the word. The Scourge use the same arts to chain the dead, and I use them to unmake the Blade, so tell me, {class}: does the tool make the crime, or the hand?" } },
       choices = {
         { text = "The hand. Turned on our enemies, it's justice.", next = "ne_hand", fx = { affinity = 2, align = { light = -1 }, opinion = { necromancy = "useful" } } },
         { text = "The tool. Necromancy is rot, whoever holds it.", next = "ne_tool", fx = { affinity = -2, align = { light = 1 }, opinion = { necromancy = "wrong" } } },

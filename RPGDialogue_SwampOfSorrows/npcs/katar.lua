@@ -55,7 +55,7 @@ P:NPC {
         { id = "x8_me_2", when = { class = { "WARRIOR", "SHAMAN" } }, text = "You came to this stinking beach in good kit and you have not flinched at the tide, which puts you ahead of half the grunts I'm sent. Tell me, {class}, do you fight the murlocs because you hate them, or because you were asked?" },
       },
       choices = {
-        { text = "Because they threaten the Horde. That's reason enough.", next = "BACK", reply = "It is, and a better one than mine, though mine will do.", fx = { trait = { stern = 1 } } },
+        { text = "Because they threaten the Horde. That's reason enough.", next = "BACK", reply = "A better reason than mine, though mine will do.", fx = { trait = { stern = 1 } } },
         { text = "Because you asked, and the pay is fair.", next = "BACK", reply = "Honest. I can work with honest. Go, and come back with their blood." },
         { text = "Why does it matter to you?", next = "x8_me2" },
       },
@@ -105,7 +105,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening to you and the sea both." },
       },
       choices = {
-        { text = "Why do you hate the sea so, Katar?", next = "sea" },
+        { text = "What did the sea do to you, Katar?", next = "sea" },
         { text = "What are the murlocs doing on this coast?", next = "murlocs" },
         { text = "How do the patrols work?", next = "patrol" },
         { text = "The water spirits aren't cruel, Katar.", next = "xshaman", when = { class = "SHAMAN" } },
@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "The spirits can be called to help. I'll ask.", next = "BACK", reply = "Ask, then, and I'll watch. If they answer, I'll owe you an apology, shaman.", fx = { align = { honor = 1 } } },
-        { text = "You're right. Here, the axe speaks louder.", next = "BACK", reply = "It does, and it always has. Pick up an axe, and I'll stand you on the beach.", fx = { align = { honor = -1 } } },
+        { text = "You're right. Here, the axe speaks louder.", next = "BACK", reply = "Always has. Pick up an axe, and I'll stand you on the beach.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

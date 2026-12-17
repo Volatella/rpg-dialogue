@@ -31,7 +31,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_dare = {
-      lines = { { id = "x7_dare_l", text = "They do, and every year there is a new dare. This spring it is to touch the topmost rib at dusk and come down before Mu'sha rises, and I have chased six of them off the bones since the last new moon." } },
+      lines = { { id = "x7_dare_l", text = "Every year, with a new dare. This spring it is to touch the topmost rib at dusk and come down before Mu'sha rises, and I have chased six of them off the bones since the last new moon." } },
       choices = {
         { text = "Did you ever climb them as a calf?", next = "x7_dare2" },
         { text = "Let them be. It's a small danger.", next = "x7_dare2" },
@@ -392,7 +392,7 @@ P:NPC {
       },
     },
     x7_build2 = {
-      lines = { { id = "x7_build2_l", text = "It does, and the hides must be bound again each spring, which is my work when the families cannot come. My grandmother's needed new lashings this year, and I tied them myself, very badly, and I think she laughed." } },
+      lines = { { id = "x7_build2_l", text = "A hunt and a lashing both, for the hides must be bound again each spring, which is my work when the families cannot come. My grandmother's needed new lashings this year, and I tied them myself, very badly, and I think she laughed." } },
       choices = {
         { text = "She'd be glad you did it at all.", next = "BACK", reply = "I hope so. I tied them twice, to be safe.", fx = { affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -557,7 +557,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_thorns = {
-      lines = { { id = "x7_thorns_l", text = "They are, and they are spreading. The Bristleback plant the brambles on purpose, the seer says, and each dawn there is another arm's length of them reaching toward the camp." } },
+      lines = { { id = "x7_thorns_l", text = "New this season, and they are spreading. The Bristleback plant the brambles on purpose, the seer says, and each dawn there is another arm's length of them reaching toward the camp." } },
       choices = {
         { text = "Can they be cut back?", next = "x7_thorns2" },
         { text = "I'll take an axe to them myself.", next = "x7_thorns2", when = { class = "WARRIOR" } },
@@ -567,7 +567,7 @@ P:NPC {
     x7_thorns2 = {
       lines = { { id = "x7_thorns2_l", text = "I cut them back every morning before my watch, and the chief lets me, because it is the closest I am allowed to the ravine. They grow back thicker each time, and the quilboar sit behind them laughing, and I would rather fight them than their thorns." } },
       choices = {
-        { text = "Cutting thorns is still holding the line.", next = "BACK", reply = "My mother says the same. I think she is right, but I do not like it." },
+        { text = "Cutting thorns is still holding the line.", next = "BACK", reply = "Maybe so, but I do not like it. No song was ever sung about a brave who cut thorns." },
         { text = "Let me take this another way, Running Wolf.", next = "BACK" },
       },
     },
@@ -601,7 +601,7 @@ P:NPC {
         { text = "You would rather be fighting them.", next = "wait" },
         { text = "I've bloodied the ravine already.", next = "bloodied", when = { killed = { name = "Bristleback", min = 10 } } },
         { text = "What have you seen at the ravine?", next = "ywatch" },
-        { text = "Why do you want to fight so badly?", next = "ywhy" },
+        { text = "You seem very eager to fight. Is it personal?", next = "ywhy" },
         { text = "Do you have family in the camp?", next = "yfam" },
         { text = "A warrior wants to stand with you.", next = "BACK", when = { class = "WARRIOR" }, reply = "Then stand here a while, and if the Bristleback come, we will meet them together." },
         { text = "What will you do if the chief lets you fight?", next = "w7_fight" },
@@ -622,7 +622,7 @@ P:NPC {
     },
     w7_fight2 = {
       lines = {
-        { id = "w7_fight2_l1", text = "I do, a little. My mother will sleep better, and so will I, and the young ones who walk past this corner will be a little safer. That is enough for one brave to change." },
+        { id = "w7_fight2_l1", text = "Me, a little. My mother will sleep better, and so will I, and the young ones who walk past this corner will be a little safer. That is enough for one brave to change." },
         { id = "w7_fight2_l2", when = { class = "WARRIOR" }, text = "Me, a little. You fight, so you know: one victory does not end a war, but it changes the one who wins it. I want to stand at this post knowing I did what my father would have done." },
       },
       choices = {
@@ -926,7 +926,7 @@ P:NPC {
         { text = "Looking twice is wise. A watch is only as good as its doubt.", next = "BACK", reply = "You will live long, {class}, and so will the village behind me.", fx = { align = { order = 1 } } },
         { text = "You see enemies in every shadow, Darksky.", next = "BACK", reply = "Perhaps. But I have yet to be wrong about the mine.", fx = { align = { order = -1 } } },
         { text = "What have the goblins done?", next = "goblins" },
-        { text = "Why do you prefer the night?", next = "night" },
+        { text = "You'd rather stand the night watch?", next = "night" },
         { text = "You don't trust strangers much.", next = "trust" },
         { text = "Who else keeps watch in the village?", next = "watch" },
         { text = "The Venture mine runs all night, doesn't it?", next = "mine" },
@@ -979,7 +979,7 @@ P:NPC {
       },
     },
     mine = {
-      lines = { { id = "mine_d", text = "It does, and that is why I keep the night watch. Their machines grind and bang until dawn, and the smoke drifts west over our fields, and the elders say the Earth Mother is weeping every time the goblins break the stone." } },
+      lines = { { id = "mine_d", text = "Dusk to dawn, which is why I keep the night watch. Their machines grind and bang until morning, and the smoke drifts west over our fields, and the elders say the Earth Mother is weeping every time the goblins break the stone." } },
       choices = {
         { text = "What do they take from the mine?", next = "mine_take" },
         { text = "Goblins never stop working, do they?", next = "BACK", reply = "Not when there is coin in it. I have never seen a goblin sleep, and I have looked." },
@@ -989,7 +989,7 @@ P:NPC {
     mine_take = {
       lines = { { id = "mine_take_d", text = "Iron and copper, and they cut down every tree near their camp for timber to brace their tunnels. I have counted the stumps from the ridge, and every one of them was older than the village." } },
       choices = {
-        { text = "That's a heavy price for ore.", next = "BACK", reply = "It is, and the goblins will never pay it. The land will, and so will we." },
+        { text = "That's a heavy price for ore.", next = "BACK", reply = "And the goblins will never pay it. The land will, and so will we." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1121,10 +1121,10 @@ P:NPC {
       },
     },
     busy = {
-      lines = { { id = "busy_d", text = "It is, and it grows busier every season. Orcs and trolls come through on the road to the Barrens, and the Forsaken come to trade, and Innkeeper Kauth has had to put up another tent for those who cannot fit inside his inn." } },
+      lines = { { id = "busy_d", text = "Busier every season. Orcs and trolls come through on the road to the Barrens, and the Forsaken come to trade, and Innkeeper Kauth has had to put up another tent for those who cannot fit inside his inn." } },
       choices = {
         { text = "You don't seem to mind the crowds.", next = "busy_mind" },
-        { text = "The Horde is a strange mix of peoples.", next = "BACK", reply = "It is, but no stranger than a herd of different beasts drinking at the same pool." },
+        { text = "The Horde is a strange mix of peoples.", next = "BACK", reply = "No stranger than a herd of different beasts drinking at the same pool." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1201,7 +1201,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_east = {
-      lines = { { id = "x7_east_l", text = "I do, because the east side looks toward the Venture Company's camp, and their lights burn all night. Some nights I can hear their saws over the hills, and I count the hours by them." } },
+      lines = { { id = "x7_east_l", text = "Whenever I can, because the east side looks toward the Venture Company's camp, and their lights burn all night. Some nights I can hear their saws over the hills, and I count the hours by them." } },
       choices = {
         { text = "Have they ever come close to the village?", next = "x7_east2" },
         { text = "That must wear on you.", next = "x7_east2" },
@@ -1427,7 +1427,7 @@ P:NPC {
         { text = "Are the swoops truly that bold?", next = "swoops" },
         { text = "Tell me about the lake.", next = "lake" },
         { text = "You're young for a brave.", next = "young" },
-        { text = "Why do you watch the swoops so closely?", next = "yswoop" },
+        { text = "You watch the swoops closely. Have they wronged you?", next = "yswoop" },
         { text = "Who do you look up to?", next = "yhero" },
         { text = "What would you do if not a brave?", next = "yelse" },
         { text = "A hunter like you. Any advice for me?", next = "BACK", when = { class = "HUNTER" }, reply = "Watch the sky as well as the ground. The swoops will teach you that, whether you like it or not." },
@@ -1449,11 +1449,11 @@ P:NPC {
     },
     w7_swim2 = {
       lines = {
-        { id = "w7_swim2_l1", text = "I think so! A little sunfish follows me every morning, the same one, I am sure of it, with a nick in its tail. I have named it Harn, which Harn does not find as funny as I do." },
+        { id = "w7_swim2_l1", text = "They are! A little sunfish follows me every morning, the same one, I am sure of it, with a nick in its tail. I have named it Harn, which Harn does not find as funny as I do." },
         { id = "w7_swim2_l2", when = { race = "Troll" }, text = "I think so! You'll know about swimming with fish, from the Echo Isles. A little sunfish follows me every morning; I named it Harn, after the fisherman, and he is very cross about it." },
       },
       choices = {
-        { text = "That's a good name.", next = "BACK", reply = "I think so too. The fish has no opinion." },
+        { text = "That's a good name.", next = "BACK", reply = "Harn does not agree. The fish has no opinion." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1507,7 +1507,7 @@ P:NPC {
     },
     ycairne = {
       lines = {
-        { id = "yleapin_ycairne_d", text = "I do, mostly. The centaur drove us across the Barrens for generations, and here we are safe. But sometimes I think we have traded the wind for walls. My grandmother says I am too young to understand what safety costs." },
+        { id = "yleapin_ycairne_d", text = "Mostly. The centaur drove us across the Barrens for generations, and here we are safe. But sometimes I think we have traded the wind for walls. My grandmother says I am too young to understand what safety costs." },
       },
       choices = {
         { text = "Cairne is right. A people needs a home to defend.", next = "BACK", reply = "My grandmother would agree with you. I am starting to, as well.", fx = { align = { order = 1 } } },
@@ -1530,7 +1530,7 @@ P:NPC {
 
     background = { { id = "tp_bg", text = "I grew up wading in this lake, and now I guard the calves who wade in it, which seems right to me." } },
     advice = { { id = "tp_adv", text = "If a swoop's shadow crosses you, crouch and keep still, because they dive at whatever runs." } },
-    earth_mother = { { id = "tp_em", text = "I think she must love this lake best of all, for she has made it so beautiful." } },
+    earth_mother = { { id = "tp_em", text = "She must love this lake best of all, for she has made it so beautiful." } },
     _none = { { id = "tp_none", text = "Oh, I do not know that one! Brave Dawneagle will, because she knows everything." } },
   },
 }
@@ -1570,7 +1570,7 @@ P:NPC {
     x7_steal2 = {
       lines = { { id = "x7_steal2_l", text = "Nothing, I think, except that it was ours. We heard it being beaten from the rock three nights running, very badly, and then it stopped; I expect they broke it. The elders laughed about it, but I have not forgiven them." } },
       choices = {
-        { text = "A drum is a small loss.", next = "BACK", reply = "It is, but tomorrow it may be a calf left out after dark, and that is why I count the drum." },
+        { text = "A drum is a small loss.", next = "BACK", reply = "Small today, but tomorrow it may be a calf left out after dark, and that is why I count the drum." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1808,10 +1808,10 @@ P:NPC {
       },
     },
     road = {
-      lines = { { id = "road_d", text = "It has, and more every year. Caravans come down from Thunder Bluff and go east toward the Barrens, and the orcs who pass this way always ask why the tauren road is so slow, and I tell them it is a road for walking, not for running." } },
+      lines = { { id = "road_d", text = "More every year. Caravans come down from Thunder Bluff and go east toward the Barrens, and the orcs who pass this way always ask why the tauren road is so slow, and I tell them it is a road for walking, not for running." } },
       choices = {
         { text = "Where does the road lead, past Mulgore?", next = "road_barrens" },
-        { text = "Orcs are always in a hurry.", next = "BACK", reply = "They are, and they arrive tired. We take our time and arrive ready." },
+        { text = "Orcs are always in a hurry.", next = "BACK", reply = "And they arrive tired. We take our time and arrive ready." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2092,7 +2092,7 @@ P:NPC {
     x7_carry2 = {
       lines = { { id = "x7_carry2_l", text = "Never lost one, and never read one, though the traders' notes are folded so loosely that I could if I wished. A runner who reads the messages is a runner nobody trusts with the next one." } },
       choices = {
-        { text = "A runner's word is all she has.", next = "BACK", reply = "It is, and I will not trade it for a trader's gossip." },
+        { text = "A runner's word is all she has.", next = "BACK", reply = "All she has, and I will not trade it for a trader's gossip." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -2190,7 +2190,7 @@ P:NPC {
     },
     ythink = {
       lines = {
-        { id = "yswiftw_ythink_d", text = "I think someone wants the caravans gone, so the plains are emptier, so their machines can take more. Some braves want to raid the Venture camps before they strike again. Baine says wait until we know more." },
+        { id = "yswiftw_ythink_d", text = "Someone who wants the caravans gone, so the plains are emptier, so their machines can take more. Some braves want to raid the Venture camps before they strike again. Baine says wait until we know more." },
       },
       choices = {
         { text = "Baine is right. Wait for proof.", next = "BACK", reply = "I will tell the braves so. They will grumble, but they will wait.", fx = { align = { order = 1 } } },

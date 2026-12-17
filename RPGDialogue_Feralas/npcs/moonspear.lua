@@ -110,7 +110,7 @@ P:NPC {
         { text = "Shandris says you complain more than she does.", next = "shandris", when = { heardLine = "shandris.w_default" } },
         { text = "Have you family on the isle?", next = "vestia" },
         { text = "Any other news from the isle?", next = "courier" },
-        { text = "Why fight the naga at all? Night elves aren't warmongers.", next = "strike" },
+        { text = "I thought night elves weren't warmongers. Must you fight the naga?", next = "strike" },
         { text = "Does the Alliance send Feathermoon any help?", next = "ally" },
         { text = "Do you hold a grudge against Stormwind, Latronicus?", next = "xhuman_lat", when = { race = "Human" } },
         { text = "Vestia thinks better of the Alliance than you do.", next = "ally_vestia", when = { heardLine = "vestia.al_default" } },
@@ -183,9 +183,9 @@ P:NPC {
           text = "You'd enjoy the answer too much, so I'll keep it short. The Alliance remembers Feathermoon when it needs Sentinels, and forgets it when the naga come." },
       },
       choices = {
-        { text = "Why does Darnassus keep agreeing to it?", next = "ally_why" },
+        { text = "Does Darnassus never tire of agreeing to it?", next = "ally_why" },
         { text = "The Alliance stood with you at Hyjal. That debt runs both ways.", next = "BACK",
-          reply = "It does, and I've heard it from the envoys in nearly those words. I only notice that the debt is always ours to pay and always paid in Sentinels.",
+          reply = "The envoys say it in nearly those words. I only notice that the debt is always ours to pay and always paid in Sentinels.",
           fx = { align = { order = 1 }, opinion = { alliance = "trust" } } },
         { text = "Kaldorei blood shouldn't be spent on human quarrels.", next = "BACK",
           reply = "No, it shouldn't, and every Sentinel buried on this shore would say the same. Say it in Darnassus, though, and the priestesses will look at you as though you'd spat in the moonwell.",
@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "A boy king's promise is still a promise. Keep faith with it.", next = "BACK",
-          reply = "Spoken like someone who has never waited for a ship that didn't come. Still, the High Priestess would agree with you, and I'll not argue with her in her absence.",
+          reply = "You have never waited for a ship that didn't come, I think. Still, the High Priestess would agree with you, and I'll not argue with her in her absence.",
           fx = { align = { honor = 1 } } },
         { text = "Then hold Feralas yourselves and let Stormwind keep its envoys.", next = "BACK",
           reply = "That is what we do, whatever Darnassus signs. The naga don't read treaties, and neither do I.",
@@ -428,7 +428,7 @@ P:NPC {
       },
     },
     study_high = {
-      lines = { { id = "sh_default", text = "It is, and I study it the way one studies a disease, carefully and without falling in love with it. The Highborne's magic nearly ended our people once, and remembering that is half of why I read." } },
+      lines = { { id = "sh_default", text = "Very, and I study it the way one studies a disease, carefully and without falling in love with it. The Highborne's magic nearly ended our people once, and remembering that is half of why I read." } },
       choices = {
         { text = "What do you think of the arcane yourself?", next = "op_arcane" },
         { text = "A wise way to put it.", next = "BACK", fx = { affinity = 1 } },
@@ -481,7 +481,7 @@ P:NPC {
           reply = "I tell them so, very quietly, when Latro isn't near. Two have already asked the hippogryph master about Theramore.",
           fx = { align = { order = -1 } } },
         { text = "Someone has to watch the beach. Duty comes first.", next = "BACK",
-          reply = "Spoken like my husband, and you're not wrong, either of you. I only wish duty didn't always look like the same stretch of sand.",
+          reply = "My husband says the same, and you're not wrong, either of you. I only wish duty didn't always look like the same stretch of sand.",
           fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

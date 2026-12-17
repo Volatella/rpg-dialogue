@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "These insects look like nothing else in the Barrens.", next = "insects" },
-        { text = "Why does Belgrom care about bugs?", next = "belgrom" },
+        { text = "Since when does Belgrom care about bugs?", next = "belgrom" },
         { text = "Who else is helping you?", next = "moktar" },
         { text = "I've studied beasts. Let me look at the eggs.", next = "study", when = { class = { "DRUID", "HUNTER" } } },
         { text = "I brought the eggs. What did you find?", next = "findings", when = { questDone = TODO_QUEST("Egg Hunt") } },

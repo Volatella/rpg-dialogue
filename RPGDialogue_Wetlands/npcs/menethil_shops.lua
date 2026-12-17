@@ -135,7 +135,7 @@ P:NPC {
           text = "You came down off something high and didn't land well, I'd wager. The Arathi cliffs to the north are steep, so next time take a bird, for they've never once dropped a passenger." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The birds are waiting, and they don't wait patiently in the rain." },
+        { id = "h_again", text = "The birds are waiting, and they don't wait patiently in the rain." },
         { id = "h_again2", text = "I'm listening, though half my mind is on the gryphon in the third roost that won't eat." },
       },
       choices = {
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should drive the Dragonmaw out.", next = "BACK", reply = "Someone should, and the dwarves at Algaz have been saying so for months. Until they manage it, my birds fly the long way round.", fx = { align = { order = 1 }, trait = { brave = 1 }, learn = { "dragonmaw" } } },
-        { text = "Wise birds. Best to avoid a fight you can't win.", next = "BACK", reply = "They are, and wiser than half the soldiers who pass through here. I've seen a gryphon turn tail at a single red wing over Grim Batol, and it was right to.", fx = { align = { order = -1 }, trait = { cautious = 1 }, learn = { "dragonmaw" } } },
+        { text = "Wise birds. Best to avoid a fight you can't win.", next = "BACK", reply = "Wiser than half the soldiers who pass through here. I've seen a gryphon turn tail at a single red wing over Grim Batol, and it was right to.", fx = { align = { order = -1 }, trait = { cautious = 1 }, learn = { "dragonmaw" } } },
       },
     },
 
@@ -272,7 +272,7 @@ P:NPC {
       choices = {
         { text = "Loud has its uses. Show me what you've got.", next = "BACK", reply = "Now ye're talkin' sense. Loud has a way o' makin' a Dragonmaw think twice, an' I've just the piece for ye.", fx = { align = { honor = 1 } } },
         { text = "Loud gets you killed. Quiet gets the job done.", next = "BACK", reply = "Then off ye go tae the bowyer, an' good luck tae ye. I've never yet seen a dagger stop a charge, but maybe ye'll prove me wrong.", fx = { align = { honor = -1 } } },
-        { text = "Why a gun over a bow, then?", next = "bow" },
+        { text = "So a gun has the edge over a bow?", next = "bow" },
       },
     },
     xmage = {
@@ -335,7 +335,7 @@ P:NPC {
         { text = "Let me see your guns.", next = "BUSINESS" },
         { text = "How do you keep a gun dry here?", next = "dry" },
         { text = "Why stay in the Wetlands, then?", next = "stay" },
-        { text = "Why a gun over a good bow?", next = "bow" },
+        { text = "What does a gun give you that a good bow can't?", next = "bow" },
         { text = "A gun's too loud for my work. Got anything quieter?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I could dry out your stock with a little fire.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Should a warrior carry a gun, Murndan?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -431,7 +431,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my work outside the walls, Neal.", next = "BACK", reply = "Thank you, truly, for the last fellow set the curtains alight. My insurance man won't come back to Menethil at all now.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Where I work is my own business.", next = "BACK", reply = "It is, until it's my curtains on fire. Do as you like outside, but inside this shop I'll ask you to behave.", fx = { align = { order = -1 } } },
+        { text = "Where I work is my own business.", next = "BACK", reply = "Yours, so long as it isn't my curtains on fire. Do as you like outside, but inside this shop I'll ask you to behave.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Neal.", next = "BACK" },
       },
     },
@@ -474,7 +474,7 @@ P:NPC {
       choices = {
         { text = "Ironforge has what I need. I'll go properly.", next = "BACK", reply = "That's the safe way, and I'd do the same in your boots. Ironforge isn't far by gryphon, if you've the coin.", fx = { align = { order = 1 } } },
         { text = "I'll get by on my own wits, like they do.", next = "BACK", reply = "The gnomes did, and they're still standing, so maybe there's something in it. Good luck to you.", fx = { align = { order = -1 } } },
-        { text = "Why sell here, of all places?", next = "why" },
+        { text = "How did you end up selling here, of all places?", next = "why" },
       },
     },
     xapriest = {
@@ -524,7 +524,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },
-        { text = "Why sell engineering parts in a harbor town?", next = "why" },
+        { text = "Engineering parts, in a harbor town?", next = "why" },
         { text = "Business seems slow these days.", next = "business" },
         { text = "Where do the ships from here go?", next = "ships" },
         { text = "Do you stock blasting powder? Flash powder, even?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -608,7 +608,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Perhaps nothing, and perhaps something no one else in Menethil carries. Certain Wildhammer charms come through here, carried by people who'd rather not be asked where they got them. I don't ask, and I suggest you don't either." } },
       choices = {
         { text = "Even a poisoner's trade has its rules of honour.", next = "BACK", reply = "How refreshing. There are rules, friend, and I keep them, which is why I'm still alive.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "The only rule worth keeping is not getting caught.", next = "BACK", reply = "Spoken like a professional, though I'd keep that sort of talk out of Menethil's hearing.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "The only rule worth keeping is not getting caught.", next = "BACK", reply = "Ha, a professional, I see, though I'd keep that sort of talk out of Menethil's hearing.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll not buy what's stolen, Samor.", next = "BACK", reply = "A principled buyer, how refreshing. Then you'll want to buy elsewhere, for I couldn't swear to the history of half my shelf.", fx = { align = { honor = 1 } } },
         { text = "I won't ask. Show me what you've got.", next = "BACK", reply = "A buyer after my own heart. I'll show you the good jars, then, and we'll both forget we ever spoke.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -622,7 +622,7 @@ P:NPC {
       },
       choices = {
         { text = "Then our business stays quiet, Samor.", next = "BACK", reply = "Quiet is my favourite kind of business, friend. Come up the stairs whenever you like, and leave your company at the bottom.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "I don't share a trade with poisoners, Samor.", next = "BACK", reply = "You'll be lonely, for half your sort in Menethil buy my wares. Go on, then, and judge me from the bottom of the stairs.", fx = { align = { order = 1 } } },
+        { text = "I don't share a trade with poisoners, Samor.", next = "BACK", reply = "Lonely work, then, for half your sort in Menethil buy my wares. Go on, then, and judge me from the bottom of the stairs.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else, Samor.", next = "BACK" },
       },
     },
@@ -639,7 +639,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Now and then a warrior wanders up here by mistake, and I send him back down to the bar, for my goods are no use to a sword and shield. I find warriors prefer their fights loud and fair, which is admirable, and bad for business." } },
       choices = {
-        { text = "A fair fight needs no poison.", next = "BACK", reply = "Spoken like someone who's never been outnumbered in a dark alley. Down the stairs you go, then, and enjoy the bar.", fx = { align = { honor = 1 } } },
+        { text = "A fair fight needs no poison.", next = "BACK", reply = "You've never been outnumbered in a dark alley, then. Down the stairs you go, and enjoy the bar.", fx = { align = { honor = 1 } } },
         { text = "A win is a win, however it's earned.", next = "BACK", reply = "Ah, a practical warrior, and a rare beast that is. Come and sit down, and we'll see what I have for an axe blade.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -699,7 +699,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I sell to those who already know what they need, and if you don't, we'll speak of the weather instead." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Speak softly, please." },
+        { id = "h_again", text = "Softly, please; voices carry down these stairs." },
         { id = "h_again2", text = "Is there some other small matter I might help with, discreetly?" },
       },
       choices = {
@@ -725,7 +725,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest poisoner? That's almost admirable.", next = "BACK", reply = "Almost, yes, and I'll take that as high praise from a stranger. Come back up the stairs when you need something honest and deadly.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Honesty about poison is still poison.", next = "BACK", reply = "It is, and I've never claimed otherwise. But a liar selling poison is worse, and there are plenty of those in Stormwind.", fx = { align = { honor = -1 } } },
+        { text = "Honesty about poison is still poison.", next = "BACK", reply = "I've never claimed otherwise. But a liar selling poison is worse, and there are plenty of those in Stormwind.", fx = { align = { honor = -1 } } },
       },
     },
 

@@ -76,7 +76,7 @@ P:NPC {
     lk_start = {
       lines = { { id = "lks_1", text = "Bring me the residue the Emperor's own folk leave behind, the black grit that clings tae every Dark Iron who works the forges here. Gather enough of it an' I'll put yer name in the ledger, an' that's the first step on a long stair." } },
       choices = {
-        { text = "Why does a bit of grit prove anything?", next = "lk_start2" },
+        { text = "How does a bit of grit prove anything?", next = "lk_start2" },
         { text = "My clan won't forget what your Emperor did.", next = "lk_start2", when = { race = "Dwarf" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -161,7 +161,7 @@ P:NPC {
     brotherhood = {
       lines = { { id = "b_default", text = "Smiths, mostly, who walked out of the Emperor's forges when the fire lord's servants started giving the orders. Our brothers keep Thorium Point up on the Searing Gorge cliffs, and I keep the cellar door open for them down here." } },
       choices = {
-        { text = "Why turn on your own people?", next = "turn" },
+        { text = "What turned you against your own people?", next = "turn" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -311,7 +311,7 @@ P:NPC {
         { text = "How did you end up in this cell?", next = "cell" },
         { text = "The Dark Irons keep a good prison.", next = "prison" },
         { text = "Ironforge still asks after you, Kharan.", next = "ironforge", when = { race = "Dwarf" } },
-        { text = "Why would a Bronzebeard talk to the Horde?", next = "horde", when = { faction = "Horde" } },
+        { text = "A Bronzebeard talking to the Horde? No grudges?", next = "horde", when = { faction = "Horde" } },
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "What do you remember of Ironforge, sitting here?", next = "w8_if" },
         { text = "Tell me about King Magni. How did he send you?", next = "x6_magni" },
@@ -646,7 +646,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the Dark Iron want from you?", next = "go_want" },
-        { text = "Why does Thrall care about the Dark Irons?", next = "thrall" },
+        { text = "What are the Dark Irons to Thrall?", next = "thrall" },
         { text = "You share a mountain with Rend Blackhand.", next = "rend" },
         { text = "How did the Dark Irons take you?", next = "captured" },
         { text = "For the Horde, commander. I'll get you out.", next = "horde", when = { faction = "Horde" } },
@@ -709,7 +709,7 @@ P:NPC {
     thrall = {
       lines = { { id = "t_default", text = "Orgrimmar. That is where what grows in this mountain will one day march. The Dark Irons stand shoulder to shoulder with Rend, and Rend calls himself warchief of a Horde that turned its back on Thrall." } },
       choices = {
-        { text = "The Horde must strike first.", next = "BACK", reply = "Spoken like an orc of the old Horde, and I would not stop you. But strike wisely, because this mountain has swallowed bigger armies than ours.", fx = { align = { order = -1 } } },
+        { text = "The Horde must strike first.", next = "BACK", reply = "The old Horde would have said the same, and I would not stop you. But strike wisely, because this mountain has swallowed bigger armies than ours.", fx = { align = { order = -1 } } },
         { text = "Learn their plans before shedding blood.", next = "BACK", reply = "That is the warchief's way, and that is why he sent a scout and not a warband. Still, my axe grows restless while I wait.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1007,7 +1007,7 @@ P:NPC {
     w8_reg = {
       lines = { { id = "w8_reg_a", text = "Off-duty guards with sore heads, a few Brotherhood smiths who think nobody knows who they are, and Hurley Blackbreath when he can get in, which Plugger tries very hard to prevent. Hurley's the one who keeps stealing the thunderbrew recipe, sweetling, and Plugger keeps stealing it back." } },
       choices = {
-        { text = "Why does the recipe matter so much?", next = "w8_reg2" },
+        { text = "Is the recipe really so important?", next = "w8_reg2" },
         { text = "Sounds like a lively crowd.", next = "w8_reg2" },
         { text = "I'd like to talk about something else, Nagmara.", next = "BACK" },
       },
@@ -1081,7 +1081,7 @@ P:NPC {
       lines = { { id = "p2_default", text = "It's a long way for me, love, but you're the one with the legs for it. Bring it all back and I'll make it worth yer while, and Rocknot will finally learn what he's been missing." } },
       choices = {
         { text = "Drugging a man is a low trick.", next = "BACK", reply = "Low? Darling, this is Blackrock Depths. Everything worth having down here is had by a low trick.", fx = { align = { order = 1 } } },
-        { text = "Love is a battle. Fight however you like.", next = "BACK", reply = "Spoken like someone who's won a few. Off with ye, then, and hurry back.", fx = { align = { order = -1 } } },
+        { text = "Love is a battle. Fight however you like.", next = "BACK", reply = "Ye've won a few, by the sound of it. Off with ye, then, and hurry back.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1221,7 +1221,7 @@ P:NPC {
       lines = { { id = "w_default", text = "The Stormwind marshal? He's the one with the plan, and if he says we run, we run. I'd follow any man who can keep his head after what they've done to him in here." } },
       choices = {
         { text = "Stand with him, then. Every blade counts.", next = "BACK", reply = "I've no blade, but I've two fists and a grudge, and that'll do.", fx = { align = { order = 1 } } },
-        { text = "Forget Windsor. Save yourself.", next = "BACK", reply = "Spoken like a lowlander. A Wildhammer doesn't leave a friend in a cage, not even a Stormwind one.", fx = { align = { order = -1 } } },
+        { text = "Forget Windsor. Save yourself.", next = "BACK", reply = "A lowlander's answer. A Wildhammer doesn't leave a friend in a cage, not even a Stormwind one.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1311,7 +1311,7 @@ P:NPC {
     },
     x6_marshal2 = {
       lines = {
-        { id = "x6_marshal2_l0", text = "I do, though he walked us right into a Dark Iron patrol. Anybody can make a mistake on a road; it's what you do in the cell after that tells you who someone is, and he's held us together with nothing but his voice through a wall." },
+        { id = "x6_marshal2_l0", text = "Still, though he walked us right into a Dark Iron patrol. Anybody can make a mistake on a road; it's what you do in the cell after that tells you who someone is, and he's held us together with nothing but his voice through a wall." },
       },
       choices = {
         { text = "That's loyalty well placed.", next = "BACK" },
@@ -1653,7 +1653,7 @@ P:NPC {
       },
       choices = {
         { text = "The orc is your cellmate?", next = "jaz" },
-        { text = "Why did the dwarves lock you up?", next = "why" },
+        { text = "What did you do to end up locked in here?", next = "why" },
         { text = "What's it like being an ogre in a dwarf prison?", next = "xprison" },
         { text = "Where were you before Blackrock?", next = "xbefore" },
         { text = "What would you do if you got out?", next = "xout" },
@@ -1831,7 +1831,7 @@ P:NPC {
     crusade = {
       lines = { { id = "c_default", text = "There are no innocents in a plagued land, only the dead and those who have not yet died. If that sounds cruel to you, then you have never watched your neighbours rise from their graves." } },
       choices = {
-        { text = "Cruelty in the Light's name is still cruelty.", next = "BACK", reply = "Spoken like someone who has never had to burn a village to save a kingdom.", fx = { align = { light = 1 } } },
+        { text = "Cruelty in the Light's name is still cruelty.", next = "BACK", reply = "You have never had to burn a village to save a kingdom, I take it.", fx = { align = { light = 1 } } },
         { text = "Someone has to make the hard choices.", next = "BACK", reply = "At last, a voice of sense in this pit. The Crusade would welcome you, stranger.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

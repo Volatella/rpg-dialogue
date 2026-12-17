@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "What can I get here?", next = "BUSINESS" },
         { text = "Does it get busy here?", next = "busy" },
-        { text = "Why turn a lookout into a tavern?", next = "lookout" },
+        { text = "Who decided to turn a lookout into a tavern?", next = "lookout" },
         { text = "What are the Aetherstill Spirits on your shelf?", next = "spirits" },
         { text = "Any news from the road?", next = "road" },
         { text = "Who keeps the place with you?", next = "af_staff" },
@@ -119,7 +119,7 @@ P:NPC {
         { id = "bu_default", text = "Busier than it was, now word's spreadin'. Traders an' merchants have been itchin' tae make deals, wantin' their brews on our shelf or their jerky on our plates." },
       },
       choices = {
-        { text = "Why not take their deals?", next = "busy_deals" },
+        { text = "You turned their deals down?", next = "busy_deals" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
         { id = "h_again3", text = "Anything else before you go deeper?" },
       },
       choices = {
-        { text = "Why did you come here?", next = "grasses" },
+        { text = "How did you end up down here?", next = "grasses" },
         { text = "What happened to the excavation team?", next = "team" },
         { text = "Tell me about Caitlin.", next = "caitlin" },
         { text = "What's down here that's worth digging for?", next = "relic" },
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are the Dragonmaw?", next = "dragonmaw" },
-        { text = "Why does Undercity care about orcs in the Wetlands?", next = "why" },
+        { text = "What business has Undercity with orcs in the Wetlands?", next = "why" },
         { text = "Who is this false warchief the Dragonmaw serve?", next = "rend" },
         { text = "What's in the excavation?", next = "dig" },
         { text = "I serve the Dark Lady as well.", next = "xrecruit", when = { origin = "forsaken_deathstalker_recruit" } },

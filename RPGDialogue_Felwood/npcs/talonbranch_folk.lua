@@ -58,7 +58,7 @@ P:NPC {
         { text = "What is Shatter Scar Vale?", next = "wildkin" },
         { text = "What's gone wrong with the beasts here?", next = "mad" },
         { text = "How do I reach Winterspring from here?", next = "road" },
-        { text = "Why would a tauren come to Felwood?", next = "felwood" },
+        { text = "A tauren in Felwood? How did that happen?", next = "felwood" },
         { text = "Does Elune have any power left in this forest?", next = "xpriest", when = { class = "PRIEST", race = "NightElf" } },
         { text = "I've worn feathers in moonkin form, Taronn.", next = "xdruid", when = { class = "DRUID" } },
         { text = "I've seen what sick beasts do. Some can't be helped.", next = "xhunter", when = { class = "HUNTER" } },
@@ -259,7 +259,7 @@ P:NPC {
         { id = "h_again2", text = "While the glade is quiet, I have the time." },
       },
       choices = {
-        { text = "A hunter guards the glade before chasing the glory.", next = "BACK", reply = "Spoken like a Sentinel. That is how we have kept Talonbranch alive.", fx = { align = { order = 1 } } },
+        { text = "A hunter guards the glade before chasing the glory.", next = "BACK", reply = "That is how we have kept Talonbranch alive, and how a Sentinel thinks.", fx = { align = { order = 1 } } },
         { text = "I hunt for myself, not for the Sentinels.", next = "BACK", reply = "Then hunt somewhere else, and do not come running here when the satyrs chase you.", fx = { align = { order = -1 } } },
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Tell me about Shi'alune.", next = "cat" },

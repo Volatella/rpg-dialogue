@@ -200,7 +200,7 @@ P:Views { topic = "teldrassil", views = {
   } },
   { id = "awe", text = "A whole city in a tree taller than mountains. I've seen nothing like it.", fx = { opinion = { teldrassil = "admire" }, trait = { curious = 1 } }, replies = {
     { id = "a", text = "Nor has anyone. The druids grew it in a handful of years, and they say the roots reach clear down to the sea floor.", fx = { affinity = 1 } },
-    { id = "b", text = "Everyone says so the first time. Just mind the edges of Darnassus, because it's a long way down to Darkshore." },
+    { id = "b", text = "It takes everyone that way the first time. Just mind the edges of Darnassus, because it's a long way down to Darkshore." },
   } },
   { id = "doubt", text = "A tree planted without the dragons' blessing worries me.", fx = { align = { order = -1 }, opinion = { teldrassil = "doubt" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "You've heard the whispers, then. There's fel moss in the glades and the furbolgs have gone mad, and nobody can quite say why." },
@@ -279,7 +279,7 @@ P:Views { topic = "warsong", views = {
     { id = "b", text = "The grunts at Splintertree have buried friends shot by the Sentinels. They're past careful." },
   } },
   { id = "proud", when = { faction = "Horde" }, text = "Grom's clan slew Mannoroth. They fight for the Horde still.", fx = { opinion = { warsong = "admire" }, trait = { proud = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "They do, and they carry Grom's name like a banner. Hellscream gave his life to free us all, and the Warsong never let anyone forget it.", fx = { affinity = 1 } },
+    { id = "a", text = "Grom's name, they carry like a banner. Hellscream gave his life to free us all, and the Warsong never let anyone forget it.", fx = { affinity = 1 } },
     { id = "b", text = "Grom also drank demon blood a second time, and in that same forest. The Warsong remember both halves, and so should you." },
   } },
   { id = "hate", when = { faction = "Alliance" }, text = "They're butchering an ancient forest for firewood. They deserve every arrow.", fx = { opinion = { warsong = "hate" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
@@ -364,7 +364,7 @@ P:Views { topic = "plague_cauldrons", views = {
     { id = "b", text = "Better is a word I'd use carefully about plague. Still, I'll not argue with an expert." },
   } },
   { id = "smash", text = "Every cauldron I find, I'll smash, and every cultist with it.", fx = { opinion = { plague_cauldrons = "hate" }, trait = { brave = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "You'll have your work cut out, because the Cult of the Damned keeps building more. Start with the ones near Felstone Field.", fx = { affinity = 1 } },
+    { id = "a", text = "That's a long list, because the Cult of the Damned keeps building more. Start with the ones near Felstone Field.", fx = { affinity = 1 } },
     { id = "b", text = "Good. Watch the guardians, though; the Scourge don't leave their brews unattended, and they don't take it kindly." },
   } },
   { id = "fear", text = "Poisoning the very air of a country is the Scourge in one thought.", fx = { opinion = { plague_cauldrons = "fear" }, trait = { cautious = 1 } }, replies = {
@@ -551,7 +551,7 @@ P:Views { topic = "burning_legion", views = {
     { id = "b", text = "Pray if it helps, but keep your blade sharp as well. Prayer and steel both held the line at Hyjal." },
   } },
   { id = "power", text = "Their power's real. A clever mind could learn from it.", fx = { opinion = { burning_legion = "covet" }, trait = { curious = 1 }, align = { light = -2 } }, replies = {
-    { id = "a", text = "Every fool who ever opened a door to them said the same. Keep talking like that and someone with a sharper blade will hear of it.", fx = { affinity = -1 } },
+    { id = "a", text = "Every door the Legion ever walked through was opened by someone clever. Keep talking like that and someone with a sharper blade will hear of it.", fx = { affinity = -1 } },
     { id = "b", when = { class = "WARLOCK" }, text = "That sounds like experience talking, friend, so just remember who's meant to be learning from whom." },
   } },
 } }
@@ -640,7 +640,7 @@ P:Views { topic = "khadgar", views = {
 P:Views { topic = "highborne", views = {
   { id = "condemn", text = "Their pride brought the Legion down on the world. Never again.", fx = { opinion = { highborne = "condemn" }, trait = { stern = 1 }, align = { light = 1 } }, replies = {
     { id = "a", text = "Never again, aye. The kaldorei banned their magic for that very reason, and the druids still watch for it.", fx = { affinity = 1 } },
-    { id = "b", text = "It was, though their children crossed the sea and built Quel'Thalas. Pride doesn't always end in ruin, only usually." },
+    { id = "b", text = "Pride brought the Legion, aye, though their children crossed the sea and built Quel'Thalas. Pride doesn't always end in ruin, only usually." },
   } },
   { id = "pity", text = "Not every Highborne followed Azshara. Some paid for others' crimes.", fx = { opinion = { highborne = "pity" }, trait = { kind = 1 }, align = { honor = 1 } }, replies = {
     { id = "a", text = "Fairly said. Some stood with Malfurion at the end, and were exiled all the same when the war was done.", fx = { affinity = 1 } },
@@ -648,7 +648,7 @@ P:Views { topic = "highborne", views = {
   } },
   { id = "wonder", text = "Whatever their sins, their magic must have been a wonder.", fx = { opinion = { highborne = "admire" }, trait = { curious = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "A wonder that nearly ended the world, {class}. That's exactly what the Highborne said about it too.", fx = { affinity = -1 } },
-    { id = "b", text = "It was, by every account, and you can still see traces of it in the ruins of Azshara. Look, but leave it be." },
+    { id = "b", text = "By every account, and you can still see traces of it in the ruins of Azshara. Look, but leave it be." },
   } },
 } }
 

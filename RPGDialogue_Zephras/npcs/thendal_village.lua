@@ -45,7 +45,7 @@ P:NPC {
     dd_matriarch = {
       lines = { { id = "dm_default", text = "Then the den will scatter, and the young ones will go hungry or go elsewhere, and either way the boy by the elder tree can sleep. I'm glad of it, and a little sorry, because she was old when my grandmother was a girl." } },
       choices = {
-        { text = "She was a beast. Thendal comes first.", next = "BACK", reply = "It does, and that's what the Rangers are for. I only like to remember what it cost, so I don't start finding it easy.", fx = { align = { order = 1 } } },
+        { text = "She was a beast. Thendal comes first.", next = "BACK", reply = "That's what the Rangers are for. I only like to remember what it cost, so I don't start finding it easy.", fx = { align = { order = 1 } } },
         { text = "I'm sorry too. She was only hungry, like the rest of the isle.", next = "BACK", reply = "She was. The pylons fail and the land gives less, and the beasts feel it before we do. Thank you for saying so.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -323,7 +323,7 @@ P:NPC {
         { text = "Train me, Windshaper.", next = "BUSINESS", when = { class = "SHAMAN" } },
         { text = "My people still hear the elements answer.", next = "xmainland", when = { class = "SHAMAN", ["not"] = { race = "Skyborne" } } },
         { text = "I wore the grey robes once.", next = "xalaketh", when = { origin = "skyborne_former_alaketh" } },
-        { text = "Why would a Windshaper help the High Order?", next = "xho", when = { race = "Skyborne", faction = "Alliance" } },
+        { text = "Would a Windshaper really help the High Order?", next = "xho", when = { race = "Skyborne", faction = "Alliance" } },
         { text = "Winds guide you, Boro.", next = "END" },
       },
     },
@@ -384,7 +384,7 @@ P:NPC {
         { id = "sa_default", text = "Earth is slow, and it doesn't say much, but it remembers. The last initiate I sent out came back saying a small manifestation of earth had called her a child of the four winds, and I've been turning those words over ever since." },
       },
       choices = {
-        { text = "Why do those words matter to you?", next = "sapta2" },
+        { text = "What do those words mean to you?", next = "sapta2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -513,7 +513,7 @@ P:NPC {
 
     ren_ak1 = {
       lines = {
-        { id = "ren_ak1_1", text = "It is, and Akeri keeps it that way, because the quieter arts need shadow to practise in. We disagree about almost everything, but we agree that a young fighter should learn to see what the other is teaching." },
+        { id = "ren_ak1_1", text = "Dark, and Akeri keeps it that way, because the quieter arts need shadow to practise in. We disagree about almost everything, but we agree that a young fighter should learn to see what the other is teaching." },
       },
       choices = {
         { text = "What do you disagree about?", next = "ren_ak2" },
@@ -532,7 +532,7 @@ P:NPC {
     },
     ren_ak3 = {
       lines = {
-        { id = "ren_ak3_1", text = "They do, and that's the annoying part of it. When I'm old I'll admit Akeri was right half the time, and Akeri will admit nothing at all, which is the only way a rogue ever wins an argument." },
+        { id = "ren_ak3_1", text = "That's the annoying part of it. When I'm old I'll admit Akeri was right half the time, and Akeri will admit nothing at all, which is the only way a rogue ever wins an argument." },
       },
       choices = {
         { text = "I have another question for you, then.", next = "BACK" },
@@ -562,7 +562,7 @@ P:NPC {
       choices = {
         { text = "A blade is mastered by sweat, not by shortcuts.", next = "BACK", reply = "Good. Then you'll not complain when I make you sweat.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strike from behind if it wins; nobody remembers how.", next = "BACK", reply = "The dead remember, and so do the ones who saw you do it.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'd rather fall than run from a fight.", next = "BACK", reply = "You'll fall, and often, and I'll admire it each time. Just know that the isle needs living warriors more than brave ones.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather fall than run from a fight.", next = "BACK", reply = "Fall you will, and often, and I'll admire it each time. Just know that the isle needs living warriors more than brave ones.", fx = { align = { honor = 1 } } },
         { text = "Then I'll give ground, and come back when it suits me.", next = "BACK", reply = "Good. A fight you walk away from is a fight you can win tomorrow, with friends at your back.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -584,7 +584,7 @@ P:NPC {
       choices = {
         { text = "I've died more than once already. What am I doing wrong?", next = "dd_deaths", when = { deaths = { min = 5 } } },
         { text = "What do you teach first?", next = "flinch" },
-        { text = "Why does the isle need warriors now?", next = "protect" },
+        { text = "The isle needs warriors now? What's changed?", next = "protect" },
         { text = "Who else trains in this watchtower?", next = "tower" },
         { text = "Train me, Blademaster.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "I trained to join the Empyrean Blades.", next = "xblade", when = { origin = "skyborne_empyrean_recruit" } },
@@ -705,7 +705,7 @@ P:NPC {
       lines = { { id = "du_default", text = "Hunger and desperation, the same as drives any of us. The isle's magic thins and the land gives less, and a beast doesn't understand pylons, only that the berries are gone. So we hunt them, and if we're any good, we take no pleasure in it." } },
       choices = {
         { text = "A hunter should earn every kill by patience and skill.", next = "BACK", reply = "Few who come to my door understand the wilds so well.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Poison the waterhole and the beasts come to you.", next = "BACK", reply = "They do, and so does everything else that drinks there. That's no hunt; that's a blight.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Poison the waterhole and the beasts come to you.", next = "BACK", reply = "And so does everything else that drinks there. That's no hunt; that's a blight.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then cull them cleanly and keep the village safe.", next = "BACK", reply = "That's the hunter's answer, and it's mine too, most days. Clean kills, and nothing wasted.", fx = { align = { order = 1 } } },
         { text = "Then we should leave them be and let the wild sort itself out.", next = "BACK", reply = "The wild will sort itself out, aye, and some of what it sorts will be children. Still, I'd rather you felt that way than not.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -720,7 +720,7 @@ P:NPC {
           text = "You read my note and you came, which is the first test passed. You remind me of how I looked to my own teacher once, all elbows and nerve, but whether you've got what this work needs is something only you can show me." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Say it before the light goes; I like to see a student's face when I answer." },
+        { id = "h_again", text = "Say it before the light goes; I like to see a student's face when I answer." },
         { id = "h_again2", text = "I'm listening." },
       },
       choices = {
@@ -742,7 +742,7 @@ P:NPC {
       lines = {
         { id = "hp_default", text = "Everything I can teach you before you leave the isle, and then everything the world below can teach you after. The Monkey, the Serpent Sting, how to track the vuldren in the grass, and a beast of your own when you're ready, and after that you'll keep learning until someone better tells you to stop." },
       },
-      again = { { id = "hp_again", text = "Anything else?" } },
+      again = { { id = "hp_again", text = "The light's still with us. What's on your mind?" } },
       choices = {
         { text = "The Serpent Sting comes first, then?", next = "hp_sting" },
         { text = "What makes a good hunter, in your eyes?", next = "hp_good" },
@@ -888,7 +888,7 @@ P:NPC {
 
     des_forge1 = {
       lines = {
-        { id = "des_forge1_1", text = "I do, at the back of the house, in plain steel with no enchantment in it at all. Luminarian's patterns are the shape of the old blades, and I keep the shape faithfully, even though I can't put the magic in." },
+        { id = "des_forge1_1", text = "I forge them myself, at the back of the house, in plain steel with no enchantment in it at all. Luminarian's patterns are the shape of the old blades, and I keep the shape faithfully, even though I can't put the magic in." },
       },
       choices = {
         { text = "Does the shape matter without the magic?", next = "des_forge2" },
@@ -897,7 +897,7 @@ P:NPC {
     },
     des_forge2 = {
       lines = {
-        { id = "des_forge2_1", text = "It does, because the old blades were balanced to move the way a Skyborne fights, light and quick and turning on the wind. A heavy mainland sword in our hands feels like swinging a fence post, or so the Blademaster tells me." },
+        { id = "des_forge2_1", text = "More than you'd think, because the old blades were balanced to move the way a Skyborne fights, light and quick and turning on the wind. A heavy mainland sword in our hands feels like swinging a fence post, or so the Blademaster tells me." },
       },
       choices = {
         { text = "Ren buys your blades, then?", next = "des_forge3" },
@@ -941,7 +941,7 @@ P:NPC {
         { id = "h_again2", text = "Steel doesn't mind waiting, so neither do I." },
       },
       choices = {
-        { text = "A good blade deserves an honest price, paid in full.", next = "BACK", reply = "Spoken like someone who's swung a cheap one and learned the hard way.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good blade deserves an honest price, paid in full.", next = "BACK", reply = "You've swung a cheap one and learned the hard way, I'd guess.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "I'll call your blades rubbish if it drops the price.", next = "BACK", reply = "Then call them rubbish, and see whose word Thendal trusts. It won't be yours.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your blades.", next = "BUSINESS" },
         { text = "What is the old style?", next = "style" },
@@ -1045,12 +1045,12 @@ P:NPC {
           text = "Oh, you're from below the clouds! I've never fitted anyone your shape before, so forgive me if I stare at your shoulders. Jolee Brightmeadows, cloth and leather." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I can talk and stitch at once." },
+        { id = "h_again", text = "I can talk and stitch at once, so don't mind my hands." },
         { id = "h_again2", text = "The needle doesn't mind a pause. What is it?" },
       },
       choices = {
         { text = "A crafter's hours should be paid for honestly.", next = "BACK", reply = "Oh, I could hug you for that, but I've pins all over my apron.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "I'll wear it once and bring it back for my coin.", next = "BACK", reply = "You'll bring it back with my pins still in it, I expect, and you'll not get a copper.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "I'll wear it once and bring it back for my coin.", next = "BACK", reply = "With my pins still in it, I expect, and not a copper back for you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Where does your leather come from?", next = "leather" },
         { text = "Business must be good, with so many coming of age.", next = "trade" },
@@ -1067,7 +1067,7 @@ P:NPC {
     leather = {
       lines = { { id = "le_default", text = "From the hunters and the Rangers, mostly, and from Emerii Tallgust in Valanaar when they can't keep up. He cures it beautifully, but he charges in windstones, and windstones are dear these days." } },
       choices = {
-        { text = "Why are windstones so dear?", next = "stones" },
+        { text = "Windstones cost a fortune. Is there a shortage?", next = "stones" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1081,7 +1081,7 @@ P:NPC {
       },
     },
     trade = {
-      lines = { { id = "tr_default", text = "It is, and it isn't. More young ones need clothes, but more of them are going below the clouds on the skycutters, and they don't come back to have their hems let down." } },
+      lines = { { id = "tr_default", text = "Good and bad at once. More young ones need clothes, but more of them are going below the clouds on the skycutters, and they don't come back to have their hems let down." } },
       choices = {
         { text = "That must be hard to watch.", next = "trade2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1096,7 +1096,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     feathers = {
-      lines = { { id = "fe_default", text = "They are, and you'll see them in half the hair in Thendal too. We only use the feathers they shed, never plucked ones, because a hippogryph remembers who pulled its tail, and so does its rider." } },
+      lines = { { id = "fe_default", text = "Shed ones, and you'll see them in half the hair in Thendal too. We never use plucked ones, because a hippogryph remembers who pulled its tail, and so does its rider." } },
       choices = {
         { text = "Who taught you the craft?", next = "feathers2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1257,7 +1257,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     forge = {
-      lines = { { id = "fo_default", text = "I do, and my arms will tell you so by evening. My father swore the wind used to come down the flue on its own in his day and keep the fire hot, and since the spirits left I've worked these bellows myself." } },
+      lines = { { id = "fo_default", text = "Every stroke, and my arms will tell you so by evening. My father swore the wind used to come down the flue on its own in his day and keep the fire hot, and since the spirits left I've worked these bellows myself." } },
       choices = {
         { text = "The wind just stopped helping?", next = "forge2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1486,7 +1486,7 @@ P:NPC {
       },
     },
     w8_ans2 = {
-      lines = { { id = "w8_ans2_a", text = "Grandmother says the same, that if you want it to be an answer then maybe it is. I'm going to keep talking to it every day, so if it ever does say something, I'll be the one who hears it." } },
+      lines = { { id = "w8_ans2_a", text = "Grandmother says if you want it to be an answer, then maybe it is. I'm going to keep talking to it every day, so if it ever does say something, I'll be the one who hears it." } },
       choices = {
         { text = "Keep talking to it.", next = "BACK" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1500,7 +1500,7 @@ P:NPC {
       again = { { id = "h_again", text = "Do you want to say something to it? It's listening, I think." } },
       choices = {
         { text = "What do you tell it?", next = "tell" },
-        { text = "Why did the spirits go away?", next = "why" },
+        { text = "What made the spirits go away?", next = "why" },
         { text = "Your grandmother sounds wise.", next = "gran" },
         { text = "May I say something to the spirit?", next = "speak" },
         { text = "Haal thinks it's only shy.", next = "haal" },

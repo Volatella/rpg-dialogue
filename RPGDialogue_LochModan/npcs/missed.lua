@@ -518,7 +518,7 @@ P:NPC {
         { id = "h_again2", text = "I can talk an' hammer both, so dinnae wait on me." },
       },
       choices = {
-        { text = "Good steel should be sold for exactly what it's worth.", next = "BACK", reply = "Spoken like a dwarf! An honest blade at an honest price, wi' the kings lookin' on tae see it done.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Good steel should be sold for exactly what it's worth.", next = "BACK", reply = "There's a dwarf's answer! An honest blade at an honest price, wi' the kings lookin' on tae see it done.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "I'd sell soft iron as steel if the buyer couldn't tell.", next = "BACK", reply = "Then ye'd best never try it here, for the first trogg ye met would tell ye the truth of it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How long have the Deepforges been smiths?", next = "ytho_family" },
         { text = "What do you think of a gnome blacksmith?", next = "ytho_gnome", when = { race = "Gnome" } },
@@ -764,7 +764,7 @@ P:NPC {
     sleep = {
       lines = { { id = "s_default", text = "I've had perhaps three hours a night since the thaw. The Mountaineers say they've troggs enough tae worry about without standin' guard over one dwarf's window, an' I suppose they're right, though it's cold comfort at midnight." } },
       choices = {
-        { text = "Why not sleep at the inn?", next = "inn" },
+        { text = "Have you tried sleeping at the inn?", next = "inn" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

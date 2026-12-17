@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Look at the dust before you look at the ridge, because coyotes leave tracks and Dark Irons leave boot nails, and both tell you when they passed. Hiding keeps you alive, but reading keeps the whole camp alive, and that's the difference between a thief and a scout." } },
       choices = {
         { text = "Then I'll be a scout, for Kargath's sake.", next = "BACK", reply = "Then start with the dust by the north wall, because that's where the most feet pass. Tell me what you read there.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hiding keeps me alive. The camp can read its own dust.", next = "BACK", reply = "It does, I'll grant you, and I'll not ask you to stop. But a scout who reads nothing is only half a scout.", fx = { align = { honor = -1 } } },
+        { text = "Hiding keeps me alive. The camp can read its own dust.", next = "BACK", reply = "I'll grant you that, and I'll not ask you to stop. But a scout who reads nothing is only half a scout.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Neeka?", next = "BACK" },
       },
     },
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "Their trouble is our gain.", next = "BACK", reply = "Our gain, aye, so long as the troggs keep to the dwarves' side. If they turn our way, it's our trouble too.", fx = { align = { honor = -1 } } },
-        { text = "Troggs are everyone's trouble, Horde or Alliance.", next = "BACK", reply = "They are, and I'd be glad to see the dwarves deal with them. I'll not spend a single scout doing it for them.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Troggs are everyone's trouble, Horde or Alliance.", next = "BACK", reply = "I'd be glad to see the dwarves deal with them. I'll not spend a single scout doing it for them.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
           text = "Not anymore, thanks to you. The pack that's left has learned to go and rob the ogres instead, and I wish it luck." },
       },
       choices = {
-        { text = "Why jawbones? Why not pelts?", next = "coyotes_jaws" },
+        { text = "Jawbones and not pelts?", next = "coyotes_jaws" },
         { text = "Thirty is slaughter for a few sacks of grain.", next = "BACK", reply = "A few sacks feed a dozen grunts for a week. Thirty it is, or the grunts go hungry.", fx = { align = { light = 1 } } },
         { text = "Thirty, and they'll learn to fear the outpost.", next = "BACK", reply = "That's the spirit. Bring me the jaws as proof, and I'll hang a few on the gate for the rest of the pack to see.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
       },
@@ -435,7 +435,7 @@ P:NPC {
         { id = "h_again2", text = "De potion don't mind waiting, but the customers do." },
       },
       choices = {
-        { text = "Why gather in a land this poor, Jarkal?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "What is there to gather in a land this poor, Jarkal?", next = "druid_q", when = { class = "DRUID" } },
         { text = "The Badlands are hard country, and a good place for a warrior.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "What do you need from the Badlands?", next = "reagents" },
         { text = "Is there anything in Uldaman you're after?", next = "necklace" },
@@ -548,7 +548,7 @@ P:NPC {
           text = "You be from the Echo Isles, so you know what the Darkspear had to bargain with just to keep living. Jarkal never forgot it, and Jarkal never gives anything away for nothing." },
       },
       choices = {
-        { text = "The loa give back what they take.", next = "BACK", reply = "They do, mon, but always with interest. Jarkal learn that the hard way.", fx = { align = { light = 1 } } },
+        { text = "The loa give back what they take.", next = "BACK", reply = "Always with interest, mon. Jarkal learn that the hard way.", fx = { align = { light = 1 } } },
         { text = "A shrewd troll lives longer. I respect it.", next = "BACK", reply = "Ha! A shrewd troll live longer and richer, cousin. You and Jarkal understand each other.", fx = { align = { light = -1 }, affinity = 2 } },
       },
     },
@@ -640,7 +640,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll wash before I fly. It's only fair to the riders.", next = "BACK", reply = "They'll notice, believe me. And if you keep a demon, leave it on the ground; they hate its smell worse than yours.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They'll carry me as I am. That's their job.", next = "BACK", reply = "It is, and they'll do it, but they'll make you pay for it in the air. Hold on tight.", fx = { align = { honor = -1 } } },
+        { text = "They'll carry me as I am. That's their job.", next = "BACK", reply = "They will, but they'll make you pay for it in the air. Hold on tight.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -693,11 +693,11 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken in shining plate. My wind riders don't like the smell of the dead or the shine of the Light, so you've managed to bother them twice." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The riders are waiting." },
+        { id = "h_again", text = "Quickly, if there's more. The riders are waiting." },
         { id = "h_again2", text = "Be fast, before that rider bites somebody." },
       },
       choices = {
-        { text = "Why do your riders dislike a druid's changes?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "Do your riders dislike a druid's changes?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Shall I ask the air spirits for a cooler wind, Gorrik?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do your riders mind carrying spellcasters, Gorrik?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "How do the riders take the heat?", next = "heat" },
@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Water, same as everybody, and reagents I have to bring up from Orgrimmar at twice the trouble. Your lot burn through candles and dust faster than grunts burn through bandages, and none of you ever plans ahead." } },
       choices = {
         { text = "I'll take only what I need. Others need it more.", next = "BACK", reply = "That's the spirit, and the grunts will thank you for it. Take what you need, and leave the rest.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll buy what I like. That's what your stock is for.", next = "BACK", reply = "It is, and I'll sell it, at my price. Don't complain when it's twice what you'd pay in Orgrimmar.", fx = { align = { honor = -1 } } },
+        { text = "I'll buy what I like. That's what your stock is for.", next = "BACK", reply = "Sold at my price, though. Don't complain when it's twice what you'd pay in Orgrimmar.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -903,7 +903,7 @@ P:NPC {
       lines = { { id = "w9_jarkal_d", text = "Jarkal Mossmeld, who keeps the other stores in Kargath and thinks his shelves are more important than mine. He buys from the Gorge road too, so when a caravan comes in, we both stand at the gate and pretend we aren't racing each other to the first crate." } },
       choices = {
         { text = "Who usually wins?", next = "w9_jarkal2" },
-        { text = "Why not share the caravan?", next = "w9_jarkal2" },
+        { text = "Couldn't you two share the caravan?", next = "w9_jarkal2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -158,7 +158,7 @@ P:NPC {
       again = { { id = "h_again", text = "Aye? The spring's warm; take yer time." } },
       choices = {
         { text = "What were the Winterfall like before?", next = "before" },
-        { text = "Why study hot springs?", next = "springs" },
+        { text = "Hot springs? What draws you to study them?", next = "springs" },
         { text = "Someone must have brewed that on purpose.", next = "who" },
         { text = "The furbolgs' sickness. Can I feel it?", next = "druid", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "A dwarf this far north? You and me both.", next = "dwarf_dn", when = { race = "Dwarf" } },
@@ -418,7 +418,7 @@ P:NPC {
       choices = {
         { text = "What is E'ko, exactly?", next = "eko" },
         { text = "That juju must do something useful.", next = "juju" },
-        { text = "Why come all the way up here?", next = "why" },
+        { text = "This is a long way to come, isn't it?", next = "why" },
         { text = "A Darkspear in the snow is a strange sight.", next = "troll", when = { race = "Troll" } },
         { text = "What do the loa want from an E'ko, Mau'ari?", next = "xekowant", when = { origin = "troll_witch_doctor_apprentice" } },
         { text = "Does my beast carry E'ko too?", next = "hunter_ma", when = { class = "HUNTER", pet = true } },
@@ -428,7 +428,7 @@ P:NPC {
         { text = "Do the spirits respect warriors, Mau'ari?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do the beasts' spirits fear the Light, Mau'ari?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Why does the E'ko come easier from an unseen kill, Mau'ari?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why does a troll come up into the ice, Mau'ari?", next = "xpt_mauari", when = { party = { race = "Troll" } } },
+        { text = "A troll in the ice must have a good reason, Mau'ari.", next = "xpt_mauari", when = { party = { race = "Troll" } } },
         { text = "I'll bring E'ko.", next = "END", fx = { affinity = 2 } },
       },
     },

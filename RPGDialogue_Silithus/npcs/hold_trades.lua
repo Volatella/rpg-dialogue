@@ -34,10 +34,10 @@ P:NPC {
   nodes = {
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I think both take something unseen and bind it into the world, but I'm only an enchanter, and I sell rods and dust, not theology." } },
+      lines = { { id = "xapala_default", text = "Both take something unseen and bind it into the world, perhaps, but I'm only an enchanter, and I sell rods and dust, not theology." } },
       choices = {
         { text = "The Light is faith, not a craft. They aren't alike.", next = "BACK", reply = "Perhaps not, and I meant no offence to your faith, though I'll admit I've seen paladins polish a hammer much as I polish a rod.", fx = { align = { light = 1 } } },
-        { text = "Power is power. I'll bind whatever pays.", next = "BACK", reply = "You'll find me a poor partner, because I sell what I sell to those I'd trust with it, and pay alone doesn't earn that.", fx = { align = { light = -1 } } },
+        { text = "Power is power. I'll bind whatever pays.", next = "BACK", reply = "Find another partner, then, because I sell what I sell to those I'd trust with it, and pay alone doesn't earn that.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -73,7 +73,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "It does, and I wish it didn't. My dusts settle in strange patterns when the wind blows from the Crystal Vale, and a rod I'd charged before I came here went quite dead within a week of arriving." } },
+      lines = { { id = "xhsham_default", text = "I wish it didn't. My dusts settle in strange patterns when the wind blows from the Crystal Vale, and a rod I'd charged before I came here went quite dead within a week of arriving." } },
       choices = {
         { text = "The land's power isn't meant to be caught in rods.", next = "BACK", reply = "You may be right, and the rods seem to agree with you, given how sulkily they've behaved since I arrived.", fx = { align = { honor = 1 } } },
         { text = "Then use the crystals. Their hum could charge stronger rods.", next = "BACK", reply = "I've thought of it, I'll confess, but the Circle would have my formulae burned if I tried it without asking, so I'm asking.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every day, and then I sell them anyway. Magic has to come from somewhere, and I'll take it from a broken trinket before I take it from the land, though I know some druids see little difference between the two." } },
       choices = {
-        { text = "You choose the gentler source. That counts for something.", next = "BACK", reply = "It does, I think, and it lets me sleep, though I know the druids still wince a little when I open a new crate.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You choose the gentler source. That counts for something.", next = "BACK", reply = "I think so, and it lets me sleep, though I know the druids still wince a little when I open a new crate.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Magic is a tool. Where it comes from hardly matters.", next = "BACK", reply = "You sound like the mages of Dalaran, and they're very successful, so I won't argue, though I'll keep my gentler habits.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -161,7 +161,7 @@ P:NPC {
     w9_rare2 = {
       lines = { { id = "w9_rare2_d", text = "By standing with the Circle long enough that the druids say your name kindly, and then a little longer. Magic like that is a trust, not a trade, and I would rather sell nothing than sell it to someone who would carry it to the cult." } },
       choices = {
-        { text = "Trust is worth more than coin.", next = "BACK", reply = "It is, though I'd thank you not to tell my creditors." },
+        { text = "Trust is worth more than coin.", next = "BACK", reply = "Usually, though I'd thank you not to tell my creditors." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "wr_default", text = "Some of them do. A cloak that turns away fire or poison has saved more than one scout in these dunes, and I'm prouder of those than of anything prettier on my table." } },
       choices = {
         { text = "Useful work matters more than beauty.", next = "BACK", reply = "I couldn't agree more, and I'd rather sell a dull cloak that saves a life than a pretty one that only catches the eye.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A fine enchantment is its own reward.", next = "BACK", reply = "It is, I'll grant you, and I'll keep a few fine ones on the shelf for those who think so, at a fine price.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "A fine enchantment is its own reward.", next = "BACK", reply = "I'll grant you that, and I'll keep a few fine ones on the shelf for those who think so, at a fine price.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll use them well, against the hives.", next = "BACK", reply = "Use them so, and you have my trust. The Earth Mother will judge you kindly, as I will.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "What I do with them is my affair.", next = "BACK", reply = "It is, until it becomes the Hold's affair, and then it will be mine too, so use them well.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "What I do with them is my affair.", next = "BACK", reply = "Until it becomes the Hold's affair, and then it will be mine too, so use them well.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll take what I need.", next = "BACK" },
       },
     },
@@ -345,7 +345,7 @@ P:NPC {
     w9_venom2 = {
       lines = { { id = "w9_venom2_d", text = "A dead scorpid gives venom once, and a living one gives it every week, so letting them go is only good sense, and good manners besides. I have been stung four times, and each time I deserved it, for I hurried." } },
       choices = {
-        { text = "Patience is its own protection.", next = "BACK", reply = "It is, friend. The Earth Mother teaches it slowly, and with a sting." },
+        { text = "Patience is its own protection.", next = "BACK", reply = "The best kind, friend. The Earth Mother teaches it slowly, and with a sting." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -440,7 +440,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Oh, I'm kaldorei, so the Light isn't really our way, but I do dream of being a proper knight of the Hold, with a mount of my own and a banner. Until then I keep the stables, and every boarded beast is a soldier in my charge, and I'll not have one of them come back hurt if I can help it." } },
       choices = {
         { text = "Keep that spirit, squire. It'll serve you well.", next = "BACK", reply = "I'll try, and thank you, because the commander says I'm too eager, but I'd rather be eager than idle.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Dreams are fine, but stable work is still stable work.", next = "BACK", reply = "It is, I know, and I'll do it well, but I'll keep dreaming all the same, because nobody can stop me doing that.", fx = { align = { honor = -1 } } },
+        { text = "Dreams are fine, but stable work is still stable work.", next = "BACK", reply = "I know, and I'll do it well, but I'll keep dreaming all the same, because nobody can stop me doing that.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -466,7 +466,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The ground, I think, because they all go quiet together a moment before the sand shivers. Commander Mar'alith says it's the hives digging, but the wolves all turn their heads the same way, south, and it isn't toward the nearest hive." } },
       choices = {
-        { text = "Trust the beasts' instincts. They feel what we can't.", next = "BACK", reply = "I do, I think, and it frightens me a little, because whatever they feel is something the rest of us can't.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Trust the beasts' instincts. They feel what we can't.", next = "BACK", reply = "I try to, and it frightens me a little, because whatever they feel is something the rest of us can't.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Keep them calm and disciplined. Fear spreads through a stable.", next = "BACK", reply = "I'm trying my best, but it's hard to stay calm myself when the whole stable turns to stare at the same patch of sand.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -533,7 +533,7 @@ P:NPC {
         { text = "Would you really turn away my companion, squire?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "How do you keep the beasts cool in the desert?", next = "xmage", when = { class = "MAGE" } },
         { text = "What happened to the mount from the Twilight camps, Leoren?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why do you take the title of squire so seriously, Leoren?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Does the title of squire mean a lot to you, Leoren?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "I'd guess you dream of being a paladin yourself.", next = "xapala", when = { class = "PALADIN" } },
         { text = "These horses look like they kick hard, Leoren.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What unsettles the beasts here at the Hold?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -544,7 +544,7 @@ P:NPC {
       lines = { { id = "sq_default", text = "Ask anyone in the Hold what they serve, and they will name something greater than themselves. I serve too. A stable master can be a squire, if he keeps the beasts as well as a squire keeps his knight's arms." } },
       choices = {
         { text = "That's a fine way to see your work.", next = "BACK", reply = "Thank you, it's how my teacher saw it too, and it makes the long afternoons with the shovel a little easier.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A stable's a stable, whatever you call it.", next = "BACK", reply = "It is, but I'd like to think I'm more than the shovel, and some days the beasts seem to agree with me.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "A stable's a stable, whatever you call it.", next = "BACK", reply = "Maybe, but I'd like to think I'm more than the shovel, and some days the beasts seem to agree with me.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

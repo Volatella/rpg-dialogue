@@ -158,7 +158,7 @@ P:NPC {
     },
     mortal_humans = {
       lines = {
-        { id = "mh_default", text = "It has, and not as I'd like. I used to pity them for living so briefly, and now I watch them with something nearer envy, because they're born knowing what I learned at Hyjal, and they laugh at the inn anyway." },
+        { id = "mh_default", text = "Not as I'd like. I used to pity them for living so briefly, and now I watch them with something nearer envy, because they're born knowing what I learned at Hyjal, and they laugh at the inn anyway." },
         { id = "mh_human", when = { race = "Human" },
           text = "It has, and I'll say it to your face. I used to pity your people for living so briefly, and now I envy you, because you were born knowing what I learned at Hyjal, and you still laugh at the inn as if the night will never end." },
       },

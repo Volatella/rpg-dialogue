@@ -118,7 +118,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Bless you, but conjured bread fills a belly for an hour and leaves a body hungrier after. My pot's got real murloc in it and real carrots, and that'll keep a militia man walking till supper." } },
       choices = {
-        { text = "A proper kitchen beats any spell. You're right.", next = "BACK", reply = "It does, dear, and I'm glad someone in this house agrees. Saldean only eats what's in front of him.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A proper kitchen beats any spell. You're right.", next = "BACK", reply = "Someone in this house agrees, dear, at last. Saldean only eats what's in front of him.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Bread is bread, Salma. Take what magic gives.", next = "BACK", reply = "Your bread's very nice, I'm sure, dear, but it won't feed a farmer through a harvest. I'll stick with my pot.", fx = { align = { order = -1 } } },
         { text = "What's in the pot today?", next = "pot" },
       },
@@ -126,9 +126,9 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I've fed Defias boys and Stormwind soldiers at the same table, so I'll not turn you away for whatever's following at your heel. Only keep it out of my kitchen, because I've a feeling it would sour the milk." } },
       choices = {
-        { text = "Kindness is its own power, Salma. Keep giving it.", next = "BACK", reply = "It is, dear, and it's the only one I've got. Keep yours outside, and you're welcome to the stew.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Kindness is its own power, Salma. Keep giving it.", next = "BACK", reply = "It's the only one I've got, dear. Keep yours outside, and you're welcome to the stew.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Kindness gets farmers killed out here.", next = "BACK", reply = "Maybe, but cruelty gets them killed faster. I'll keep my rule, and the Light can sort the rest.", fx = { align = { light = -1 } } },
-        { text = "Why do you feed everyone?", next = "fed" },
+        { text = "You've truly fed a Defias at your own table?", next = "fed" },
       },
     },
     xapala = {

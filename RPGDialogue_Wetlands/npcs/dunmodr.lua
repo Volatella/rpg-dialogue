@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Dark Irons must be crushed, every one.", next = "BACK", reply = "Aye, an' I'd swing the hammer maself if I had the dwarves for it. But crushin' takes an army, an' all Longbraid's got is the few o' us left standin' here.", fx = { align = { order = -1 } } },
-        { text = "Guard the bridge first. Vengeance can wait.", next = "BACK", reply = "Spoken like ye've stood a watch or two. The Span's the throat o' Khaz Modan, an' I'll no' leave it open just tae feel better about the dead.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Guard the bridge first. Vengeance can wait.", next = "BACK", reply = "Ye've stood a watch or two, I can tell. The Span's the throat o' Khaz Modan, an' I'll no' leave it open just tae feel better about the dead.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

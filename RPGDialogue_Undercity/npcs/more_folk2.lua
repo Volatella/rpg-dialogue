@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever ruined one?", next = "w3_ruined" },
-        { text = "Counting drops by ear is impressive.", next = "BACK", reply = "It is, and you're the first to say so this month. Do mention it to Felben." },
+        { text = "Counting drops by ear is impressive.", next = "BACK", reply = "Impressive, and you're the first to say so this month. Do mention it to Felben." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -122,7 +122,7 @@ P:NPC {
       },
     },
     ladder2 = {
-      lines = { { id = "ladder2_1", text = "I think him competent, which is a word he hears as an insult. He is quick and he is careless in exactly equal measure, and in this trade the second quality is the one that gets a man remembered." } },
+      lines = { { id = "ladder2_1", text = "Competent, I'd call him, which is a word he hears as an insult. He is quick and he is careless in exactly equal measure, and in this trade the second quality is the one that gets a man remembered." } },
       choices = {
         { text = "A careful teacher is worth more than a quick one.", next = "BACK", reply = "Just so. I shall tell him a passing stranger said it, and he will sulk until supper.", fx = { affinity = 1 } },
         { text = "Perhaps a little haste would do this place good.", next = "BACK", reply = "Haste did for the last occupant of this bench, and we are still finding pieces of his spectacles." },
@@ -412,7 +412,7 @@ P:NPC {
     },
     d2_hard2 = {
       lines = {
-        { id = "d2_hard2_1", text = "I think it was the ring, or what was left of the person who'd worn it. Mistress Crowe said it was only the magic leaving, and that I'd imagined the rest, and I've chosen to believe her, mostly." },
+        { id = "d2_hard2_1", text = "It was the ring, or what was left of the person who'd worn it. Mistress Crowe said it was only the magic leaving, and that I'd imagined the rest, and I've chosen to believe her, mostly." },
       },
       choices = {
         { text = "Believe her, then.", next = "BACK" },
@@ -439,13 +439,13 @@ P:NPC {
         { id = "hello_a3", text = "Yes? I'll help if I can." },
       },
       choices = {
-        { text = "An enchantment should be gentle with the thing it's put into.", next = "BACK", reply = "Oh, yes. Mistress Crowe says the same, and she's always right.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An enchantment should be gentle with the thing it's put into.", next = "BACK", reply = "Oh, yes! Rough work leaves a scar in the thing, and the thing remembers.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Force the magic in. The item will hold or it won't.", next = "BACK", reply = "It won't, usually, and then I'll have to apologise to the item.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you can.", next = "BUSINESS" },
         { text = "What does a beginner learn first?", next = "craft" },
         { text = "What is Lavinia Crowe like to work beside, Malcomb?", next = "crowe" },
         { text = "Where do your materials come from?", next = "webb" },
-        { text = "Why would a mage take to it faster?", next = "mage", when = { class = "MAGE" } },
+        { text = "A mage would take to it faster?", next = "mage", when = { class = "MAGE" } },
         { text = "Do the apothecaries ever trouble you?", next = "d2_apoth" },
         { text = "What's the hardest thing you've ever disenchanted?", next = "d2_hard" },
         { text = "Does enchanting feel like prayer, to you?", next = "d2_prayer", when = { class = "PRIEST" } },
@@ -461,7 +461,7 @@ P:NPC {
       },
     },
     craft2 = {
-      lines = { { id = "craft2_1", text = "I do, a little. Somebody made that ring, and somebody wore it, and I turn it into a pinch of powder in my palm. But the powder goes on into something new, and I have found that a comforting thought, given my own circumstances." } },
+      lines = { { id = "craft2_1", text = "A little. Somebody made that ring, and somebody wore it, and I turn it into a pinch of powder in my palm. But the powder goes on into something new, and I have found that a comforting thought, given my own circumstances." } },
       choices = {
         { text = "Nothing's wasted, then.", next = "BACK", reply = "Nothing at all. I'd like that carved over the door, but I haven't dared ask.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "It's a ring, Malcomb.", next = "BACK", reply = "Yes. Yes, of course it is. You're quite right." },
@@ -493,7 +493,7 @@ P:NPC {
     webb2 = {
       lines = { { id = "webb2_1", text = "A fair bit. The apothecaries want their glass warded so it doesn't crack, and their gloves, and lately their doors. I ward what I'm handed. I've noticed the doors are always warded from the outside, and I have decided not to notice it any further." } },
       choices = {
-        { text = "That's probably wise down here.", next = "BACK", reply = "I think so too. I'd like to keep this post." },
+        { text = "That's probably wise down here.", next = "BACK", reply = "Down here especially. I'd like to keep this post." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
@@ -821,7 +821,7 @@ P:NPC {
     cloth = {
       lines = { { id = "cloth_1", text = "Linen and wool come up from Tarren Mill and down from Brill. Silk comes a long way, from spider country in the south, and mageweave from adventurers who've emptied some ruin of its ghosts. I ask no questions about bolts that smell of smoke." } },
       choices = {
-        { text = "Smoke washes out.", next = "BACK", reply = "It does, on the third wash. I've had practice." },
+        { text = "Smoke washes out.", next = "BACK", reply = "On the third wash. I've had practice." },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
@@ -913,7 +913,7 @@ P:NPC {
     },
     d2_orc = {
       lines = {
-        { id = "d2_orc_1", text = "They do, and they get a harder bar for it, and a brittler one. Your people make weapons to break things, and mine make them to last, and I'd say there's room in the Horde for both." },
+        { id = "d2_orc_1", text = "Hotter, and they get a harder bar for it, and a brittler one. Your people make weapons to break things, and mine make them to last, and I'd say there's room in the Horde for both." },
       },
       choices = {
         { text = "There's room for both.", next = "BACK" },
@@ -1111,7 +1111,7 @@ P:NPC {
         { text = "You use a great deal of oil.", next = "oil" },
         { text = "What's it like learning under Arthur Moore?", next = "arthur" },
         { text = "I heard about a satchel with the strap inside.", next = "satchel", when = { heardLine = "uc_chambers.m2_default" } },
-        { text = "Why do the leatherworkers sit in the Rogues' Quarter?", next = "place" },
+        { text = "How did the leatherworkers end up in the Rogues' Quarter?", next = "place" },
         { text = "Hides don't offend us, if they're honoured.", next = "tauren", when = { race = "Tauren" } },
         { text = "How's the quiver coming along?", next = "w3_quiver" },
         { text = "What's the first thing you teach a beginner?", next = "x3_first" },
@@ -1130,7 +1130,7 @@ P:NPC {
     oil2 = {
       lines = { { id = "oil2_1", text = "By touch. You'd press a thumb in and feel it give and spring back. Now I press and it's like pressing through a glove, so Arthur's teaching me to judge by the colour and by bending a corner. I'm getting it, slowly." } },
       choices = {
-        { text = "You'll get there.", next = "BACK", reply = "I think so too! Arthur says by midwinter, and he never says things to be kind.", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "You'll get there.", next = "BACK", reply = "By midwinter, Arthur says, and he never says things to be kind!", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Then count the spoonfuls and stop guessing.", next = "BACK", reply = "Count them. That's so simple I'm cross I never thought of it." },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
@@ -1517,7 +1517,7 @@ P:NPC {
     },
     hearts2 = {
       big = true,
-      lines = { { id = "hearts2_1", text = "They are, and fools for it, and that is the whole of why she will come. The living would call this murder and I suppose it is, so I ask every student the same thing before they go: does it sit easily with you?" } },
+      lines = { { id = "hearts2_1", text = "Good men, and fools for it, and that is the whole of why she will come. The living would call this murder and I suppose it is, so I ask every student the same thing before they go: does it sit easily with you?" } },
       choices = {
         { text = "They chose this war. Their hearts are fair payment.", next = "BACK", reply = "You will sleep, and she will find less to work with. Good.", fx = { align = { light = -1 } } },
         { text = "No, and I hope it never does.", next = "BACK", reply = "Keep that. A warlock who has stopped minding is very nearly a demon's meal already.", fx = { align = { light = 1 } } },
@@ -1662,7 +1662,7 @@ P:NPC {
         { text = "How do you get on with Mennet Carkad?", next = "mennet" },
         { text = "Everyone in this quarter watches everyone else.", next = "quarter" },
         { text = "Who owes you the most picks?", next = "w3_owes" },
-        { text = "Why do the Deathstalkers go to Ambermill?", next = "x3_ambermill" },
+        { text = "What takes the Deathstalkers to Ambermill?", next = "x3_ambermill" },
         { text = "What price would you put on me, Estelle?", next = "x3_price" },
         { text = "I'll keep my hands to myself. Farewell.", next = "END" },
       },
@@ -1802,7 +1802,7 @@ P:NPC {
     },
     x3_sea2 = {
       lines = {
-        { id = "x3_sea2_1", text = "I think whatever slept in that tide pool came from the sea, long ago, and it misses the deep the way I miss the plains. We are two homesick things in one body, and some nights I cannot tell which of us is dreaming." },
+        { id = "x3_sea2_1", text = "Whatever slept in that tide pool came from the sea long ago, and it misses the deep the way I miss the plains. We are two homesick things in one body, and some nights I cannot tell which of us is dreaming." },
       },
       choices = {
         { text = "That's a heavy thing to carry. Something else.", next = "BACK" },
@@ -1816,7 +1816,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you show him the right shape?", next = "w3_show" },
-        { text = "It's still a sky to look at.", next = "BACK", reply = "It is, and I look at it more than I would tell him. The wrong sky is better than a ceiling." },
+        { text = "It's still a sky to look at.", next = "BACK", reply = "I look at it more than I would tell him. The wrong sky is better than a ceiling." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1894,7 +1894,7 @@ P:NPC {
       lines = { { id = "chemists_1", text = "Chemist Cuely and his brother. They are polite to me, in the way one is polite to a rare flower. They take a little blood, a little hair, they ask what I dreamed. I do not think it is my health they love. Would you trust them, in my place?" } },
       choices = {
         { text = "Yes. Their curiosity may yet save you.", next = "BACK", reply = "Then I will go on holding out my arm, and hoping.", fx = { align = { order = 1 } } },
-        { text = "No. Leave while your legs still carry you.", next = "BACK", reply = "My heart says the same, on the high-water days. But where would it carry me?", fx = { align = { order = -1 } } },
+        { text = "No. Leave while your legs still carry you.", next = "BACK", reply = "On the high-water days, I almost do. But where would my legs carry me?", fx = { align = { order = -1 } } },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
@@ -2136,7 +2136,7 @@ P:NPC {
         { id = "d2_stall2_1", text = "I miss the flowers, not the stall. Selling's the same anywhere, but a whole bucket of marigolds on a summer morning was something you'd never find in this city, and I'll not pretend the window boxes are a substitute." },
       },
       choices = {
-        { text = "They're a brave try, though.", next = "BACK", reply = "Kind of you. Martha says the same when she's feeling generous, which isn't often." },
+        { text = "They're a brave try, though.", next = "BACK", reply = "Kind of you. Brave is the word people use when they can't find a better one." },
         { text = "Let me ask you something else, Katrina.", next = "BACK" },
       },
     },
@@ -2204,7 +2204,7 @@ P:NPC {
       lines = { { id = "sisters2_1", text = "We did, in the same churchyard, three plots apart. She dug herself out first and then sat on my stone and waited, talking the whole time, so that the first thing I heard in my second life was Martha telling me I was late." } },
       choices = {
         { text = "You were lucky in each other.", next = "BACK", reply = "We were. Don't tell her I said so, I'd never hear the end.", fx = { affinity = 1 } },
-        { text = "Forty years of that would wear on anyone.", next = "BACK", reply = "It does, daily. I wouldn't be without it." },
+        { text = "Forty years of that would wear on anyone.", next = "BACK", reply = "Daily. I wouldn't be without it." },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
@@ -2491,7 +2491,7 @@ P:NPC {
     },
     d2_mage = {
       lines = {
-        { id = "d2_mage_1", text = "You'll know the difference between a primer and a grimoire, and you'll know that these are mostly primers. The grimoires the deathguards find go straight to Bethor Iceshard, and I'm told to be grateful for what's left." },
+        { id = "d2_mage_1", text = "A student, good. These are mostly primers, not grimoires, as you'll see at a glance. The grimoires the deathguards find go straight to Bethor Iceshard, and I'm told to be grateful for what's left." },
       },
       choices = {
         { text = "I'll look through the primers.", next = "BUSINESS" },
@@ -2512,7 +2512,7 @@ P:NPC {
         { text = "Knowledge should be paid for fairly, by whoever wants it.", next = "BACK", reply = "Fairly, and in coin. Exactly my policy, and the Dark Lady's no exception.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Steal the books you want. Knowledge should belong to nobody.", next = "BACK", reply = "Then I'll know your face, and the books won't have you back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you have.", next = "BUSINESS" },
-        { text = "Why won't you lend?", next = "lend" },
+        { text = "You won't lend books at all?", next = "lend" },
         { text = "Where do your books come from?", next = "stock" },
         { text = "Who reads, in the Undercity?", next = "readers" },
         { text = "What do orcs buy from you?", next = "orc", when = { race = "Orc" } },
@@ -2620,7 +2620,7 @@ P:NPC {
         { id = "d2_dear_1", text = "Spider silk thread from Silverpine, spun so fine that a spool weighs no more than a feather. Josephine Lister buys every bit of it, and I can't keep any by for anyone else, which I mention so you'll know not to ask." },
       },
       choices = {
-        { text = "Why does she need so much?", next = "d2_dear2" },
+        { text = "What does she do with so much?", next = "d2_dear2" },
         { text = "You're shrewd about her.", next = "d2_dear2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2834,7 +2834,7 @@ P:NPC {
         { id = "hello_2", when = { profession = "Fishing" }, text = "Lizbeth Cromwell. I've line, hooks, bobbers and a bucket of nightcrawlers, and a shiny bauble or two for those who think the fish care. Armand says they do. I've my doubts." },
       },
       again = {
-        { id = "hello_a1", text = "Anything else? The bait's not going anywhere, more's the pity." },
+        { id = "hello_a1", text = "The bait's not going anywhere, more's the pity." },
         { id = "hello_a2", text = "Nothing's biting anyway." },
         { id = "hello_a3", text = "Ask away." },
       },
@@ -2844,7 +2844,7 @@ P:NPC {
         { text = "Show me your tackle.", next = "BUSINESS" },
         { text = "Does anyone truly fish in that canal?", next = "canal" },
         { text = "You and Armand share a trade and a name.", next = "armand" },
-        { text = "Why would the dead take up fishing?", next = "why" },
+        { text = "Fishing, for the dead? What's the appeal?", next = "why" },
         { text = "We fish the sea, where it's clean.", next = "spear", when = { race = "Troll" } },
         { text = "What's the biggest catch you've seen here?", next = "d2_big" },
         { text = "Do you ever fish yourself?", next = "d2_herself" },
@@ -2967,7 +2967,7 @@ P:NPC {
     },
     d2_quarter = {
       lines = {
-        { id = "d2_quarter_1", text = "It is, and that's why I keep my stall here. The Rogues' Quarter has the best quiet in the city, because everyone in it is listening, and nobody wants to be the one making a noise." },
+        { id = "d2_quarter_1", text = "Quietest in the city, and that's why I keep my stall here. The Rogues' Quarter has the best quiet in Undercity, because everyone in it is listening, and nobody wants to be the one making a noise." },
       },
       choices = {
         { text = "Do you listen, too?", next = "d2_quarter2" },
@@ -3184,7 +3184,7 @@ P:NPC {
     board = {
       lines = { { id = "board_1", text = "Third one this year. I throw between customers, a hundred or so a day, to keep the arm honest. A dead arm doesn't tire, you see, but it forgets, and you must remind it. The knot at the middle there fell out in the spring, so now I aim for the hole." } },
       choices = {
-        { text = "Why did you take it up?", next = "board2" },
+        { text = "How did you take it up?", next = "board2" },
         { text = "A hundred a day is a soldier's drill.", next = "board2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3329,7 +3329,7 @@ P:NPC {
         { id = "hello_2", when = { profession = "Engineering" }, text = "Elizabeth Van Talen. I've handfuls of bolts, copper tube, flint, powder and the plain tools. Buy what you need from me and learn what to do with it from Graham, and do it a good way off from my stall." },
       },
       again = {
-        { id = "hello_a1", text = "Anything else? I'm listening for whistles." },
+        { id = "hello_a1", text = "I'm listening for whistles, but go on." },
         { id = "hello_a2", text = "It's quiet, and that never lasts." },
         { id = "hello_a3", text = "Yes?" },
       },
@@ -3359,7 +3359,7 @@ P:NPC {
       big = true,
       lines = { { id = "graham2_1", text = "He is happier, that's the vexing part. He laughs now. He never laughed over a clock. I can't decide whether I've lost my husband or met him properly for the first time. You've a face that's seen a few things. Which would you call it?" } },
       choices = {
-        { text = "You've met him properly. Be glad of it.", next = "BACK", reply = "I think so too, on the days he hasn't blown a hole in the ceiling.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "You've met him properly. Be glad of it.", next = "BACK", reply = "I am, on the days he hasn't blown a hole in the ceiling.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "You've lost him. Rein him in while you can.", next = "BACK", reply = "I've tried, with a ledger and a sand bucket. He's very hard to rein.", fx = { align = { order = 1 } } },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
@@ -3386,7 +3386,7 @@ P:NPC {
       },
     },
     trade2 = {
-      lines = { { id = "trade2_1", text = "I do, if we're honest, with a spanner, on the first of every month, while the two geniuses argue about recoil. There are eleven of them under the canals, older than the plague. Dwarf-built, I think. I've never had one fail, and I talk to them nicely." } },
+      lines = { { id = "trade2_1", text = "Me, if we're honest, with a spanner, on the first of every month, while the two geniuses argue about recoil. There are eleven of them under the canals, older than the plague. Dwarf-built, I think. I've never had one fail, and I talk to them nicely." } },
       choices = {
         { text = "The city owes you more than it knows.", next = "BACK", reply = "It does. I'd settle for someone else filling the sand bucket." },
         { text = "Let me turn to another matter.", next = "BACK" },

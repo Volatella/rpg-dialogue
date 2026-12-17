@@ -66,12 +66,12 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Brother.", next = "BACK" } },
     },
     op_forsaken_4 = {
-      lines = { { id = "op_forsaken_r4", text = "Spoken like Ironforge, and I'll take the correction. The Light is older than any of our orders, and it's never once asked my permission." } },
+      lines = { { id = "op_forsaken_r4", text = "That's Ironforge talking, and I'll take the correction. The Light is older than any of our orders, and it's never once asked my permission." } },
       choices = { { text = "I had something else on my mind, Brother.", next = "BACK" } },
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think anything that helps a person stand straighter is mending of a kind, and your spirits might do that, in their way." } },
+      lines = { { id = "xdsham_default", text = "Anything that helps a person stand straighter is mending of a kind, and your spirits might do that, in their way." } },
       choices = {
         { text = "Then let's both help folk stand straight, Brother.", next = "BACK", reply = "Gladly, friend, and I'll count you a fellow worker in it. The Light won't mind the company.", fx = { align = { light = 1 } } },
         { text = "Souls are the Light's business. Spirits should keep away.", next = "BACK", reply = "Perhaps, but I've seen spirits do good that the Light was too far away to reach. I'll not judge them for it.", fx = { align = { light = -1 } } },
@@ -120,7 +120,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think anyone can, because the Light doesn't keep a ledger of who's worth saving, though it does ask you to turn around. I've seen it happen once, and the man wept for a week, and then he never stopped smiling." },
+        { id = "xlock_default", text = "Anyone can, because the Light doesn't keep a ledger of who's worth saving, though it does ask you to turn around. I've seen it happen once, and the man wept for a week, and then he never stopped smiling." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think anyone can, because the Light doesn't keep a ledger of who's worth saving, though it does ask you to turn around, and that creature at your heel would have to stay behind when you did. I've seen it happen once, and the man wept for a week, and then he never stopped smiling." },
       },
       choices = {
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "Even a warlock can find his way back to the Light.", next = "BACK", reply = "The Light may welcome him home. I am only a man, and slower to forgive.", fx = { align = { light = 1 } } }, -- dp_stance
-        { text = "The Light should turn its back on demon-callers forever.", next = "BACK", reply = "Careful. I once said the same, and the Light humbled me for it.", fx = { align = { light = -1 } } }, -- dp_stance
+        { text = "The Light should turn its back on demon-callers forever.", next = "BACK", reply = "Careful. Those words were mine once, and the Light humbled me for them.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "PALADIN" } },
         { text = "What is the Tome of Divinity?", next = "tome", when = { class = "PALADIN" } },
         { text = "What's the hardest part of the oath?", next = "oath" },
@@ -218,7 +218,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll practise mercy.", next = "BACK", reply = "Mercy's the hard road. Walk it and you'll be a better paladin than most, and a better one than me some days.", fx = { align = { light = 2 }, trait = { kind = 1 }, affinity = 1 } },
-        { text = "Mercy gets good knights killed.", next = "BACK", reply = "It does, sometimes, and I've buried a few who were merciful. But I'll not trade it for anything.", fx = { align = { light = -2 } } },
+        { text = "Mercy gets good knights killed.", next = "BACK", reply = "Sometimes, and I've buried a few who were merciful. But I'll not trade it for anything.", fx = { align = { light = -2 } } },
         { text = "Some people don't deserve it.", next = "deserve", fx = { trait = { stern = 1 } } },
       },
     },
@@ -313,14 +313,14 @@ P:NPC {
       lines = { { id = "warrior_l", text = "Lyria Du Lac would say that, and she'd mean it kindly, more or less. A paladin is a warrior who's promised the Light he'll stop when it tells him to, and that promise is the whole difference." } },
       choices = {
         { text = "I'd rather decide for myself when to stop.", next = "BACK", reply = "That's the warrior's way, and I'll not fault Lyria for it. But I'd rather have the promise.", fx = { align = { light = -1 } } },
-        { text = "That's a promise worth making.", next = "BACK", reply = "It is, and I hope you'll make it. It's the hardest and best thing I ever did.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's a promise worth making.", next = "BACK", reply = "I hope you'll make it. It's the hardest and best thing I ever did.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     cellar = {
       lines = { { id = "cellar_l", text = "The warlocks in the inn's cellar trouble me. I look at the door every time I pass, and I don't go in. The kingdom permits them, and the Light hasn't told me to break down a door yet; when it does, I'll know." } },
       choices = {
         { text = "Some doors you break without being told.", next = "BACK", reply = "Some, perhaps, but I'll not be the one to break this one without cause. When the Light speaks, I'll listen.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "The kingdom's law comes first.", next = "BACK", reply = "It does, and I'll keep it, though it sits badly with me. The door stays shut for now.", fx = { align = { order = 1 } } },
+        { text = "The kingdom's law comes first.", next = "BACK", reply = "I'll keep it, though it sits badly with me. The door stays shut for now.", fx = { align = { order = 1 } } },
       },
     },
   },

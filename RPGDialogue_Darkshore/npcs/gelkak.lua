@@ -153,7 +153,7 @@ P:NPC {
         { id = "h_again2", text = "Louder! The surf's loud and me ears are full o' seawater." },
       },
       choices = {
-        { text = "Why would a gnome turn pirate?", next = "op_ask" },
+        { text = "What turned a gnome to piracy?", next = "op_ask" },
         { text = "You're a gnome pirate?", next = "pirate" },
         { text = "Tell me about your first mate.", next = "mate" },
         { text = "You look like a sailor without a ship.", next = "ship" },

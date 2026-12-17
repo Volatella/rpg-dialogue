@@ -55,14 +55,14 @@ P:NPC {
       again = {
         { id = "h_again", text = "The Kingsblood won't dry any faster for my watching it, so I may as well talk." },
         { id = "h_again2", text = "I don't get many visitors who make it all the way up, friend, so stay a little." },
-        { id = "h_again3", text = "Anything else? I've time, and there's tea, if you don't mind that it tastes of Liferoot." },
+        { id = "h_again3", text = "There's time, and tea, if you don't mind that it tastes of Liferoot." },
       },
       choices = {
         { text = "Take only what the jungle can spare, and leave the roots.", next = "BACK", reply = "Bless you, that's exactly right. Pull a whole patch and it never comes back, and then we're all buying from the docks.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the patch bare; someone else will if you don't.", next = "BACK", reply = "Someone else will, sadly, and that's why the hills above the cove are going bare. I'd rather you weren't one of them, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What grows out there in the jungle?", next = "herbs" },
         { text = "Picking herbs in Stranglethorn must be dangerous work.", next = "danger" },
-        { text = "Why does a human herbalist live in a goblin port?", next = "why" },
+        { text = "How did a human herbalist end up in a goblin port?", next = "why" },
         { text = "Tell me about your neighbours.", next = "neighbours" },
         { text = "You keep looking at the harbour. Waiting for someone?", next = "harbour" },
         { text = "I've worked with herbs myself. Any tips for this jungle?", next = "k_herb", when = { profession = "Herbalism" } },

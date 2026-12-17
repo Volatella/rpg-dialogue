@@ -179,7 +179,7 @@ P:NPC {
       big = true,
       lines = { { id = "hrh_d", text = "Hmmm. A longbow of the Ancient Keepers, the first in ten thousand years, and the kaldorei long ago called such a weapon Rhok'delar. My stave is its body, Stoma's string is its voice, and the arm that draws it must have proved, alone, that it can stand against the Legion's agents without flinching or calling for help." } },
       choices = {
-        { text = "Why must I face them alone?", next = "corrupters_how" },
+        { text = "Must I really face them alone?", next = "corrupters_how" },
         { text = "I will be worthy of it.", next = "BACK", reply = "You will be, or you will not be anything at all. That is how the Ancients test.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
         { text = "A weapon is a weapon. I'll take it however I must.", next = "BACK", reply = "You have not understood, and the bark will know it. Think on it longer before you come back.", fx = { align = { honor = -1 } } },
       },
@@ -259,7 +259,7 @@ P:NPC {
     quiver = {
       lines = { { id = "q_d", text = "Hm, a lamina. A quiver of old kaldorei make, wrapped and bound so that the arrows sit ready and do not tangle. The Sentinels' greatest archers carried them before the Sundering, and the art was lost with the Ancients who made them, all but me." } },
       choices = {
-        { text = "Why give it to a stranger?", next = "quiver2" },
+        { text = "You'd give it to a stranger?", next = "quiver2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -429,7 +429,7 @@ P:NPC {
         { id = "h_again2", text = "The forest is quiet enough to hear you, small one, and so am I." },
       },
       choices = {
-        { text = "Why a black dragon's sinew?", next = "sinew", when = { class = "HUNTER" } },
+        { text = "A black dragon's sinew, Stoma?", next = "sinew", when = { class = "HUNTER" } },
         { text = "You say little, for an Ancient.", next = "quiet" },
         { text = "What makes a string proper?", next = "proper" },
         { text = "Does it matter that I'm not kaldorei?", next = "outsider", when = { class = "HUNTER", ["not"] = { race = "NightElf" } } },

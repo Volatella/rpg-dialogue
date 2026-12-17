@@ -78,7 +78,7 @@ P:NPC {
     },
     w2_danger_guess = {
       lines = {
-        { id = "w2_danger_guess_l0", text = "I think it's somethin' tae undo a bad brew, for she glances at it every time I make a mistake. Or it's somethin' tae undo me, if I make a big enough one. I'm takin' great care, as ye can see." },
+        { id = "w2_danger_guess_l0", text = "My guess is it's somethin' tae undo a bad brew, for she glances at it every time I make a mistake. Or it's somethin' tae undo me, if I make a big enough one. I'm takin' great care, as ye can see." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -94,11 +94,11 @@ P:NPC {
         { id = "h_again_x0", when = { profession = "Alchemy" }, text = "Back again? Come an' smell this, an' tell me if it's ready." },
       },
       choices = {
-        { text = "Why alchemy, and why from gnomes?", next = "why" },
+        { text = "How did you come to learn alchemy from gnomes?", next = "why" },
         { text = "That bench is too small for you.", next = "bench" },
         { text = "Is your brother well now?", next = "brother" },
         { text = "What's Mistress Tally like to work for?", next = "tally" },
-        { text = "Swiftthistle goes in after the boil.", next = "BACK", when = { profession = "Alchemy" }, reply = "My nose said the same! I'll tell Mistress Tally a fellow alchemist agrees wi' me, an' then I'll duck.", fx = { affinity = 1 } },
+        { text = "Swiftthistle goes in after the boil.", next = "BACK", when = { profession = "Alchemy" }, reply = "Ha! I'll tell Mistress Tally a fellow alchemist agrees wi' me, an' then I'll duck.", fx = { affinity = 1 } },
         { text = "Do the gnomes treat you well?", next = "gnomes", when = { race = "Dwarf" } },
         { text = "What's the most dangerous thing on these shelves?", next = "w2_danger" },
         { text = "What herbs are you grinding there?", next = "q4_herbs" },
@@ -118,7 +118,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     bench = {
-      lines = { { id = "b_default", text = "It is, an' my back tells me so nightly. Soolie's offered tae have the legs raised, but then Mistress Tally couldnae see over it, an' it's her shop, so I bend." } },
+      lines = { { id = "b_default", text = "My back tells me so nightly. Soolie's offered tae have the legs raised, but then Mistress Tally couldnae see over it, an' it's her shop, so I bend." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     brother = {
@@ -149,7 +149,7 @@ P:NPC {
     },
     gnomes = {
       lines = { { id = "xgnomes_default", text = "Better than some dwarves treat them, I'll say that. They teased me for a week about my size, an' then they built me a stool so I wouldnae stoop, an' I've had nae complaints since." } },
-      choices = { { text = "That was kind of them.", next = "BACK", reply = "It was, an' I'll no' forget it. Tinker Town looks after its own, even when its own is a dwarf." } },
+      choices = { { text = "That was kind of them.", next = "BACK", reply = "Kinder than I deserved, an' I'll no' forget it. Tinker Town looks after its own, even when its own is a dwarf." } },
     },
   },
   topics = {
@@ -295,7 +295,7 @@ P:NPC {
       },
     },
     lock = {
-      lines = { { id = "xlock_default", text = "The guard captain says the same, every time I bring him in. Lock him up an' he learns from worse thieves, or find him a trade an' maybe he stops. What would ye do?" } },
+      lines = { { id = "xlock_default", text = "Because then he learns from worse thieves. Lock him up an' he comes out a better crook, or find him a trade an' maybe he stops. What would ye do?" } },
       choices = {
         { text = "Find him a trade. A cell only teaches worse.", next = "BACK", reply = "Aye, that's my thinkin', an' I've a smith in mind who needs an apprentice. I'll see what I can do.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Lock him up. Four chances is enough.", next = "BACK", reply = "The captain says so, an' I cannae say he's wrong. Next time, maybe, I'll let him have his way.", fx = { align = { light = -1 } } },
@@ -797,7 +797,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe it knows you belong here.", next = "BACK", reply = "Maybe. Don't tell my brother you said so." },
-        { text = "Or it's just a tram.", next = "BACK", reply = "Spoken like someone who's never had a fish stare at them." },
+        { text = "Or it's just a tram.", next = "BACK", reply = "Says someone who's never had a fish stare at them." },
       },
     },
     q4_songs = {
@@ -970,7 +970,7 @@ P:NPC {
       choices = {
         { text = "What's Jormund like as a master?", next = "master" },
         { text = "Poranna seems to keep you on your toes.", next = "poranna" },
-        { text = "Why tailoring, for a dwarf?", next = "why" },
+        { text = "What drew a dwarf to tailoring?", next = "why" },
         { text = "What does a tailor bring to a camp?", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Tailoring") } },
         { text = "What do you sew, most days?", next = "d0_days" },
         { text = "Your hands look more like a herder's than a tailor's.", next = "d0_herd" },

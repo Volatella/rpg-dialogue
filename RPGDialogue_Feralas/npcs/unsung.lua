@@ -63,9 +63,9 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "They do, I think, for Feralas is wetter and the winds off the sea are rough. Still, they carry our letters and our wounded across the water, and the stronghold would wither without them." } },
+      lines = { { id = "dq_default", text = "I think so, for Feralas is wetter and the winds off the sea are rough. Still, they carry our letters and our wounded across the water, and the stronghold would wither without them." } },
       choices = {
-        { text = "Then they serve the stronghold, and that's enough.", next = "BACK", reply = "It is, and they seem to know it, for they come back to the roost every evening of their own will.", fx = { align = { order = 1 } } },
+        { text = "Then they serve the stronghold, and that's enough.", next = "BACK", reply = "They seem to know it, for they come back to the roost every evening of their own will.", fx = { align = { order = 1 } } },
         { text = "They should fly free, not carry our letters.", next = "BACK", reply = "They do fly free. Every evening I leave the roost open, and every evening they come back, which is more than I can say for some Sentinels.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -86,7 +86,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Often, and quietly, when the Hatecrest naga move along the shore. A bird that lands without being seen is the best message I could send, and a rider who keeps her mouth shut is the next best." } },
       choices = {
-        { text = "Spying on the naga keeps the island safe.", next = "BACK", reply = "It does, and the birds do it better than any scout on foot, so I keep them flying low and silent.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Spying on the naga keeps the island safe.", next = "BACK", reply = "The birds do it better than any scout on foot, so I keep them flying low and silent.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to strike first than to spy.", next = "BACK", reply = "Strike first, and the naga will strike back twice as hard, and it is my birds who will feel it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Fyldren?", next = "BACK" },
       },
@@ -158,7 +158,7 @@ P:NPC {
         { text = "Are hippogryphs really that skittish around warriors, Fyldren?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Your hippogryphs seem to judge other beasts carefully, Fyldren.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your hippogryphs ever come back hurt, Fyldren?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why do hippogryphs dislike the arcane, Fyldren?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Is it true hippogryphs can't abide the arcane, Fyldren?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do your hippogryphs sense the spirits, Fyldren?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Farewell.", next = "END" },
       },
@@ -288,7 +288,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "I think nothing of the sort, but the boats bring all kinds to Feathermoon, and some of them have quick hands. I keep my ledger in good order, and if anything goes missing, the Sentinels know where to look first, which is the safest place for an honest rogue to be." } },
+      lines = { { id = "xrogue_default", text = "Nothing of the sort, but the boats bring all kinds to Feathermoon, and some of them have quick hands. I keep my ledger in good order, and if anything goes missing, the Sentinels know where to look first, which is the safest place for an honest rogue to be." } },
       choices = {
         { text = "Stealing from allies is beneath me.", next = "BACK", reply = "I believe you, and I am glad to hear it, because I would rather not trouble the Sentinels.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your ledger won't stop a real thief.", next = "BACK", reply = "Perhaps not, but the Sentinels will, and they are far less patient than my ledger.", fx = { align = { honor = -1 } } },
@@ -321,7 +321,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand. I'll prove my bargain is different.", next = "BACK", reply = "Then prove it, and I will be glad to be wrong, because I would like to believe a bargain can end well.", fx = { align = { order = 1 } } },
-        { text = "My bargains are my own affair, Vivianna.", next = "BACK", reply = "They are, until they come back to haunt the rest of us, and then they become everyone's affair.", fx = { align = { order = -1 } } },
+        { text = "My bargains are my own affair, Vivianna.", next = "BACK", reply = "Until they come back to haunt the rest of us, and then they become everyone's affair.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -330,7 +330,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Thread for their healing pouches, mostly, and dried herbs from Ashenvale, because the rain here spoils anything grown on the isle before it dries. I think they also come to see a friendly face before they go into the woods, though they'd never say so." } },
       choices = {
         { text = "A friendly face matters. Thank you for keeping it.", next = "BACK", reply = "You are kind to say so, and I will keep smiling for them, because the mainland is not kind to anyone.", fx = { align = { light = 1 } } },
-        { text = "Druids should live off the land, not off your stores.", next = "BACK", reply = "They do, mostly, but even a druid needs thread, and I am not too proud to give it.", fx = { align = { light = -1 } } },
+        { text = "Druids should live off the land, not off your stores.", next = "BACK", reply = "Mostly, but even a druid needs thread, and I am not too proud to give it.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
         { text = "What hides do the Sentinels need most, Vivianna?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Supplies seem tight on the isle, Vivianna.", next = "xapala", when = { class = "PALADIN" } },
         { text = "Who on the isle needs bandages most, Vivianna?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why are you so wary of me, Vivianna? I've bought nothing yet.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "You seem wary of me, Vivianna, and I've bought nothing yet.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "The Circle's people must need something here, Vivianna.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do the spirits mind your dyes, Vivianna?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Goodbye.", next = "END" },
@@ -578,7 +578,7 @@ P:NPC {
         { id = "h_harm", text = "Take the leaf and the flower, but leave a portion of the root, so the plant can grow again. Never strip a hillside bare, and thank the Earth Mother when you go, because she notices those who do not." },
       },
       choices = {
-        { text = "That's a good way to live, Ruw.", next = "BACK", reply = "It is, and it was my mother's way, and her mother's before her, and I hope it will be yours.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "That's a good way to live, Ruw.", next = "BACK", reply = "My mother's way, and her mother's before her, and I hope it will be yours.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "The land will grow back regardless.", next = "BACK", reply = "Perhaps, but more slowly each time. There is a hill above the Grimtotem camp that was stripped three summers running, and nothing grows on it now but thorns.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -670,7 +670,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I think nothing is given without a purpose, beast or person. The hunt honors the beast by using all of it, and if the Light took you back, then it means to use all of you, so be ready for that." } },
+      lines = { { id = "xfpala_default", text = "Nothing is given without a purpose, beast or person. The hunt honors the beast by using all of it, and if the Light took you back, then it means to use all of you, so be ready for that." } },
       choices = {
         { text = "Then let it use me. I'm ready.", next = "BACK", reply = "Readiness is all any hunter can ask of himself. When the purpose comes, you will be there to meet it.", fx = { align = { order = 1 } } },
         { text = "I'm no beast to be used. I choose my own purpose.", next = "BACK", reply = "Then choose well, and use all of yourself in the choosing, as a good hunter uses all of the beast.", fx = { align = { order = -1 } } },
@@ -741,7 +741,7 @@ P:NPC {
         { text = "Take the best hide and leave the carcass.", next = "BACK", reply = "No skinner, then. Go.", fx = { align = { honor = -1 } } },
         { text = "Teach me what you can.", next = "BUSINESS" },
         { text = "What beasts are worth skinning here?", next = "beasts" },
-        { text = "Why does waste dishonor the hunt?", next = "waste" },
+        { text = "How does waste dishonor the hunt?", next = "waste" },
         { text = "Skinning seems a cruel trade to me.", next = "cruel" },
         { text = "I'm a hunter. Any advice for me?", next = "hunter", when = { class = "HUNTER" } },
         { text = "Do the spirits punish waste, Kulleg?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -970,7 +970,7 @@ P:NPC {
         { id = "cm_default", text = "To hold a place for the Horde in Feralas, so the Alliance on their island don't have the forest to themselves. And to watch the ogres in the old elven city, because whatever they're doing there is no good for anyone." },
       },
       choices = {
-        { text = "The Horde has every right to be here.", next = "BACK", reply = "It does, and I am glad you think so, because the night elves would have us think otherwise.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The Horde has every right to be here.", next = "BACK", reply = "I am glad you think so, because the night elves would have us think otherwise.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "The night elves were here first.", next = "BACK", reply = "They were, and I do not deny it, but the forest is wide, and the Horde needs a place to stand.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

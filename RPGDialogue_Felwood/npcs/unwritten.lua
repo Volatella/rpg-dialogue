@@ -193,13 +193,13 @@ P:NPC {
         { id = "h_again2", text = "Quietly, now. The demons have long ears in these woods." },
       },
       choices = {
-        { text = "Why rest in a forest so poisoned?", next = "nw_poison" },
+        { text = "Doesn't it pain you, resting in a forest so poisoned?", next = "nw_poison" },
         { text = "What happened to this forest?", next = "forest" },
         { text = "Why return to a place so ruined?", next = "why" },
         { text = "Is there any hope for Felwood?", next = "hope" },
         { text = "I am a druid. Can the wood be healed?", next = "druid", when = { class = "DRUID" } },
         { text = "What was this forest like, before?", next = "before" },
-        { text = "Why do the elders gather each new year?", next = "festival" },
+        { text = "Tell me why the elders gather each new year.", next = "festival" },
         { text = "Who did you love, here?", next = "w_love" },
         { text = "Farewell, Elder.", next = "END" },
       },
@@ -300,7 +300,7 @@ P:NPC {
     festival = {
       lines = { { id = "fs_default", text = "To remember those who came before, and to be remembered in turn. Each elder keeps watch over a place that matters to their people, and at the turning of the year, travellers seek us out, and we speak a blessing. Then the elders go to Moonglade and stand together under the moon." } },
       choices = {
-        { text = "Why keep watch here, of all places?", next = "festival2" },
+        { text = "Felwood seems a strange place to keep watch.", next = "festival2" },
         { text = "Moonglade must be a sight on that night.", next = "festival2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

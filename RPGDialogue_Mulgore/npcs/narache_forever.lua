@@ -79,10 +79,10 @@ P:NPC {
       },
     },
     narache = {
-      lines = { { id = "narache_d", text = "It is, little one, and that is no insult to it. Chief Hawkwind keeps it so that the young may learn to stand on their own hooves, and when Grull says they are ready, they walk down the road to Bloodhoof Village and do not often come back up." } },
+      lines = { { id = "narache_d", text = "Built to be left, little one, and that is no insult to it. Chief Hawkwind keeps it so that the young may learn to stand on their own hooves, and when Grull says they are ready, they walk down the road to Bloodhoof Village and do not often come back up." } },
       choices = {
         { text = "What waits for them in Bloodhoof?", next = "narache_down" },
-        { text = "Leaving home is the first trial.", next = "BACK", reply = "It is, and the one nobody prepares you for. You have a wise head for one so young." },
+        { text = "Leaving home is the first trial.", next = "BACK", reply = "The first, and the one nobody prepares you for. You have a wise head for one so young." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Choose whatever the tribe needs. What I want matters less.", next = "BACK", reply = "That is an old answer, and a good one, though a tired heart serves the tribe poorly. Find the work the tribe needs that you can also love, and you will do it well for many years.", fx = { align = { order = 1 } } },
-        { text = "Choose what calls to you. The tribe will benefit anyway.", next = "BACK", reply = "I think so too, young one. A tauren who loves her work does it with care, and care is what the tribe needs most.", fx = { align = { order = -1 } } },
+        { text = "Choose what calls to you. The tribe will benefit anyway.", next = "BACK", reply = "Wisely said, young one. A tauren who loves her work does it with care, and care is what the tribe needs most.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -216,7 +216,7 @@ P:NPC {
       choices = {
         { text = "What grows on the mesa?", next = "herbs" },
         { text = "Do you really talk to the plants?", next = "talk" },
-        { text = "Why take them with thanks?", next = "thanks" },
+        { text = "Does thanking the plants really matter?", next = "thanks" },
         { text = "Teach me.", next = "BUSINESS" },
         { text = "Who else teaches the young ones here?", next = "others" },
         { text = "The quilboar must trample what you tend.", next = "bristle" },
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you spot it?", next = "w7_rare2" },
-        { text = "Why not just tell them where it grows?", next = "w7_rare3" },
+        { text = "Wouldn't it be easier to tell them where it grows?", next = "w7_rare3" },
         { text = "I'd like to talk about something else, Garan.", next = "BACK" },
       },
     },
@@ -282,7 +282,7 @@ P:NPC {
     },
     talk = {
       lines = {
-        { id = "ta_default", text = "I do, and they say very little back, but I find it makes me gentler with my hands. The druids say all living things listen, and I would rather be polite to a peacebloom than rude to one." },
+        { id = "ta_default", text = "Each morning, and they say very little back, but I find it makes me gentler with my hands. The druids say all living things listen, and I would rather be polite to a peacebloom than rude to one." },
       },
       choices = {
         { text = "Do the druids teach you?", next = "druids" },
@@ -320,7 +320,7 @@ P:NPC {
     },
     bristle = {
       lines = {
-        { id = "bristle_d", text = "They do, and worse than that, their brambles follow them. Where the Bristleback camp for a season, the thorn vines come up thick and choke everything gentle, and I have lost a whole bed of peacebloom below the ravine to them." },
+        { id = "bristle_d", text = "Worse than trample, their brambles follow them. Where the Bristleback camp for a season, the thorn vines come up thick and choke everything gentle, and I have lost a whole bed of peacebloom below the ravine to them." },
       },
       choices = {
         { text = "Can the thorns be cleared?", next = "bristle_thorn" },
@@ -466,7 +466,7 @@ P:NPC {
         { id = "wk_default", text = "It is work, and it is respect. The wolf gave everything it had, so the least we can do is use everything it gave." },
       },
       choices = {
-        { text = "You're right. Every part honors the beast.", next = "BACK", reply = "It does, and the wolf will rest easier for it. Come, I will show you how to take the sinew without spoiling the hide.", fx = { align = { light = 1 } } },
+        { text = "You're right. Every part honors the beast.", next = "BACK", reply = "The wolf will rest easier for it. Come, I will show you how to take the sinew without spoiling the hide.", fx = { align = { light = 1 } } },
         { text = "A dead wolf doesn't care. Take the hide and move on.", next = "BACK", reply = "The wolf may not care, but the Earth Mother does, and so do I. Take the hide, then, but you will never learn the craft that way.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -507,7 +507,7 @@ P:NPC {
     },
     knife = {
       lines = {
-        { id = "knife_d", text = "It has, and I sharpen it every evening whether I have used it or not. A dull knife tears the hide and shames the beast, and I would rather go hungry than do either." },
+        { id = "knife_d", text = "Thirty winters of it, and I sharpen it every evening whether I have used it or not. A dull knife tears the hide and shames the beast, and I would rather go hungry than do either." },
       },
       choices = {
         { text = "What do you say to a careless student?", next = "knife_careless" },
@@ -520,7 +520,7 @@ P:NPC {
         { id = "knife_careless_d", text = "I make them carry the ruined hide to Chief Hawkwind and explain it to him themselves. He does not shout, he only looks at them, and I have never had to send the same calf twice." },
       },
       choices = {
-        { text = "Shame teaches quickly.", next = "BACK", reply = "It does, and it leaves no scar on the hide. I will keep to my way.", fx = { align = { order = 1 } } },
+        { text = "Shame teaches quickly.", next = "BACK", reply = "Quickly, and it leaves no scar on the hide. I will keep to my way.", fx = { align = { order = 1 } } },
         { text = "That's harsh for a calf's first mistake.", next = "BACK", reply = "The beast had only one life to give, little one. I think a calf can bear one long walk across the camp.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "Where is the ore near Narache?", next = "ore" },
         { text = "Do tauren mine much?", next = "tauren" },
-        { text = "Why does mining suit a tauren?", next = "suit" },
+        { text = "What makes a tauren a good miner?", next = "suit" },
         { text = "Does the Earth Mother mind?", next = "mind" },
         { text = "Train me.", next = "BUSINESS" },
         { text = "The goblins dig without asking anyone.", next = "venture" },
@@ -623,7 +623,7 @@ P:NPC {
     },
     w7_stone3 = {
       lines = {
-        { id = "w7_stone3_l1", text = "It is, and that is the point. The work is the lesson; the rocks are only what we carry it in." },
+        { id = "w7_stone3_l1", text = "That is the point. The work is the lesson; the rocks are only what we carry it in." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -677,7 +677,7 @@ P:NPC {
         { id = "m_default", text = "I ask her leave before I swing, and I take only what I need. I think she does not mind a careful hand, though I have never heard her say so. What do you think?" },
       },
       choices = {
-        { text = "Asking is right. Respect the earth and it provides.", next = "BACK", reply = "I think so too, and it is good to hear it from someone so young. The old miners on the bluffs ask before every strike, and their veins have never run dry.", fx = { align = { light = 1 } } },
+        { text = "Asking is right. Respect the earth and it provides.", next = "BACK", reply = "It is good to hear that from someone so young. The old miners on the bluffs ask before every strike, and their veins have never run dry.", fx = { align = { light = 1 } } },
         { text = "The earth is stone. Strike it and take what's there.", next = "BACK", reply = "It is stone, and stone is her bones, young one. Strike if you must, but you may find the veins run thinner for a careless miner.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -766,7 +766,7 @@ P:NPC {
         { id = "h_young", when = { race = "Tauren", maxLevel = 10 }, text = "You're one of Grull's young ones, aren't you? Keep your spear high and your eyes higher, and you'll come back from the ravine." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I can talk and watch at once." },
+        { id = "h_again", text = "My eyes stay on the road, but my ears are yours. I can talk and watch at once." },
         { id = "h_again2", text = "Wolves are quiet today, so I have time." },
       },
       choices = {
@@ -790,9 +790,9 @@ P:NPC {
       },
     },
     edge_bluff = {
-      lines = { { id = "edge_bluff_d", text = "It is, and it was a dream for most of my life. When I was young our people slept wherever the centaur let us, and now there is a city on the mesas that no raider can climb, and I can see it from my post." } },
+      lines = { { id = "edge_bluff_d", text = "Look for yourself, and know it was a dream for most of my life. When I was young our people slept wherever the centaur let us, and now there is a city on the mesas that no raider can climb, and I can see it from my post." } },
       choices = {
-        { text = "That's worth guarding, then.", next = "BACK", reply = "It is, and that's why I don't mind the long watches." },
+        { text = "That's worth guarding, then.", next = "BACK", reply = "That's why I don't mind the long watches." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -823,7 +823,7 @@ P:NPC {
       choices = {
         { text = "Let the young face it alone. That's the trial.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Good. The herd guards its calves.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Why are the quilboar so bold?", next = "quilboar" },
+        { text = "The quilboar seem bolder than ever. What's driving them?", next = "quilboar" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

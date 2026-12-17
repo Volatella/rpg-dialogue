@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Cursed enough that I won't feed anything from it to my orcs. The fruit looks fine and the water clean, but the elves who lived here broke something deep, and I'm not betting a warrior's belly on whether it's mended. Everything I sell comes in by wind rider, and I'll pay goblin freight before I bury another orc." } },
       choices = {
-        { text = "Keep your rules, Kurll. Discipline keeps this camp alive.", next = "BACK", reply = "They do, shaman, and I'll keep them, whatever anyone grumbles. Thank you for saying it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep your rules, Kurll. Discipline keeps this camp alive.", next = "BACK", reply = "I'll keep them, shaman, whatever anyone grumbles. Thank you for saying it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the warriors forage. They've earned fresh food.", next = "BACK", reply = "They've earned it, aye, and they'll have it in Orgrimmar. Not here, not with the naga watching.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -152,7 +152,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. You'll not want milk or juice, I'd guess, and you'll not get grog, so you're the easiest customer in Valormok." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The bread's going stale while we talk, and a grunt can taste stale bread even in the middle of a battle." },
+        { id = "h_again", text = "Quick, then. The bread's going stale while we talk, and a grunt can taste stale bread even in the middle of a battle." },
         { id = "h_again2", text = "Until supper, I've nothing better to do." },
       },
       choices = {
@@ -163,13 +163,13 @@ P:NPC {
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "An orc camp with no grog? Who decided that?", next = "grog" },
         { text = "Your food must come from somewhere far off.", next = "supply" },
-        { text = "Why no grog in your camp?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
+        { text = "No grog in your camp? Not even a little?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Keeping the camp supplied must be hard.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Why no grog in Valormok, Kurll?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why won't you serve grog to warriors, Kurll?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "You won't serve grog to warriors, Kurll?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What meat is safe to eat in Azshara, Kurll?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Is any of the food out here safe to eat?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Why no grog at Valormok, Kurll?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "Is it true there's no grog at Valormok, Kurll?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Does a Forsaken paladin need feeding, Kurll?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Goodbye.", next = "END" },
       },
@@ -184,7 +184,7 @@ P:NPC {
     grog_jediga = {
       lines = { { id = "gj_default", text = "Jediga thanks nobody for anything, so I'm in good company. She can drink all she likes when she's back in Orgrimmar, and from what she says, that's all she ever thinks about." } },
       choices = {
-        { text = "You're right. Sober camps survive.", next = "BACK", reply = "They do, and the ones who live long enough will drink in Orgrimmar. Glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right. Sober camps survive.", next = "BACK", reply = "The ones who live long enough will drink in Orgrimmar. Glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Warriors have earned a drink.", next = "BACK", reply = "They have, and they'll get it, back home. Not here, not while the naga watch the shore.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -360,7 +360,7 @@ P:NPC {
         { text = "Would you have me curse the Thalassian elves, Gruul?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What makes a good edge against elves, Gruul?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Hunters could use your weapons too, Gruul.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why do you hate the elves so much, Gruul?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "What did the elves do to earn such hatred, Gruul?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Will you keep a paladin's hammer true, Gruul?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Goodbye.", next = "END" },
       },

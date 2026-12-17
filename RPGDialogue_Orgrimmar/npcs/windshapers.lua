@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does the Warchief keep a Windshaper at his side?", next = "envoy" },
-        { text = "Why did your people leave the sky?", next = "skywall" },
+        { text = "What drove your people down from the sky?", next = "skywall" },
         { text = "What do the Windshapers believe?", next = "spirits" },
         { text = "What of the other Skyborne, the ones with the Alliance?", next = "order" },
         { text = "How do you find Orgrimmar?", next = "city" },
@@ -354,7 +354,7 @@ P:NPC {
       },
       choices = {
         { text = "Build here. The Horde is your home now.", next = "BACK", reply = "Corswyn will be pleased to hear it, and perhaps I should be too. The Horde has been kind to us.", fx = { align = { order = 1 } } },
-        { text = "Keep searching. A people shouldn't forget the sky.", next = "BACK", reply = "My heart says the same, though Corswyn would disagree. The sky is still ours, wherever the spirits went.", fx = { align = { order = -1 } } },
+        { text = "Keep searching. A people shouldn't forget the sky.", next = "BACK", reply = "I hope you're right, though Corswyn would disagree. The sky is still ours, wherever the spirits went.", fx = { align = { order = -1 } } },
         { text = "I think you'll have to decide that yourself.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -422,7 +422,7 @@ P:NPC {
         { id = "h_again2", text = "I'll keep one eye on the street while you talk, if it's all the same to you." },
       },
       choices = {
-        { text = "Why the Cleft, really?", next = "why" },
+        { text = "Tell me truly, what brought you to the Cleft?", next = "why" },
         { text = "What do you make of the people down here?", next = "people" },
         { text = "Do you miss the sky?", next = "sky" },
         { text = "What cult grew back home?", next = "cult" },

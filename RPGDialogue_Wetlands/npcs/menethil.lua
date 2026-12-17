@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Ironforge will win the rest again.", next = "BACK", reply = "Aye, they will, given time an' dwarves, an' I'd like tae see it. Menethil's a start, an' I'll no' give it up.", fx = { affinity = 2, align = { order = 1 }, standing = { menethil = 1 } } },
         { text = "The Wetlands belong to the marsh now. Let them go.", next = "BACK", reply = "The marsh? Ye've been listenin' tae the druids, have ye? These were dwarven lands long before the frogs moved in.", fx = { align = { order = -1 } } },
-        { text = "Why not pull back to Loch Modan?", next = "dwarf_retreat" },
+        { text = "Wouldn't Loch Modan be safer ground?", next = "dwarf_retreat" },
       },
     },
     dwarf_retreat = {
@@ -452,7 +452,7 @@ P:NPC {
       choices = {
         { text = "At the Dragonmaw. They chain its dragons.", next = "BACK", reply = "Aye, that's my guess too, an' I'd no' blame the earth for it. If ye can tell it Menethil's no' its enemy, I'd thank ye.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "At all of us. It doesn't take sides.", next = "BACK", reply = "At all of us, is it? Then I'll stop expectin' the stone tae take sides an' trust my own walls instead.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Why haven't you made up your mind?", next = "xshaman_wild" },
+        { text = "You still haven't made up your mind?", next = "xshaman_wild" },
       },
     },
     xshaman_wild = {
@@ -559,7 +559,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Get rid o' that fel an' fight like an honest soldier. Until then, ye'll stay off my walls." },
     },
     spite = {
-      { id = "sp1", text = "I think ye'd run at the first sight o' a Dragonmaw banner an' leave my lads tae hold the gate. I've no use for cowards, an' less for liars." },
+      { id = "sp1", text = "Ye'd run at the first sight o' a Dragonmaw banner an' leave my lads tae hold the gate. I've no use for cowards, an' less for liars." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think ye're a Horde spy who came in on the tide, an' the next tide'll carry ye out, one way or another." },
     },
     _gated = {
@@ -679,7 +679,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "The grumpy one up at the chapel says so too, Brother Glorin, and I believe him when I'm sober enough to. They're still at their posts out in the bay, you see, because nobody ever gave them the order to stand down." } },
+      lines = { { id = "xapala_default", text = "They can, if Brother Glorin up at the chapel is to be believed, and I believe him when I'm sober enough to. They're still at their posts out in the bay, you see, because nobody ever gave them the order to stand down." } },
       choices = {
         { text = "Then I'll give them that order and set them free.", next = "BACK", reply = "Would you? I've hoped for that since the night she sank, friend, and I'll buy you a drink when it's done, whatever it costs me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some posts are better kept, even in death.", next = "BACK", reply = "Kept? By drowned men in the dark? You've a hard heart, friend, or you've never stood a watch you couldn't leave.", fx = { align = { light = -1 } } },
@@ -723,7 +723,7 @@ P:NPC {
       },
       choices = {
         { text = "Age earns respect. They've earned theirs.", next = "BACK",
-          reply = "Spoken like a sailor who's been on a ship with an old bosun. Aye, they've earned it, and they know it, which is the part that grates.",
+          reply = "You've sailed under an old bosun, I can tell. Aye, they've earned it, and they know it, which is the part that grates.",
           fx = { align = { order = 1 }, opinion = { night_elves = "respect" } } },
         { text = "Age is no excuse for arrogance.", next = "BACK",
           reply = "Our captain said the same, only with more swearing. They called him a child again for the swearing, and that ended the conversation.",
@@ -899,7 +899,7 @@ P:NPC {
       choices = {
         { text = "Give it time, Fitz.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "They're at rest. You can be too.", next = "BACK", reply = "At rest? I'd like that, friend, I really would. Maybe I'll try a night without the bottle, and see if they stay quiet.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Drink, then, if it keeps them quiet.", next = "BACK", reply = "It does, mostly, and it's cheaper than a priest. Here's to quiet, then, and to whoever has to carry me home.", fx = { align = { light = -1 } } },
+        { text = "Drink, then, if it keeps them quiet.", next = "BACK", reply = "Mostly, and it's cheaper than a priest. Here's to quiet, then, and to whoever has to carry me home.", fx = { align = { light = -1 } } },
       },
     },
     xmage = {
@@ -1024,7 +1024,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They bleed, they curse, an' they come tae me tae be stitched an' blessed so they can go an' bleed again. I'll no' complain, though, for every one I patch up stands between the murlocs an' the harbour." } },
       choices = {
-        { text = "I fight so others don't have to. The Light knows it.", next = "BACK", reply = "It does, an' so do I, an' I'll bless ye for it every time ye pass this door. Go careful, an' come back on yer own two feet.", fx = { align = { light = 1 } } },
+        { text = "I fight so others don't have to. The Light knows it.", next = "BACK", reply = "Aye, an' so do I, an' I'll bless ye for it every time ye pass this door. Go careful, an' come back on yer own two feet.", fx = { align = { light = 1 } } },
         { text = "I fight for my own reasons, Brother. Bless me anyway.", next = "BACK", reply = "Yer reasons are yer own, an' the Light blesses ye all the same. Kneel, then, an' I'll say the words.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1475,7 +1475,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go north.", next = "BUSINESS", fx = { affinity = 2, learn = { "dark_iron" } } },
-        { text = "Why the road?", next = "road", fx = { learn = { "dark_iron" } } },
+        { text = "What did they want with the road?", next = "road", fx = { learn = { "dark_iron" } } },
       },
     },
     road = {
@@ -1641,7 +1641,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll watch, and I'll name every thief I see.", next = "BACK", reply = "Name them all, and I'll write every one in my book. The harbour watch never sees a thing after dark.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll watch. Whether I tell you depends who's paying.", next = "BACK", reply = "Spoken like a smuggler, friend, and I've met enough of them to know. I'll pay you fair, but I'll not be outbid.", fx = { align = { honor = -1 } } },
+        { text = "I'll watch. Whether I tell you depends who's paying.", next = "BACK", reply = "Ha, I've met enough smugglers to know one. I'll pay you fair, but I'll not be outbid.", fx = { align = { honor = -1 } } },
         { text = "Where do the ships run to?", next = "ships" },
       },
     },
@@ -1650,7 +1650,7 @@ P:NPC {
         { id = "xma_default", text = "Dry! You'd be the first in Menethil to manage it. If you could put a ward on a hold that keeps out the rain and the rot, you'd be rich by the end of the season, though I don't suppose the Kirin Tor stoop to grain sacks." },
       },
       choices = {
-        { text = "Magic is for the war, not for grain sacks.", next = "BACK", reply = "Dalaran says so too, and I'll grant there's a war on. But I've thrown out more grain to the damp this year than the Dragonmaw ever stole.", fx = { align = { order = 1 } } },
+        { text = "Magic is for the war, not for grain sacks.", next = "BACK", reply = "There's a war on, I'll grant you. But I've thrown out more grain to the damp this year than the Dragonmaw ever stole.", fx = { align = { order = 1 } } },
         { text = "Magic should serve ordinary folk, cargo and all.", next = "BACK", reply = "Now there's a mage I'd buy a drink for! Come to the warehouse and look at my holds, if you've a spell for damp.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "How do you keep the harbour going?", next = "manage" },
       },
@@ -1701,7 +1701,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the name. Terenas earned it, whatever his son did.", next = "BACK",
-          reply = "That's how I see it, and Captain Stoutfist says the same, though he says it louder. One bad son doesn't undo a good king.",
+          reply = "That's how I see it, and I'll say so to anyone on this dock. One bad son doesn't undo a good king.",
           fx = { align = { order = 1 }, opinion = { lordaeron = "remember" } } },
         { text = "Take it down. That name belongs to a murderer now.", next = "BACK",
           reply = "I've heard that said on these docks, and I can't fault the folk who said it, not after what they'd seen. It stays up for now, all the same.",
@@ -1736,7 +1736,7 @@ P:NPC {
           text = "Halloran tells me you've been keeping him in crocolisk hides. I ship those skins east, so your work's sitting in a crate on my dock right now." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've crates waiting, but they'll wait." },
+        { id = "h_again", text = "I've crates waiting, but they'll wait." },
         { id = "h_again2", text = "Talk while I stack, then." },
       },
       choices = {
@@ -2293,7 +2293,7 @@ P:NPC {
       choices = {
         { text = "I'll go, and carry your message faithfully.", next = "BACK", reply = "Faithfully, aye, that's all I need. Tell Whelgar I'm well an' fed, an' that I'll be along when the road's clear.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll go. Whatever I find on the way is mine.", next = "BACK", reply = "Whatever ye find? Then I'll thank ye tae find nothin' that belongs tae the League. Off ye go, an' mind the raptors.", fx = { align = { honor = -1 } } },
-        { text = "Why are you stuck here?", next = "stuck" },
+        { text = "How long have you been stuck here?", next = "stuck" },
       },
     },
     druid_q = {
@@ -2375,7 +2375,7 @@ P:NPC {
         { text = "Do you ever disturb the dead with your digging, Flagongut?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Is anything in your finds dangerous, Flagongut?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do the League's digs ever turn up things best left buried?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why does the League want shamans on its digs, Flagongut?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "The League wants shamans on its digs, Flagongut?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I've been to the bottom of Uldaman, Flagongut.", next = "xcl_ulda", when = { cleared = "Uldaman", faction = "Alliance" } },
         { text = "What does the League hope to find, in the end?", next = "dw_origin" },
         { text = "My grandda dug with the League, Flagongut. Did you know him?", next = "dw_kin", when = { race = "Dwarf", ["not"] = { origin = "dwarf_explorers_league" } } },
@@ -2419,7 +2419,7 @@ P:NPC {
         { id = "fo_default", text = "I showed it at the League's conference in Ironforge an' said there was power in it. Half the hall laughed. Whelgar didnae, an' he's got the original at the dig." },
       },
       choices = {
-        { text = "Why did they laugh?", next = "fossil_laugh" },
+        { text = "What made them laugh?", next = "fossil_laugh" },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
       },
     },
@@ -2510,7 +2510,7 @@ P:NPC {
       },
       choices = {
         { text = "I've nothing to hide. Watch all you like.", next = "BACK", reply = "Good, then we'll get along fine. I've had enough secrets for one lifetime, and I'd rather not go looking for more.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Then I'll make sure nobody's watching next time.", next = "BACK", reply = "You'll find I'm usually watching, friend, even when I'm pouring. Do what you like, but not under my roof.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll make sure nobody's watching next time.", next = "BACK", reply = "I'm usually watching, friend, even when I'm pouring. Do what you like, but not under my roof.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2549,7 +2549,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Nothing they'd say twice, and nothing I'd repeat, so they feel safe saying it again. You'd make a better confessor than me, though, because I only listen, and I never forgive anyone." } },
       choices = {
         { text = "Everyone deserves a chance at forgiveness, Mikhail.", next = "BACK", reply = "Forgiveness is the Church's business, not mine. I'll listen, and I'll keep quiet, and that's as close as I come.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Listening is more useful than forgiving, in your trade.", next = "BACK", reply = "It is, and you understand my trade better than most. Listen well and say little, and you'll go far.", fx = { align = { light = -1 } } },
+        { text = "Listening is more useful than forgiving, in your trade.", next = "BACK", reply = "You understand my trade better than most. Listen well and say little, and you'll go far.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Mikhail.", next = "BACK" },
       },
     },
@@ -2566,7 +2566,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A few every week, quiet and tall, and they mostly stand at the end of the dock looking back across the sea. I don't ask them anything, because I know that look, and it took me two years to stop wearing it after Stormwind." } },
       choices = {
-        { text = "Looking back is only honest. We should remember what we left.", next = "BACK", reply = "It is, and I won't stop them. I'll pour them a drink when they come in from the dock, and leave it at that.", fx = { align = { honor = 1 } } },
+        { text = "Looking back is only honest. We should remember what we left.", next = "BACK", reply = "I won't stop them. I'll pour them a drink when they come in from the dock, and leave it at that.", fx = { align = { honor = 1 } } },
         { text = "Leave the past behind. Nothing good comes of looking back.", next = "BACK", reply = "Easy to say when you've a home to go back to. They don't, and neither do I, in some ways.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2602,7 +2602,7 @@ P:NPC {
         { text = "Elling sent me. What's this really about?", next = "diplomat", when = { questActive = TODO_QUEST("The Missing Diplomat") } },
         { text = "You've the eyes of someone in my trade.", next = "rogue", when = { class = "ROGUE" } },
         { text = "Did you know many warriors back in Stormwind, Mikhail?", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why don't you go near the water, Mikhail?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "You never go near the water, Mikhail?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "People must confess all sorts at your bar, Mikhail.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "You watch everyone in here. Who are you working for, Mikhail?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do many of my people come through Menethil from Auberdine?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },

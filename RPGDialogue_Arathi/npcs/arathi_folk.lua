@@ -133,7 +133,7 @@ P:NPC {
     basin = {
       lines = { { id = "ba_default", text = "The richest valley in Arathi: a gold mine, a lumber mill, a smithy, the stables and the great farm. Whoever holds them feeds and arms an army, and right now the Forsaken mean it to be theirs." } },
       choices = {
-        { text = "Why does the Horde care about farmland?", next = "basin_why" },
+        { text = "What does the Horde want with farmland?", next = "basin_why" },
         { text = "What's it like down there?", next = "basin_fight" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -244,7 +244,7 @@ P:NPC {
         { id = "w2_orcs2_l", text = "Not in the least, and they're right not to. But they trust the Warchief, and the Warchief trusts the Dark Lady to keep her word. For now, that is enough to keep axes and blades pointed at the same enemy." },
       },
       choices = {
-        { text = "The Horde stands because it keeps its pacts.", next = "BACK", reply = "Spoken like an orc, though I'll admit it's not a bad sentiment for the dead to borrow.", fx = { align = { order = 1 } } },
+        { text = "The Horde stands because it keeps its pacts.", next = "BACK", reply = "An orc's creed, though I'll admit it's not a bad sentiment for the dead to borrow.", fx = { align = { order = 1 } } },
         { text = "Pacts last until someone stronger breaks them.", next = "BACK", reply = "Yes, and the Dark Lady knows it better than anyone. Say it quietly, though; the orcs have sharp ears.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -268,7 +268,7 @@ P:NPC {
         { id = "h_again", text = "The dead are patient, but I am not. Speak." },
       },
       choices = {
-        { text = "Why do the Forsaken want the Basin so badly?", next = "dw_basin" },
+        { text = "The Basin matters that much to the Forsaken?", next = "dw_basin" },
         { text = "Why does Undercity want the Basin?", next = "why" },
         { text = "Tell me about the League of Arathor.", next = "league" },
         { text = "What were you, before?", next = "before" },
@@ -449,7 +449,7 @@ P:NPC {
       },
     },
     dv_en_duty = {
-      lines = { { id = "dv_en_duty_l", text = "Spoken like a surgeon, and I wish more of the living thought so. Flesh is flesh on my table, whatever colours it wore that morning, and I swore an oath in Lordaeron that the plague did not unswear." } },
+      lines = { { id = "dv_en_duty_l", text = "I wish more of the living thought so. Flesh is flesh on my table, whatever colours it wore that morning, and I swore an oath in Lordaeron that the plague did not unswear." } },
       choices = {
         { text = "Then the oath outlived you.", next = "BACK", reply = "Quite a few things did. That one I am glad of.", fx = { affinity = 1 } },
         { text = "Something else, Doctor.", next = "BACK" },
@@ -499,7 +499,7 @@ P:NPC {
         { text = "Would you treat a wounded soldier of the League?", next = "dv_enemy" },
         { text = "What's the examination?", next = "exam", when = { questBefore = Q_TRIAGE } },
         { text = "A Forsaken doctor? Who were you before?", next = "past" },
-        { text = "Why does the Horde need you?", next = "need" },
+        { text = "Does the Horde really need you here?", next = "need" },
         { text = "Do you heal the Forsaken differently?", next = "forsaken" },
         { text = "Who assists you here?", next = "gv_assist" },
         { text = "What's the worst wound you see in Arathi?", next = "gv_worst" },
@@ -555,7 +555,7 @@ P:NPC {
       big = true,
       lines = { { id = "er_default", text = "Real enough to bleed, and the ones you don't reach in time will not get up again. Some of my students think that's cruel, and I think a doctor who has never lost a patient isn't a doctor yet." } },
       choices = {
-        { text = "You're right. Better to learn it here than in the field.", next = "BACK", reply = "It is, and the ones who learn it here live longer in the field. You'll do well in my class.", fx = { align = { order = 1 } } },
+        { text = "You're right. Better to learn it here than in the field.", next = "BACK", reply = "And the ones who learn it here live longer in the field. You'll do well in my class.", fx = { align = { order = 1 } } },
         { text = "That's cruel, Doctor. Surely there's a better way.", next = "BACK", reply = "There is a better way, and it's called being quick. Learn it, and nobody dies on my table.", fx = { align = { order = -1 } } },
       },
     },
@@ -651,7 +651,7 @@ P:NPC {
     nj_cl_wall = {
       lines = { { id = "nj_cl_wall_l", text = "My mam said the same, an' she hung it over the hearth for three years after Grandda passed. Then the meat went bad for want o' a proper cut, an' she took it down herself. Still, I'll hang it up when I'm done, an' no' a day before." } },
       choices = {
-        { text = "That seems a fair bargain.", next = "BACK", reply = "It is, an' the cleaver hasnae complained yet.", fx = { affinity = 1 } },
+        { text = "That seems a fair bargain.", next = "BACK", reply = "Fair enough, an' the cleaver hasnae complained yet.", fx = { affinity = 1 } },
         { text = "Let's leave it there. Something else.", next = "BACK" },
       },
     },
@@ -767,7 +767,7 @@ P:NPC {
     },
     nd_boot = {
       lines = {
-        { id = "nd_boot_1", text = "It is, an' the soldiers eat it without complainin', which is the best a cook can ask for out here. Bring me a fresh boar from the hills, mind, an' I'll show ye what a real cook can do." },
+        { id = "nd_boot_1", text = "Progress, aye, an' the soldiers eat it without complainin', which is the best a cook can ask for out here. Bring me a fresh boar from the hills, mind, an' I'll show ye what a real cook can do." },
       },
       choices = {
         { text = "I'll bring you a boar.", next = "BACK", fx = { affinity = 1 } },
@@ -932,7 +932,7 @@ P:NPC {
     },
     th_ride = {
       lines = {
-        { id = "th_ride_1", text = "It is, and a wolf can do it without stopping to eat, if the rider is light and the wolf is willing. The best of mine, Grey Tooth, carried a message from Hammerfall to Orgrimmar in four days once, and he came back as if he had only been for a walk." },
+        { id = "th_ride_1", text = "Then you know what a wolf is worth. It can run a message without stopping to eat, if the rider is light and the wolf is willing. The best of mine, Grey Tooth, carried a message from Hammerfall to Orgrimmar in four days once, and he came back as if he had only been for a walk." },
       },
       choices = {
         { text = "Grey Tooth sounds like a fine wolf.", next = "th_grey" },

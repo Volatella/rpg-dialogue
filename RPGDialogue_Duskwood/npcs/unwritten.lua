@@ -72,7 +72,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Watcher Blomberg, Night Watch. I keep a tally of everyone who passes this crossroads, coming and going, so we know who to look for when they don't come back.", fx = { learn = { "night_watch" } } } },
       again = {
-        { id = "h_again", text = "Anything else? I've got names to write." },
+        { id = "h_again", text = "I've got names to write, so be quick." },
         { id = "h_again2", text = "Quick, then; I'm on watch." },
       },
       choices = {
@@ -92,7 +92,7 @@ P:NPC {
     tally = {
       lines = { { id = "t_default", text = "Oftener than I'd like and fewer than you'd think, but every one of them is a name in my book with no mark beside it. I read those names over at night, so I don't forget them." } },
       choices = {
-        { text = "Their families deserve to know what happened.", next = "BACK", reply = "They do, and when I can tell them, I do. Most times I can't.", fx = { align = { light = 1 } } },
+        { text = "Their families deserve to know what happened.", next = "BACK", reply = "When I can tell them, I do. Most times I can't.", fx = { align = { light = 1 } } },
         { text = "Some people simply aren't meant for the woods.", next = "BACK", reply = "Maybe so, but the woods don't care who's meant for them. Remember that.", fx = { align = { light = -1 } } },
       },
     },
@@ -228,7 +228,7 @@ P:NPC {
         { text = "Make your jokes, but never at the families' expense.", next = "BACK", reply = "Never, not once. You laugh with the folk here, not at them, or they'd have every right to throw you to the wolves.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A cruel joke still gets a laugh, and laughs are scarce here.", next = "BACK", reply = "Scarce, aye, but not that scarce. I'd sooner stand here in silence than get a laugh out of somebody's grief.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How do you keep laughing in a place like this?", next = "laugh" },
-        { text = "Why is it always dark here?", next = "dark" },
+        { text = "What keeps it so dark here?", next = "dark" },
         { text = "Tell me your best joke.", next = "xjoke" },
         { text = "What does Blomberg really think of you?", next = "xblom" },
         { text = "Do you ever get scared?", next = "xscared" },
@@ -373,7 +373,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Watcher Corwin. I keep the streets of Darkshire, which means I see every face that comes in and remember most of them." } },
       again = {
-        { id = "h_again", text = "Anything else? Ask while I've the lamplight; I know every face in Darkshire, and most of their troubles." },
+        { id = "h_again", text = "Ask while I've the lamplight; I know every face in Darkshire, and most of their troubles." },
         { id = "h_again2", text = "The town's quiet, for once." },
       },
       choices = {
@@ -414,7 +414,7 @@ P:NPC {
         { id = "xxgrand_0", text = "He was a carpenter when this was Grand Hamlet, a bright place with a fair every autumn. He cut the beams for the town hall himself, and the roof's never leaked in sixty years." },
       },
       choices = {
-        { text = "Why did the name change?", next = "xname" },
+        { text = "How did the name come to change?", next = "xname" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -724,7 +724,7 @@ P:NPC {
       choices = {
         { text = "Fight them head-on, and let them see you coming.", next = "BACK", reply = "That's how I do it! Three ghouls and a spider, and every one of them saw me coming and couldn't stop me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bait them into a pit; glory means nothing when you're dead.", next = "BACK", reply = "A pit? That's how the Defias fight, not the Watch. Still, I suppose a dead ghoul's a dead ghoul, however it gets that way.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why did you join the Watch?", next = "join" },
+        { text = "Who got you into the Watch?", next = "join" },
         { text = "What's down the south road?", next = "south" },
         { text = "Don't get too bold out there.", next = "bold" },
         { text = "What were your three ghouls like?", next = "xghouls" },
@@ -748,7 +748,7 @@ P:NPC {
       choices = { { text = "Wise words for a new watcher. Something else.", next = "BACK" } },
     },
     bold = {
-      lines = { { id = "b_default", text = "The commander says the same thing, and so does my mother. I'll be careful, I promise, but somebody has to walk toward the trouble instead of away." } },
+      lines = { { id = "b_default", text = "Careful, careful, everyone tells me. I'll be careful, I promise, but somebody has to walk toward the trouble instead of away." } },
       choices = { { text = "Then walk carefully. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xghouls = {
@@ -774,7 +774,7 @@ P:NPC {
       },
       choices = {
         { text = "Be yourself. That's the only courage that lasts.", next = "BACK", reply = "Mother would like you. Maybe you're right.", fx = { align = { order = -1 } } },
-        { text = "Be hard. The forest doesn't care who you are.", next = "BACK", reply = "Aye, Thayer says the same, word for word.", fx = { align = { order = 1 } } },
+        { text = "Be hard. The forest doesn't care who you are.", next = "BACK", reply = "Aye, hard it is, and the forest has taught that lesson to better folk than me.", fx = { align = { order = 1 } } },
       },
     },
     xcmdr = {
@@ -945,7 +945,7 @@ P:NPC {
         { id = "e3_horn_l0", text = "Blow the horn three times, long, and then stand where I am until the others reach me or it does. The horn's an old cow-horn from the Wilkins farm, and Tommy's mother gave it to the line the week after." },
       },
       choices = {
-        { text = "Why did she give it to you?", next = "e3_horn2" },
+        { text = "She gave it to you?", next = "e3_horn2" },
         { text = "Three long blasts. I'll remember.", next = "BACK" },
       },
     },
@@ -1026,9 +1026,9 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Watcher Merant. We draw straws in the barracks to see who stands on this road, and I've drawn short three times running, so I'm starting to think somebody's cheating." } },
-      again = { { id = "h_again", text = "Anything else? I've nothing to do but watch and worry." } },
+      again = { { id = "h_again", text = "I've nothing to do but watch and worry, so talk." } },
       choices = {
-        { text = "Draw straws fairly, even when you lose three times running.", next = "BACK", reply = "I do, and I'll keep doing it, though I've started watching the others' hands very closely. Fair's fair, even when it stings.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Draw straws fairly, even when you lose three times running.", next = "BACK", reply = "I'll keep doing it, though I've started watching the others' hands very closely. Fair's fair, even when it stings.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Next time, palm the long straw; you've earned it by now.", next = "BACK", reply = "Tempting, {class}, very tempting. But then I'd be the one somebody suspects, and I'd deserve it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's so bad about this post?", next = "post" },
         { text = "Have you ever seen the abomination?", next = "seen" },
@@ -1327,14 +1327,14 @@ P:NPC {
       again = { { id = "h_again", text = "Glad of the conversation, truly. What else?" } },
       choices = {
         { text = "Send the letters; your family deserves the truth.", next = "BACK", reply = "The truth would have them selling the farm and walking back to Elwynn, and maybe they should. I'll think on it, I promise.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let them believe all is well; what they don't know won't hurt.", next = "BACK", reply = "I tell myself so every time I fold a letter away. It hasn't made me feel any better yet.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Let them believe all is well; what they don't know won't hurt.", next = "BACK", reply = "Maybe so, but every letter I fold away feels like a lie. It hasn't made me feel any better yet.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you regret coming here?", next = "regret" },
         { text = "What's on your mind?", next = "letters" },
         { text = "Tell me about your sister.", next = "xsister" },
         { text = "What was Elwynn like for you?", next = "xelwynn" },
         { text = "Would your family move back?", next = "xmove" },
         { text = "I'm from Elwynn too, Selkin.", next = "BACK", when = { race = "Human" }, reply = "Are you? Then you know the smell of the Eastvale in summer. Lord, I miss it. Tell me you've been there lately." },
-        { text = "Why don't you send the letters?", next = "y_why" },
+        { text = "You never send the letters?", next = "y_why" },
         { text = "Have you heard the worgen?", next = "y_worgen" },
         { text = "What would you tell Maryanne, if you sent the true letter?", next = "e3_maryanne" },
         { text = "Where's your family's land, then?", next = "x6_land" },
@@ -1384,7 +1384,7 @@ P:NPC {
       },
       choices = {
         { text = "Your father. Land paid for is worth defending.", next = "BACK", reply = "Aye, and I'll defend it. Mother will just have to forgive us both.", fx = { align = { order = 1 } } },
-        { text = "Your mother. No land is worth your family's lives.", next = "BACK", reply = "I've said the same, quietly. Father only shouts louder.", fx = { align = { order = -1 } } },
+        { text = "Your mother. No land is worth your family's lives.", next = "BACK", reply = "I've tried telling him that, quietly. Father only shouts louder.", fx = { align = { order = -1 } } },
       },
     },
     y_why = {
@@ -1549,7 +1549,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a monster. Do what it takes.", next = "BACK", reply = "Exactly. There's no crime in cruelty to a thing like that.", fx = { align = { light = -1 } } },
-        { text = "Kill it clean. Vengeance poisons the one who carries it.", next = "BACK", reply = "Spoken like a priest. Maybe. I'll decide when it's in front of me.", fx = { align = { light = 1 } } },
+        { text = "Kill it clean. Vengeance poisons the one who carries it.", next = "BACK", reply = "That's the priest in you talking. Maybe. I'll decide when it's in front of me.", fx = { align = { light = 1 } } },
       },
     },
     xafter = {
@@ -1698,7 +1698,7 @@ P:NPC {
     y_zraedus = {
       lines = { { id = "y_zraedus_d", text = "Zraedus trusts me, which is his mistake, and I watch him, which is my habit. He reports to Varimathras directly. I report to Varimathras through him, and I wonder what he leaves out." } },
       choices = {
-        { text = "Why not report to the Dark Lady directly?", next = "y_direct" },
+        { text = "Couldn't you report to the Dark Lady directly?", next = "y_direct" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1706,7 +1706,7 @@ P:NPC {
       lines = { { id = "y_direct_d", text = "The chain runs from the Society to the dreadlord, and from the dreadlord to the Dark Lady, and I am told that is how things are done. Should a loyal servant go around it, if he suspects it is rotten?" } },
       choices = {
         { text = "Yes. Loyalty to the queen comes first.", next = "BACK", reply = "How bold. I shall consider which letter to write.", fx = { align = { order = -1 } } },
-        { text = "No. The chain exists for a reason.", next = "BACK", reply = "Spoken like a perfect subordinate. Varimathras would adore you.", fx = { align = { order = 1 } } },
+        { text = "No. The chain exists for a reason.", next = "BACK", reply = "What a perfect subordinate you'd make. Varimathras would adore you.", fx = { align = { order = 1 } } },
       },
     },
     y_spy = {

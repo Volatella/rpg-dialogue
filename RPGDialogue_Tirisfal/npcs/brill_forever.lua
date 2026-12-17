@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "Who is Danitha Morr?", next = "danitha" },
         { text = "Who was Bandarion?", next = "garek" },
-        { text = "Why form a new order at all?", next = "why_order" },
+        { text = "What's the need for a new order at all?", next = "why_order" },
         { text = "Who will meet me at the Keep?", next = "breton" },
         { text = "I have another question for you, Shari.", next = "hello" },
       },
@@ -148,7 +148,7 @@ P:NPC {
     burn = {
       big = true,
       lines = {
-        { id = "b_default", text = "It does, every time. The Light was never meant to dwell in a body like this one, and it lets me know it, but it still comes when I call, and I've decided that matters more than the pain." },
+        { id = "b_default", text = "Like a hot iron, every time. The Light was never meant to dwell in a body like this one, and it lets me know it, but it still comes when I call, and I've decided that matters more than the pain." },
         { id = "b_fpal", when = { class = "PALADIN", race = "Scourge" },
           text = "You know it does, because it hurts you too. Aramis calls it a forge, and I've come to think of it more as a fever; it hurts because something in us is fighting to mend." },
       },
@@ -283,7 +283,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you make it again?", next = "w3_again" },
-        { text = "Trolls are hard to read.", next = "BACK", reply = "They are, and they enjoy it, I think. He tipped me a copper and winked, and I've been puzzling over that wink for a month." },
+        { text = "Trolls are hard to read.", next = "BACK", reply = "Hard to read and proud of it, I think. He tipped me a copper and winked, and I've been puzzling over that wink for a month." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -335,7 +335,7 @@ P:NPC {
     },
     d2_dwarf = {
       lines = {
-        { id = "d2_dwarf_1", text = "I do, and I'll thank you not to spread it about, because Zygand thinks I'm softening him up for questioning. I'm not; I just can't bear to send a bowl down a stair without knowing whether it's any good." },
+        { id = "d2_dwarf_1", text = "Twice a day, and I'll thank you not to spread it about, because Zygand thinks I'm softening him up for questioning. I'm not; I just can't bear to send a bowl down a stair without knowing whether it's any good." },
       },
       choices = {
         { text = "What does the dwarf say about it?", next = "d2_dwarf2" },
@@ -364,14 +364,14 @@ P:NPC {
           text = "Cooking is a lifelong pursuit, and I see we share the same passion! What can I teach you today?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? The stew won't stir itself, but it's patient, and so am I." },
+        { id = "h_again", text = "The stew won't stir itself, but it's patient, and so am I." },
       },
       choices = {
         { text = "A cook should serve his food as he'd want it served to him.", next = "BACK", reply = "Even though I can't taste it, I try! Cooking for others is the honest pleasure I've got left.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If the dead can't taste it, use whatever meat is lying about.", next = "BACK", reply = "Well, the living can taste it, and so can the Warchief's folk. No, I cook properly or not at all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to cook.", next = "BUSINESS" },
         { text = "How do you cook when you can't taste?", next = "taste" },
-        { text = "Why does cooking matter for camping?", next = "camp" },
+        { text = "What has cooking got to do with camping?", next = "camp" },
         { text = "Who do you cook for, in a town of the dead?", next = "whofor" },
         { text = "What should I cook out here?", next = "recipes" },
         { text = "Innkeeper Renee runs a busy house.", next = "d2_renee" },
@@ -473,7 +473,7 @@ P:NPC {
         { id = "w3_interesting_1", text = "Ratslin Maime, without question, and it galls me to say it, because he's the only one in town who hears more than I do. We've never spoken a word to each other, but we nod across the square like two cats on opposite walls." },
       },
       choices = {
-        { text = "Why not pool what you know?", next = "w3_pool" },
+        { text = "Couldn't the two of you pool what you know?", next = "w3_pool" },
         { text = "Marion Call might give him a run.", next = "BACK", reply = "Marion hears what's said in the inn. Ratslin hears what's said everywhere else. I hear what's said about both of them." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

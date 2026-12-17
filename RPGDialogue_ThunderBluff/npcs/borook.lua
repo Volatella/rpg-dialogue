@@ -94,8 +94,8 @@ P:NPC {
     wind = {
       lines = { { id = "wind_d", text = "It nearly has, mon! A troll be made for sea air and jungle heat, not for this cold wind that come screaming across the plains every night. Borook sleep with three blankets and still dream of the beach." } },
       choices = {
-        { text = "Why not ask to be sent somewhere warmer?", next = "wind_warmer" },
-        { text = "The tauren seem to love the wind.", next = "BACK", reply = "They do, mon. Borook think they be a little mad, but in a good way." },
+        { text = "Has nobody offered to send you somewhere warmer?", next = "wind_warmer" },
+        { text = "The tauren seem to love the wind.", next = "BACK", reply = "Like birds, mon. Borook think they be a little mad, but in a good way." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

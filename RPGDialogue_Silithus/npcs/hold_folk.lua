@@ -122,7 +122,7 @@ P:NPC {
         { text = "Would you rather I went and fought what stung you, Noggle?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do you really not know what stung you, Noggle?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Are you really dying, Noggle?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would I want your soul, Noggle? Have you priced it lately?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Would I want your soul, Noggle? Have you priced it lately?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -152,7 +152,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "I'd have told you yes a week ago, buddy. Lying here, I'm not so sure anymore, but the margins are too good, so I'll probably go back out anyway." } },
-      choices = { { text = "Your health matters more than gold.", next = "BACK", reply = "It does, buddy, it does, and I'll remember that right up until I see the price of those herbs again.", fx = { affinity = 1, align = { order = 1 } } }, { text = "No risk, no profit. That's the goblin way.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "Your health matters more than gold.", next = "BACK", reply = "Sure, buddy, sure, and I'll remember that right up until I see the price of those herbs again.", fx = { affinity = 1, align = { order = 1 } } }, { text = "No risk, no profit. That's the goblin way.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll scout and report as ordered. That's how wars are won.", next = "BACK", reply = "That's the kind of hunter I need, and I'll give you every scrap of credit when your numbers win us a fight.", fx = { align = { order = 1 } } },
-        { text = "I'll strike when I see the chance, orders or not.", next = "BACK", reply = "The last two fools I sent out said the same, and came back with nothing but scars. I'll have one less scout to count on.", fx = { align = { order = -1 } } },
+        { text = "I'll strike when I see the chance, orders or not.", next = "BACK", reply = "The last two fools I sent out talked like that, and came back with nothing but scars. I'll have one less scout to count on.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -452,7 +452,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. Can you hold an axe? No, a hammer, then, and I hear the Light burns bugs as well as anything." },
         { id = "h_dd_honor", when = { faction = "Horde", honorKills = { min = 250 } }, text = "Your name has reached the Legion's camp before you, {rank}, along with a long count of Alliance dead. The Warchief wants peace here against the silithid, so keep your axe for the bugs while you stand in the Hold." },
       },
-      again = { { id = "h_again", text = "Anything else? Speak it plainly, warrior." }, { id = "h_again2", text = "Speak, and quickly." } },
+      again = { { id = "h_again", text = "Say it plainly, warrior." }, { id = "h_again2", text = "Speak, and quickly." } },
       choices = {
         { text = "Will the Horde fight beside the Circle here?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "The earth here is sick with hives. How does the Horde fight it?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -584,7 +584,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "There's a truce, and I keep it, because the silithid don't care whose banner they're tearing down. But every time Krug's warriors come back from the hives with more kills than mine, I hear about it, and I'd sooner my soldiers did the talking." } },
       choices = {
         { text = "We fight the swarm side by side. Keep the truce.", next = "BACK", reply = "That's the right answer, and I'll keep it, even when Krug's grunts are crowing about their tallies at supper.", fx = { align = { honor = 1 } } },
-        { text = "Let our kills speak louder than theirs. Pride matters too.", next = "BACK", reply = "It does, I'll grant you, and if our kills outnumber theirs this week, I'll buy the drinks at the Oasis.", fx = { align = { honor = -1 } } },
+        { text = "Let our kills speak louder than theirs. Pride matters too.", next = "BACK", reply = "I'll grant you that, and if our kills outnumber theirs this week, I'll buy the drinks at the Oasis.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -649,7 +649,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman of the Alliance! The Horde shamans here hear the swarm under the sand, I'm told, and I'd very much like an Alliance ear on that too." },
         { id = "h_dd_rank", when = { faction = "Alliance", pvpRank = 6 }, text = "You wear a rank the Alliance doesn't hand out to just anyone, {rank}, and I've seen the dispatches that put it on you. The Hold needs blooded soldiers, so long as you remember the orcs across the courtyard are on our side, for now." },
       },
-      again = { { id = "h_again", text = "Anything else?" }, { id = "h_again2", text = "Yes, friend?" } },
+      again = { { id = "h_again", text = "The scorpids will keep a while longer." }, { id = "h_again2", text = "Yes, friend?" } },
       choices = {
         { text = "What don't the generals understand about the silithids?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What is the Alliance doing here?", next = "b1_1" },
@@ -663,7 +663,7 @@ P:NPC {
         { text = "You don't seem to trust the Circle's scouts, Commander.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What do you need from a paladin here, Merok?", next = "xapala", when = { class = "PALADIN" } },
         { text = "There seem to be a great many wounded, Merok.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why should what I carry stay clear of the cult, Merok?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "What happens if what I carry meets the cult, Merok?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What would you have an Alliance shaman listen for, Merok?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Farewell.", next = "END" },
       },
@@ -694,7 +694,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Some of my officers say we should keep the Horde at arm's length. Others say we'll need them before this is over." } },
-      choices = { { text = "Work with them. The swarm is the real enemy.", next = "BACK", reply = "I think so too, though my officers won't like hearing it, and I'll tell them you said it first.", fx = { affinity = 1, align = { honor = 1 } } }, { text = "Never trust the Horde. Watch your back.", next = "BACK", fx = { affinity = -1, align = { honor = -1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
+      choices = { { text = "Work with them. The swarm is the real enemy.", next = "BACK", reply = "So do I, though my officers won't like hearing it, and I'll tell them you said it first.", fx = { affinity = 1, align = { honor = 1 } } }, { text = "Never trust the Horde. Watch your back.", next = "BACK", fx = { affinity = -1, align = { honor = -1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
   topics = {

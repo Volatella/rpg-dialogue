@@ -53,14 +53,14 @@ P:NPC {
           text = "You'll understand better than anyone why a gnome takes work in a human wizard's tower. When your own city's full of poison and troggs, a damp tower in Elwynn feels like a palace." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm in no hurry to go back up those stairs, I'll tell you that." },
+        { id = "h_again", text = "I'm in no hurry to go back up those stairs, I'll tell you that." },
         { id = "h_again2", text = "Talking takes my mind off the gnolls, so please, keep going!" },
       },
       choices = {
         { text = "What happened to your supplies?", next = "ambush" },
         { text = "What sort of work keeps you busy, Blixie?", next = "experiments" },
         { text = "What's it like, serving Theocritus?", next = "master" },
-        { text = "Why does a gnome work out here?", next = "gnomes" },
+        { text = "Is it true there are gnomes working out here?", next = "gnomes" },
         { text = "I'll find your supplies.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Stolen Enchanting Supplies") } },
         { text = "I've got your supplies here.", next = "BUSINESS", when = { questActive = TODO_QUEST("Stolen Enchanting Supplies") } },
         { text = "Mind the bushes, Blixie.", next = "END" },
@@ -245,7 +245,7 @@ P:NPC {
       choices = {
         { text = "What makes someone a real hunter?", next = "real" },
         { text = "Tell me about taming a beast.", next = "taming", when = { class = "HUNTER" } },
-        { text = "Why so hard on people who aren't hunters?", next = "hard", when = { ["not"] = { class = "HUNTER" } } },
+        { text = "You're hard on people who aren't hunters, aren't you?", next = "hard", when = { ["not"] = { class = "HUNTER" } } },
         { text = "What hunts in Elwynn these days?", next = "elwynn" },
         { text = "How did you come to teach in Goldshire?", next = "goldshire" },
         { text = "What do you think of my {pet}?", next = "pet", when = { class = "HUNTER", pet = { type = "Beast" } } },
@@ -304,7 +304,7 @@ P:NPC {
       },
     },
     hp_rare = {
-      lines = { { id = "hpr_default", text = "They do, and let them. Humans have hunted Elwynn since there was an Elwynn, but always with a dog and a bow and a lord's permission, never with a beast at our side the way the dwarves and the elves do it. We're new to it, so we'll have to be better at it, which suits me fine." } },
+      lines = { { id = "hpr_default", text = "Let them think it. Humans have hunted Elwynn since there was an Elwynn, but always with a dog and a bow and a lord's permission, never with a beast at our side the way the dwarves and the elves do it. We're new to it, so we'll have to be better at it, which suits me fine." } },
       choices = {
         { text = "Then we'll prove them wrong.", next = "BACK", reply = "We will, one wolf at a time.", fx = { align = { honor = 1 } } },
         { text = "I don't care what they think.", next = "BACK", reply = "Good, for they'll go on thinking it until you come back with a bear.", fx = { align = { honor = -1 } } },
@@ -321,7 +321,7 @@ P:NPC {
     hp_dwarf = {
       lines = { { id = "hpd_default", text = "Most of us learned from a dwarf one way or another; Tordrin up at Northshire's teaching half my pupils before they reach me. You'll have learned to shoot well and talk loudly, so I'll teach you to be quiet in a forest." } },
       choices = {
-        { text = "Quiet, I can manage.", next = "BACK", reply = "We'll see. Tordrin says the same, and I can hear him from the inn.", fx = { trait = { witty = 1 } } },
+        { text = "Quiet, I can manage.", next = "BACK", reply = "We'll see. Every lodger who promised me quiet is still snoring through my floorboards.", fx = { trait = { witty = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -395,7 +395,7 @@ P:NPC {
     },
     hard_rude = {
       lines = {
-        { id = "hr_default", text = "It is, and I'll not apologise. Hunting badly gets people hurt, and a little rudeness at my door costs nobody anything but their pride." },
+        { id = "hr_default", text = "Rude, maybe, and I'll not apologise. Hunting badly gets people hurt, and a little rudeness at my door costs nobody anything but their pride." },
       },
       choices = {
         { text = "Being plain with people is a kindness.", next = "BACK", reply = "Finally, somebody who understands. I'd sooner hurt a recruit's feelings than watch a boar open up their leg because I was too polite to correct them.", fx = { align = { honor = 1 } } },
@@ -408,7 +408,7 @@ P:NPC {
         { id = "el_default", text = "Wolves, mostly, prowlers and timber wolves both, and they've grown bold since the patrols thinned out. There are boars in the woods, bears up north and gnolls in the west hills who'd hunt you back if they got the chance." },
       },
       choices = {
-        { text = "Why have the wolves grown bold?", next = "elwynn_wolves" },
+        { text = "What's made the wolves so bold?", next = "elwynn_wolves" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -548,7 +548,7 @@ P:NPC {
         { text = "A gun should be sold with honest powder and an honest word.", next = "BACK", reply = "Aye, that's the dwarven way! Bad powder's killed more hunters than the wolves ever did.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix sand in the powder; humans won't know the difference.", next = "BACK", reply = "Sand in me powder? By my beard, ye'd have half o' Goldshire blowin' its own thumbs off!", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Gun or bow: which should I carry?", next = "gunbow" },
-        { text = "Why sell out here and not in Ironforge?", next = "road" },
+        { text = "You sell out here instead of in Ironforge?", next = "road" },
         { text = "Who buys guns in Goldshire?", next = "buyers" },
         { text = "Let me see your wares.", next = "BUSINESS" },
         { text = "What's wrong with Elwynn's ale, then?", next = "d6_ale" },
@@ -620,7 +620,7 @@ P:NPC {
         { id = "e3_cart_l0", text = "Aye, a wee cart an' a mule called Brannigan who has opinions about the road, an' all o' them involve stoppin'. We come down frae Ironforge through the Loch an' the Wetlands passes, an' I'll no' pretend I didnae weep wi' joy when I first saw the Elwynn grass." },
       },
       choices = {
-        { text = "Why not take the tram instead?", next = "e3_cart2" },
+        { text = "Wouldn't the tram be quicker?", next = "e3_cart2" },
         { text = "A mule with opinions sounds like a dwarf.", next = "BACK" },
       },
     },
@@ -777,7 +777,7 @@ P:NPC {
         { id = "bg_done", when = { questDone = TODO_QUEST("The Big Picture") }, text = "You did it already, and I've got it all laid out now. When the kobolds are gone, I'll know exactly where to start digging." },
       },
       choices = {
-        { text = "Why not do it yourself?", next = "big_why" },
+        { text = "Couldn't you do it yourself?", next = "big_why" },
         { text = "I'll do it.", next = "BUSINESS", when = { questBefore = TODO_QUEST("The Big Picture") } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -898,7 +898,7 @@ P:NPC {
       lines = { { id = "d6_vine2_a", text = "She keeps the Abbey's vineyard and makes the wine the brothers aren't supposed to like as much as they do. She stands by the road with her hands on her hips and asks every new recruit to go and fetch her harvest back, and somebody always does." } },
       choices = {
         { text = "Maybe I'll be the one who does.", next = "d6_vine3" },
-        { text = "Why don't the guards clear them out?", next = "d6_vine3" },
+        { text = "Can't the guards clear them out?", next = "d6_vine3" },
       },
     },
     d6_vine3 = {
@@ -942,7 +942,7 @@ P:NPC {
           text = "A druid! I've always wanted to ask one of your kind whether the plants really talk to you, or whether that's just a story the Brothers tell." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm happy to chat while I sort these." },
+        { id = "h_again", text = "I'm happy to chat while I sort these, so stay a while." },
         { id = "h_again2", text = "Oh, ask away. I do love a question." },
       },
       choices = {
@@ -1088,7 +1088,7 @@ P:NPC {
       },
     },
     d6_bold = {
-      lines = { { id = "d6_bold_a", text = "They are, and Eagan says it's because they've come over from across the border where they've had no one to fear. A wolf that isn't afraid of people is a wolf that comes to the door, and we've had two at ours this month." } },
+      lines = { { id = "d6_bold_a", text = "Bolder by the week, and Eagan says it's because they've come over from across the border where they've had no one to fear. A wolf that isn't afraid of people is a wolf that comes to the door, and we've had two at ours this month." } },
       choices = {
         { text = "What did you do about the ones at the door?", next = "d6_bold2" },
         { text = "Hungry beasts make bold beasts.", next = "d6_bold2" },
@@ -1118,7 +1118,7 @@ P:NPC {
           text = "Eagan says you cleared out a good few of those wolves for him. That's meat for his table and hides for mine, so I'm grateful too." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask, but I'm scraping while you do, so stand upwind." },
+        { id = "h_again", text = "I'm scraping while we talk, so stand upwind." },
         { id = "h_again2", text = "Well, then? Ask your question, and stand upwind of the hides." },
       },
       choices = {
@@ -1342,7 +1342,7 @@ P:NPC {
       },
       choices = {
         { text = "So we follow it home.", next = "quiet_follow" },
-        { text = "Why not just kill it?", next = "quiet_kill" },
+        { text = "Wouldn't it be simpler just to kill it?", next = "quiet_kill" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1455,7 +1455,7 @@ P:NPC {
           text = "I've tied everything down twice since then, and I take the ford slow now. The loggers laugh at me, but they've not lost a saw since." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm in no hurry to face the camp." },
+        { id = "h_again", text = "I'm in no hurry to face the camp, so stay and talk." },
         { id = "h_again2", text = "Sorry, it's better than standing here staring at the water. What is it?" },
       },
       choices = {
@@ -1505,7 +1505,7 @@ P:NPC {
         { id = "rv_default", text = "Murlocs in the shallows and wolves along the banks, and not much else besides reeds and mud. A man with a wagon and a bad back stands no chance, but you seem like the hardy sort." },
       },
       choices = {
-        { text = "Why are the murlocs moving upriver?", next = "river_murlocs" },
+        { text = "What's driving the murlocs upriver?", next = "river_murlocs" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1582,7 +1582,7 @@ P:NPC {
       },
       choices = {
         { text = "Where have the masons gone?", next = "q7_ford2" },
-        { text = "A ford's a poor road for a heavy wagon.", next = "BACK", reply = "It is, and I've the wet boots to prove it." },
+        { text = "A ford's a poor road for a heavy wagon.", next = "BACK", reply = "A poor one, and I've the wet boots to prove it." },
       },
     },
     q7_ford2 = {

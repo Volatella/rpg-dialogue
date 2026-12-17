@@ -59,7 +59,7 @@ P:NPC {
           text = "Hi there. You live here, so you probably know all the good fishing spots already. I'm still learning 'em, but I learn real fast when it's fish." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm only fishing, so I got all the time in the world." },
+        { id = "h_again", text = "I'm only fishing, so I got all the time in the world." },
         { id = "h_again2", text = "Sure, I can talk and fish. I can't talk and eat crab, though, 'cause Ma said not to." },
       },
       choices = {

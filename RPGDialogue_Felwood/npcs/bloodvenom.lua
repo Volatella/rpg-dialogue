@@ -122,7 +122,7 @@ P:NPC {
         { id = "ddd_undead", when = { race = "Scourge" }, text = "Oh, but we've both done it properly, you and I, and the second death is never as interesting as the first. Do try not to fall apart out there; I haven't the thread to sew you back together." },
       },
       choices = {
-        { text = "Lucky, I'd say.", next = "BACK", reply = "Spoken like someone with a pulse. Mind you keep it, then." },
+        { text = "Lucky, I'd say.", next = "BACK", reply = "Lucky to have a pulse, sure. Mind you keep it, then." },
         { text = "Let me take this another way, Winna.", next = "BACK" },
       },
     },
@@ -348,7 +348,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Maybe nothing, but folk say every Forsaken paladin keeps an old Silver Hand oath somewhere behind the new one. I'll not ask which you keep, but I'll be watching, the same way I watch the alchemist." } },
       choices = {
         { text = "My oath is to the Horde now. Watch all you like.", next = "BACK", reply = "Then I'll watch all I like, and I'll write down what I see. So far, it reads better than I expected.", fx = { align = { order = 1 } } },
-        { text = "My oaths are my own business, Trull.", next = "BACK", reply = "They are, and I'll leave them there, so long as they stay out of my reports. Just keep them pointed at Jaedenar.", fx = { align = { order = -1 } } },
+        { text = "My oaths are my own business, Trull.", next = "BACK", reply = "Your own, and I'll leave them there, so long as they stay out of my reports. Just keep them pointed at Jaedenar.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "The Council were traitors. They earned their end.", next = "BACK", reply = "They did, and I'd be glad to see the rest of them follow. You talk like someone who's seen what I've seen.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The Council were careless. I know where the line is, and when to cross it.", next = "BACK", reply = "Every one of them said the same. Keep your line well marked, because I'll be watching it.", fx = { align = { light = -1 } } },
+        { text = "The Council were careless. I know where the line is, and when to cross it.", next = "BACK", reply = "Careless, and so sure of their line, every one of them. Keep yours well marked, because I'll be watching it.", fx = { align = { light = -1 } } },
         { text = "Watch all you like, then.", next = "BACK" },
       },
     },
@@ -451,7 +451,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I'm paid to find out what Felwood hides, and now I'll have to find out what you hide too." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it worth writing down; the Warchief reads what I send." },
+        { id = "h_again", text = "Make it worth writing down; the Warchief reads what I send." },
       },
       choices = {
         { text = "What do the elements tell you about this forest, Trull?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -463,7 +463,7 @@ P:NPC {
         { text = "The wildkin are kin to one of my forms.", next = "druid", when = { class = "DRUID" } },
         { text = "You want eyes? Mine work in the dark.", next = "rogue_tr", when = { class = "ROGUE" } },
         { text = "You must have seen things out here you can't name.", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why watch me? I serve the Horde like you.", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "You're watching me? I serve the Horde like you.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What have your eyes seen at Jaedenar, Trull?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Does Bloodvenom Post have enough warriors, Trull?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "How wrong are the beasts of Felwood, Trull?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },

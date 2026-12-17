@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "An old map, then?", next = "q7_room2" },
-        { text = "Nine books for a whole class is very few.", next = "BACK", reply = "It is, and the children share them in pairs, which teaches them patience as well as letters." },
+        { text = "Nine books for a whole class is very few.", next = "BACK", reply = "Very few, so the children share them in pairs, which teaches them patience as well as letters." },
       },
     },
     q7_room2 = {
@@ -152,7 +152,7 @@ P:NPC {
     },
     q7_speak = {
       lines = {
-        { id = "q7_speak_l0", text = "They do, and you must forgive them, because you are more interesting than any statue. Would you tell them, in one sentence, where you come from? It would be worth a week of my lessons." },
+        { id = "q7_speak_l0", text = "You must forgive them, because you are more interesting than any statue. Would you tell them, in one sentence, where you come from? It would be worth a week of my lessons." },
       },
       choices = {
         { text = "From Ironforge, under the mountain.", next = "q7_speak2", when = { race = "Dwarf" }, reply = "Look, children, a real dwarf of Ironforge, and you may close your mouths now." },
@@ -246,7 +246,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, before Miss Danna looks round!" },
       },
       choices = {
-        { text = "Why does Twain keep poking you?", next = "poke" },
+        { text = "Is Twain bothering you again?", next = "poke" },
         { text = "You don't like the tour?", next = "tour" },
         { text = "What will you write about for Miss Danna?", next = "x_write" },
         { text = "You should tell Twain to stop, yourself.", next = "x_stance" },
@@ -605,7 +605,7 @@ P:NPC {
         { id = "h_again2", text = "Is it about the tower? Please let it be about the tower." },
       },
       choices = {
-        { text = "Why the Mage Tower?", next = "tower" },
+        { text = "What's so special about the Mage Tower?", next = "tower" },
         { text = "The Keep is worth seeing too.", next = "keep" },
         { text = "I've been inside. It's a long climb.", next = "inside", when = { class = "MAGE" } },
         { text = "What would you do first, as a mage?", next = "x_first" },
@@ -840,7 +840,7 @@ P:NPC {
     },
     e3_stick2 = {
       lines = {
-        { id = "e3_stick2_l0", text = "I do, I only poke Mikey with the pointy end, never the Lothar end. Miss Danna says if I hit anything with it she'll throw it back in the canal, so it's mostly for show now." },
+        { id = "e3_stick2_l0", text = "I only poke Mikey with the pointy end, never the Lothar end! Miss Danna says if I hit anything with it she'll throw it back in the canal, so it's mostly for show now." },
       },
       choices = {
         { text = "That's probably for the best. Something else.", next = "BACK" },
@@ -955,7 +955,7 @@ P:NPC {
       choices = { { text = "Fewer than a hundred. Something else.", next = "BACK", reply = "I knew it! I'm telling Justin." } },
     },
     crocs = {
-      lines = { { id = "cr_default", text = "Justin says so too! I said why would there be crocolisks in a canal, and he said somebody's pet got too big and they tipped it in. I don't believe him, but I'm not putting my feet in." } },
+      lines = { { id = "cr_default", text = "Justin told me that too! I asked why there'd be crocolisks in a canal, and he said somebody's pet got too big and they tipped it in. I don't believe him, but I'm not putting my feet in." } },
       choices = { { text = "That seems wise either way. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     x_big = {
@@ -1103,7 +1103,7 @@ P:NPC {
         { id = "h_again2", text = "Hurry up, I've got to go!" },
       },
       choices = {
-        { text = "Why did you take her doll?", next = "why" },
+        { text = "Did you really take her doll?", next = "why" },
         { text = "Give the doll back, William.", next = "giveback" },
         { text = "She looks faster than you think.", next = "faster" },
         { text = "Do you like Donna, then?", next = "x_like" },
@@ -1319,7 +1319,7 @@ P:NPC {
       },
       choices = {
         { text = "An ally gives what's needed, and settles later.", next = "BACK", reply = "A generous thought, an' my purse thanks ye for keepin' it tae yerself.", fx = { align = { light = 1 } } },
-        { text = "Fair work deserves fair coin. Charge them.", next = "BACK", reply = "Spoken like a proper dwarf, whatever ye are.", fx = { align = { light = -1 } } },
+        { text = "Fair work deserves fair coin. Charge them.", next = "BACK", reply = "Ha! There's a dwarf in ye somewhere, whatever ye are.", fx = { align = { light = -1 } } },
       },
     },
     x_dwarf = {

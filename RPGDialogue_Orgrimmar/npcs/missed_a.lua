@@ -44,7 +44,7 @@ P:NPC {
       },
       choices = {
         { text = "Write the truth. Our allies deserve it plainly.", next = "BACK", reply = "That is the Forsaken view, certainly. It is also how one makes enemies in a hall full of warlords.", fx = { align = { order = -1 } } },
-        { text = "Keep the peace. Soft words hold alliances together.", next = "BACK", reply = "Spoken like a diplomat. I shall continue to call slaughter spirited, then.", fx = { align = { order = 1 } } },
+        { text = "Keep the peace. Soft words hold alliances together.", next = "BACK", reply = "How very diplomatic of you. I shall continue to call slaughter spirited, then.", fx = { align = { order = 1 } } },
         { text = "I'd rather not write it at all.", next = "BACK" },
       },
     },
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Horde must keep its word, whatever it costs.", next = "BACK", reply = "A fine sentiment, {class}, and I shall quote you in my twelfth despatch.", fx = { align = { honor = 1 } } },
-        { text = "Every ally fends for itself first. That is sense.", next = "BACK", reply = "It is, and it is also why I write despatches instead of thanking anybody.", fx = { align = { honor = -1 } } },
+        { text = "Every ally fends for itself first. That is sense.", next = "BACK", reply = "Perfectly sensible, and it is also why I write despatches instead of thanking anybody.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -827,7 +827,7 @@ P:NPC {
       },
     },
     fm_orcs2 = {
-      lines = { { id = "fm_orcs2_l", text = "They do, and Thrall learned from them, which is why the season means something here even under the goblins' paper. A people who have known hard winters know what it is to be grateful for a warm fire." } },
+      lines = { { id = "fm_orcs2_l", text = "Still, and Thrall learned from them, which is why the season means something here even under the goblins' paper. A people who have known hard winters know what it is to be grateful for a warm fire." } },
       choices = {
         { text = "Then the season belongs to them too.", next = "BACK", fx = { learn = { "alterac" } } },
         { text = "I had something else on my mind, Furmund.", next = "BACK" },
@@ -858,7 +858,7 @@ P:NPC {
         { id = "h_again2", text = "Take your time, friend. The stalls will still be shouting when we finish." },
       },
       choices = {
-        { text = "Why do orcs keep a festival the goblins sell?", next = "fu_goblin" },
+        { text = "Do orcs truly keep a festival the goblins sell?", next = "fu_goblin" },
         { text = "What troubles you about the stalls?", next = "stalls" },
         { text = "What is the season truly about?", next = "season" },
         { text = "Tell me what you'd have me do.", next = "BUSINESS" },
@@ -955,7 +955,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     feeding = {
-      lines = { { id = "f_default", text = "They are, and I would not take one sweet from a child's hand. I ask only that the feast have a reason behind it, for a herd that forgets why it gathers will one day forget to gather at all." } },
+      lines = { { id = "f_default", text = "True enough, and I would not take one sweet from a child's hand. I ask only that the feast have a reason behind it, for a herd that forgets why it gathers will one day forget to gather at all." } },
       choices = { { text = "That's fairly said. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -1020,7 +1020,7 @@ P:NPC {
         { text = "What is happening in Silithus?", next = "silithus" },
         { text = "Tauren and night elves, working together?", next = "together" },
         { text = "How can I help the Circle?", next = "BUSINESS" },
-        { text = "Why ask the orcs for help?", next = "orcs" },
+        { text = "You'd ask the orcs for help?", next = "orcs" },
         { text = "What would the Circle ask of a druid like me?", next = "d_hold", when = { class = "DRUID", minLevel = 50 } },
         { text = "Does Malfurion know what stirs in Silithus?", next = "d_stormrage", when = { class = "DRUID", minLevel = 50 } },
         { text = "Would the Circle ever take an orc or troll as a druid?", next = "d_horde", when = { race = { "Orc", "Troll" } } },
@@ -1081,7 +1081,7 @@ P:NPC {
       lines = { { id = "dr_bh_default", text = "Everything, I'm afraid, and gently. The druids at Cenarion Hold are stretched across a desert that wants them dead, and they need bears to stand before the hives and healers to keep the bears standing. They'll also ask you to set down the Horde's quarrels at the gate, which for some is the hardest part." } },
       choices = {
         { text = "Then I'll set them down. The land comes first.", next = "BACK",
-          reply = "Spoken like one of the Circle, and I'll write to the Hold that you're coming. Bring water; the desert takes it from you faster than you'd think.",
+          reply = "The Circle would welcome you, and I'll write to the Hold that you're coming. Bring water; the desert takes it from you faster than you'd think.",
           fx = { affinity = 1, align = { honor = 1 }, opinion = { druids = "balance" } } },
         { text = "I'll serve the Circle, but I won't forget the Horde.", next = "BACK",
           reply = "Nor should you, and I haven't either, whatever the elves think. Only keep your quarrels outside the Hold's walls, and we'll get along well enough.",

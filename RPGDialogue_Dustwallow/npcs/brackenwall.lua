@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "I think they wear her name like a stolen cloak. You'd know better than an orc whether the earth still answers them, but I know a traitor when I see one." } },
+      lines = { { id = "dq_default", text = "They wear her name like a stolen cloak. You'd know better than an orc whether the earth still answers them, but I know a traitor when I see one." } },
       choices = {
         { text = "They should face judgment before their own elders.", next = "BACK", reply = "Their elders would welcome that, I think, and so would Cairne. Bring them back alive if you can, and let the tauren decide.", fx = { align = { order = 1 } } },
         { text = "Elders talk too much. Let the marsh have them.", next = "BACK", reply = "The marsh would have them quickly enough, I'll grant you. But the tauren will want to know what happened, so leave someone alive to tell it.", fx = { align = { order = -1 } } },
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "What do you make of Mok'Morokk?", next = "kr_mok" },
         { text = "Do the Grimtotem shame the Earth Mother, Krog?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "Why do you care about a human inn?", next = "why" },
+        { text = "A human inn matters to you?", next = "why" },
         { text = "I know little enough about this burning.", next = "inn" },
         { text = "Who is Paval Reethe?", next = "reethe", when = { any = { { questActive = TODO_QUEST("Lieutenant Paval Reethe") }, { questDone = TODO_QUEST("Lieutenant Paval Reethe") } } } },
         { text = "Brackenwall looks more ogre than orc to me.", next = "village" },
@@ -234,7 +234,7 @@ P:NPC {
         { text = "We fight together, Krog. Point us at the truth.", next = "xpt_krog", when = { party = { size = 4 }, faction = "Horde" } },
         { text = "I'll find the truth.", next = "END", reply = "Good. Come back with it, and come back before Theramore does, and Brackenwall will owe you a drink.", fx = { affinity = 2, align = { honor = 1 }, standing = { brackenwall = 1 } } },
         { text = "Where would you have me look for the truth, Krog?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why keep what I call off the road, Krog?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "What harm in what I call walking the road, Krog?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Would you march on Theramore if the Warchief ordered it, Krog?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "You'll have read the tracks near the Shady Rest, Krog.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Would Theramore's humans trust a Forsaken paladin, Krog?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -247,7 +247,7 @@ P:NPC {
         { id = "krm_default", narr = "Krog glances toward the ogre's hut and lowers his voice.", text = "He was chief of the Stonemaul until the black dragon drove them out of their own land. Now he sits in our village, eats our grain, and tells my grunts he could rule this swamp better than the Warchief. I have heard it. So has he, that I have heard it." },
       },
       choices = {
-        { text = "Why let him stay?", next = "kr_mok_stay" },
+        { text = "You let him stay, after all that?", next = "kr_mok_stay" },
         { text = "Is he dangerous?", next = "kr_mok_danger" },
         { text = "A chief who lost his clan has no claim. Send him off.", next = "kr_mok_off", fx = { align = { honor = -1 } } },
         { text = "He lost everything. Give him a chance to earn respect.", next = "kr_mok_chance", fx = { align = { honor = 1 } } },
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "The Warchief's word is enough for me.", next = "BACK", reply = "Good, keep it that way while you're here. The marsh has enough trouble without the Forsaken adding theirs.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The living make treaties. The dead remember.", next = "BACK", reply = "They do, and so do I, but I remember the Warchief's word too. Keep it here, and we'll talk about the dead somewhere else.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "The living make treaties. The dead remember.", next = "BACK", reply = "So do I, but I remember the Warchief's word too. Keep it here, and we'll talk about the dead somewhere else.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -469,7 +469,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you do your work and keep your mouth shut about it, {class}, and that's what a soldier is. Brackenwall's got room for you any time." },
+      { id = "rg_1", text = "You do your work and keep your mouth shut about it, {class}, and that's what a soldier is. Brackenwall's got room for you any time." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You helped me get to the bottom of that business at Shady Rest when nobody else would. I don't forget who stood with the Warchief's name." },
       { id = "rg_3", when = { fondness = "tone" }, text = "You speak straight and you don't waste my time. In this swamp, that's the only kind of talk I trust." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word, and that matters here more than anywhere. Somebody tried to make a liar of the Warchief in this marsh, and you're the opposite of them." },
@@ -539,7 +539,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "Bring me proof that Theramore had no hand in the burning. I'll believe a peace that's earned, not one that's promised." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're one more stranger in the marsh with more questions than answers. The Warchief's name deserves better than you." },
+      { id = "sp_1", text = "Just one more stranger in the marsh with more questions than answers. The Warchief's name deserves better than you." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think the Lady keeps peace in her tower and lets her soldiers do as they please in the marsh. You smell like one of them." },
     },
   },
@@ -601,7 +601,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "It means Lady Proudmoore can put more fire on a wall than all our shamans together, and she knows it, and so do I. I count her mages the way I count her soldiers, and I'd be glad of someone who can tell me what her towers are really for." } },
       choices = {
-        { text = "Peace on paper won't stop fire. We should prepare.", next = "BACK", reply = "I do, quietly, and I'd be glad of help. Count the towers, and tell me what you see.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Peace on paper won't stop fire. We should prepare.", next = "BACK", reply = "Quietly, I already am, and I'd be glad of help. Count the towers, and tell me what you see.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Proudmoore keeps the peace. We should keep it too.", next = "BACK", reply = "I'd like to believe she does, and I watch to make sure. Keep it, then, and keep your eyes open while you do.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -611,7 +611,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Lady Proudmoore has stood beside Thrall and knows what a shaman is, so she doesn't fear you, but her soldiers do. I'd keep it that way, because fear is cheaper than walls." } },
       choices = {
         { text = "Fear breeds war. Better they learn what we really are.", next = "BACK", reply = "Maybe so, and maybe that's the shaman's way. But I'll not stop counting their soldiers while they learn.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Let them fear us. It keeps the peace in our favor.", next = "BACK", reply = "It does, for now, and I'll not complain. Fear is cheaper than walls, as I said, and cheaper than graves.", fx = { align = { light = -1 } } },
+        { text = "Let them fear us. It keeps the peace in our favor.", next = "BACK", reply = "For now, and I'll not complain. Fear is cheaper than walls, as I said, and cheaper than graves.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -631,7 +631,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd send it if I trusted it to come back with the truth and not with a fire behind it, and the one at your side does not look like it tells the truth. One demon caught in the Lady's halls would cut the peace for good, so for now I keep my spies on two legs, and yours stays here with me." },
       },
       choices = {
-        { text = "Peace on paper is still peace. Don't risk it.", next = "BACK", reply = "It is, and I'll not risk it lightly. My spies stay on two legs until the Warchief says otherwise.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Peace on paper is still peace. Don't risk it.", next = "BACK", reply = "I'll not risk it lightly. My spies stay on two legs until the Warchief says otherwise.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Use every tool. The Alliance surely does.", next = "BACK", reply = "The Alliance surely does, and I don't doubt it. But the first demon caught in their halls ends the peace, and I'll not be the one who sent it.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -640,7 +640,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "As long as Jaina and Thrall want it to, and no longer than the first fool on either side decides otherwise. I watch, I report, and I don't trust the swamp to keep anyone's secrets, ours or theirs." } },
       choices = {
-        { text = "Peace with humans is wet paper. Stay ready.", next = "BACK", reply = "It is, and I keep my axe close. Stay ready, and stay quiet about it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Peace with humans is wet paper. Stay ready.", next = "BACK", reply = "Wet paper tears. I keep my axe close. Stay ready, and stay quiet about it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Hold to the peace. Thrall gave his word.", next = "BACK", reply = "He did, and I'll hold to it, as long as the Lady does. My eyes stay open all the same.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
         { id = "h_dd_justice", tags = { "news" }, when = { questDone = TODO_QUEST("Justice Dispensed") }, text = "Krog tells me the business of the burned inn is finished, and that you finished it. I'll admit I didn't think the peace would survive that one, so I'm glad to be wrong, for once." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Lower your voice when you ask it." },
+        { id = "h_again", text = "Lower your voice when you ask it." },
         { id = "h_again2", text = "Nobody's listening; I've checked twice." },
       },
       choices = {
@@ -688,7 +688,7 @@ P:NPC {
         { text = "Do Theramore's mages worry you, Nazeer?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Would you really send my little helper to spy on Theramore, Nazeer?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Theramore's soldiers drilling has Brackenwall uneasy, I'd guess.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "Why would Theramore count me a threat, Nazeer?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Theramore would count me a threat, Nazeer?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll keep my ears open.", next = "END", fx = { affinity = 1, trait = { curious = 1 } } },
       },
     },

@@ -52,7 +52,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the apothecaries want with pumpkins?", next = "si_pumpkin" },
-        { text = "Why do the apothecaries want pumpkins?", next = "why" },
+        { text = "What's so special about these particular pumpkins?", next = "why" },
         { text = "Tell me about the Solliden Farmstead.", next = "solliden" },
         { text = "How do I get past the Crusade's patrols?", next = "patrols", when = { questActive = TODO_QUEST("Fields of Grief") } },
         { text = "Were you a farmer once, Simmer?", next = "farmer" },
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "Who lived there before the Crusade?", next = "sol_before" },
-        { text = "Why don't the Deathguard take it back?", next = "sol_take" },
+        { text = "Surely the Deathguard could take it back?", next = "sol_take" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -173,7 +173,7 @@ P:NPC {
     },
 
     farmer = {
-      lines = { { id = "f_default", text = "I think so, though I couldn't swear to it. I don't remember the farm or the people on it, but my hands know how to twist a pumpkin off the stem without bruising it, and somebody must have taught them that." } },
+      lines = { { id = "f_default", text = "Somewhere back there, maybe, though I couldn't swear to it. I don't remember the farm or the people on it, but my hands know how to twist a pumpkin off the stem without bruising it, and somebody must have taught them that." } },
       choices = {
         { text = "Does it bother you, not remembering?", next = "farmer_mem" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -289,7 +289,7 @@ P:NPC {
         { id = "h_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Deathguard Linnea, and you're a welcome sight on this road, {race}. The Scourge that slip past the Bulwark go for warm blood first, so walk in the middle of it and keep your weapon out." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask while the road's quiet." },
+        { id = "h_again", text = "Speak while the road's quiet." },
         { id = "h_again2", text = "I'm still listening, to you and the road both." },
         { id = "h_again3", text = "Keep it low, and I'll keep one ear for you." },
       },
@@ -325,7 +325,7 @@ P:NPC {
       big = true,
       lines = { { id = "ps_default", text = "That's kindly meant, and I'll take it. Still, the clerks have a point; the Bulwark needs every sword, and if they emptied it to guard my road, I'd have a lot more than horrors coming down it." } },
       choices = {
-        { text = "The chain of command knows best. Hold the line.", next = "BACK", reply = "Spoken like someone who's never stood out here alone at dusk. I'll hold it, mind, but I'd like the chain of command to come and hold it with me some night.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The chain of command knows best. Hold the line.", next = "BACK", reply = "You've never stood out here alone at dusk, have you? I'll hold it, mind, but I'd like the chain of command to come and hold it with me some night.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Orders that leave you alone out here are bad orders.", next = "BACK", reply = "I'll not argue, though I'd never say so to the clerks in Brill. Put in a word for me at the Bulwark if you pass that way, for all the good it'll do.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
       },
     },
     post_scourge = {
-      lines = { { id = "psc_default", text = "I think so, and I think that's why I stand here now. Every horror that comes down this road is somebody who didn't get lucky the way I did, and I'd like to be the one who ends it for them, rather than the Crusade." } },
+      lines = { { id = "psc_default", text = "As near as I can tell, and that's why I stand here now. Every horror that comes down this road is somebody who didn't get lucky the way I did, and I'd like to be the one who ends it for them, rather than the Crusade." } },
       choices = {
         { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 2 } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -492,7 +492,7 @@ P:NPC {
         { id = "h_again3", text = "Talk, if you must. It passes the time between their visits." },
       },
       choices = {
-        { text = "Why are you kept here?", next = "why" },
+        { text = "What do they keep you here for?", next = "why" },
         { text = "Why does the Crusade burn the Forsaken?", next = "burn" },
         { text = "Do you have family somewhere?", next = "family" },
         { text = "You're shaking, soldier.", next = "shaking" },

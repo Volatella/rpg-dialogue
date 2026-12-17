@@ -103,7 +103,7 @@ P:NPC {
     wrong = {
       lines = { { id = "wr_default", text = "The grells and the furbolgs, and the spiders in the Shadowthread Cave, all grown wilder than they should be. Teldrassil is young and was not blessed as Nordrassil was, and I worry that what grows wrong at the roots shows first in the creatures." } },
       choices = {
-        { text = "Why wasn't Teldrassil blessed?", next = "wrong_bless" },
+        { text = "Is it true Teldrassil was never blessed?", next = "wrong_bless" },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "teldrassil" } } },
       },
     },
@@ -582,9 +582,9 @@ P:NPC {
       },
     },
     view_grell = {
-      lines = { { id = "vg_default", text = "It is, and I've told Ilthalaine, and he's sending students to thin them, which is how you'll come to know the Fel Rock. Go in with your bow ready and come out the same way you went in, not deeper." } },
+      lines = { { id = "vg_default", text = "Trouble enough that I've told Ilthalaine, and he's sending students to thin them, which is how you'll come to know the Fel Rock. Go in with your bow ready and come out the same way you went in, not deeper." } },
       choices = {
-        { text = "Why not send the Sentinels in instead?", next = "view_sentinels" },
+        { text = "Couldn't the Sentinels handle it instead?", next = "view_sentinels" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -633,7 +633,7 @@ P:NPC {
     },
     hr_bow2 = {
       lines = {
-        { id = "hrb2_default", text = "I do, and it's older than Teldrassil, cut from a sapling on the slopes of Hyjal before the Legion came. The string's rotted three times over, and Jeena Featherbow in Dolanaar restrings it for me every spring without being asked." },
+        { id = "hrb2_default", text = "Still, and it's older than Teldrassil, cut from a sapling on the slopes of Hyjal before the Legion came. The string's rotted three times over, and Jeena Featherbow in Dolanaar restrings it for me every spring without being asked." },
       },
       choices = { { text = "Then I'll keep mine too.", next = "hr_road", fx = { affinity = 1 } } },
     },
@@ -657,7 +657,7 @@ P:NPC {
         { id = "hrt_default", text = "When you're strong enough, I'll send you down the road to Dazalar in Dolanaar, and he'll hand you a taming rod and three beasts to try it on. You'll tame each one and let each one go, and then he'll let you choose your own, and that one will stay with you longer than most friends do." },
       },
       choices = {
-        { text = "Why let the first ones go?", next = "hr_ten2" },
+        { text = "What's the sense in letting the first ones go?", next = "hr_ten2" },
         { text = "Something else about the road.", next = "hr_road" },
       },
     },
@@ -830,7 +830,7 @@ P:NPC {
         { id = "w_teach2_w1", when = { race = "NightElf" }, text = "You will have asked me something like that yourself, child, when you were small. I remember most of them, though I am too kind to say which was yours." },
       },
       choices = {
-        { text = "Simple questions matter.", next = "BACK", fx = { align = { light = 1 } }, reply = "They do, and the Goddess hears them more gladly than the grand ones, I think." },
+        { text = "Simple questions matter.", next = "BACK", fx = { align = { light = 1 } }, reply = "The Goddess hears them more gladly than the grand ones, I think." },
         { text = "The Temple needs you more.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps, but the Temple has many voices already. This glade has mine." },
         { text = "Let me ask you about something else, Shanda.", next = "BACK" },
       },

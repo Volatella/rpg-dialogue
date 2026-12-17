@@ -95,7 +95,7 @@ P:NPC {
           text = "A hunter! Thank the Light, someone who knows which end of a rabbit to start on." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask while the rabbit's on, and mind the smoke; the wind's turning." },
+        { id = "h_again", text = "Talk while the rabbit's on, and mind the smoke; the wind's turning." },
         { id = "h_again2", text = "I'm listening, as long as you don't mind me skinning while you talk." },
       },
       choices = {
@@ -176,7 +176,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're good company, friend, and Sven says so too, though he'd never say it to your face." },
+      { id = "dp_rg", text = "You're good company, friend. Even Sven has a kind word for you, though he'd never say it to your face." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been short with me, and I'm the friendly one in this camp. Ask Sven how rare that is." },

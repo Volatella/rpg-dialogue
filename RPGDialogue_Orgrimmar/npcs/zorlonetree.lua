@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "What held you, then?", next = "hu_stance" },
-        { text = "That sickness was called the lethargy, wasn't it?", next = "BACK", reply = "It was, and the humans gave it the name, as they give everything a name. We had no word for it, only a silence where the spirits used to be.", fx = { learn = { "humans" } } },
+        { text = "That sickness was called the lethargy, wasn't it?", next = "BACK", reply = "The humans gave it that name, as they give everything a name. We had no word for it, only a silence where the spirits used to be.", fx = { learn = { "humans" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -64,7 +64,7 @@ P:NPC {
         { id = "hum_s_default", text = "Our own shame held us, and the empty place where our shamans had been before Gul'dan. The humans were cruel jailers, but they did not make us sick; we did that ourselves, and Thrall cured it by bringing the spirits back, not by killing humans." },
       },
       choices = {
-        { text = "Then the healing matters more than vengeance.", next = "BACK", reply = "It does, and the spirits answer those who think so. Go gently through Stonetalon, and you'll hear them answer you.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
+        { text = "Then the healing matters more than vengeance.", next = "BACK", reply = "The spirits answer those who think so. Go gently through Stonetalon, and you'll hear them answer you.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "They still built the camps. I won't excuse that.", next = "BACK", reply = "Nor should you, young one, and I don't. I only ask you to remember who was sick, and who merely held the key.", fx = { align = { light = -1 }, opinion = { humans = "distrust" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -97,7 +97,7 @@ P:NPC {
     stonetalon = {
       lines = { { id = "s_default", text = "The Venture Company has come to the mountains with machines that eat trees, and they leave stumps and smoke from the Charred Vale to the Greatwood. Seereth Stonebreak, a promising shaman, went to see, and she asks for aid." } },
       choices = {
-        { text = "Why should the Horde care about trees?", next = "trees", fx = { learn = { "venture_company" } } },
+        { text = "Surely the Horde has bigger worries than trees?", next = "trees", fx = { learn = { "venture_company" } } },
         { text = "Who is Seereth?", next = "seereth", fx = { learn = { "venture_company" } } },
       },
     },
@@ -112,7 +112,7 @@ P:NPC {
       big = true,
       lines = { { id = "te_default", text = "Trade is a good thing, and I would not end it. But no bargain is worth a mountain that hates us, and the goblins of the Venture Company answer to no one but their own purses." } },
       choices = {
-        { text = "The land comes before any bargain.", next = "BACK", reply = "It does, and I'm glad to hear a young voice say it. The mountain remembers every tree, and it will remember who spoke for them.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The land comes before any bargain.", next = "BACK", reply = "I'm glad to hear a young voice say it. The mountain remembers every tree, and it will remember who spoke for them.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Horde needs what the goblins bring. Be practical.", next = "BACK", reply = "Practical is what the goblins call it, too, right before the hills burn. I'll not forbid trade, but I'll not forget the cost.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Far Seer.", next = "BACK" },
       },

@@ -356,13 +356,13 @@ P:NPC {
           text = "Another dwarf. You all look at me the way Marek does, as if I'm a stew that hasn't finished cooking." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a bowstring to wax, and it won't wax itself." },
+        { id = "h_again", text = "I've a bowstring to wax, and it won't wax itself." },
         { id = "h_again2", text = "Daryl the Bold always has a moment for an admirer, or even a rival. Which are you, then?" },
       },
       choices = {
         { text = "Set me a challenge, then.", next = "challenge" },
         { text = "How did you get that scar?", next = "scar" },
-        { text = "Why do they call you the Youngling?", next = "youngling" },
+        { text = "How did you come to be called the Youngling?", next = "youngling" },
         { text = "I killed Ol' Sooty, you know.", next = "sooty", when = { questDone = TODO_QUEST("Vyrin's Revenge") } },
         { text = "Someone at the lodge mentioned a bet, Daryl.", next = "bet", when = { questDone = TODO_QUEST("A Hunter's Challenge") } },
         { text = "Two hunters, one lodge. Let's compare notes.", next = "hunter", when = { class = "HUNTER" } },
@@ -440,7 +440,7 @@ P:NPC {
           text = "All right, it was Ol' Sooty, and I ran, and I've been running from it every night since in my sleep. Don't tell Marek I said so, or I'll deny everything." },
       },
       choices = {
-        { text = "Running was the smart choice, Daryl.", next = "BACK", reply = "It was, wasn't it? I mean, I wasn't running, of course, I was regrouping, but it was very smart regrouping.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Running was the smart choice, Daryl.", next = "BACK", reply = "Wasn't it? I mean, I wasn't running, of course, I was regrouping, but it was very smart regrouping.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Then stop calling yourself the Bold.", next = "BACK", reply = "Stop calling myself... I'll have you know the title is entirely deserved, and one day the bear will regret it too.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

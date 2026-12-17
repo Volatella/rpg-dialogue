@@ -38,7 +38,7 @@ P:NPC {
       lines = { { id = "ths_default", text = "You bind a sight to a place, the way you'd tie a thread to a door handle, and then you follow the thread back without walking it. The Eye holds my threads and the glyphs in Redridge are the door handles, and the whole of it fails the moment someone clever finds a glyph and wipes it clean." } },
       choices = {
         { text = "Watching from safety is wise. Let others take the risks.", next = "BACK", reply = "Precisely, and I'm glad someone sees it. The brave ones are so expensive to replace.", fx = { align = { honor = -1 } } },
-        { text = "A mage should face what he studies, not peer at it.", next = "BACK", reply = "Spoken like a student who has never been looked back at by the thing he was watching. I have, once, and I'd not recommend it.", fx = { align = { honor = 1 } } },
+        { text = "A mage should face what he studies, not peer at it.", next = "BACK", reply = "You've never been looked back at by the thing you were watching. I have, once, and I'd not recommend it.", fx = { align = { honor = 1 } } },
         { text = "Has Morganth ever found one of your glyphs?", next = "th_scry2" },
       },
     },
@@ -86,7 +86,7 @@ P:NPC {
       },
     },
     op_kirintor_1 = {
-      lines = { { id = "op_kirintor_r1", text = "Spoken like a Dalaran clerk, and the clerks have kept the world in one piece more often than the geniuses. I'm not obliged to like it, but I'll concede it." } },
+      lines = { { id = "op_kirintor_r1", text = "A Dalaran clerk would say the same, and the clerks have kept the world in one piece more often than the geniuses. I'm not obliged to like it, but I'll concede it." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     op_kirintor_2 = {
@@ -205,7 +205,7 @@ P:NPC {
         { id = "h_again2", text = "You're still here, I see. Very well, ask what you came to ask." },
       },
       choices = {
-        { text = "Why do you find nature magic muddy?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "Nature magic seems muddy to you?", next = "druid_q", when = { class = "DRUID" } },
         { when = { ["not"] = { questDone = TODO_QUEST("Morganth") } }, text = "What threat keeps you up in this tower?", next = "morganth" },
         { text = "Your desk is covered in notes on something.", next = "study" },
         { text = "Tell me about the tower.", next = "tower" },
@@ -324,7 +324,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair.", next = "BACK", reply = "Good, we understand each other. Go and help them, then.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "That's a convenient view from a tower.", next = "BACK", reply = "It is, and the view is the point. I see Morganth coming, and you don't.", fx = { align = { order = -1 }, affinity = -1, trait = { stern = 1 } } },
+        { text = "That's a convenient view from a tower.", next = "BACK", reply = "Convenient, and the view is the point. I see Morganth coming, and you don't.", fx = { align = { order = -1 }, affinity = -1, trait = { stern = 1 } } },
       },
     },
 

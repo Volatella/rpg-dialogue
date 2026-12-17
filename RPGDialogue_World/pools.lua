@@ -205,7 +205,7 @@ P:Pool {
     { text = "Mine wouldn't explode, or probably wouldn't.", next = "BACK",
       when = { race = "Gnome", npcFlag = "rc_gnome", ["not"] = { npcFlag = "rc_gnome2" } }, fx = { trait = { witty = 1 }, npcFlag = { set = "rc_gnome2" } },
       reply = "Probably is a word I never want to hear on a landing. Build it, fly it somewhere far from my roost, and if you come back with both eyebrows I'll buy you an ale." },
-    { text = "Why gryphons here, and not hippogryphs like ours?", next = "BACK",
+    { text = "Gryphons here, and not hippogryphs like ours? How come?", next = "BACK",
       when = { race = "NightElf", ["not"] = { npcFlag = "rc_nightelf" } }, fx = { npcFlag = { set = "rc_nightelf" } },
       reply = "Hippogryphs are your people's birds, and I'd wager they'd sulk in this cold. Gryphons came to us from the dwarves, and they like the mountains and the wind, so each side of the sea flies what suits it." },
   },
@@ -483,7 +483,7 @@ P:Pool {
       },
       choices = {
         { text = "A fair price is the only kind worth charging.", next = "BACK", reply = "Fair to you and fair to me aren't always the same number, friend, but I take your meaning, and I'll try not to let the roads be my excuse too often.", fx = { align = { honor = 1 } } },
-        { text = "Charge what folk will pay; that's what trade is.", next = "BACK", reply = "Spoken like someone who's stood behind a counter, and you're right that nobody pays more than they think a thing is worth, though they'll remember if you made them feel cheated.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "Charge what folk will pay; that's what trade is.", next = "BACK", reply = "You've stood behind a counter, I see. Nobody pays more than they think a thing is worth, true, but they'll remember if you made them feel cheated.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

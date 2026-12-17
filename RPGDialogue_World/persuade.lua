@@ -131,7 +131,7 @@ P:Persuade { id = "alliance", faction = "Alliance",
       { id = "s1", text = "Why, thank you. It's good to know there's still some courtesy left in the Alliance." },
     },
     fail = {
-      { id = "f1", text = "You'll find that sort of talk works better at court than out here, {class}." },
+      { id = "f1", text = "That sort of talk works better at court than out here, {class}." },
     },
   },
   taunt = {
@@ -445,7 +445,7 @@ P:Persuade { id = "joke_any",
       { id = "f2", text = "I heard that one from my grandfather, and it was old when he told it." },
       { id = "f3", text = "Hm. I'm sure it's very amusing wherever you come from." },
       { id = "f4", text = "I've had a long day, friend, and that didn't make it any shorter." },
-      { id = "f5", text = "You'll forgive me if I don't laugh. There's not been much to laugh about around here lately." },
+      { id = "f5", text = "I won't be laughing at that, I'm afraid. There's not been much to laugh about around here lately." },
       { id = "f6", when = { race = "Tauren", ["not"] = { npcRace = "Tauren" } }, text = "Perhaps it's funnier in your own tongue. In mine it just sort of lay there, I'm afraid." },
       { id = "f7", when = { race = "NightElf" }, text = "Ten thousand years to polish a jest, and that's the one you chose to bring me?" },
       { id = "f8", when = { race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "Jokes from the dead, now. I liked it better when your sort only moaned." },
@@ -754,8 +754,8 @@ P:Generic { id = "grudges", topics = {
   },
   spite = {
     { id = "sp1", text = "You want it to your face? Fine. I think you're trouble, and the sooner you're gone the better I'll sleep." },
-    { id = "sp2", text = "I think you're the sort who leaves graves behind and calls it heroism. Now get out of my sight." },
-    { id = "sp3", text = "I think the world would be a quieter place without you in it, and I'm not the only one." },
+    { id = "sp2", text = "You're the sort who leaves graves behind and calls it heroism. Now get out of my sight." },
+    { id = "sp3", text = "The world would be a quieter place without you in it, and I'm not alone in wishing it." },
     { id = "sp_wronged", when = { grudge = { worst = "wronged" } }, text = "I think you're cruel and you enjoy it. I've met your sort before, and they always end badly." },
     { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think your people are a plague, and you're no different from the rest. There, I've said it." },
     { id = "sp_pers", when = { grudge = "persuade" }, text = "I think you're a bully who's never been hit back. One day you will be, and I hope I'm there." },
@@ -766,10 +766,10 @@ P:Generic { id = "grudges", topics = {
     { id = "sp_high", when = { minLevel = 50 }, text = "I think all that power's gone to your head. You walk about like the world owes you, and it doesn't." },
     { id = "sp_al_shadow", when = { grudge = "alignment", alignment = { axis = "light", max = -50 } }, text = "I think you've given yourself to the dark, and one day it'll come to collect. I hope I'm far away." },
     { id = "sp_al_liar", when = { grudge = "alignment", alignment = { axis = "honor", max = -50 } }, text = "I think you're a liar and a cheat, and you're only charming because it pays." },
-    { id = "sp4", text = "I think you're a fraud, and the only one who hasn't noticed is you." },
-    { id = "sp5", text = "I think you're everything wrong with the folk who wander through here: loud, greedy and gone before the damage is counted." },
-    { id = "sp6", text = "I think you'd sell your own mother for a better sword, and haggle over the price." },
-    { id = "sp7", text = "I think you're forgettable, {name}, and I'm looking forward to forgetting you." },
+    { id = "sp4", text = "A fraud, that's what you are, and the only one who hasn't noticed is you." },
+    { id = "sp5", text = "Loud, greedy and gone before the damage is counted: that's everything wrong with the folk who wander through here, and that's you." },
+    { id = "sp6", text = "You'd sell your own mother for a better sword, and haggle over the price." },
+    { id = "sp7", text = "Forgettable, {name}. That's my honest verdict, and I'm looking forward to forgetting you." },
     { id = "sp_wronged2", when = { grudge = "wronged" }, text = "I think you're small, and you make others feel small so you can feel big. I see straight through it." },
     { id = "sp_tone_p", when = { grudge = "tone", tone = "polite" }, text = "I think your fine manners are a mask, and I'd dearly love to see what's behind it the day you're crossed." },
     { id = "sp_tone_b", when = { grudge = "tone", tone = "blunt" }, text = "I think you're a boor and a bully, and the only reason nobody says so is that they're frightened of you." },
@@ -816,9 +816,9 @@ P:Pool { id = "grudges_guard", role = "guard", askOnly = true, topics = {
     { id = "a_town", when = { grudge = "town" }, text = "Make yourself useful to the folk here instead of a nuisance. They'll tell me when you have, believe me." },
   },
   spite = {
-    { id = "s1", text = "I think you're one wrong step from a cell, and I'd like to be the one who turns the key." },
-    { id = "s2", text = "I think you're a troublemaker in good armour, and the armour doesn't make you any less of one." },
-    { id = "s3", text = "I think the only reason you're walking free is that I haven't caught you at it yet." },
+    { id = "s1", text = "One wrong step and you're in a cell, and I'd like to be the one who turns the key." },
+    { id = "s2", text = "Good armour doesn't stop a troublemaker being a troublemaker, and you're the proof of it." },
+    { id = "s3", text = "The only reason you're walking free is that I haven't caught you at it yet." },
   },
 } }
 
@@ -835,9 +835,9 @@ P:Pool { id = "grudges_innkeeper", role = "innkeeper", askOnly = true, topics = 
     { id = "a3", text = "Come in, sit quietly and pay your way without grumbling. Do that for a month and we'll talk." },
   },
   spite = {
-    { id = "s1", text = "I think I'd sooner rent your bed to a kobold. At least it'd only steal the candles." },
-    { id = "s2", text = "I think you're the worst guest I've had since the gnome who set my curtains alight, and he at least said sorry." },
-    { id = "s3", text = "I think you'd complain about the ale in the Light's own tavern and then slip out without paying for it." },
+    { id = "s1", text = "I'd sooner rent your bed to a kobold. At least it'd only steal the candles." },
+    { id = "s2", text = "Worst guest I've had since the gnome who set my curtains alight, and he at least said sorry." },
+    { id = "s3", text = "You'd complain about the ale in the Light's own tavern and then slip out without paying for it." },
   },
 } }
 
@@ -855,9 +855,9 @@ local function tradeGrudges() return {
     { id = "a3", text = "Pay what's asked, say please and thank you, and come back again. That's how trust is built in trade." },
   },
   spite = {
-    { id = "s1", text = "I think I'd charge you double if the guild would let me, and I'd sleep soundly after." },
-    { id = "s2", text = "I think you're the sort of customer who drives honest merchants to drink." },
-    { id = "s3", text = "I think your coin's the only thing about you worth having, and I'll take it gladly and forget your face." },
+    { id = "s1", text = "If the guild would let me, I'd charge you double, and I'd sleep soundly after." },
+    { id = "s2", text = "Customers like you drive honest merchants to drink." },
+    { id = "s3", text = "Your coin's the only thing about you worth having, and I'll take it gladly and forget your face." },
   },
 } end
 for _, role in ipairs({ "vendor", "blacksmith", "auctioneer", "banker" }) do
@@ -876,9 +876,9 @@ P:Pool { id = "grudges_trainer", role = "trainer", askOnly = true, topics = {
     { id = "a3", text = "Come back humble, and ask me a question as if you actually want the answer." },
   },
   spite = {
-    { id = "s1", text = "I think teaching you was a mistake, and I'll be answering for it long after you're gone." },
-    { id = "s2", text = "I think you're the worst student I've ever had, {class}, and I've had a few who set themselves on fire." },
-    { id = "s3", text = "I think one day somebody will teach you the lesson I never could, and it won't be gentle." },
+    { id = "s1", text = "Teaching you was a mistake, and I'll be answering for it long after you're gone." },
+    { id = "s2", text = "Worst student I've ever had, {class}, and I've had a few who set themselves on fire." },
+    { id = "s3", text = "One day somebody will teach you the lesson I never could, and it won't be gentle." },
   },
 } }
 
@@ -894,9 +894,9 @@ P:Pool { id = "grudges_flightmaster", role = "flightmaster", askOnly = true, top
     { id = "a3", text = "Thank the handlers now and then. They've kept you alive on every flight you've taken." },
   },
   spite = {
-    { id = "s1", text = "I think the beasts would happily drop you in the sea, and I'd not hold it against them." },
-    { id = "s2", text = "I think you'd ride a beast into the ground and then demand a fresh one, and never think twice." },
-    { id = "s3", text = "I think you're the only rider my beasts have ever refused to carry, and they've good sense." },
+    { id = "s1", text = "The beasts would happily drop you in the sea, and I'd not hold it against them." },
+    { id = "s2", text = "You'd ride a beast into the ground and then demand a fresh one without a second thought." },
+    { id = "s3", text = "My beasts have never refused a rider but you, and they've good sense." },
   },
 } }
 
@@ -912,9 +912,9 @@ P:Pool { id = "grudges_stablemaster", role = "stablemaster", askOnly = true, top
     { id = "a3", text = "Stop working that animal half to death. When it looks happy to see you, I'll know you've changed." },
   },
   spite = {
-    { id = "s1", text = "I think your beast deserves a better master, and I'd tell it so if it could understand me." },
-    { id = "s2", text = "I think you'd sell your own companion for a faster mount and never look back." },
-    { id = "s3", text = "I think the animals in my stable have better manners than you, and some of them bite." },
+    { id = "s1", text = "Your beast deserves a better master, and I'd tell it so if it could understand me." },
+    { id = "s2", text = "Offer you a faster mount and you'd sell your own companion without looking back." },
+    { id = "s3", text = "The animals in my stable have better manners than you, and some of them bite." },
   },
 } }
 
@@ -949,9 +949,9 @@ P:Pool { id = "grudges_citizen", role = "citizen", askOnly = true, topics = {
     { id = "a3", text = "Apologise to the people you've upset. There's a list, and you know well enough who's on it." },
   },
   spite = {
-    { id = "s1", text = "I think you're the worst thing to happen to this street since the last fire." },
-    { id = "s2", text = "I think you'd step over a beggar to get to the auction house quicker." },
-    { id = "s3", text = "I think you're a nuisance with a weapon, and I'll be glad to see the back of you." },
+    { id = "s1", text = "Nothing this bad has happened to this street since the last fire." },
+    { id = "s2", text = "Any beggar in your path would get stepped over, so long as the auction house was on the other side." },
+    { id = "s3", text = "A nuisance with a weapon, that's what you are, and I'll be glad to see the back of you." },
   },
 } }
 
@@ -967,9 +967,9 @@ P:Pool { id = "grudges_child", role = "child", askOnly = true, topics = {
     { id = "a3", text = "Say sorry properly, with your hand on your heart like the knights do in stories." },
   },
   spite = {
-    { id = "s1", text = "I think you smell like a gnoll, and I'm going to tell everybody so." },
-    { id = "s2", text = "I think you're the meanest grown-up in the whole world, even meaner than my aunt." },
-    { id = "s3", text = "I think if a dragon came, I'd tell it to eat you first, and I wouldn't even feel bad." },
+    { id = "s1", text = "You smell like a gnoll, and I'm going to tell everybody so." },
+    { id = "s2", text = "Meanest grown-up in the whole world, that's you. Even meaner than my aunt!" },
+    { id = "s3", text = "If a dragon came, I'd tell it to eat you first, and I wouldn't even feel bad." },
   },
 } }
 
@@ -985,9 +985,9 @@ P:Pool { id = "grudges_worker", role = "worker", askOnly = true, topics = {
     { id = "a3", text = "Show working folk a bit of respect. We laid every road you've ever walked on." },
   },
   spite = {
-    { id = "s1", text = "I think you've never done an honest day's work in your life, and it shows." },
-    { id = "s2", text = "I think you'd not last a single week doing what I do, sword or no sword." },
-    { id = "s3", text = "I think you're soft hands and a loud mouth, and the world's already got plenty of those." },
+    { id = "s1", text = "Never done an honest day's work in your life, have you? It shows." },
+    { id = "s2", text = "Sword or no sword, you'd not last a single week doing what I do." },
+    { id = "s3", text = "Soft hands and a loud mouth, and the world's already got plenty of those." },
   },
 } }
 
@@ -1003,9 +1003,9 @@ P:Pool { id = "grudges_soldier", role = "soldier", askOnly = true, topics = {
     { id = "a3", text = "Learn to take an order, {class}. Then we can talk about whether I trust you." },
   },
   spite = {
-    { id = "s1", text = "I think you're a glory-hound who's going to get good soldiers killed." },
-    { id = "s2", text = "I think you'd have deserted your first battle if anybody had ever made you stand in a line." },
-    { id = "s3", text = "I think you'd make a poor soldier and a worse comrade, and I'd not want you on my flank." },
+    { id = "s1", text = "Glory-hounds like you get good soldiers killed." },
+    { id = "s2", text = "If anybody had ever made you stand in a line, you'd have deserted your first battle." },
+    { id = "s3", text = "I'd not want you on my flank. You'd make a poor soldier and a worse comrade." },
   },
 } }
 
@@ -1021,9 +1021,9 @@ P:Pool { id = "grudges_priest", role = "priest", askOnly = true, topics = {
     { id = "a3", text = "Spend a day with the sick and the hungry. You might learn something about yourself there." },
   },
   spite = {
-    { id = "s1", text = "I think you've a cold heart, and I pray for it, though I'm not sure prayer is enough." },
-    { id = "s2", text = "I think you're exactly the sort of person I'm meant to forgive, and I'm finding it very hard." },
-    { id = "s3", text = "I think you'll answer for what you've done someday, and it won't be to me." },
+    { id = "s1", text = "You've a cold heart, and I pray for it, though I'm not sure prayer is enough." },
+    { id = "s2", text = "Forgiving people like you is meant to be my calling, and I'm finding it very hard." },
+    { id = "s3", text = "Someday you'll answer for what you've done, and it won't be to me." },
   },
 } }
 
@@ -1039,9 +1039,9 @@ P:Pool { id = "grudges_militia", role = "militia", askOnly = true, topics = {
     { id = "a3", text = "Stop looking down your nose at us. We're doing what we can with what we've got." },
   },
   spite = {
-    { id = "s1", text = "I think you're all swagger and no spine, and the farmers say the same behind your back." },
-    { id = "s2", text = "I think you'd run at the first sign of real trouble and leave us holding the spears." },
-    { id = "s3", text = "I think we'd be better off with you gone, and so would the crops." },
+    { id = "s1", text = "All swagger and no spine, you are, and the farmers know it as well as I do." },
+    { id = "s2", text = "At the first sign of real trouble you'd run and leave us holding the spears." },
+    { id = "s3", text = "We'd be better off with you gone, and so would the crops." },
   },
 } }
 
@@ -1082,8 +1082,8 @@ P:Generic { id = "fondness", topics = {
     { id = "adv_warm_hum", when = { disposition = { min = 60 }, race = "Human" }, text = "Don't try to carry the whole kingdom on your back. Do your part well and trust others to do theirs." },
   },
   regard = {
-    { id = "rg1", text = "I think you're decent, {name}, and there aren't as many decent folk about as there ought to be." },
-    { id = "rg2", text = "I think you're the sort I'm glad to see coming up the road. That's rarer than you'd think." },
+    { id = "rg1", text = "You're decent, {name}, and there aren't as many decent folk about as there ought to be." },
+    { id = "rg2", text = "I'm always glad to see you coming up the road. That's rarer than you'd think." },
     { id = "rg3", text = "Honestly? I like you. You listen, and you don't look down your nose at people like me." },
     { id = "rg_earned", when = { fondness = "earned" }, text = "You've been good to me when you didn't have to be. I notice that sort of thing, and I remember it." },
     { id = "rg_earned2", when = { fondness = { best = "earned" } }, text = "I've talked with you enough to know your heart, and I like what I've found there." },
@@ -1104,10 +1104,10 @@ P:Generic { id = "fondness", topics = {
     { id = "rg_high", when = { minLevel = 50 }, text = "I think you've seen more than most of us ever will, and it hasn't made you cruel. That's worth a great deal." },
     { id = "rg_h", when = { faction = "Horde" }, text = "I think you're a credit to the Horde. If more were like you, we'd have less to fear from anyone." },
     { id = "rg_a", when = { faction = "Alliance" }, text = "I think you're what the Alliance is meant to be, when it remembers itself. Don't lose that." },
-    { id = "rg4", text = "I think you're better company than most who pass through {town}, and I've seen a great many pass through." },
-    { id = "rg5", text = "I think you've a kind face under all that road dust, {name}, and don't let anyone tell you otherwise." },
-    { id = "rg6", text = "I think you're steady. When you're about, folk stop fretting quite so much, and I've noticed it." },
-    { id = "rg7", text = "I think the world's been hard on you and you've not let it make you hard. I like you for that." },
+    { id = "rg4", text = "Of everyone who passes through {town}, and I've seen a great many, you're better company than most." },
+    { id = "rg5", text = "There's a kind face under all that road dust, {name}, and don't let anyone tell you otherwise." },
+    { id = "rg6", text = "Steady, that's what you are. When you're about, folk stop fretting quite so much, and I've noticed it." },
+    { id = "rg7", text = "The world's been hard on you and you've not let it make you hard. I like you for that." },
     { id = "rg_earned3", when = { fondness = "earned" }, text = "You helped me when there was nothing in it for you, and I've not met many who'd do the same. That's what I make of you." },
     { id = "rg_earned4", when = { fondness = { best = "earned" } }, text = "I'll tell you plainly: you've earned every kind word I have for you, and I've a few saved up." },
     { id = "rg_town2", when = { fondness = "town" }, text = "I'd heard about you before you ever spoke to me, and all of it good. You've lived up to it, which most folk don't." },
@@ -1331,7 +1331,7 @@ P:Generic { id = "fondness", topics = {
     { id = "fv_high", when = { minLevel = 50 }, text = "If you ever have a quiet hour, sit with me and tell me about the places only folk like you go." },
   },
   friendship = {
-    { id = "fr1", text = "I do, {name}, and I don't say that lightly. I've few enough friends, and I'm glad of every one." },
+    { id = "fr1", text = "Gladly, {name}, and I don't say that lightly. I've few enough friends, and I'm glad of every one." },
     { id = "fr2", text = "You need to ask? I'd stand by you against anyone, and I'd not think twice about it." },
     { id = "fr3", text = "A friend, and more than most of them. If you ever need a place to rest, you've one here." },
     { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "After everything you've done for me? You're the best friend I've made in years." },
@@ -1404,9 +1404,9 @@ P:Generic { id = "fondness", topics = {
 
 P:Pool { id = "fondness_guard", role = "guard", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're one of the few I don't have to watch. That's a real kindness to a tired guard." },
+    { id = "r1", text = "Of everyone who passes, you're one of the few I don't have to watch. That's a real kindness to a tired guard." },
     { id = "r2", text = "You keep the peace without being asked and you never make my job harder, and I think well of you for it." },
-    { id = "r3", text = "I think you're one of the good ones. In this job you learn to tell quickly, and I'm seldom wrong." },
+    { id = "r3", text = "One of the good ones, you are. In this job you learn to tell quickly, and I'm seldom wrong." },
   },
   confide = {
     { id = "c1", text = "Between you and me, we're stretched thinner than anyone admits. Half the watch hasn't slept properly in weeks." },
@@ -1452,9 +1452,9 @@ P:Pool { id = "fondness_guard", role = "guard", askOnly = true, topics = {
 
 P:Pool { id = "fondness_innkeeper", role = "innkeeper", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're a good guest and a better friend. Your room's always clean, and that's no accident." },
+    { id = "r1", text = "You're a good guest and a better friend. Your room's always clean, and that's no accident." },
     { id = "r2", text = "You're the sort of guest who makes the whole room friendlier, and I can't put a price on that." },
-    { id = "r3", text = "I think you've a good heart and an honest purse, and I've known plenty with neither." },
+    { id = "r3", text = "You've a good heart and an honest purse, and I've known plenty with neither." },
   },
   confide = {
     { id = "c1", text = "An innkeeper hears everything, friend. I just don't usually repeat it." },
@@ -1500,9 +1500,9 @@ P:Pool { id = "fondness_innkeeper", role = "innkeeper", askOnly = true, topics =
 
 local function tradeFondness() return {
   regard = {
-    { id = "r1", text = "I think you're a fine customer and finer company. I'd say that even if you never bought a thing." },
+    { id = "r1", text = "Fine customer, finer company. I'd say that even if you never bought a thing." },
     { id = "r2", text = "You pay fair and you don't haggle me into the ground, and I'd call that a fine sort of person." },
-    { id = "r3", text = "I think you're honest, and in my trade honest folk stand out like gold in the gravel." },
+    { id = "r3", text = "Honest folk stand out like gold in the gravel in my trade, and you're one of them." },
   },
   confide = {
     { id = "c1", text = "Prices are going up again soon, so buy what you need now. You didn't hear that from me." },
@@ -1551,9 +1551,9 @@ end
 
 P:Pool { id = "fondness_trainer", role = "trainer", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're the best pupil I've had in a long while. Don't let it go to your head." },
-    { id = "r2", text = "I think you've the makings of a master, {class}, so long as you keep your head and your discipline." },
-    { id = "r3", text = "I think you listen better than most of my students, and listening is half of learning." },
+    { id = "r1", text = "Best pupil I've had in a long while. Don't let it go to your head." },
+    { id = "r2", text = "You've the makings of a master, {class}, so long as you keep your head and your discipline." },
+    { id = "r3", text = "You listen better than most of my students, and listening is half of learning." },
   },
   confide = {
     { id = "c1", text = "Half of what I teach, I learned by getting it wrong first. The books leave that part out." },
@@ -1599,8 +1599,8 @@ P:Pool { id = "fondness_trainer", role = "trainer", askOnly = true, topics = {
 
 P:Pool { id = "fondness_flightmaster", role = "flightmaster", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're the best rider I've sent up in years. My beasts like you, and they don't like many." },
-    { id = "r2", text = "I think you've the stomach for flying and the sense to keep your hands on the reins, which is all I ask of anyone." },
+    { id = "r1", text = "My beasts like you, and they don't like many. You're the best rider I've sent up in years." },
+    { id = "r2", text = "You've the stomach for flying and the sense to keep your hands on the reins, which is all I ask of anyone." },
   },
   confide = {
     { id = "c1", text = "The beasts can tell who's afraid of heights. They fly a little gentler for them, bless 'em." },
@@ -1638,7 +1638,7 @@ P:Pool { id = "fondness_flightmaster", role = "flightmaster", askOnly = true, to
 
 P:Pool { id = "fondness_stablemaster", role = "stablemaster", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you treat your animals well, and that tells me everything I need to know about a person." },
+    { id = "r1", text = "You treat your animals well, and that tells me everything I need to know about a person." },
     { id = "r2", text = "You're kind to creatures that can't speak for themselves, and that's the truest kindness there is." },
   },
   confide = {
@@ -1716,9 +1716,9 @@ P:Pool { id = "fondness_peon", role = "peon", askOnly = true, topics = {
 
 P:Pool { id = "fondness_citizen", role = "citizen", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're the sort of person this town needs more of, and I tell my neighbours so." },
+    { id = "r1", text = "This town needs more folk like you, and I tell my neighbours so." },
     { id = "r2", text = "You always have time for ordinary folk like me, and I can't say that of many who carry a sword." },
-    { id = "r3", text = "I think you're a good sort, {name}. My mother would have liked you, and she liked nobody." },
+    { id = "r3", text = "A good sort, you are, {name}. My mother would have liked you, and she liked nobody." },
   },
   confide = {
     { id = "c1", text = "I've lived on this street all my life, and not much happens here that I don't hear about sooner or later." },
@@ -1746,7 +1746,7 @@ P:Pool { id = "fondness_citizen", role = "citizen", askOnly = true, topics = {
   },
   friendship = {
     { id = "fr1", text = "Of course I count you a friend. You're the only one of your sort who's ever asked after my family." },
-    { id = "fr2", text = "I do, and I'm proud of it. I tell people I know you, and you should see their faces." },
+    { id = "fr2", text = "Proudly. I tell people I know you, and you should see their faces." },
   },
   never_told = {
     { id = "n1", text = "I always wanted to pick up a sword and go out like you do. I never had the courage, and now I'm too old." },
@@ -1756,7 +1756,7 @@ P:Pool { id = "fondness_citizen", role = "citizen", askOnly = true, topics = {
 
 P:Pool { id = "fondness_child", role = "child", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're the best adventurer ever, better than the ones in stories, because you actually talk to me!" },
+    { id = "r1", text = "You're the best adventurer ever, better than the ones in stories, because you actually talk to me!" },
     { id = "r2", text = "You're my favourite grown-up, but that's a secret, so don't tell Mama, because she thinks it's her." },
   },
   confide = {
@@ -1796,7 +1796,7 @@ P:Pool { id = "fondness_child", role = "child", askOnly = true, topics = {
 P:Pool { id = "fondness_worker", role = "worker", askOnly = true, topics = {
   regard = {
     { id = "r1", text = "You've never once looked through me like I'm part of the wall, and I think the world of you for it." },
-    { id = "r2", text = "I think you work hard, same as me, only at a different trade, and that makes us alike." },
+    { id = "r2", text = "You work hard, same as me, only at a different trade, and that makes us alike." },
   },
   confide = {
     { id = "c1", text = "Carrying stone all day, you hear everything the foremen say over your head." },
@@ -1834,7 +1834,7 @@ P:Pool { id = "fondness_worker", role = "worker", askOnly = true, topics = {
 
 P:Pool { id = "fondness_soldier", role = "soldier", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you'd make a fine soldier, {name}, though you'd hate the drills. You've the steel for it." },
+    { id = "r1", text = "You'd make a fine soldier, {name}, though you'd hate the drills. You've the steel for it." },
     { id = "r2", text = "I've served beside a lot of people, and I'd trust you at my side over most of them." },
   },
   confide = {
@@ -1873,7 +1873,7 @@ P:Pool { id = "fondness_soldier", role = "soldier", askOnly = true, topics = {
 
 P:Pool { id = "fondness_priest", role = "priest", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you have a good soul, {name}, and I've seen enough souls to know one." },
+    { id = "r1", text = "You have a good soul, {name}, and I've seen enough souls to know one." },
     { id = "r2", text = "You bring a peace with you when you come in here, and I'm more grateful for it than you know." },
     { id = "r_a", when = { faction = "Alliance" }, text = "I see the Light in you as plain as day, and I give thanks for it every time you come through these doors." },
   },
@@ -1913,7 +1913,7 @@ P:Pool { id = "fondness_priest", role = "priest", askOnly = true, topics = {
 
 P:Pool { id = "fondness_militia", role = "militia", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "I think you're the real thing, {name}. We're farmers with spears, and you're what we're pretending to be." },
+    { id = "r1", text = "We're farmers with spears, {name}, and you're the real thing we're pretending to be." },
     { id = "r2", text = "You've helped us more than any lord or captain ever has, and every one of us out here knows it." },
   },
   confide = {
@@ -2018,7 +2018,7 @@ cityFondness("orgrimmar", "Orgrimmar", -20, function() return {
 cityFondness("thunderbluff", "Thunder Bluff", -20, function() return {
   regard = {
     { id = "r_tb1", text = "You walk with a quiet heart, {name}, and the spirits of the bluff are glad of you. So am I." },
-    { id = "r_tb2", text = "I think the Earth Mother smiled on the day our paths crossed, and there are few I would say that of." },
+    { id = "r_tb2", text = "The Earth Mother smiled on the day our paths crossed, and there are few I would say that of." },
     { id = "r_tb3", text = "You listen before you speak, and you speak with care. That is how a tauren knows a friend." },
   },
   confide = {
@@ -2059,7 +2059,7 @@ cityFondness("thunderbluff", "Thunder Bluff", -20, function() return {
 cityFondness("undercity", "Undercity", -20, function() return {
   regard = {
     { id = "r_uc1", text = "You haven't bored me yet, {name}, which puts you ahead of nearly everyone, living or dead." },
-    { id = "r_uc2", text = "I think you're useful and I think you're loyal, and down here those are the two finest things anyone can be." },
+    { id = "r_uc2", text = "Useful and loyal, that's you, and down here those are the two finest things anyone can be." },
     { id = "r_uc3", text = "I've grown almost fond of you. Don't let it go to your head; it's the one part of you that isn't rotting." },
   },
   confide = {
@@ -2101,7 +2101,7 @@ cityFondness("ironforge", "Ironforge", -20, function() return {
   regard = {
     { id = "r_if1", text = "Ye've a good heart and a stout arm, {g:lad|lass}, and that's all a dwarf ever asks of anybody." },
     { id = "r_if2", text = "By my beard, ye're the finest sort to come through these gates in many a long season." },
-    { id = "r_if3", text = "I think ye're as solid as the mountain, and there's nae higher praise in Ironforge than that." },
+    { id = "r_if3", text = "Ye're as solid as the mountain, and there's nae higher praise in Ironforge than that." },
   },
   confide = {
     { id = "c_if1", text = "The Great Forge hears every secret in Ironforge, and I've stood by it long enough to hear a fair few." },
@@ -2223,9 +2223,9 @@ cityFondness("darnassus", "Darnassus", -20, function() return {
 
 cityFondness("stormwind", "Stormwind City", -20, function() return {
   regard = {
-    { id = "r_sw1", text = "I think you're the best of what Stormwind stands for, {name}, and I'd say so to the Highlord himself." },
+    { id = "r_sw1", text = "You're the best of what Stormwind stands for, {name}, and I'd say so to the Highlord himself." },
     { id = "r_sw2", text = "You've been good to the folk of this city, and the city remembers. So do I." },
-    { id = "r_sw3", text = "I think you're one of the few out there still fighting for the right reasons." },
+    { id = "r_sw3", text = "Few out there are still fighting for the right reasons, and you're one of them." },
   },
   confide = {
     { id = "c_sw1", text = "Stormwind's a big city, and big cities keep big secrets. I've picked up a few in my time." },

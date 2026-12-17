@@ -38,7 +38,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_druids = {
-      lines = { { id = "x7_druids_l", text = "They do, and Hamuul Runetotem walks past our tents every morning on his way to the High Chieftain. He greets the Elder Crone by name each time, very warmly, and she answers him each time, very warmly, and neither means a word of it." } },
+      lines = { { id = "x7_druids_l", text = "Close enough that Hamuul Runetotem walks past our tents every morning on his way to the High Chieftain. He greets the Elder Crone by name each time, very warmly, and she answers him each time, very warmly, and neither means a word of it." } },
       choices = {
         { text = "What's between them?", next = "x7_druids2" },
         { text = "I'd rather not hear the gossip.", next = "BACK" },
@@ -84,7 +84,7 @@ P:NPC {
         { id = "h_again2", text = "The Elder Crone's time is not the only time I guard. Say what you came to say." },
       },
       choices = {
-        { text = "Why would Magatha make peace with troggs?", next = "troggs" },
+        { text = "Magatha tried to make peace with troggs?", next = "troggs" },
         { text = "Who were the diplomats the troggs killed?", next = "maur" },
         { text = "What does Magatha want for the tauren?", next = "magatha" },
         { text = "I was born Grimtotem. I chose the Bloodhoof.", next = "o_grim", when = { origin = "tauren_grimtotem_born" } },
@@ -275,14 +275,14 @@ P:NPC {
       },
     },
     grow_wind = {
-      lines = { { id = "grow_wind_d", text = "It is, but a fair one. It tells you plainly what can survive and what can't, and the things that survive up here are stronger than anything that grows in the sheltered valleys below." } },
+      lines = { { id = "grow_wind_d", text = "Hard, but fair. It tells you plainly what can survive and what can't, and the things that survive up here are stronger than anything that grows in the sheltered valleys below." } },
       choices = {
         { text = "Strength through hardship.", next = "BACK", reply = "That's the Earth Mother's way. She's never been gentle, only fair." },
         { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     soil = {
-      lines = { { id = "soil_d", text = "It is, and Ghede reminds me of it every time a caravan comes up the lifts. He complains about every sack, but he sorts them better than any druid would, and I'd be lost without him." } },
+      lines = { { id = "soil_d", text = "Ghede reminds me of that every time a caravan comes up the lifts. He complains about every sack, but he sorts them better than any druid would, and I'd be lost without him." } },
       choices = {
         { text = "Ghede seems to enjoy complaining.", next = "soil_ghede" },
         { text = "The druids rely on him, then.", next = "BACK", reply = "Far more than they know, and more than he would admit." },
@@ -456,7 +456,7 @@ P:NPC {
       },
     },
     bear_slow = {
-      lines = { { id = "bs_default", text = "It is, and that is what it's for. The bear stands where it chooses and lets the fight come to it, which is a lesson the young never want and always need." } },
+      lines = { { id = "bs_default", text = "Slow and heavy is what it's for. The bear stands where it chooses and lets the fight come to it, which is a lesson the young never want and always need." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     d_rebirth = {
@@ -487,7 +487,7 @@ P:NPC {
       },
     },
     d_tranq2 = {
-      lines = { { id = "dr_tq2_default", text = "It is, and you're one of the few who's worked it out without being told. Everyone thinks I teach stillness because I'm slow, and I let them, because the ones who understand are the ones I'd trust with Tranquility." } },
+      lines = { { id = "dr_tq2_default", text = "You're one of the few who's worked that out without being told. Everyone thinks I teach stillness because I'm slow, and I let them, because the ones who understand are the ones I'd trust with Tranquility." } },
       choices = { { text = "I had something else on my mind, Sheal.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     d_bark = {
@@ -506,7 +506,7 @@ P:NPC {
           reply = "You may be right, and I'll say so to Hamuul over tea, though he'll only smile. Doors open slowly on Elder Rise, but they do open.",
           fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "My people have their own ways. That's enough.", next = "BACK",
-          reply = "They do, and good ones, from what I've seen of your shamans. The Earth Mother made more than one road to her door.",
+          reply = "Good ones, from what I've seen of your shamans. The Earth Mother made more than one road to her door.",
           fx = { align = { order = 1 }, opinion = { druids = "balance" } } },
         { text = "I have another question for you, Sheal.", next = "BACK" },
       },
@@ -588,7 +588,7 @@ P:NPC {
     },
     plains_elders = {
       big = true,
-      lines = { { id = "pe_default", text = "They do, and I listen, mostly. I just think a druid ought to earn her wisdom with sore legs and a scratched nose, and the elders seem to think it comes from a good cushion." } },
+      lines = { { id = "pe_default", text = "Some, and I listen, mostly. I just think a druid ought to earn her wisdom with sore legs and a scratched nose, and the elders seem to think it comes from a good cushion." } },
       choices = {
         { text = "Listen to the elders. They've earned it.", next = "BACK", reply = "The elders would thank you for that, and so would my aching legs some evenings. Still, I've never learned a thing worth knowing while sitting on a cushion.", fx = { align = { order = 1 } } },
         { text = "You're right. Learn it on the plains.", next = "BACK", reply = "Then come running with me sometime, and we'll see how far your wisdom carries you. The cat has taught me more on one night's hunt than the Hall has in a season.", fx = { affinity = 1, align = { order = -1 } } },
@@ -597,7 +597,7 @@ P:NPC {
     nara = {
       lines = { { id = "n_default", text = "Nara Wildmane is kin, though the Wildmanes are a big family and I couldn't tell you exactly how. She's the one who sends young druids off to Moonglade, and I'm the one who teaches them to run fast enough to get there." } },
       choices = {
-        { text = "Why send them to Moonglade?", next = "moonglade" },
+        { text = "What do they learn in Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

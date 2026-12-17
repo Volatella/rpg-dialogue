@@ -124,7 +124,7 @@ P:NPC {
         { id = "ml_default", text = "I've told him to pick up a lunch at Borstan's every day, and I know he hardly ever does, because he comes home starving and eats like a worg. These children think their games matter more than their own bellies." },
       },
       choices = {
-        { text = "Why does a skipped meal worry you so much?", next = "meals_why" },
+        { text = "A skipped meal seems to frighten you. Is there a reason?", next = "meals_why" },
         { text = "Can't you go and fetch him yourself?", next = "meals_fetch" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

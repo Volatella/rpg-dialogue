@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "Then we drown every ember he left. No mercy for fire.", next = "BACK", reply = "Good. You speak like a tide, mortal, and the Waterlords will remember it. Drown every ember, and the Firelord will wake to ash.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Fire has its place. Banish it, but don't unmake it.", next = "BACK", reply = "Its place is beneath the sea, extinguished, and nowhere else. You are soft, mortal, but you will learn.", fx = { align = { light = 1 } } },
-        { text = "Why do the Waterlords hate fire so?", next = "xcl_mc2" },
+        { text = "Is it true the Waterlords hate fire above all?", next = "xcl_mc2" },
       },
     },
     xcl_mc2 = {
@@ -133,7 +133,7 @@ P:NPC {
     },
     druid_hy = {
       lines = {
-        { id = "dyh_default", text = "Your Circle says so, and I don't dispute it, but balance is a word the land-folk use when they mean peace. The sea has never been at peace, druid; it is a war that has learned to look calm from the shore." },
+        { id = "dyh_default", text = "I don't dispute your Circle, but balance is a word the land-folk use when they mean peace. The sea has never been at peace, druid; it is a war that has learned to look calm from the shore." },
       },
       choices = {
         { text = "Balance needs both calm and storm.", next = "BACK", reply = "Both, yes, and the sea is both at once. Perhaps the Circle is wiser than I thought.", fx = { align = { order = -1 } } },
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "You mean Ragnaros.", next = "war_fire" },
-        { text = "Why fight air and earth too?", next = "war_others" },
+        { text = "You fight air and earth too?", next = "war_others" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -460,7 +460,7 @@ P:NPC {
       { id = "am_tone", when = { grudge = "tone" }, text = "Speak with the courtesy owed to a duke of the elemental courts, and I may hear you again." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a pebble that believes itself a mountain. The sea is very patient with such pebbles, and very thorough." },
+      { id = "sp1", text = "You are a pebble that believes itself a mountain. The sea is very patient with such pebbles, and very thorough." },
       { id = "sp_tone", when = { grudge = "tone" }, text = "I think you were raised among people who never learned to bow. The Firelord's servants will teach you, and they are less kind than I am." },
     },
     _gated = {
@@ -585,7 +585,7 @@ P:NPC {
       lines = { { id = "xpt_loramus_default", text = "Dangerous to everyone but the demons, who are the only ones who always profit from the bargain. I have hunted demons since before your kingdoms had names, and I've never met a warlock who believed they'd be the one to slip, so watch yours closely." } },
       choices = {
         { text = "Fel magic should be burned out, whoever uses it.", next = "BACK", reply = "Burned out, yes, and the hands that use it with it, if they will not let go. You are wiser than most of your kind.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A strong warlock keeps the demons leashed. Power is power.", next = "BACK", reply = "Every warlock says so, right up to the moment the leash snaps. I have buried many strong ones.", fx = { align = { light = -1 } } },
+        { text = "A strong warlock keeps the demons leashed. Power is power.", next = "BACK", reply = "Power is power until the leash snaps. I have buried many strong ones.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -682,7 +682,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Felhound tracks under the Highborne ruins, and the rot the satyrs leave wherever they dance. Your Circle would heal this land with patience and seeds, but you cannot plant a garden over a nest of demons, druid; first they burn, and then you may grow what you like." } },
       choices = {
-        { text = "Then burn them. The healing can wait until they're gone.", next = "BACK", reply = "Spoken like a hunter, druid. Burn them first, and the seeds can come later.", fx = { align = { light = -1 } } },
+        { text = "Then burn them. The healing can wait until they're gone.", next = "BACK", reply = "A hunter's answer, druid, and a fair one. Burn them first, and the seeds can come later.", fx = { align = { light = -1 } } },
         { text = "Burn the demons, not the forest. The land has suffered enough.", next = "BACK", reply = "Precisely, and the Circle will thank you for the distinction. The land is not the enemy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -805,7 +805,7 @@ P:NPC {
       },
       choices = {
         { text = "He's held them a long time, it seems.", next = "razelikh_triad" },
-        { text = "Why don't you kill him yourself?", next = "razelikh_why" },
+        { text = "Can't you kill him yourself?", next = "razelikh_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -926,7 +926,7 @@ P:NPC {
       { id = "am_wronge", when = { grudge = "wronged" }, text = "Come back when you have learned to listen. I am old, and I can wait longer than you can live." },
     },
     spite = {
-      { id = "sp1", text = "I think you are exactly what the Legion loves best: clever, proud and certain that nothing can touch you. They will enjoy you." },
+      { id = "sp1", text = "Clever, proud and certain that nothing can touch you: the Legion loves nothing better. They will enjoy you." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you would bargain with a dreadlord the first time one smiled at you. I have watched it happen to better elves than you." },
     },
     _gated = {
@@ -1084,7 +1084,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They sing of the night the waters closed over Zin-Azshari, and the one has heard that song more times than there are shells on this shore. The makrura say the drowned city still lies beneath the waves, and the one would not have mortals with magic in their hands disturbing what sleeps there." } },
       choices = {
         { text = "Then I'll leave the drowned city in peace.", next = "BACK", reply = "Then the one is glad, small thing, and the drowned dead are too. Some songs should not be answered.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Its secrets should be found, not left to rot.", next = "BACK", reply = "The ones who left it said the same, small thing, and they drowned. The one will sing of you, too.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Its secrets should be found, not left to rot.", next = "BACK", reply = "The ones who left it went looking for its secrets too, small thing, and they drowned. The one will sing of you, too.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep my spells away from the sea.", next = "BACK" },
       },
     },

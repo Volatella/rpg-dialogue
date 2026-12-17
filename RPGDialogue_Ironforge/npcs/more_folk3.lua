@@ -236,7 +236,7 @@ P:NPC {
         { text = "A ram should be sold with its true temper told plain.", next = "BACK", reply = "Aye, for a ram that bucks on the mountain pass is a dwarf in a ravine, an' I'll no' have it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the bad-tempered ones to strangers. They'll learn to ride.", next = "BACK", reply = "They'll learn tae fly, more like, off the side o' the pass, an' I'll no' have that on my fence.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your rams.", next = "BUSINESS" },
-        { text = "Why only dwarves and their friends?", next = "dwarves" },
+        { text = "Is it true you only sell to dwarves and their friends?", next = "dwarves" },
         { text = "What makes an Amberstill ram the best?", next = "best" },
         { text = "How is the ranch faring?", next = "ranch" },
         { text = "Which ram would you pick for me?", next = "pick" },
@@ -382,7 +382,7 @@ P:NPC {
         { text = "Teach me to ride.", next = "BUSINESS" },
         { text = "What's the trick to staying on a ram?", next = "trick" },
         { text = "Four hundred falls?", next = "falls" },
-        { text = "Why do dwarves ride rams at all?", next = "why" },
+        { text = "What makes a ram better than a horse up here?", next = "why" },
         { text = "Which ram should a beginner ask for?", next = "which" },
         { text = "What's the worst ground to ride a ram over?", next = "d0_country" },
         { text = "You rode with the mountaineers once.", next = "d0_mount" },
@@ -407,7 +407,7 @@ P:NPC {
     d0_mount = {
       lines = { { id = "d0mo_default", text = "Twenty years, on the high patrols between Kharanos an' the North Gate. We rode where the trolls thought nae dwarf could follow, an' I learned every way there is tae fall off a ram on duty." } },
       choices = {
-        { text = "Why did you leave the patrols?", next = "d0_mount_leave" },
+        { text = "What took you off the patrols?", next = "d0_mount_leave" },
         { text = "My kin served with the mountaineers too.", next = "BACK", when = { race = "Dwarf" }, reply = "Then raise a mug tae them for me at the Thunderbrew. There's nae finer company on a cold ridge." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -529,7 +529,7 @@ P:NPC {
         { text = "How does a hunter earn a beast's trust?", next = "trust" },
         { text = "What's worth hunting in Dun Morogh?", next = "game" },
         { text = "What signs should I watch for on the trail?", next = "signs" },
-        { text = "Why do so many dwarves carry a rifle instead of a bow?", next = "dw_rifle", when = { race = "Dwarf", class = "HUNTER" } },
+        { text = "Dwarves seem to favour the rifle over the bow, don't they?", next = "dw_rifle", when = { race = "Dwarf", class = "HUNTER" } },
         { text = "Humans don't often come up here to learn the hunt.", next = "hu_hunter", when = { race = "Human", class = "HUNTER" } },
         { text = "These snows are colder than any forest of my people.", next = "ne_snow", when = { race = "NightElf" } },
         { text = "I came a long way to learn from the mountain.", next = "sky", when = { race = "Skyborne", class = "HUNTER" } },
@@ -549,7 +549,7 @@ P:NPC {
         { id = "ta_done", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "Ye've done it, all three, an' I watched ye from the ridge on the bear, which ye didnae know. Ye held still when it went for ye, an' that's the whole o' the trick." },
       },
       choices = {
-        { text = "Why make me tame three and let them go?", next = "tame_three" },
+        { text = "I tame three, only to let them go?", next = "tame_three" },
         { text = "What if the beast fights back?", next = "tame_fight" },
         { text = "Which one should I keep?", next = "tame_keep" },
       },
@@ -665,7 +665,7 @@ P:NPC {
       big = true,
       lines = { { id = "tf_default", text = "Aye, they beat it down till it obeys, an' it works, an' quick. Ye get a beast that'll fight for ye till the day ye're weak, an' then ye find out what it thought o' ye all along." } },
       choices = {
-        { text = "Then they deserve what they get.", next = "BACK", reply = "They do, an' I'll no' train them, an' I tell them why.", fx = { align = { light = 1 } } },
+        { text = "Then they deserve what they get.", next = "BACK", reply = "Then I'll no' train them, an' I tell them why.", fx = { align = { light = 1 } } },
         { text = "A beast is a weapon. Use what's quickest.", next = "BACK", reply = "Then ye've nae business on my hill, so think on it before ye come back.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -926,10 +926,10 @@ P:NPC {
       },
     },
     d0_inn = {
-      lines = { { id = "d0in_default", text = "Ha! My father said the same, for he wanted me in the brewin' trade. But an innkeeper tells jokes tae sell ale, an' I tell them tae steady hands, an' I've found I like the second sort o' customer better." } },
+      lines = { { id = "d0in_default", text = "Ha! My father wanted me in the brewin' trade for that very reason. But an innkeeper tells jokes tae sell ale, an' I tell them tae steady hands, an' I've found I like the second sort o' customer better." } },
       choices = {
         { text = "Do the jokes ever fail you?", next = "d0_inn_fail" },
-        { text = "My clan would say laughter has no place in a chapel.", next = "BACK", when = { race = "Dwarf" }, reply = "Mine said the same, but the Light made us tae laugh as well as weep, an' I'll stand on that at any altar." },
+        { text = "My clan would say laughter has no place in a chapel.", next = "BACK", when = { race = "Dwarf" }, reply = "Then yer clan an' mine would get on, an' both be wrong. The Light made us tae laugh as well as weep, an' I'll stand on that at any altar." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1078,7 +1078,7 @@ P:NPC {
       lines = { { id = "d0mt_default", text = "I'd miss them more if I didnae see them every day, but they come up the stair wi' the wounded. Half the lads Maxan patches carried rifles in my old company, an' they still call me by my old rank, which I pretend tae mind." } },
       choices = {
         { text = "Was it hard to put the rifle down?", next = "d0_mtn_rifle" },
-        { text = "Once a mountaineer, always a mountaineer, they say.", next = "BACK", when = { race = "Dwarf" }, reply = "They do, an' it's true. I still wake at the change o' the watch, an' the Light hasnae cured me o' that." },
+        { text = "Once a mountaineer, always a mountaineer, they say.", next = "BACK", when = { race = "Dwarf" }, reply = "True as stone. I still wake at the change o' the watch, an' the Light hasnae cured me o' that." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1197,7 +1197,7 @@ P:NPC {
       big = true,
       lines = { { id = "mgss_default", text = "Frost, because a gnome my size can't outrun a trogg but can absolutely freeze one to the floor and then walk away with great dignity. Fire is for later, once you've learned to throw it over the heads of the dwarves in front of you." } },
       choices = {
-        { text = "Frost first, then. Dignity matters.", next = "BACK", reply = "It does, and so does not being eaten, and frost manages both at once!", fx = { align = { order = 1 } } },
+        { text = "Frost first, then. Dignity matters.", next = "BACK", reply = "Dignity, and not being eaten! Frost manages both at once!", fx = { align = { order = 1 } } },
         { text = "Fire first. I want them gone, not stuck.", next = "BACK", reply = "I understand, I truly do, and I'll teach you fire, out on the snow, with the bucket.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Magis?", next = "BACK" },
       },
@@ -1322,7 +1322,7 @@ P:NPC {
         { id = "w2_learn_l0", text = "In the alleys o' Stormwind, before the Second War, from a human who could take a ring off yer finger while shakin' yer hand. I was a dwarf in a city o' men, an' nobody ever looks down far enough tae see a dwarf comin'." },
       },
       choices = {
-        { text = "Why come back to Dun Morogh?", next = "w2_learn_back" },
+        { text = "What brought you back to Dun Morogh?", next = "w2_learn_back" },
         { text = "A thief's training, then.", next = "BACK" },
       },
     },
@@ -1346,7 +1346,7 @@ P:NPC {
         { text = "A rogue should never steal from those who can't afford it.", next = "BACK", reply = "Aye, for there's no skill in robbin' the poor, an' no honour either.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Steal from anyone. The poor are easiest to rob.", next = "BACK", reply = "Easiest, aye, an' cheapest, an' the shame of it lasts longer than the coin.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS" },
-        { text = "Why the kitchen?", next = "kitchen" },
+        { text = "You teach rogues from a kitchen?", next = "kitchen" },
         { text = "Does Belm really not know?", next = "belm" },
         { text = "What use is a rogue to Dun Morogh?", next = "use" },
         { text = "What's the first lesson for a new rogue?", next = "lesson" },
@@ -2223,7 +2223,7 @@ P:NPC {
         { text = "Train me.", next = "BUSINESS" },
         { text = "My imp likes me, I think.", next = "likes", when = { class = "WARLOCK", pet = { family = "Imp" } } },
         { text = "When can I bind something bigger than an imp?", next = "void", when = { class = "WARLOCK", maxLevel = 15 } },
-        { text = "Why does Kharanos put up with a warlock?", next = "kharanos" },
+        { text = "How does Kharanos feel about having a warlock about?", next = "kharanos" },
         { text = "What's the first rule you teach?", next = "rule" },
         { text = "Why would a gnome take up this craft?", next = "why" },
         { text = "Who shares this back room with you?", next = "dannie" },
@@ -2249,7 +2249,7 @@ P:NPC {
       lines = { { id = "rule_severe_default", text = "I had a student, a clever one, who grew fond of her imp and loosened its binding by one clause, as a kindness. It burned her workshop and two neighbours' besides, and she lived, and I have refused to teach her since, though she asks each month." } },
       choices = {
         { text = "You're right to refuse. Some mistakes should close the door.", next = "BACK", reply = "That is my position, because control once surrendered is surrendered more easily the second time.", fx = { align = { order = 1 } } },
-        { text = "Teach her again. Nobody knows the rule better now.", next = "BACK", reply = "Hm, that is not without logic. Dannie says the same, and I had dismissed it as sentiment.", fx = { align = { order = -1 } } },
+        { text = "Teach her again. Nobody knows the rule better now.", next = "BACK", reply = "Hm, that is not without logic. I had dismissed it as sentiment, which may have been premature.", fx = { align = { order = -1 } } },
         { text = "Does she still keep the imp?", next = "BACK", reply = "No. Dannie sent it back herself, and it went without a word, which I found more troubling than if it had screamed." },
       },
     },
@@ -2408,7 +2408,7 @@ P:NPC {
     afraid = {
       lines = { { id = "afraid_default", text = "I'm afraid of troggs, and of green fog, and of the sound a lift makes when the cable goes, and I've met all three. An imp is a small angry thing on a leash, and compared to the stairs out of Gnomeregan it's very nearly company." } },
       choices = {
-        { text = "That's a hard way to lose your fear.", next = "BACK", reply = "It is, and I wouldn't recommend it, but I did come out of it very difficult to startle.", fx = { trait = { kind = 1 } } },
+        { text = "That's a hard way to lose your fear.", next = "BACK", reply = "I wouldn't recommend it, but I did come out of it very difficult to startle.", fx = { trait = { kind = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -2422,10 +2422,10 @@ P:NPC {
     },
     talk = {
       big = true,
-      lines = { { id = "talk_default", text = "I do, and he hates it, because he says a demon is an engine and one doesn't chat with an engine. But they answer, you see, and they lie mostly, but a lie tells you what the liar wants, and I've learned more about the Burning Legion from one bored imp than from any book." } },
+      lines = { { id = "talk_default", text = "Constantly, and Gimrizz hates it, because he says a demon is an engine and one doesn't chat with an engine. But they answer, you see, and they lie mostly, but a lie tells you what the liar wants, and I've learned more about the Burning Legion from one bored imp than from any book." } },
       choices = {
         { text = "Gimrizz is right. Listen long enough and it will own you.", next = "BACK", reply = "He says it word for word, so I keep a clock running and stop when it rings.", fx = { align = { order = 1 } } },
-        { text = "Keep talking. Knowledge is worth the risk.", next = "BACK", reply = "I think so too! I go carefully, though, because I'm cheerful, not stupid.", fx = { align = { order = -1 } } },
+        { text = "Keep talking. Knowledge is worth the risk.", next = "BACK", reply = "That's the spirit! I go carefully, though, because I'm cheerful, not stupid.", fx = { align = { order = -1 } } },
         { text = "What has the imp told you?", next = "BACK", reply = "That the Legion is very large and very old and doesn't think about us at all, which I found oddly comforting." },
       },
     },
@@ -2677,9 +2677,9 @@ P:NPC {
       },
     },
     d0_ale = {
-      lines = { { id = "d0al_default", text = "It does, an' Ragnar sulks every time I take a cask for the kitchen that he could sell by the mug. But beer basted boar ribs need Thunderbrew in them, an' the town would riot if I stopped, so he sulks an' sends the cask." } },
+      lines = { { id = "d0al_default", text = "Half, an' Ragnar sulks every time I take a cask for the kitchen that he could sell by the mug. But beer basted boar ribs need Thunderbrew in them, an' the town would riot if I stopped, so he sulks an' sends the cask." } },
       choices = {
-        { text = "Why must it be Thunderbrew?", next = "d0_ale_why" },
+        { text = "Does it have to be Thunderbrew?", next = "d0_ale_why" },
         { text = "Barleybrew stout would make a richer baste.", next = "BACK", when = { race = "Dwarf" }, reply = "Wheesht! Dinnae say that in this kitchen, for Ragnar's got ears in the cellar an' Rejold's got a cousin on every stool." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2846,7 +2846,7 @@ P:NPC {
       lines = { { id = "priest_default", text = "In a manner. He prays, an' the wound closes, an' I'll no' deny I've seen it. But the Light closed a trogg bite last month wi' the filth still inside, an' the lad near lost the arm. I clean first now, before Maxan's allowed near, an' he calls it a want o' faith." } },
       choices = {
         { text = "You're right. Clean the wound first, whatever the priest thinks.", next = "BACK", reply = "Aye. Faith's a fine thing, an' so is hot water, an' I ken which I can see workin'.", fx = { align = { light = -1 } } },
-        { text = "Trust the Light. It has healed more than your kettle ever will.", next = "BACK", reply = "It has, I grant ye. I'd only ask it tae wait till I've washed out the dirt.", fx = { align = { light = 1 } } },
+        { text = "Trust the Light. It has healed more than your kettle ever will.", next = "BACK", reply = "I'll grant ye that. I'd only ask it tae wait till I've washed out the dirt.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2932,7 +2932,7 @@ P:NPC {
         { text = "How do you teach an imp its place?", next = "teach" },
         { text = "Alamar can't be easy to work beside.", next = "alamar" },
         { text = "What do the dwarves make of you?", next = "dwarves" },
-        { text = "Why did you take up this work?", next = "why" },
+        { text = "How did you come to this work?", next = "why" },
         { text = "What happens when a novice loses control?", next = "lose" },
         { text = "Where do your novices go from here?", next = "onward" },
         { text = "Goodbye, Wren.", next = "END" },
@@ -2954,7 +2954,7 @@ P:NPC {
       },
     },
     sleeve2 = {
-      lines = { { id = "sleeve2_default", text = "It is, and that's why it chose fire. Keep a wet cloth on your belt for a week, and you'll find it's much easier to be dull when you're already prepared." } },
+      lines = { { id = "sleeve2_default", text = "That's exactly why it chose fire. Keep a wet cloth on your belt for a week, and you'll find it's much easier to be dull when you're already prepared." } },
       choices = { { text = "A wet cloth. Thank you, Wren.", next = "BACK", fx = { affinity = 1 } } },
     },
     fear = {
@@ -2972,7 +2972,7 @@ P:NPC {
       choices = { { text = "I won't ask.", next = "BACK", fx = { trait = { discreet = 1 } } } },
     },
     alamar = {
-      lines = { { id = "alamar_default", text = "The same way, really. He says something bitter and I say good morning, because he's a frightened man who got most of his crew out and can only remember the ones he didn't, and I'd be sour too." } },
+      lines = { { id = "alamar_default", text = "Politely, mostly. He says something bitter and I say good morning, because he's a frightened man who got most of his crew out and can only remember the ones he didn't, and I'd be sour too." } },
       choices = {
         { text = "You're kinder to him than he deserves.", next = "BACK", reply = "I don't think kindness goes by deserving, or there'd be very little of it about.", fx = { trait = { kind = 1 } } },
         { text = "Does he know you see that?", next = "BACK", reply = "I hope not, because he'd be mortified.", fx = { trait = { discreet = 1 } } },
@@ -2997,7 +2997,7 @@ P:NPC {
       big = true,
       lines = { { id = "lose_default", text = "It's happened once here. A novice's imp slipped its binding and went for the fire where the recruits sleep, and I had a choice between banishing it, which takes a count of ten, or breaking it, which is instant and hurts the novice badly, and I broke it, and she couldn't cast for a month." } },
       choices = {
-        { text = "You chose rightly. A hall of sleepers outweighs one novice's pain.", next = "BACK", reply = "I tell myself so. She's forgiven me, which I find harder than if she hadn't.", fx = { align = { light = 1 } } },
+        { text = "You chose rightly. A hall of sleepers outweighs one novice's pain.", next = "BACK", reply = "Perhaps. She's forgiven me, which I find harder than if she hadn't.", fx = { align = { light = 1 } } },
         { text = "Ten seconds wasn't long. You should have spared your student.", next = "BACK", reply = "I've counted to ten many times since, to see how long it is, and I still don't know.", fx = { align = { light = -1 } } },
         { text = "Where is she now?", next = "BACK", reply = "In Kharanos, with Gimrizz, and doing well. She writes at Winter Veil." },
       },
@@ -3317,7 +3317,7 @@ P:NPC {
       choices = { { text = "The troggs have been good for one trade, then.", next = "camp_frast" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     camp_frast = {
-      lines = { { id = "camp_frast_default", text = "He says so himself, an' he's ashamed tae. He's a good lad. He sells tae the crews at cost, an' he thinks I dinnae ken." } },
+      lines = { { id = "camp_frast_default", text = "He'd own it, an' he's ashamed o' it. He's a good lad. He sells tae the crews at cost, an' he thinks I dinnae ken." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     supply = {
@@ -3447,7 +3447,7 @@ P:NPC {
       lines = { { id = "wont_default", text = "Trogg? Aye, I've been asked. When the stores ran thin last month, a few o' the lads said meat was meat, an' there's a deal o' it walkin' about down there. I said I'd throw the kettle in the pit first. They go on two legs, an' they've a kind o' speech." } },
       choices = {
         { text = "You're right. There are things you don't eat, however hungry you get.", next = "BACK", reply = "Aye. We're dwarves, no' ghouls. I'd sooner serve boiled boot, an' I ken a recipe.", fx = { align = { light = 1 } } },
-        { text = "They're beasts. A starving camp shouldn't be so particular.", next = "BACK", reply = "The lads said the same. An' I said find another cook, an' naebody did, so here we are eatin' boar.", fx = { align = { light = -1 } } },
+        { text = "They're beasts. A starving camp shouldn't be so particular.", next = "BACK", reply = "Then cook it yerself. I told the lads that, an' naebody took the ladle, so here we are eatin' boar.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -3531,7 +3531,7 @@ P:NPC {
         { text = "Teach me mining.", next = "BUSINESS" },
         { text = "Sixty years at one quarry?", next = "sixty" },
         { text = "Everyone swings a pick wrong, you say.", next = "swing" },
-        { text = "Why won't you leave?", next = "leave" },
+        { text = "What keeps you here when it's this dangerous?", next = "leave" },
         { text = "What's so fine about Gol'Bolar stone?", next = "stone" },
         { text = "Yarr Hammerstone sends his regards.", next = "yarr" },
         { text = "What should a young miner learn first?", next = "first" },
@@ -3556,9 +3556,9 @@ P:NPC {
       },
     },
     d0_pick = {
-      lines = { { id = "d0pk_default", text = "It is, near enough. My father's head on my third haft, wi' the grip worn down tae the shape o' my hand, an' when Frast Dokner offered tae make me a new one I told him I'd sooner swing his arm." } },
+      lines = { { id = "d0pk_default", text = "Near enough. My father's head on my third haft, wi' the grip worn down tae the shape o' my hand, an' when Frast Dokner offered tae make me a new one I told him I'd sooner swing his arm." } },
       choices = {
-        { text = "Why keep a worn tool?", next = "d0_pick_why" },
+        { text = "That pick looks worn to the haft. Still trust it?", next = "d0_pick_why" },
         { text = "A tool that knows your hand is worth ten new ones.", next = "d0_pick_why", when = { race = "Dwarf" } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -3575,7 +3575,7 @@ P:NPC {
       choices = { { text = "Is the mark still there?", next = "sixty_mark" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     sixty_mark = {
-      lines = { { id = "sixty_mark_default", text = "It was, the day we ran. I look for it every mornin' from up here. There's a trogg sleeps on it now, a big one wi' a split ear. I've his face by heart. When the pit's cleared, I'd take it kindly if that one was left tae me." } },
+      lines = { { id = "sixty_mark_default", text = "The day we ran, it was. I look for it every mornin' from up here. There's a trogg sleeps on it now, a big one wi' a split ear. I've his face by heart. When the pit's cleared, I'd take it kindly if that one was left tae me." } },
       choices = { { text = "I'll leave the split ear for you.", next = "BACK", reply = "Hmph. Good, an' see that ye do.", fx = { affinity = 1 } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     swing = {
@@ -3713,7 +3713,7 @@ P:NPC {
       },
     },
     business = {
-      lines = { { id = "business_default", text = "It is, an' I wish it wasnae. I've sold forty axes since the pit was lost. Every one's gone tae a quarryman who's never fought, an' some have come back up wi' naebody holdin' them. I sell tae the crews for what the iron cost me." } },
+      lines = { { id = "business_default", text = "Too good, an' I wish it wasnae. I've sold forty axes since the pit was lost. Every one's gone tae a quarryman who's never fought, an' some have come back up wi' naebody holdin' them. I sell tae the crews for what the iron cost me." } },
       choices = {
         { text = "That's decent of you.", next = "business_cost" },
         { text = "You could be making a fortune.", next = "business_cost" },
@@ -3725,7 +3725,7 @@ P:NPC {
       lines = { { id = "business_cost_default", text = "Kazan thinks I dinnae ken that he kens. My master wrote that I'm a fool, an' that a smith who doesnae charge for his labour will no' be a smith long. He says charge full, an' put the profit by tae open my own forge." } },
       choices = {
         { text = "Keep selling at cost. You don't grow rich off neighbours fighting for their home.", next = "BACK", reply = "That's how it feels tae me. I couldnae look the Foreman in the eye otherwise.", fx = { align = { honor = 1 } } },
-        { text = "Your master's right. Charge full price, your labour has worth.", next = "BACK", reply = "It has, I suppose. He's been a smith forty years, an' he's never been hungry. I'll think on it.", fx = { align = { honor = -1 } } },
+        { text = "Your master's right. Charge full price, your labour has worth.", next = "BACK", reply = "Maybe so. He's been a smith forty years, an' he's never been hungry. I'll think on it.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3820,7 +3820,7 @@ P:NPC {
         { text = "Show me your rabbits.", next = "BUSINESS" },
         { text = "How did Fluffy get out?", next = "fluffy" },
         { text = "How do you look after so many rabbits?", next = "care" },
-        { text = "Why rabbits, on a ram ranch?", next = "rams" },
+        { text = "Rabbits, on a ram ranch?", next = "rams" },
         { text = "What's it like growing up here?", next = "ranch" },
         { text = "Who buys your rabbits?", next = "buyers" },
         { text = "Who's your Da, Yarlyn?", next = "d0_da" },
@@ -3846,7 +3846,7 @@ P:NPC {
     d0_know = {
       lines = { { id = "d0kw_default", text = "Seven and a half! And I know because I watch them, which is what Rudra says you do with any animal. Rabbits thump their back feet when they're scared and stop eating when they're sad, and Fluffy only ever thumps at Uncle Veron." } },
       choices = {
-        { text = "Why does Fluffy thump at Uncle Veron?", next = "d0_know_veron" },
+        { text = "Does Fluffy always thump at Uncle Veron?", next = "d0_know_veron" },
         { text = "Gnomes keep rabbits too, you know.", next = "BACK", when = { race = "Gnome" }, reply = "I know! That's why they buy them. A gnome lady said a rabbit is exactly the right size for a gnome to love, so I gave her the brown one." },
         { text = "Can we turn to something else?", next = "BACK" },
       },

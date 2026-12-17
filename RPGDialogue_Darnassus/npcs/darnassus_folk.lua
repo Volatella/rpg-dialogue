@@ -94,7 +94,7 @@ P:NPC {
         { text = "Don't most kaldorei men become druids instead of warriors?", next = "da_druid" },
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "What is a warrior's honor?", next = "honor" },
-        { text = "Why send students to a Horde ghost?", next = "ghost" },
+        { text = "You'd send students to a Horde ghost?", next = "ghost" },
         { text = "Do you train many men here?", next = "men" },
         { text = "Why send a kaldorei warrior to a drunk dwarf in Redridge?", next = "yorus", when = { class = "WARRIOR", minLevel = 18, maxLevel = 39 } },
         { text = "The bow is our people's weapon. Why choose the blade?", next = "blade", when = { class = "WARRIOR", race = "NightElf" } },
@@ -223,7 +223,7 @@ P:NPC {
         { id = "w_back_default", text = "Scars, mostly, and stories they tell badly, and now and then something better. A young warrior came back from Fray Island last spring and could not stop talking about how the Islander had laughed at her for an hour and then bowed to her." },
       },
       choices = {
-        { text = "Why would he bow to her?", next = "w_back2" },
+        { text = "What would make him bow to her?", next = "w_back2" },
         { text = "Laughter's a strange kind of test.", next = "w_back2" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
         { id = "w_back2_w1", when = { class = "WARRIOR" }, text = "You are a warrior already, so you know the habit. Tell me, who was the first to knock you down, and did you thank them?" },
       },
       choices = {
-        { text = "Getting up is the real lesson.", next = "BACK", fx = { align = { honor = 1 } }, reply = "It is, and any warrior who forgets it is only a fighter." },
+        { text = "Getting up is the real lesson.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Any warrior who forgets it is only a fighter." },
         { text = "Better not to fall at all.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Everyone falls. You have not met anyone worth fighting yet. You will." },
         { text = "Can we turn to something else, Darnath?", next = "BACK" },
       },
@@ -495,7 +495,7 @@ P:NPC {
     druids = {
       lines = { { id = "dr_default", text = "When they're not arguing about something in the Arch Druid's tree, yes. A druid in cat's shape can calm a nervous saber faster than I can, and I'm not too proud to ask." } },
       choices = {
-        { text = "The druids' wisdom keeps this city whole.", next = "BACK", reply = "They do, though they would be the first to remind you of it. Even so, the city stands on their patience as much as on its roots.", fx = { align = { order = 1 } } },
+        { text = "The druids' wisdom keeps this city whole.", next = "BACK", reply = "They would be the first to remind you of it. Even so, the city stands on their patience as much as on its roots.", fx = { align = { order = 1 } } },
         { text = "A good stable master needs no druid's help.", next = "BACK", reply = "Pride is a poor saddle, friend, and I have been thrown from it before. I will take help from anyone who can calm a frightened cat.", fx = { align = { order = -1 } } },
         { text = "What do they argue about?", next = "druids_argue" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -609,7 +609,7 @@ P:NPC {
       lines = { { id = "eda_default", text = "Under the tree, near the Temple, in a circle the priestesses agreed to only after I promised it would never be used during prayer, which in this city is most of the time. I'd ask you to keep that promise too, because it was very hard to win and would be very easy to lose." } },
       choices = {
         { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "Thank you. I'll tell the sisters a mage gave me {g:his|her} word, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Their rules seem foolish for a doorway.", next = "BACK", reply = "They do, until you remember that a doorway is how the Legion came in last time.", fx = { align = { honor = -1 } } },
+        { text = "Their rules seem foolish for a doorway.", next = "BACK", reply = "Foolish, until you remember that a doorway is how the Legion came in last time.", fx = { align = { honor = -1 } } },
         { text = "How did you win their agreement?", next = "ed_anchor2" },
       },
     },
@@ -657,7 +657,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me the portal.", next = "BUSINESS", when = { class = "MAGE" } },
-        { text = "Why does a human mage live here?", next = "why" },
+        { text = "How does a human mage end up living here?", next = "why" },
         { text = "How do the elves treat a mage?", next = "elves" },
         { text = "How does a portal actually work?", next = "portal" },
         { text = "The priestesses keep a close eye on you.", next = "watched" },
@@ -721,7 +721,7 @@ P:NPC {
       choices = { { text = "Your secret's safe with me. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     watched = {
-      lines = { { id = "wa_default", text = "They do, and I don't hold it against them; I'd watch me too. One of the older sisters prays every time I pass her, and I've decided to take it as a blessing." } },
+      lines = { { id = "wa_default", text = "Close as a hawk, and I don't hold it against them; I'd watch me too. One of the older sisters prays every time I pass her, and I've decided to take it as a blessing." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     train = {
@@ -783,7 +783,7 @@ P:NPC {
           text = "I am Lairn, a keeper of the vaults, and I notice you looked at the locks before you looked at me. They're very good locks, and I'd rather you didn't test them." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I can count and listen at the same pace." },
+        { id = "h_again", text = "I can count and listen at the same pace." },
         { id = "h_again2", text = "Is there some other matter of your account, or shall I close the ledger for now?" },
         { id = "h_again3", text = "Take your time. I'll finish this column while you think." },
       },
@@ -805,7 +805,7 @@ P:NPC {
         { id = "ln_err_l1", narr = "He sets his quill down very carefully.", text = "Once, in my first season in these vaults. The column was off by a single copper, and I sat with it for three nights before I found the cause: a druid had paid me with an acorn he had painted brown. I keep the acorn still." },
       },
       choices = {
-        { text = "Why keep the acorn?", next = "ln_er_acorn" },
+        { text = "What do you keep the acorn for?", next = "ln_er_acorn" },
         { text = "Did the druid ever pay the copper?", next = "ln_er_paid" },
         { text = "Three nights well spent. A ledger must be exact.", next = "ln_er_exact", fx = { align = { order = 1 } } },
         { text = "One copper isn't worth three nights' sleep.", next = "ln_er_sleep", fx = { align = { order = -1 } } },
@@ -834,7 +834,7 @@ P:NPC {
       },
     },
     ln_er_sleep = {
-      lines = { { id = "ln_er_sleep_l1", narr = "He considers this with every sign of patience.", text = "Idriana said the same, and she was very kind about it. Perhaps you are both right, and I value sleep less than I should. But I slept very well on the fourth night, and I would not trade that night for the other three." } },
+      lines = { { id = "ln_er_sleep_l1", narr = "He considers this with every sign of patience.", text = "That is kindly meant, and perhaps you are right that I value sleep less than I should. But I slept very well on the fourth night, and I would not trade that night for the other three." } },
       choices = {
         { text = "Then it was worth it, for you.", next = "BACK", reply = "For me, yes. I would not ask it of you.", fx = { affinity = 1 } },
         { text = "Let me ask something else.", next = "BACK" },
@@ -872,7 +872,7 @@ P:NPC {
     name_garryeth = {
       lines = { { id = "ng_default", text = "That I'm unsettled by a shield with an orc's axe still stuck in it, which is true, and that I talk to it, which is a lie. I only told it to stay where it was, once, very quietly." } },
       choices = {
-        { text = "Why does that shield trouble you?", next = "name_shield" },
+        { text = "What is it about that shield that troubles you?", next = "name_shield" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -885,7 +885,7 @@ P:NPC {
       },
     },
     slow = {
-      lines = { { id = "sl_default", text = "I do, and I've never once been wrong, which Idriana cannot say however quickly she counts. A banker who is quick is only a banker who will be counting again tomorrow." } },
+      lines = { { id = "sl_default", text = "Slowly, and never once wrong, which Idriana cannot say however quickly she counts. A banker who is quick is only a banker who will be counting again tomorrow." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     gold = {
@@ -965,7 +965,7 @@ P:NPC {
           text = "A hunter! Then you'll want to try the long yew at the end of the rack, and then you'll want to tell me why it's wrong for you, and then we'll find the right one." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Try another bow while you think." },
+        { id = "h_again", text = "Try another bow while you think." },
         { id = "h_again2", text = "Mind the strings on that rack as you lean." },
         { id = "h_again3", text = "String that one properly while you ask, if you would." },
       },
@@ -987,7 +987,7 @@ P:NPC {
         { id = "ld_feather_l1", narr = "She fans out a handful of grey and white feathers.", text = "Owl feathers, from the great owls that nest in the high boughs of Teldrassil. I only take the ones the birds let fall, and I climb for them myself every morning, which is why my knees feel older than the rest of me." },
       },
       choices = {
-        { text = "Why owl feathers and not hawk?", next = "ld_fe_owl" },
+        { text = "Owl feathers, not hawk? Is there a difference?", next = "ld_fe_owl" },
         { text = "Don't the owls mind you climbing about?", next = "ld_fe_mind" },
         { text = "Only the fallen ones. That's the right way to do it.", next = "ld_fe_fallen", fx = { align = { light = 1 } } },
         { text = "It'd be quicker to shoot a few owls and pluck them.", next = "ld_fe_shoot", fx = { align = { light = -1 } } },
@@ -1004,7 +1004,7 @@ P:NPC {
     ld_fe_mind = {
       lines = { { id = "ld_fe_mind_l1", text = "One of them does, a great grey matron in the bough above the Cenarion Enclave. She has knocked me off my branch twice with a wing, and I've decided we have an understanding: I stay away from her nest, and she lets me live." } },
       choices = {
-        { text = "That sounds like a fair bargain.", next = "BACK", reply = "It is, though she drives a harder one than any merchant.", fx = { affinity = 1 } },
+        { text = "That sounds like a fair bargain.", next = "BACK", reply = "Fair, though she drives a harder one than any merchant.", fx = { affinity = 1 } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

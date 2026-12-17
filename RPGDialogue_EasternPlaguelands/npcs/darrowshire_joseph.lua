@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "br_default", text = "Pieces, like a fever dream, and I'd give them all back if I could. The Scourge didn't care who I'd been, only what I could do for it, and it used me hard. Tell me true, friend: is a man to blame for what his body does when he's gone?" } },
       choices = {
         { text = "No. The Scourge did those things, not you.", next = "BACK", reply = "Thank you. I've wanted someone to say that for a very long time, and I didn't know it until you did.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Blame or not, you carry it. That's what honour asks.", next = "BACK", reply = "It is, and I'll carry it, as long as I have arms to carry anything. That's fair.", fx = { align = { honor = 1 } } },
+        { text = "Blame or not, you carry it. That's what honour asks.", next = "BACK", reply = "I'll carry it, as long as I have arms to carry anything. That's fair.", fx = { align = { honor = 1 } } },
         { text = "It's done, Joseph. Weighing it changes nothing now.", next = "BACK", reply = "No, it doesn't, and I suppose I knew that. Thank you for saying it plainly; Carlin never could.", fx = { align = { honor = -1 } } },
       },
     },

@@ -56,7 +56,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is Ryan?", next = "ryan", when = { ["not"] = { questActive = TODO_QUEST("Delivering Closure") } } },
-        { text = "Why didn't you go with him?", next = "argument" },
+        { text = "You didn't go with him?", next = "argument" },
         { text = "What do you think of Demar Brant?", next = "demar", when = { any = { { questActive = TODO_QUEST("Delivering Closure") }, { questDone = TODO_QUEST("Delivering Closure") } } } },
         { text = "What's it like, living by the Cathedral?", next = "square" },
         { text = "Ryan's last thoughts were of you, Abigail.", next = "last", when = { questActive = TODO_QUEST("Delivering Closure") } },
@@ -271,7 +271,7 @@ P:NPC {
         { id = "fw_default", text = "Yes, if you want it put plainly. I wasn't going to stand on a wall and watch another man I loved run at the orcs, so I stayed, and he ran at them anyway, and now I keep a room after all." },
       },
       choices = {
-        { text = "Staying was the braver choice.", next = "BACK", reply = "Was it? I tell myself so on the good days. On the bad ones it only feels like the lonelier choice.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Staying was the braver choice.", next = "BACK", reply = "Was it? On the good days I believe that. On the bad ones it only feels like the lonelier choice.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Love means going where they go, whatever it costs.", next = "BACK", reply = "You'd have gone east, and I'd have thought you a fool, and I'd have envied you a little.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -508,7 +508,7 @@ P:NPC {
         { id = "jo_default", text = "Nothing hard, just an hour or two with a rod. I'm not as quick as I was, and there's some catching wants doing that I can't manage by myself anymore." },
       },
       choices = {
-        { text = "Why not hire a dockhand?", next = "job_dock" },
+        { text = "Couldn't a dockhand do it for you?", next = "job_dock" },
         { text = "What exactly needs catching?", next = "job_what" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -635,7 +635,7 @@ P:NPC {
 
     xfisher = {
       lines = {
-        { id = "xf_default", text = "You'll know what I mean about the float, then. Tell me where the best water you've cast in is, and don't say the canals, because I'll know you're lying." },
+        { id = "xf_default", text = "A fellow angler, then, and you know what I mean about the float. Tell me where the best water you've cast in is, and don't say the canals, because I'll know you're lying." },
       },
       choices = {
         { text = "The lakes of Elwynn, just at dawn.", next = "xfisher_spot" },
@@ -756,7 +756,7 @@ P:NPC {
         { text = "What do you make of Stormwind?", next = "city" },
         { text = "Why would humans go to your lands?", next = "why" },
         { text = "When does the boat leave?", next = "boat" },
-        { text = "Why were you chosen to keep this dock?", next = "self" },
+        { text = "How did you come to keep this dock?", next = "self" },
         { text = "I stood watch at Auberdine before I came here.", next = "xwatch", when = { origin = "nightelf_auberdine_watch" } },
         { text = "I've run cargo through Auberdine. Not all of it declared.", next = "xsmuggle", when = { origin = "nightelf_auberdine_smuggler" } },
         { text = "Do you miss home, among all this stone?", next = "xhome", when = { race = "NightElf" } },
@@ -783,7 +783,7 @@ P:NPC {
         { id = "as_default", text = "Safer than Elwynn's roads, perhaps, but not safe. There are furbolgs gone wild in the hills, and strange things washing up from the sea, and the Sentinels have more work than they can do. Hands willing to help are welcome." },
       },
       choices = {
-        { text = "Why have the furbolgs gone wild?", next = "furbolg" },
+        { text = "What's happened to the furbolgs?", next = "furbolg" },
         { text = "What washes up from the sea?", next = "auberdine_sea" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -905,7 +905,7 @@ P:NPC {
       },
       choices = {
         { text = "A gift. A spark is how every fire starts.", next = "BACK", reply = "That is a kind way to see it, and I hope you are right. My elders would say the same of a forest fire.", fx = { align = { light = 1 } } },
-        { text = "A danger. Sparks burn down forests.", next = "BACK", reply = "They do, and I have seen it. But a forest also needs fire, now and then, to grow again.", fx = { align = { light = -1 } } },
+        { text = "A danger. Sparks burn down forests.", next = "BACK", reply = "I have seen it. But a forest also needs fire, now and then, to grow again.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1032,12 +1032,12 @@ P:NPC {
           text = "Thanks to you, things are back where they belong and I can read in peace again. I can't tell you how much that means to a man like me." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've lost my place anyway." },
+        { id = "h_again", text = "Go on, then, I've lost my place anyway." },
         { id = "h_again2", text = "I'm in no hurry to get back to the dull bit." },
       },
       choices = {
         { text = "What are you reading?", next = "reading" },
-        { text = "Why read in the Park?", next = "park" },
+        { text = "Is the Park your favourite place to read?", next = "park" },
         { text = "Where do you get your books?", next = "books" },
         { text = "What's this errand?", next = "errand", when = { questBefore = TODO_QUEST("Reading Room") } },
         { text = "About your errand.", next = "BUSINESS", when = { any = { { questBefore = TODO_QUEST("Reading Room") }, { questActive = TODO_QUEST("Shelf Picked") } } } },
@@ -1130,7 +1130,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll help.", next = "BUSINESS" },
-        { text = "Why can't you manage it alone?", next = "errand_why" },
+        { text = "Couldn't you manage it on your own?", next = "errand_why" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1169,8 +1169,8 @@ P:NPC {
         { id = "wl_default", text = "I like that it finishes at four bells and leaves me the rest of the light. The merchant says I've a fine hand and no ambition, and he's right on both counts, and I sleep very well." },
       },
       choices = {
-        { text = "Honest work is worth doing, even dull work.", next = "BACK", reply = "It is, and it pays for candles, which is more than ambition ever did for me.", fx = { align = { honor = 1 } } },
-        { text = "Life's too short to copy other men's ledgers.", next = "BACK", reply = "It is, but somebody has to copy them, and I'd rather it was someone who reads in the evening.", fx = { align = { honor = -1 } } },
+        { text = "Honest work is worth doing, even dull work.", next = "BACK", reply = "It pays for candles, which is more than ambition ever did for me.", fx = { align = { honor = 1 } } },
+        { text = "Life's too short to copy other men's ledgers.", next = "BACK", reply = "Somebody has to copy them, though, and I'd rather it was someone who reads in the evening.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1347,7 +1347,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are these statues?", next = "statues" },
-        { text = "Why does a druid care about statues?", next = "why" },
+        { text = "What draws a druid to statues?", next = "why" },
         { text = "What do you think of Stormwind?", next = "city" },
         { text = "What is the Cenarion Circle?", next = "circle" },
         { text = "We make statues because we have so little time.", next = "xhuman", when = { race = "Human" } },
@@ -1468,7 +1468,7 @@ P:NPC {
       },
       choices = {
         { text = "Change is how a people survives.", next = "BACK", reply = "It is how yours survives, and quickly. I am still learning whether it is how mine should.", fx = { align = { order = -1 } } },
-        { text = "Tradition is how a people stays itself.", next = "BACK", reply = "It is, and I have seen what it costs when the world changes faster than we do.", fx = { align = { order = 1 } } },
+        { text = "Tradition is how a people stays itself.", next = "BACK", reply = "I have seen what it costs when the world changes faster than we do.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1567,7 +1567,7 @@ P:NPC {
         { id = "xpa_default", text = "Then perhaps you can tell me what he would make of all this stone. Would he be pleased to see his face here, or embarrassed, the way the humble ones always seem to be?" },
       },
       choices = {
-        { text = "Embarrassed. A true paladin seeks no glory.", next = "BACK", reply = "I think so too, and I think he would be glad of it. The humble ones are easiest to love.", fx = { align = { honor = 1 } } },
+        { text = "Embarrassed. A true paladin seeks no glory.", next = "BACK", reply = "Truly, and he would be glad of it. The humble ones are easiest to love.", fx = { align = { honor = 1 } } },
         { text = "Pleased. Heroes should be remembered loudly, to inspire others.", next = "BACK", reply = "Perhaps, and perhaps the stone does inspire. The children certainly stop to look at him.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1634,7 +1634,7 @@ P:NPC {
         { text = "A glamour should never hide a flaw that could cost a life.", next = "BACK", reply = "Wisely said. I change how your steel looks, never what it is, and I'll not pretend otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Glamour cheap gear to look like an officer's and fool the recruits.", next = "BACK", reply = "You could, but the recruits would follow you into battle, and they'd die for it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How does it work?", next = "how" },
-        { text = "Why would anyone want this?", next = "why" },
+        { text = "Who would ever want this?", next = "why" },
         { text = "What brings you to Stormwind?", next = "here" },
         { text = "Where did a kaldorei learn a craft like this?", next = "teacher" },
         { text = "I need discretion more than style.", next = "xrogue", when = { class = "ROGUE" } },
@@ -1776,7 +1776,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't use it to fool anyone.", next = "BACK", reply = "A rarer customer than most. I will dress you honestly, in that case.", fx = { align = { honor = 1 } } },
-        { text = "A new look is a rogue's best tool.", next = "BACK", reply = "It is, and I will not ask what you do with it. Only do not come back wearing someone else's face.", fx = { align = { honor = -1 } } },
+        { text = "A new look is a rogue's best tool.", next = "BACK", reply = "I will not ask what you do with it. Only do not come back wearing someone else's face.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

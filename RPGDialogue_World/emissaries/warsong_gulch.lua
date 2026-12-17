@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "What is Warsong Gulch?", next = "gulch" },
-        { text = "Why do the orcs cut the forest?", next = "mill" },
+        { text = "Is it true the orcs cut the forest just to survive?", next = "mill" },
         { text = "How does the fighting there work?", next = "flags" },
         { text = "What do the Marks of Honor mean to the Sentinels?", next = "marks" },
         { text = "You seem out of place among these walls.", next = "city" },
@@ -80,7 +80,7 @@ P:NPC {
         { id = "gl_default", text = "It's a narrow valley in the north of Ashenvale, where the forest gives way to the Barrens. The Warsong built their lumber mill at one end, and we raised Silverwing Hold at the other, and the ground between belongs to whoever is bleeding on it that day." },
       },
       choices = {
-        { text = "Why do the Warsong want that valley in particular?", next = "gulch_why" },
+        { text = "What makes that valley so precious to the Warsong?", next = "gulch_why" },
         { text = "Silverwing Hold must be well defended.", next = "gulch_hold" },
         { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
@@ -261,7 +261,7 @@ P:NPC {
       choices = { { text = "I'll learn the dark ways, then.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     x_hunt = {
-      lines = { { id = "xh_default", text = "They do, and you'll see it if you ride through. The bears go hungry where the groves are cleared, the nightsabers move north, and the furbolgs, who were never easy neighbors, grow wilder every season that the axes come closer." } },
+      lines = { { id = "xh_default", text = "Terribly, and you'll see it if you ride through. The bears go hungry where the groves are cleared, the nightsabers move north, and the furbolgs, who were never easy neighbors, grow wilder every season that the axes come closer." } },
       choices = {
         { text = "Then I'll hunt the hunters who drive them out.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "Let me ask you about something else, Sentinel.", next = "BACK" },
@@ -397,7 +397,7 @@ P:NPC {
       big = true,
       lines = { { id = "ws_default", text = "They say it, and maybe they believe it, but they have a whole forest and we have a desert. Thrall teaches us to respect the land, and the Warsong do try, in our way, but no orc child ever grew up warm on respect. Which matters more, do you think?" } },
       choices = {
-        { text = "The Horde's survival comes first. Cut what you need.", next = "BACK", reply = "Spoken like a true child of the Horde, {g:brother|sister}, and I will not argue with you. Our children must grow up warm, and the elves can share their forest or watch us take it.", fx = { opinion = { ashenvale = "necessary" }, align = { order = 1 }, learn = { "ashenvale" } } },
+        { text = "The Horde's survival comes first. Cut what you need.", next = "BACK", reply = "I will not argue with you, {g:brother|sister}. Our children must grow up warm, and the elves can share their forest or watch us take it.", fx = { opinion = { ashenvale = "necessary" }, align = { order = 1 }, learn = { "ashenvale" } } },
         { text = "A forest is not ours to tame. Take less, or nothing.", next = "BACK", reply = "You speak like a shaman, and perhaps that is no bad thing. But respect will not keep our children warm through a Durotar winter, and someone must swing the axe.", fx = { opinion = { ashenvale = "wrong" }, align = { order = -1 }, learn = { "ashenvale" } } },
         { text = "I'll have to think about that.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },

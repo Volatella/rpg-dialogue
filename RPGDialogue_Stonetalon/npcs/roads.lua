@@ -98,7 +98,7 @@ P:NPC {
         { text = "How tough are the Venture Company's operators, Ziz?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Have the Venture Company's saws driven the beasts out, Ziz?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Does anyone pray for the workers the Venture Company drives here?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why should a paladin help you steal from them, Ziz?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "You want a paladin to help you steal, Ziz?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would your reaper cut down trees just like the Venture Company's?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Good luck with your machine.", next = "END" },
       },
@@ -116,7 +116,7 @@ P:NPC {
         { id = "reaper2_default", text = "Course I would, pal, I'm a goblin! The druids say the machines are killing the mountain, and the Venture boys say it's only business, and I say both can be true at once and one of 'em pays better." },
       },
       choices = {
-        { text = "The mountain matters more than profit.", next = "BACK", reply = "Spoken like a druid, pal, and I respect it, I really do. I'll still sell the plans, but I'll feel bad about it for a whole minute.", fx = { align = { order = 1 }, trait = { kind = 1 } } },
+        { text = "The mountain matters more than profit.", next = "BACK", reply = "Real druid talk, pal, and I respect it, I really do. I'll still sell the plans, but I'll feel bad about it for a whole minute.", fx = { align = { order = 1 }, trait = { kind = 1 } } },
         { text = "Business is business. Get the plans, sell them.", next = "BACK", reply = "Ha! That's my kind of thinkin', pal, simple and profitable. You get the plans, I sell 'em, and everybody goes home happy.", fx = { align = { order = -1 }, trait = { greedy = 1 } } },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Your roots and leaves drink from my kind, druid, so we are not strangers. Grow what you will in the Charred Vale, but grow it after the fire is quenched, or you only feed the flames a fresh meal." } },
       choices = {
-        { text = "Quench the fire first, then let the vale grow slowly.", next = "BACK", reply = "Spoken like still water, which runs deep and is not easily stirred. The vale will thank you in its own long season.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Quench the fire first, then let the vale grow slowly.", next = "BACK", reply = "Still water speaks so, deep and not easily stirred. The vale will thank you in its own long season.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll grow it now. Green wood resists fire.", next = "BACK", reply = "Green wood burns slower, that much is true, but it still burns. Plant if you must, and I will keep the flames from your saplings while I can.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -402,7 +402,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. If you see a snare, there's a Grimtotem watching it, and we should go around." },
+        { id = "xhuntcl_default", text = "Along this road and every other, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. If you see a snare, there's a Grimtotem watching it, and we should go around." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. Your {pet} makes me feel safer, {class}, because it would hear the Grimtotem before I would. May I walk on its side?" },
       },
       choices = {
@@ -457,7 +457,7 @@ P:NPC {
         { id = "grimtotem2_default", text = "Some of the elders say we must make peace with them for the sake of the shu'halo, and others say they've earned a war. I'm too tired to know which is right." },
       },
       choices = {
-        { text = "Peace, if they'll take it. They're still tauren.", next = "BACK", reply = "My uncle says so, and I want to believe him. Maybe one day they'll come home to the tribes.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Peace, if they'll take it. They're still tauren.", next = "BACK", reply = "My uncle prays for that every night, and I want to believe him. Maybe one day they'll come home to the tribes.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "They attacked sleeping people. They've earned a war.", next = "BACK", reply = "They did, and I can't forget their torches. But I'm too tired to want anything but my bed.", fx = { align = { order = -1 }, trait = { fierce = 1 } } },
       },
     },
@@ -505,7 +505,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I think so, because I heard them chanting before the braves came over the ridge. I don't understand how anyone can ask the Earth Mother's spirits to help them kill other tauren." } },
+      lines = { { id = "xhsham_default", text = "Yes, for I heard them chanting before the braves came over the ridge. I don't understand how anyone can ask the Earth Mother's spirits to help them kill other tauren." } },
       choices = {
         { text = "The spirits don't belong to killers. They'll answer someone better.", next = "BACK", reply = "I hope so too, and I'll ask the Earth Mother tonight. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The spirits answer strength, and the Grimtotem simply have more.", next = "BACK", reply = "I don't want to believe that, because then the spirits would be on their side. Please don't say it again.", fx = { align = { light = -1 } } },

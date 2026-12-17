@@ -509,7 +509,7 @@ P:NPC {
         { id = "q4_garel2_l", text = "He loves the idea o' them, an' I love this one, an' that's the difference between us. Garel's got a book o' every beast he's ever heard tell of, an' I've got Murky, an' between the two of us we've the oddest corner in Ironforge." },
       },
       choices = {
-        { text = "It's a fine corner.", next = "BACK", reply = "It is, an' Murky agrees. Listen, he's gurglin'." },
+        { text = "It's a fine corner.", next = "BACK", reply = "Murky agrees. Listen, he's gurglin'." },
         { text = "And the smelliest.", next = "BACK", reply = "Aye, that too. Ye get used tae it, or ye leave." },
       },
     },
@@ -560,7 +560,7 @@ P:NPC {
       },
       choices = {
         { text = "How does a dwarf come by a murloc?", next = "murky" },
-        { text = "Why keep him down here?", next = "cavern" },
+        { text = "Does he have to live down here?", next = "cavern" },
         { text = "Murlocs have tried to kill me. Often.", next = "kill" },
         { text = "Where did Murky's egg come from?", next = "egg" },
         { text = "What other beasts do you keep?", next = "others" },
@@ -713,7 +713,7 @@ P:NPC {
         { id = "h_again_x0", when = { profession = "Blacksmithing" }, text = "Back again? Come an' look at this nail, an' tell me honestly if it's straight." },
       },
       choices = {
-        { text = "Why take up the hammer so late?", next = "late" },
+        { text = "What made you take up the hammer so late?", next = "late" },
         { text = "What does Groum make of his father the apprentice?", next = "groum" },
         { text = "Tell me about the Gol'Bolar seams.", next = "seams" },
         { text = "What does Bengus Deepforge think of you?", next = "bengus" },

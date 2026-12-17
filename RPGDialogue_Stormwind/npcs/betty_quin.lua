@@ -64,7 +64,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Oh, I've got all afternoon and only one rod to polish. Ask me anything." },
         { id = "h_again2", text = "Another question? I like questions; they make me feel like a proper teacher." },
-        { id = "h_again3", text = "Anything else? Just don't touch the blue jar. Nobody knows what's in the blue jar." },
+        { id = "h_again3", text = "Back again? Just don't touch the blue jar. Nobody knows what's in the blue jar." },
       },
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },
@@ -73,7 +73,7 @@ P:NPC {
         { text = "What's that scorch mark on your sleeve?", next = "sleeve" },
         { text = "What's an enchanter got to do with camping?", next = "camp", when = { questActive = CAMP } },
         { text = "What do you make of the Mage Quarter these days?", next = "quarter" },
-        { text = "Why don't mages just do this themselves?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Couldn't a mage just do this themselves?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Could you enchant a blade for a paladin?", next = "xpala", when = { class = "PALADIN", faction = "Alliance" } },
         { text = "I grew up near the Sanctum steps too.", next = "xmq", when = { origin = "human_mage_quarter" } },
         { text = "Goodbye, Betty.", next = "END" },
@@ -365,7 +365,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a delight, truly, and Lucan says so too, when he's not fixing steps." },
+      { id = "dp_rg", text = "You're a delight, truly, and there's a cup of tea here for you whenever you pass." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been unkind, and I'm usually so cheerful. Please don't make it hard." },

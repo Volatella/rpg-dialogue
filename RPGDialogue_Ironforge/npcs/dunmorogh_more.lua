@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Where did the troggs come from?", next = "troggs" },
         { text = "What did the quarry dig, before?", next = "quarry" },
-        { text = "Why not go down yourself?", next = "aim" },
+        { text = "You'd rather not face the troggs yourself?", next = "aim" },
         { text = "What about the blasting powder?", next = "powder" },
         { text = "Gnomeregan's troggs came from below too, Foreman.", next = "gnome", when = { race = "Gnome" } },
         { text = "I've swung a pick in a quarry myself, Foreman.", next = "dw_pick", when = { race = "Dwarf" } },

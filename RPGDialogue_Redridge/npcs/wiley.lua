@@ -171,7 +171,7 @@ P:NPC {
         { text = "What do you know about the hills of Redridge, Wiley?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "You're in my light, Wiley.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Does anyone pray for a man like you, Wiley?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why should the law trust anything you tell it, Wiley?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Does the law trust anything you tell it, Wiley?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What makes someone deserve your knowledge, Wiley?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Enjoy your corner.", next = "END" },
       },

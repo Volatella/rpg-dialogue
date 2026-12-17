@@ -34,7 +34,7 @@ P:NPC {
         { text = "You should always warn the living which caps will kill them.", next = "BACK", reply = "I always do, and loudly, because a dead customer is a lost customer, even in a crypt.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If the living eat the wrong cap, that's their own lookout.", next = "BACK", reply = "Then it's my lookout when the Deathguard ask why their orc ally is foaming at the mouth. I'd rather warn them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Everything in Lordaeron can survive the Light, given time.", next = "BACK", reply = "What a lovely thought, dear, and from a paladin of all people. I'll put a cap aside and see if it proves you right.", fx = { align = { light = 1 } } },
-        { text = "Some things grow better in the dark, Gwyn.", next = "BACK", reply = "They do, don't they? I'm rather proof of that myself, and so are my best mushrooms.", fx = { align = { light = -1 } } },
+        { text = "Some things grow better in the dark, Gwyn.", next = "BACK", reply = "Don't they? I'm rather proof of that myself, and so are my best mushrooms.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -71,7 +71,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "They do, because they eat like the rest of us, and some of them are still living, which makes it a little tricky. I warn the living ones off the grey caps and sell them the brown, and I've not lost a customer yet, as far as I know." },
+        { id = "xmage_default", text = "Of course, because they eat like the rest of us, and some of them are still living, which makes it a little tricky. I warn the living ones off the grey caps and sell them the brown, and I've not lost a customer yet, as far as I know." },
       },
       choices = {
         { text = "I'll trust your word, Gwyn.", next = "BACK", reply = "Thank you, dear. My word's all I have left, but I keep it well.", fx = { align = { honor = 1 } } },
@@ -96,7 +96,7 @@ P:NPC {
         { text = "Some of these mushrooms look like they grew from the plague.", next = "druid_q", when = { class = "DRUID" } },
         { text = "Show me your mushrooms.", next = "BUSINESS" },
         { text = "Those mushrooms must grow somewhere damp.", next = "where" },
-        { text = "Why mushrooms, of all things?", next = "why" },
+        { text = "Mushrooms, of all crops?", next = "why" },
         { text = "Which of your mushrooms would a rogue want, Gwyn?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Do mushrooms grow where demons have walked, Gwyn?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Are your mushrooms safe for a warrior to eat, Gwyn?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
@@ -156,14 +156,14 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "They do, as it happens, and they come up black and smelling of brimstone, so I leave them for the bats. Do keep your little friend off my stall; one trod on a whole tray of caps the last time a warlock stopped by." },
+        { id = "xwarlock_default", text = "As it happens, yes, and they come up black and smelling of brimstone, so I leave them for the bats. Do keep your little friend off my stall; one trod on a whole tray of caps the last time a warlock stopped by." },
         { id = "xwarlock_scourge", when = { race = "Scourge" }, text = "They do, and they come up black and stinking of brimstone, and still they're better eating than the caps that grow on the dead. Keep your little friend off my stall, though, because one trod on a whole tray last week." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, as it happens, and they come up black and smelling of brimstone, and your demon is sniffing my caps now as though it recognises them. Do keep {pet} off my stall; one trod on a whole tray the last time a warlock stopped by." },
       },
       choices = {
         { text = "I'll keep it off your stall, Gwyn.", next = "BACK", reply = "Thank you, dear. The bats are very particular about their brimstone.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My imp goes where it likes, Gwyn. I find that amusing.", next = "BACK", reply = "Then I'll charge it for whatever it eats, dear, and the imp can explain it to you.", fx = { align = { order = -1 } } },
-        { text = "Why mushrooms, of all things?", next = "why" },
+        { text = "How did you come to grow mushrooms?", next = "why" },
       },
     },
   },
@@ -216,7 +216,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "For the chapel in my village, every spring, white and gold with the Light's sun stitched on the breast. I can't bring myself to stitch that sun now, though my hands still remember every thread of it. Whatever you pray to, I'll make sure you look as though you meant it." } },
       choices = {
-        { text = "The Light's sun still deserves stitching, Andrea.", next = "BACK", reply = "It does, doesn't it? I'll stitch one for you, small, inside the collar where nobody sees.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light's sun still deserves stitching, Andrea.", next = "BACK", reply = "Doesn't it? I'll stitch one for you, small, inside the collar where nobody sees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Leave the sun behind. It never stitched anyone back.", next = "BACK", reply = "No, it never did, did it? I'll stitch something else, then, something that doesn't remember.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -279,7 +279,7 @@ P:NPC {
         { text = "Should a Forsaken paladin wear the Silver Hand's colours, Andrea?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Goodbye.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? Make it quick; I have hems to finish, and the Deathguard keep coming back with bits of themselves caught in them." } },
+      again = { { id = "h_again", text = "Make it quick; I have hems to finish, and the Deathguard keep coming back with bits of themselves caught in them." } },
     },
     past = {
       lines = { { id = "p_default", text = "A seamstress in Lordaeron, and a good one, though nobody from those days is left to say so. I made dresses for weddings once, and now I make robes for corpses who don't care how they look." } },

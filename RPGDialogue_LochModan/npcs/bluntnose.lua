@@ -109,7 +109,7 @@ P:NPC {
         { id = "dw_kin_wild", when = { origin = { "dwarf_wildhammer_kin", "dwarf_wildhammer_shaman" } }, text = "Ye've the look o' Aerie Peak about ye, an' a tattoo or two I'd no' show the King's tax man. Ye're welcome in Thelsamar all the same, for the troggs dinnae care which hammer a dwarf swears by." },
       },
       choices = {
-        { text = "The clans should stand together. The old feud helps nobody now.", next = "BACK", reply = "Spoken like a magistrate, an' I wish more o' my petitioners thought so. I'll write it on the wall behind my desk, beside the list o' cattle thieves.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The clans should stand together. The old feud helps nobody now.", next = "BACK", reply = "I wish more o' my petitioners thought so. I'll write it on the wall behind my desk, beside the list o' cattle thieves.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every clan minds its own. That's how it's always been.", next = "BACK", reply = "Aye, an' that's how we came tae three kingdoms an' a burnin' mountain. Still, I cannae fault ye for sayin' plainly what most dwarves think.", fx = { align = { order = -1 } } },
         { text = "Which clan gives you the most trouble?", next = "dw_kin2" },
         { text = "Let's talk about something else.", next = "BACK" },

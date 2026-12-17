@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "What are the centaur planning?", next = "plans" },
         { text = "How do you watch them without being seen?", next = "sneak" },
-        { text = "Why do the centaur want Durotar?", next = "kolkar" },
+        { text = "Is Durotar worth that much to the centaur?", next = "kolkar" },
         { text = "I move unseen too. Let me scout the Crag.", next = "rogue", when = { class = "ROGUE" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "What do you eat, watching the ridge all night?", next = "w2ration" },
@@ -118,7 +118,7 @@ P:NPC {
       lines = { { id = "p_default", text = "A three-tiered attack, mon, written out on hides. The Kolkar split the plans among three of their leaders, so no one centaur carry the whole thing, and that be clever for a beast that smell like that." } },
       choices = {
         { text = "Then we kill the three leaders.", next = "plans_kill" },
-        { text = "Why not warn Razor Hill and let them come?", next = "plans_wait" },
+        { text = "Wouldn't it be simpler to warn Razor Hill and let them come?", next = "plans_wait" },
       },
     },
     plans_kill = {

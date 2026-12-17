@@ -149,7 +149,7 @@ P:Pool {
         { id = "ok_default", text = "You wound me, master, and I'm supposed to be the one who does the wounding. The binding won't let me lift a hand against you, as you well know, so I'll just have to keep imagining it in loving detail." },
       },
       choices = {
-        { text = "Imagine all you like. The chain holds.", next = "orders", reply = "It does, and that firm little voice of yours is a large part of why. Never lose it.", fx = { affinity = 1, trait = { stern = 1 } } },
+        { text = "Imagine all you like. The chain holds.", next = "orders", reply = "For now, and that firm little voice of yours is a large part of why. Never lose it.", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "Back to your orders.", next = "orders" },
       },
     },
@@ -717,7 +717,7 @@ P:Pool {
       },
       choices = {
         { text = "Loyalty given freely is worth more than yours.", next = "others", reply = "Perhaps, master, but I'm much better company.", fx = { align = { honor = 1 } } },
-        { text = "I don't care why you obey, only that you do.", next = "others", reply = "Spoken like a true master. I'll obey, and resent it with real elegance.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
+        { text = "I don't care why you obey, only that you do.", next = "others", reply = "How very masterful. I'll obey, and resent it with real elegance.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
       },
     },
     other_hunter = {
@@ -758,7 +758,7 @@ P:Pool {
       choices = {
         { text = "Tell me a story from the Nether.", next = "road_story" },
         { text = "What do you like about this world?", next = "road_world" },
-        { text = "Why do you call me master like that?", next = "road_master" },
+        { text = "What do you mean by calling me master like that?", next = "road_master" },
         { text = "Let's stop for a rest. You've earned it.", next = "road_rest" },
         { text = "Cross me, {npc}, and I'll unmake you.", next = "road_threat" },
         { text = "Enough chatter.", next = "BACK" },

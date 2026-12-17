@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A plain one, I mean, a little more strength or a little more stamina, rather than fire that runs down the blade. The old masters of Dalaran used to say that an enchantment should help the hand, not show off for it." } },
       choices = {
         { text = "Then a plain enchantment, honestly made, is what I'll take.", next = "BACK", reply = "A sensible choice, and the old masters would approve. Plain work holds longest.", fx = { align = { order = 1 } } },
-        { text = "I want the fire down the blade. Let them see it.", next = "BACK", reply = "You'll have it, and you'll have it done properly. Only don't blame me when it singes your sleeve.", fx = { align = { order = -1 } } },
+        { text = "I want the fire down the blade. Let them see it.", next = "BACK", reply = "Fire down the blade it is, and done properly. Only don't blame me when it singes your sleeve.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Both put something into an object that wasn't there before, and both depend on the one who does it. The difference, I suppose, is that I know exactly where my power comes from, and you trust that yours will come when you call." } },
       choices = {
         { text = "Trust is the heart of faith. I'd not trade it for certainty.", next = "BACK", reply = "You understand faith better than I understand runes. I'll leave the trust to you.", fx = { align = { light = 1 } } },
-        { text = "Certainty is better, Lucan. I'd rather know than hope.", next = "BACK", reply = "Spoken like an enchanter. Come by sometime and I'll show you how certainty is made.", fx = { align = { light = -1 } } },
+        { text = "Certainty is better, Lucan. I'd rather know than hope.", next = "BACK", reply = "Now you sound like an enchanter. Come by sometime and I'll show you how certainty is made.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -144,7 +144,7 @@ P:NPC {
         { text = "Teach me enchanting.", next = "BUSINESS" },
         { text = "I've never understood what an enchanter actually does.", next = "craft" },
         { text = "You seem to supply the whole Mage Quarter.", next = "supply" },
-        { text = "Why take on Dalaran's work yourself, Lucan?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "How did Dalaran's work fall to you, Lucan?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "A warrior must need a different sort of enchantment, Lucan.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "I doubt you can enchant a hunter's bow or rifle, Lucan.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Does a certain green fire really spoil your enchantments, Lucan?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -230,7 +230,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "It does, and I've the ruined rods in a box at the back to prove it, because a customer from the Lamb once leaned on the counter for half an hour. Lucan was so cross he didn't speak for a day, which for Lucan is the same as shouting, so you'll understand why I'm careful." },
+        { id = "xlock_default", text = "Ruins them. I've the spoiled rods in a box at the back to prove it, because a customer from the Lamb once leaned on the counter for half an hour. Lucan was so cross he didn't speak for a day, which for Lucan is the same as shouting, so you'll understand why I'm careful." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It does, and I've the ruined rods in a box at the back, all from one customer leaning on the counter for half an hour without a demon in sight. Yours has been here a minute and the rods on the top shelf are already dimming, so if you'd take it outside, Lucan might speak to me tonight." },
       },
       choices = {
@@ -291,7 +291,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Vials, mostly, and the occasional rod for some brother who's taken an interest in enchanting. They pay promptly, which is more than the Mage Quarter does." } },
       choices = {
-        { text = "Then the Church keeps faith in small things too.", next = "BACK", reply = "It does, which is more than I can say for the Mage Quarter. I'll take the Church's coin happily, and they always pay on time.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the Church keeps faith in small things too.", next = "BACK", reply = "Which is more than I can say for the Mage Quarter. I'll take the Church's coin happily, and they always pay on time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Church has more gold than prayers, it seems.", next = "BACK", reply = "More gold than prayers, maybe, but they pay on time. That's a kind of faith.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -300,7 +300,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every day. Leave him to it and he'd spend the whole morning explaining the old masters to a farmhand. Someone has to keep the shop running, and Lucan won't." } },
       choices = {
-        { text = "Keeping things in order is a duty too, Jessara.", next = "BACK", reply = "It is, and thank you for seeing it. Lucan thinks I just enjoy saying no.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keeping things in order is a duty too, Jessara.", next = "BACK", reply = "Thank you for seeing it. Lucan thinks I just enjoy saying no.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let him talk. Knowledge shared is never wasted.", next = "BACK", reply = "You say that because you've never heard the whole lecture. Twice.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -350,7 +350,7 @@ P:NPC {
     orders2 = {
       lines = { { id = "o2_default", text = "It's too much for one man, so he teaches, so there'll be more of us. I'd sooner he turned a few away, but he says the city needs it." } },
       choices = {
-        { text = "He's right. The city does need it.", next = "BACK", reply = "It does, and that's what frightens me. One tired man can't hold up a whole city.", fx = { align = { light = 1 } } },
+        { text = "He's right. The city does need it.", next = "BACK", reply = "That's what frightens me. One tired man can't hold up a whole city.", fx = { align = { light = 1 } } },
         { text = "He should look after himself first.", next = "BACK", reply = "I keep telling him so, and he never listens. Maybe he'll listen to you.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -395,11 +395,11 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, the way soldiers come back from campaign, a few fewer every year. Perhaps your spirits could bring more of them." } },
+      lines = { { id = "xdsham_default", text = "Some come back, the way soldiers come back from campaign, a few fewer every year. Perhaps your spirits could bring more of them." } },
       choices = {
         { text = "A fishing supplier should sell gear that holds when it matters.", next = "BACK", reply = "That's the truth of it, and every line I sell has hauled a big one.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell old lines cheap; the big one'll snap it anyway.", next = "BACK", reply = "Then nobody ever lands the big one, friend, and nobody ever comes back.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Then fish the canals fairly, Catherine. Leave some for next year.", next = "BACK", reply = "I do, and I always have. My mother fished the same stones before me, and she'd box my ears from the grave if I emptied them.", fx = { align = { order = 1 } } },
+        { text = "Then fish the canals fairly, Catherine. Leave some for next year.", next = "BACK", reply = "Since I was a girl. My mother fished the same stones before me, and she'd box my ears from the grave if I emptied them.", fx = { align = { order = 1 } } },
         { text = "Fish while they're biting. Next year's not certain.", next = "BACK", reply = "They're not certain, no, but the fish will be. Fish fair, at least.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -411,7 +411,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Patient folk make good fishermen, and your sort seem patient enough, though the fish will feel your {pet} glaring at the canal and go straight to the bottom. Just don't go summoning anything into the water to chase them, because Arnold tried a firework once and the guards still talk about it." },
       },
       choices = {
-        { text = "Just a pole and patience, then, Catherine.", next = "BACK", reply = "You'll make a fisherman yet, and with fewer burnt candles than my last apprentice.", fx = { align = { order = 1 } } },
+        { text = "Just a pole and patience, then, Catherine.", next = "BACK", reply = "There's a fisherman in you yet, and with fewer burnt candles than my last apprentice.", fx = { align = { order = 1 } } },
         { text = "Something sent into the canal would fish faster, Catherine.", next = "BACK", reply = "Faster, aye, and the Watch would close the canal for a month. Stick to the pole.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Catherine.", next = "BACK" },
       },
@@ -684,7 +684,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
-        { text = "Why does everyone want armour lately?", next = "armour" },
+        { text = "Everyone seems to want armour lately. What's going on?", next = "armour" },
         { text = "The canal must be a damp place to work.", next = "canal" },
         { text = "I need a robe that won't scorch.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "I doubt a warrior really needs a tailor, Lisbeth.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

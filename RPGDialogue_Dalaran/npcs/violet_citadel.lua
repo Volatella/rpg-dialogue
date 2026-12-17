@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "What happened at the top of the Citadel?", next = "crash" },
         { text = "The Kirin Tor kept all this very quiet.", next = "secrecy" },
-        { text = "Why lower the dome while the city's half built?", next = "dome" },
+        { text = "You're lowering the dome with the city half built?", next = "dome" },
         { text = "Tell me about the Skyborne in your city.", next = "skyborne" },
         { text = "I'd guess the Underbelly hides worse than rats.", next = "underbelly" },
         { text = "Emissary Jacques found me in Southshore.", next = "jacques", when = { questDone = TODO_QUEST("An Alarming Request") } },
@@ -143,7 +143,7 @@ P:NPC {
       big = true,
       lines = { { id = "mf_default", text = "You know these halls better than half my apprentices, and you'll know which of them weren't rebuilt. I won't apologize for the gates, but I've walked past your old desk, or one very like it, every day since, and thought of whoever sat there." } },
       choices = {
-        { text = "Then remember us. That's all I'd ask.", next = "BACK", reply = "I do, and I will. The council would rather I didn't say so aloud, so I'm saying it to you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then remember us. That's all I'd ask.", next = "BACK", reply = "And I will. The council would rather I didn't say so aloud, so I'm saying it to you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your remembering is worth nothing to the dead.", next = "BACK", reply = "Perhaps not. It's all I have to give, and I'll go on giving it whether you take it or not.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Archmage.", next = "BACK" },
       },
@@ -343,7 +343,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll earn my place the proper way, through study.", next = "BACK", reply = "Already wiser than half the apprentices who come through these doors. I'll make sure the right tutors hear your name.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules are for quiet times. Put me to work now.", next = "BACK", reply = "Spoken like someone who's never had to clean up after an eager apprentice, but very well, I'll find you work, and you'll find out how quiet times are earned.", fx = { align = { order = -1 } } },
+        { text = "Rules are for quiet times. Put me to work now.", next = "BACK", reply = "You've never had to clean up after an eager apprentice, I see, but very well, I'll find you work, and you'll find out how quiet times are earned.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -492,7 +492,7 @@ P:NPC {
       { id = "am_tone", when = { grudge = "tone" }, text = "Courtesy, mostly. Dalaran runs on it, and you'll find it opens more doors than a sword ever will." },
     },
     spite = {
-      { id = "sp1", text = "I think you're exactly what the council warned me outsiders would be, and I hate giving them the satisfaction." },
+      { id = "sp1", text = "The council warned me outsiders would be exactly like you, and I hate giving them the satisfaction." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you'd have followed Kel'Thuzad into his cult if he'd promised you something that glittered." },
     },
     _gated = {
@@ -829,7 +829,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're competent, which is the highest praise I have to give and the rarest. Antonidas would have liked you, I think." },
+      { id = "rg_1", text = "You're competent, which is the highest praise I have to give and the rarest. Antonidas would have liked you, I think." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You brought back what I asked and you didn't break anything on the way. I've noticed, and I don't notice much that isn't a ward." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "You've a disciplined mind, and you use it carefully. That's what Antonidas looked for in his students, and you'd have passed." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect rules and the limits of your craft, which in magic is the difference between a scholar and a crater. I approve, and I don't approve of much." },
@@ -935,7 +935,7 @@ P:NPC {
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "Ah, the High Order. Your weavers' patterns sell faster than anything else on my shelves, and I've stopped pretending to understand why." },
       },
-      again = { { id = "h_again", text = "Anything else? There's a column of requisitions here that adds up differently every time I look at it." } },
+      again = { { id = "h_again", text = "Please, distract me. There's a column of requisitions here that adds up differently every time I look at it." } },
       choices = {
         { text = "I'd sooner pay full price than see the scaffolds go short.", next = "BACK", reply = "I'm relieved to hear it, because most people shout at me when I explain the rationing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Surely a borrowed Kirin Tor seal gets me past the rationing.", next = "BACK", reply = "It might, until you meet the people who guard the seals, and they are not as polite as I am.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -978,7 +978,7 @@ P:NPC {
         { id = "wh_default", text = "Friends of the Kirin Tor, which lately means anyone who went into the sewers for us, and a good many Skyborne asking after any pattern with azure in its name." },
       },
       choices = {
-        { text = "Why do the Skyborne want azure patterns?", next = "who2" },
+        { text = "The Skyborne want azure patterns especially?", next = "who2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

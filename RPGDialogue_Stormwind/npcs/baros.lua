@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep the plans closed. Some doors should stay forgotten.", next = "BACK", reply = "They should, and I'll sleep easier for it. There are doors down there that I'd rather nobody remembered, even me.", fx = { align = { order = 1 } } },
-        { text = "Show me the old plans, Baros. I'll find those doors myself.", next = "BACK", reply = "You'll not find them in this office, and if you go poking under the Lamb, you'll be on your own when the floor gives.", fx = { align = { order = -1 } } },
+        { text = "Show me the old plans, Baros. I'll find those doors myself.", next = "BACK", reply = "They're not in this office, and if you go poking under the Lamb, you'll be on your own when the floor gives.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Baros.", next = "BACK" },
       },
     },
@@ -107,7 +107,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Edwin did, and every mason who walked out with him, and they took the plans in their heads, so the Defias come and go under this city as they please. I gave SI:7 copies of the old plans, though I suspect Shaw had them before I did." } },
       choices = {
-        { text = "Then the plans should be locked away, and the drains watched.", next = "BACK", reply = "They are, as well as I can manage. Edwin knows those tunnels better than any guard, though, because he dug half of them.", fx = { align = { order = 1 } } },
+        { text = "Then the plans should be locked away, and the drains watched.", next = "BACK", reply = "As well as I can manage. Edwin knows those tunnels better than any guard, though, because he dug half of them.", fx = { align = { order = 1 } } },
         { text = "Every city needs back doors. Leave some of them open.", next = "BACK", reply = "Edwin would agree with you, and look what he does with the ones he kept. I'll keep mine shut, thank you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The gates, always, because every wall I've drawn means nothing if the gate gives. The old city fell from the inside, though, so I check every street I lay out for where a mob could gather." } },
       choices = {
         { text = "A gate is only as good as the soldier standing in it.", next = "BACK", reply = "Aye, that's so, and the best gate in the world won't hold if the man behind it doesn't. Still, I'd rather give him good stone to stand behind.", fx = { align = { order = 1 } } },
-        { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "Spoken like a {g:mason's son|mason's daughter}, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
+        { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "A {g:mason's son|mason's daughter} if ever I heard one, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -168,7 +168,7 @@ P:NPC {
           text = "About what you'd make of a people who live in a tree, I expect. They grew a city without one mason, and they sit on the finest timber in the world and won't sell a plank of it to their own allies." },
       },
       choices = {
-        { text = "Why won't they sell?", next = "bx_nelf_2" },
+        { text = "What's stopping the elves from selling?", next = "bx_nelf_2" },
         { text = "Elwynn has forests enough, surely.", next = "bx_nelf_2" },
       },
     },

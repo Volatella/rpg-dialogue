@@ -44,7 +44,7 @@ P:NPC {
         { text = "I'll be patient with your shortages. You're doing your best.", next = "BACK", reply = "Oh, thank you! That's the kindest thing anyone's said all week.", fx = { align = { honor = 1 } } },
         { text = "A shopkeeper who can't keep stock isn't much use.", next = "BACK", reply = "Well! I'll tell that to the goblin, if he ever turns up.", fx = { align = { honor = -1 } } },
         { text = "Who brings your shipments?", next = "goblin" },
-        { text = "Why keep shop in Silithus?", next = "why" },
+        { text = "A shop in Silithus? Who buys?", next = "why" },
         { text = "You look to be running low on a few things.", next = "low" },
         { text = "I could bring supplies from Gadgetzan.", next = "help", when = { minLevel = 55 } },
         { text = "Let me see what you have.", next = "BUSINESS" },
@@ -56,7 +56,7 @@ P:NPC {
     },
 
     w9_home = {
-      lines = { { id = "w9_home_d", text = "I think about it every night, and every morning a soldier comes in needing thread for a torn tabard, or a cook needs salt, and I'm still here. Feathermoon has rain and trees and customers who don't track sand across my floor, and I miss all three terribly." } },
+      lines = { { id = "w9_home_d", text = "Every night I dream of going, and every morning a soldier comes in needing thread for a torn tabard, or a cook needs salt, and I'm still here. Feathermoon has rain and trees and customers who don't track sand across my floor, and I miss all three terribly." } },
       choices = {
         { text = "Then why stay?", next = "w9_home2" },
         { text = "Someone else could do this job.", next = "w9_home2" },
@@ -67,7 +67,7 @@ P:NPC {
     w9_home2 = {
       lines = { { id = "w9_home2_d", text = "Ask Vargus about the week I left. The Hold ran out of flux and he was so cross that the anvil cracked. I'm not saying it was my fault, but I'm not saying it wasn't, either. Also, nobody else applied." } },
       choices = {
-        { text = "The Hold needs you.", next = "BACK", reply = "Everyone says so, and nobody brings salt." },
+        { text = "The Hold needs you.", next = "BACK", reply = "Then the Hold can bring me salt." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -79,7 +79,7 @@ P:NPC {
       },
     },
     goblin_road = {
-      lines = { { id = "gr_default", text = "I tell myself so on the good days, and then I feel terrible for being cross with him. On the bad days I'm sure he's selling my thread to the cult at double the price." } },
+      lines = { { id = "gr_default", text = "On the good days I believe it, and then I feel terrible for being cross with him. On the bad days I'm sure he's selling my thread to the cult at double the price." } },
       choices = {
         { text = "Give him the benefit of the doubt.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "I'd assume the worst of a goblin.", next = "BACK", fx = { trait = { skeptical = 1 } } },

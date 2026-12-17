@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They settle the moment one of the Circle climbs on, because hippogryphs have flown beside the druids since the days of Cenarius and they remember who keeps his ways. The Sentinels ride them to war now, though I don't think they were ever meant for it." } },
       choices = {
-        { text = "They serve the Sentinels well, and that's an honourable use.", next = "BACK", reply = "They do, and the birds go willingly, which is the only reason I allow it. Every flight to Astranaar is a gift they choose to give.", fx = { align = { order = 1 } } },
+        { text = "They serve the Sentinels well, and that's an honourable use.", next = "BACK", reply = "The birds go willingly, which is the only reason I allow it. Every flight to Astranaar is a gift they choose to give.", fx = { align = { order = 1 } } },
         { text = "They should fly free, not carry anyone to war.", next = "BACK", reply = "There are days I agree with you, druid, and the birds may agree as well. But the Sentinels need them, and the birds do not seem to mind.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -146,11 +146,11 @@ P:NPC {
       choices = {
         { text = "I've had a bad fall before. How safe is the flight?", next = "dd_fall", when = { deathCause = "falling" } },
         { text = "I need a flight.", next = "BUSINESS" },
-        { text = "Why live at the roots, not in the city?", next = "a" },
+        { text = "You chose the roots over the city?", next = "a" },
         { text = "Many strangers must come through Rut'theran now.", next = "gate" },
         { text = "Do you wish my kind hadn't come, Vesprystus?", next = "xout", when = { race = { "Human", "Dwarf", "Gnome" } } },
         { text = "Are the hippogryphs hard to train?", next = "b" },
-        { text = "Why would a hippogryph trust someone who walks quietly?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Why do your hippogryphs seem to trust a quiet walker?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do the kaldorei ever travel by magic instead?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do your hippogryphs carry warriors toward the Ashenvale front?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do your hippogryphs get on with hunters' companions?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -189,7 +189,7 @@ P:NPC {
         { text = "Strangers bring trade and allies. That's good for Darnassus.", next = "BACK",
           reply = "Trade and allies, yes, and their wars and their sicknesses folded in among the cloth. I hope you are right, and I watch the boats in case you are not.", fx = { align = { order = 1 } } },
         { text = "Strangers bring their troubles with them.", next = "BACK",
-          reply = "They do, and they never declare those at the dock. The birds smell it on them before I do.", fx = { align = { order = -1 } } },
+          reply = "And they never declare those at the dock. The birds smell it on them before I do.", fx = { align = { order = -1 } } },
         { text = "Would you turn them away?", next = "gate2" },
       },
     },
@@ -256,7 +256,7 @@ P:NPC {
     },
     ne_hippo2 = {
       lines = {
-        { id = "nhp2_default", text = "I think beasts remember more than we credit, and hippogryphs more than most. Aviana's children were never fools, and they have kept faith with us through everything we have done to the world, which is more than we deserve." },
+        { id = "nhp2_default", text = "Beasts remember more than we credit, and hippogryphs more than most. Aviana's children were never fools, and they have kept faith with us through everything we have done to the world, which is more than we deserve." },
       },
       choices = { { text = "Then I'll treat them as allies.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience first, then, and teach me properly.", next = "BACK", reply = "Wise. A dagger learned patiently is worth trusting when the first answer fails. Stand straight, and we begin with your feet.", fx = { align = { order = 1 } } },
-        { text = "Speed's kept me alive so far. I'll take it.", next = "BACK", reply = "It has, so far, and so far is a short word to someone of my years. Take your speed, but take my patience too, for the night it runs out.", fx = { align = { order = -1 } } },
+        { text = "Speed's kept me alive so far. I'll take it.", next = "BACK", reply = "So far is a short word to someone of my years. Take your speed, but take my patience too, for the night it runs out.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -399,7 +399,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Your footwork is sloppy, spirits or no, so stand properly, as a Sentinel would." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask with your weight on both feet." },
+        { id = "h_again", text = "Weight on both feet when you ask, please." },
         { id = "h_again2", text = "Stand straight while you ask." },
       },
       choices = {
@@ -414,7 +414,7 @@ P:NPC {
         { text = "Can you teach a hunter anything new about the bow?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Must a priest learn weapons as well, Ilyenia?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Will you teach a paladin as you teach the Sentinels?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why should a druid learn weapons when the claws do the work?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "Should a druid bother with weapons when the claws do the work?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Why should someone with my gifts bother learning a weapon?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Can a shaman learn proper footwork, Ilyenia?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Should a hunter learn the bow or the gun first?", next = "hunt_bow", when = { class = "HUNTER" } },
@@ -484,7 +484,7 @@ P:NPC {
   nodes = {
     prej = {
       big = true,
-      lines = { { id = "prej_default", text = "I think humans hunt hungrily. A party from Stormwind came through Darkshore last spring, twelve men and their hounds, and they left four stags on the shore with only the antlers taken." } },
+      lines = { { id = "prej_default", text = "Humans hunt hungrily. A party from Stormwind came through Darkshore last spring, twelve men and their hounds, and they left four stags on the shore with only the antlers taken." } },
       choices = {
         { text = "Then those men shamed every hunter, human or not.", next = "prej_a", fx = { align = { light = 1 } } },
         { text = "A kill is a kill. What's taken is the hunter's business.", next = "prej_b", fx = { align = { light = -1 } } },
@@ -560,7 +560,7 @@ P:NPC {
         { id = "xrogue_default", text = "That every track is a story about something hungry or frightened, and you should know which before you follow it. A rogue tracks to take, but a hunter tracks to understand, and I think you'd do your work better if you tried my way once." },
       },
       choices = {
-        { text = "I'll try it your way. Understanding helps.", next = "BACK", reply = "It does, and you may find you take less and gain more. I hope the trail treats you kindly.", fx = { align = { light = 1 } } },
+        { text = "I'll try it your way. Understanding helps.", next = "BACK", reply = "You may find you take less and gain more. I hope the trail treats you kindly.", fx = { align = { light = 1 } } },
         { text = "Understanding takes too long. Taking is quicker.", next = "BACK", reply = "So it is, and quick things are rarely remembered fondly. Come back after a season of taking, and tell me how many of your trails still lead anywhere.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -626,8 +626,8 @@ P:NPC {
         { text = "Is your cat afraid of me, or of what follows me?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do your hunters ever ask a priest for help?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Will the beasts of Teldrassil trust a paladin?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why do the beasts settle for a druid, Jeen'ra?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why does your cat dislike the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Do the beasts know a druid when they see one, Jeen'ra?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "Your cat seems to dislike the arcane. Is that common?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do the beasts trust shamans, Jeen'ra?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "When will I learn to cheat death, Jeen'ra?", next = "hr_feign", when = { class = "HUNTER", minLevel = 20 } },
         { text = "What did hunting mean in the old forests?", next = "ne_oldforest", when = { race = "NightElf" } },

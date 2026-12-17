@@ -106,7 +106,7 @@ P:NPC {
     w9_trust2 = {
       lines = { { id = "w9_trust2_d", text = "Trust is a weapon, slave of Thrall, like any other, and Galamav left his lying around. I don't need his forgiveness, and when the Blackrock take Kargath, I'll make sure he sees whose idea it was." } },
       choices = {
-        { text = "Betraying a friend is the lowest crime.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Spoken like someone who's never been offered anything worth the price." },
+        { text = "Betraying a friend is the lowest crime.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Easy to say when nobody's ever offered you anything worth the price." },
         { text = "In war, every advantage is fair.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Ha! At last, a grunt with some sense. Pity you serve the wrong chief." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
         { id = "wp_default", text = "Renegades who've held this mountain since the Second War, while Thrall's Horde was rotting in human camps. Ask yourself which of us has been free longer." },
       },
       choices = {
-        { text = "Freedom built on demons and dragons isn't freedom.", next = "BACK", reply = "Spoken like a dog who's never tasted real meat. The Blackrock feast while Kargath eats dust, and you call that freedom.", fx = { align = { order = 1 } } },
+        { text = "Freedom built on demons and dragons isn't freedom.", next = "BACK", reply = "You talk like a dog who's never tasted real meat. The Blackrock feast while Kargath eats dust, and you call that freedom.", fx = { align = { order = 1 } } },
         { text = "Strength is strength. I can see the appeal.", next = "BACK", reply = "Of course you can, because you've got eyes. Kargath will never give you what the Blackrock gave me, so think on that on the long road home.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -154,7 +154,7 @@ P:NPC {
 
     fate = {
       lines = {
-        { id = "fa_default", text = "You'll try to walk me through Blackrock Mountain to the Searing Gorge, where Lexlort's men are waiting, I suppose. You'll be destroyed long before then." },
+        { id = "fa_default", text = "Walk me through Blackrock Mountain to the Searing Gorge, will you, where Lexlort's men are waiting? You'll be destroyed long before then." },
         { id = "fa_bound", when = { questActive = TODO_QUEST("Precarious Predicament") },
           text = "You'll drag me through the mountain with every Blackrock and Dark Iron between here and the Gorge on our heels. I almost hope you get far enough to see Lexlort's face when you don't arrive." },
       },

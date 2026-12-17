@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "What is bound inside it?", next = "hb_bx_what" },
-        { text = "Why not give it to the shamans in Orgrimmar?", next = "hb_bx_shaman" },
+        { text = "Wouldn't the shamans in Orgrimmar want this?", next = "hb_bx_shaman" },
         { text = "Throw it into the sea. Some power should never be touched.", next = "hb_bx_sea", fx = { align = { light = 1 } } },
         { text = "Unmake it and study what comes out. Knowledge has its price.", next = "hb_bx_study", fx = { align = { light = -1 } } },
         { text = "I'd rather speak of something else.", next = "BACK" },
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there anything you have refused to unmake?", next = "hb_box" },
-        { text = "Why teach up here, where no one can find you?", next = "ledge" },
+        { text = "Doesn't teaching up here keep students away?", next = "ledge" },
         { text = "What is enchanting, truly?", next = "art" },
         { text = "Where did an orc learn this?", next = "learned" },
         { text = "Train me.", next = "BUSINESS", when = { profession = "Enchanting" } },
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge is only a tool. The hand decides.", next = "BACK", reply = "Then we agree, and you're welcome on my ledge. Sit down out of the wind and show me your rod.", fx = { align = { light = -1 } } },
-        { text = "Some knowledge stains whoever learns it.", next = "BACK", reply = "You'll never learn from me, and that's your choice to make. I won't argue it again; I've had that argument for twenty years.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge stains whoever learns it.", next = "BACK", reply = "Never from me, then, and that's your choice to make. I won't argue it again; I've had that argument for twenty years.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

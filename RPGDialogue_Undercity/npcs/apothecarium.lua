@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "Alchemy should heal the Dark Lady's people before it harms anyone.", next = "BACK", reply = "A tidy sentiment. The Royal Apothecaries may not share it, but I do.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A potion's worth is in how much damage it can do.", next = "BACK", reply = "Spoken like Faranell's best pupil. I'd keep you off my healing draughts.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A potion's worth is in how much damage it can do.", next = "BACK", reply = "Faranell would adore you. I'd keep you off my healing draughts.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What became of your patients from before the plague, Doctor?", next = "patients" },
         { text = "What does the Society actually make here?", next = "society" },
         { text = "Teach me alchemy.", next = "BUSINESS", when = { profession = "Alchemy" } },
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "pc_default", text = "For what? There's nobody left of mine to cure. The Society studies sickness from the other end now, and I've made my peace with it, mostly." } },
       choices = {
         { text = "A healer should still heal, Doctor.", next = "BACK", reply = "A healer heals, aye, but my patients are all dead now. I'll heal what the Society lets me, and study the rest.", fx = { align = { light = 1 } } },
-        { text = "Knowing a sickness is power. Use it.", next = "BACK", reply = "It is, and the Society knows it better than anyone. Still, I'd rather not think of my old patients that way.", fx = { align = { light = -1 } } },
+        { text = "Knowing a sickness is power. Use it.", next = "BACK", reply = "Power, and the Society knows it better than anyone. Still, I'd rather not think of my old patients that way.", fx = { align = { light = -1 } } },
       },
     },
     society = {
@@ -247,7 +247,7 @@ P:NPC {
         { id = "he_herb", when = { profession = "Herbalism" }, text = "You'll have seen it yourself, dearie: peacebloom and silverleaf near Brill, earthroot by the river, and all of it greyer than it ought to be. Pick from the high ground where the plague settled thinnest, and wash your hands after, even if you've no skin left to worry about." },
       },
       choices = {
-        { text = "Why does it all come up grey?", next = "herbs_rot" },
+        { text = "What makes it all come up grey?", next = "herbs_rot" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

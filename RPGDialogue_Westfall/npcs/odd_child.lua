@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "What are you doing in a barn?", next = "hiding" },
         { text = "Tell me about your daddy.", next = "daddy" },
-        { text = "Why do you want to be an alchemist?", next = "alchemy" },
+        { text = "What makes you want to be an alchemist?", next = "alchemy" },
         { text = "Isn't Moonbrook dangerous for a little girl?", next = "moonbrook" },
         { text = "I'll get your supplies.", next = "BUSINESS", when = { profession = "Alchemy", faction = "Alliance", any = { { questBefore = Q1 }, { questActive = Q1 }, { questDone = Q1, questBefore = Q2 }, { questActive = Q2 } } } },
         { text = "What happened with the orange potion?", next = "orange", when = { questDone = Q2 } },
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "He's right. Wait until you're older.", next = "BACK", reply = "That's just what grown-ups always say, and then they never say when older is. I'm already taller than I was last summer, so it must be soon.", fx = { align = { light = 1 } } },
-        { text = "Don't wait for anyone. Learn it yourself.", next = "BACK", reply = "I think so too! I'll be the best alchemist in all of Westfall, and when Daddy sees, he'll be so surprised he'll drop his spoon.", fx = { align = { light = -1 } } },
+        { text = "Don't wait for anyone. Learn it yourself.", next = "BACK", reply = "Yes! I'll be the best alchemist in all of Westfall, and when Daddy sees, he'll be so surprised he'll drop his spoon.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

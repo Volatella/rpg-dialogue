@@ -60,7 +60,7 @@ P:NPC {
         { id = "h_again2", text = "Keep an eye on the treeline while you talk." },
       },
       choices = {
-        { text = "Why is the Argent Dawn in Tirisfal?", next = "why" },
+        { text = "What brings the Argent Dawn to Tirisfal?", next = "why" },
         { text = "What are these crystals the cult wants?", next = "crystals" },
         { text = "What do you know of the Cult of the Damned?", next = "cult" },
         { text = "Who is your commander?", next = "leonid" },
@@ -74,7 +74,7 @@ P:NPC {
         { id = "w_default", text = "My commander and I were on our way to Bandarion Keep to meet the paladins there, until we learned the cult was nosing about the city. The Deathguard don't much like us wandering unsupervised, I know, but the cult is everyone's enemy." },
       },
       choices = {
-        { text = "Why meet the paladins?", next = "keep" },
+        { text = "What's your business with the paladins?", next = "keep" },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
     },
@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "She's right. Her knights belong to the Forsaken.", next = "BACK", reply = "That's her answer too, and I respect it, even if my patrols in the Plaguelands could use a few more swords. She knows her people better than I do.", fx = { align = { order = 1 }, learn = { "argent_dawn" } } },
-        { text = "The Scourge threatens everyone. She should join you.", next = "BACK", reply = "It does, and I'll tell her you said so the next time she lets me through her gate. She'll listen politely and then do exactly as she pleases, which is rather the point of being free.", fx = { affinity = 1, align = { order = -1 }, learn = { "argent_dawn" } } },
+        { text = "The Scourge threatens everyone. She should join you.", next = "BACK", reply = "I'll tell her you said so the next time she lets me through her gate. She'll listen politely and then do exactly as she pleases, which is rather the point of being free.", fx = { affinity = 1, align = { order = -1 }, learn = { "argent_dawn" } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
     },
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "No mercy for them. They chose the Scourge.", next = "BACK", reply = "They did, with their eyes open and their hearts still beating, and that's what I can't forgive. Strike them down, and don't let them talk you out of it.", fx = { align = { light = -1 } } },
         { text = "Some were desperate. Stop them, but take prisoners where we can.", next = "BACK", reply = "Perhaps, and a prisoner can tell us where the next cell is hiding, so I'll not argue. Only don't mistake desperation for innocence, {class}.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Why do they serve it willingly?", next = "willing" },
+        { text = "How could anyone serve it willingly?", next = "willing" },
       },
     },
     willing = {
@@ -308,7 +308,7 @@ P:NPC {
         { id = "d_default", text = "Dillinger says a great many things, most of them in writing and all of them demanding reinforcements. He's not a fool, but he sees a corpse on the road and assumes it walked in through the front door. Which of us do you believe?" },
       },
       choices = {
-        { text = "Dillinger. Trust the walls' reports, not hunches.", next = "BACK", reply = "The Bulwark thinks the same, so you're in good company. I'll keep my hunches to myself until I can put a name to one of them.", fx = { align = { order = 1 } } },
+        { text = "Dillinger. Trust the walls' reports, not hunches.", next = "BACK", reply = "Reports have names and dates on them, and hunches don't. I'll keep mine to myself until I can put a name to one of them.", fx = { align = { order = 1 } } },
         { text = "You. Something here is working against us.", next = "BACK", reply = "Thank you, and keep your voice down when you say it. Whoever it is, I'd rather they didn't know we're both watching.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -511,12 +511,12 @@ P:NPC {
           text = "I'll have you know I've doubled my efforts since your last visit. Not that anyone noticed." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm on duty, so be quick about it." },
+        { id = "h_again", text = "I'm on duty, so be quick about it." },
         { id = "h_again2", text = "The bridge isn't going anywhere, and neither am I." },
         { id = "h_again3", text = "Put it plainly and I'll answer it plainly." },
       },
       choices = {
-        { text = "Why guard a bridge out here?", next = "post" },
+        { text = "Isn't a bridge out here a dull post?", next = "post" },
         { text = "What's at Cold Hearth Manor?", next = "manor" },
         { text = "What do you think of the Executor's motivator?", next = "motivator" },
         { text = "Which way to Brill?", next = "directions" },
@@ -889,7 +889,7 @@ P:NPC {
         { id = "h_again3", text = "Was there more? I can talk and watch the sky at once; it's most of what I do." },
       },
       choices = {
-        { text = "Why watch the zeppelins?", next = "why" },
+        { text = "What do you find to watch in the zeppelins?", next = "why" },
         { text = "What do you make of the goblins?", next = "goblins" },
         { text = "What do you think of our new allies?", next = "allies" },
         { text = "Who are the strangest passengers you've seen?", next = "passengers" },
@@ -1000,7 +1000,7 @@ P:NPC {
     },
     w3_care = {
       lines = {
-        { id = "w3_care_1", text = "I think so too, and I don't know what I did to deserve it. Breton Samuels at the Keep says dogs choose the ones who need choosing, and I've decided not to argue with a paladin about it." },
+        { id = "w3_care_1", text = "He is, and I don't know what I did to deserve it. Breton Samuels at the Keep says dogs choose the ones who need choosing, and I've decided not to argue with a paladin about it." },
       },
       choices = {
         { text = "I'd not argue either. Something else.", next = "BACK" },
@@ -1026,7 +1026,7 @@ P:NPC {
     },
     quiet = {
       lines = {
-        { id = "qu_default", text = "It does, and I'm grateful. The deer are shy and the bears keep to the far side, and the only things that trouble us are the Vile Fin when they come up from the bluffs, and the little darters when they've been at the mushrooms." },
+        { id = "qu_default", text = "Mostly, and I'm grateful. The deer are shy and the bears keep to the far side, and the only things that trouble us are the Vile Fin when they come up from the bluffs, and the little darters when they've been at the mushrooms." },
       },
       choices = {
         { text = "What happens when the darters have been at the mushrooms?", next = "quiet2" },
@@ -1065,7 +1065,7 @@ P:NPC {
       },
       choices = {
         { text = "A living dog, with a Forsaken?", next = "max" },
-        { text = "Why walk up to the Keep?", next = "keep" },
+        { text = "What takes you up to the Keep?", next = "keep" },
         { text = "What's in the Whispering Forest?", next = "forest" },
         { text = "How did you come to live out here?", next = "cottage" },
         { text = "It can't be easy, feeding a living dog out here.", next = "feeding" },
@@ -1212,7 +1212,7 @@ P:NPC {
     },
     nights = {
       lines = {
-        { id = "ni_default", text = "It is, when you don't sleep. The wind comes off Andorhal after dark and you can hear things in it, bells sometimes, though there's no one over there with any business ringing a bell. Rickard says it's only loose iron in the ruins." },
+        { id = "ni_default", text = "Long, when you don't sleep. The wind comes off Andorhal after dark and you can hear things in it, bells sometimes, though there's no one over there with any business ringing a bell. Rickard says it's only loose iron in the ruins." },
       },
       choices = {
         { text = "And what do you say it is?", next = "nights2" },
@@ -1304,7 +1304,7 @@ P:NPC {
       },
       choices = {
         { text = "Hold the wall. Patience will win this one.", next = "BACK", reply = "Good, and you'll live longer for it, which is not nothing even for us. The wall holds, and the Scourge breaks itself on it, one ghoul at a time.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Take the fight to them. Walls only delay.", next = "BACK", reply = "Spoken like one of the young ones, and they never come back to say how it went. Go east if you must, but I'll keep the wall standing behind you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Take the fight to them. Walls only delay.", next = "BACK", reply = "The young ones all say that, and they never come back to say how it went. Go east if you must, but I'll keep the wall standing behind you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1355,7 +1355,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you know him?", next = "w3_knew" },
-        { text = "That's grim work, Rickard.", next = "BACK", reply = "It is, but it's honest work. Better a Deathguard does it than a Scarlet with a torch." },
+        { text = "That's grim work, Rickard.", next = "BACK", reply = "Grim, but honest. Better a Deathguard does it than a Scarlet with a torch." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1558,9 +1558,9 @@ P:NPC {
         { id = "h_default", key = true, text = "The zeppelins are the Horde's lifeline between Tirisfal and Durotar, and that makes this tower a target for every Scarlet with a torch. I watch the road, the sky and the goblins, though not necessarily in that order." },
         { id = "yh_troll", when = { race = "Troll" }, text = "A troll, off the zeppelin. Keep your knives sheathed near the tower, the goblins get nervous, and nervous goblins drop things." },
       },
-      again = { { id = "h_again", text = "Anything else? Be quick, because there's a ship due." } },
+      again = { { id = "h_again", text = "Be quick, because there's a ship due." } },
       choices = {
-        { text = "Why watch the goblins?", next = "goblins" },
+        { text = "You keep a close eye on the goblins?", next = "goblins" },
         { text = "Where do the zeppelins go?", next = "where" },
         { text = "Has the Crusade ever struck the tower?", next = "attack" },
         { text = "You keep glancing at the sky.", next = "sky" },

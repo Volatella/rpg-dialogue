@@ -46,7 +46,7 @@ P:NPC {
           text = "You're asking after Grunt Dogran? He was taken by the Bristleback down in the south, near Agama'gor, and Grunt Logmar at Camp Taurajo knows more than I do." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've got a strongbox to stare at." },
+        { id = "h_again", text = "I've got a strongbox to stare at, if you've nothing better for me." },
         { id = "h_again2", text = "Nobody else here wants to talk to me until payday, and some of the grunts have stopped talking to me at all." },
       },
       choices = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = { { text = "I'll find him.", next = "BACK", fx = { affinity = 1 } } },
     },
     tower = {
-      lines = { { id = "tw_default", text = "It is, and I like it that way. From the top I can see the dust of a centaur raid an hour before it reaches the gate, and the strongbox sits under my bunk so nobody gets to it without stepping on me. Nobody but a raptor, it seems." } },
+      lines = { { id = "tw_default", text = "Highest perch in the post, and I like it that way. From the top I can see the dust of a centaur raid an hour before it reaches the gate, and the strongbox sits under my bunk so nobody gets to it without stepping on me. Nobody but a raptor, it seems." } },
       choices = {
         { text = "You sleep on the guards' pay?", next = "tower2" },
         { text = "A raptor got past you. That must sting.", next = "tower2" },

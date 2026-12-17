@@ -558,7 +558,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that honest?", next = "w2_know_honest" },
-        { text = "Knowledge is knowledge, whatever its source.", next = "BACK", reply = "Spoken like a digger. I'll drink tae that, quietly.", fx = { align = { light = -1 } } },
+        { text = "Knowledge is knowledge, whatever its source.", next = "BACK", reply = "Now ye sound like a digger. I'll drink tae that, quietly.", fx = { align = { light = -1 } } },
         { text = "Some knowledge is best left buried.", next = "BACK", reply = "Aye, an' I've buried some myself, deeper than ye'd think.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -762,11 +762,11 @@ P:NPC {
     },
     odd2 = {
       big = true,
-      lines = { { id = "o2_default", text = "It is, and it's the commonest one I see. So tell me, since you've an opinion, what should I do with a grieving young gnome who's already called something up?" } },
+      lines = { { id = "o2_default", text = "The commonest one I see, too. So tell me, since you've an opinion, what should I do with a grieving young gnome who's already called something up?" } },
       choices = {
         { text = "Teach them properly. They'll do it anyway.", next = "BACK", reply = "That's my policy too, and the High Tinker's council calls it encouragement.", fx = { align = { order = -1 } } },
         { text = "Report them. The city has a right to know.", next = "BACK", reply = "Then they'd hide, and a hidden warlock is the dangerous sort, but I take your point.", fx = { align = { order = 1 } } },
-        { text = "I don't know. That's a hard question.", next = "BACK", reply = "It is, and I've been asking it for two years without an answer." },
+        { text = "I don't know. That's a hard question.", next = "BACK", reply = "Two years I've been asking it, without an answer." },
       },
     },
     rules = {
@@ -923,7 +923,7 @@ P:NPC {
         { text = "Sell the green leather now. By the time it cracks, you're paid.", next = "BACK", reply = "And by the time it cracks, the buyer's in the Badlands without a jerkin, which is a terrible review.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "A gnome selling armor to dwarf soldiers?", next = "dwarves" },
-        { text = "Why light armor, in a ward full of plate?", next = "light" },
+        { text = "Light armor, in a ward full of plate?", next = "light" },
         { text = "How do you size people by eye?", next = "measure" },
         { text = "You made safety aprons in Gnomeregan?", next = "aprons" },
         { text = "Do you sell anything for night work?", next = "nightwork", when = { class = { "ROGUE", "HUNTER" } } },
@@ -1089,7 +1089,7 @@ P:NPC {
     reading = {
       lines = { { id = "r_default", text = "Three accounts o' the War of the Three Hammers, an' no two o' them agree on who struck first. A Bronzebeard wrote one, a Wildhammer another, an' the third was copied from a Dark Iron stone, which is the one I trust least an' learn most from.", fx = { learn = { "three_hammers" } } } },
       choices = {
-        { text = "Why learn most from the one you trust least?", next = "reading2" },
+        { text = "You learn most from the account you trust least?", next = "reading2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1119,7 +1119,7 @@ P:NPC {
     magni = {
       lines = { { id = "xmagni_default", text = "Most days, an' when he doesnae, the Senate grumbles an' the city carries on. Some say the Senate should bind the king, an' some say a king should rule as his gut tells him. Where do ye stand?" } },
       choices = {
-        { text = "The Senate's law should bind the king.", next = "BACK", reply = "Spoken like a clerk, an' I mean that kindly. I wrote down a great many laws, an' I'd like tae think they mattered.", fx = { align = { order = 1 } } },
+        { text = "The Senate's law should bind the king.", next = "BACK", reply = "A clerk's view, an' I mean that kindly. I wrote down a great many laws, an' I'd like tae think they mattered.", fx = { align = { order = 1 } } },
         { text = "Let Magni rule. A king shouldn't wait on talkers.", next = "BACK", reply = "Ye'd have been popular in the taverns, if no' in the chamber. Magni would like ye, I think.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -1238,10 +1238,10 @@ P:NPC {
         { text = "Your brothers were miners, you said?", next = "brothers" },
         { text = "Do you sell to warlocks?", next = "warlocks" },
         { text = "Could you add pockets to my robe?", next = "pockets", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
-        { text = "Do you cut robes for gnomes?", next = "BACK", when = { race = "Gnome" }, reply = "I do, dear, an' I've a whole rail for the wee folk now. The mages from Tinker Town keep me busy wi' their hems." },
+        { text = "Do you cut robes for gnomes?", next = "BACK", when = { race = "Gnome" }, reply = "Of course, dear, an' I've a whole rail for the wee folk now. The mages from Tinker Town keep me busy wi' their hems." },
         { text = "What's the most common thing casters bring back to mend?", next = "w2_mend" },
         { text = "Ingrys says you love silk a bit too much.", next = "q4_silk" },
-        { text = "Why hang the robes by colour?", next = "q4_colour" },
+        { text = "Do casters really choose robes by colour?", next = "q4_colour" },
         { text = "Good day, Maeva.", next = "END" },
       },
     },
@@ -1280,7 +1280,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     warlocks = {
-      lines = { { id = "xwarlocks_default", text = "I do, dear, an' some in the Mystic Ward think I shouldnae. The priests say a robe for a demon-caller is a robe for the enemy, an' I say cloth is cloth. What would ye do?" } },
+      lines = { { id = "xwarlocks_default", text = "I sell tae anyone wi' coin, dear, an' some in the Mystic Ward think I shouldnae. The priests say a robe for a demon-caller is a robe for the enemy, an' I say cloth is cloth. What would ye do?" } },
       choices = {
         { text = "Cloth is cloth. Sell to anyone who pays.", next = "BACK", reply = "That's my view, an' I'll keep it. A warlock still needs a hem that clears the ground.", fx = { align = { light = -1 } } },
         { text = "Turn them away. Demons are no customer.", next = "BACK", reply = "Ye sound like the priests, dear. Maybe they're right, but I've never had a warlock skip a bill.", fx = { align = { light = 1 } } },
@@ -1390,7 +1390,7 @@ P:NPC {
         { text = "A smith should stand behind every piece he sells.", next = "BACK", reply = "Aye, an' I'll stand behind mine till my beard's white, an' it's gettin' there.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Once it's sold, the dents are the buyer's problem.", next = "BACK", reply = "Raena would clout ye for that, an' I'd hold her shawl while she did it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armor.", next = "BUSINESS" },
-        { text = "Why set up in the Commons and not the Military Ward?", next = "commons" },
+        { text = "I'd have expected you in the Military Ward, not the Commons.", next = "commons" },
         { text = "You and Raena split the shop between you.", next = "raena" },
         { text = "Five generations of Flinthammers?", next = "gens" },
         { text = "What's the traffic like at the gates?", next = "gates" },
@@ -1436,7 +1436,7 @@ P:NPC {
       lines = { { id = "xorcs_default", text = "So I hear, under a new warchief who says they've changed. Some say they should have stayed in the camps, an' some say they deserve the chance tae prove it. I've no' made up my mind. Have ye?" } },
       choices = {
         { text = "They deserve a chance to prove themselves.", next = "BACK", reply = "Aye, maybe. I'd want tae see it wi' my own eyes, mind, an' I'd want a good breastplate while I looked.", fx = { align = { light = 1 } } },
-        { text = "They should have stayed in the camps.", next = "BACK", reply = "My grandfather would have said the same, an' many in this city agree. I'll keep sellin' armour, either way.", fx = { align = { light = -1 } } },
+        { text = "They should have stayed in the camps.", next = "BACK", reply = "Many in this city would cheer that. I'll keep sellin' armour, either way.", fx = { align = { light = -1 } } },
       },
     },
     gates = {
@@ -1544,7 +1544,7 @@ P:NPC {
         { id = "h_again_x0", when = { class = { "HUNTER", "ROGUE" } }, text = "Back again, dear? Let me see the leather, an' I'll tell ye if it'll last." },
       },
       choices = {
-        { text = "Fair weights and fair prices keep a stall honest.", next = "BACK", reply = "They do, dear, an' Mangorn checks my scales every mornin' just tae make sure.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Fair weights and fair prices keep a stall honest.", next = "BACK", reply = "That's why Mangorn checks my scales every mornin', dear, just tae make sure.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A thumb on the scale never hurt anyone who didn't notice.", next = "BACK", reply = "It hurt my mother's good name, dear, an' it took her twenty years tae win it back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "What's the talk at the gates this week?", next = "talk" },
@@ -1600,7 +1600,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     bear = {
-      lines = { { id = "xbear_default", text = "It does, if it's tanned right, an' mine is. A Dun Morogh bear lives through winters that would kill a lesser beast, an' its hide remembers every one o' them." } },
+      lines = { { id = "xbear_default", text = "If it's tanned right, an' mine is. A Dun Morogh bear lives through winters that would kill a lesser beast, an' its hide remembers every one o' them." } },
       choices = { { text = "I'll take your word for it.", next = "BACK", reply = "Take a jerkin as well, dear, an' ye'll see for yerself." } },
     },
   },

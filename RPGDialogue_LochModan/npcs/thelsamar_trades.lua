@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are your students?", next = "school_students" },
-        { text = "Why teach, and not dig yourself?", next = "school_why" },
+        { text = "Wouldn't you rather be digging yourself?", next = "school_why" },
         { text = "Can we turn to something else, Brock?", next = "BACK" },
       },
     },
@@ -142,7 +142,7 @@ P:NPC {
           text = "Ye've done that for me already, an' the students still talk about it. I've nothin' else just now, but come back when the next lot earn their picks." },
       },
       choices = {
-        { text = "Why have Ironforge make them?", next = "picks_why" },
+        { text = "The picks come from Ironforge, not Morhan?", next = "picks_why" },
         { text = "Who is Gryth Thurden?", next = "picks_gryth" },
         { text = "I'll take the list to Ironforge.", next = "END", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -333,7 +333,7 @@ P:NPC {
       choices = {
         { text = "Pick herbs with care, and leave enough for them to grow back.", next = "BACK", reply = "Aye, that's the right way, an' ye'll find silverleaf on these hills for years if ye do.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the whole patch. Someone else will if I don't.", next = "BACK", reply = "Then there'll be none next year, for ye or for anyone else.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why do they call you Healtouch?", next = "kt_name" },
+        { text = "How did you come by the name Healtouch?", next = "kt_name" },
         { text = "What grows around the loch?", next = "herbs" },
         { text = "How do you pick properly?", next = "picking" },
         { text = "What's Ghak like to live with?", next = "ghak" },
@@ -395,8 +395,8 @@ P:NPC {
         { id = "hd_default", text = "The north end o' the water, where the spray from the dam keeps the ground wet. Mind the engineers, for they think every herbalist is a Dark Iron spy, an' they've no' been wrong often enough tae stop." },
       },
       choices = {
-        { text = "They're right to be watchful.", next = "BACK", reply = "They are, I'll grant ye, but they could be politer about it. Mind ye dinnae look too much like a Dark Iron.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
-        { text = "Suspicion like that does more harm than spies.", next = "BACK", reply = "It does, an' I've lost good herbs tae their shoutin'. Maybe ye could tell them so, for they willnae listen tae me.", fx = { align = { order = -1 }, learn = { "stonewrought_dam" } } },
+        { text = "They're right to be watchful.", next = "BACK", reply = "Right, I'll grant ye, but they could be politer about it. Mind ye dinnae look too much like a Dark Iron.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
+        { text = "Suspicion like that does more harm than spies.", next = "BACK", reply = "I've lost good herbs tae their shoutin'. Maybe ye could tell them so, for they willnae listen tae me.", fx = { align = { order = -1 }, learn = { "stonewrought_dam" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

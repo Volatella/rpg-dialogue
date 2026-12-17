@@ -49,7 +49,7 @@ P:NPC {
           text = "Your people are our oldest friends on the surface, and I mean that sincerely. I only wish your House of Nobles read our proposals with half the attention it gives our invoices." },
       },
       choices = {
-        { text = "Why won't Stormwind help retake Gnomeregan?", next = "hu_view2" },
+        { text = "Has Stormwind refused to help retake Gnomeregan?", next = "hu_view2" },
         { text = "Three refusals. That must sting, High Tinker.", next = "hu_view2" },
         { text = "I'd like to talk about something else, High Tinker.", next = "BACK" },
       },
@@ -62,7 +62,7 @@ P:NPC {
       },
       choices = {
         { text = "They have their own troubles. Gnomes must save themselves.", next = "BACK",
-          reply = "Spoken like a councillor in Stormwind, and not wrongly, which is the most irritating kind of right.",
+          reply = "That's what they say in Stormwind too, and not wrongly, which is the most irritating kind of right.",
           fx = { align = { order = 1 }, opinion = { humans = "respect" } } },
         { text = "Allies who won't help in your darkest hour aren't allies.", next = "BACK",
           reply = "I wouldn't put it so sharply in public, but I'll confess I've written those words on a draft and then burned it.",
@@ -367,7 +367,7 @@ P:NPC {
       choices = {
         { text = "I'm sorry.", next = "sorry", fx = { affinity = 2, trait = { kind = 1 }, learn = { "gnomeregan" } } },
         { text = "Whose plan was it?", next = "whose", fx = { learn = { "gnomeregan" } } },
-        { text = "Why fight them in secret?", next = "secret" },
+        { text = "You fought them in secret? Without asking for help?", next = "secret" },
       },
     },
     sorry = {
@@ -561,7 +561,7 @@ P:NPC {
       choices = {
         { text = "Our people need every weapon now, High Tinker.", next = "BACK", reply = "Perhaps they do, and I can't argue with the need, but I'd like to understand it before I decide, so we'll talk again soon.", fx = { align = { light = -1 } } },
         { text = "I keep it leashed. I know what it costs.", next = "BACK", reply = "I'm glad to hear it. Gnomeregan has had quite enough of things that were supposed to stay leashed.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Why lock the books at all?", next = "lock_why" },
+        { text = "Surely locking the books is overcautious?", next = "lock_why" },
       },
     },
     lock_why = {
@@ -681,7 +681,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I think you're terrifically reliable, which in my experience is about ninety percent of what makes a person worth knowing! The other ten percent is a sense of humour, and you've got that too." },
-      { id = "rg_2", text = "I think you've done more for my people than any number of committees, and I've chaired a great many committees. You actually go and fix things, which is the whole point of engineering, really." },
+      { id = "rg_2", text = "You've done more for my people than any number of committees, and I've chaired a great many committees. You actually go and fix things, which is the whole point of engineering, really." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've helped the refugees in Tinker Town when nobody asked you to, and every one of them has mentioned it to me. That's the best data I could have, and it all points the same way." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a sort of warmth about you, like a well-tuned boiler humming along just right, and I suspect that's the Light the dwarven priests keep talking about. I've been trying to measure it for years, without much luck." },
       { id = "rg_honor", when = { alignment = { axis = "honor", max = -30 } }, text = "You've a crafty way of bending the rules, I've noticed, and I'm not one to judge, considering whom I once trusted. Just keep bending them in the right direction, would you?" },
@@ -756,7 +756,7 @@ P:NPC {
       { id = "am_val", when = { grudge = "values" }, text = "Show some respect for what we build. A kind word for the engineers would go further than you'd think." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're a bolt in the gears, and I've had quite enough of those to last a lifetime." },
+      { id = "sp_1", text = "A bolt in the gears, that's what you are, and I've had quite enough of those to last a lifetime." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think you'd have sold Gnomeregan to the troggs for a pair of boots. Thermaplugg would have liked you." },
     },
   },
@@ -803,7 +803,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, for the first rams ever ridden in Khaz Modan were tamed by hunters in the high snows, long before the Three Hammers fell out. A hunter with a rifle on a ram's back is as old an Ironforge picture as a smith at the Forge, whatever the smiths tell ye." },
+        { id = "xhuntcl_default", text = "More than ye'd think, for the first rams ever ridden in Khaz Modan were tamed by hunters in the high snows, long before the Three Hammers fell out. A hunter with a rifle on a ram's back is as old an Ironforge picture as a smith at the Forge, whatever the smiths tell ye." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, for the first rams ever ridden in Khaz Modan were tamed by hunters in the high snows. An' I can hear yer {pet} breathin' at yer heel, slow an' easy, which tells me it trusts ye." },
       },
       choices = {
@@ -951,7 +951,7 @@ P:NPC {
     now = {
       lines = { { id = "n_default", text = "Busier than they've been in a long while. Forts in the Badlands, diggers in Uldaman, and they struck the dam at Loch Modan. Ye don't do all that without a plan." } },
       choices = {
-        { text = "Why the dam?", next = "dam" },
+        { text = "What do they want with the dam?", next = "dam" },
         { text = "Thank you, Historian.", next = "BACK", fx = { affinity = 1, learn = { "dark_iron", "uldaman" } } },
       },
     },
@@ -971,7 +971,7 @@ P:NPC {
         { id = "bk_default", text = "The Fall of Lordaeron and the Scouring of the Eastweald, and after it On Plagues, Curses, and Blights. Neither one gets read aloud at weddings." },
       },
       choices = {
-        { text = "Why write about Lordaeron?", next = "books_lordaeron" },
+        { text = "What made you write about Lordaeron?", next = "books_lordaeron" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1102,7 +1102,7 @@ P:NPC {
       },
       choices = {
         { text = "Then someone must bring her home.", next = "BACK", reply = "The King has said so, and so have a good many brave dwarves who went down that road and didn't come back up it. Be careful how ye say it, for it's a promise once ye've said it in this hall.", fx = { align = { honor = 1 } } },
-        { text = "Why leave a margin? What do you suspect?", next = "moira_margin" },
+        { text = "You left a margin. What do you suspect?", next = "moira_margin" },
         { text = "A princess isn't worth a war with the Dark Irons.", next = "BACK", reply = "Say that a little more quietly, if ye'd be so good, for there are guards at that door who carried her on their shoulders when she was a girl. But I've heard it said in the Senate too, in kinder words.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1131,7 +1131,7 @@ P:NPC {
       },
       choices = {
         { text = "Thermaplugg betrayed us. Write it plainly.", next = "BACK", reply = "Then I'll write it plainly, with yer name beside it as the witness, for a history needs more than one blind dwarf's suspicion. Thank ye.", fx = { align = { order = -1 } } },
-        { text = "Write what's proven. The rest can wait.", next = "BACK", reply = "Spoken like a historian, and I'll do just that. Yer High Tinker would approve, I think, though he'd want the numbers checked twice.", fx = { align = { order = 1 } } },
+        { text = "Write what's proven. The rest can wait.", next = "BACK", reply = "A historian's answer, and I'll do just that. Yer High Tinker would approve, I think, though he'd want the numbers checked twice.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else, Historian.", next = "BACK" },
       },
     },
@@ -1292,7 +1292,7 @@ P:NPC {
     },
     opn_league_r_useful = {
       lines = {
-        { id = "opn_league_r_useful", text = "They do, and the Mountaineers say so when they remember to. I'd rather we were loved for the halls than the maps, but I'll take thanks where I find it." },
+        { id = "opn_league_r_useful", text = "The Mountaineers say so, when they remember to. I'd rather we were loved for the halls than the maps, but I'll take thanks where I find it." },
       },
       choices = {
         { text = "Let's speak of something else, High Explorer.", next = "BACK" },
@@ -1500,7 +1500,7 @@ P:NPC {
       },
     },
     buried = {
-      lines = { { id = "b_default", text = "Spoken like someone who's never held a thing older than their kingdom in their hands. Do that once, and then tell me again." } },
+      lines = { { id = "b_default", text = "Says someone who's never held a thing older than their kingdom in their hands. Do that once, and then tell me again." } },
       choices = {
         { text = "Maybe I will, someday.", next = "BACK", fx = { affinity = 1 } },
         { text = "I stand by it.", next = "BACK", fx = { trait = { cautious = 1 } } },
@@ -2237,7 +2237,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't trust my people, Senator.", next = "prej", when = { prejudiced = true } },
-        { text = "Why won't Darnassus grant the timber rights?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "Is Darnassus refusing the timber rights?", next = "druid_q", when = { class = "DRUID" } },
         { text = "This sounds like a job for the guards.", next = "why" },
         { text = "Where did the troggs come from?", next = "troggs" },
         { text = "What does the Senate do, exactly?", next = "senate" },
@@ -2254,7 +2254,7 @@ P:NPC {
         { text = "Have your diggers lost many to the troggs, Senator?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should the Senate send soldiers to Gol'Bolar, Senator?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Which wins, Senator: the Senate's caution or the League's curiosity?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Why doesn't the Senate send help to the quarry?", next = "xpt_stonehallow", when = { party = true } },
+        { text = "Has the Senate sent anyone to help the quarry?", next = "xpt_stonehallow", when = { party = true } },
         { text = "I was foreman at Gol'Bolar, Senator, when the troggs broke through.", next = "xorig_foreman", when = { origin = "dwarf_quarry_foreman" } },
         { text = "My family's never had a voice in the Senate, Senator.", next = "dw_voice", when = { race = "Dwarf" } },
         { text = "Stormwind has a House of Nobles. Is your Senate any better?", next = "hu_nobles", when = { race = "Human" } },
@@ -2495,7 +2495,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Ever since the Hidden Circle started usin' my back room tae talk business, aye. I've told them tae take it elsewhere, but they tip well, an' I've a tavern tae keep." } },
       choices = {
         { text = "Then I'll keep my hands to myself in your tavern.", next = "BACK", reply = "Thank ye. The Hidden Circle tips well, but it doesnae make up for a regular's lost purse.", fx = { align = { honor = 1 } } },
-        { text = "A full tavern's a full purse, Innkeeper. Some of it falls loose.", next = "BACK", reply = "It does, aye, an' it'll stay tight in their pockets while I'm watchin', so keep yer hands on yer mug, friend.", fx = { align = { honor = -1 } } },
+        { text = "A full tavern's a full purse, Innkeeper. Some of it falls loose.", next = "BACK", reply = "Loose coin stays tight in their pockets while I'm watchin', so keep yer hands on yer mug, friend.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2552,7 +2552,7 @@ P:NPC {
       },
       choices = {
         { text = "The King should hear every family that asks.", next = "BACK", reply = "He should, aye, an' maybe now he will. Ye've set a fine example for the clerks.", fx = { align = { order = -1 } } },
-        { text = "The clerks are there for a reason. This was special.", next = "BACK", reply = "Spoken like a clerk! But ye're no' wrong, for the King cannae hear everyone at once.", fx = { align = { order = 1 } } },
+        { text = "The clerks are there for a reason. This was special.", next = "BACK", reply = "Listen tae ye, talkin' like a clerk! But ye're no' wrong, for the King cannae hear everyone at once.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind, Firebrew.", next = "BACK" },
       },
     },

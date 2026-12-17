@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "I've killed a lot of Blackrock, Howe. It's not enough.", next = "dd_howe_br", when = { killed = { name = "Blackrock", min = 50 } } },
 
-        { text = "Why do you hate the Blackrock so much?", next = "why" },
+        { text = "What have the Blackrock done to you?", next = "why" },
         { text = "Killing the champions alone won't stop the rest of them.", next = "champions" },
         { text = "Can the orcs ever be driven out for good?", next = "forgood" },
         { text = "I've fought orcs before, and they bleed like anyone.", next = "veteran", when = { minLevel = 20 } },
@@ -154,7 +154,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     veteran = {
-      lines = { { id = "v_default", text = "They do, and that's the only comfort I've found in this. You'll know, then, that they don't stop coming until someone stops them." },
+      lines = { { id = "v_default", text = "That's the only comfort I've found in this. You'll know, then, that they don't stop coming until someone stops them." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },

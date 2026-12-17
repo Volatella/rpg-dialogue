@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "x7_pools_l", text = "There are, and I visit them about as often as I visited my in-laws. Apothecary Zamah keeps asking whether I'd like to be useful, and Birgitte Cranston keeps offering to open a portal home, as if I had one." } },
       choices = {
         { text = "They might only be trying to be kind.", next = "x7_pools2" },
-        { text = "Why don't you want to be useful?", next = "x7_pools2" },
+        { text = "Is being useful so terrible?", next = "x7_pools2" },
         { text = "Never mind the Pools.", next = "BACK" },
       },
     },
@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about your husband.", next = "yuriv" },
-        { text = "Why Thunder Bluff, of all places?", next = "bluff" },
+        { text = "What brought you to Thunder Bluff, of all places?", next = "bluff" },
         { text = "You must remember being alive.", next = "alive" },
         { text = "I'm Forsaken too. How do you bear it here?", next = "kin", when = { race = "Scourge" } },
         { text = "I serve the Light. Your husband might have been right.", next = "light", when = { class = { "PRIEST", "PALADIN" } } },
@@ -102,7 +102,7 @@ P:NPC {
     w5_days2 = {
       lines = { { id = "w5_days2_l", text = "Lonely? I spent eleven years married to Yuriv. Loneliness is a gift by comparison. Some evenings I stand by the bonfire on the Elder Rise and listen to the tauren sing, and I do not understand a word, and it is the most peaceful hour of my week." } },
       choices = {
-        { text = "Then may the songs keep you company.", next = "BACK", reply = "They do, in their way. It is more than I hoped for, when I came here." },
+        { text = "Then may the songs keep you company.", next = "BACK", reply = "In their way, they do. It is more than I hoped for, when I came here." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

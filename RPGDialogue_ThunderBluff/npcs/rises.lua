@@ -131,7 +131,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "It does, and I'd be a poor apothecary if I couldn't name a dozen of them, but the tauren believe I'm making medicine, and so I am, mostly. Bring the blooms up from the Wailing Caverns and keep your guesses to yourself, and we'll both stay welcome on Spirit Rise." },
+        { id = "xrogue_default", text = "A dozen I could name, and I'd be a poor apothecary if I couldn't, but the tauren believe I'm making medicine, and so I am, mostly. Bring the blooms up from the Wailing Caverns and keep your guesses to yourself, and we'll both stay welcome on Spirit Rise." },
       },
       choices = {
         { text = "Secrets suit me. Your work is safe with me.", next = "BACK", reply = "Then we'll get along splendidly, you and I. The living make the best collaborators when they're too busy to ask questions.", fx = { align = { order = -1 } } },
@@ -160,7 +160,7 @@ P:NPC {
       choices = {
         { text = "Their fear is fair. I'll keep it on a short leash.", next = "BACK", reply = "Good, an imp in a cave full of reagents is a recipe for a very short afternoon. The tauren will still stare, but they'll stare less.", fx = { align = { light = 1 } } },
         { text = "Let them stare. Fear keeps people polite.", next = "BACK", reply = "Polite, perhaps, but not friendly, and we live by their good grace down here. Stare back if you like, just don't set anything on fire.", fx = { align = { light = -1 } } },
-        { text = "Why are the Forsaken in Thunder Bluff?", next = "why" },
+        { text = "How did the Forsaken end up in Thunder Bluff?", next = "why" },
       },
     },
     xdruid = {
@@ -199,8 +199,8 @@ P:NPC {
         { text = "What bites in the Wailing Caverns, Zamah?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What makes the beasts in the Wailing Caverns sick, Zamah?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "The tauren look at my little companion as if it were plague.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why do the druids distrust you, Zamah?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Why does the Society keep notes on paladins, Zamah?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "The druids don't seem to trust you, Zamah.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "The Society keeps notes on paladins, Zamah?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I went to the bottom of the Wailing Caverns, Zamah.", next = "xcl_wc", when = { cleared = "Wailing Caverns", faction = "Horde" } },
         { text = "You wanted the Fang druids alive, Zamah?", next = "dd_fang", when = { questDone = TODO_QUEST("Leaders of the Fang") } },
         { text = "Have you studied the night elves' moonwells, Zamah?", next = "ne_zamah" },
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Frightening the dead?", next = "ne_zamah_dead" },
-        { text = "Why would the Society want moonwell water?", next = "ne_zamah_why" },
+        { text = "What would the Society want with moonwell water?", next = "ne_zamah_why" },
         { text = "I'd like to talk about something else, Zamah.", next = "BACK" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
         { id = "dd_fang_1", text = "Alive, dead, or in between, which is the state I find most instructive. Druids who drank from a poisoned dream and came back changed are of great interest to the Royal Apothecary Society, because the Dark Lady's people know a thing or two about coming back changed." },
       },
       choices = {
-        { text = "Some things are better left dead, Zamah.", next = "BACK", reply = "Spoken like someone with a pulse. I'll note it in my journal, under opinions of the living, which is a very long page.", fx = { align = { light = 1 } } },
+        { text = "Some things are better left dead, Zamah.", next = "BACK", reply = "A very living thing to say. I'll note it in my journal, under opinions of the living, which is a very long page.", fx = { align = { light = 1 } } },
         { text = "Next time I'll bring you what's left of them.", next = "BACK", reply = "How refreshingly practical of you. A jar of cavern water and a scrap of robe would do, and please don't tell the druids on Elder Rise.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Zamah.", next = "BACK" },
       },
@@ -412,7 +412,7 @@ P:NPC {
         { id = "xmage_default", text = "Perhaps, but then the arrow would be the mage's and not the archer's. The Thunderhorns have shot true for generations with nothing but good wood and good eyes, and I'll keep teaching it that way." },
       },
       choices = {
-        { text = "Tradition has its strength. I'll respect it.", next = "BACK", reply = "It does, and it's given my family many good seasons. I'll not ask you to learn a bow, mage, only to let me keep mine.", fx = { align = { order = 1 } } },
+        { text = "Tradition has its strength. I'll respect it.", next = "BACK", reply = "It's given my family many good seasons. I'll not ask you to learn a bow, mage, only to let me keep mine.", fx = { align = { order = 1 } } },
         { text = "A truer arrow is a truer arrow, whatever moves it.", next = "BACK", reply = "Maybe so, but it's a different arrow, and the kodo deserves the one I loosed. We'll not agree on this, I think, and that's no harm between us.", fx = { align = { order = -1 } } },
         { text = "Are there other Thunderhorns besides you?", next = "kin" },
       },
@@ -468,7 +468,7 @@ P:NPC {
         { text = "What makes a Thunderhorn hunter, Holt?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Tell me of the hunter's road from Hunter Rise.", next = "t_road", when = { class = "HUNTER" } },
         { text = "I'd guess the druids tell your hunters how to hunt.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Why do the beasts bristle at me, Holt?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "Your beasts bristle whenever I come near, Holt. Have you noticed?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Would a Thunderhorn hunt beside a paladin, Holt?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Good hunting.", next = "END" },
       },
@@ -527,7 +527,7 @@ P:NPC {
     t_hunts = {
       lines = { { id = "th_default", text = "Melor Stonehoof sets the great hunts, and he'll send you far: to the Needles after the hyena Steelsnap, to the swamps of Dustwallow, and up into the cold of Alterac for the yeti Frostmaw. Before that you'll learn at thirty to fall as if dead, and at forty to wear mail, and both will keep you alive on his hunts." } },
       choices = {
-        { text = "Why send hunters so far from Mulgore?", next = "t_hunts2" },
+        { text = "Surely Mulgore has hunts enough for anyone?", next = "t_hunts2" },
         { text = "Back to the road.", next = "t_road" },
       },
     },
@@ -561,7 +561,7 @@ P:NPC {
       big = true,
       lines = { { id = "tc2_default", text = "Many would, and he knows it, so he walks slowly and lets the young keep up. The Grimtotem say a chieftain should hunt alone to show his strength, and Cairne says a chieftain who hunts alone has forgotten whom he hunts for." } },
       choices = {
-        { text = "Cairne is right. The hunt belongs to the herd.", next = "t_road", reply = "It does, and he's never once let us forget it. The Thunderhorns would follow him off the edge of the bluff.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Cairne is right. The hunt belongs to the herd.", next = "t_road", reply = "Never once has he let us forget it. The Thunderhorns would follow him off the edge of the bluff.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A chieftain alone shows a strength the tribes respect.", next = "t_road", reply = "The Grimtotem would agree with you, and that alone would make me think twice. Watch who you agree with on this rise.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "t_road" },
       },
@@ -584,7 +584,7 @@ P:NPC {
     mother = {
       lines = { { id = "m_default", text = "That we take only what the herd can spare, and that we waste nothing of what we take. A hunter who forgets this soon finds the plains empty." } },
       choices = {
-        { text = "The herd comes before the hunter.", next = "BACK", reply = "Spoken like one raised on the plains, whoever raised you. Hold to that, and the herd will be there long after you and I are gone.", fx = { align = { order = 1 } } },
+        { text = "The herd comes before the hunter.", next = "BACK", reply = "Whoever raised you raised you on the plains, I think. Hold to that, and the herd will be there long after you and I are gone.", fx = { align = { order = 1 } } },
         { text = "A hunter must feed his family first.", next = "BACK", reply = "He must, and no Thunderhorn would let a child go hungry. But a family fed today from an empty plain goes hungry tomorrow, and the herd remembers.", fx = { align = { order = -1 } } },
       },
     },
@@ -671,9 +671,9 @@ P:NPC {
         { id = "xrogue_default", text = "They count, and I'd be a fool to say otherwise, but my warriors are too big to be silent and too proud to be quick. So we stand in front where the enemy can see us, and you can do whatever it is you do behind them." },
       },
       choices = {
-        { text = "Standing in front takes courage. I respect that.", next = "BACK", reply = "It does, and my warriors will be glad to hear it from someone who fights from behind. Do your work in the shadows, and we'll keep the enemy looking at us.", fx = { align = { honor = 1 } } },
+        { text = "Standing in front takes courage. I respect that.", next = "BACK", reply = "My warriors will be glad to hear that from someone who fights from behind. Do your work in the shadows, and we'll keep the enemy looking at us.", fx = { align = { honor = 1 } } },
         { text = "The enemy you can't see is the one who wins.", next = "BACK", reply = "Maybe so, and I'll not pretend I've never been glad of a knife in the dark. But the herd needs someone it can see standing between it and the storm.", fx = { align = { honor = -1 } } },
-        { text = "Why must strength be careful?", next = "careful" },
+        { text = "Must strength always be careful?", next = "careful" },
       },
     },
     xwarlock = {
@@ -684,7 +684,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm grateful for his word. What I keep stays leashed.", next = "BACK", reply = "Good, then we'll have no trouble between us, and my warriors will learn to stop staring. The Warchief's word is a strong shield, but your own conduct is a stronger one.", fx = { align = { order = 1 } } },
-        { text = "I don't need the Warchief's word to defend myself.", next = "BACK", reply = "You'll need something, if that thing slips its leash on Hunter Rise. My warriors will defend the herd first, and ask about your words afterward.", fx = { align = { order = -1 } } },
+        { text = "I don't need the Warchief's word to defend myself.", next = "BACK", reply = "Your own arm won't be enough if that thing slips its leash on Hunter Rise. My warriors will defend the herd first, and ask about your words afterward.", fx = { align = { order = -1 } } },
         { text = "Who do the warriors fight?", next = "fight" },
       },
     },
@@ -769,7 +769,7 @@ P:NPC {
         { id = "wsh_done", when = { questDone = TODO_QUEST("Trial at the Field of Giants") }, text = "You've stood before Uzzek and Ruga both, so you know already. Now taunt whatever threatens the herd, sunder its hide, and never let it turn toward the healer behind you." },
       },
       choices = {
-        { text = "Guarding the herd is the whole of it.", next = "w_road", reply = "It is, and Cairne would say the same. You'll do.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Guarding the herd is the whole of it.", next = "w_road", reply = "Cairne would say the same. You'll do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd rather be the one who ends the fight.", next = "w_road", reply = "Someone must end it, and someone must survive it. Learn both, and choose later.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
@@ -780,7 +780,7 @@ P:NPC {
         { id = "wt_done", when = { questDone = TODO_QUEST("Whirlwind Weapon") }, text = "You've been to Fray Island and to the troll's river both, and I can see the storm-weapon on your back. Use it carefully, because a weapon with a wind lord in it does not always care whom it strikes." },
       },
       choices = {
-        { text = "Why would a tauren want a berserker's rage?", next = "w_thirty2" },
+        { text = "What tauren would want a berserker's rage?", next = "w_thirty2" },
         { text = "Back to the road.", next = "w_road" },
       },
     },
@@ -811,7 +811,7 @@ P:NPC {
     careful = {
       lines = { { id = "c_default", text = "Cairne taught us that strength without restraint is only another kind of beast. A tauren who loses his temper can kill a friend as easily as a foe." } },
       choices = {
-        { text = "Restraint is a warrior's real strength.", next = "BACK", reply = "It is, and I wish more of the young bulls understood it before their first real fight. You'll make a fine warrior, if you keep hold of that.", fx = { align = { honor = 1 } } },
+        { text = "Restraint is a warrior's real strength.", next = "BACK", reply = "I wish more of the young bulls understood that before their first real fight. You'll make a fine warrior, if you keep hold of it.", fx = { align = { honor = 1 } } },
         { text = "Some foes deserve no restraint at all.", next = "BACK", reply = "Some, perhaps, and you'll know them when you meet them. But the ones who say so first are usually the ones who lose control of the fight.", fx = { align = { honor = -1 } } },
       },
     },

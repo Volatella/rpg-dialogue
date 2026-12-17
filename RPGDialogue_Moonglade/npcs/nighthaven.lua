@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Darnassus and Thunder Bluff hardly speak. Is the Circle breaking?", next = "d_split" },
         { text = "What is the Emerald Circle doing in Felwood?", next = "d_emerald", when = { minLevel = 40 } },
-        { text = "Why does the Circle hold Cenarion Hold, so far south?", next = "d_hold", when = { minLevel = 50 } },
+        { text = "What's the Circle doing so far south, at Cenarion Hold?", next = "d_hold", when = { minLevel = 50 } },
         { text = "Something is wrong in the Dream, isn't it, Keeper?", next = "d_dream", when = { minLevel = 50 } },
         { text = "Where does Malfurion sleep, Keeper?", next = "d_storm", when = { minLevel = 60 } },
         { text = "Some kaldorei still resent that you taught my people.", next = "d_tauren", when = { race = "Tauren" } },
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd welcome a day when both sides rest here together.", next = "BACK", reply = "As would I, little one, and perhaps one day the glade will see it. Rest by the water and dream of it.", fx = { align = { light = 1 } } },
-        { text = "The war is real, Keeper. A shared look won't end it.", next = "BACK", reply = "It is, and I know it better than most. But a shared look is how every peace begins, little one.", fx = { align = { light = -1 } } },
+        { text = "The war is real, Keeper. A shared look won't end it.", next = "BACK", reply = "I know it better than most. But a shared look is how every peace begins, little one.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the satyrs and the Council must be driven out first.", next = "BACK", reply = "My father's children have done that before, and will again. But a forest cleared of enemies and left sick is only an emptier sickness.", fx = { align = { order = 1 } } },
-        { text = "Heal what you can and let the forest fight for itself.", next = "BACK", reply = "Spoken like one who has listened to the druids. The forest is stronger than it looks, and it remembers what it was.", fx = { align = { order = -1 } } },
+        { text = "Heal what you can and let the forest fight for itself.", next = "BACK", reply = "You have listened to the druids. The forest is stronger than it looks, and it remembers what it was.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Keeper.", next = "BACK" },
       },
     },
@@ -419,7 +419,7 @@ P:NPC {
         { text = "Is there any place for a warrior in Moonglade?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Does the Light have a place here?", next = "xapala", when = { class = "PALADIN" } },
         { text = "You hesitate to welcome a shaman, Keeper. May I ask why?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
-        { text = "Why would a dwarf's spirits interest you?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "What could a dwarf's spirits mean to you?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "What became of Eranikus?", next = "xcl_st", when = { cleared = "The Temple of Atal'Hakkar" } },
         { text = "Why does it matter to you that we travel with a druid?", next = "xpt_remulos", when = { party = { class = "DRUID" } } },
         { text = "Has anyone like me visited your glade before, Keeper?", next = "xalt_remulos", when = { alt = true } },
@@ -507,7 +507,7 @@ P:NPC {
         { id = "sl_default", text = "Those who gave up their waking lives to go into the Dream and guard it. Malfurion Stormrage himself walks there, and his body sleeps while his spirit wanders. I worry for them more each season, because the Dream has grown dangerous even for its friends." },
       },
       choices = {
-        { text = "Then they need someone watching over them.", next = "BACK", reply = "They do, and the Circle keeps what watch it can over their sleeping bodies. If you would help, walk carefully in the waking world, because what is done here echoes in the Dream.", fx = { affinity = 2, learn = { "malfurion" }, align = { light = 1 } } },
+        { text = "Then they need someone watching over them.", next = "BACK", reply = "The Circle keeps what watch it can over their sleeping bodies. If you would help, walk carefully in the waking world, because what is done here echoes in the Dream.", fx = { affinity = 2, learn = { "malfurion" }, align = { light = 1 } } },
         { text = "They chose to sleep, and the waking world has troubles enough.", next = "BACK", reply = "Some chose it, and some were chosen, and all of them carry the waking world on their backs. Be gentle when you speak of them.", fx = { align = { light = -1 } } },
         { text = "What else should I know?", next = "BACK", fx = { learn = { "malfurion" } } },
       },
@@ -671,7 +671,7 @@ P:NPC {
       lines = { { id = "ktr_d", text = "Wise or not, it is right. The tauren came to the Circle with a love for the land older than their quarrel with your people, and Moonglade belongs to the druids, not to any banner, so they sleep in my father's glade as you would, under the same moon." } },
       choices = {
         { text = "The land is above our wars. I'll keep the truce.", next = "BACK", reply = "Thank you, little one. The glade will remember who kept it.", fx = { align = { honor = 1 }, standing = { nighthaven = 1 } } },
-        { text = "Their allies cut Ashenvale. The truce shelters them.", next = "BACK", reply = "It does, and it shelters you as well. I do not ask you to forget Ashenvale, only to leave it outside the hills.", fx = { align = { honor = -1 } } },
+        { text = "Their allies cut Ashenvale. The truce shelters them.", next = "BACK", reply = "It shelters you as well. I do not ask you to forget Ashenvale, only to leave it outside the hills.", fx = { align = { honor = -1 } } },
       },
     },
     hnt_truce = {
@@ -757,7 +757,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Lay down the darkness, little one. Until then, I cannot help you, and I will not pretend I can." },
     },
     spite = {
-      { id = "sp_1", text = "I think you are a storm that does not know it is a storm, and the forest will bend away from you." },
+      { id = "sp_1", text = "There is a storm in you that does not know it is a storm, and the forest will bend away from you." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think the demons will welcome you as one of their own one day, and I hope I am not there to see it." },
     },
     regard = {
@@ -791,7 +791,7 @@ P:NPC {
       { id = "fv_2", text = "If you pass through Felwood, bring me word of how the trees fare near Jaedenar. The wind carries me only half of what happens there." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, little one. I have been friend to few mortals in ten thousand years, for they pass so quickly, and I am glad to count you among them." },
+      { id = "fr_1", text = "Gladly, little one. I have been friend to few mortals in ten thousand years, for they pass so quickly, and I am glad to count you among them." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have tended what my father loved and asked nothing for it, so yes, you are a friend of Moonglade and of its keeper." },
     },
     never_told = {
@@ -901,9 +901,9 @@ P:NPC {
     },
     xpt_rabine = {
       big = true,
-      lines = { { id = "xpt_rabine_default", text = "It is, because the Keeper wills it and the Circle keeps it, and nobody who has broken that peace has been welcomed back. I've watched sworn enemies share the same bridge here without a word between them, and it is the most hopeful thing I know." } },
+      lines = { { id = "xpt_rabine_default", text = "Safe, because the Keeper wills it and the Circle keeps it, and nobody who has broken that peace has been welcomed back. I've watched sworn enemies share the same bridge here without a word between them, and it is the most hopeful thing I know." } },
       choices = {
-        { text = "Neutral ground matters. Some places should stand above war.", next = "BACK", reply = "It does, and Moonglade is one of very few. I could name you the others on one hand and still have fingers left for the laundry.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Neutral ground matters. Some places should stand above war.", next = "BACK", reply = "Moonglade is one of very few. I could name you the others on one hand and still have fingers left for the laundry.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Peace by decree only lasts while someone's watching.", next = "BACK", reply = "That's true, and someone is always watching. The Keeper never sleeps through a broken peace.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -961,7 +961,7 @@ P:NPC {
         { id = "frb_default", text = "Welcome is a large word, and I'm a careful man with large words. You're permitted, as all are permitted who keep the peace; whether the druids will meet your eye is their business, though I'd note that most of them have been dead in all but body for centuries, asleep in the Dream." },
       },
       choices = {
-        { text = "Permitted is enough. I'll keep the peace.", next = "BACK", reply = "It is, and I'll note that you kept it. That column of my ledger is shorter than you'd think.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Permitted is enough. I'll keep the peace.", next = "BACK", reply = "Enough, and I'll note that you kept it. That column of my ledger is shorter than you'd think.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I go where I like, permitted or not.", next = "BACK", reply = "Not in Moonglade, you won't, and I'll write that in the ledger too. The Keeper's patience has limits.", fx = { align = { order = -1 }, affinity = -1 } },
       },
     },
@@ -1000,7 +1000,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll pay some of it back in Felwood.", next = "BACK", reply = "The ledger grows a little lighter that way, and the Circle a little warmer. Felwood will notice too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I owe the Circle nothing. The fel was there before me.", next = "BACK", reply = "It was, and someone summoned it. I'll leave the debt where it lies, but the druids won't forget.", fx = { align = { light = -1 } } },
+        { text = "I owe the Circle nothing. The fel was there before me.", next = "BACK", reply = "Someone summoned it, all the same. I'll leave the debt where it lies, but the druids won't forget.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1066,9 +1066,9 @@ P:NPC {
         { text = "My people came from Eldre'Thalas, long ago.", next = "skyborne", when = { race = "Skyborne" } },
         { text = "The Keeper told me about the Dream.", next = "dream", when = { heardLine = "remulos.t_default" } },
         { text = "Is one of the Forsaken welcome in Moonglade?", next = "forsaken_rb", when = { race = "Scourge" } },
-        { text = "Why would a priest be meant to come here?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "Do you think a priest was meant to come here?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "You keep a ledger on everyone?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why do the druids remember the Highborne so keenly?", next = "xmage", when = { class = "MAGE" } },
+        { text = "The druids still remember the Highborne so keenly?", next = "xmage", when = { class = "MAGE" } },
         { text = "And what exactly do you think I owe the Circle?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do warriors cause much trouble here?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Why can't my beast hunt in Moonglade?", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -1079,7 +1079,7 @@ P:NPC {
         { text = "Is Moonglade truly safe for Horde and Alliance alike?", next = "xpt_rabine", when = { party = { size = 4 } } },
         { text = "How does the truce hold, with Horde druids sleeping here?", next = "truce" },
         { text = "You are kaldorei. Do you resent the Horde druids?", next = "kal_resent", when = { race = "NightElf" } },
-        { text = "Why write down every druid's name, Rabine?", next = "d_ledger", when = { class = "DRUID" } },
+        { text = "You write down every druid's name, Rabine?", next = "d_ledger", when = { class = "DRUID" } },
         { text = "Who sleeps in the barrow dens, Rabine?", next = "d_dens", when = { class = "DRUID", minLevel = 40 } },
         { text = "Goodbye, Rabine.", next = "END" },
       },
@@ -1250,7 +1250,7 @@ P:NPC {
       choices = {
         { text = "Then I'll listen well, and come back often.", next = "BACK", reply = "Good, and I'll hold you to it, because I keep a list. Rabine keeps a better one, but mine has more remarks in the margins.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I came to learn shapes, not to sit in a glade.", next = "BACK", reply = "Everyone does, and I tell them all the same thing: the bear doesn't care what you came for. Go and meet it, and we'll talk again afterwards.", fx = { align = { order = -1 } } },
-        { text = "Why the bear first, and not the cat or the sea lion?", next = "d_first2" },
+        { text = "The bear first? Not the cat or the sea lion?", next = "d_first2" },
         { text = "Let's speak of something else, Dendrite.", next = "BACK" },
       },
     },
@@ -1264,7 +1264,7 @@ P:NPC {
       choices = {
         { text = "The heart. Strength without a reason is only noise.", next = "BACK", reply = "That's very nearly the Bear's own words, so either you listened or you've been reading over my shoulder. Either way, you'll do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The body. Reasons can come once I'm strong enough.", next = "BACK", reply = "That's honest, and most young druids think it without saying it. The Bear will ask you again someday, and I suspect you'll answer differently.", fx = { align = { honor = -1 } } },
-        { text = "Why does the Bear care so much about reasons?", next = "d_bh2" },
+        { text = "What is it about reasons that matters to the Bear?", next = "d_bh2" },
         { text = "Let me ask you about something else, Dendrite.", next = "BACK" },
       },
     },
@@ -1290,7 +1290,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_dna_default", text = "After the lake, the Circle stops setting your trials and the world starts, which is less fair and a good deal more thorough. The Emerald Circle wants hands in Felwood and Cenarion Hold wants claws in Silithus, and both of them will teach you things I never could." } },
       choices = {
-        { text = "Then I'll go wherever the Circle needs me most.", next = "BACK", reply = "Spoken like a druid of the Circle, and Rabine will be delighted, because he has a list of exactly where that is.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll go wherever the Circle needs me most.", next = "BACK", reply = "Rabine will be delighted, because he has a list of exactly where that is.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll find my own trials, not the Circle's.", next = "BACK", reply = "Many of us did, and some came back wiser than the ones who followed orders. Only write now and then, so I know you're alive.", fx = { align = { order = -1 } } },
         { text = "Which is worse for a druid, Felwood or Silithus?", next = "d_after2" },
         { text = "Can we turn to something else, Dendrite?", next = "BACK" },
@@ -1313,7 +1313,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The druids' trials, to learn their forms, and they go off to the Great Bear Spirit or the sea or wherever they're sent, and come back changed. You'd find them very dull, I imagine, since the Light doesn't ask you to swim with the turtles, but I do enjoy watching your sort try to keep up." } },
       choices = {
-        { text = "Every path has its trials. I respect theirs.", next = "BACK", reply = "They do, and theirs are as hard as any knight's vigil. I'm glad you see it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every path has its trials. I respect theirs.", next = "BACK", reply = "As hard as any knight's vigil, theirs. I'm glad you see it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll stick to my hammer. Turtles hold no wisdom for me.", next = "BACK", reply = "As you like, though the turtle would be offended, if it cared. It once taught a young druid to hold his breath for an hour, which is more than most hammers manage.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1322,7 +1322,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That strength which cannot wait is only noise, which young druids hate hearing almost as much as young warriors do. I've seen a few of your kind sit with the Bear for an afternoon and come back very quiet, and I've never known whether that was good." } },
       choices = {
-        { text = "Patience is a warrior's strength too. The Bear is right.", next = "BACK", reply = "It is, and I'm glad to hear a warrior say so. The Bear will be pleased, in his slow way.", fx = { align = { order = 1 } } },
+        { text = "Patience is a warrior's strength too. The Bear is right.", next = "BACK", reply = "I'm glad to hear a warrior say so. The Bear will be pleased, in his slow way.", fx = { align = { order = 1 } } },
         { text = "Strength that waits loses the fight. The Bear isn't a warrior.", next = "BACK", reply = "Some fights, yes, but not all of them. The Bear has outlasted more warriors than you've met.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Dendrite.", next = "BACK" },
       },
@@ -1363,7 +1363,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Stealth? You'll find nobody in Nighthaven who'll teach it, and the spirit would only yawn at you. The bear's way is to stand where it can be seen and dare the world to move it." } },
       choices = {
-        { text = "Standing in the open has its own courage.", next = "BACK", reply = "It has, and the bear has worn it for longer than any of us. I'm glad you can see it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Standing in the open has its own courage.", next = "BACK", reply = "The bear has worn that courage for longer than any of us. I'm glad you can see it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Courage in the open gets you killed. I'll keep to shadows.", next = "BACK", reply = "Perhaps it does, and I'll not argue with your survival. But the bear will never understand you, I'm afraid.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1441,7 +1441,7 @@ P:NPC {
         { text = "My faith leans to the winds. Does that matter?", next = "winds", when = { race = "Skyborne", class = "DRUID" } },
         { text = "Hamuul taught me. Are the trials the same for tauren?", next = "tauren_dn", when = { race = "Tauren", class = "DRUID" } },
         { text = "Could a priest learn anything from the druids' trials?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would the Great Bear Spirit mind a little stealth?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "Would the Great Bear Spirit really mind a little stealth?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Does the Circle really fear a mage's fire?", next = "xmage", when = { class = "MAGE" } },
         { text = "Is my craft really so unlike a druid's?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What does the Great Bear Spirit say about strength?", next = "xwarcl", when = { class = "WARRIOR" } },
@@ -1466,7 +1466,7 @@ P:NPC {
       },
     },
     fun = {
-      lines = { { id = "f_default", text = "They are, and I'd never say otherwise. But a bear that doesn't know why it's a bear makes a very poor bear." } },
+      lines = { { id = "f_default", text = "The fun part, and I'd never say otherwise. But a bear that doesn't know why it's a bear makes a very poor bear." } },
       choices = {
         { text = "Then the bear must be for something else.", next = "bear" },
         { text = "I'll take your word on bears.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1486,7 +1486,7 @@ P:NPC {
         { id = "w_default", text = "Two trials. First you dive Lake Elune'ara for a shrine bauble that crumbles if you dawdle, and carry it to the Shrine of Remulos, where Tajarri waits. Then you find the two halves of the Pendant of the Sea Lion and join them at the shrine." },
       },
       choices = {
-        { text = "Why a pendant in two halves?", next = "water2" },
+        { text = "Tell me about the pendant in two halves.", next = "water2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1616,7 +1616,7 @@ P:NPC {
       choices = {
         { text = "Every druid keeps coming back to Moonglade, it seems.", next = "d_tele", when = { maxLevel = 19 } },
         { text = "The bear's shape feels heavy and slow on me.", next = "d_bear", when = { maxLevel = 19 } },
-        { text = "Why would a druid of balance want claws?", next = "d_cat", when = { minLevel = 20 } },
+        { text = "Claws, for a druid of balance?", next = "d_cat", when = { minLevel = 20 } },
         { text = "Rebirth frightens me a little, Loganaar.", next = "d_rebirth", when = { minLevel = 20 } },
         { text = "With the travel shape, I hardly need the roads any more.", next = "d_travel", when = { minLevel = 30 } },
         { text = "The dire bear and Innervate. What do they teach?", next = "d_forty", when = { minLevel = 40 } },
@@ -1634,7 +1634,7 @@ P:NPC {
       lines = { { id = "dr_lgt_default", text = "This is where Malfurion first learned the craft from Cenarius, and every druid since has had to stand here at least once to be sure it was real. The Circle taught you Teleport: Moonglade so you'd never have an excuse to stay away. I've noticed that doesn't stop many from trying." } },
       choices = {
         { text = "Then I'll come home often, whatever the world asks.", next = "d_road", reply = "Good, and the lake will be glad of you every time. So will I, though I'll pretend I'm only glad of the company.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The world needs druids out there, not sitting by a lake.", next = "d_road", reply = "It does, and you'll be out there most of your days. But a druid who never comes home forgets what the fighting is for, and I've watched it happen to better druids than either of us.", fx = { align = { order = -1 } } },
+        { text = "The world needs druids out there, not sitting by a lake.", next = "d_road", reply = "You'll be out there most of your days. But a druid who never comes home forgets what the fighting is for, and I've watched it happen to better druids than either of us.", fx = { align = { order = -1 } } },
         { text = "Cenarius taught Malfurion himself, here?", next = "d_tele2" },
         { text = "Back to the road.", next = "d_road" },
       },
@@ -1718,7 +1718,7 @@ P:NPC {
       lines = { { id = "dr_lgm_default", text = "It's a strange shape and a beautiful one, half owl and half something older, and the druids who take it see further into the moon's light than I will. I think some take it because it's easier to stand back and call down the stars than stand in front with claws, and only you know which kind you are." } },
       choices = {
         { text = "I'd take it for the moon's sake, not to stand back.", next = "d_road", reply = "Then the moon will know it, and so will the moonkin of Darkshore, who are very particular about who borrows their shape.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Standing back is wise. Druids who stand in front die.", next = "d_road", reply = "They do, sometimes, and I've buried a few. I'll not argue with you, only ask you to remember who stood in front so you could stand back.", fx = { align = { light = -1 } } },
+        { text = "Standing back is wise. Druids who stand in front die.", next = "d_road", reply = "Sometimes, and I've buried a few. I'll not argue with you, only ask you to remember who stood in front so you could stand back.", fx = { align = { light = -1 } } },
         { text = "Do the tauren take that shape too?", next = "d_moonkin2" },
         { text = "Back to the road.", next = "d_road" },
       },
@@ -1763,7 +1763,7 @@ P:NPC {
       lines = { { id = "dr_lgn_default", text = "They say it to me as well, every time I visit Darnassus, which is why I visit so rarely. They mean that the Circle teaches tauren and doesn't follow the Arch Druid's every word, and I've never thought either of those was softness." } },
       choices = {
         { text = "Our secrets should have stayed with our own people.", next = "d_road", reply = "Perhaps, if secrets kept the forest safe, but they never have. Ashenvale is felled every season whether the tauren know the bear's shape or not.", fx = { align = { order = 1 }, opinion = { druids = "wary" } } },
-        { text = "Teaching the tauren was the wisest thing the Circle did.", next = "d_road", reply = "I think so too, and the Keeper thinks so, and that's company enough for me. Say it in Darnassus, though, and mind the looks you get.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "balance" } } },
+        { text = "Teaching the tauren was the wisest thing the Circle did.", next = "d_road", reply = "I'd stand by it before anyone. Say it in Darnassus, though, and mind the looks you get.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "balance" } } },
         { text = "Back to the road.", next = "d_road" },
       },
     },
@@ -1772,7 +1772,7 @@ P:NPC {
       lines = { { id = "dr_lgta_default", text = "Some will, for a few centuries yet, because ten thousand years of being the only druids in the world makes a people slow to share a bench. You came asking to learn, and you've listened better than half my own students, and the Keeper sees it even when the elders don't." } },
       choices = {
         { text = "Then I'll earn my place, however long they take.", next = "d_road", reply = "You've earned it already, but I know that's not what you meant. Earn it twice, then, and make them ashamed of the first time.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The Earth Mother taught us before any elf did.", next = "d_road", reply = "She did, in her way, and Hamuul says so loudly whenever he visits. Only don't let it harden you, because hardness is the very thing they're waiting to see.", fx = { align = { honor = -1 } } },
+        { text = "The Earth Mother taught us before any elf did.", next = "d_road", reply = "She did, in her way. Only don't let it harden you, because hardness is the very thing they're waiting to see.", fx = { align = { honor = -1 } } },
         { text = "Did the kaldorei truly not want to teach us?", next = "d_tau2" },
         { text = "Back to the road.", next = "d_road" },
       },
@@ -1810,7 +1810,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "It means knowing when to be the storm and when to be the still water, and accepting that you won't always choose right. You shamans speak to the elements, and we become a part of them, but both of us have to listen far more than we speak, and that's the hardest lesson there is." } },
       choices = {
-        { text = "Listening first is the shaman's way too. I agree.", next = "BACK", reply = "It is, and I'm glad our paths meet there. Come and sit by the lake some evening, and we'll see which of us can stay quiet longer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Listening first is the shaman's way too. I agree.", next = "BACK", reply = "Then our paths meet there. Come and sit by the lake some evening, and we'll see which of us can stay quiet longer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements answer strength, not patience.", next = "BACK", reply = "Sometimes, but even strength has to know when to wait. The storm that never rests blows itself out.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1840,7 +1840,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than either will admit, and {pet} seems to know it, the way it settles here. Beasts always do in Moonglade, as if they know how close the grove sits to the Dream." },
       },
       choices = {
-        { text = "A hunter keeps the beast and the wild in balance. That's the way.", next = "BACK", reply = "It is, and there's room on my bench for you and your beast whenever you pass this way.", fx = { align = { order = 1 } } },
+        { text = "A hunter keeps the beast and the wild in balance. That's the way.", next = "BACK", reply = "There's room on my bench for you and your beast whenever you pass this way.", fx = { align = { order = 1 } } },
         { text = "I take what the wild gives, and sometimes more. That's the hunt.", next = "BACK", reply = "Sometimes more is how the wild grows thin, hunter. I'd ask you to watch the herds before you take.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1993,7 +1993,7 @@ P:NPC {
     },
     kin_harsh = {
       lines = {
-        { id = "kh_default", text = "It is, and you're right to say it. I'm old enough to remember that my own people burned the world for the Highborne's pride, and the humans have never done anything half so foolish, so perhaps I should sit with one of them before I judge." },
+        { id = "kh_default", text = "Harsh, and you're right to say it. I'm old enough to remember that my own people burned the world for the Highborne's pride, and the humans have never done anything half so foolish, so perhaps I should sit with one of them before I judge." },
       },
       choices = {
         { text = "Perhaps you should.", next = "BACK", fx = { affinity = 1 } },
@@ -2009,7 +2009,7 @@ P:NPC {
           reply = "Seeds, yes, and they're slow, and some will never come up. The Circle has always been patient with seeds.",
           fx = { align = { light = 1 } } },
         { text = "And while they grow, Ashenvale burns.", next = "BACK",
-          reply = "It does, and I'll not pretend otherwise to someone who's seen it. I've no better answer than seeds, and I've looked for one.",
+          reply = "Burns, yes, and I'll not pretend otherwise to someone who's seen it. I've no better answer than seeds, and I've looked for one.",
           fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2237,7 +2237,7 @@ P:NPC {
         { text = "What strength does the bear see in a healer?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "When should a quiet walker choose to stand?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What can a slow bear teach a mage?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why does the bear not fear what I carry?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Doesn't the bear fear what I carry?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Does my beast know you?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What does the Great Bear mean by strength inside?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What do the spirits say of me?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -2282,7 +2282,7 @@ P:NPC {
       choices = {
         { text = "Am I ready, then?", next = "ready" },
         { text = "(Let the lesson settle.)", next = "BACK", reply = "Good, little one, let it settle like snow on the mountain. The bear will be here when you are ready for the next.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Sometimes weighing both sides is what keeps a bear alive.", next = "BACK", reply = "It is, sometimes, and the bear has weighed many things in its time. But the heart knows when weighing is done.", fx = { align = { honor = -1 } } },
+        { text = "Sometimes weighing both sides is what keeps a bear alive.", next = "BACK", reply = "Sometimes, and the bear has weighed many things in its time. But the heart knows when weighing is done.", fx = { align = { honor = -1 } } },
       },
     },
     ready = {
@@ -2385,7 +2385,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the game, great cat?", next = "game", when = { class = "DRUID" } },
-        { text = "Why teach through play?", next = "play" },
+        { text = "You teach through play?", next = "play" },
         { text = "How is your lesson different from the Bear's?", next = "bear" },
         { text = "The cat is a hunter. Isn't that cruel, for a druid?", next = "cruel", when = { class = "DRUID" } },
         { text = "(Lie in the grass and watch the spirit.)", next = "watch" },
@@ -2521,7 +2521,7 @@ P:NPC {
   start = "hello",
   nodes = {
     d_tele = {
-      lines = { { id = "dr_svt_default", text = "It does that, everyone says so, though I've never felt it, because I've no talent for anything but birds. The good news is that the flight home is gentler, and the old one has never dropped anybody, at least not over land." } },
+      lines = { { id = "dr_svt_default", text = "It does that to most people, though I've never felt it, because I've no talent for anything but birds. The good news is that the flight home is gentler, and the old one has never dropped anybody, at least not over land." } },
       choices = {
         { text = "At least not over land?", next = "d_tele2" },
         { text = "Can we turn to something else, Silva?", next = "BACK" },
@@ -2542,7 +2542,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I think they do, though they've never told me so in words. They grow restless before storms and calm when the lake is still, and you've the same feeling about you as a clear morning, so they're curious, and they're not often curious about anyone." } },
+      lines = { { id = "xhsham_default", text = "Better than I do, though they've never told me so in words. They grow restless before storms and calm when the lake is still, and you've the same feeling about you as a clear morning, so they're curious, and they're not often curious about anyone." } },
       choices = {
         { text = "Then I'll speak gently with them, and leave them be.", next = "BACK", reply = "That's kind of you, and they'll notice, even if they pretend not to. The old one might even bow to you, which she's never once done for me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're just birds. Don't read too much into it.", next = "BACK", reply = "Perhaps, but they've never once been wrong about a storm. I'd rather read too much than too little.", fx = { align = { light = -1 } } },
@@ -2583,7 +2583,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The old one hisses at anyone who smells of the grave, so she'd hiss at a Forsaken and at a few of my own kin besides. The young ones only care whether you've brought them anything to eat, which I think is a better way to judge people." } },
       choices = {
-        { text = "Gentle words with them, then. They deserve kindness.", next = "BACK", reply = "They do, and they'll remember it. Bring them a scrap of fish too, and you'll be friends for life.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Gentle words with them, then. They deserve kindness.", next = "BACK", reply = "They'll remember it, too. Bring them a scrap of fish as well, and you'll be friends for life.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast that hisses at me gets no gentleness.", next = "BACK", reply = "She'll give you none back, either. She's very fair that way.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2643,7 +2643,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'm sorry, but you'll need to stand a little further off, because the birds can smell the fel on you and it makes them very cross." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The birds are restless, but they'll wait for you, as patient as the moon." },
+        { id = "h_again", text = "The birds are restless, but they'll wait for you, as patient as the moon." },
         { id = "h_again2", text = "Rut'theran isn't going anywhere." },
       },
       choices = {
@@ -2652,11 +2652,11 @@ P:NPC {
         { text = "Show me the flight.", next = "BUSINESS", when = { class = "DRUID" } },
         { text = "Do your birds mind a troll or a Forsaken near them?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Has anyone ever tried to steal one?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why do your birds mind the arcane so much?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Do your birds really mind the arcane so much?", next = "xmage", when = { class = "MAGE" } },
         { text = "What exactly do your birds smell on me?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do your birds mind warriors?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Are your hippogryphs curious about my beast?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why will your birds only fly for druids?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Your birds fly only for druids, then?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do your birds sense the spirits?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Teleporting here turned my stomach, Silva.", next = "d_tele", when = { class = "DRUID", maxLevel = 20 } },
         { text = "Do your birds ever carry Horde druids?", next = "d_horde", when = { class = "DRUID" } },
@@ -2729,7 +2729,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_bpw_default", text = "Welcome, yes, and watched, also yes. The Keeper made us welcome and most of the elves have followed him, but there are kaldorei who still count the tauren benches in the glade and frown, and I have found a friendly word and a long patience answer them better than pride." } },
       choices = {
-        { text = "Patience, then. The herd outlasts the storm.", next = "BACK", reply = "It does, little one, and so does the grass the storm flattens. Walk with the Earth Mother, and let them frown.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience, then. The herd outlasts the storm.", next = "BACK", reply = "So does the grass the storm flattens, little one. Walk with the Earth Mother, and let them frown.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We shouldn't have to earn what the Keeper gave freely.", next = "BACK", reply = "No, we shouldn't, and I won't tell you you're wrong. Only remember that a proud bull and a patient one reach the same water, and the patient one arrives less tired.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Bunthen.", next = "BACK" },
       },
@@ -2855,7 +2855,7 @@ P:NPC {
         { id = "h_again2", text = "Wind riders aren't much for conversation, so I'm glad of it." },
       },
       choices = {
-        { text = "Why do the Circle's riders fly for druids alone?", next = "rule" },
+        { text = "The Circle's riders fly for druids alone?", next = "rule" },
         { text = "I'm looking for half of the sea lion's pendant.", next = "pendant", when = { questActive = TODO_QUEST("Trial of the Sea Lion") } },
         { text = "Show me the flight.", next = "BUSINESS", when = { class = "DRUID" } },
         { text = "Does a priest's prayer reach the Earth Mother?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },

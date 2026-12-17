@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Then find its source and burn it out.", next = "BACK", reply = "If we find it, perhaps. But fire is how the Highborne solved their problems, and look at the ruins they left along this shore.", fx = { align = { order = 1 } } },
-        { text = "Some things heal on their own, given time.", next = "BACK", reply = "Spoken like a druid, and Tharnariun would agree. I am older and less patient than he is, I fear.", fx = { align = { order = -1 } } },
+        { text = "Some things heal on their own, given time.", next = "BACK", reply = "Tharnariun would agree with you. I am older and less patient than he is, I fear.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
@@ -223,7 +223,7 @@ P:NPC {
         { text = "How does Auberdine feel about its new allies?", next = "op_ask" },
         { text = "Your people seem divided about outsiders, Elder.", next = "divided" },
         { text = "The land here looks sick.", next = "sick" },
-        { text = "Why trust the Silver Hand?", next = "silverhand", when = { class = "PALADIN" } },
+        { text = "You trust the Silver Hand?", next = "silverhand", when = { class = "PALADIN" } },
         { text = "There are old ruins all along this coast, I've noticed.", next = "ruins" },
         { text = "I keep hearing travellers speak of the Master's Glaive.", next = "glaive" },
         { text = "I'm a paladin, and I'd like to help.", next = "paladin", when = { class = "PALADIN" } },
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. No one survives the Legion alone.", next = "BACK", reply = "No one ever has, though a great many have tried. Say it to Glynda, gently, if you pass her on the beach.", fx = { align = { honor = 1 }, opinion = { alliance = "trust" } } },
-        { text = "Close the harbour. Outsiders bring their wars with them.", next = "BACK", reply = "They do, and they bring their hands to fight them, too. I would rather share a war than face one alone.", fx = { align = { honor = -1 }, opinion = { alliance = "distrust" } } },
+        { text = "Close the harbour. Outsiders bring their wars with them.", next = "BACK", reply = "They bring their hands to fight them, too. I would rather share a war than face one alone.", fx = { align = { honor = -1 }, opinion = { alliance = "distrust" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find the source.", next = "BACK", reply = "Then go with Elune's blessing, and come back to tell me what you find. Begin with the rivers that run down out of the hills.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Felwood's rot is the kaldorei's trouble, not mine.", next = "BACK", reply = "It is, but it will not stay ours for long. The rivers run to every shore.", fx = { align = { light = -1 } } },
+        { text = "Felwood's rot is the kaldorei's trouble, not mine.", next = "BACK", reply = "Ours today, but it will not stay ours for long. The rivers run to every shore.", fx = { align = { light = -1 } } },
         { text = "I've heard Felwood is a sick place.", next = "felwood" },
       },
     },
@@ -304,7 +304,7 @@ P:NPC {
     ruins = {
       lines = { { id = "ru_default", text = "Bashal'Aran to the east and Ameth'Aran to the south were Highborne places before the Sundering. Now demons feed on what magic is left in them, and the Highborne dead still walk there." } },
       choices = {
-        { text = "Why destroy the Highborne relics?", next = "relics" },
+        { text = "You destroyed the Highborne relics?", next = "relics" },
         { text = "I met the spirit at Bashal'Aran.", next = "asterion", when = { questDone = TODO_QUEST("Bashal'Aran") } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -403,7 +403,7 @@ P:NPC {
       lines = { { id = "km_d", text = "So have I, and I will not pretend otherwise. When Nordrassil gave its strength to destroy Archimonde, the gift the Dragon Aspects placed in it went with the blast, and now our people grow old, and sicken, and some of the elders in Auberdine are frightened in a way I have never seen them frightened." } },
       choices = {
         { text = "Mortality makes every season matter. I don't mourn it.", next = "BACK", reply = "Some of us will not learn that in a thousand years, and you have learned it in one.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Our eternity was the price of the world. I'll bear it.", next = "BACK", reply = "Spoken like a Sentinel, and like a kaldorei who knows what a vow is.", fx = { align = { order = 1 } } },
+        { text = "Our eternity was the price of the world. I'll bear it.", next = "BACK", reply = "That is a Sentinel's answer, and a kaldorei's who knows what a vow is.", fx = { align = { order = 1 } } },
         { text = "Is there no way to restore what was lost?", next = "kal_mortal2" },
       },
     },
@@ -484,7 +484,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Ask in the village who needs help, and give it without being asked twice. That is how trust is mended here." },
     },
     spite = {
-      { id = "sp1", text = "I think you came to Darkshore for what you could take from it, and that you will leave it poorer than you found it." },
+      { id = "sp1", text = "You came to Darkshore for what you could take from it, and you will leave it poorer than you found it." },
       { id = "sp_town", when = { grudge = "town" }, text = "I think Auberdine will breathe easier when the boat carries you away, and I am ashamed to say that I will too." },
     },
     _gated = {
@@ -543,7 +543,7 @@ P:NPC {
       { id = "fv_2", text = "Bring me word of anything strange you see on the road north toward Mist's Edge. My Sentinels cannot be everywhere, and the coast is very long." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, and gladly. An elder has many people to look after and few to sit with, and you have been one of the few." },
+      { id = "fr_1", text = "Gladly. An elder has many people to look after and few to sit with, and you have been one of the few." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have done more for Auberdine than many who were born here, {name}, and I count you a friend of the village and of mine." },
     },
     never_told = {
@@ -651,7 +651,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I must believe it, or I am only killing old friends. The fel moss poisons them, and the earth itself suffers for it. Your spirits of the earth must feel that." } },
       choices = {
         { text = "Then I believe you, Terenthis. The sick deserve healing first.", next = "BACK", reply = "Kinder than most, you are. If the Blackwood ever wake from this, I will tell them who spoke for them.", fx = { align = { light = 1 } } },
-        { text = "Mercy for the mad gets Sentinels killed. Defend Auberdine first.", next = "BACK", reply = "It does, sometimes, and I have buried Sentinels for it. Defend Auberdine, then, and I will keep trying.", fx = { align = { light = -1 } } },
+        { text = "Mercy for the mad gets Sentinels killed. Defend Auberdine first.", next = "BACK", reply = "Sometimes, and I have buried Sentinels for it. Defend Auberdine, then, and I will keep trying.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -938,7 +938,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It may, and that is why I watch the tide, for creatures this large do not die without a reason. If something in the deep is killing them, I would rather a paladin knew of it than not." } },
       choices = {
         { text = "Then I'll stand watch with you until we know.", next = "BACK", reply = "The watch will be easier with company, paladin, and the tide will tell us eventually. Bring a cloak, for the nights are cold here.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The sea is the Sentinels' problem, not mine.", next = "BACK", reply = "It is, and they are stretched so thin you can see the gaps from here. I would be grateful for any help at all.", fx = { align = { order = -1 } } },
+        { text = "The sea is the Sentinels' problem, not mine.", next = "BACK", reply = "Theirs, and they are stretched so thin you can see the gaps from here. I would be grateful for any help at all.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, sister.", next = "BACK" },
       },
     },
@@ -990,7 +990,7 @@ P:NPC {
         { text = "What should a priest pray for over these dead creatures?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Could something on this coast threaten Auberdine itself?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does the Sisterhood really tend to rogues as well?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why is the sea casting up dead creatures, Gwennyth?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "The sea keeps casting up dead creatures. Do you know why?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Elune keep you.", next = "END" },
       },
     },
@@ -1127,7 +1127,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I count murloc sign, mostly, and it grows. Your water spirits might tell me where they come from before my Sentinels find out by stepping on one." } },
       choices = {
         { text = "Then I will help you watch the beach, Glynda.", next = "BACK", reply = "My Sentinels will be glad of you, shaman, because the beach grows more dangerous every night. Watch the waterline after moonrise.", fx = { align = { order = 1 } } },
-        { text = "Murlocs are murlocs. Kill them and be done.", next = "BACK", reply = "They are, and I have killed more than I can count. Yet more come every night, and I would like to know why.", fx = { align = { order = -1 } } },
+        { text = "Murlocs are murlocs. Kill them and be done.", next = "BACK", reply = "I have killed more than I can count. Yet more come every night, and I would like to know why.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1168,7 +1168,7 @@ P:NPC {
           text = "You've stood this watch before; I remember you, I think, or someone with your stance. The murlocs have grown bolder since you left, and I don't have anyone left to tell it to who'd understand." },
       },
       choices = {
-        { text = "Facing two ways is a warrior's whole job.", next = "BACK", reply = "It is, and you have learned it faster than most. Take the shore, and I will take the road.", fx = { align = { honor = 1 }, affinity = 2, standing = { auberdine = 1 } } },
+        { text = "Facing two ways is a warrior's whole job.", next = "BACK", reply = "You have learned it faster than most. Take the shore, and I will take the road.", fx = { align = { honor = 1 }, affinity = 2, standing = { auberdine = 1 } } },
         { text = "I'll take the murlocs. Leave the trees to someone else.", next = "BACK", reply = "Then take the murlocs, and I will be grateful. I've no one else to send to the beach tonight.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
@@ -1177,7 +1177,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They need more than I can give them, and most would rather bleed than ask. If you are walking toward Cliffspring or the Blackwood, look in on any Sentinel you pass, whatever she tells you." } },
       choices = {
         { text = "I'll tend any Sentinel I meet, whether she asks or not.", next = "BACK", reply = "They will be grateful, priest, even if not one of them ever says so. Cliffspring is where they need you most.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "If they won't ask, that's their own choice.", next = "BACK", reply = "It is, and it will kill some of them. I wish it were otherwise.", fx = { align = { light = -1 } } },
+        { text = "If they won't ask, that's their own choice.", next = "BACK", reply = "Their choice, and it will kill some of them. I wish it were otherwise.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1198,7 +1198,7 @@ P:NPC {
       },
       choices = {
         { text = "Watch, then. I'll prove you wrong at the murloc camps.", next = "BACK", reply = "Then I will watch, and I would be glad to be wrong. It would make a change.", fx = { align = { honor = 1 } } },
-        { text = "My hands are my own business, Sentinel.", next = "BACK", reply = "They are, until they reach for something they should not. Then they become mine.", fx = { align = { honor = -1 } } },
+        { text = "My hands are my own business, Sentinel.", next = "BACK", reply = "Until they reach for something they should not. Then they become mine.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1208,7 +1208,7 @@ P:NPC {
         { id = "xcl_bfd_default", text = "You've done what the Sentinels couldn't, because Ashenvale takes every bow we have and the Deeps would have swallowed a whole company. I lost two sisters to that water, and I'd have gone in after them myself if anyone had let me, so you'll understand why I'm grateful." },
       },
       choices = {
-        { text = "Your sisters are avenged, Glynda. I'd do it again.", next = "BACK", reply = "They are, and I will tell them so at the shrine tonight. Thank you, {name}, truly.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your sisters are avenged, Glynda. I'd do it again.", next = "BACK", reply = "I will tell them so at the shrine tonight. Thank you, {name}, truly.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I went down for what lay below, not for anyone's vengeance.", next = "BACK", reply = "Your own reasons, and I will thank you anyway. The Deeps are quieter now.", fx = { align = { honor = -1 } } },
         { text = "What sort of foe are the naga, to a Sentinel?", next = "xcl_bfd2" },
       },
@@ -1276,7 +1276,7 @@ P:NPC {
         { id = "xsm_default", text = "Did you think nobody was keeping the account? You told me where the Greymist came ashore, and I let your crates pass. I had one Sentinel on this beach and a hundred murlocs, and a smuggler who knew every cove made better eyes than a sailor who knew none." },
       },
       choices = {
-        { text = "It was a fair bargain, and I'd make it again.", next = "BACK", reply = "It was, and I would make it again, though my sisters still grumble. The beach is safer for it.", fx = { align = { order = -1 } } },
+        { text = "It was a fair bargain, and I'd make it again.", next = "BACK", reply = "I would make it again too, though my sisters still grumble. The beach is safer for it.", fx = { align = { order = -1 } } },
         { text = "I should have been caught. You did Auberdine no favors.", next = "BACK", reply = "Perhaps you should have been, and perhaps I will answer for it yet. But Auberdine is still standing.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Sentinel?", next = "BACK" },
       },
@@ -1317,8 +1317,8 @@ P:NPC {
       big = true,
       lines = { { id = "ks_d", text = "We hold whatever needs holding, {g:brother|sister}, and I will not hear the beach called beneath us. For ten thousand years the Sentinels kept watch while the men slept in the Dream, and when the Legion came back, it was Tyrande's women on the walls, so a beach full of murlocs is not the worst duty I have stood." } },
       choices = {
-        { text = "The druids are awake now. Let them share the watch.", next = "BACK", reply = "They are, and some of them think the watch is theirs again. The High Priestess will decide that, not me.", fx = { align = { order = -1 } } },
-        { text = "The watch is ours. It always was.", next = "BACK", reply = "It is, and I am glad you know it. Elune keep your arm steady.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The druids are awake now. Let them share the watch.", next = "BACK", reply = "Awake, and some of them think the watch is theirs again. The High Priestess will decide that, not me.", fx = { align = { order = -1 } } },
+        { text = "The watch is ours. It always was.", next = "BACK", reply = "Always, and I am glad you know it. Elune keep your arm steady.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1393,10 +1393,10 @@ P:NPC {
     },
     xmage = {
       lines = {
-        { id = "xma_default", text = "It was, and Anaya was of the Highborne, though she was gentler than the rest of them. Her people's magic doomed her city, and I have never known whether to hate it or to wish I understood it." },
+        { id = "xma_default", text = "Anaya was of the Highborne, though she was gentler than the rest of them. Her people's magic doomed her city, and I have never known whether to hate it or to wish I understood it." },
       },
       choices = {
-        { text = "Some power is better left unlearned.", next = "BACK", reply = "It is, and I wish she had never learned it. But she was gentle with it.", fx = { align = { order = 1 } } },
+        { text = "Some power is better left unlearned.", next = "BACK", reply = "I wish she had never learned it. But she was gentle with it.", fx = { align = { order = 1 } } },
         { text = "Magic didn't doom her. The ones who misused it did.", next = "BACK", reply = "They did, and she was not one of them. But it doomed her all the same.", fx = { align = { order = -1 } } },
         { text = "Who was Anaya?", next = "anaya" },
       },
@@ -1416,7 +1416,7 @@ P:NPC {
         { id = "wce_default", text = "I did fight, warrior, at the end, with a druid's claws and a heart that was already breaking. Fighting did not save Ameth'Aran; it only meant I was alive to grieve it, and some nights that feels like the worse fate." },
       },
       choices = {
-        { text = "Fighting was still right, even if it failed.", next = "BACK", reply = "It was, and I would fight again. But I would rather have saved her.", fx = { align = { honor = 1 } } },
+        { text = "Fighting was still right, even if it failed.", next = "BACK", reply = "I would fight again. But I would rather have saved her.", fx = { align = { honor = 1 } } },
         { text = "Then maybe you should have fled with her.", next = "BACK", reply = "Perhaps I should have, and I think of it every night. But I could not leave Ameth'Aran.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "I'm sorry.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
@@ -1504,7 +1504,7 @@ P:NPC {
     found = {
       lines = { { id = "fo_default", text = "I woke from the long sleep and wandered these woods in a daze, and my feet took me to the ruins of Ameth'Aran. She was there, haunting the place where she died." } },
       choices = {
-        { text = "Why not free her yourself?", next = "found2" },
+        { text = "Couldn't you have freed her yourself?", next = "found2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1576,7 +1576,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, if you listen, and I'd wager your water spirits hear them better than I do. Rest here tonight and listen for yourself." } },
+      lines = { { id = "xdsham_default", text = "If you listen, and I'd wager your water spirits hear them better than I do. Rest here tonight and listen for yourself." } },
       choices = {
         { text = "I will listen gladly, Shaussiy. Thank you.", next = "BACK", reply = "Then rest, and listen, and the waves will tell you what they told me. Sleep well.", fx = { align = { light = 1 } } },
         { text = "Waves are noise. I prefer silence.", next = "BACK", reply = "You will not sleep well in Auberdine, I am afraid. The waves never stop.", fx = { align = { light = -1 } } },
@@ -1610,13 +1610,13 @@ P:NPC {
       },
       choices = {
         { text = "I'd only warn them, Shaussiy.", next = "BACK", reply = "A kinder soul than most who ask that question. I'll remember it.", fx = { align = { honor = 1 } } },
-        { text = "Seasick folk make careless friends.", next = "BACK", reply = "They do, and the Sentinels make careful enemies. Be careful, please.", fx = { align = { honor = -1 } } },
+        { text = "Seasick folk make careless friends.", next = "BACK", reply = "Perhaps, but the Sentinels make careful enemies. Be careful, please.", fx = { align = { honor = -1 } } },
         { text = "Who stays here, mostly?", next = "guests" },
       },
     },
     xlock = {
       lines = {
-        { id = "xwl_default", text = "You'll have a room, because I don't turn travelers away, but you'll have the one nearest the dock. My other guests are kaldorei, and they can smell what you carry even if they're too polite to say so." },
+        { id = "xwl_default", text = "A room you shall have, because I don't turn travelers away, but it will be the one nearest the dock. My other guests are kaldorei, and they can smell what you carry even if they're too polite to say so." },
         { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "You'll have a room, because I don't turn travelers away, but you'll have the one nearest the dock. My other guests have gone very quiet since your servant came through the door, so if it would please you to keep it in the room, I would count that a kindness." },
       },
       choices = {
@@ -1649,7 +1649,7 @@ P:NPC {
         { id = "xmage_default", text = "A few, mostly humans off the Menethil boat, and they always want to know why there's no portal to Darnassus from here. I tell them it's the kaldorei way to keep the arcane at arm's length, and then I give them tea, because a cup is gentler than an argument." },
       },
       choices = {
-        { text = "Your people are wise to keep their distance.", next = "BACK", reply = "They are, and I am glad you understand. Some of them remember Zin-Azshari, and they still dream of what came through.", fx = { align = { order = 1 } } },
+        { text = "Your people are wise to keep their distance.", next = "BACK", reply = "Some of them remember Zin-Azshari, and they still dream of what came through. I am glad you understand.", fx = { align = { order = 1 } } },
         { text = "Your people's fear of magic is long out of date.", next = "BACK", reply = "Perhaps, but they remember it as though it were yesterday. Please be patient with them.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1712,7 +1712,7 @@ P:NPC {
         { text = "Do warriors come off the boats as green as everyone else?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Is there room for my companion at the inn?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "I'll need a room for the night, and some quiet.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why do your guests sleep so badly here?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Is it true your guests sleep badly here?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do your guests come to any harm on these roads?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do many mages pass through your inn, Shaussiy?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do the waves really sing, Shaussiy?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },

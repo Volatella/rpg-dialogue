@@ -98,7 +98,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Very little, unless it touches their estates or their rents. Is that {pet} trained? Good." },
       },
       choices = {
-        { text = "The kingdom is more than the nobles' estates, my lord.", next = "BACK", reply = "It is, though the chamber prefers not to be reminded. Do come and say so during session; I'd enjoy the faces.", fx = { align = { honor = 1 } } },
+        { text = "The kingdom is more than the nobles' estates, my lord.", next = "BACK", reply = "Much more, though the chamber prefers not to be reminded. Do come and say so during session; I'd enjoy the faces.", fx = { align = { honor = 1 } } },
         { text = "Land is land. Whoever holds it should profit from it.", next = "BACK", reply = "You'd make a fine lord, friend. It's a pity your family wasn't in the right room when the land was handed out.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -409,7 +409,7 @@ P:NPC {
         { text = "I hear you've been polymorphed, Dashel.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Have you ever hunted, Dashel?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you ever ask anyone to pray for you, Fist?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why do you think paladins don't fight, Fist?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "You don't think paladins fight, Fist?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would you really square up against a bear, Fist?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "You'd pick a fight with anything small enough, wouldn't you, Dashel?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you ever listen to anything but your fists, Dashel?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -691,7 +691,7 @@ P:NPC {
     orders = {
       lines = { { id = "o_default", text = "The Stormpikes, mostly, up in Loch Modan. Mountaineers write all the way down here for a Longbeard shield. Makes a dwarf proud." } },
       choices = {
-        { text = "Why yours?", next = "orders_why" },
+        { text = "And what makes yours better?", next = "orders_why" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -922,14 +922,14 @@ P:NPC {
       lines = { { id = "ce_default", text = "Thieves, murderers, insurgents, and a few the House of Nobles would rather keep breathing. Targorr the Dread, for one, a Blackrock executioner sentenced and still waiting.",
         fx = { learn = { "blackrock" } } } },
       choices = {
-        { text = "Why is he still alive?", next = "cells_hold" },
+        { text = "How is he still breathing, after all that?", next = "cells_hold" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cells_hold = {
       lines = { { id = "ch_default", text = "Ask the nobles, because every time the rope's ready, a letter arrives. It's the same with Dextren Ward, who sold Raven Hill's dead to a necromancer, and Darkshire wants his hand." } },
       choices = {
-        { text = "Robbing graves. The dead deserve better.", next = "BACK", reply = "They do, and I'll keep him in the deepest cell I've got until the rope comes. If it comes.", when = { class = "PRIEST" }, fx = { align = { light = 1 } } },
+        { text = "Robbing graves. The dead deserve better.", next = "BACK", reply = "Better than him, certainly. I'll keep him in the deepest cell I've got until the rope comes. If it comes.", when = { class = "PRIEST" }, fx = { align = { light = 1 } } },
         { text = "The dead don't need their bodies, so let the man go.", next = "BACK", reply = "Let him go? The families at Raven Hill would hang me from the canal bridge. No, he stays.", when = { class = "PRIEST" }, fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "night_watch" } } },
         { text = "Whose seal is on those letters, Warden? Or shall I ask your superiors?", tag = "Intimidate", next = "cells_seal",
@@ -970,7 +970,7 @@ P:NPC {
     cells_nerve = {
       lines = {
         { id = "cn_default", text = "Ask the Captain whatever you like, and he'll tell you the Warden of the Stockade follows his orders and the House's, which I do. I'm nervous, not a fool." },
-        { id = "cn_default2", text = "You'll forgive me, but I've been threatened by tougher customers than you this month, and most of them are in a cell. The letters are the House's business, not yours." },
+        { id = "cn_default2", text = "Forgive me, but I've been threatened by tougher customers than you this month, and most of them are in a cell. The letters are the House's business, not yours." },
       },
       choices = {
         { text = "Fine. Something else.", next = "BACK" },

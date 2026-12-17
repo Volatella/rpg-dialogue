@@ -33,7 +33,7 @@ P:NPC {
     },
     x6_comar2 = {
       lines = {
-        { id = "x6_comar2_l0", text = "I think the marsh took her a long while back, an' I think he knows it somewhere he'll not look. There's a lesson in him for a stubborn dwarf, an' I'm not so thick I can't see it, thank ye." },
+        { id = "x6_comar2_l0", text = "The marsh took her a long while back, an' he knows it somewhere he'll not look. There's a lesson in him for a stubborn dwarf, an' I'm not so thick I can't see it, thank ye." },
       },
       choices = {
         { text = "Then don't wait as long as he has.", next = "BACK", reply = "Aye, aye. I heard ye. The traps first, though." },
@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Einar Stonegrip, hunter, an' this is my camp, an' that's the road to Menethil I'll not walk. I trap crocolisks in the marsh an' sell the skins to James Halloran, if someone'll carry them for me." } },
       again = { { id = "h_again", text = "Aye, what else? Speak up, {g:lad|lass}, before the raptors catch our scent again." }, { id = "h_again2", text = "Aye, go on, an' keep yer boots out o' the trap line while ye talk." } },
       choices = {
-        { text = "Why won't you go to Menethil?", next = "why" },
+        { text = "Is it true you won't set foot in Menethil?", next = "why" },
         { text = "How's crocolisk hunting?", next = "crocs" },
         { text = "This crossroads sees a lot of traffic.", next = "road" },
         { text = "Any tips for hunting crocolisks?", next = "hunter", when = { class = "HUNTER" } },
@@ -224,7 +224,7 @@ P:NPC {
         { text = "A good guard trusts his own judgement over any order.", next = "BACK", reply = "That's the sort o' talk Rharen likes, an' ye'll notice he's the one who keeps gettin' in trouble.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Tell me about the Dragonmaw.", next = "dragonmaw" },
         { text = "You and Rharen don't get along?", next = "rharen" },
-        { text = "Why guard this pass?", next = "xpass" },
+        { text = "Is this pass really worth guarding?", next = "xpass" },
         { text = "What's the worst Dragonmaw raid you've seen?", next = "xraid" },
         { text = "I'm a dwarf. I'll stand a watch with you.", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "Do you have family back home?", next = "yfam" },
@@ -361,7 +361,7 @@ P:NPC {
         { text = "Do you think the Dragonmaw will come again?", next = "xdmaw" },
         { text = "What's in the tunnel behind you?", next = "xtunnel" },
         { text = "I'm a dwarf. Pour me one of that stout.", next = "xdwarf", when = { race = "Dwarf" } },
-        { text = "Why don't you go home on leave?", next = "yleave" },
+        { text = "Do you never go home on leave?", next = "yleave" },
         { text = "What do you like about this post?", next = "ylike" },
         { text = "I'm a hunter. Any game near the pass?", next = "BACK", when = { class = "HUNTER" }, reply = "Raptors, all the way up the ridge, and the big crocs down by the river. Bring me a raptor steak and I'll owe ye." },
         { text = "What's the best tale you tell at the fire?", next = "w8_tale" },
@@ -482,7 +482,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I crew the Maiden's Virtue, between here and Theramore across the sea. It's a long haul, but the lady's a good ship, and the captain's fair." } },
-      again = { { id = "h_again", text = "Anything else? These ropes won't coil themselves." } },
+      again = { { id = "h_again", text = "These ropes won't coil themselves, so talk while I work." } },
       choices = {
         { text = "What's Theramore like?", next = "theramore" },
         { text = "Is the crossing dangerous?", next = "danger" },

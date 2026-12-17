@@ -258,7 +258,7 @@ P:NPC {
       },
     },
     sq_hide = {
-      lines = { { id = "sq_hide_d", text = "I do, at night, when the heat's off and the flies have gone to sleep. Basilisk scale is too stiff for a jerkin, but it makes a fine bracer, and it turns a knife better than anything Orgrimmar sends me. I scrape it with a river stone, because a steel blade just slides off." } },
+      lines = { { id = "sq_hide_d", text = "At night, when the heat's off and the flies have gone to sleep. Basilisk scale is too stiff for a jerkin, but it makes a fine bracer, and it turns a knife better than anything Orgrimmar sends me. I scrape it with a river stone, because a steel blade just slides off." } },
       choices = {
         { text = "I'd like a pair of those bracers someday.", next = "BACK", reply = "Then live long enough to come back for them.", fx = { affinity = 1 } },
         { text = "I'd like to ask about something else.", next = "BACK" },
@@ -272,7 +272,7 @@ P:NPC {
       },
     },
     sq_quarter = {
-      lines = { { id = "sq_quarter_d", text = "The Warlord says the same, and that's where it goes first, every piece. He takes what the grunts need and sells me the rest, and I sell it back to them, and everyone pretends that's an efficient way to run a war. It is, more or less, because nobody fights over a dead orc's boots." } },
+      lines = { { id = "sq_quarter_d", text = "Straight to the Warlord, every piece, first thing. He takes what the grunts need and sells me the rest, and I sell it back to them, and everyone pretends that's an efficient way to run a war. It is, more or less, because nobody fights over a dead orc's boots." } },
       choices = {
         { text = "Order keeps the peace, even over boots.", next = "BACK", reply = "It does. Kargath has enough fights without starting them over the dead.", fx = { affinity = 1 } },
         { text = "Let me ask about something different.", next = "BACK" },
@@ -293,7 +293,7 @@ P:NPC {
         { text = "A good blade sold at a fair price comes back as a customer.", next = "BACK", reply = "Exactly. The dead don't buy twice, so I sell things that keep them alive.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell junk to the doomed ones. They won't be back to complain.", next = "BACK", reply = "How practical of you. I won't do it, but I'll admit the thought is very tidy.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "And the soldiers? Do they buy?", next = "kargath_force" },
-        { text = "Why leave Orgrimmar for this?", next = "kargath_why" },
+        { text = "Orgrimmar wasn't enough for you?", next = "kargath_why" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -352,7 +352,7 @@ P:NPC {
           text = "One of the Forsaken, and the heat doesn't bother you, I suppose, since you don't sweat. You still need armor, though, because the Dark Irons still have axes." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it quick; it's hot." },
+        { id = "h_again", text = "Make it quick; it's hot." },
         { id = "h_again2", text = "Make it worth the shade you're standing in." },
         { id = "h_again3", text = "Get into the shade while you talk." },
       },
@@ -372,7 +372,7 @@ P:NPC {
     },
 
     w9_size = {
-      lines = { { id = "w9_size_d", text = "I do, and I'm usually right. One look tells me who'll be back next week for a new blade, and who'll be a name the scouts mention once and never again, and I sell to both the same, but I don't let myself get fond of the second kind." } },
+      lines = { { id = "w9_size_d", text = "Can't help it, and I'm usually right. One look tells me who'll be back next week for a new blade, and who'll be a name the scouts mention once and never again, and I sell to both the same, but I don't let myself get fond of the second kind." } },
       choices = {
         { text = "Which kind am I?", next = "w9_size2" },
         { text = "That's a cold way to run a stall.", next = "w9_size2" },
@@ -409,7 +409,7 @@ P:NPC {
       big = true,
       lines = { { id = "ha_default", text = "Haggling is a game, and I have no time for games where slow people die. My price is fair. If you don't like it, the next merchant is a day's walk in any direction. Enjoy the walk." } },
       choices = {
-        { text = "A fair price for everyone. That's honest trade.", next = "BACK", reply = "It is, and you'd be surprised how few people see it that way. Buy what you need and keep your coin for the road.", fx = { align = { honor = 1 } } },
+        { text = "A fair price for everyone. That's honest trade.", next = "BACK", reply = "You'd be surprised how few people see it that way. Buy what you need and keep your coin for the road.", fx = { align = { honor = 1 } } },
         { text = "No other merchant? Then you could charge double.", next = "BACK", reply = "I could, and then nobody would trust my prices again. A fair price is how I stay in business when the road gets dangerous.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

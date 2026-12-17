@@ -235,7 +235,7 @@ P:Views { topic = "scarlet_monastery", views = {
 -- Raleigh the Devout.
 P:Views { topic = "raleigh", views = {
   { id = "brave", text = "Walking away from the Crusade took more courage than staying.", fx = { opinion = { raleigh = "respect" }, trait = { honest = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "I think so too. He saw what they did in the cellars, and he couldn't pretend after that.", fx = { affinity = 1 } },
+    { id = "a", text = "Courage is the word for it. He saw what they did in the cellars, and he couldn't pretend after that.", fx = { affinity = 1 } },
     { id = "b", text = "It did, and it costs him still. Plenty in Southshore call him a deserter behind his back." },
   } },
   { id = "deserter", text = "He swore an oath and broke it, so he's a deserter however he dresses it.", fx = { opinion = { raleigh = "distrust" }, trait = { stern = 1 }, align = { light = -1, order = 1 } }, replies = {
@@ -311,7 +311,7 @@ P:Views { topic = "camping", views = {
     { id = "b", text = "Ha! There's a sensible soul, and innkeepers would like more of you about." },
   } },
   { id = "share", text = "A shared fire makes friends of strangers, and it's the best part of the road.", fx = { opinion = { camping = "admire" }, trait = { generous = 1 } }, replies = {
-    { id = "a", text = "You'll hear better stories round that fire than in any tavern in the jungle, and if you bring something for the pot, you're welcome to sit.", fx = { affinity = 1 } },
+    { id = "a", text = "The best stories in the jungle are told round a fire, not in a tavern, and if you bring something for the pot, you're welcome to sit.", fx = { affinity = 1 } },
     { id = "b", text = "Friends, or a knife in the night. Pick your fire carefully, and you'll mostly get the first." },
   } },
 } }
@@ -492,7 +492,7 @@ P:Views { topic = "stonemasons", views = {
 P:Views { topic = "the_stockade", views = {
   { id = "order", text = "Criminals belong behind bars. The Stockade does its job.", fx = { opinion = { the_stockade = "trust" }, trait = { stern = 1 }, align = { order = 1 } }, replies = {
     { id = "a", text = "When the bars hold, aye. The prisoners have taken the place over, so the job's half done at best." },
-    { id = "b", text = "It does, mostly, for the poor ones. The rich ones never seem to arrive at all." },
+    { id = "b", text = "For the poor ones, mostly. The rich ones never seem to arrive at all." },
   } },
   { id = "riot", text = "A prison run by its own prisoners. Stormwind should be ashamed.", fx = { opinion = { the_stockade = "scorn" }, trait = { witty = 1 }, align = { order = -1 } }, replies = {
     { id = "a", text = "Warden Thelwater is, I'd guess, though he'd never say it. Bazil Thredd, the Defias ringleader, runs those halls now.", fx = { affinity = 1 } },
@@ -508,7 +508,7 @@ P:Views { topic = "the_stockade", views = {
 P:Views { topic = "valley_of_heroes", views = {
   { id = "proud", text = "Lothar and the Alliance's heroes in stone at the gate stir the blood.", fx = { align = { order = 1 }, opinion = { valley_of_heroes = "admire" }, trait = { proud = 1 } }, replies = {
     { id = "a", text = "It's meant to, and it works. Every recruit straightens up walking past Lothar's statue.", fx = { affinity = 1 } },
-    { id = "b", text = "It does, though the heroes themselves would rather we remembered why they fought than how they looked." },
+    { id = "b", text = "Stirs mine, though the heroes themselves would rather we remembered why they fought than how they looked." },
   } },
   { id = "statues", text = "Statues are cheap. I'd rather they'd paid the stonemasons.", fx = { align = { order = -1 }, opinion = { valley_of_heroes = "scorn" }, trait = { witty = 1 } }, replies = {
     { id = "a", text = "Ha! Don't say that in front of General Marcus Jonathan. He takes his statues very seriously." },

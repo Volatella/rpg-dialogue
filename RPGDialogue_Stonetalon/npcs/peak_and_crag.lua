@@ -50,7 +50,7 @@ P:NPC {
       },
       choices = {
         { text = "Who buys supplies this high up?", next = "buyers" },
-        { text = "Why throwing knives?", next = "knives" },
+        { text = "Throwing knives, of all weapons?", next = "knives" },
         { text = "What's the trouble below?", next = "trouble" },
         { text = "Let me see your supplies.", next = "BUSINESS" },
         { text = "Hippogryphs carry everything up here?", next = "hippo" },
@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "His powder will stop the goblins faster.", next = "BACK", reply = "Faster, perhaps, but the mountain will remember every blast. I'll sell him what he needs, and pray the trees forgive us both.", fx = { align = { order = -1 } } },
-        { text = "The druids' way is slower, but it's the right one.", next = "BACK", reply = "It is, and it's the way of the kaldorei. Elune taught us patience long before any gnome taught anyone powder.", fx = { align = { order = 1 } } },
+        { text = "The druids' way is slower, but it's the right one.", next = "BACK", reply = "The way of the kaldorei, too. Elune taught us patience long before any gnome taught anyone powder.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
         { text = "Is that soot on your white cloth?", next = "il_soot" },
         { text = "Which pieces did you make?", next = "made" },
         { text = "Does cloth really stop a blade?", next = "blade" },
-        { text = "Why sell up here?", next = "why" },
+        { text = "How did you come to sell up here?", next = "why" },
         { text = "Let me see your armour.", next = "BUSINESS" },
         { text = "Who buys your cloth, besides the priestesses?", next = "buyers" },
         { text = "Darnassus sends cloth this far?", next = "darnassus" },
@@ -225,7 +225,7 @@ P:NPC {
     },
     il_soot = {
       lines = {
-        { id = "il_soot_l1", narr = "She holds a pale robe up to the light and frowns at the hem.", text = "It is, and it comes up from Windshear Crag every time the wind turns west. The goblins burn the old trees to feed their machines, and the smoke climbs all the way up here to settle on my whitest silk. I wash it out each morning, and each evening it is grey again." },
+        { id = "il_soot_l1", narr = "She holds a pale robe up to the light and frowns at the hem.", text = "Soot, and it comes up from Windshear Crag every time the wind turns west. The goblins burn the old trees to feed their machines, and the smoke climbs all the way up here to settle on my whitest silk. I wash it out each morning, and each evening it is grey again." },
       },
       choices = {
         { text = "How do you get soot out of silk?", next = "il_so_wash" },
@@ -351,7 +351,7 @@ P:NPC {
       choices = { { text = "Practical Sentinels. Something else.", next = "BACK" } },
     },
     darnassus = {
-      lines = { { id = "dn_default", text = "It does, by way of Auberdine and Astranaar, and it costs three times what it did in Darnassus by the time it gets here. The weavers there make it fine and thin, for a city under Teldrassil's leaves, not for a mountain where the wind takes your skin off." } },
+      lines = { { id = "dn_default", text = "By way of Auberdine and Astranaar, and it costs three times what it did in Darnassus by the time it gets here. The weavers there make it fine and thin, for a city under Teldrassil's leaves, not for a mountain where the wind takes your skin off." } },
       choices = {
         { text = "Then why buy it at all?", next = "darnassus2" },
         { text = "Fine and thin has its place, surely.", next = "darnassus2" },
@@ -517,7 +517,7 @@ P:NPC {
         { id = "ve_default", text = "Long shifts, short pay, and fines for everything, including breathing too loud near the foreman. They dock you for lunch, they dock you for broken picks, and they dock you for getting eaten, which I always thought was a bit much." },
       },
       choices = {
-        { text = "Why not just leave?", next = "venture_leave" },
+        { text = "Can't you just walk away?", next = "venture_leave" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -850,7 +850,7 @@ P:NPC {
       choices = { { text = "That's good counsel. Something else.", next = "BACK" } },
     },
     hawk = {
-      lines = { { id = "hk_default", text = "I think so, given time. I've kept her in a cool place out of the wind, and I give her water with crushed silverleaf in it, which a druid in Moonglade taught me eases the breath. She tried her wings this morning and fell, and then she tried again." } },
+      lines = { { id = "hk_default", text = "Given time, yes. I've kept her in a cool place out of the wind, and I give her water with crushed silverleaf in it, which a druid in Moonglade taught me eases the breath. She tried her wings this morning and fell, and then she tried again." } },
       choices = {
         { text = "Then she has courage.", next = "hawk2" },
         { text = "Silverleaf in water? I'd not have known.", next = "hawk2" },
@@ -940,7 +940,7 @@ P:NPC {
         { text = "What do you do when the goblins come near?", next = "ygob" },
         { text = "Do you have sisters?", next = "ysisters" },
         { text = "What do you do when a mortal cuts one of your trees?", next = "w5_cut" },
-        { text = "Why is Mirkfallon Lake so murky?", next = "x8_lake" },
+        { text = "Was Mirkfallon Lake always this murky?", next = "x8_lake" },
         { text = "What do you think of the tauren at Sun Rock?", next = "x8_tauren" },
         { text = "I'll go gently through your woods.", next = "END" },
       },

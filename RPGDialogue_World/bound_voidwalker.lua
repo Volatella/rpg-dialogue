@@ -518,7 +518,7 @@ P:Pool {
       big = true,
       narr = "Its gaze drops to the bag at your hip, where the shards click together when you walk.",
       lines = {
-        { id = "dsh_default", text = "It does, master. Somebody died so that I could come back to you, and you carried what was left of them until you needed it. I am made of nothing, but every time you call me, I am made of a little bit of someone." },
+        { id = "dsh_default", text = "One shard, master, and one life. Somebody died so that I could come back to you, and you carried what was left of them until you needed it. I am made of nothing, but every time you call me, I am made of a little bit of someone." },
       },
       choices = {
         { text = "They were enemies. Their souls are mine to spend.", next = "BACK", reply = "Then spend them, master, and I will try to be worth the price, though nobody ever asks the shard.", fx = { align = { light = -1 }, trait = { stern = 1 } } },

@@ -89,7 +89,7 @@ P:NPC {
           text = "A paladin. This place stinks of grave-dirt and worse, and I'd welcome anyone who can push back against it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The council reconvenes shortly, more's the pity." },
+        { id = "h_again", text = "The council reconvenes shortly, more's the pity." },
         { id = "h_again2", text = "I'd rather talk to you than to them." },
       },
       choices = {
@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Everything. Who should pay for the Watch, whether to write to Stormwind again, whose turn it is to speak. Meanwhile something in the woods is taking our people, and we argue about the agenda." },
       },
       choices = {
-        { text = "Why not act without them?", next = "council_act" },
+        { text = "Couldn't you act without them?", next = "council_act" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

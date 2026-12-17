@@ -70,7 +70,7 @@ P:NPC {
       },
       choices = {
         { text = "You knew Zalazane before the madness, didn't you?", next = "dd_zalazane", when = { questDone = TODO_QUEST("Zalazane") } },
-        { text = "Why won't you take an apprentice?", next = "apprentice" },
+        { text = "You've never taken an apprentice?", next = "apprentice" },
         { text = "You fought beside Sen'jin?", next = "senjin" },
         { text = "What do you need from the beaches?", next = "solvent" },
         { text = "Tell me about the loa idols.", next = "idols", when = { minLevel = 7 } },
@@ -250,7 +250,7 @@ P:NPC {
     },
     dd_raptors = {
       lines = {
-        { id = "dd_rp_default", text = "They are, and that be good for the caravans, but a hunter should keep his eye on the balance. Kill all the raptors and the boars run wild, and then Torka at Razor Hill complain the boars be eating his cactus." },
+        { id = "dd_rp_default", text = "Thinning, and that be good for the caravans, but a hunter should keep his eye on the balance. Kill all the raptors and the boars run wild, and then Torka at Razor Hill complain the boars be eating his cactus." },
       },
       choices = {
         { text = "Better boars on the road than raptors at the gate.", next = "BACK", reply = "True enough, mon, a boar never take a child off the beach. I just say it so you know the land keeps its own books.", fx = { align = { order = -1 } } },
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "The Bloodtalon raptors on the road are thinning out.", next = "dd_raptors", when = { killed = { name = "Bloodtalon", min = 20 } } },
-        { text = "Why do you need tiger furs?", next = "prey" },
+        { text = "Tiger furs? Is the village short of something?", next = "prey" },
         { text = "What's wrong with the north road?", next = "road" },
         { text = "How do you know when to stop hunting?", next = "cull" },
         { text = "Who else works hides on this shore?", next = "others" },
@@ -306,7 +306,7 @@ P:NPC {
       lines = { { id = "rd_default", text = "Spiders, mon, nestin' along the road to Razor Hill. We see fewer travelers comin' south these days, and the scorpids never be fun, but at least a scorpid do not wait for you in the bushes." } },
       choices = {
         { text = "I'll clear the road.", next = "road_more" },
-        { text = "Why not send the village hunters?", next = "road_more" },
+        { text = "Can't the village hunters see to it?", next = "road_more" },
       },
     },
     road_more = {
@@ -334,7 +334,7 @@ P:NPC {
       },
     },
     cull_more = {
-      lines = { { id = "cum_default", text = "I do, mon, by countin' tracks at the waterholes every new moon, and Master Gadrin when I ask him. The orcs in the valley do not count, and the boars up there be gettin' thin because of it." } },
+      lines = { { id = "cum_default", text = "Den count, mon. I do it by tracks at the waterholes every new moon, and ask Master Gadrin when I'm unsure. The orcs in the valley do not count, and the boars up there be gettin' thin because of it." } },
       choices = {
         { text = "That's careful work.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -441,7 +441,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes your gauntlets brutal?", next = "gauntlets" },
-        { text = "Why satyr hooves?", next = "hooves", when = { minLevel = 25 } },
+        { text = "Satyr hooves? What are they for?", next = "hooves", when = { minLevel = 25 } },
         { text = "How do you know Thun'grim Firegaze?", next = "thungrim" },
         { text = "Do the spirits really tell you things, Ula'elek?", next = "spirits" },
         { text = "I'm a warrior. Make me something worth wearing.", next = "xwar", when = { class = "WARRIOR" } },

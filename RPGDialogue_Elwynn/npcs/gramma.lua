@@ -50,7 +50,7 @@ P:NPC {
       },
     },
     op_alliance_1 = {
-      lines = { { id = "op_alliance_r1", text = "I suppose that's so, and Bernice's husband would have said the same, because he went proud. I only wish the Alliance had sent him home again." } },
+      lines = { { id = "op_alliance_r1", text = "I suppose that's so, and Bernice's husband went proud, right enough. I only wish the Alliance had sent him home again." } },
       choices = { { text = "Let me take this another way, Gramma.", next = "BACK" } },
     },
     op_alliance_2 = {
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair enough. Let's talk of something else.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Sacks get lighter if you set them down.", next = "BACK", reply = "They do, dear, and I've set a few down already. The rest I'm keeping for my own reasons.", fx = { trait = { kind = 1 }, align = { light = 1 } } },
+        { text = "Sacks get lighter if you set them down.", next = "BACK", reply = "I've set a few down already, dear. The rest I'm keeping for my own reasons.", fx = { trait = { kind = 1 }, align = { light = 1 } } },
         { text = "Some grudges are worth keeping, Gramma.", next = "BACK", reply = "I'd have said so too, once. Come back and tell me that when you're my age.", fx = { align = { light = -1 } } },
         { text = "You can set a little of it down here, Gramma.", tag = "Persuade", next = "why_sack",
           check = { pass = { any = { { disposition = { min = 68 } }, { class = "PRIEST" }, { questDone = TODO_QUEST("The Escape") } } } },

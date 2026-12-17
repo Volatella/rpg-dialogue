@@ -53,7 +53,7 @@ P:NPC {
         { id = "h_again2", text = "Say more." },
       },
       choices = {
-        { text = "Why did Bolder'ok leave the Twilight's Hammer?", next = "left" },
+        { text = "Is it true Bolder'ok walked away from the Twilight's Hammer?", next = "left" },
         { text = "An ogre clan joining the Horde is a strange thing.", next = "horde" },
         { text = "Who is Jom-jom?", next = "jomjom" },
         { text = "Where do the Twilight ogres live now?", next = "kroldok" },
@@ -297,7 +297,7 @@ P:NPC {
       },
       choices = {
         { text = "Who was your friend?", next = "friend" },
-        { text = "Why did you go alone?", next = "alone" },
+        { text = "You went alone?", next = "alone" },
         { text = "Bolder'ok must be a fine place for an ogre.", next = "home" },
         { text = "You must miss the Twilight's Hammer a little.", next = "twilight" },
         { text = "I'll get you home, Jom-jom.", next = "END", when = { questBefore = TODO_QUEST("Jom-Jom's Escape") } },

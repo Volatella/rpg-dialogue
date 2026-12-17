@@ -74,7 +74,7 @@ P:NPC {
       choices = { { text = "Let us speak of something else.", next = "BACK" } },
     },
     both = {
-      lines = { { id = "bo_default", text = "They do, and they glare at one another across the lake and then go quietly about their business. I have come to think the Riverbends, who live among us, do more for peace by baking bread for an elf than all the envoys in Darnassus." } },
+      lines = { { id = "bo_default", text = "Both, and they glare at one another across the lake and then go quietly about their business. I have come to think the Riverbends, who live among us, do more for peace by baking bread for an elf than all the envoys in Darnassus." } },
       choices = { { text = "Let us speak of something else.", next = "BACK" } },
     },
     ylong = {
@@ -113,7 +113,7 @@ P:NPC {
       },
     },
     plant2 = {
-      lines = { { id = "pl2_default", text = "They do, in the Stormrage Barrow Dens, walking the Dream while their bodies rest, and the soil must be kept sound above them. As for the Riverbends, Moren says the flowers remind him of Mulgore in spring. I am glad to grow them, though I have never seen Mulgore." } },
+      lines = { { id = "pl2_default", text = "Druids sleep in the Stormrage Barrow Dens, walking the Dream while their bodies rest, and the soil must be kept sound above them. As for the Riverbends, Moren says the flowers remind him of Mulgore in spring. I am glad to grow them, though I have never seen Mulgore." } },
       choices = {
         { text = "I'm a druid. I'll tread softly over the barrows.", next = "BACK", reply = "You understand already what most visitors never do. Elune keep you.", when = { class = "DRUID" } },
         { text = "I'd like to talk about something else, Celes.", next = "BACK" },
@@ -206,7 +206,7 @@ P:NPC {
       },
     },
     mv_be_free = {
-      lines = { { id = "mvbf_default", text = "Spoken like a child of the plains! I let him run sometimes, on the far side of the lake where no one is watching. But I always come home before moonset, because a bear who forgets his way home is only a bear." } },
+      lines = { { id = "mvbf_default", text = "Ha! The plains are in you! I let him run sometimes, on the far side of the lake where no one is watching. But I always come home before moonset, because a bear who forgets his way home is only a bear." } },
       choices = {
         { text = "Then I hope he always finds it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let us talk of something else.", next = "BACK" },

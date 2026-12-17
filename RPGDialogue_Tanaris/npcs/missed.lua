@@ -38,7 +38,7 @@ P:NPC {
         { id = "h_again2", text = "The elixir still holds you here, so make use of it." },
       },
       choices = {
-        { text = "Why do you linger here, instead of moving on?", next = "ga_linger" },
+        { text = "What keeps you lingering here, instead of moving on?", next = "ga_linger" },
         { text = "Donova Snowden sent me about Linken's sword.", next = "sword", when = { any = { { questActive = TODO_QUEST("Meet at the Grave") }, { questActive = TODO_QUEST("A Grave Situation") }, { questDone = TODO_QUEST("A Grave Situation") } } } },
         { text = "Why can only the dead see you?", next = "seen" },
         { text = "How did you die?", next = "died" },
@@ -150,7 +150,7 @@ P:NPC {
     where = {
       lines = { { id = "w_default", text = "In the graveyard at Gadgetzan there is one stone that does not sit like the rest, and nobody lies beneath it. Go to that gravestone, and look under it for what the sword is wanting." } },
       choices = {
-        { text = "Why tell me, after keeping it so long?", next = "whytell" },
+        { text = "You've kept it so long. What changed?", next = "whytell" },
         { text = "Let me ask you another question.", next = "BACK" },
       },
     },
@@ -283,7 +283,7 @@ P:NPC {
         { id = "h_again2", text = "Talking doesn't count as work!" },
       },
       choices = {
-        { text = "Why this island?", next = "island" },
+        { text = "How did you settle on this island?", next = "island" },
         { text = "Isn't it dangerous out here alone?", next = "danger" },
         { text = "Don't you miss your work?", next = "work" },
         { text = "How did you end up here?", next = "y_hist" },

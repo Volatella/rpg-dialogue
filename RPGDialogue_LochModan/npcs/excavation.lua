@@ -60,7 +60,7 @@ P:NPC {
         { id = "h_again3", text = "Anythin' else, friend? Mind the ledger, for that wet patch is a trogg's footprint an' I've no' had the heart tae wipe it off." },
       },
       choices = {
-        { text = "Why has the dig slowed?", next = "troggs" },
+        { text = "What's slowed the dig?", next = "troggs" },
         { text = "What are you digging for, anyway?", next = "dig" },
         { text = "What's Prospector Ironband like to work for?", next = "ironband" },
         { text = "Tell me about these carved idols.", next = "idols" },
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "Your people's history is worth bleeding for.", next = "BACK", reply = "Ye say that like someone who's never had tae write the letter home. Still, I'll take it, for I believe it too, on the quiet days.", fx = { align = { honor = 1 } } },
-        { text = "No ruin is worth a dwarf's life.", next = "BACK", reply = "No, it isnae, an' I'd have said the same last week, before the cookfire went up. Trouble is, the ruin doesnae care what any of us think a life's worth.", fx = { align = { honor = -1 } } },
+        { text = "No ruin is worth a dwarf's life.", next = "BACK", reply = "No, it isnae, an' last week I'd have sworn it, before the cookfire went up. Trouble is, the ruin doesnae care what any of us think a life's worth.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "Tell me about the road to the dig.", next = "road" },
         { text = "What happened with Saean?", next = "saean", when = { questDone = TODO_QUEST("Protecting the Shipment") } },
-        { text = "Why does a dig need this much powder?", next = "powder" },
+        { text = "Surely a dig doesn't need this much powder?", next = "powder" },
         { text = "Who's Miran?", next = "miran" },
         { text = "How long have you hauled for the League?", next = "self" },
         { text = "I've moved contraband myself. You learn the tricks.", next = "xrogue", when = { class = "ROGUE" } },

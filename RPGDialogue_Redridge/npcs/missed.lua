@@ -212,7 +212,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Guard Hiett, Lakeshire watch. I keep this post by day and a place on the wall when the horn goes, and of the two I'd choose the wall." } },
       again = {
-        { id = "h_again", text = "Anything else? Make it short." },
+        { id = "h_again", text = "Make it short, if there's more." },
         { id = "h_again2", text = "Speak your piece, {class}." },
       },
       choices = {
@@ -343,7 +343,7 @@ P:NPC {
     q7_bidder = {
       lines = { { id = "q7_bidder_l", text = "A clerk from the Lakeshire town hall who bids on every lot of iron that comes through, never haggles, and pays in exact silver. Took me a month to work out the Magistrate's buyin' nails for that bridge on the quiet." } },
       choices = {
-        { text = "Why on the quiet?", next = "q7_bidder2" },
+        { text = "Quietly? Who's he hiding it from?", next = "q7_bidder2" },
         { text = "Nails for the bridge. Something else.", next = "BACK" },
       },
     },
@@ -366,7 +366,7 @@ P:NPC {
       choices = {
         { text = "An auction's only worth anything if every bid is honest.", next = "BACK", reply = "Honest bids, honest fees, honest Bruisers! Trust is the cheapest overhead a house can buy, pal.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A few fake bids push the price up nicely.", next = "BACK", reply = "Whoa, whoa, not so loud, pal! Shill bidding is a Cartel fine, and fines come outta my cut.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why Three Corners?", next = "why" },
+        { text = "What's so good about Three Corners?", next = "why" },
         { text = "Isn't it dangerous out here, with the gnolls?", next = "gnolls" },
         { text = "Let's see the auctions.", next = "BUSINESS" },
         { text = "What's the Azeroth Commerce Authority, anyway?", next = "aca" },
@@ -504,7 +504,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Steamwheedle Courier, contracted to the Azeroth Commerce Authority, which means I carry their mail and anybody else's who pays. Your letter gets to any mailbox in the kingdom, and the gnolls only got one bag off me this month, which is a personal record." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quick, pal, this bag's heavy and the gnolls can smell parcels." },
+        { id = "h_again", text = "Quick, pal, this bag's heavy and the gnolls can smell parcels." },
       },
       choices = {
         { text = "The gnolls steal the mail?", next = "gnolls" },
@@ -577,7 +577,7 @@ P:NPC {
         { id = "e3_bag_l0", text = "Letters for Lakeshire, a parcel o' seed for some farm in Elwynn that I'm guardin' with my life this time, and a sealed tube for the Magistrate that I'm not allowed to shake. I shook it anyway, pal, and it rattles, so it's either a map or a very small rocket." },
       },
       choices = {
-        { text = "Why aren't you allowed to shake it?", next = "e3_bag2" },
+        { text = "You're not even allowed to shake it?", next = "e3_bag2" },
         { text = "Don't shake it again.", next = "BACK" },
       },
     },

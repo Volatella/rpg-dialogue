@@ -159,7 +159,7 @@ P:NPC {
     },
     leave_law = {
       lines = {
-        { id = "ll_default", text = "It is, and if Stormwind ever sends someone to hang us for it, I'll explain myself on the scaffold. Until then, I'll keep my people alive and leave the law to people who've never been to Stranglethorn." },
+        { id = "ll_default", text = "By army law, yes, and if Stormwind ever sends someone to hang us for it, I'll explain myself on the scaffold. Until then, I'll keep my people alive and leave the law to people who've never been to Stranglethorn." },
       },
       choices = {
         { text = "You did the right thing. The law can bend.", next = "BACK", reply = "I'd like to think so, and I'll keep believing it until someone with a rope tells me otherwise. Thanks for saying it out loud, though, because the men need to hear it now and then.", fx = { align = { order = -1 } } },

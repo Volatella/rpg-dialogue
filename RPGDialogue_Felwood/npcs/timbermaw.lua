@@ -77,7 +77,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "We hunt to eat, as all furbolgs did before the corruption, and we give thanks to the spirits for each kill. Your {pet} smells the Deadwood on the wind, and it does not like them. Beasts know corruption before we do." },
       },
       choices = {
-        { text = "A hunter gives thanks for each kill. That's how it should be.", next = "BACK", reply = "It is, and Grazle is glad you know it. Grazle's mother said the words over every fish, even the small ones.", fx = { align = { light = 1 } } },
+        { text = "A hunter gives thanks for each kill. That's how it should be.", next = "BACK", reply = "Grazle is glad you know it. Grazle's mother said the words over every fish, even the small ones.", fx = { align = { light = 1 } } },
         { text = "Thanks don't fill a belly. I hunt what I need and move on.", next = "BACK", reply = "They do not, but they fill the heart. Grazle hopes you learn that before the spirits stop listening.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -141,7 +141,7 @@ P:NPC {
     },
     dd_friend = {
       lines = {
-        { id = "ddf_default", text = "They do, because you have carried the Deadwood's beads and feathers to us and shown that you know which furbolgs are sick and which are not. Few outsiders learn the difference, and fewer still bother to." },
+        { id = "ddf_default", text = "Because you have carried the Deadwood's beads and feathers to us and shown that you know which furbolgs are sick and which are not. Few outsiders learn the difference, and fewer still bother to." },
       },
       choices = {
         { text = "The Deadwood were your kin. I'm sorry for it.", next = "BACK", reply = "Grazle thanks you. We grieve them as we fight them, and it is good to hear an outsider say so.", fx = { affinity = 1 } },
@@ -184,7 +184,7 @@ P:NPC {
         { text = "Did the same poison I carry corrupt the Deadwood?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Has anyone ever sneaked into Timbermaw Hold?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Can the Deadwood be healed, Grazle, or only fought?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why are honest outsiders so rare at Timbermaw Hold?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Are honest outsiders so rare at Timbermaw Hold?", next = "xapala", when = { class = "PALADIN" } },
         { text = "The Timbermaw must ask something of a stranger who prays.", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "How can a warrior earn the Timbermaw's trust?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "The Timbermaw must hunt, Grazle.", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -587,7 +587,7 @@ P:NPC {
         { text = "If you're so mighty, why are you camped in a ruin?", next = "xmage", when = { class = "MAGE" } },
         { text = "What would the Almighty want stolen?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What would a warlock want with a priest, Niby?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would a great master need a warrior, Niby?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "What would a great master want with a warrior, Niby?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Is that imp really your pet, Niby?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "I can't think what a warlock wants with Felwood, Niby.", next = "xdruid", when = { class = "DRUID" } },
         { text = "Should I point my holy light at you instead, Niby?", next = "xapala", when = { class = "PALADIN" } },
@@ -599,7 +599,7 @@ P:NPC {
         { id = "power_default", text = "Planning is such a small word for it. There are infernal things buried in Felwood that a clever warlock could use, and a clever mortal could fetch them for him." },
       },
       choices = {
-        { text = "Why would I help a warlock?", next = "power2" },
+        { text = "What would I gain by helping a warlock?", next = "power2" },
       },
     },
     power2 = {

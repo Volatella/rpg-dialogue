@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "zz_isles2_l", text = "Some days, when the reports are bad and nobody listens. But a hunter tracks what he can see, and a scholar tracks what's comin', and I'd rather see the silithid comin' than hear about them when they're at the gates." } },
       choices = {
         { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "I keep sayin' it, friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
-        { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "It does, mon, and dat be the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
+        { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "Plenty, mon, and dat be the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "What are the silithid?", next = "silithid" },
         { text = "Who sends you these reports?", next = "reports" },
-        { text = "Why won't the Horde listen to you?", next = "council" },
+        { text = "Does nobody in the Horde listen to you?", next = "council" },
         { text = "What is this place, the Mighty Pen?", next = "pen" },
         { text = "The Circle has seen them in Silithus.", next = "circle", when = { class = "DRUID" } },
         { text = "Nerog doesn't seem to mind you taking up his shop.", next = "zz_nerog" },
@@ -287,7 +287,7 @@ P:NPC {
     test = {
       lines = { { id = "te_default", text = "Bring Orokk two patterned bronze bracers, two bronze greatswords and two sharp claws, so Orokk can see your work and judge it. Then Orokk has more: iron pauldrons, and a breastplate with tusks, and horns that make the enemy afraid." } },
       choices = {
-        { text = "Why sharp claws?", next = "claws" },
+        { text = "Sharp claws on bracers? Is that tradition?", next = "claws" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -350,7 +350,7 @@ P:NPC {
         { id = "x4_names_1", text = "All of them! That one's Stomp, because he walks on everybody, and the grey one's Rain, because she cried the whole first night, and the little one with one white paw is Grass, which my uncle says is a silly name but it isn't." },
       },
       choices = {
-        { text = "Why Grass?", next = "x4_names2" },
+        { text = "Grass? That's his name?", next = "x4_names2" },
         { text = "Those are good tauren names.", next = "x4_names2" },
         { text = "I can't keep track of them all. Something else.", next = "BACK" },
       },
@@ -404,7 +404,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I walk up and down the Drag and through the Valley of Honor all day, because the warriors there are the ones who pretend they don't want a puppy and then buy two. This one's the runt, but she's the bravest, and she bit a grunt yesterday." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Hold still, he's chewing your boot." },
+        { id = "h_again", text = "Hold still, he's chewing your boot. Was there more?" },
         { id = "h_again2", text = "Oh, don't mind that one, he only licks. What did you want to know?" },
       },
       choices = {

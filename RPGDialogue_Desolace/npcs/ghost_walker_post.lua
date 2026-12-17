@@ -218,7 +218,7 @@ P:NPC {
     },
     spirits = {
       lines = {
-        { id = "spirits_d", text = "They are, and they have reason. The centaur take bones from this ground for their trophies, and a kodo whose bones are scattered cannot find its way on, so it walks here and waits for somebody to set things right." },
+        { id = "spirits_d", text = "With reason. The centaur take bones from this ground for their trophies, and a kodo whose bones are scattered cannot find its way on, so it walks here and waits for somebody to set things right." },
       },
       choices = {
         { text = "Then the bones should be brought home.", next = "BACK", fx = { affinity = 1 } },
@@ -323,7 +323,7 @@ P:NPC {
         { text = "Food's food. Doesn't matter where it comes from.", next = "BACK", reply = "It matters when it comes from a long way off and costs a fortune. Pay up.", fx = { align = { honor = -1 } } },
         { text = "How do you get food out here?", next = "supply" },
         { text = "Do the centaur ever come near the post?", next = "hn_centaur" },
-        { text = "Why does nothing grow here?", next = "grey" },
+        { text = "Will nothing grow here at all?", next = "grey" },
         { text = "Is it hard to stay cheerful here?", next = "cheer" },
         { text = "Let me see your food.", next = "BUSINESS" },
         { text = "Who eats at your fire?", next = "post" },
@@ -374,7 +374,7 @@ P:NPC {
     supply_sad = {
       big = true,
       lines = {
-        { id = "ss_default", text = "It is, and the drovers weep, but it's the kodo's right to choose where it dies. A young drover from the Barrens once whipped an old one past the graveyard to finish a run, and Gurda had him sent home." },
+        { id = "ss_default", text = "The drovers weep, but it's the kodo's right to choose where it dies. A young drover from the Barrens once whipped an old one past the graveyard to finish a run, and Gurda had him sent home." },
       },
       choices = {
         { text = "Gurda was right. The kodo chose.", next = "BACK", reply = "She was, and the drovers know it now, and none of them have whipped a kodo past the graveyard since.", fx = { align = { order = -1 } } },
@@ -494,7 +494,7 @@ P:NPC {
           text = "Kireena. I keep the crafters at this post supplied, which isn't many, and I buy what the braves carry back from the camps, which is plenty. Desolace has little that grows, but plenty that can be taken." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm counting spools, and I keep losing my place." },
+        { id = "h_again", text = "I'm counting spools, and I keep losing my place." },
         { id = "h_again2", text = "Be quick, then, for the light's going." },
       },
       choices = {
@@ -516,7 +516,7 @@ P:NPC {
         { id = "w7_price_l1", text = "By the weight, the cut and the smell, in that order, and by who carried it in. A brave who skinned it clean gets my best price, and a goblin who found it already lying in the dust gets a much shorter conversation." },
       },
       choices = {
-        { text = "Why does it matter who carried it?", next = "w7_price2" },
+        { text = "Does it matter who carried it in?", next = "w7_price2" },
         { text = "A hide is a hide. Pay the same for all.", next = "w7_price3" },
         { text = "I had something else on my mind, Kireena.", next = "BACK" },
       },
@@ -550,7 +550,7 @@ P:NPC {
     kodo_bone = {
       lines = { { id = "kodo_bone_d", text = "Needles, hooks, handles and buttons, and powder for the alchemists who come through on their way to Maraudon. The braves won't touch it themselves, because they say the graveyard bones belong to the Earth Mother, so I'm the one who buys and the one who sells." } },
       choices = {
-        { text = "Someone has to do the work nobody likes.", next = "BACK", reply = "I tell myself so, and it's even true some days." },
+        { text = "Someone has to do the work nobody likes.", next = "BACK", reply = "Some days that's even true." },
         { text = "Another question, then.", next = "BACK" },
       },
     },
@@ -599,7 +599,7 @@ P:NPC {
         { id = "lt_default", text = "Not trophies, goods, and there's a difference, because I won't buy anything made of a centaur. Cloth and beads are just cloth and beads, whoever wove them, and leaving them in the dirt honours no one." },
       },
       choices = {
-        { text = "Spoils of war belong to the victors.", next = "BACK", reply = "They do, and the Horde agrees, though I still won't buy anything made from the centaur themselves.", fx = { align = { light = -1 } } },
+        { text = "Spoils of war belong to the victors.", next = "BACK", reply = "The Horde agrees, though I still won't buy anything made from the centaur themselves.", fx = { align = { light = -1 } } },
         { text = "Their things should be left with their dead.", next = "BACK", reply = "Perhaps, but the dead won't wear them, and the living need the thread, so I take what I can use.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

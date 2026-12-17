@@ -36,7 +36,7 @@ P:NPC {
         { text = "A cook should never serve what he wouldn't eat himself.", next = "BACK", reply = "Never! That's the first rule of my kitchen, and the last.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Old meat tastes fine with enough pepper on it.", next = "BACK", reply = "Fine until supper's over, friend. I've seen that pepper trick put a whole table abed.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A full belly and a kind heart. That's good work, Tomas.", next = "BACK", reply = "That's all a cook's after, and it's nice to hear somebody say it. Sit down and I'll fill you a bowl.", fx = { align = { light = 1 } } },
-        { text = "Charge more. Kindness doesn't pay the butcher.", next = "BACK", reply = "Toddrick says the same, every week, and I keep not listening. A hungry man pays in other ways.", fx = { align = { light = -1 } } },
+        { text = "Charge more. Kindness doesn't pay the butcher.", next = "BACK", reply = "Every week someone tells me that, and every week I don't listen. A hungry man pays in other ways.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -53,7 +53,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Barley soup, mushroom pie and a pumpkin mash from the Brackwells' field that the regulars pretend not to like. Toddrick the butcher calls it rabbit food, but the bowls come back empty, so I don't listen to Toddrick." } },
       choices = {
-        { text = "The land gives plenty without killing. Your mash proves it.", next = "BACK", reply = "It does, and I'll tell Toddrick a druid said so. He'll grumble into his cleaver.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "The land gives plenty without killing. Your mash proves it.", next = "BACK", reply = "I'll tell Toddrick a druid said so. He'll grumble into his cleaver.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Hunting is part of the wild too. I'll take the stew.", next = "BACK", reply = "Then the boar stew's your bowl, and it's a good one tonight. Toddrick will be pleased.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -63,7 +63,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Something warm and heavy that stays put, like boar stew with a heel of Kira Songshine's bread. Don't eat the spiced chili before you fight, mind, or you'll regret it at the worst moment." } },
       choices = {
         { text = "A warm stew, then, and I'll mind the chili.", next = "BACK", reply = "Wise choice, and the chili will still be here after. Come back hungry.", fx = { align = { order = 1 } } },
-        { text = "I'll eat whatever's quick and get moving.", next = "BACK", reply = "You'll be hungry again by Fargodeep, and you'll wish you'd sat. Take a roll at least.", fx = { align = { order = -1 } } },
+        { text = "I'll eat whatever's quick and get moving.", next = "BACK", reply = "By Fargodeep you'll be hungry again and wishing you'd sat. Take a roll at least.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Tomas.", next = "BACK" },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Oh, more than anyone, and they never think to bring any with them. I've passed warriors in the Fargodeep fields sitting on a dead kobold with nothing to eat, so I sell them two loaves and walk on." } },
       choices = {
         { text = "I'll carry bread with me from now on.", next = "BACK", reply = "That's the wisest thing a warrior's said to me all week. Two loaves, then?", fx = { align = { order = 1 } } },
-        { text = "I'll find something on the road.", next = "BACK", reply = "You'll find a dead kobold and nothing else, I'm afraid. Take a loaf, at least.", fx = { align = { order = -1 } } },
+        { text = "I'll find something on the road.", next = "BACK", reply = "Out there you'd find a dead kobold and nothing else, I'm afraid. Take a loaf, at least.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -304,7 +304,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Much better, because cold bread on the road to Eastvale is just bread, but warm bread is a reason to stop walking. I'd never ask for a spell outright, mind, since my mother taught me to bake by the hearth and nothing else." } },
       choices = {
-        { text = "Your mother's way is the right way. Keep to the hearth.", next = "BACK", reply = "I think so too, and I'd hate to let her down. Warm bread or cold, it's honest bread.", fx = { align = { order = 1 } } },
+        { text = "Your mother's way is the right way. Keep to the hearth.", next = "BACK", reply = "She'd be glad to hear it, and I'd hate to let her down. Warm bread or cold, it's honest bread.", fx = { align = { order = 1 } } },
         { text = "Times change, Kira. Hire a mage and sell twice as much.", next = "BACK", reply = "Times change, but my mother's recipes don't. I'll keep to the hearth, thanks.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -325,7 +325,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The novices at Northshire, mostly, because the Abbey's bread is so hard you could build a wall with it. Brother Danil says I'm stealing his trade, but he eats two buns every time I visit, so I think he's forgiven me." } },
       choices = {
-        { text = "A little sweetness for the novices is a kindness, Kira.", next = "BACK", reply = "I think so too, and so does Brother Danil, even if he'll not say it. Have a bun.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A little sweetness for the novices is a kindness, Kira.", next = "BACK", reply = "Even Brother Danil sneaks one when he thinks I'm not looking. Have a bun.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Novices should learn to live on hard bread.", next = "BACK", reply = "Danil would agree with you, right up until he's eating my buns. Hard bread builds walls, not novices.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Kira.", next = "BACK" },
       },
@@ -434,7 +434,7 @@ P:NPC {
       },
     },
     guards = {
-      lines = { { id = "gu_default", text = "They do, bless them. If anyone gives me trouble I only have to shout, and a Stormwind guard comes running with his mouth still full of my bread." } },
+      lines = { { id = "gu_default", text = "Bless them, yes. If anyone gives me trouble I only have to shout, and a Stormwind guard comes running with his mouth still full of my bread." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -554,7 +554,7 @@ P:NPC {
         { text = "What would you do if you could go invisible?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "You'll make a fine warrior someday, Bo.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Would you like to be a hunter, Bo?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why do you want to be a paladin, Bo?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What makes you want to be a paladin, Bo?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you want to see me turn into a bear?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do you want to see a little lightning, Bo?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "What's the best thing Argus has made while you watched?", next = "e3_sparks" },

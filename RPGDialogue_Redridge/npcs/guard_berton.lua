@@ -136,7 +136,7 @@ P:NPC {
       },
     },
     delay_freed = {
-      lines = { { id = "df_default", text = "I think a man kept alive for politics is a man who'll be traded for politics. And when he walks, he'll walk straight back up this valley." },
+      lines = { { id = "df_default", text = "A man kept alive for politics is a man who'll be traded for politics. And when he walks, he'll walk straight back up this valley." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },

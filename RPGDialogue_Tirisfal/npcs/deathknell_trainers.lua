@@ -270,7 +270,7 @@ P:NPC {
       },
       choices = {
         { text = "A rogue should never cut the purse of someone who can't spare it.", next = "BACK", reply = "No, and the best of us never have. There's plenty of rich men left to rob in Lordaeron.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A purse is a purse. Rich or poor, I'll take it.", next = "BACK", reply = "You'll take a beggar's last copper and call it skill, and I'll call it something else.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A purse is a purse. Rich or poor, I'll take it.", next = "BACK", reply = "Take a beggar's last copper and call it skill, then, and I'll call it something else.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "What do you teach first?", next = "first" },
         { text = "Do the dead make good rogues?", next = "dead" },
@@ -401,7 +401,7 @@ P:NPC {
         { text = "Fire's my art too, though mine burns from a darker place.", next = "xwarlock", when = { class = "WARLOCK" } },
         { text = "What should a risen mage learn first?", next = "m_first", when = { class = "MAGE" } },
         { text = "Will you teach me to turn people into sheep?", next = "m_poly", when = { class = "MAGE", minLevel = 6 } },
-        { text = "Why would the dead bother conjuring water?", next = "m_water", when = { class = "MAGE" } },
+        { text = "Do the dead even need conjured water?", next = "m_water", when = { class = "MAGE" } },
         { text = "They let me into Dalaran, once. I studied there.", next = "m_inside", when = { class = "MAGE", race = "Scourge" } },
         { text = "Compare notes with me, then. Ask anything.", next = "m_troll", when = { class = "MAGE", race = "Troll" } },
         { text = "Farewell.", next = "END" },
@@ -494,7 +494,7 @@ P:NPC {
     first = {
       lines = { { id = "f_default", text = "Fire, because it's honest and it shows you your mistakes right away, usually on your sleeve. Frost comes after, once you've learned patience, and the newly risen have little else, having nowhere to be." } },
       choices = {
-        { text = "Why does frost need patience?", next = "frost" },
+        { text = "What does frost ask of a mage, then?", next = "frost" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

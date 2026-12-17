@@ -210,7 +210,7 @@ P:NPC {
         { text = "Yes. I know that feeling, and I hate it.", next = "BACK", when = { race = "Scourge" }, reply = "You know why I watch Theresa, then. We're the ones who remember what the back of the mind feels like." },
         { text = "Never. I can't imagine it.", next = "BACK", reply = "Good. I hope you never have to, and I hope you remember it happens to people who never imagined it either.", fx = { trait = { honest = 1 } } },
         { text = "Once, in a way, under orders I hated.", next = "BACK", reply = "That's a smaller thing, but it's the same shape. You'll know the small part at the back, then, that keeps watching.", fx = { trait = { reserved = 1 } } },
-        { text = "Why does it matter how I answer?", next = "x3_ask2" },
+        { text = "Does it matter how I answer?", next = "x3_ask2" },
       },
     },
     x3_ask2 = {
@@ -456,9 +456,9 @@ P:NPC {
       },
     },
     lf_stance = {
-      lines = { { id = "lf_st_default", text = "I think a door is a promise, and a thief is the fellow who checks whether it was kept. The Dark Lady's people call it intelligence work now and pay for it, which takes some of the shine off." } },
+      lines = { { id = "lf_st_default", text = "A door is a promise, and a thief is the fellow who checks whether it was kept. The Dark Lady's people call it intelligence work now and pay for it, which takes some of the shine off." } },
       choices = {
-        { text = "A thief's still a thief, whoever pays him.", next = "BACK", reply = "Spoken like someone who has never been paid well. I envy you a little.", fx = { align = { honor = 1 } } },
+        { text = "A thief's still a thief, whoever pays him.", next = "BACK", reply = "Whoever pays him? Then you've clearly never been paid well. I envy you a little.", fx = { align = { honor = 1 } } },
         { text = "Taking from fools who don't lock up is fair game.", next = "BACK", reply = "A sound philosophy. I lived by it for twenty years and died by something else entirely.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -691,7 +691,7 @@ P:NPC {
     },
     w3_weather = {
       lines = {
-        { id = "w3_weather_1", text = "I do, and he thinks I'm daft, since I can't feel cold any more. But my knees still ache before rain, or I imagine they do, and I'd sooner trust an imagined ache than nothing at all." },
+        { id = "w3_weather_1", text = "Endlessly, and he thinks I'm daft, since I can't feel cold any more. But my knees still ache before rain, or I imagine they do, and I'd sooner trust an imagined ache than nothing at all." },
       },
       choices = {
         { text = "Do you ever go up to see it?", next = "w3_up" },
@@ -717,7 +717,7 @@ P:NPC {
         { id = "h_again2", text = "Walk and talk with me, though Edrick's a step ahead again." },
       },
       choices = {
-        { text = "Why do you walk the ring all day?", next = "why" },
+        { text = "What keeps you walking the ring all day?", next = "why" },
         { text = "What have you heard lately?", next = "heard" },
         { text = "I'm lost. Which way to the quarters?", next = "lost" },
         { text = "Do your feet remember any other city?", next = "ma_other" },

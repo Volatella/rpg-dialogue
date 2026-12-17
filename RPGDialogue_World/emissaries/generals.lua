@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "It's a war, and we fight it for the Alliance.", next = "sport_war", fx = { align = { honor = 1 } } },
         { text = "It's a contest, and I mean to win it.", next = "sport_game", fx = { align = { honor = -1 } } },
-        { text = "Why have ranks at all, if it's a war?", next = "ranks" },
+        { text = "What are the ranks for, if it's a war?", next = "ranks" },
       },
     },
     sport_war = {
@@ -601,7 +601,7 @@ P:NPC {
       big = true,
       lines = { { id = "wsgf_default", text = "They say it, and some of the shamans in Orgrimmar say it too, quietly. But Ashenvale has trees enough for a thousand cities, and the night elves would let us freeze before they'd share one, so tell me, warrior, who's in the right?" } },
       choices = {
-        { text = "We are, and we must. A people has to build to survive.", next = "BACK", reply = "Spoken like one who has felt winter in Durotar, and I will not argue, because our children need roofs more than the night elves need another grove.", fx = { align = { light = -1 } } },
+        { text = "We are, and we must. A people has to build to survive.", next = "BACK", reply = "You have felt winter in Durotar, then, and I will not argue, because our children need roofs more than the night elves need another grove.", fx = { align = { light = -1 } } },
         { text = "The shamans. We should take only what we need.", next = "BACK", reply = "The shamans would be glad of you, and maybe you are right, but tell that to the peons who die felling those trees with Sentinel arrows in their backs.", fx = { align = { light = 1 } } },
         { text = "Another field.", next = "BACK" },
       },
@@ -623,7 +623,7 @@ P:NPC {
     av = {
       lines = { { id = "av_default", text = "The Frostwolves under Drek'Thar have lived in that valley since Gul'dan exiled them there, and now the Stormpike dwarves have come to dig up their home. It's the largest of the fields, and the bloodiest." } },
       choices = {
-        { text = "Why do the dwarves want the valley?", next = "av_dwarves" },
+        { text = "What's in the valley for the dwarves?", next = "av_dwarves" },
         { text = "Another field.", next = "BACK" },
       },
     },
@@ -654,7 +654,7 @@ P:NPC {
       choices = { { text = "I'll be ready, Warbringer.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
     k_frostwolf = {
-      lines = { { id = "kf_default", text = "They are, warrior, and Thrall's father led them before he was murdered. When I fight in Alterac, I fight for the Warchief's own kin, and that's an honor I wouldn't trade for any rank." } },
+      lines = { { id = "kf_default", text = "His own, warrior, and Thrall's father led them before he was murdered. When I fight in Alterac, I fight for the Warchief's own kin, and that's an honor I wouldn't trade for any rank." } },
       choices = { { text = "Then I'll fight for them too.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } } },
     },
     k_forsaken = {

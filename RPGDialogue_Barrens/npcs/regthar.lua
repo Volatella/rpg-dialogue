@@ -141,7 +141,7 @@ P:NPC {
       },
     },
     ko_war = {
-      lines = { { id = "kow_default", text = "Spoken like a young grunt, and I was one once. Desolace is a graveyard with five clans living in it, and you'd be fighting all of them at once, but I like your nerve." } },
+      lines = { { id = "kow_default", text = "Ha! I was a young grunt once, with that same fire. Desolace is a graveyard with five clans living in it, and you'd be fighting all of them at once, but I like your nerve." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     ko_hold = {

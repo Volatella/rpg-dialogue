@@ -115,7 +115,7 @@ P:NPC {
         { id = "la_default", text = "Myzrael, a princess of the earth, chained deep beneath these highlands by the giants who fear her. She speaks through the crystal shards to those who will listen, and she rewards those who help her." },
       },
       choices = {
-        { text = "Why did the giants chain her?", next = "lady_why" },
+        { text = "The giants chained her? For what?", next = "lady_why" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -163,7 +163,7 @@ P:NPC {
         { id = "th_default", text = "Theldurin the Lost, a dwarf, and once a member of our order. He lost his mind, scorned our teachings and fled with the Scroll of Myzrael, and rumour says he hides in the Badlands, gibbering." },
       },
       choices = {
-        { text = "Why does the scroll matter?", next = "theldurin_scroll" },
+        { text = "What's so important about the scroll?", next = "theldurin_scroll" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Drum Fel should hear about this.", next = "BACK", reply = "Tell him, and he will laugh, because he does not believe in anything he cannot strike with an axe. Go, if you must.", fx = { align = { honor = 1 } } },
-        { text = "Your prayers are your own business, Zaruk.", next = "BACK", reply = "They are, and I am glad you see it. Drum Fel's war is his, and mine is older.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Your prayers are your own business, Zaruk.", next = "BACK", reply = "I am glad you see it. Drum Fel's war is his, and mine is older.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

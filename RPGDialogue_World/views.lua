@@ -95,11 +95,11 @@ P:Views { topic = "advice", views = {
 P:Views { topic = "rumors", views = {
   { id = "more", text = "I'll keep my ears open for more of that.", fx = { trait = { curious = 1 } }, replies = {
     { id = "a", text = "Do, and bring me back anything good you hear, because a rumor's worth twice as much once it's shared.", fx = { affinity = 1 } },
-    { id = "b", text = "You'll hear plenty, and most of it wrong, so the trick is guessing which bits are true before anyone else does." },
+    { id = "b", text = "Listen hard, then, because most of it's wrong, and the trick is guessing which bits are true before anyone else does." },
   } },
   { id = "gossip", text = "People talk too much, and most of it's nonsense.", fx = { align = { order = 1 }, trait = { skeptical = 1 } }, replies = {
     { id = "a", text = "Most of it, aye, but not all of it. The day you stop listening is the day the true one walks right past you." },
-    { id = "b", text = "You'll not mind if I keep the next one to myself, {class}, and save my breath for somebody who wants it.", fx = { affinity = -1 } },
+    { id = "b", text = "Then I'll keep the next one to myself, {class}, and save my breath for somebody who wants it.", fx = { affinity = -1 } },
   } },
   { id = "trouble", text = "Sounds like trouble. Good; I could use the work.", fx = { align = { honor = -1, order = -1 }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "Ha! There's always trouble for those who go looking, {class}, so mind it doesn't come looking for you first." },

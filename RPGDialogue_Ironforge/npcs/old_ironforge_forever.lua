@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "What is the Hall of Thanes?", next = "hall" },
         { text = "What woke the dead?", next = "woke" },
-        { text = "Why won't your keepers go below?", next = "keepers", when = { ["not"] = { questDone = TODO_QUEST("The Restless Dead") } } },
+        { text = "Your keepers refuse to go down into the vaults?", next = "keepers", when = { ["not"] = { questDone = TODO_QUEST("The Restless Dead") } } },
         { text = "What do you make of the gnome by the stair?", next = "thom" },
         { text = "My kin might lie in those vaults. Who rests there?", next = "xkin", when = { race = "Dwarf" } },
         { text = "I can lay restless spirits to rest properly.", next = "xpriest", when = { class = { "PRIEST", "PALADIN" } } },
@@ -190,7 +190,7 @@ P:NPC {
     },
     thom_thief = {
       lines = {
-        { id = "tt_default", text = "I think he says 'catalogue' the way a raven says 'shiny'. Still, he saw the Dark Irons come up, and he came straight here tae say so, and a true thief would have kept quiet." },
+        { id = "tt_default", text = "He says 'catalogue' the way a raven says 'shiny', mind. Still, he saw the Dark Irons come up, and he came straight here tae say so, and a true thief would have kept quiet." },
       },
       choices = {
         { text = "Then watch him, but let him help.", next = "BACK", reply = "That's my plan exactly, an' I've already counted every goblet in the lower vault twice, so if one walks off I'll know whose pockets tae turn out.", fx = { align = { order = -1 } } },
@@ -295,7 +295,7 @@ P:NPC {
         { text = "What were you really doing in the vaults?", next = "patrol" },
         { text = "Tell me about the Dark Irons you saw.", next = "dark" },
         { text = "What happens to the heirlooms?", next = "heirlooms" },
-        { text = "Why would Gadgetzan care about Ironforge's tombs?", next = "gadgetzan" },
+        { text = "What's Gadgetzan's interest in Ironforge's tombs?", next = "gadgetzan" },
         { text = "I know a fellow rogue when I see one, Thom.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You're a gnome. Were you from Gnomeregan?", next = "xgnome", when = { race = "Gnome" } },
         { text = "I'll find your heirlooms.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Important Heirlooms") } } },
@@ -489,7 +489,7 @@ P:NPC {
       choices = {
         { text = "Who was your Thane?", next = "thane" },
         { text = "What grudge holds him here?", next = "grudge", when = { ["not"] = { questDone = TODO_QUEST("An Ancient Grudge") } } },
-        { text = "Why are you still here?", next = "self" },
+        { text = "What keeps you here, after all this time?", next = "self" },
         { text = "What were your duties in these halls?", next = "d0_duties" },
         { text = "The halls around you are empty now.", next = "d0_empty" },
         { text = "I'll put Faldrim to rest.", next = "END", when = { questActive = TODO_QUEST("An Ancient Grudge") } },

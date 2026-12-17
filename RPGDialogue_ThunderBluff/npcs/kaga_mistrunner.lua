@@ -256,7 +256,7 @@ P:NPC {
       },
       choices = {
         { text = "I never asked to be torn from her.", next = "xdead_ask", fx = { affinity = 1 } },
-        { text = "Why do you hate the Forsaken so much?", next = "xdead_ask" },
+        { text = "You hate the Forsaken, don't you?", next = "xdead_ask" },
       },
     },
     xdead_ask = {
@@ -347,7 +347,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're decent, and you pay what you owe without whining about it. On these mesas, that's most of what a tauren asks of anybody." },
+      { id = "rg_1", text = "You're decent, and you pay what you owe without whining about it. On these mesas, that's most of what a tauren asks of anybody." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You did right by me and my son when you didn't have to, and I don't forget a kindness, no matter how gruff I sound saying so." },
       { id = "rg_3", when = { race = "Tauren" }, text = "You carry yourself like a child of the plains, and that warms my old heart more than I'd say out loud. Your family should be proud." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "Your word means something, and I've heard it said on every mesa. My son's the same way, and I wish more people were." },
@@ -395,7 +395,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Hunt clean and take only what you'll eat in a season. Show me you can do that, and we'll talk again." },
     },
     spite = {
-      { id = "sp1", text = "I think you're no better than the goblins with their saws, taking and taking until the plains are bare. My son paid for that kind of greed with his leg, and I've no kindness left for it." },
+      { id = "sp1", text = "The goblins with their saws take and take until the plains are bare, and you're no better. My son paid for that kind of greed with his leg, and I've no kindness left for it." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think the Alliance sends you up our lifts to see how high we've built. Look your fill, then, and go back down." },
     },
     _gated = {

@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Why do you hate the Magram?", next = "magram", when = { reputation = { faction = "Gelkis Clan Centaur", min = "neutral" } } },
         { text = "Who do the Gelkis pray to, Uthek?", next = "theradras", when = { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } },
-        { text = "Why should the Gelkis trust outsiders?", next = "trust", when = { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } },
+        { text = "Do the Gelkis trust outsiders, then?", next = "trust", when = { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } },
         { text = "Our peoples are old enemies, Uthek.", next = "tauren_u", when = { race = "Tauren", reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } },
         { text = "What would the Gelkis have me do?", next = "BUSINESS", when = { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } },
         { text = "I'll go.", next = "END" },
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "And the other clans?", next = "theradras_clans" },
-        { text = "Why tell an outsider of her?", next = "faith_op" },
+        { text = "You'd speak of her to an outsider?", next = "faith_op" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

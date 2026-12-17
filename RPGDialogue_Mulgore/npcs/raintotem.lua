@@ -35,7 +35,7 @@ P:NPC {
     x7_rite = {
       lines = { { id = "x7_rite_l", text = "Facing the dawn, {class}, so that An'she is the first thing they see each morning, with their weapon at their side and a token from each of their kin. The lorekeeper speaks the name three times, and then the tribe does not speak it again until the next season's telling." } },
       choices = {
-        { text = "Why not speak the name again?", next = "x7_rite2" },
+        { text = "The name is never spoken again?", next = "x7_rite2" },
         { text = "A token from each kin? That's beautiful.", next = "x7_rite2" },
         { text = "Let me ask about other things.", next = "BACK" },
       },
@@ -46,7 +46,7 @@ P:NPC {
         { id = "x7_rite2_s", when = { race = "Scourge" }, text = "So that the spirit may rest without being called back to every fire. Forgive me, but you may understand better than any of us why a spirit should not be called back unless it wishes to come." },
       },
       choices = {
-        { text = "The dead deserve their rest.", next = "BACK", reply = "They do, and the Bristleback have given them precious little of it.", fx = { affinity = 1 } },
+        { text = "The dead deserve their rest.", next = "BACK", reply = "And the Bristleback have given them precious little of it.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, Lorekeeper.", next = "BACK" },
       },
     },
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember the mesa wherever the road goes.", next = "BACK", reply = "Then the mesa will remember you, which is the only kind of debt the dead ever collect. Walk with the Earth Mother.", fx = { align = { order = 1 } } },
-        { text = "The road ahead matters more than where I started.", next = "BACK", reply = "Spoken like a young one, and there's no shame in that. The road will bring you back here someday, I think, when you are ready to look behind you.", fx = { align = { order = -1 } } },
+        { text = "The road ahead matters more than where I started.", next = "BACK", reply = "You are young, and there's no shame in that. The road will bring you back here someday, I think, when you are ready to look behind you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Lorekeeper.", next = "BACK" },
       },
     },
@@ -160,7 +160,7 @@ P:NPC {
       big = true,
       lines = { { id = "ne_default", text = "Then another lorekeeper takes the names, if one comes, and if none comes, the Earth Mother holds them anyway. I try not to fear that, but I am old, and my knees ache before rain, and I fear more than I used to." } },
       choices = {
-        { text = "The dead live on in those who remember them.", next = "BACK", reply = "They do, and that is why I keep the names. Thank you, young one, for reminding an old lorekeeper what his work is for.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The dead live on in those who remember them.", next = "BACK", reply = "That is why I keep the names. Thank you, young one, for reminding an old lorekeeper what his work is for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are gone. The living matter more.", next = "BACK", reply = "The living matter, yes, but the living are only here because the dead walked first. Remember them a little, for my sake if not for theirs.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

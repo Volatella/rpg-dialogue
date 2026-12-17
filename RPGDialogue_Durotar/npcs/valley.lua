@@ -36,7 +36,7 @@ P:NPC {
         { id = "dd_sk_default", text = "Wouldn't you, if a scorpid had laid you out and a recruit had to finish what you started? He'll never say he was beaten, mind you, only that he softened it up for you. Let him have that, because it costs you nothing." },
       },
       choices = {
-        { text = "He can tell it however he likes. The scorpid's dead.", next = "BACK", reply = "Spoken like someone who'll get along well in the Horde. Pride's cheap to give and dear to lose.", fx = { align = { honor = 1 } } },
+        { text = "He can tell it however he likes. The scorpid's dead.", next = "BACK", reply = "You'll get along well in the Horde. Pride's cheap to give and dear to lose.", fx = { align = { honor = 1 } } },
         { text = "I'll tell it my way when people ask me.", next = "BACK", reply = "That's your right, and I'd likely do the same. Just don't do it within earshot of Hana'zua.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Kaltunk.", next = "BACK" },
       },
@@ -83,7 +83,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "It does, and Thrall himself owes his freedom partly to a few locks picked in the dark. Learn your trade with Kaplak, the rogue trainer in Razor Hill, when you're ready, but first do the work Gornek gives you, because every recruit starts there." },
+        { id = "xrogue_default", text = "A different kind of work, and Thrall himself owes his freedom partly to a few locks picked in the dark. Learn your trade with Kaplak, the rogue trainer in Razor Hill, when you're ready, but first do the work Gornek gives you, because every recruit starts there." },
       },
       choices = {
         { text = "I'll start with Gornek's work, like everyone else.", next = "BACK", reply = "Everyone starts there, even the ones who end up in the shadows. Do whatever Gornek asks, and watch who you meet along the way.", fx = { align = { order = 1 } } },
@@ -106,7 +106,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "It was quiet, and not the good kind. We had the warlocks and their demons, and then the camps, and then nothing at all, and an orc with nothing to pray to is an orc who drinks. Thrall gave us the spirits back, and I'll not hear a word against him for it." } },
       choices = {
-        { text = "The old ways are worth holding to, Kaltunk.", next = "BACK", reply = "They are, and I'm glad to hear it from a young one. Thrall gave us back something precious.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The old ways are worth holding to, Kaltunk.", next = "BACK", reply = "I'm glad to hear it from a young one. Thrall gave us back something precious.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The past is gone. The Horde should find its own way.", next = "BACK", reply = "Maybe, but I'll take the spirits over the fel any day. Find your way, but don't forget where we've been.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Clear a few boars and nobody asks where you came from; that's what the Den is for. Show Gornek what you can do and he'll stop calling you new, and that's as warm a welcome as he gives." } },
       choices = {
         { text = "I'll earn my place the same way as every other recruit.", next = "BACK", reply = "That's how it's done, and Gornek will notice. Clear a few boars, and you're one of us.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I didn't come for Gornek's approval. I'll find my own way.", next = "BACK", reply = "You'll find it, I don't doubt, but the Den's a good place to start. Even Gornek's approval has its uses.", fx = { align = { order = -1 } } },
+        { text = "I didn't come for Gornek's approval. I'll find my own way.", next = "BACK", reply = "Find it, then, but the Den's a good place to start. Even Gornek's approval has its uses.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -192,7 +192,7 @@ P:NPC {
         { text = "I was born in the camps too.", next = "campborn", when = { origin = "orc_camp_born" } },
         { text = "I wasn't sure the Horde had a place for rogues.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "The orcs here don't seem to trust the arcane.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why do warriors start with boars, Kaltunk?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "What makes boars the first lesson for warriors, Kaltunk?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What should a new hunter tame first, Kaltunk?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Why won't Gornek like me, Kaltunk?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do I belong in the Valley of Trials, Kaltunk?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -356,7 +356,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "It was, and some still say the humans poisoned us with it, though I never believed that. We did it to ourselves with demon blood, and they were only too glad to keep us that way, which is a worse sin than poison." },
+        { id = "hum_s_default", text = "The lethargy, and some still say the humans poisoned us with it, though I never believed that. We did it to ourselves with demon blood, and they were only too glad to keep us that way, which is a worse sin than poison." },
       },
       choices = {
         { text = "Then the shame is ours, and the strength must be too.", next = "BACK", reply = "That's the right answer, recruit. Don't wait for a human to free you, and don't wait for an orc either; get up yourself.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
@@ -464,7 +464,7 @@ P:NPC {
           text = "Razor Hill already has its eye on you, I hear. Good, but Gar'Thok won't want a grunt who falls over, so we start with standing up again." },
       },
       choices = {
-        { text = "Why the shield before the blade?", next = "warrior_why" },
+        { text = "Shield before the blade? I'd have thought the reverse.", next = "warrior_why" },
         { text = "A good warrior ends the fight before it starts.", next = "BACK", reply = "Ending it before it starts is good, but you need to know how to take a hit first. Shield up.", fx = { align = { honor = -1 } } },
         { text = "I'll take the hits and stay standing.", next = "BACK", reply = "That's the first lesson and the hardest. The boars out there hit harder than I do, so stay on your feet.", fx = { affinity = 2, align = { honor = 1 } } },
       },
@@ -581,7 +581,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you got back up every time the Valley knocked you down, and that's all I ever ask of a recruit. You've done more than that since." },
+      { id = "rg_1", text = "Every time the Valley knocked you down, you got back up, and that's all I ever ask of a recruit. You've done more than that since." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You came out of the Den green and made something of yourself without leaning on anyone. I've watched a lot of recruits, and you're one I'd send to the Warchief by name." },
       { id = "rg_3", when = { fondness = "tone" }, text = "You speak plain and you don't whine, which already makes you better than half the Den. Keep it that way." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You take orders and keep your gear clean and your word cleaner. Discipline like that keeps a Horde standing when the drums stop." },
@@ -628,7 +628,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Fight for someone besides yourself. That's the first thing the Den teaches, and you skipped it." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a whelp who never learned to get back up. One day you'll fall and stay down." },
+      { id = "sp1", text = "You never learned to get back up, whelp. One day you'll fall and stay down." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think the Burning Blade would take you in a heartbeat, and you'd go with them." },
     },
     _gated = {
@@ -701,7 +701,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Prayer alone won't, but a priest who keeps the recruits alive while they burn out the caves will do more than any prayer. I've watched too many young ones die in that smoke, so if you're going north, keep them breathing." } },
       choices = {
         { text = "Then I'll keep them breathing until the caves are clean.", next = "BACK", reply = "Thank you, priest, and the young ones will thank you too. Keep them breathing, and I'll handle the cultists.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The weak ones die in the smoke. That's the valley's way.", next = "BACK", reply = "It is, and I hate it. Keep them breathing if you can, priest, because the valley needs every one.", fx = { align = { light = -1 } } },
+        { text = "The weak ones die in the smoke. That's the valley's way.", next = "BACK", reply = "I hate that way. Keep them breathing if you can, priest, because the valley needs every one.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -975,7 +975,7 @@ P:NPC {
         { text = "I'll wake them.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask fast, mon, before another one of them nods off." },
+        { id = "h_again", text = "Fast, mon, before another one of dem nods off." },
         { id = "h_again2", text = "You still be awake, mon, which puts you ahead of my whole crew. What else?" },
         { id = "h_again3", text = "Talk quick, I just heard a snore from behind de woodpile." },
       },
@@ -1035,7 +1035,7 @@ P:NPC {
     foreman = {
       lines = { { id = "fm_default", text = "Dat be de Warchief's Horde for you, mon. De orc foremen kept fallin' asleep beside deir own crews, so somebody asked who in de Darkspear was too stubborn to nap, and every troll in Sen'jin pointed at me." } },
       choices = {
-        { text = "The Horde is stronger for mixing its peoples.", next = "BACK", reply = "I think so too, mon, even on de days my crew makes me doubt everything else.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Horde is stronger for mixing its peoples.", next = "BACK", reply = "True enough, mon, even on de days my crew makes me doubt everything else.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Orcs should answer to orcs, and trolls to trolls.", next = "BACK", reply = "Den you go wake dem, mon, and I go home to de beach. No? I thought not.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1093,7 +1093,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "They eat the same, but they complain less, which is a blessing of its own. The trolls always say a word over their bowls, and I've started saying one over the pot too, though I'd thank you not to tell Gornek." } },
       choices = {
-        { text = "A blessing honours the food and the cook, Galgar.", next = "BACK", reply = "It does, and I'll keep saying it over every pot. Just don't tell Gornek I've gone soft.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A blessing honours the food and the cook, Galgar.", next = "BACK", reply = "I'll keep saying it over every pot. Just don't tell Gornek I've gone soft.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Food is food. A prayer won't make it taste better.", next = "BACK", reply = "Maybe not, but it doesn't hurt either. Eat your stew, and stop complaining.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1102,7 +1102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Scorpid meat, boar ribs and whatever the recruits bring back that isn't too charred to eat. A warrior who fights on an empty belly fights badly, so every one of Gornek's grunts gets a bowl before he goes out, whether he thanks me or not." } },
       choices = {
-        { text = "Thank you for the meal, Galgar. It matters.", next = "BACK", reply = "It does, and you're welcome. Come back when you're hungry.", fx = { align = { honor = 1 } } },
+        { text = "Thank you for the meal, Galgar. It matters.", next = "BACK", reply = "You're welcome. Come back when you're hungry.", fx = { align = { honor = 1 } } },
         { text = "Cooks don't win battles. I'll eat what I find.", next = "BACK", reply = "They don't, but they win warriors back. Eat what you find, but my bowl's always here.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1125,7 +1125,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I feed everyone who walks into this Den, because hunger doesn't care what you are, but your demon is already nosing toward my kitchen. Keep it back there by the door, and I'll fill your bowl like anyone's." },
       },
       choices = {
-        { text = "Agreed. It stays away from your pot.", next = "BACK", reply = "You'll eat well, then. Your little friend can lick the pot outside when the grunts are done.", fx = { align = { order = 1 } } },
+        { text = "Agreed. It stays away from your pot.", next = "BACK", reply = "We'll get along, then. Your little friend can lick the pot outside when the grunts are done.", fx = { align = { order = 1 } } },
         { text = "What's mine eats where it likes, cook.", next = "BACK", reply = "Then it eats outside, and you eat with it. My kitchen, my rules.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1257,7 +1257,7 @@ P:NPC {
     larder = {
       lines = { { id = "la_default", text = "It's boar, scorpid and cactus, and after that it's whatever Duokna can get carted in from Razor Hill. I used to dream of the green fields we could see through the camp fence, and now I've a whole valley and not one apple that doesn't bite back." } },
       choices = {
-        { text = "A hard land of your own beats a soft one behind a fence.", next = "BACK", reply = "It does, every day of the week. I'd not trade one cactus for every field I ever saw through that fence.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A hard land of your own beats a soft one behind a fence.", next = "BACK", reply = "Any day of the week. I'd not trade one cactus for every field I ever saw through that fence.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The Horde could have taken better land than this.", next = "BACK", reply = "Maybe so, but the Warchief wanted land nobody would come to take back. Looking at Durotar, I'd say he found it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1320,7 +1320,7 @@ P:NPC {
     },
     x4_scrub = {
       lines = {
-        { id = "x4_scrub_1", text = "They do, and the peons find half of it when they clear the brush, and I buy it back from the peons for a copper and sell it to the next recruit for ten. The scorpids don't seem to mind either way." },
+        { id = "x4_scrub_1", text = "Half of what they carry, and the peons find it when they clear the brush, and I buy it back from the peons for a copper and sell it to the next recruit for ten. The scorpids don't seem to mind either way." },
       },
       choices = {
         { text = "That's a tidy profit.", next = "x4_scrub2" },
@@ -1441,7 +1441,7 @@ P:NPC {
         { text = "Smiths charge too much for repairs.", next = "BACK", reply = "Then fix it yourself.", fx = { align = { order = -1 } } },
         { text = "Do you ever give the healers a better price, Kzan?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Shamans can't bring you many weapons to mend.", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why should a druid buy a staff, Kzan?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "What good is a staff to a druid, Kzan?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "What should a warrior carry out of this valley?", next = "warrior", when = { class = "WARRIOR" } },
         { text = "Do you sell anything for a rogue's hand?", next = "rogue", when = { class = "ROGUE" } },
         { text = "I'd guess mages rarely drop their weapons.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },

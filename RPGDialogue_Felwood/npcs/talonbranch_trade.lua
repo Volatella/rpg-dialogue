@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the moonwell ever run low?", next = "mn_wa_low" },
-        { text = "Why sell it by the jar?", next = "mn_wa_jar" },
+        { text = "You sell it by the jar?", next = "mn_wa_jar" },
         { text = "Clean water should be given freely to anyone who asks.", next = "mn_wa_free", fx = { align = { light = 1 } } },
         { text = "Charge what it's worth. Charity won't pay for the carts.", next = "mn_wa_sell", fx = { align = { light = -1 } } },
         { text = "Let's turn to something else.", next = "BACK" },
@@ -68,7 +68,7 @@ P:NPC {
       },
     },
     mn_wa_sell = {
-      lines = { { id = "mnwasell_default", text = "Spoken like a goblin, friend, though I'll admit the goblins wouldn't be wrong. Still, I'll not grow rich on the one clean thing left in Felwood, or my grandmother would come back from Elune's side to scold me." } },
+      lines = { { id = "mnwasell_default", text = "You sound like a goblin, friend, though I'll admit the goblins wouldn't be wrong. Still, I'll not grow rich on the one clean thing left in Felwood, or my grandmother would come back from Elune's side to scold me." } },
       choices = {
         { text = "A fair price isn't getting rich.", next = "BACK", reply = "No, it isn't, and a fair price is what I charge. Not a copper over." },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -103,7 +103,7 @@ P:NPC {
         { id = "g_glade", text = "Small and stubborn, like most things kaldorei that are still standing in Felwood. We have the moonwell, a few Sentinels, Mishellena's hippogryphs and Golhine to teach the druids, and that's about all of us." },
       },
       choices = {
-        { text = "Why hold a post here at all?", next = "glade_why" },
+        { text = "Is a post here worth holding at all?", next = "glade_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right to hold on. This land is worth it.", next = "BACK", reply = "Thank you, and I'll keep holding as long as there's breath in me. My grandmother sold honey in this glade when it was green.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Darnassus has a point. Spend your lives where they count.", next = "BACK", reply = "They do, and I can't fault them, not really. But someone has to stay, or the forest will forget us entirely.", fx = { align = { honor = -1 } } },
+        { text = "Darnassus has a point. Spend your lives where they count.", next = "BACK", reply = "I can't fault them, not really. But someone has to stay, or the forest will forget us entirely.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -269,7 +269,7 @@ P:NPC {
       },
     },
     mgl_keep = {
-      lines = { { id = "mgl_keep_l", text = "Spoken like someone who has seen what happens when the wrong hands take a Sentinel's weapon. The satyrs here would like nothing better than to throw our own glaives back at us. Some things are not merchandise, however good the coin." } },
+      lines = { { id = "mgl_keep_l", text = "You've seen what happens when the wrong hands take a Sentinel's weapon, then. The satyrs here would like nothing better than to throw our own glaives back at us. Some things are not merchandise, however good the coin." } },
       choices = {
         { text = "Your people are wise to guard them.", next = "BACK", reply = "Wise, or proud. With my people it is often hard to tell the difference.", fx = { affinity = 1 } },
         { text = "Let me ask you something else.", next = "BACK" },
@@ -296,7 +296,7 @@ P:NPC {
         { text = "Do you ever sell moonglaives?", next = "mgl_glaive" },
         { text = "A fighter should honor the blade that keeps them alive.", next = "BACK", reply = "Exactly. Neglect a weapon and it will fail you on the worst day of your life.", fx = { align = { honor = 1 } } },
         { text = "Blades break. I'll buy another when this one does.", next = "BACK", reply = "And it will break at the worst possible moment. Go on, then.", fx = { align = { honor = -1 } } },
-        { text = "Why does Felwood ruin steel?", next = "steel" },
+        { text = "Felwood ruins steel? How?", next = "steel" },
         { text = "Who buys weapons out here?", next = "buyers" },
         { text = "What should I fight with here?", next = "advice" },
         { text = "Show me your weapons.", next = "BUSINESS" },
@@ -359,15 +359,15 @@ P:NPC {
         { id = "af_default", text = "The Deadwood fight like cornered bears, and they were people once, which some find hard. I tell my customers to strike fast and not think about it until afterwards, and some of them tell me I'm cold." },
       },
       choices = {
-        { text = "You're not cold. Mercy is a quick death.", next = "BACK", reply = "I tell myself so, and it helps on most days. A quick end is the kindest thing I can sell.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Every life deserves a thought, even a mad one's.", next = "BACK", reply = "It does, and I give it one every time, afterwards. But a thought in the middle of a fight gets you killed.", fx = { align = { honor = 1 } } },
+        { text = "You're not cold. Mercy is a quick death.", next = "BACK", reply = "Most days, that's enough to sleep on. A quick end is the kindest thing I can sell.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Every life deserves a thought, even a mad one's.", next = "BACK", reply = "I give it one every time, afterwards. But a thought in the middle of a fight gets you killed.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sword = {
       lines = { { id = "sw_default", text = "You can look, from there. It was a Sentinel's blade, carried into Jaedenar three times and back twice, and the third time someone else carried it back. Listen close and you'll hear it, a low sound like a hornet in a jar." } },
       choices = {
-        { text = "Why not give it back to her family?", next = "sword2" },
+        { text = "Shouldn't it go back to her family?", next = "sword2" },
         { text = "A blade like that should be melted down.", next = "sword2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

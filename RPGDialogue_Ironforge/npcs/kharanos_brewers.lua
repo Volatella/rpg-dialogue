@@ -46,7 +46,7 @@ P:NPC {
       },
       choices = {
         { text = "Who sits on this brewers' guild?", next = "mb_fo_guild" },
-        { text = "Why did the gnome think it was cough syrup?", next = "mb_fo_gnome" },
+        { text = "A gnome mistook your ale for cough syrup?", next = "mb_fo_gnome" },
         { text = "Petition the guild properly. Do it by the rules.", next = "mb_fo_rules", fx = { align = { order = 1 } } },
         { text = "Forget the guild. Sell from a cart by the gate.", next = "mb_fo_cart", fx = { align = { order = -1 } } },
         { text = "Never mind the guild. Something else.", next = "BACK" },
@@ -154,7 +154,7 @@ P:NPC {
         { id = "h_again2", text = "I've time, an' I've ale, an' neither one's got Thunderbrew on the barrel, so carry on." },
       },
       choices = {
-        { text = "Why not sell your Scalder in Ironforge itself?", next = "mb_forge" },
+        { text = "Surely the taverns in Ironforge would stock your Scalder?", next = "mb_forge" },
         { text = "What started the feud with the Thunderbrews?", next = "feud" },
         { text = "What's in Barleybrew Scalder?", next = "scalder" },
         { text = "Isn't swapping their barrel a bit low?", next = "prank" },
@@ -318,7 +318,7 @@ P:NPC {
       },
       choices = {
         { text = "Rejold says he'll win the winter vote this year.", next = "jv_vote" },
-        { text = "Why can't you drink any of it?", next = "orders" },
+        { text = "You can't drink a drop of it? That seems cruel.", next = "orders" },
         { text = "What's down here worth guarding?", next = "barrels" },
         { text = "What do you think of the Barleybrews?", next = "barleybrews" },
         { text = "Here, have a Thunder Ale on me.", next = "BUSINESS", when = { questActive = TODO_QUEST("Distracting Jarven") } },
@@ -507,7 +507,7 @@ P:NPC {
       choices = {
         { text = "How do you get on with the Thunderbrews?", next = "rj_thunder" },
         { text = "What is the perfect stout?", next = "perfect" },
-        { text = "Why shimmerweed?", next = "weed" },
+        { text = "What's so special about shimmerweed?", next = "weed" },
         { text = "Stealing from the Frostmane? Isn't that dangerous?", next = "steal" },
         { text = "How do you get on with Marleth?", next = "marleth" },
         { text = "I know herbs. Let me smell the kettle.", next = "kettle", when = { profession = { "Herbalism", "Alchemy", "Cooking" } } },
@@ -549,7 +549,7 @@ P:NPC {
     },
     rj_th_old = {
       lines = {
-        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "My da said the same, an' his stout was fine. Just fine. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
+        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "Fine is all my da's stout ever was, an' he was proud o' it. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
@@ -896,7 +896,7 @@ P:NPC {
       choices = {
         { text = "What happens to the boar?", next = "w2_forget_boar" },
         { text = "A hunter who abandons her beast deserves no second one.", next = "BACK", reply = "Aye, if she abandoned him. I'd like tae think she didnae have the choice.", fx = { align = { honor = 1 } } },
-        { text = "Hunters die. The beasts go on.", next = "BACK", reply = "They do, an' it's my job tae see that they go on fed.", fx = { align = { honor = -1 } } },
+        { text = "Hunters die. The beasts go on.", next = "BACK", reply = "Somebody has tae see that they go on fed, an' that somebody's me.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -943,7 +943,7 @@ P:NPC {
     ra_ranch = {
       lines = { { id = "rar_default", text = "Veron raises the finest rams in Dun Morogh, the kind the Mountaineers ride an' the kind every young dwarf dreams o' owning. They're nae cheap, mind, an' he'll nae sell one to just anybody, but once ye've ridden a ram ye'll never want a horse." } },
       choices = {
-        { text = "Why won't he sell to just anybody?", next = "ra_sell" },
+        { text = "What has he got against selling to just anybody?", next = "ra_sell" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -953,7 +953,7 @@ P:NPC {
         { text = "Good beasts should go to whoever can pay.", next = "BACK", fx = { align = { order = -1 } },
           reply = "Ye'd get on wi' the goblins, then. Veron wouldnae." },
         { text = "He's right. A beast should go to those who honor it.", next = "BACK", fx = { align = { order = 1 } },
-          reply = "Spoken like a proper mountain folk. I'll tell Veron ye said so." },
+          reply = "Veron'll be glad tae hear it. I'll tell him ye said so." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

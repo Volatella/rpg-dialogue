@@ -178,7 +178,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Whoever's least hurt, which some days is me, an' I've no gift for it. We send the worst back tae Menethil, but the road's long an' the Dark Irons watch it." } },
       choices = {
         { text = "Then I'll stay a while and tend them.", next = "BACK", reply = "The Light bless ye for it, for the lads have been patchin' each other wi' spit an' prayer. Go see the ones by the fire first; they've waited longest.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Send them all back. Your fighters need to fight.", next = "BACK", reply = "Spoken like someone who's never had tae watch a lad bleed while he held his post. Ye go an' tell them by the fire tae get up, then, for I won't.", fx = { align = { light = -1 } } },
+        { text = "Send them all back. Your fighters need to fight.", next = "BACK", reply = "Ye've never had tae watch a lad bleed while he held his post, have ye? Ye go an' tell them by the fire tae get up, then, for I won't.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Longbraid.", next = "BACK" },
       },
     },
@@ -220,7 +220,7 @@ P:NPC {
         { text = "What do you know of Grim Batol?", next = "druid_q", when = { class = "DRUID" } },
         { text = "How did the Dark Irons take Dun Modr?", next = "fall" },
         { text = "The Thandol Span seems to be in ruins.", next = "span" },
-        { text = "Why do they call you Grim?", next = "grim" },
+        { text = "They call you Grim. Is that fair?", next = "grim" },
         { text = "I'm a dwarf of Ironforge. Tell me how to help.", next = "dwarf", when = { race = "Dwarf" } },
         { text = "I could get inside Dun Modr and learn what they're planning.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Dark Iron fire won't burn through a mage's ward.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -310,7 +310,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they'll be avenged. I'll see to it.", next = "BACK", reply = "Aye, that's the Garmason way, and you've got the blood for it. Bring me the Dark Iron dead, and I'll name you in the tally.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Revenge has already cost your family plenty.", next = "BACK", reply = "It has, and Rhag says the same when he's had a drink. But I don't know how to stop, and I'm no' sure I want to.", fx = { align = { honor = -1 } } },
+        { text = "Revenge has already cost your family plenty.", next = "BACK", reply = "Plenty, an' Rhag says the same when he's had a drink. But I don't know how to stop, and I'm no' sure I want to.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Motley.", next = "BACK" },
       },
     },
@@ -429,7 +429,7 @@ P:NPC {
         { id = "h_again2", text = "What's on yer mind, friend?" },
       },
       choices = {
-        { text = "Why did they blow up the Span?", next = "why" },
+        { text = "What did they gain by blowing up the Span?", next = "why" },
         { text = "You must have family near here.", next = "family" },
         { text = "How does it look from Arathi's side?", next = "arathi" },
         { text = "I know demolitions. Who set the charges?", next = "rogue", when = { class = "ROGUE" } },
@@ -557,7 +557,7 @@ P:NPC {
       choices = {
         { text = "I'll take them clean and quick.", next = "BACK", reply = "Clean an' quick's the way, an' kinder than they deserve. Mind the big ones, for they've a sharper nose than ye'd think.", fx = { align = { honor = 1 } } },
         { text = "I'll bleed them out from the brush.", next = "BACK", reply = "Bleed them out? Aye, if ye can stay hidden long enough. Just dinnae let them smell the blood an' come lookin' for ye.", fx = { align = { honor = -1 } } },
-        { text = "Why are the raptors so bold?", next = "raptors" },
+        { text = "The raptors have grown that bold?", next = "raptors" },
       },
     },
     xmage = {
@@ -612,7 +612,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The raptors here are the worst I've ever seen. Can ye speak tae beasts, or only tae rocks?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? Keep yer eyes on the grass while ye ask." },
+        { id = "h_again", text = "Keep yer eyes on the grass while ye talk." },
         { id = "h_again2", text = "Keep one ear on the trees for raptors while ye talk." },
       },
       choices = {
@@ -627,7 +627,7 @@ P:NPC {
         { text = "Where should I stand when the raptors come, Ormer?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Why do the raptors hunt the dig so fiercely, Ormer?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What do the raptors here fear, Ormer?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why are the raptors so fierce around the dig, Ormer?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "The raptors seem fiercer around the dig, Ormer.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "A dwarf with a rifle in the marsh. You're a long way from the forges.", next = "dw_home", when = { race = "Dwarf" } },
         { text = "Good hunting, Ormer.", next = "END" },
       },
@@ -731,7 +731,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Bones, pots an' a few carvings in a hand nobody at the League can read yet, an' none o' it hums, thank the Light, though yer demon's been sniffin' round the crates hopefully. If anythin' ever does start hummin', it goes straight tae Ironforge an' no' tae you or yer {pet}, so dinnae get yer hopes up." },
       },
       choices = {
-        { text = "Ironforge is the right place for it, Whelgar.", next = "BACK", reply = "It is, an' the scholars there will make sense o' it, which I cannae. I'm glad tae hear ye say so, if I'm honest.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Ironforge is the right place for it, Whelgar.", next = "BACK", reply = "Aye, an' the scholars there will make sense o' it, which I cannae. I'm glad tae hear ye say so, if I'm honest.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Scholars hoard what they fear. I'd put it to use.", next = "BACK", reply = "Put it tae use? No' while I'm prospector here, ye'll no'. The League's careful wi' what it finds, an' so am I.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Whelgar.", next = "BACK" },
       },
@@ -835,7 +835,7 @@ P:NPC {
         { text = "Has your dig turned up anything that hums, Whelgar? I'd like to know.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Has your dig turned up anything that troubles you, Whelgar?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "My clan has dug for the League since the War of the Three Hammers.", next = "dw_kin", when = { race = "Dwarf" } },
-        { text = "Why would dwarves ever have built down here in the bog?", next = "dw_why" },
+        { text = "Dwarves really built down here in the bog?", next = "dw_why" },
         { text = "I'll let you work.", next = "END" },
       },
     },

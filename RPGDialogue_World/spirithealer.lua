@@ -411,7 +411,7 @@ P:Pool {
         { text = "Why send us back at all?", next = "why" },
         { text = "What lies past the mist?", next = "beyond" },
         { text = "I can feel others out there in the gray.", next = "others" },
-        { text = "Why does coming back your way cost so much?", next = "price" },
+        { text = "There must be a reason coming back your way costs so much.", next = "price" },
         { text = "Did any of the great ones come through here?", next = "famous", fx = { trait = { curious = 1 } } },
       },
     },
@@ -971,7 +971,7 @@ P:Pool {
           text = "There is a door there that I have never opened. Some days it is warm, and some days I hear someone on the other side, waiting for me to knock." },
       },
       choices = {
-        { text = "Why not open it?", next = "door2" },
+        { text = "Have you never opened it?", next = "door2" },
         { text = "Back to my questions.", next = "ask" },
       },
     },
@@ -1092,7 +1092,7 @@ P:Pool {
           text = "Sometimes, at the edge of the mist, there is a small light. I tell myself it is the lantern, held up on the far side for the next one. I have decided to believe it." },
       },
       choices = {
-        { text = "Why didn't you make them go?", next = "lantern_why" },
+        { text = "You didn't make them go?", next = "lantern_why" },
         { text = "Tell them I'll watch the road for whoever it is.", next = "lantern_promise",
           when = { npcFlag = "lantern3", ["not"] = { npcFlag = "lantern6" } },
           fx = { npcFlag = { set = "lantern_promise" }, trait = { kind = 1 } } },
@@ -1193,7 +1193,7 @@ P:Pool {
         { text = "Do dwarves go to the stone when they die?", next = "r_dwarf", when = { race = "Dwarf" } },
         { text = "Did the orcs who drank the blood come here?", next = "r_orc", when = { race = "Orc" } },
         { text = "Do the loa ever come for their own?", next = "r_troll", when = { race = "Troll" } },
-        { text = "Why do you still send me back?", next = "r_forsaken", when = { race = "Scourge" } },
+        { text = "Even so, you still send me back?", next = "r_forsaken", when = { race = "Scourge" } },
       },
     },
 
@@ -1590,7 +1590,7 @@ P:Pool {
       },
     },
     r_human3a = {
-      lines = { { id = "r_human_3a", text = "Perhaps. The ones who climbed up here from Lordaeron said the same, every one of them, and I hope some of them were right." } },
+      lines = { { id = "r_human_3a", text = "Perhaps. The ones who climbed up here from Lordaeron believed it to the last, and I hope some of them were right." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },
@@ -1625,7 +1625,7 @@ P:Pool {
       },
     },
     r_dwarf3a = {
-      lines = { { id = "r_dwarf_3a", text = "Spoken like every dwarf who ever stood here. The forge can wait for you; it has waited a long time already." } },
+      lines = { { id = "r_dwarf_3a", text = "So said every dwarf who ever stood here. The forge can wait for you; it has waited a long time already." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },
@@ -2039,7 +2039,7 @@ P:Pool {
       },
       choices = {
         { text = "Tell me another.", next = "tales" },
-        { text = "Why do you remember all this?", next = "tale_why" },
+        { text = "How do you remember all of this?", next = "tale_why" },
         { text = "Let's talk about something else.", next = "talk" },
       },
     },
@@ -2475,10 +2475,10 @@ P:Pool {
       { id = "am_values", when = { grudge = "values" }, text = "Stop dying so carelessly, as though the hill were a shortcut. The file notices, and so do I." },
     },
     spite = {
-      { id = "sp1", text = "I think you will come up this hill one day and I will have to look up your name. I have never once had to look up a name, and I am saving that for you." },
+      { id = "sp1", text = "One day you will come up this hill and I will have to look up your name. I have never once had to look up a name, and I am saving that for you." },
     },
     regard = {
-      { id = "rg_1", text = "I think you are one of the few who come up the hill and look at me, rather than past me at the way back. I have noticed, and I have written it down." },
+      { id = "rg_1", text = "You are one of the few who come up the hill and look at me, rather than past me at the way back. I have noticed, and I have written it down." },
       { id = "rg_2", text = "Your file is thick, but there is not one cruel page in it, and that is rarer than you would think. I read it more often than I need to." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "You arrive bright, every time, and the others in the gray turn toward you when you do. I find I turn too, and I am not sure I am permitted to." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "There is dark in your file, more than most, and still you come up the hill gently. I do not judge the dark; I only note how you carry it." },

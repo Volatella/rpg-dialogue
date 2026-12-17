@@ -141,7 +141,7 @@ P:NPC {
         { id = "mf_done", when = { questDone = TODO_QUEST("Frostmaw") }, text = "You went into the cold and came back with Frostmaw's mane, which is more than three hunters before you managed. Sit by the fire a while; I can still see the snow in your fur." },
       },
       choices = {
-        { text = "Why send a tauren so far from the Earth Mother's plains?", next = "m_far" },
+        { text = "Should a tauren hunt so far from the Earth Mother's plains?", next = "m_far" },
         { text = "Back to the hunts.", next = "m_hunts" },
       },
     },

@@ -113,11 +113,11 @@ P:NPC {
           text = "The Rot Hide gnolls are fewer in the woods since you started hunting them, and my count of lost weapons has gone down by three this week. I've written that in the ledger, with your name next to it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a column to finish, and it's a long one." },
+        { id = "h_again", text = "This column's a long one, but I'll stop for you." },
         { id = "h_again2", text = "I'll remember where I stopped; I always do." },
       },
       choices = {
-        { text = "Why are you so short of weapons?", next = "short" },
+        { text = "How did the garrison run so short of weapons?", next = "short" },
         { text = "What's in the woods that takes them?", next = "woods" },
         { text = "You seem to enjoy counting swords.", next = "ledger" },
         { text = "Do you have a list of your losses?", next = "list", when = { class = { "ROGUE", "WARRIOR", "HUNTER" } } },
@@ -185,7 +185,7 @@ P:NPC {
     },
 
     list = {
-      lines = { { id = "li_default", text = "I do, and it's longer than I'd like. If you come across a Deathguard blade in the woods, with the Sepulcher's mark on the hilt, I'd be grateful to know where it fell, even if you can't carry it home." } },
+      lines = { { id = "li_default", text = "Longer than I'd like. If you come across a Deathguard blade in the woods, with the Sepulcher's mark on the hilt, I'd be grateful to know where it fell, even if you can't carry it home." } },
       choices = {
         { text = "I'll keep an eye out for the mark.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },

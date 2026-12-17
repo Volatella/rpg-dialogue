@@ -65,7 +65,7 @@ P:NPC {
     },
     xpt_eridan = {
       big = true,
-      lines = { { id = "xpt_eridan_default", text = "I think it has to be, because if a forest this old can be poisoned past saving, then nothing is safe anywhere. The demons left their filth in the water and the roots, and every seed I plant that comes up green is one small argument against despair." } },
+      lines = { { id = "xpt_eridan_default", text = "It has to be, because if a forest this old can be poisoned past saving, then nothing is safe anywhere. The demons left their filth in the water and the roots, and every seed I plant that comes up green is one small argument against despair." } },
       choices = {
         { text = "Keep planting. Somebody has to.", next = "BACK", reply = "Somebody does, and I'm glad it's not only me. Come back in a season and count my sprouts with me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some places are lost. Burn it and start over.", next = "BACK", reply = "Burning is what the Legion did to us, and the forest is still paying for it. I'll keep planting, if you don't mind.", fx = { align = { light = -1 } } },
@@ -208,7 +208,7 @@ P:NPC {
         { text = "Can Felwood really be saved?", next = "op_ask" },
         { text = "What happened to Felwood?", next = "what" },
         { text = "I've heard of the Emerald Circle.", next = "circle" },
-        { text = "Why plant seeds that won't grow?", next = "seeds" },
+        { text = "You plant seeds that won't grow?", next = "seeds" },
         { text = "I can feel the sickness in the ground.", next = "druid", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "Is that fire always poison, or only in the wrong hands?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "The satyrs seem to be ruining the land.", next = "xmage", when = { class = "MAGE" } },
@@ -366,10 +366,10 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "They do, and the elements are losing, which is the worst of it. The Shadow Council at Jaedenar drew fel up through the roots until the earth itself turned sour, and now even the fire in this forest burns green. A shaman who listens too closely here may find something other than the spirits listening back." } },
+      lines = { { id = "xhsham_default", text = "Constantly, and the elements are losing, which is the worst of it. The Shadow Council at Jaedenar drew fel up through the roots until the earth itself turned sour, and now even the fire in this forest burns green. A shaman who listens too closely here may find something other than the spirits listening back." } },
       choices = {
         { text = "I'll keep to the old ways and leave the fel alone.", next = "BACK", reply = "Good, shaman. The spirits here are frightened, and they'll come to a familiar voice.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Every power can be mastered, given the will. Even this one.", next = "BACK", reply = "The Council said the same, shaman, and the earth paid for their will. I'd not test it.", fx = { align = { order = -1 } } },
+        { text = "Every power can be mastered, given the will. Even this one.", next = "BACK", reply = "The Council had will to spare, shaman, and the earth paid for it. I'd not test it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -393,7 +393,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I think any power held too tightly can be turned, and the Shadow Council were once orcs who only wanted to win a war. I don't doubt your heart, paladin, but Jaedenar is full of people who never doubted theirs either." } },
+      lines = { { id = "xapala_default", text = "Any power held too tightly can be turned, and the Shadow Council were once orcs who only wanted to win a war. I don't doubt your heart, paladin, but Jaedenar is full of people who never doubted theirs either." } },
       choices = {
         { text = "The Light asks for humility. I'll hold it gently, not tightly.", next = "BACK", reply = "That's wise, paladin, and the Earth Mother would agree. Felwood has a way of pulling on anything held too tightly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is a tool, and I'll use whatever I need to win.", next = "BACK", reply = "Then I'll pray for you, and I'll watch you too. Felwood takes the ones who think that.", fx = { align = { light = -1 } } },
@@ -559,7 +559,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The same way anyone can: one salve at a time, one plant at a time, one corrupted beast at a time. The Cenarion beacons show where the cleansing's needed, and I'll take any hand that will carry one, Horde or Alliance, because the forest doesn't care whose hand it is." } },
       choices = {
-        { text = "Then I'll carry a beacon, whatever banner I fly.", next = "BACK", reply = "You'll be as welcome as anyone. The plants never once asked me which side I was on.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll carry a beacon, whatever banner I fly.", next = "BACK", reply = "Any banner is welcome under a beacon. The plants never once asked me which side I was on.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll mend what I can, but my own people come first.", next = "BACK", reply = "That's fair, and I won't fault you for it. Whatever you mend here is still mended.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -629,7 +629,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Patience, more than anything. The corrupted plants here can be cleansed if they're tended with care, and the Cenarion water we use is precious, so I'd rather you healed one grove slowly than burned through a whole season's supply in a day." } },
       choices = {
         { text = "Slow and careful, then. I'll tend each grove properly.", next = "BACK", reply = "Thank you, and the groves will remember you, I think. I'll mark the first one for you on my map.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "We haven't time to go slowly. The corruption is spreading.", next = "BACK", reply = "It is, and I feel it every day. But hurried cleansing doesn't take, and then we've wasted the water.", fx = { align = { order = -1 } } },
+        { text = "We haven't time to go slowly. The corruption is spreading.", next = "BACK", reply = "I feel it every day. But hurried cleansing doesn't take, and then we've wasted the water.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Maybess.", next = "BACK" },
       },
     },
@@ -668,7 +668,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you mend a forest?", next = "mend" },
-        { text = "Why must I kill elementals to earn your trust?", next = "trust", when = { any = { { questActive = TODO_QUEST("Cleansing Felwood") }, { questDone = TODO_QUEST("Cleansing Felwood") } } } },
+        { text = "I have to kill elementals to earn your trust?", next = "trust", when = { any = { { questActive = TODO_QUEST("Cleansing Felwood") }, { questDone = TODO_QUEST("Cleansing Felwood") } } } },
         { text = "What is the Emerald Circle?", next = "circle" },
         { text = "Felwood can't always have looked like this.", next = "past" },
         { text = "I'm an herbalist, if that's any use to you.", next = "herb", when = { profession = "Herbalism" } },
@@ -861,7 +861,7 @@ P:NPC {
         { id = "war_default", text = "So would I, most days, and there's plenty in Felwood you can hit. But a warrior who only knows how to win a fight will lose this forest, because there's nothing here to defeat, only something to outlast." },
       },
       choices = {
-        { text = "Then I'll outlast it. Patience is a weapon.", next = "BACK", reply = "It is, and a rare one among warriors. Most of the ones who come here want it over by supper.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "Then I'll outlast it. Patience is a weapon.", next = "BACK", reply = "A rare one among warriors. Most of the ones who come here want it over by supper.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "Show me what to hit. I'll leave the patience to you.", next = "BACK", reply = "Fair enough, and there's plenty to hit. I'll point, you swing, and the patience can stay with me.", fx = { align = { order = -1 } } },
       },
     },
@@ -900,7 +900,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Tired, mostly, because the work is slow and the poison never sleeps, and Jaedenar's fires light the sky to the south every night. They won't complain to me, but they might talk to a priest, and I would count that a kindness." } },
       choices = {
         { text = "I'll sit with them a while. Healing isn't only for wounds.", next = "BACK", reply = "Thank you. They won't say so, but some of them haven't slept a whole night since spring.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Tired hands still work. They can rest when the forest's clean.", next = "BACK", reply = "They do, and they will, but a short rest now keeps them working longer. Still, I'll not argue with you.", fx = { align = { light = -1 } } },
+        { text = "Tired hands still work. They can rest when the forest's clean.", next = "BACK", reply = "They will, but a short rest now keeps them working longer. Still, I'll not argue with you.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -908,7 +908,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "A good deal, because the corrupted things here don't like the Light, and my salve-bearers need someone at their backs on the road. The cleansing is slow and dull, though, and I've seen braver souls than you grow bored of it." } },
       choices = {
-        { text = "Slow work done right is worth it. I'll stand guard.", next = "BACK", reply = "It is, and I'm glad you see it. Stand with my salve-bearers, and they'll stop looking over their shoulders.", fx = { align = { order = 1 } } },
+        { text = "Slow work done right is worth it. I'll stand guard.", next = "BACK", reply = "Then stand with my salve-bearers, and they'll stop looking over their shoulders.", fx = { align = { order = 1 } } },
         { text = "I'd rather strike at the demons themselves than guard flowerbeds.", next = "BACK", reply = "Then strike at them, and gladly, but my flowerbeds still need guarding. Someone will do it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -972,7 +972,7 @@ P:NPC {
         { text = "Stormwind looks the other way often enough. Why can't the Circle?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "I'd guess the Alliance sends its spies into Felwood.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Would you accept a Horde priest's help against the curse?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would a hunter make a good cleanser, Arathandris?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "A hunter would make a good cleanser, Arathandris?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Can the corruption be undone, Arathandris?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "I'll help cleanse it.", next = "END", reply = "Then speak with the land and lend your hands, and I'll be glad of you, whatever banner you fly. Go well.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'd rather fight something I can hit.", next = "warrior_ar", when = { class = "WARRIOR" } },
@@ -998,7 +998,7 @@ P:NPC {
       choices = {
         { text = "Does it make you bitter?", next = "years_bitter" },
         { text = "It was a worthy price. The world lives because you paid it.", next = "BACK",
-          reply = "It was, and I'd pay it again, and I'll still mourn it every morning I wake a little stiffer. Both can be true, as you'll find when you're older.",
+          reply = "I'd pay it again, and I'll still mourn it every morning I wake a little stiffer. Both can be true, as you'll find when you're older.",
           fx = { align = { light = 1 }, opinion = { kaldorei_immortality = "worth_it" } } },
         { text = "It was a theft, not a price. Your people deserved better.", next = "BACK",
           reply = "Careful; that's the kind of thing the old ones whisper in Darnassus when the priestesses can't hear. I've thought it myself, and it has never once made a plant grow.",

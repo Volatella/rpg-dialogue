@@ -47,13 +47,13 @@ P:NPC {
           text = "You reached him, then. Did he say anything? He never tells me the truth, so I'd rather hear it from you." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm on watch, but I can talk." },
+        { id = "h_again", text = "I'm on watch, but I can talk." },
         { id = "h_again2", text = "Talk, and I'll keep one eye on the hills." },
         { id = "h_again3", text = "Say it. I'd sooner talk than stand here listening to my own head." },
       },
       choices = {
         { text = "What happened to Dogran?", next = "raid" },
-        { text = "Why does the Horde fight the quilboar here?", next = "quilboar" },
+        { text = "What has the Horde got against the quilboar here?", next = "quilboar" },
         { text = "What's the draught for?", next = "draught" },
         { text = "Tell me about Camp Taurajo.", next = "camp" },
         { text = "You haven't slept in a long while, by the look of you.", next = "sleep" },
@@ -96,7 +96,7 @@ P:NPC {
     guilt2 = {
       lines = { { id = "gu2_default", text = "Three hundred and forty, from the last ridge to the hut where he fell. I walked it twice, coming out, with a grunt on each shoulder. I could walk it now with my eyes shut, and most nights I do, lying on my back." } },
       choices = {
-        { text = "Why haven't you gone back yourself?", next = "guilt3" },
+        { text = "You haven't gone back for them yourself?", next = "guilt3" },
         { text = "Let's speak of something else, Logmar.", next = "BACK" },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
       },
     },
     spare2 = {
-      lines = { { id = "sp2_default", text = "It does, and I'm ashamed to say it. The Horde's spread thin across this whole land, and half its work gets done by travellers with a blade and an hour to give. If you're one of those, I'll not forget it." } },
+      lines = { { id = "sp2_default", text = "I'm ashamed to say it. The Horde's spread thin across this whole land, and half its work gets done by travellers with a blade and an hour to give. If you're one of those, I'll not forget it." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     healer = {
@@ -433,7 +433,7 @@ P:NPC {
       },
     },
     bluff3 = {
-      lines = { { id = "gbl3_default", text = "They are, and you honour them by saying so. When you are next at the Bluff, stand on the Elder Rise a moment and remember the small tribe that hunted between here and the Needles. That is all the memorial they will ever have." } },
+      lines = { { id = "gbl3_default", text = "You honour them by saying so. When you are next at the Bluff, stand on the Elder Rise a moment and remember the small tribe that hunted between here and the Needles. That is all the memorial they will ever have." } },
       choices = { { text = "I'll remember them. Something else.", next = "BACK" } },
     },
   },

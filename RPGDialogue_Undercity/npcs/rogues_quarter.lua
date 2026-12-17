@@ -270,7 +270,7 @@ P:NPC {
         { text = "What do you make of the Syndicate in Alterac?", next = "gc_synd" },
         { text = "Who was the nobleman?", next = "noble" },
         { text = "The Dark Lady must have work for rogues.", next = "service" },
-        { text = "Why do you keep looking at the doors?", next = "doors" },
+        { text = "You keep glancing at the doors. Expecting someone?", next = "doors" },
         { text = "Why do you doubt Mennet Carkad?", next = "mennet" },
         { text = "I could slip past you, Charles, back to the wall or not.", next = "slip", when = { class = "ROGUE", minLevel = 30 } },
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },

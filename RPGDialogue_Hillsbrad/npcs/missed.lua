@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "x7_goldir_l", text = "They carried him off the first night, north into the mountains, in chains heavier than mine. The Syndicate know he is the one Krusk would come for, and so they keep him where Krusk cannot reach." } },
       choices = {
         { text = "Then someone else must reach him.", next = "x7_goldir2" },
-        { text = "Why do they want Gol'dir so badly?", next = "x7_goldir2" },
+        { text = "What makes Gol'dir worth so much to them?", next = "x7_goldir2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -542,7 +542,7 @@ P:NPC {
         { id = "vkt_default", narr = "He laughs, and it turns into a cough that he takes a long time to finish.", text = "A Syndicate man with only one regret would be a saint, friend. But there's one I keep coming back to, lying here. A farm on the edge of Hillsbrad Fields three winters back, a widow who wouldn't sell, and a locket I took off her table while the others lit the barn." },
       },
       choices = {
-        { text = "Why does the locket trouble you most?", next = "vk_locket" },
+        { text = "The locket troubles you more than the rest?", next = "vk_locket" },
         { text = "Who gave the order to burn the barn?", next = "vk_order" },
         { text = "It's never too late to make amends.", next = "vk_amend", fx = { align = { honor = 1 } } },
         { text = "Regret's wasted breath. You did what paid.", next = "vk_paid", fx = { align = { honor = -1 } } },
@@ -571,7 +571,7 @@ P:NPC {
       },
     },
     vk_paid = {
-      lines = { { id = "vkpaid_default", text = "Spoken like a true Syndicate man, and I'd have nodded along a month ago. It's funny how a hole in your belly changes what you think is worth the coin. Still, you're right that it paid, and look where it got me." } },
+      lines = { { id = "vkpaid_default", text = "A month ago I'd have nodded along. It's funny how a hole in your belly changes what you think is worth the coin. Still, you're right that it paid, and look where it got me." } },
       choices = {
         { text = "Fair enough. Rest easy, Valik.", next = "BACK", reply = "Easy's a strong word. But thank you all the same.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -636,7 +636,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there anything you regret, Valik?", next = "vk_regret" },
-        { text = "Why Southshore Stout, of all things?", next = "stout" },
+        { text = "Southshore Stout, of all things?", next = "stout" },
         { text = "How did you come by that wound?", next = "wound" },
         { text = "Why does a man join the Syndicate?", next = "join" },
         { text = "Your friends left you here to die.", next = "left" },
@@ -716,7 +716,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_lake = {
-      lines = { { id = "x7_lake_l", text = "It does, which keeps the prisoners honest; nobody swims Lordamere in a hurry and lives. The water is cold enough to stop a heart, and there are things in it from Dalaran's fall that I would rather not catalogue." } },
+      lines = { { id = "x7_lake_l", text = "Right on it, which keeps the prisoners honest; nobody swims Lordamere in a hurry and lives. The water is cold enough to stop a heart, and there are things in it from Dalaran's fall that I would rather not catalogue." } },
       choices = {
         { text = "Things from Dalaran's fall?", next = "x7_lake2" },
         { text = "So the lake is your wall.", next = "x7_lake2" },
@@ -928,7 +928,7 @@ P:NPC {
       choices = {
         { text = "An honest goblin weighs his reagents fair, even up on this wall.", next = "BACK", reply = "Hey, I do! Mostly 'cause anybody who climbs past ogres to buy from me is the kind who comes back to complain.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Up here you can charge whatever you like, since nobody else is selling.", next = "BACK", reply = "Now that's thinkin', pal! Mind you, I already do, so it's nice to hear you agree with my pricin' model.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why set up shop above a city of ogres?", next = "why" },
+        { text = "A shop above a city of ogres? Is that wise?", next = "why" },
         { text = "What do you sell that's worth the climb?", next = "stock" },
         { text = "Don't the ogres ever come up here?", next = "ogres" },
         { text = "How did you get up here in the first place?", next = "yclimb" },
@@ -1113,7 +1113,7 @@ P:NPC {
     caught = {
       lines = { { id = "c_default", text = "I was surveying the old Alterac road for a quick route north, with a full cart, and I had calculated a ninety-four percent chance that the ogres would be asleep at that hour. It turns out the remaining six percent is quite large and carries a club." } },
       choices = {
-        { text = "Why haven't they eaten you?", next = "eaten" },
+        { text = "How is it they haven't eaten you?", next = "eaten" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1151,7 +1151,7 @@ P:NPC {
         { id = "yyfell_d", text = "I was out on a sales trip, which is the only reason I'm alive. My workshop was right under the main gears. Everything I owned is still down there, irradiated and probably glowing." },
       },
       choices = {
-        { text = "Gnomeregan should be retaken, whatever it costs.", next = "BACK", reply = "Yes! Mekkatorque says so too. I'll bring the wrenches.", fx = { align = { honor = 1 } } },
+        { text = "Gnomeregan should be retaken, whatever it costs.", next = "BACK", reply = "Yes! Whatever it costs, and I'll bring the wrenches. Spares, too!", fx = { align = { honor = 1 } } },
         { text = "Let it go. Build something new elsewhere.", next = "BACK", reply = "Sensible. Painful, but sensible. I'll think about it.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1259,7 +1259,7 @@ P:NPC {
         { text = "What goes on at Dun Garok?", next = "fort" },
         { text = "You don't take sides in the fighting?", next = "sides" },
         { text = "What do you watch for out here?", next = "watch" },
-        { text = "Why don't you join Dun Garok's garrison?", next = "ywhy" },
+        { text = "Did you never think of joining Dun Garok's garrison?", next = "ywhy" },
         { text = "Where did you come from before this?", next = "yfrom" },
         { text = "Do the Forsaken ever trouble you?", next = "yforsaken" },
         { text = "A dwarf with no clan? Tell me, kinsman.", next = "yclan", when = { race = "Dwarf" } },

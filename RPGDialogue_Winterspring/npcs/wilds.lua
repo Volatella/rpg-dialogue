@@ -61,7 +61,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A warrior who earns one could, though the saber decides how much it carries and how far it will charge. They are not warhorses, and a rider who drives a frostsaber into a fight it doesn't want will be thrown into the snow." } },
       choices = {
         { text = "Then I'll earn the saber's trust before I ask it to fight.", next = "BACK", reply = "That is the right order of things, and the sabers will sense it. Sit with them first, and the charge will come when they are ready.", fx = { align = { order = 1 } } },
-        { text = "A mount is a mount. It'll charge when I tell it to.", next = "BACK", reply = "You'll find yourself thrown into a snowbank with the Winterfall laughing at you. A frostsaber is not a mount, warrior; it is a partner, and it chooses you back.", fx = { align = { order = -1 } } },
+        { text = "A mount is a mount. It'll charge when I tell it to.", next = "BACK", reply = "Try that and the snowbank will catch you, with the Winterfall laughing. A frostsaber is not a mount, warrior; it is a partner, and it chooses you back.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Rivern.", next = "BACK" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
     },
     sabers = {
       lines = {
-        { id = "sabers_default", text = "It is, and it is earned by feeding the cubs, by driving the Winterfall back from our grounds, and by coming back day after day until we know your face. Many riders give up long before the trainers are satisfied." },
+        { id = "sabers_default", text = "Earned by feeding the cubs, by driving the Winterfall back from our grounds, and by coming back day after day until we know your face. Many riders give up long before the trainers are satisfied." },
       },
       choices = {
         { text = "That sounds like a very long road.", next = "sabers2" },
@@ -485,7 +485,7 @@ P:NPC {
         { id = "h_again2", text = "Salfa sees more questions in your face. Ask them." },
       },
       choices = {
-        { text = "Why do the elders speak of me at the fire?", next = "dd_revered", when = { reputation = { faction = "Timbermaw Hold", min = "revered" } } },
+        { text = "The elders speak of me at the fire?", next = "dd_revered", when = { reputation = { faction = "Timbermaw Hold", min = "revered" } } },
         { text = "Can the Winterfall be cleansed, Salfa?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Something has gone wrong with the Winterfall.", next = "winterfall" },
         { text = "Where does the tunnel lead?", next = "tunnel" },
@@ -584,7 +584,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think so, though the furbolgs' sickness has made them harder to hear. Walk with me to the altars, and if you hear the earth stir, tell me before the ice does." } },
+      lines = { { id = "xdsham_default", text = "They still speak, though the furbolgs' sickness has made them harder to hear. Walk with me to the altars, and if you hear the earth stir, tell me before the ice does." } },
       choices = {
         { text = "I'll guard the altars with you, Ranshalla.", next = "BACK", reply = "Thank you, and Elune be with us both on the road. The ice up here has ears, and I would rather have yours listening too.", fx = { align = { honor = 1 } } },
         { text = "Elune's altars are your concern, not mine.", next = "BACK", reply = "I understand, and I won't press you. But if you hear the earth stir anyway, I hope you'll tell someone.", fx = { align = { honor = -1 } } },
@@ -643,9 +643,9 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I think they do, though I'm a priestess and not a shaman, so I feel it as Elune's light and you'll feel it as something else. The ground around each altar stays a little warmer, and the wild things gather there even when they're dangerous to us. Whatever lives in these hills remembers that the altars once meant something." } },
+      lines = { { id = "xhsham_default", text = "I'm sure of it, though I'm a priestess and not a shaman, so I feel it as Elune's light and you'll feel it as something else. The ground around each altar stays a little warmer, and the wild things gather there even when they're dangerous to us. Whatever lives in these hills remembers that the altars once meant something." } },
       choices = {
-        { text = "Sacred places deserve protecting, whoever raised them.", next = "BACK", reply = "They do, and I'm glad to hear a shaman say it. Elune's places and the spirits' places aren't so far apart, I think.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Sacred places deserve protecting, whoever raised them.", next = "BACK", reply = "I'm glad to hear a shaman say it. Elune's places and the spirits' places aren't so far apart, I think.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Elune's altars are no concern of the Horde's.", next = "BACK", reply = "Perhaps not, but the dark that put them out doesn't care whose altars they are. I'd be glad of your help either way.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -702,7 +702,7 @@ P:NPC {
         { text = "Something must guard the altars now.", next = "danger" },
         { text = "I'd be honoured to pray at the altar with you.", next = "priest", when = { class = "PRIEST" } },
         { text = "What lurks around the old altars?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why go to the altars if they're so dangerous?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "Is it worth going to the altars, if they're so dangerous?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You'll want a guard at the altars.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What watches the trail to the altars, Ranshalla?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do you think the Light and Elune are so alike, Ranshalla?", next = "xapala", when = { class = "PALADIN" } },
@@ -913,7 +913,7 @@ P:NPC {
     },
     magic2 = {
       lines = {
-        { id = "magic2_default", text = "They do, and they are rarely wise about it, so we watch. Some of my kin would take it from mortals entirely, and some say you must be allowed to learn from your own mistakes." },
+        { id = "magic2_default", text = "Daily, and they are rarely wise about it, so we watch. Some of my kin would take it from mortals entirely, and some say you must be allowed to learn from your own mistakes." },
       },
       choices = {
         { text = "Mortals must learn on their own, mistakes and all.", next = "BACK", reply = "A kindly view, and some of my kin share it. I only hope your mistakes are smaller than the last ones.", fx = { align = { order = -1 }, trait = { independent = 1 } } },
@@ -981,7 +981,7 @@ P:NPC {
   nodes = {
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I think I would understand it if you did, though understanding is not the same as agreeing. I made a bargain with the Legion long ago and became this, and the demon who holds my contract still lives in these hills, so if your Light wants something to destroy, I can point you to a better target than me." } },
+      lines = { { id = "xapala_default", text = "I would understand it if you did, though understanding is not the same as agreeing. I made a bargain with the Legion long ago and became this, and the demon who holds my contract still lives in these hills, so if your Light wants something to destroy, I can point you to a better target than me." } },
       choices = {
         { text = "Every soul deserves a chance at redemption, even yours.", next = "BACK", reply = "A generous thought, and more than I deserve, but I'll take it gladly. Perhaps you'll prove the Light right about me, and me wrong.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll deal with your demon, but I won't forget what you are.", next = "BACK", reply = "Fair enough, mortal, and I'd think you a fool to forget it. Only free me from that contract, and I'll remember you kindly.", fx = { align = { light = -1 } } },
@@ -1014,7 +1014,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Less than Felwood, but it reached. Demons still keep to Darkwhisper Gorge in the south of this valley, and the snow around it is never quite clean. I could tell you the spirits fled, shaman, but I think they simply turned their backs, which is what anyone sensible does with a satyr." } },
       choices = {
         { text = "Spirits can forgive, if you make amends.", next = "BACK", reply = "Then I'll make what amends I can, and pray the spirits are as forgiving as you say. The gorge still owes me some.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "You chose your bargain. Your debts are your own.", next = "BACK", reply = "They are, and I carry them every day in this cold. I only ask for a chance to pay them back.", fx = { align = { honor = -1 } } },
+        { text = "You chose your bargain. Your debts are your own.", next = "BACK", reply = "I carry them every day in this cold. I only ask for a chance to pay them back.", fx = { align = { honor = -1 } } },
         { text = "Back to your tale, then.", next = "BACK" },
       },
     },
@@ -1081,7 +1081,7 @@ P:NPC {
         { text = "Did the Legion's touch reach Winterspring's land too?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Tell me your tale, then.", next = "tale" },
         { text = "The other satyrs here seem less sorry than you.", next = "satyrs" },
-        { text = "Why hide in Winterspring?", next = "winterspring" },
+        { text = "Winterspring seems a lonely place to hide.", next = "winterspring" },
         { text = "Every bargain has a loophole.", next = "warlock", when = { class = "WARLOCK" } },
         { text = "You were a sorcerer, before the horns.", next = "sorcerer", when = { class = "WARLOCK" } },
         { text = "How did a Highborne mage become a satyr?", next = "xmage", when = { class = "MAGE" } },
@@ -1109,7 +1109,7 @@ P:NPC {
       },
       choices = {
         { text = "Everyone deserves a chance to set things right.", next = "BACK", reply = "That's a kinder world than I've seen, but I'd like to live in it. Help me, and we'll see if it's real.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "You chose this. Your debt is yours to pay.", next = "BACK", reply = "It is, and I've never said otherwise. I only want to pay it, and stop owing.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "You chose this. Your debt is yours to pay.", next = "BACK", reply = "I've never said otherwise. I only want to pay it, and stop owing.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
     satyrs = {

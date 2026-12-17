@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone has to keep the law.", next = "BACK", reply = "Precisely, citizen, and I'm glad someone outside the court understands it. It is mostly ink and patience.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Death warrants for orcs who'll never read them are a waste of ink.", next = "BACK", reply = "It is, citizen, but the law requires it, and I'll write them until the ink runs out. Procedure is all we have.", fx = { align = { order = -1 } } },
+        { text = "Death warrants for orcs who'll never read them are a waste of ink.", next = "BACK", reply = "A waste, citizen, but the law requires it, and I'll write them until the ink runs out. Procedure is all we have.", fx = { align = { order = -1 } } },
         { text = "Sounds like a lot of paper.", next = "paper" },
         { text = "Your docket must be a full one these days.", next = "docket" },
       },
@@ -184,7 +184,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     oath = {
-      lines = { { id = "oa_default", text = "You'll appreciate that the law is an oath too, only with more paperwork. Keep yours; I'll keep mine." } },
+      lines = { { id = "oa_default", text = "The law is an oath too, mind, only with more paperwork. Keep yours; I'll keep mine." } },
       choices = {
         { text = "Agreed.", next = "BACK", reply = "Then we understand each other, citizen. It's a rare pleasure.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I keep my oaths, but I've no patience for your paperwork.", next = "BACK", reply = "Then keep your oaths, citizen, and I'll do the paperwork for both of us. It's what I'm for.", fx = { align = { order = -1 } } },
@@ -318,7 +318,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The Blackrock arm them and drive them ahead like hounds, so they come at us with orc steel and orc courage. Left alone, I think they'd squabble over carrion in the hills and never bother the bridge at all." } },
       choices = {
         { text = "Spare the gnolls who flee. They're only driven beasts.", next = "BACK", reply = "Maybe, and I'd spare them if they'd stop coming. But they don't flee often.", fx = { align = { honor = 1 } } },
-        { text = "Show them no mercy. They chose to raid.", next = "BACK", reply = "They do, and they keep raiding, so I can't fault you. I'll mark them down either way.", fx = { align = { honor = -1 } } },
+        { text = "Show them no mercy. They chose to raid.", next = "BACK", reply = "They keep raiding, too, so I can't fault you. I'll mark them down either way.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -345,7 +345,7 @@ P:NPC {
       },
       choices = {
         { text = "How bad is it?", next = "bad" },
-        { text = "Why count gnolls at all?", next = "counting" },
+        { text = "What use is a count of gnolls?", next = "counting" },
         { text = "Someone must be watching the road south.", next = "parker" },
         { text = "I'm good with numbers. Let me help.", next = "gnome", when = { race = "Gnome" } },
         { text = "I counted them for you. What now?", next = "after", when = { questDone = TODO_QUEST("Assessing the Threat") } },
@@ -468,7 +468,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, with gnolls and orcs both and too few guards to watch them. That's why I ask everyone where they're walking, and your spirits won't stop me asking." } },
+      lines = { { id = "xdsham_default", text = "More every week, with gnolls and orcs both and too few guards to watch them. That's why I ask everyone where they're walking, and your spirits won't stop me asking." } },
       choices = {
         { text = "Ask all you like, Parker. Order keeps us safe.", next = "BACK", reply = "I will, and I'll keep asking until the last orc's gone. Where are you headed, then?", fx = { align = { order = 1 } } },
         { text = "Ask less, guard more. That's what you're for.", next = "BACK", reply = "I do both, friend, and I'll keep doing both. Now, where are you headed?", fx = { align = { order = -1 } } },
@@ -707,7 +707,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "That folk still help each other, love, even with the orcs so close. Your spirits might like that bit best." } },
       choices = {
-        { text = "Kindness is the best gossip, Darcy. Keep spreading it.", next = "BACK", reply = "It is, love, and I'll keep spreading it, because Light knows we need it. Thank you.", fx = { align = { light = 1 } } },
+        { text = "Kindness is the best gossip, Darcy. Keep spreading it.", next = "BACK", reply = "Light knows we need it, love, so I'll keep spreading it. Thank you.", fx = { align = { light = 1 } } },
         { text = "The nasty gossip's more useful. Tell me that instead.", next = "BACK", reply = "Oh, love, I don't keep that sort, and I'd not tell you if I did. Nice parts only.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -748,7 +748,7 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "Oh, love, I don't sell it, I give it away, but only the nice parts. The rest I keep under the counter where it can't hurt anybody, and you won't get it out of me with that smile." } },
       choices = {
-        { text = "Then keep it. Secrets are safe with you.", next = "BACK", reply = "They are, love, every one. The nice parts I'll share; the rest stays with me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then keep it. Secrets are safe with you.", next = "BACK", reply = "Safe as houses, love. The nice parts I'll share; the rest stays with me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Everyone has a price, Darcy. Even gossip.", next = "BACK", reply = "Not mine, love, not for any coin. Try that smile on someone else.", fx = { align = { honor = -1 } } },
         { text = "What's the latest, then?", next = "gossip" },
       },
@@ -973,7 +973,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I've always thought so, though nobody in Lakeshire has ever tried it. Flowers want sun and patience, and I can manage the patience, but the sun's been poor this spring and the gnolls trample whatever comes up." } },
       choices = {
-        { text = "Patience suits a garden better than spells.", next = "BACK", reply = "It does, and I've plenty of patience. The sun I'll leave to the Light.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience suits a garden better than spells.", next = "BACK", reply = "I've plenty of patience. The sun I'll leave to the Light.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little magic would do your flowers good.", next = "BACK", reply = "Perhaps, but I'd like to see them grow on their own. I'll think about it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Martie.", next = "BACK" },
       },
@@ -1007,7 +1007,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Peacebloom and silverleaf, mostly, and a bit of earthroot when I can find it, because the healer swears by it for a fever. I grow the flowers for nobody in particular, but the herbs I grow for everybody, and that's the difference." } },
       choices = {
-        { text = "Your herbs do the Light's work too, Martie. Keep growing them.", next = "BACK", reply = "They do, I think, and that's why I grow them. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your herbs do the Light's work too, Martie. Keep growing them.", next = "BACK", reply = "I think so too, and that's why I grow them. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Herbs are just plants. The healer does the real work.", next = "BACK", reply = "The healer would say otherwise, and so would the fevered. Herbs are a start.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Martie.", next = "BACK" },
       },
@@ -1070,7 +1070,7 @@ P:NPC {
         { text = "Your garden's struggling. Let me listen to it.", next = "druid", when = { class = "DRUID" } },
         { text = "The daffodils were from Parker. For Darcy.", next = "told", when = { questDone = TODO_QUEST("Delivering Daffodils") },
           fx = { align = { honor = -1 } } },
-        { text = "Why do you grow flowers for nobody, Martie?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Who are the flowers for, Martie?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Somebody asked me to deliver daffodils, and I won't say who.", next = "END", reply = "Daffodils, is it? Then I'll pick the prettiest ones I've got and keep my guesses to myself, though I've a fair idea. Off you go, and mind the boar on the way.", when = { questDone = TODO_QUEST("Delivering Daffodils") }, fx = { align = { honor = 1 } } },
         { text = "I could tame Bellygrub, I think.", next = "hunter", when = { class = "HUNTER" } },
         { text = "Some of your herbs would make fine poisons.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -1206,7 +1206,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "It is, and it'll be worse by winter if the gnolls keep the farms. I've had food go missing from the back door twice this month, and I'd lay odds it was hungry children, not soldiers, so I've started leaving a bit out on purpose." } },
+      lines = { { id = "xrogue_default", text = "Short, and it'll be worse by winter if the gnolls keep the farms. I've had food go missing from the back door twice this month, and I'd lay odds it was hungry children, not soldiers, so I've started leaving a bit out on purpose." } },
       choices = {
         { text = "That's kind of you. Keep leaving it out.", next = "BACK", reply = "I will, and I'll pretend I don't notice who takes it. It's the least I can do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Lock the door. The soldiers need it more.", next = "BACK", reply = "The soldiers eat first, don't you worry, and the children get the scraps. I'll not lock a hungry child out of my kitchen.", fx = { align = { light = -1 } } },
@@ -1236,7 +1236,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "My kitchen has a fire that never goes out, and it's called me getting up at four. If you're offering something from wherever your sort draws their fire, I'll thank you kindly and keep cooking on plain wood." } },
       choices = {
-        { text = "Plain wood suits honest food.", next = "BACK", reply = "It does, and it always has. My soldiers can taste a fancy fire, and they don't trust it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Plain wood suits honest food.", next = "BACK", reply = "Since my grandmother's day. My soldiers can taste a fancy fire, and they don't trust it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My fire cooks faster, you know, and it never goes cold.", next = "BACK", reply = "Faster, maybe, but my soldiers would taste it. Plain wood, thank you.", fx = { align = { light = -1 } } },
         { text = "How many soldiers do you feed?", next = "count" },
       },
@@ -1255,7 +1255,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The Blackrock camps eat everything that walks, and what they don't eat the gnolls do, so the deer have gone up past Stonewatch where nobody follows. Sherman brings me what he can, but a butcher can't cut what nobody can catch." } },
       choices = {
         { text = "Hunt only what the hills can spare, or nothing will be left.", next = "BACK", reply = "That's wise, and Sherman would agree with you. I'll stretch what we've got.", fx = { align = { order = 1 } } },
-        { text = "Your soldiers come first. Take whatever the hills have.", next = "BACK", reply = "They do, and I'll take whatever Sherman brings. The hills can recover later.", fx = { align = { order = -1 } } },
+        { text = "Your soldiers come first. Take whatever the hills have.", next = "BACK", reply = "First and always, and I'll take whatever Sherman brings. The hills can recover later.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1348,7 +1348,7 @@ P:NPC {
       },
     },
     warrior = {
-      lines = { { id = "wa_default", text = "You'll know why I fight so hard over a pot of goulash, then. A soldier on hard biscuit loses heart a day before he loses the wall, and I won't have it in my kitchen." } },
+      lines = { { id = "wa_default", text = "So you understand why I fight so hard over a pot of goulash. A soldier on hard biscuit loses heart a day before he loses the wall, and I won't have it in my kitchen." } },
       choices = {
         { text = "A full belly wins more fights than a sharp sword.", next = "BACK", fx = { affinity = 2 } },
         { text = "I would rather hear about something else.", next = "BACK" },

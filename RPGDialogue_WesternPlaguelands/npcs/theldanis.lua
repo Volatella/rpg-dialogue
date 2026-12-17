@@ -72,7 +72,7 @@ P:NPC {
         { text = "Does anyone still come here to pray?", next = "th_pilgrims" },
         { text = "You pray for the Scarlets I killed?", next = "dd_scarlet", when = { killed = { name = "Scarlet", min = 50 } } },
         { text = "Tell me about Uther.", next = "uther" },
-        { text = "Why do you stay here, alone?", next = "stay" },
+        { text = "How long have you kept this place alone?", next = "stay" },
         { text = "I'm surprised a garden lives up here at all.", next = "garden" },
         { text = "What do you see from this hill?", next = "hill" },
         { text = "Lightbringer. Did he teach you, too?", next = "paladin", when = { class = "PALADIN" } },
@@ -99,7 +99,7 @@ P:NPC {
         { id = "thpg_default", text = "Nothing at all. She laid a sprig of heather at the statue's feet, said her grandfather had served under Uther in the Second War, and walked home again. I think of her often. Faith is rarely louder than that." },
       },
       choices = {
-        { text = "That's a quiet sort of courage.", next = "BACK", reply = "The best sort, I think. The Lightbringer would have said the same.", fx = { affinity = 1 } },
+        { text = "That's a quiet sort of courage.", next = "BACK", reply = "The best sort. The Lightbringer had plenty of it, though few remember that part of him.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
       lines = { { id = "sv_default", text = "You're not wrong, and I tend them too, when they come up the hill hungry or hurt. But a people who forget their heroes' graves will soon forget why they had heroes at all, and I'll not be the one to let that happen." } },
       choices = {
         { text = "Then keep the grave. Someone must remember.", next = "BACK", reply = "Then I'll keep it, gladly, and sweep the steps tomorrow as I did today. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the dead go. The living need you more.", next = "BACK", reply = "They do, and I won't turn them away, not ever. But I'll not let Uther be forgotten while I can still lift a broom.", fx = { align = { order = -1 } } },
+        { text = "Let the dead go. The living need you more.", next = "BACK", reply = "I won't turn them away, not ever. But I'll not let Uther be forgotten while I can still lift a broom.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
     },
 
     scarlet = {
-      lines = { { id = "sc_default", text = "They do, and some of them believe it to the bone. Uther would have stood between them and the innocents they burn, and I pray he'd have found a way to make them listen, because I never have." } },
+      lines = { { id = "sc_default", text = "Some of them believe it to the bone. Uther would have stood between them and the innocents they burn, and I pray he'd have found a way to make them listen, because I never have." } },
       choices = {
         { text = "They've forgotten what he stood for.", next = "BACK", fx = { affinity = 1, learn = { "scarlet_crusade" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -301,7 +301,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are a good soul, traveler, and the garden seems a little greener when you climb the hill. I've learned to trust that feeling." },
+      { id = "rg_1", text = "You are a good soul, traveler, and the garden seems a little greener when you climb the hill. I've learned to trust that feeling." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've been kind to this place and to the people who come to it, and you've never asked for thanks. Uther would have liked you, I think." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak gently in this holy place, which few remember to do. It does an old tomb-keeper good to hear it." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, traveler, and you carry it humbly. That is the rarest thing I know, and the most precious." },
@@ -352,7 +352,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Turn from the dark, and come back to this hill without it. The Light's door is never closed, even to you." },
     },
     spite = {
-      { id = "sp1", text = "I think you have strayed far from any light, and you seem content to stay lost. I will pray for you, though I doubt you'd thank me for it." },
+      { id = "sp1", text = "You have strayed far from any light, and you seem content to stay lost. I will pray for you, though I doubt you'd thank me for it." },
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think you would bargain away the Lightbringer's own bones if a demon offered enough. I will not let you near them while I live." },
     },
     knows = { { id = "tp_knows", text = "I've watched this hill a long while, and travelers bring news with their hunger. Ask, and I'll tell you what I know, and no more than that." } },

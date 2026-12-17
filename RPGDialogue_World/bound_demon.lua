@@ -77,7 +77,7 @@ P:Pool {
         { text = "What will you do, if you ever get free?", next = "free", when = TALKS },
         { text = "What does the Legion want with this world?", next = "legion", when = TALKS, fx = { learn = { "burning_legion" } } },
         { text = "What were you, before I took you?", next = "rank", when = TALKS },
-        { text = "Why were you where I found you?", next = "found" },
+        { text = "What were you doing where I found you?", next = "found" },
         { text = "Name your price for good behaviour.", next = "bargain", when = TALKS },
         { text = "My other demons do as they're told.", next = "others" },
         { text = "Look at me. You know who holds you.", next = "power" },
@@ -538,7 +538,7 @@ P:Pool {
       },
       choices = {
         { text = "It was a price worth paying for this kind of power.", next = "BACK", fx = { align = { light = -1 } },
-          reply = "Spoken like a true warlock, and a true servant of the Legion, though you do not know it yet. Gul'dan said much the same, once." },
+          reply = "Gul'dan said much the same, once, and he was a true servant of the Legion too, though he did not know it yet either." },
         { text = "It was a terrible price. I'll make it count.", next = "BACK", fx = { align = { light = 1 } },
           reply = "Count it, then, mortal, as I count it. We shall see whose tally grows faster." },
         { text = "Let me ask you about something else.", next = "BACK" },

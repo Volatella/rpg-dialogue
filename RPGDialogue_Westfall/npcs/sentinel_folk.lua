@@ -166,7 +166,7 @@ P:NPC {
         { text = "Your guests sleep in their boots. Easy pickings, Heather.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Mind if I sweep the dust out with a gust of wind?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "I'll need a room with thick walls, Heather.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why does the militia sleep in their boots, Heather?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "The militia sleep in their boots, Heather?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Does the militia mind beasts in the inn?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "The militia seem to keep good order at your inn.", next = "xapala", when = { class = "PALADIN" } },
         { text = "Where does all this dust come from, Heather?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -500,7 +500,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They mind the weight, but they don't complain, much. A warrior in plate is like a sack of stones to them, and they'll grumble the whole way to Stormwind, but they'll get you there." } },
       choices = {
         { text = "I'll ride light, for the gryphon's sake.", next = "BACK", reply = "That's kind, and the bird will thank you. They mind the weight more than they say.", fx = { align = { honor = 1 } } },
-        { text = "I'll ride in full armor. The bird can manage.", next = "BACK", reply = "You'll hear the grumbling the whole way. Pay no mind, it'll get you there.", fx = { align = { honor = -1 } } },
+        { text = "I'll ride in full armor. The bird can manage.", next = "BACK", reply = "The bird will grumble the whole way. Pay no mind, it'll get you there.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They'd love to, the brutes, but I keep them out of it, since a gryphon's a flier and not a soldier. The Defias leave the birds alone, and I'd like it to stay that way." } },
       choices = {
-        { text = "Fair enough. Everyone on this hill has a duty, birds included.", next = "BACK", reply = "It is, and mine is keeping these birds alive. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fair enough. Everyone on this hill has a duty, birds included.", next = "BACK", reply = "Mine is keeping these birds alive. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Use every weapon you have, Thor. Send the birds in.", next = "BACK", reply = "Not mine, friend, they're fliers, not soldiers. I'll not lose a bird to a Defias arrow.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Thor.", next = "BACK" },
       },
@@ -571,7 +571,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Keep that smoky little thing off the perch, would you? The birds have long memories and short tempers." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it quick, the birds are restless." },
+        { id = "h_again", text = "Make it quick, the birds are restless." },
         { id = "h_again2", text = "Quick, before one of them bites somebody." },
       },
       choices = {
@@ -627,7 +627,7 @@ P:NPC {
       },
     },
     names = {
-      lines = { { id = "na_default", text = "They do, but they've never told me what they are. I call them all 'you', and they answer when they feel like it." } },
+      lines = { { id = "na_default", text = "Names? Probably, but they've never told me what they are. I call them all 'you', and they answer when they feel like it." } },
       choices = { { text = "Sounds like the militia.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
     },
     routes = {
@@ -805,14 +805,14 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I saw you coming a long way off, and your spirits aren't quiet, which is good, because the Defias should be nervous." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm watching the road, not you, but talk anyway." },
+        { id = "h_again", text = "I'm watching the road, not you, but talk anyway." },
         { id = "h_again2", text = "Up here the wind carries every word, so I'll hear you fine while I watch Moonbrook." },
       },
       choices = {
         { text = "I've been keeping your tally busy, Riell.", next = "dd_riell_t", when = { killed = { name = "Defias", min = 80 } } },
 
         { text = "What can you see from the tower?", next = "see" },
-        { text = "Why do the Defias all wear red?", next = "silk" },
+        { text = "Is there a reason the Defias all wear red?", next = "silk" },
         { text = "Living up here can't be easy.", next = "tower" },
         { text = "Bet I could slip past your watch.", next = "rogue", when = { class = "ROGUE" } },
         { text = "Sentinels keep watches like this at home.", next = "nightelf", when = { race = "NightElf" } },
@@ -979,7 +979,7 @@ P:NPC {
       choices = {
         { text = "Craft takes rules and patience, like yours.", next = "BACK", reply = "That's kind of you, and you're right. Bows and spells both want patience.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll make do with whatever's lying about.", next = "BACK", reply = "Sticks, I'd guess. Good luck to you.", fx = { align = { order = -1 } } },
-        { text = "Why is Westfall wood so poor?", next = "wood" },
+        { text = "What's wrong with Westfall wood?", next = "wood" },
       },
     },
     xapriest = {
@@ -996,7 +996,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "More often than my family would like, and they'd tell you I'm a fool for it. A farmer with a bow is one more pair of eyes on the hill, and that's worth a few coppers to me." } },
       choices = {
         { text = "That's right and generous. The weak deserve a way to fight.", next = "BACK", reply = "I tell Gina so, and she rolls her eyes. Thank you for saying it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Charge them, William. Charity won't keep your bench open.", next = "BACK", reply = "Gina says the same, and she's usually right. I'll keep giving a few away anyway.", fx = { align = { honor = -1 } } },
+        { text = "Charge them, William. Charity won't keep your bench open.", next = "BACK", reply = "Gina tells me that every night over the ledger. I'll keep giving a few away anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, William.", next = "BACK" },
       },
     },

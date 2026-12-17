@@ -220,7 +220,7 @@ P:NPC {
           text = "Stranglethorn, as you well know, since you're the one who's meant to be fetching it! The Cold Eye basilisks, and quickly, before the haunch turns and my reputation turns with it." },
       },
       choices = {
-        { text = "Why not serve something that keeps?", next = "lengths_keeps" },
+        { text = "Wouldn't something that keeps be easier to serve?", next = "lengths_keeps" },
         { text = "Who's the banquet for this time?", next = "lengths_birthday" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

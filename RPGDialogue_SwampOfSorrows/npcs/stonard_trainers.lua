@@ -59,7 +59,7 @@ P:NPC {
         { text = "Power must be earned through study, not stolen.", next = "BACK", reply = "Wise. Stolen power always has an owner, and owners come looking.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Steal a rival's knowledge and let the demons sort it out.", next = "BACK", reply = "The demons will sort it, warlock, and you will be the first thing they sort.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me.", next = "BUSINESS", when = { class = "WARLOCK" } },
-        { text = "Why teach warlocks here, of all places?", next = "place" },
+        { text = "What draws warlocks to train here, of all places?", next = "place" },
         { text = "What's the first thing you teach?", next = "lesson" },
         { text = "What do you make of Greshka?", next = "greshka" },
         { text = "Do you know Fel'zerul, who watches the temple?", next = "felzerul" },
@@ -168,7 +168,7 @@ P:NPC {
     xshaman = {
       big = true,
       lines = {
-        { id = "xs_default", text = "They do, and they're right to, and I'll not argue with them or with you. I teach so that the next warlock who touches the fel knows exactly what it cost us, which is more than my own teachers ever told me." },
+        { id = "xs_default", text = "They remember, and they're right to, and I'll not argue with them or with you. I teach so that the next warlock who touches the fel knows exactly what it cost us, which is more than my own teachers ever told me." },
       },
       choices = {
         { text = "The Warchief allows your craft, so I'll respect his word.", next = "BACK", reply = "Respect his word, and his reasons, and you'll do well here. Thrall knows what this craft cost us better than anyone.", fx = { align = { order = 1 } } },
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "in2_default", text = "For a little while, if your will holds, and after that it turns on whatever is nearest, including you. I'll teach the rite because the Warchief's enemies are many, but I'll ask you first: who do you mean to drop it on?" } },
       choices = {
         { text = "Only the Horde's enemies, and only when nothing else will serve.", next = "BACK", reply = "Then I'll teach it, and I'll sleep. Remember those words when you're angry, because that's when you'll want to forget them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whoever stands in my way. That's what power's for.", next = "BACK", reply = "The Shadow Council said the same, and they dropped them on the Horde's own allies when it suited them. I'll still teach you, because the trainers must, but I'll be watching.", fx = { align = { order = -1 } } },
+        { text = "Whoever stands in my way. That's what power's for.", next = "BACK", reply = "The Shadow Council lived by that, and they dropped them on the Horde's own allies when it suited them. I'll still teach you, because the trainers must, but I'll be watching.", fx = { align = { order = -1 } } },
         { text = "I'd rather think it over first.", next = "BACK" },
       },
     },
@@ -324,7 +324,7 @@ P:NPC {
     },
     g_mail = {
       lines = {
-        { id = "gm_default", text = "It is, and you'll be wearing it by forty whether you like the noise or not. Leather lets a crocolisk's teeth through and mail doesn't, and in this swamp the crocolisks don't wait to be shot." },
+        { id = "gm_default", text = "Worth every clank, and you'll be wearing it by forty whether you like the noise or not. Leather lets a crocolisk's teeth through and mail doesn't, and in this swamp the crocolisks don't wait to be shot." },
         { id = "gm_forty", when = { minLevel = 40 }, text = "You're wearing it already, by the sound of you, so stop asking me to approve. Stand still in the reeds and the noise stops, which is a lesson you should've learned at ten." },
       },
       choices = { { text = "Back to the road.", next = "g_road" } },
@@ -343,7 +343,7 @@ P:NPC {
       big = true,
       lines = { { id = "gn2_default", text = "It's a trick, and it's the one that keeps Stonard's scouts alive when Nethergarde's mages come down the road. Dirty is when you put the sting in their back while they're talking terms, and I've never done that, and I've known orcs who have." } },
       choices = {
-        { text = "A fight's a fight. I'll use what works.", next = "g_road", reply = "You'll do well in this swamp, and badly with the elders. That's their trouble, not mine.", fx = { align = { honor = -1 } } },
+        { text = "A fight's a fight. I'll use what works.", next = "g_road", reply = "That'll serve you well in this swamp, and badly with the elders. That's their trouble, not mine.", fx = { align = { honor = -1 } } },
         { text = "I'll never sting a foe who's talking terms.", next = "g_road", reply = "Good. There's a line, and you've found it, which is more than some.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Back to the road.", next = "g_road" },
       },
@@ -390,7 +390,7 @@ P:NPC {
         { id = "tw_default", text = "The swamp did, mostly by letting me walk into crocolisks until I stopped. A hunter learns patience or he learns what the inside of a crocolisk looks like, and I've taught both lessons in my time." },
       },
       choices = {
-        { text = "Patience is the whole craft. A hunter waits for the right shot.", next = "BACK", reply = "It is, and you'll do well in this swamp with that in your head. The crocolisks punish impatience.", fx = { align = { order = 1 } } },
+        { text = "Patience is the whole craft. A hunter waits for the right shot.", next = "BACK", reply = "You'll do well in this swamp with that in your head. The crocolisks punish impatience.", fx = { align = { order = 1 } } },
         { text = "Sometimes you charge in and trust your instincts.", next = "BACK", reply = "Instinct, aye, and a long scar to show for it. The swamp teaches that lesson to everyone once.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -602,7 +602,7 @@ P:NPC {
       },
       choices = {
         { text = "A beast doesn't need to love you, only obey you.", next = "BACK", reply = "Obey, aye, until something tastier comes along. A spider's obedience lasts as long as its last meal.", fx = { align = { light = -1 } } },
-        { text = "Love's the only bond worth having with a beast.", next = "BACK", reply = "It is, and I'd say the same. But try telling that to a spider.", fx = { align = { light = 1 } } },
+        { text = "Love's the only bond worth having with a beast.", next = "BACK", reply = "I'd say the same. But try telling that to a spider.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -642,7 +642,7 @@ P:NPC {
         { id = "xd_default", text = "I'd guess they're thinking about the frogs, the water and whether you'd make a good meal, in roughly that order. You'd know better than me, having worn the shape, but I'd like to hear whether a druid thinks I'm doing right by them." },
       },
       choices = {
-        { text = "Wild beasts belong to the wild, Grokor, not the pens.", next = "BACK", reply = "They do, and I let as many go as I can. But a hurt beast is better here than in a crocolisk's jaws.", fx = { align = { order = -1 } } },
+        { text = "Wild beasts belong to the wild, Grokor, not the pens.", next = "BACK", reply = "I let as many go as I can. But a hurt beast is better here than in a crocolisk's jaws.", fx = { align = { order = -1 } } },
         { text = "A beast cared for is a beast at peace. You do right.", next = "BACK", reply = "Thank you, druid. That's what I try to give them, peace and a full belly.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -747,7 +747,7 @@ P:NPC {
         { id = "th_default", text = "He did, and he said the Horde needed someone at Stonard who understood what grows here, because a war is won with potions as much as with axes. I'd have come for less than that, but I won't pretend I didn't stand a little taller afterward." },
       },
       choices = {
-        { text = "Why would the Warchief care about swamp herbs?", next = "thrall_why" },
+        { text = "Does the Warchief really care about swamp herbs?", next = "thrall_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -806,7 +806,7 @@ P:NPC {
         { id = "ft_default", text = "Not until I've tried it on myself, and there's a burn on my wrist that says I've started. An alchemist who tests on others first isn't an alchemist at all, just a poisoner with a tidier shelf." },
       },
       choices = {
-        { text = "Testing on yourself first is the honest way.", next = "BACK", reply = "It is, and the only way I know. The burn on my wrist is proof I mean it.", fx = { align = { light = 1 } } },
+        { text = "Testing on yourself first is the honest way.", next = "BACK", reply = "The only way I know. The burn on my wrist is proof I mean it.", fx = { align = { light = 1 } } },
         { text = "A few soldiers' risk could save hundreds. Use them.", next = "BACK", reply = "Use them? Not while I'm the alchemist here. I test on myself first, or not at all.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -845,7 +845,7 @@ P:NPC {
     xforsaken = {
       big = true,
       lines = {
-        { id = "xf_default", text = "They do, and their letters come on the zeppelin to Grom'gol asking for swamp samples, very politely. I've sent a few, though I'd dearly like to know what the Royal Apothecaries want with this much Blindweed and bog water." },
+        { id = "xf_default", text = "By the crate, and their letters come on the zeppelin to Grom'gol asking for swamp samples, very politely. I've sent a few, though I'd dearly like to know what the Royal Apothecaries want with this much Blindweed and bog water." },
       },
       choices = {
         { text = "They serve the Dark Lady. That's reason enough to trust them.", next = "BACK", reply = "Reason enough, aye, and I'll keep sending samples. But I'd still like to know what they do with them.", fx = { align = { order = 1 } } },
@@ -953,7 +953,7 @@ P:NPC {
 
     hrm_far1 = {
       lines = {
-        { id = "hrm_far1_1", text = "It is, for the elements here are not the elements of Durotar, and my students must learn them all again. The fire is damp, the earth is soft, and the air is heavy, and only the water is strong, though it is strong with grief." },
+        { id = "hrm_far1_1", text = "Harder than I expected, for the elements here are not the elements of Durotar, and my students must learn them all again. The fire is damp, the earth is soft, and the air is heavy, and only the water is strong, though it is strong with grief." },
       },
       choices = {
         { text = "How do your students cope?", next = "hrm_far2" },
@@ -1014,7 +1014,7 @@ P:NPC {
         { text = "Spirits are tools; bend them and they will serve.", next = "BACK", reply = "Bend them and they will break, and a broken spirit has a very long memory.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me, Haromm.", next = "BUSINESS", when = { class = "SHAMAN" } },
         { text = "Who carved the totems you carry?", next = "hm_totem" },
-        { text = "Why does the water grieve?", next = "water" },
+        { text = "What does the water grieve for?", next = "water" },
         { text = "Who is Bath'rah?", next = "bathrah", when = { class = "SHAMAN", minLevel = 50 } },
         { text = "Must the elements always be asked?", next = "asked" },
         { text = "What troubles the spirits near the temple?", next = "temple" },

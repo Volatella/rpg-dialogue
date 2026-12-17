@@ -95,7 +95,7 @@ P:NPC {
         { id = "h_again2", text = "A-Me can't answer back yet, so I'm glad of the company!" },
       },
       choices = {
-        { text = "Why build a mechanical ape?", next = "ape" },
+        { text = "A mechanical ape? What's it for?", next = "ape" },
         { text = "Does engineering run in your family?", next = "uncle" },
         { text = "What happened at Fungal Rock?", next = "fungal", when = { any = { { questActive = TODO_QUEST("Chasing A-Me 01") }, { questDone = TODO_QUEST("Chasing A-Me 01") } } } },
         { text = "You must hope to find something here.", next = "hope" },

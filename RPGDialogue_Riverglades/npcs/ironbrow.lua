@@ -57,7 +57,7 @@ P:NPC {
         { id = "x8_build_2", when = { race = "Dwarf" }, text = "A proper seawall, first, an' ye'll understand that, bein' one of us, because a dwarf knows the water's always the first enemy. Then a beacon tower, an' a roof that doesnae leak, which in this country would be counted a miracle." },
       },
       choices = {
-        { text = "Why a beacon, of all things?", next = "x8_build2" },
+        { text = "A beacon, of all things?", next = "x8_build2" },
         { text = "A dry roof sounds like the real prize.", next = "x8_build2" },
       },
     },

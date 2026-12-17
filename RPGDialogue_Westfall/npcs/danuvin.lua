@@ -354,7 +354,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You've served the Militia well, and Gryan says so too." },
+      { id = "dp_rg", text = "You've served the Militia well, and the men on the wall know your name for it." },
     },
     grievance = {
       { id = "dp_gv", text = "You've given the Militia cause to doubt you. Mend it." },

@@ -166,7 +166,7 @@ P:NPC {
         { id = "st_default", text = "Stromgarde was the heir of Arathor, the first kingdom of men, and it stood when the rest of the north fell. Now the Syndicate holds half the city and the ogres hold the rest of the hills, and the League is what's left of a king's army." },
       },
       choices = {
-        { text = "Why fight for the basin when Stromgarde itself is lost?", next = "strom_why" },
+        { text = "Is the basin worth fighting for, when Stromgarde itself is lost?", next = "strom_why" },
         { text = "The Syndicate? I thought they were thieves.", next = "strom_syn" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -177,7 +177,7 @@ P:NPC {
         { id = "sw_default", text = "You can take a city back with stone and swords, but not without bread and iron, and the basin grows the one and digs the other. Lose Arathi's fields to the Horde, and Stromgarde stays a ruin forever." },
       },
       choices = {
-        { text = "Then the basin comes first. That's sound soldiering.", next = "BACK", reply = "It is, and it's what Stromgarde's generals have said since the Plague took Lordaeron. Hold the basin, feed the men, and the old walls will be ours again in time.", fx = { opinion = { stromgarde = "patience" }, align = { honor = 1 } } },
+        { text = "Then the basin comes first. That's sound soldiering.", next = "BACK", reply = "Sound, and it's what Stromgarde's generals have said since the Plague took Lordaeron. Hold the basin, feed the men, and the old walls will be ours again in time.", fx = { opinion = { stromgarde = "patience" }, align = { honor = 1 } } },
         { text = "Let the Horde bleed for the basin. Strike Stromgarde while they're busy.", next = "BACK", reply = "A bold plan, and I've heard it argued over many a campfire, but Stromgarde's ogres and Syndicate thieves aren't idle while the Horde is busy. Take the basin first, or we'll starve halfway up the walls.", fx = { opinion = { stromgarde = "reclaim" }, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -578,7 +578,7 @@ P:NPC {
         { id = "kf_default", text = "You know what's down there as well as I do: the farm with the red door, the old millrace, and the graves of people we both buried once. Do you mean to take it back for the Dark Lady, or only to see it again?" },
       },
       choices = {
-        { text = "For the Dark Lady. What I was is buried with them.", next = "BACK", reply = "Spoken like one of the Dark Lady's own, and she will be glad to hear it. Bury what you were, then, and come take the basin back with nothing soft left in you.", fx = { opinion = { sylvanas = "loyal" }, align = { order = 1 } } },
+        { text = "For the Dark Lady. What I was is buried with them.", next = "BACK", reply = "She will be glad to hear it. Bury what you were, then, and come take the basin back with nothing soft left in you.", fx = { opinion = { sylvanas = "loyal" }, align = { order = 1 } } },
         { text = "For me. The Dark Lady can have whatever's left.", next = "BACK", reply = "Honest of you, and more honest than most will admit within earshot of the Undercity. Go and see it, then, and if the red door's still standing, knock once for me.", fx = { opinion = { sylvanas = "indifferent" }, align = { order = -1 } } },
         { text = "I don't know yet.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -601,7 +601,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light answers anyone who still asks.", next = "BACK", reply = "Perhaps, though I've not asked in some time, and I'm not sure I'd care to hear what it had to say to a thing like me.", fx = { align = { light = 1 } } },
-        { text = "The shadow is more honest with the dead.", next = "BACK", reply = "It is, and it doesn't flinch at what we've become, which is a courtesy the Light has never once extended to me since I climbed out of my grave.", fx = { align = { light = -1 } } },
+        { text = "The shadow is more honest with the dead.", next = "BACK", reply = "More honest, and it doesn't flinch at what we've become, which is a courtesy the Light has never once extended to me since I climbed out of my grave.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -42,7 +42,7 @@ P:NPC {
         { id = "h_again2", text = "An exile has more time than he wants." },
       },
       choices = {
-        { text = "Why were you cast out?", next = "exile" },
+        { text = "What did you do to be cast out?", next = "exile" },
         { text = "What would you have me do?", next = "task" },
         { text = "The centaur are only raiders and butchers.", next = "raiders" },
         { text = "Your people hunted mine for generations.", next = "tauren", when = { race = "Tauren" } },
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "What are you looking for in Maraudon?", next = "carvings" },
-        { text = "Why live all the way out here?", next = "hut" },
+        { text = "Doesn't living all the way out here get lonely?", next = "hut" },
         { text = "You don't seem like a scholar to me.", next = "suspicion" },
         { text = "You've strange neighbours out here.", next = "neighbours" },
         { text = "The Dark Lady's interest reaches a long way.", next = "lady", when = { race = "Scourge" } },
@@ -460,7 +460,7 @@ P:NPC {
         { id = "sea_d", text = "It is not, and they tell me so every morning. The salt dries their hides and the gulls steal their feed, so I rub them down with fat that Wulan saves for me from his cooking pots." },
       },
       choices = {
-        { text = "Why not stable them inland?", next = "sea_inland" },
+        { text = "Wouldn't the kodo be happier inland?", next = "sea_inland" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -486,7 +486,7 @@ P:NPC {
     },
     sacred = {
       lines = {
-        { id = "sacred_d", text = "It is, and I am glad you know it. Gurda Wildmane tends the dying there from Ghost Walker Post, and when one of mine grows too old to carry anyone, I walk it to her myself and do not ride back." },
+        { id = "sacred_d", text = "Sacred, and I am glad you know it. Gurda Wildmane tends the dying there from Ghost Walker Post, and when one of mine grows too old to carry anyone, I walk it to her myself and do not ride back." },
       },
       choices = {
         { text = "That is the right way.", next = "BACK", fx = { affinity = 1 } },
@@ -767,7 +767,7 @@ P:NPC {
     worth = {
       lines = { { id = "wo_default", text = "Scorpid hide, mon, tough as stone and light as a feather once you work it. Kodo hides be good too, but don't you dare take them from the graveyard, because dem kodo came there to die in peace." } },
       choices = {
-        { text = "Why not the graveyard?", next = "worth_grave" },
+        { text = "What's wrong with skinning in the graveyard?", next = "worth_grave" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -900,7 +900,7 @@ P:NPC {
         { text = "A well-made mace honors the one who made it.", next = "BACK", reply = "Yes! You understand craft. Few do.", fx = { align = { honor = 1 } } },
         { text = "A mace is a club with ideas. Any rock will do.", next = "BACK", reply = "Then go and buy a rock. My maces are for warriors.", fx = { align = { honor = -1 } } },
         { text = "Show me your maces.", next = "BUSINESS" },
-        { text = "Why maces, and not blades?", next = "why" },
+        { text = "You sell maces and not blades?", next = "why" },
         { text = "What makes a superior mace?", next = "superior" },
         { text = "Who carries your maces at this post?", next = "post" },
         { text = "You don't lack for pride, Muuran.", next = "pride" },
@@ -1080,7 +1080,7 @@ P:NPC {
         { text = "Captain Pentigast keeps the post in good order.", next = "BACK", reply = "He does, though don't tell him I said so. He'd get a big head.", fx = { align = { order = 1 } } },
         { text = "This post is a waste of good soldiers.", next = "BACK", reply = "Maybe, but it's where we are. Buy your armour and stop complaining.", fx = { align = { order = -1 } } },
         { text = "Show me your armour.", next = "BUSINESS" },
-        { text = "Why did you come to Desolace?", next = "why" },
+        { text = "Did someone send you to Desolace, or did you choose it?", next = "why" },
         { text = "The sand must be a nuisance.", next = "sand" },
         { text = "Who else keeps shop at the Point?", next = "shops" },
         { text = "What do you make of the night elves here?", next = "elves" },
@@ -1132,7 +1132,7 @@ P:NPC {
       lines = { { id = "wr_default", text = "Some days. But Pentigast's soldiers need what I sell, and if I'd stayed in Stormwind, someone else would be selling them cheaper links that break at the first spear." } },
       choices = {
         { text = "Then you're doing good work here.", next = "BACK", reply = "I like to think so. Doesn't stop the sand, though.", fx = { align = { honor = 1 } } },
-        { text = "You came for the coin. Own it.", next = "BACK", reply = "I do, friend, and I'm not ashamed of it. But the soldiers still need the links.", fx = { align = { honor = -1 } } },
+        { text = "You came for the coin. Own it.", next = "BACK", reply = "Gladly, friend, and I'm not ashamed of it. But the soldiers still need the links.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1210,8 +1210,8 @@ P:NPC {
         { id = "profit_d", text = "Now there's a question for a merchant's conscience. The soldiers pay what I ask because there is nobody else to ask, and I could ask more." },
       },
       choices = {
-        { text = "Charge fairly. They're dying out here for the Alliance.", next = "BACK", reply = "I do, more or less, and I sleep the better for it. Don't tell Janet I said so.", fx = { align = { honor = 1 } } },
-        { text = "Charge what the market bears. That's trade.", next = "BACK", reply = "Spoken like a Booty Bay man. I'll think on it the next time Pentigast's quartermaster comes round short.", fx = { align = { honor = -1 } } },
+        { text = "Charge fairly. They're dying out here for the Alliance.", next = "BACK", reply = "More or less, and I sleep the better for it. Don't tell Janet I said so.", fx = { align = { honor = 1 } } },
+        { text = "Charge what the market bears. That's trade.", next = "BACK", reply = "That's Booty Bay talk. I'll think on it the next time Pentigast's quartermaster comes round short.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1266,7 +1266,7 @@ P:NPC {
         { text = "A companion's comfort should come first.", next = "BACK", reply = "That is the rule I keep. Few travelers think of it.", fx = { align = { light = 1 } } },
         { text = "Beasts endure. That's what they're for.", next = "BACK", reply = "Beasts endure what they must. They should not have to endure careless masters.", fx = { align = { light = -1 } } },
         { text = "I'd like to stable a beast.", next = "BUSINESS" },
-        { text = "Why does a night elf serve at a human outpost?", next = "why" },
+        { text = "A night elf at a human outpost? How did that happen?", next = "why" },
         { text = "What do the beasts fear here?", next = "fear" },
         { text = "Who else keeps this outpost running?", next = "point" },
         { text = "What mounts come through Nijel's Point?", next = "mounts" },
@@ -1505,7 +1505,7 @@ P:NPC {
         { id = "dawn_agree_d", text = "The Dawn has allowed me a tower and no assistants, which is an answer of a kind. I do not resent it, for every sword is needed in the north, and my work asks for patience more than numbers." },
       },
       choices = {
-        { text = "They should send you help. This matters.", next = "BACK", reply = "I think so too, on my more wounded days. But I have seen Stratholme's walls, and I would not take one soldier from them.", fx = { align = { order = -1 } } },
+        { text = "They should send you help. This matters.", next = "BACK", reply = "On my more wounded days I agree. But I have seen Stratholme's walls, and I would not take one soldier from them.", fx = { align = { order = -1 } } },
         { text = "The Dawn is right to hold the north first.", next = "BACK", reply = "It is. A disciplined order spends itself where it is needed, and not where its scholars are lonely.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1641,7 +1641,7 @@ P:NPC {
       },
       choices = {
         { text = "What is ghost-o-plasm, exactly?", next = "plasm" },
-        { text = "Why would centaur buy their own ghosts?", next = "magram" },
+        { text = "Centaur buy their own ancestors' ghosts?", next = "magram" },
         { text = "You're camped by a tauren holy place.", next = "graveyard" },
         { text = "Have you any family out here, Hornizz?", next = "sister" },
         { text = "How do those magnets work?", next = "magnet", when = { profession = "Engineering" } },
@@ -1821,7 +1821,7 @@ P:NPC {
       choices = {
         { text = "Isn't it disrespectful, taking bones from the Kodo Graveyard?", next = "bi_respect" },
         { text = "Who buys kodo bones?", next = "buyer" },
-        { text = "Why are you dancing?", next = "dance" },
+        { text = "Is that a dance you're doing?", next = "dance" },
         { text = "How do you get on with Willow?", next = "willow" },
         { text = "The tauren won't thank you for this.", next = "tauren" },
         { text = "Those are my people's dead you're pricing.", next = "mine", when = { race = "Tauren" } },
@@ -2050,10 +2050,10 @@ P:NPC {
     },
     w7_tools = {
       lines = {
-        { id = "w7_tools_l1", text = "They are, and each one was given to me, never taken. Gurda Wildmane carved the long one from a kodo that died in her arms, and the small curved one came from a scorpid that Maurin Bonesplitter killed on the road to Thunder Axe." },
+        { id = "w7_tools_l1", text = "Bone, every one, and each was given to me, never taken. Gurda Wildmane carved the long one from a kodo that died in her arms, and the small curved one came from a scorpid that Maurin Bonesplitter killed on the road to Thunder Axe." },
       },
       choices = {
-        { text = "Why use bone instead of steel?", next = "w7_tools2" },
+        { text = "What does bone give you that steel doesn't?", next = "w7_tools2" },
         { text = "Metal needles would last longer.", next = "w7_tools3" },
         { text = "Can we turn to something else, Narv?", next = "BACK" },
       },
@@ -2560,7 +2560,7 @@ P:NPC {
         { id = "h_again3", text = "Yes, child? Out with it; de salt not gonna sort itself while you stand there thinkin'." },
       },
       choices = {
-        { text = "A good meal is worth the coin.", next = "BACK", reply = "It is, mon. And I be glad someone remember dat.", fx = { align = { honor = 1 } } },
+        { text = "A good meal is worth the coin.", next = "BACK", reply = "Yah, mon. And I be glad someone remember dat.", fx = { align = { honor = 1 } } },
         { text = "I'll eat from my saddlebag. Cheaper and quicker.", next = "BACK", reply = "And you gonna look like it, too. Buy your spices, or go.", fx = { align = { honor = -1 } } },
         { text = "Let me see your supplies.", next = "BUSINESS" },
         { text = "How did you come to cook on this coast?", next = "came" },
@@ -2595,7 +2595,7 @@ P:NPC {
     },
     w7_isles3 = {
       lines = {
-        { id = "w7_isles3_l1", text = "Vol'jin says so, and I believe him. But I am old, and I cook for the village I have, not the one I lost, and the fish here do not care whose island it is." },
+        { id = "w7_isles3_l1", text = "If Vol'jin wants it, I believe it will happen. But I am old, and I cook for the village I have, not the one I lost, and the fish here do not care whose island it is." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2649,7 +2649,7 @@ P:NPC {
     far_thin = {
       big = true,
       lines = {
-        { id = "far_thin_d", text = "It is, an' I keep a second store under the inn floor dat nobody knows about but Sikewa. When de caravan fails, I bring it out a little at a time and let them think I only be clever with what be left." },
+        { id = "far_thin_d", text = "Thin, an' dat's why I keep a second store under the inn floor dat nobody knows about but Sikewa. When de caravan fails, I bring it out a little at a time and let them think I only be clever with what be left." },
       },
       choices = {
         { text = "You should tell them. They'd worry less.", next = "BACK", reply = "Dey would also eat it, child, by de second week. I know my village.", fx = { align = { order = -1 } } },
@@ -2929,7 +2929,7 @@ P:NPC {
         { text = "A warrior should master one weapon well.", next = "BACK", reply = "Yes! Like a smith should master one craft, mon. You understand.", fx = { align = { order = 1 } } },
         { text = "Any weapon will do, so long as it's sharp.", next = "BACK", reply = "Den buy from somebody who make everything badly. I make axes.", fx = { align = { order = -1 } } },
         { text = "Show me your axes.", next = "BUSINESS" },
-        { text = "Why only axes?", next = "only" },
+        { text = "Only axes? Nothing else?", next = "only" },
         { text = "A forge by the sea must be hard to keep.", next = "sea" },
         { text = "Who carries your work?", next = "carry" },
         { text = "What do you make of Desolace?", next = "land" },

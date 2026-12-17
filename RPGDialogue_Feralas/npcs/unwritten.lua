@@ -35,7 +35,7 @@ P:NPC {
       again = { { id = "h_again", text = "I have time, though each hour of it costs me now, and I find I do not mind the price." } },
       choices = {
         { text = "What will you do with the years you have left?", next = "az_years" },
-        { text = "Why did you flee Eldre'Thalas?", next = "flee" },
+        { text = "What drove you to flee Eldre'Thalas?", next = "flee" },
         { text = "Who are the Shen'dralar?", next = "shendralar" },
         { text = "What did the imp take?", next = "book" },
         { text = "I'll trust no Highborne.", next = "distrust" },
@@ -202,12 +202,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "We sailed over from Stormwind to see the world while we're young enough to enjoy it. The elves at Feathermoon think we're mad, and they may be right." } },
-      again = { { id = "h_again", text = "Anything else? Ask away, friend; Paige keeps the map and I keep the tall tales, and only one of us ever gets lost." } },
+      again = { { id = "h_again", text = "Ask away, friend; Paige keeps the map and I keep the tall tales, and only one of us ever gets lost." } },
       choices = {
         { text = "Seeing the world while you're young is wise.", next = "BACK", reply = "Yes! I keep telling Paige! Thank you!", fx = { align = { light = 1 } } },
-        { text = "You should go home before something eats you.", next = "BACK", reply = "Paige says the same. Perhaps you're both right.", fx = { align = { light = -1 } } },
+        { text = "You should go home before something eats you.", next = "BACK", reply = "Something nearly did, last month. Perhaps you're right.", fx = { align = { light = -1 } } },
         { text = "Do you ever miss home?", next = "yeri_home" },
-        { text = "Why Feralas, of all places?", next = "why" },
+        { text = "What brought you all the way to Feralas?", next = "why" },
         { text = "It's dangerous out here.", next = "danger" },
         { text = "What's the best place you've seen?", next = "xbest" },
         { text = "How did you and Paige meet?", next = "xmet" },
@@ -312,7 +312,7 @@ P:NPC {
         { id = "yyeri_father_d", text = "No, he loved it, and that's what frightened me. He was content with his leather and his boot polish, and I looked at him and thought, I'll be content with nothing if I stay. Paige says that's unfair to him, and she's probably right." },
       },
       choices = {
-        { text = "A quiet life is still a good life.", next = "BACK", reply = "I know, I know. Paige says the same, and I'm starting to listen.", fx = { align = { order = 1 } } },
+        { text = "A quiet life is still a good life.", next = "BACK", reply = "I know, I know, and I'm starting to believe it.", fx = { align = { order = 1 } } },
         { text = "You were right to leave. Life is for living.", next = "BACK", reply = "That's how I feel! Don't tell Paige, though, she'll say I'm being stubborn.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -351,7 +351,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Erik wanted adventure, so here we are, sleeping under a tree the size of a cathedral. I wanted a cottage in Goldshire, but I lost that argument on the ship." } },
       again = { { id = "h_again", text = "Quickly, dear, before Erik wanders off after another butterfly; I've learned to talk quickly." } },
       choices = {
-        { text = "A cottage in Goldshire sounds like a fine life.", next = "BACK", reply = "It does, doesn't it? Someday, perhaps.", fx = { align = { order = 1 } } },
+        { text = "A cottage in Goldshire sounds like a fine life.", next = "BACK", reply = "Doesn't it? Someday, perhaps.", fx = { align = { order = 1 } } },
         { text = "Adventure beats a cottage any day.", next = "BACK", reply = "Erik says that too. Look where it got us.", fx = { align = { order = -1 } } },
         { text = "What would your cottage in Goldshire be like?", next = "ypai_cottage" },
         { text = "Where are you headed next?", next = "next" },
@@ -499,7 +499,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I buy hides here and ship them west through Feathermoon to the Alliance tanners. The Pesterhide hyenas of Thousand Needles have the toughest pelts around, if you can find one that isn't torn to shreds." } },
-      again = { { id = "h_again", text = "Anything else? Make it quick, if you don't mind; I've three pelts to grade and the light's going." } },
+      again = { { id = "h_again", text = "Make it quick, if you don't mind; I've three pelts to grade and the light's going." } },
       choices = {
         { text = "How did you get into the hide trade?", next = "ykri_how" },
         { text = "What do you need?", next = "need" },
@@ -570,7 +570,7 @@ P:NPC {
     sentinels = {
       lines = { { id = "se_default", text = "They don't, and I can't say I blame them, given what the Horde's lumber camps have done to Ashenvale. They watch my wagons like hawks, and I let them, because a trader with nothing to hide sleeps better." } },
       choices = {
-        { text = "They're right to guard their forests closely.", next = "BACK", reply = "They are, and I'd guard mine the same way if I had any.", fx = { align = { order = 1 } } },
+        { text = "They're right to guard their forests closely.", next = "BACK", reply = "I'd guard mine the same way if I had any.", fx = { align = { order = 1 } } },
         { text = "Trade shouldn't need a Sentinel's blessing.", next = "BACK", reply = "Maybe not, but out here it gets one anyway, love, so I smile and pay the toll.", fx = { align = { order = -1 } } },
       },
     },
@@ -650,7 +650,7 @@ P:NPC {
         { text = "Does Oglethorpe build many chickens?", next = "yoox_many" },
         { text = "Can you walk?", next = "walk" },
         { text = "Who built you?", next = "maker" },
-        { text = "Why did you crash here?", next = "xcrash" },
+        { text = "How did you come to crash here?", next = "xcrash" },
         { text = "What do you think of yetis?", next = "xyeti" },
         { text = "You're very polite for a robot.", next = "xpolite" },
         { text = "I'm a gnome. Can I fix your thrusters?", next = "xgnome", when = { race = "Gnome" } },
@@ -970,7 +970,7 @@ P:NPC {
         { text = "Old crafts don't matter now. Only what works.", next = "BACK", reply = "Nothing you make will last.", fx = { align = { honor = -1 } } },
         { text = "What happens to a crafter who dishonours the beast?", next = "ycar_dishonour" },
         { text = "How is it different from other leatherworking?", next = "diff" },
-        { text = "Why teach here at Thalanaar?", next = "here" },
+        { text = "Is there a reason you teach at Thalanaar?", next = "here" },
         { text = "Who taught you tribal leatherwork?", next = "xwho" },
         { text = "What beasts do you work with?", next = "xbeasts" },
         { text = "You speak of the beast with respect.", next = "xrespect" },
@@ -1110,12 +1110,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I sell leather armour, made by the hunters and crafters of the outpost. I also stand a watch when the Sentinels are short, which lately is often." } },
-      again = { { id = "h_again", text = "Anything else? Be quick about it; if the horn sounds I'll be on the wall, bad leg and all." } },
+      again = { { id = "h_again", text = "Be quick about it; if the horn sounds I'll be on the wall, bad leg and all." } },
       choices = {
-        { text = "Standing watch is a worthy duty.", next = "BACK", reply = "It is, though I would rather sell armour.", fx = { align = { order = 1 } } },
+        { text = "Standing watch is a worthy duty.", next = "BACK", reply = "Worthy enough, though I would rather sell armour.", fx = { align = { order = 1 } } },
         { text = "The Sentinels should find their own guards.", next = "BACK", reply = "They try. There are not enough of them.", fx = { align = { order = -1 } } },
         { text = "How did your leg break?", next = "yren_leg" },
-        { text = "Why are the Sentinels short?", next = "short" },
+        { text = "How did the Sentinels end up so short-handed?", next = "short" },
         { text = "What is Thalanaar for?", next = "outpost" },
         { text = "Who makes the armour you sell?", next = "xwho" },
         { text = "What's the danger out in the forest?", next = "xdanger" },
@@ -1626,7 +1626,7 @@ P:NPC {
     },
     w7_before3 = {
       lines = {
-        { id = "w7_before3_l1", text = "They do, but the words have turned sour in their mouths. I would give my coin of blessing a hundred times to hear one of them sing the old way again." },
+        { id = "w7_before3_l1", text = "Some, but the words have turned sour in their mouths. I would give my coin of blessing a hundred times to hear one of them sing the old way again." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },

@@ -230,7 +230,7 @@ P:NPC {
       },
     },
     w8_murl2 = {
-      lines = { { id = "w8_murl2_a", text = "Everybody says so! But it didnae eat me, so I think it was a nice one, or it wasnae hungry. I've been practisin' mrglglgl ever since in case I see it again, an' Regina says it's disgustin'." } },
+      lines = { { id = "w8_murl2_a", text = "Maybe! But it didnae eat me, so I think it was a nice one, or it wasnae hungry. I've been practisin' mrglglgl ever since in case I see it again, an' Regina says it's disgustin'." } },
       choices = {
         { text = "Stay away from the beach at low tide.", next = "BACK" },
         { text = "I have another question for you.", next = "BACK" },

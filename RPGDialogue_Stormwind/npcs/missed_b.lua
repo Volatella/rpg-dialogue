@@ -63,7 +63,7 @@ P:NPC {
       choices = { { text = "I'd like to hear that story. Something else.", next = "BACK", reply = "Then ask Paige, because she tells it better than he does." } },
     },
     walk = {
-      lines = { { id = "w_default", text = "It is, but they see the whole city this way, the Cathedral and the canals and the guards on the bridges. I'd rather they knew their own streets than only the one we live on." } },
+      lines = { { id = "w_default", text = "Long, but they see the whole city this way, the Cathedral and the canals and the guards on the bridges. I'd rather they knew their own streets than only the one we live on." } },
       choices = { { text = "That's a good reason. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     x_father = {
@@ -103,7 +103,7 @@ P:NPC {
     },
     x_mage = {
       lines = {
-        { id = "x_mage_l0", text = "They are, and she's patient with my list, which is more than most shopkeepers manage with two children in tow. Would you tell Gil sheep spells don't make rabbits? He won't hear it from me." },
+        { id = "x_mage_l0", text = "The best I've found, and she's patient with my list, which is more than most shopkeepers manage with two children in tow. Would you tell Gil sheep spells don't make rabbits? He won't hear it from me." },
       },
       choices = {
         { text = "I'll leave that mystery alone. Something else.", next = "BACK" },
@@ -214,7 +214,7 @@ P:NPC {
     },
     yhelp = {
       lines = {
-        { id = "ypaigechaddis4", text = "I think so, but I'd rather have a rabbit and a shop full of dresses. Mommy says I can be anything I want, but Gil says girls should be healers and boys should be wizards." },
+        { id = "ypaigechaddis4", text = "Maybe, but I'd rather have a rabbit and a shop full of dresses. Mommy says I can be anything I want, but Gil says girls should be healers and boys should be wizards." },
       },
       choices = {
         { text = "Your mommy's right. Be what you want.", next = "BACK", reply = "I'm going to be a wizard and have a rabbit, and Gil can be a healer.", fx = { align = { honor = 1 } } },
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "Which do you say it is, spell or potion?", next = "which" },
-        { text = "Why sit out here and not in the tower?", next = "outside" },
+        { text = "You'd rather sit out here than in the tower?", next = "outside" },
         { text = "It sounds as if you three enjoy the argument.", next = "enjoy" },
         { text = "Who teaches you three at the Sanctum?", next = "x_teach" },
         { text = "Rules slow magic down. You should experiment more.", next = "x_stance" },
@@ -449,7 +449,7 @@ P:NPC {
     },
     x_mage = {
       lines = {
-        { id = "x_mage_l0", text = "You'll know how long the stairs are, and how cross they get if you're late. Did you ever make anything new, or only learn the old spells?" },
+        { id = "x_mage_l0", text = "So you've climbed those stairs too, and you know how cross they get if you're late. Did you ever make anything new, or only learn the old spells?" },
       },
       choices = {
         { text = "Only the old ones, so far. Something else.", next = "BACK" },
@@ -480,7 +480,7 @@ P:NPC {
       choices = {
         { text = "A spell. Test it piece by piece.", next = "q7_vote2", reply = "Thank you! I'm writing that down with today's date and underlining it twice." },
         { text = "A potion. Anyone can drink one.", next = "q7_vote2", reply = "Oh, Suzanne will be unbearable, and I'll have to write it down anyway." },
-        { text = "Both. Prove the spell, then bottle it.", next = "q7_vote2", fx = { trait = { witty = 1 } }, reply = "Suzanne says so, nearly word for word, and I hate that it's sensible." },
+        { text = "Both. Prove the spell, then bottle it.", next = "q7_vote2", fx = { trait = { witty = 1 } }, reply = "Ugh, that's sensible, and I hate it when things are sensible." },
       },
     },
     q7_vote2 = {
@@ -548,7 +548,7 @@ P:NPC {
         { id = "h_again2", text = "I'm not the one arguing, so you may as well talk to me." },
       },
       choices = {
-        { text = "Why a potion?", next = "potion" },
+        { text = "A potion, rather than a spell?", next = "potion" },
         { text = "How long has this gone on?", next = "long" },
         { text = "You seem to be the calm one.", next = "calm" },
         { text = "Why would you leave your name off it?", next = "x_name" },
@@ -607,7 +607,7 @@ P:NPC {
     },
     x_stance = {
       lines = {
-        { id = "x_stance_l0", text = "I think so, but Lisan says the Sanctum would want to sell it, and Janey says we should sell it ourselves and buy a house. I just want it to exist." },
+        { id = "x_stance_l0", text = "Probably, but Lisan says the Sanctum would want to sell it, and Janey says we should sell it ourselves and buy a house. I just want it to exist." },
       },
       choices = {
         { text = "Give it away. That's what it's for.", next = "BACK", reply = "I said so, and they both laughed at me.", fx = { align = { light = 1 } } },

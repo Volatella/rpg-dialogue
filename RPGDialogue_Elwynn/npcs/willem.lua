@@ -45,7 +45,7 @@ P:NPC {
   nodes = {
     dd_hogger_w = {
       lines = {
-        { id = "dd_hogger_w_a", text = "I do, and I'll tell you why. I sent three recruits down that road this spring with a bounty notice in their packs, and only two of them came back, so every time somebody tells me Hogger's dead I want to hear it twice." },
+        { id = "dd_hogger_w_a", text = "Very much, and I'll tell you why. I sent three recruits down that road this spring with a bounty notice in their packs, and only two of them came back, so every time somebody tells me Hogger's dead I want to hear it twice." },
       },
       choices = {
         { text = "He's dead. Your recruit is avenged.", next = "dd_hogger_w2", fx = { align = { honor = 1 } } },
@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll prove myself useful and keep what I carry leashed, deputy.", next = "BACK", reply = "That's all I ask, and I'll sleep a little easier for it. The Marshal will hear about it.", fx = { align = { light = 1 } } },
-        { text = "Your trust doesn't matter. The Marshal's word is enough.", next = "BACK", reply = "It is, I suppose, and I'll not argue with him. Just mind the Abbey on your way past.", fx = { align = { light = -1 } } },
+        { text = "Your trust doesn't matter. The Marshal's word is enough.", next = "BACK", reply = "Enough for me, I suppose, and I'll not argue with him. Just mind the Abbey on your way past.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
           reply = "Loudly's good! I'll let you do the shouting, though, because the Marshal says I've a voice like a startled goose.",
           fx = { align = { order = -1 } } },
         { text = "The city's doing what it can, Willem. Be patient.", next = "BACK",
-          reply = "I'm trying, honestly I am, and the Marshal says the same. It's only hard to be patient with Garrick Padfoot's lot camped by the vineyard.",
+          reply = "I'm trying, honestly I am, and I know the Marshal's right. It's only hard to be patient with Garrick Padfoot's lot camped by the vineyard.",
           fx = { align = { order = 1 } } },
         { text = "Just passing through, Willem.", next = "END" },
       },
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "A thief's a thief, whatever he was last year.", next = "BACK",
-          reply = "The Marshal says the same, and he's right. I only wish they'd stop looking so much like my cousins.",
+          reply = "That's fair, and I'd get a dressing-down for saying otherwise. I only wish they'd stop looking so much like my cousins.",
           fx = { align = { order = 1 } } },
         { text = "Talk to them first. Some of them might come home.", next = "BACK",
           reply = "Talk to a Defias? Well, there's no law against it, though Padfoot's not much of a talker. I'll think on it, truly I will.",
@@ -237,7 +237,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman on the Abbey road! I've heard of everything in the valley, and now I've seen you too." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a road to watch, and it won't watch itself." },
+        { id = "h_again", text = "The road won't watch itself, so I'll keep one eye on it while we talk." },
         { id = "h_again2", text = "I'm listening, with one eye on the road, mind." },
       },
       choices = {

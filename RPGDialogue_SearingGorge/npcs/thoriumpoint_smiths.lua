@@ -109,7 +109,7 @@ P:NPC {
         { id = "qr_default", text = "I regret where it went, but no' the work, for the work was good, an' that's the bitter part. A tyrant's sword can still be well made, an' I made them well because I didnae know how tae make them badly." },
       },
       choices = {
-        { text = "Good work is good work, whoever pays.", next = "BACK", reply = "Spoken like a smith, an' it's a comfort o' sorts. But I'd still sooner my good work had gone tae better hands.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "Good work is good work, whoever pays.", next = "BACK", reply = "Aye, an' it's a comfort o' sorts. But I'd still sooner my good work had gone tae better hands.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "A craftsman answers for what his blades do.", next = "BACK", reply = "Aye, he does, an' I've been answerin' for mine every night since I came up the cliff. That's why I'm here an' no' down there.", fx = { align = { light = 1 } } },
         { text = "And now you choose who buys.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
@@ -285,7 +285,7 @@ P:NPC {
         { id = "w_default", text = "Thorium from the cliffs, iron from wherever we can reach it, an' now an' then a bit o' Dark Iron ore when a crew gets brave in the Cauldron. Burninate takes the lot an' complains it's no' enough, which is how I know he's well." },
       },
       choices = {
-        { text = "Why risk the Cauldron at all?", next = "work_cauldron" },
+        { text = "Is the Cauldron worth the risk?", next = "work_cauldron" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -327,7 +327,7 @@ P:NPC {
     },
     title_fault = {
       lines = {
-        { id = "tf_default", text = "Kindly said, an' the Overseer says the same, but I was a slave wi' a tally board instead of a pick, an' the lads wi' picks remember. They trust me now, most of them, an' that took a long while." },
+        { id = "tf_default", text = "Kindly said, but I was a slave wi' a tally board instead of a pick, an' the lads wi' picks remember. They trust me now, most of them, an' that took a long while." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
@@ -347,7 +347,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you wait, and save the ones you can.", next = "BACK", reply = "That's the plan, an' it's a slow one, but it's the only one that doesnae end in more chains. Every one we save counts.", fx = { align = { order = 1 } } },
-        { text = "Waiting is how slaves stay slaves. Someone has to strike.", next = "BACK", reply = "Aye, an' I've said the same in my cups. But I'll no' throw away the Point on a bad night's courage.", fx = { align = { order = -1 } } },
+        { text = "Waiting is how slaves stay slaves. Someone has to strike.", next = "BACK", reply = "Aye, an' I've thought it in my cups. But I'll no' throw away the Point on a bad night's courage.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -364,7 +364,7 @@ P:NPC {
       },
       choices = {
         { text = "Let the man rest. He's earned it.", next = "BACK", reply = "I've let him, mostly, an' I'll keep lettin' him. Some men have done enough night carts for a lifetime.", fx = { align = { order = -1 }, affinity = -1 } },
-        { text = "A rota is a rota. He should be on it.", next = "BACK", reply = "It is, an' I'll put him back on it the day he's fit. Until then, the ledger can wait.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A rota is a rota. He should be on it.", next = "BACK", reply = "An' I'll put him back on it the day he's fit. Until then, the ledger can wait.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },

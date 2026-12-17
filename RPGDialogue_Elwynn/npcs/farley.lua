@@ -84,7 +84,7 @@ P:NPC {
       choices = { { text = "Pour me something, and let's talk of other things.", next = "BACK" } },
     },
     op_orcs_2 = {
-      lines = { { id = "op_orcs_r2", text = "My father said the same, and he rebuilt the Lion's Pride with his own two hands, so I'll not argue with you. Keep that sword close; I keep a cudgel under the bar myself." } },
+      lines = { { id = "op_orcs_r2", text = "My father rebuilt the Lion's Pride with his own two hands after the orcs came through, so I'll not argue with you. Keep that sword close; I keep a cudgel under the bar myself." } },
       choices = { { text = "Pour me something, and let's talk of other things.", next = "BACK" } },
     },
     op_orcs_3 = {
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Longer than these walls have stood, friend. My grandfather poured for soldiers in the First War, and a shaman at my bar would have made him choke on his pipe." } },
       choices = {
-        { text = "A family pride kept honest is something to be proud of, Farley.", next = "BACK", reply = "It is, and I'll keep it that way as long as I'm pouring. Grandfather would've come round eventually.", fx = { align = { honor = 1 } } },
+        { text = "A family pride kept honest is something to be proud of, Farley.", next = "BACK", reply = "And I'll keep it that way as long as I'm pouring. Grandfather would've come round eventually.", fx = { align = { honor = 1 } } },
         { text = "Old pride won't fill new mugs, Farley.", next = "BACK", reply = "No, but it keeps the mugs clean and the doors open. Have a drink and stop worrying about my pride.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Only the arm-wrestling, and Dobbins handles that with a bucket of water. Most warriors drink, sleep and go, and the good ones pay for what they break before I have to ask." } },
       choices = {
         { text = "I'll pay for anything I break, Farley.", next = "BACK", reply = "Good man. Dobbins will be glad of it too, and the good ones always pay.", fx = { align = { honor = 1 } } },
-        { text = "If it breaks under me, it wasn't built well.", next = "BACK", reply = "You'll pay for that and the rebuilding both, friend. I built those tables myself.", fx = { align = { honor = -1 } } },
+        { text = "If it breaks under me, it wasn't built well.", next = "BACK", reply = "Then you're paying for it and the rebuilding both, friend. I built those tables myself.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -135,7 +135,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The peace of it, when the woodcutters aren't hacking away. The trees are friendly here, and the deer walk right up to the inn's back door some evenings." } },
       choices = {
         { text = "The woodcutters ought to leave more trees.", next = "BACK", reply = "They should, and I've told them so, but they've orders from Stormwind. I keep the deer fed when I can.", fx = { align = { honor = -1 } } },
-        { text = "Stormwind needs the timber. That's honest work.", next = "BACK", reply = "It is, and I'll not argue with it, but I'd still like a few trees left for the deer. Have a drink.", fx = { align = { honor = 1 } } },
+        { text = "Stormwind needs the timber. That's honest work.", next = "BACK", reply = "Honest enough, and I'll not argue with it, but I'd still like a few trees left for the deer. Have a drink.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -200,7 +200,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "So much to do, friend, and here I am talking instead. What can I get you?" },
         { id = "h_again2", text = "Dobbins can mind the bar a minute. What can I do for you?" },
-        { id = "h_again3", text = "Anything else? I've a cheese to cut and a story to finish." },
+        { id = "h_again3", text = "I've a cheese to cut and a story to finish." },
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "'Mister Farley,' is it? Listen to that, Dobbins! You'll have the regulars minding their manners, and they'll never forgive you for it." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "Straight to the point, eh? That's all right, friend; half my guests talk that way after a long road, and the other half after a third ale." },
       },
@@ -554,8 +554,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the kind of guest an innkeeper dreams about, friend: you pay, you're polite, and you bring back better stories than you take away. Dobbins thinks so too, and he doesn't like anyone." },
-      { id = "rg_2", text = "I think you've got a good heart and a sensible head, which is a rare pairing in this common room after dark. You'd fit right in among the regulars, if you ever stopped adventuring long enough." },
+      { id = "rg_1", text = "You're the kind of guest an innkeeper dreams about, friend: you pay, you're polite, and you bring back better stories than you take away. Even Dobbins likes you, and he doesn't like anyone." },
+      { id = "rg_2", text = "You've got a good heart and a sensible head, which is a rare pairing in this common room after dark. You'd fit right in among the regulars, if you ever stopped adventuring long enough." },
       { id = "rg_town", when = { fondness = "town" }, text = "Everyone in Goldshire's been singing your praises at my bar, friend, and I mean everyone, even old Pestle. When the whole town agrees on something, I take notice." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's something bright about you, friend, like the first fire of the evening when the room's still cold. Folk sit a little closer when you come in, and I've noticed it." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "You've a shadow about you, friend, a bit like my cellar tenants, and I'll not pretend I haven't noticed. But you've always been decent to me and mine, and that's what I judge a guest by." },

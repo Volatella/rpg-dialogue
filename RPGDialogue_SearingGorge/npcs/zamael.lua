@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "Who should hear it?", next = "prayer_astarii" },
-        { text = "Why not ask for forgiveness?", next = "prayer_forgive" },
+        { text = "Have you thought of asking for forgiveness?", next = "prayer_forgive" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

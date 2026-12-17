@@ -596,7 +596,7 @@ P:NPC {
       again = { { id = "h_again", text = "Quickly, though. They'll come round on their patrol again soon." } },
       choices = {
         { text = "What happened to the other two?", next = "lost" },
-        { text = "Why are the Gnarlpine gathering here?", next = "why" },
+        { text = "What draws the Gnarlpine here?", next = "why" },
         { text = "You're bleeding worse than you're letting on.", next = "wound" },
         { text = "The Gnarlpine were friends of the Circle once.", next = "druid", when = { class = "DRUID" } },
         { text = "Your people don't often trust outsiders this far in.", next = "outsider", when = { ["not"] = { race = "NightElf" } } },

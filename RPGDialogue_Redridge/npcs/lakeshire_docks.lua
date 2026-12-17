@@ -385,7 +385,7 @@ P:NPC {
           text = "You fish too, I can tell by the way you looked at the water. Pull up a crate, friend, and let's both catch nothing together." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Softly, now." },
+        { id = "h_again", text = "Keep your voice soft, now; the fish are listening." },
         { id = "h_again2", text = "Fish aren't listening anyway, so talk freely." },
       },
       choices = {
@@ -462,7 +462,7 @@ P:NPC {
     },
 
     bridge = {
-      lines = { { id = "br_default", text = "It does, and I've told Foreman Oslow so, and he told me where I could put my rod. They've been fixing that bridge since before I can remember, and the fish have learned to swim upstream whenever a hammer drops." } },
+      lines = { { id = "br_default", text = "Bothers them and me both, and I've told Foreman Oslow so, and he told me where I could put my rod. They've been fixing that bridge since before I can remember, and the fish have learned to swim upstream whenever a hammer drops." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "lakeshire_bridge" } } } },
     },
 

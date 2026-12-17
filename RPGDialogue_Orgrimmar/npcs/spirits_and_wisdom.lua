@@ -31,7 +31,7 @@ P:NPC {
   nodes = {
     uk_rites = {
       lines = {
-        { id = "uk_rites_l", narr = "He sets a hand on the rim of his offering bowl.", text = "I do, mon, more often than you would think, because every people in this city die a little differently. The orcs want a pyre, the tauren want the earth, my Darkspear want the sea, and the Forsaken mostly want to be left alone. I learned all four rites, and the spirits don't seem to mind me borrowing." },
+        { id = "uk_rites_l", narr = "He sets a hand on the rim of his offering bowl.", text = "Me, mon, more often than you would think, because every people in this city die a little differently. The orcs want a pyre, the tauren want the earth, my Darkspear want the sea, and the Forsaken mostly want to be left alone. I learned all four rites, and the spirits don't seem to mind me borrowing." },
       },
       choices = {
         { text = "Which rite is the hardest for you to perform?", next = "uk_ri_hard" },
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "What do you think of Dalaran?", next = "dalaran" },
         { text = "Magic sounds dangerous.", next = "danger" },
-        { text = "Why are your curtains burned?", next = "curtains" },
+        { text = "What happened to your curtains?", next = "curtains" },
         { text = "What do you make of the shamans?", next = "shamans" },
         { text = "Teach me, Uthel'nay.", next = "BUSINESS", when = { class = "MAGE" } },
         { text = "My clan still checks my eyes for green, Uthel'nay.", next = "xorig_vstud", when = { origin = "orc_valley_of_spirits_student" } },
@@ -391,7 +391,7 @@ P:NPC {
         { text = "When did the fire first speak to you?", next = "sf_first" },
         { text = "Of all the elements, you chose fire?", next = "fire" },
         { text = "What happened when the orcs forgot the spirits?", next = "forgot" },
-        { text = "Why does that brazier matter so much?", next = "brazier" },
+        { text = "Tell me about that brazier.", next = "brazier" },
         { text = "What do you make of the mages?", next = "mages" },
         { text = "Teach me, Searn.", next = "BUSINESS", when = { class = "SHAMAN" } },
         { text = "I was a warlock's apprentice once, Searn. Will fire forgive me?", next = "xorig_lapsed", when = { origin = "orc_lapsed_warlock_shaman" } },
@@ -448,7 +448,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     bc_watch = {
-      lines = { { id = "bt_default", text = "It is, and it's deciding about you, the way it decided about me when I was young and angry. Don't flinch, and it may make up its mind in your favor." } },
+      lines = { { id = "bt_default", text = "Watching and deciding about you, the way it decided about me when I was young and angry. Don't flinch, and it may make up its mind in your favor." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     bc_shaman = {
@@ -463,7 +463,7 @@ P:NPC {
       },
     },
     mages_mage = {
-      lines = { { id = "mm_default", text = "It does, for now, the way a wolf does what you tell it until the day it's hungry. Respect it a little, mage, and it may still be on your side when you need it most." } },
+      lines = { { id = "mm_default", text = "For now, the way a wolf does what you tell it until the day it's hungry. Respect it a little, mage, and it may still be on your side when you need it most." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
@@ -505,7 +505,7 @@ P:NPC {
         { id = "ak_barrens_l", narr = "He taps a crowded cluster of chalk marks near the door.", text = "Centaur arrows, raptor bites and scorpid stings, mostly, and every one of them wants a different hand. A centaur arrow you push through rather than pull out, a raptor bite you clean twice, and a scorpid sting you had better hurry about. The adventurers come in proud of their wounds, and they leave knowing how close they came." },
       },
       choices = {
-        { text = "Why push an arrow through instead of pulling it out?", next = "ak_ba_arrow" },
+        { text = "You push an arrow through? Wouldn't pulling it out be gentler?", next = "ak_ba_arrow" },
         { text = "How fast does scorpid venom work?", next = "ak_ba_sting" },
         { text = "Treat the worst wound first, whoever is carrying it.", next = "ak_ba_worst", fx = { align = { honor = 1 } } },
         { text = "Treat whoever pays best first. Healers have to eat too.", next = "ak_ba_pay", fx = { align = { honor = -1 } } },
@@ -544,7 +544,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Arnok, and I teach first aid to anyone who wants to keep their friends alive. Most of my days go to patching up grunts from the Valley of Honor, so if you're here to learn, you'll have plenty of practice." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've got a grunt bleeding in the corner." },
+        { id = "h_again", text = "Quickly, then. I've got a grunt bleeding in the corner." },
         { id = "h_again2", text = "If you start bleeding while we talk, say so before you sit on anything." },
       },
       choices = {

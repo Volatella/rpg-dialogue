@@ -123,7 +123,7 @@ P:NPC {
     },
     br_dam_spend = {
       lines = {
-        { id = "brds_default", text = "Spoken like someone who has never had to find the coin. When the dam fails, it will be because some fool spent its stone on a statue of himself. I've seen the plans. They had his beard in gold." },
+        { id = "brds_default", text = "Says someone who has never had to find the coin. When the dam fails, it will be because some fool spent its stone on a statue of himself. I've seen the plans. They had his beard in gold." },
       },
       choices = {
         { text = "Whose beard?", next = "BACK", reply = "I'll not say it aloud in the High Seat, and you'll not ask again.", fx = { affinity = -1 } },
@@ -170,7 +170,7 @@ P:NPC {
           fx = { learn = { "dark_iron", "thaurissan" } } },
       },
       choices = {
-        { text = "Why is it so personal for you?", next = "darkiron_why" },
+        { text = "What makes this so personal for you?", next = "darkiron_why" },
         { text = "What about Princess Moira?", next = "darkiron_moira" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -414,7 +414,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I think ye're a credit tae the mountain, which I dinnae say often, for I keep a far longer list o' those who aren't. Ye've done Ironforge real service, an' it's in my records." },
-      { id = "rg_2", text = "I think ye're one o' the few who understands that duty means doin' the dull work as well as the grand. The Senate could use more like ye, an' fewer like some o' my colleagues." },
+      { id = "rg_2", text = "Ye're one o' the few who understands that duty means doin' the dull work as well as the grand. The Senate could use more like ye, an' fewer like some o' my colleagues." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "Ye've done this city good turns that never made it intae the ledgers, an' I've made sure they did. I'll no' have it said the Senate forgets its friends." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "Ye respect the law an' the Senate's place in it, an' that's rarer than gold in these halls. I'd sooner have one o' ye than a dozen heroes who think the rules are for others." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "Ye've nae respect for procedure, an' I've half a mind tae have ye cited for it. But ye've done the mountain more good than most who follow every rule, an' that galls me." },
@@ -449,7 +449,7 @@ P:NPC {
       { id = "fv_2", text = "Speak well o' the Senate tae the King when ye see him. He thinks us slow an' stubborn, an' he's right, but we're no' as useless as he believes." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, an' I'll have it entered intae the Senate's record if ye like. It'll be the first time anyone's called Barin Redstone a friend on the floor." },
+      { id = "fr_1", text = "Gladly, {name}, an' I'll have it entered intae the Senate's record if ye like. It'll be the first time anyone's called Barin Redstone a friend on the floor." },
       { id = "fr_2", text = "Aye, a friend, an' one o' very few. Most folk find me hard company, an' they're no' wrong, but ye've stuck wi' me regardless." },
       { id = "fr_order", when = { alignment = { axis = "order", min = 40 } }, text = "A friend, an' a true servant o' the law, which is a rare pairin' these days. I'd stand by ye in any vote, an' I dinnae say that about my own colleagues." },
     },
@@ -482,7 +482,7 @@ P:NPC {
       { id = "am_wr", when = { grudge = "wronged" }, text = "Address me properly, as a Senator. Ye'd be surprised how far a proper title goes in this city." },
     },
     spite = {
-      { id = "sp_1", text = "I think ye're the sort o' trouble the Senate debates for a fortnight an' then forgets. I'll no' forget." },
+      { id = "sp_1", text = "Ye're the sort o' trouble the Senate debates for a fortnight an' then forgets. I'll no' forget." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think ye'd sell Ironforge tae the Dark Iron for a mug o' ale, an' they'd short ye on the ale." },
     },
   },

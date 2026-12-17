@@ -58,7 +58,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "I think Umi wants me to think so, darling, which is worse! There were tracks in the snow outside my window this morning, big ones, and if they're real yeti tracks I'll scream, and if they're Umi's I'll scream louder and send her the bill for my nerves." },
+        { id = "xhuntcl_default", text = "Umi wants me to think so, darling, which is worse! There were tracks in the snow outside my window this morning, big ones, and if they're real yeti tracks I'll scream, and if they're Umi's I'll scream louder and send her the bill for my nerves." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I think Umi wants me to think so, darling, which is worse, because there were big tracks outside my window this morning. If {pet} could sniff them and tell me whether they smell of fur or of oil, I'd be ever so grateful." },
       },
       choices = {
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Density, I'd call it, though you'd say there's a spirit of the ice in them, and we could both be right. The chimaera live in that wind, and the cold gets into the horn the way rust gets into iron. Tinkee wants them whole for her work, so I take them uncracked or not at all." } },
       choices = {
         { text = "A horn's a horn. Take as many as Tinkee pays for.", next = "BACK", reply = "Well, I'll take as many as she pays for, certainly, but I won't waste a beast for nothing. I'm precise, not greedy.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Respect the beast that gave the horn, Felnok.", next = "BACK", reply = "I do, I do, I'm not some kobold with a sack! Each horn gets labelled and logged, which is the most respect a goblin can give anything.", fx = { align = { honor = 1 } } },
+        { text = "Respect the beast that gave the horn, Felnok.", next = "BACK", reply = "Of course, I'm not some kobold with a sack! Each horn gets labelled and logged, which is the most respect a goblin can give anything.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -325,7 +325,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I take ore and scrap and the odd yeti hide, and I pay for it all, mostly. Machines don't grow on trees, druid, and Tinkee needs her order, but I'll admit Winterspring's quiet makes even a goblin think twice before he starts up a furnace." } },
       choices = {
-        { text = "Take only what you need. Winterspring won't forgive greed.", next = "BACK", reply = "I do, I promise, and I count everything I take, so I'd know if I were greedy. Winterspring won't get one bolt more out of me than Tinkee needs.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Take only what you need. Winterspring won't forgive greed.", next = "BACK", reply = "Promise, promise, and I count everything I take, so I'd know if I were greedy. Winterspring won't get one bolt more out of me than Tinkee needs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Build what you like. The snow has plenty to spare.", next = "BACK", reply = "Thank you, though I'd rather not test the snow's patience. Last time I took too much ore from one ridge, half the ridge followed me home.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Felnok.", next = "BACK" },
       },
@@ -368,7 +368,7 @@ P:NPC {
         { id = "h_again3", text = "I'll listen while I count these springs again." },
       },
       choices = {
-        { text = "Why does that horn hold the cold so well?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "That horn holds the cold remarkably well. How?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What does Tinkee need all this for?", next = "tinkee" },
         { text = "What goes into Tinkee's order?", next = "horns" },
         { text = "Why work out here in the cold?", next = "cold" },
@@ -378,7 +378,7 @@ P:NPC {
         { text = "Does a goblin tinker have much use for prayer?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What does a tinker make of a priest's work, Felnok?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "A warrior could be of some use to you, Felnok.", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why would a hunter bring you better horns, Felnok?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "Better horns from a hunter, Felnok?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do you take what you need from the land, Felnok?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What's your theory about blessings and frost, Felnok?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Have you had trouble with a demon before, Felnok?", next = "xlock", when = { class = "WARLOCK" } },
@@ -464,7 +464,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Every day, though nobody up here has even heard of it. I'd like to think your spirits remember places like that, because the Scourge took everything else of mine." } },
       choices = {
-        { text = "The spirits stand against the Scourge too, Jessica.", next = "BACK", reply = "They do, I think, and I can feel it when you speak, like a warm wind off the hills. It's good to know something old is on our side.", fx = { align = { light = 1 } } },
+        { text = "The spirits stand against the Scourge too, Jessica.", next = "BACK", reply = "I think so, and I can feel it when you speak, like a warm wind off the hills. It's good to know something old is on our side.", fx = { align = { light = 1 } } },
         { text = "Hope won't bring them back. Only vengeance matters.", next = "BACK", reply = "I've thought that too, on the worst nights, but I can't make myself believe it. If hope is all I have left, I'll keep it a little longer.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -657,7 +657,7 @@ P:NPC {
       },
     },
     darrowshire_truth = {
-      lines = { { id = "dt_default", text = "I think so, yes, though ask me again on a cold night and I might say no. Not knowing is its own kind of plague, and I've had it long enough." } },
+      lines = { { id = "dt_default", text = "Yes, most days, though ask me again on a cold night and I might say no. Not knowing is its own kind of plague, and I've had it long enough." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     found = {
@@ -742,7 +742,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "It does, and it costs plenty as well. There's not a Brotherhood smith alive who hasn't been spat at in Ironforge." } },
+      lines = { { id = "op_r2_default", text = "Earns some, and costs plenty as well. There's not a Brotherhood smith alive who hasn't been spat at in Ironforge." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r3 = {
@@ -1027,7 +1027,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r3 = {
-      lines = { { id = "op_r3_default", text = "Spoken like someone who has seen a hard winter. This one is long, so I hope the Horde holds." } },
+      lines = { { id = "op_r3_default", text = "You have seen a hard winter, I think. This one is long, so I hope the Horde holds." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r4 = {
@@ -1079,8 +1079,8 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "The leaders of the herds and packs, the old chimaera and the great bears the young ones follow. When a leader falls the herd scatters for a season, so I choose carefully and never take more than one a year." } },
       choices = {
-        { text = "That is a fair hunt. The herd grows stronger for it.", next = "BACK", reply = "It does, and you see as the druids see, which I am glad of. The old and the slow are taken, and the young run faster next spring.", fx = { align = { honor = 1 } } },
-        { text = "Why hunt them at all? Let the leaders lead.", next = "BACK", reply = "The leaders grow old, and the herd grows slow behind them, and the snow does not wait for the slow. The Earth Mother made the hunt to keep the herds young.", fx = { align = { honor = -1 } } },
+        { text = "That is a fair hunt. The herd grows stronger for it.", next = "BACK", reply = "You see as the druids see, which I am glad of. The old and the slow are taken, and the young run faster next spring.", fx = { align = { honor = 1 } } },
+        { text = "Must you hunt them at all? Let the leaders lead.", next = "BACK", reply = "The leaders grow old, and the herd grows slow behind them, and the snow does not wait for the slow. The Earth Mother made the hunt to keep the herds young.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1088,7 +1088,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I believe they do. Ursius of the Shardtooth, Brumeran of the Chillwind and Shy-Rotam the frostsaber have lived long enough to grow great, and nothing in this snow grows old without the land's favour. I hunt them with respect and give the spirits thanks after every hunt, because a hunter who forgets his thanks soon stops coming home." } },
       choices = {
-        { text = "A hunt given thanks is the only honourable hunt.", next = "BACK", reply = "It is, and the beasts know it, I believe, as they pass into the wind. Walk that way, and the spirits will walk beside you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A hunt given thanks is the only honourable hunt.", next = "BACK", reply = "The beasts know it, I believe, as they pass into the wind. Walk that way, and the spirits will walk beside you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The spirits don't choose who's hunted. Strength decides.", next = "BACK", reply = "Strength decides the end of the hunt, perhaps, but not its honour. My father hunted the plains of Mulgore before me, and he never once took a beast he did not thank.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1189,14 +1189,14 @@ P:NPC {
     beasts = {
       lines = { { id = "b_default", text = "Ursius of the shardtooth, Brumeran of the chillwind, and Shy-Rotam of the frostsabers, each the greatest of its kind. Bring them down, and the hills will know your name as they know theirs." } },
       choices = {
-        { text = "Why hunt the leaders?", next = "beasts_why" },
+        { text = "The leaders, and not the weak ones?", next = "beasts_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     beasts_why = {
       lines = { { id = "bw_default", text = "The hunt is only honest when the beast can kill you too. My people honour the hunt. Killing the weak teaches you nothing, and killing the strong teaches you everything." } },
       choices = {
-        { text = "A fair hunt honours both hunter and prey.", next = "BACK", reply = "It does, and few outside my people say so. You will find the hunt honours you in turn, if you walk it this way.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "A fair hunt honours both hunter and prey.", next = "BACK", reply = "Few outside my people say so. You will find the hunt honours you in turn, if you walk it this way.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A hunt is a hunt. Kill quick and go home.", next = "BACK", reply = "Quick, yes, and home, yes, but you will have learned nothing on the way. Hunt as you choose, but I will choose differently.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1209,7 +1209,7 @@ P:NPC {
       lines = { { id = "k_default", text = "I have heard this from the night elves before, and I know the frostsabers fought beside your people long ago. I don't hunt Shy-Rotam, their old matriarch, out of disrespect, but because she is the greatest of her kind, and that is the highest honour a hunter can give." } },
       choices = {
         { text = "Then hunt something else, and honour her by letting her live.", next = "BACK", reply = "Then she will live, and I will hunt another, for your people's sake and for hers. The Earth Mother made room enough for both of us.", fx = { affinity = -2, align = { honor = 1 } } },
-        { text = "I understand. The hunt has its own law.", next = "BACK", reply = "It does, and I think we understand each other, elf and tauren both. Walk carefully in the deep snow, and listen for her before you see her.", fx = { affinity = 2, align = { honor = -1 } } },
+        { text = "I understand. The hunt has its own law.", next = "BACK", reply = "Then I think we understand each other, elf and tauren both. Walk carefully in the deep snow, and listen for her before you see her.", fx = { affinity = 2, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1271,7 +1271,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Plenty, because a goblin town's full of secrets and somebody's always carrying one to Orgrimmar. I don't ask what's in their packs, and I don't want to know, but I've had to sew up two blankets that somebody used to hide a crate of something that ticked." } },
       choices = {
         { text = "Your riders deserve better. I'll carry nothing that ticks.", next = "BACK", reply = "Good. My riders have enough to fear from the wind without a goblin's surprise in the saddlebag.", fx = { align = { order = 1 } } },
-        { text = "What's in my pack is my business, and nobody else's.", next = "BACK", reply = "It is, until it catches fire over Felwood. Then it's my business and my beast's, and neither of us will thank you.", fx = { align = { order = -1 } } },
+        { text = "What's in my pack is my business, and nobody else's.", next = "BACK", reply = "Until it catches fire over Felwood. Then it's my business and my beast's, and neither of us will thank you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1291,7 +1291,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Blankets, three each, and meat twice a day, because a cold wind rider is a hungry one and a hungry one bites. That {pet} of yours could use a blanket too, so bring it by the perch at night, if my riders don't decide it's dinner." },
       },
       choices = {
-        { text = "Beasts that serve us are owed warmth and care, Yugrek.", next = "BACK", reply = "They are, and I'll keep giving it, stove or no stove. The goblins can keep their quote; my beasts will have my blankets first.", fx = { align = { light = 1 } } },
+        { text = "Beasts that serve us are owed warmth and care, Yugrek.", next = "BACK", reply = "Warmth they'll have, stove or no stove. The goblins can keep their quote; my beasts will have my blankets first.", fx = { align = { light = 1 } } },
         { text = "A beast that can't stand the cold isn't worth keeping up here.", next = "BACK", reply = "Never flown one over Hyjal in a storm, have you? These beasts earn their keep twice over, and they'll have their blankets while I'm roostmaster.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1329,7 +1329,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Badly, and loudly, and I don't blame them, since they come from the hot canyons of the Barrens and Thousand Needles. I warm their feed and wrap their wings at night, and I'd give a month's pay for a mage willing to stand guard over them with a hearth spell." } },
       choices = {
-        { text = "Their care is worth every effort you make.", next = "BACK", reply = "It is, and I'll keep doing it as long as there's breath in me. I lost two wind riders to the cold my first winter here, and I won't lose a third.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Their care is worth every effort you make.", next = "BACK", reply = "I'll keep doing it as long as there's breath in me. I lost two wind riders to the cold my first winter here, and I won't lose a third.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're beasts. They'll toughen up.", next = "BACK", reply = "They toughen, aye, but they don't stop hurting. Spend a winter in a roost with them before you judge them.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll leave you to your blankets.", next = "BACK" },
       },
@@ -1378,7 +1378,7 @@ P:NPC {
         { text = "You and the night elf work side by side?", next = "maethrya" },
         { text = "Do your wind riders refuse folk who smell like me?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "How do the wind riders take the cold?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why keep your riders in the snow at all, Yugrek?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "Your riders have to winter in the snow, Yugrek?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do warriors make good wind rider passengers, Yugrek?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Keeping wind riders warm up here can't be easy.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "I'd guess a few rogues fly out of Everlook, Yugrek.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
@@ -1489,7 +1489,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Most, if the beast is calm and its keeper calmer, though owlbeasts are their true enemies here. {pet} may stay close, so long as it doesn't chase the feathers that blow off the roost." },
       },
       choices = {
-        { text = "Every beast deserves a keeper it can trust, Maethrya.", next = "BACK", reply = "They do, and I try to be that for mine, as my mother was for hers. Ishnu-alah, hunter.", fx = { align = { light = 1 } } },
+        { text = "Every beast deserves a keeper it can trust, Maethrya.", next = "BACK", reply = "I try to be that for mine, as my mother was for hers. Ishnu-alah, hunter.", fx = { align = { light = 1 } } },
         { text = "Beasts trust whoever feeds them. There's nothing more to it.", next = "BACK", reply = "Food buys a beast's company, perhaps, but not its trust. You'll learn that, or you'll be bitten learning it.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1524,7 +1524,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "None but the inn's hearth, where the traders mostly pray for good weather and better prices. I say my evening words to Elune out by the roost, and the hippogryphs listen better than the goblins would." } },
       choices = {
-        { text = "Faith needs no walls. The open sky is shrine enough.", next = "BACK", reply = "It is, and the stars over Winterspring are as fine as any temple ceiling. Elune hears us best out here, I think.", fx = { align = { order = -1 } } },
+        { text = "Faith needs no walls. The open sky is shrine enough.", next = "BACK", reply = "The stars over Winterspring are as fine as any temple ceiling. Elune hears us best out here, I think.", fx = { align = { order = -1 } } },
         { text = "Faith needs a proper home. Everlook should have a shrine.", next = "BACK", reply = "Perhaps, but the goblins would charge rent on it. Elune doesn't mind the roost, and neither do I.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1562,7 +1562,7 @@ P:NPC {
         { text = "You seem uneasy in Everlook.", next = "everlook" },
         { text = "The hippogryphs must find the snow strange.", next = "birds" },
         { text = "You don't trust the goblins much, do you?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why are the hippogryphs afraid of magic?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Is it true the hippogryphs fear magic?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Is there really no place for prayer in Everlook?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Your hippogryphs seem to dislike steel, Maethrya.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do your hippogryphs trust other beasts?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -1576,7 +1576,7 @@ P:NPC {
       lines = { { id = "e_default", text = "It is a goblin town in the heart of a land my people once walked freely, and they sell its furs by the bundle. I keep my opinions to myself, mostly, because the Bruisers keep the peace and the peace serves my birds." } },
       choices = {
         { text = "The goblins have as much right here as anyone.", next = "BACK", reply = "They have as much right as their coin buys, I suppose, and the Bruisers agree with you. I'll keep my peace, as I always have.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Winterspring belongs to the kaldorei.", next = "BACK", reply = "It does, and it did long before the goblins came with their ledgers. But I'll say it quietly, for the Bruisers are listening.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Winterspring belongs to the kaldorei.", next = "BACK", reply = "It did long before the goblins came with their ledgers. But I'll say it quietly, for the Bruisers are listening.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

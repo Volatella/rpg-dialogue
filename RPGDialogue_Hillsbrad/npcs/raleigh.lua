@@ -45,7 +45,7 @@ P:NPC {
   start = "hello",
   nodes = {
     prej = {
-      lines = { { id = "prej_default", text = "I do, and I know it. The Crusade taught me that every warlock is a door the Scourge can walk through, and I've unlearned most of what they taught me, but that lesson sits deeper than the rest." } },
+      lines = { { id = "prej_default", text = "I know it. The Crusade taught me that every warlock is a door the Scourge can walk through, and I've unlearned most of what they taught me, but that lesson sits deeper than the rest." } },
       choices = {
         { text = "I'm no more the Scourge's than you are. Unlearn it.", next = "BACK", reply = "I'm trying, and I'll keep trying, though you'll forgive me if my hand still twitches when your shadow falls across the floor.", fx = { align = { light = 1 } } },
         { text = "Keep flinching. What I wield deserves a little fear.", next = "BACK", reply = "Then we're both honest, at least. I'll keep my distance and my prayers, and you'll keep whatever it is that whispers to you.", fx = { align = { light = -1 } } },

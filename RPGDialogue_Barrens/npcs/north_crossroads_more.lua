@@ -46,7 +46,7 @@ P:NPC {
         { text = "What do you make of the Burning Blade?", next = "kf_blade" },
         { text = "What is fire to a shaman?", next = "fire" },
         { text = "Where do I go for the fire sapta?", next = "telf", when = { class = "SHAMAN" } },
-        { text = "Why live out here, alone in the hills?", next = "hills" },
+        { text = "Doesn't it get lonely out here in the hills?", next = "hills" },
         { text = "What's to the north of here?", next = "north" },
         { text = "Brine says the Horde needs menders more than burners.", next = "brine" },
         { text = "What happens to the young ones who fail the fire?", next = "fail" },
@@ -118,7 +118,7 @@ P:NPC {
     },
     hunger = {
       big = true,
-      lines = { { id = "hu_default", text = "It does, and that's the danger in it. The orcs who called on fel fire wanted power and got it, and look what it cost us, so a shaman must want the flame and still know when to let it go." } },
+      lines = { { id = "hu_default", text = "That's the danger in it. The orcs who called on fel fire wanted power and got it, and look what it cost us, so a shaman must want the flame and still know when to let it go." } },
       choices = {
         { text = "Wanting power isn't wrong. I'll want it.", next = "BACK", reply = "Then want it, but know that the Horde once wanted it too, and we nearly drowned in it. Your hunger will be tested, and I hope it serves you better than ours served us.", fx = { align = { light = -1 } } },
         { text = "I'll learn to let it go, before it takes me.", next = "BACK", reply = "That is the harder lesson, and you've said it before the flame taught you why. Hold to it when the fire roars loudest, because that's when it will ask you for everything.", fx = { affinity = 1, align = { light = 1 } } },
@@ -208,7 +208,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Sikwa, and I keep the stables here, which means I keep the beasts that the hunters of the Barrens can't take with them. Each beast gets fed and watered and walked, and every owner gets told off if they've neglected it." },
       },
-      again = { { id = "h_again", text = "Anything else? The beasts need their evening walk soon." } },
+      again = { { id = "h_again", text = "The beasts need their evening walk soon, but I have a moment." } },
       choices = {
         { text = "Good stables keep the Crossroads strong.", next = "BACK", reply = "They do. A rider who walks home because his wolf went lame is no use to anyone.", fx = { align = { order = 1 } } },
         { text = "Stables are just barns.", next = "BACK", reply = "Then sleep in one.", fx = { align = { order = -1 } } },
@@ -255,7 +255,7 @@ P:NPC {
     lion_end = {
       lines = { { id = "le_default", text = "She grew old and lay down in the grass near the Gold Road one evening, and she did not get up, which is the best death the Earth Mother gives. I sat with her until An'she rose, and then I came here instead of taming another." } },
       choices = {
-        { text = "Why not take another companion?", next = "old_lion" },
+        { text = "Have you thought of taking another companion?", next = "old_lion" },
         { text = "I'm sorry, Sikwa.", next = "BACK", fx = { affinity = 1 } },
       },
     },

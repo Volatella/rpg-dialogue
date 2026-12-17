@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Silverleaf and peacebloom, mostly, which the gnomes gather by the lake and bring up in sacks. Master Theocritus says plants are only magic that hasn't learned to sit still, and I've never had the courage to tell him how that sounds." } },
       choices = {
         { text = "Gathered with care and sorted well, they serve everyone who climbs here.", next = "BACK", reply = "That's kindly put, and I'll tell the gnomes you said so. They'll be very pleased with themselves.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Plants needn't sit still for anyone. They grow as they will.", next = "BACK", reply = "They do, don't they, and I rather like that about them. Don't tell Master Theocritus I said so.", fx = { align = { order = -1 } } },
+        { text = "Plants needn't sit still for anyone. They grow as they will.", next = "BACK", reply = "Don't they just? I rather like that about them. Don't tell Master Theocritus I said so.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -87,7 +87,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Scrolls of agility, mostly, and the odd flask for a long night in the hills. Your {pet} is sniffing at the reagent shelf, though, and some of those powders make a nose very unhappy." },
       },
       choices = {
-        { text = "A steady hand matters more than any scroll, I think.", next = "BACK", reply = "It does, and you'd be surprised how few hunters know it. Still, the scroll's here if you want it.", fx = { align = { honor = 1 } } },
+        { text = "A steady hand matters more than any scroll, I think.", next = "BACK", reply = "You'd be surprised how few hunters know it. Still, the scroll's here if you want it.", fx = { align = { honor = 1 } } },
         { text = "Any edge in a hunt is worth buying, scroll or not.", next = "BACK", reply = "Then I'll sell you one of each, and gladly. Just don't tell my master I'm encouraging you.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not where Master Theocritus can hear, though I keep a little shelf of prayer books he pretends not to see. The gnomes say a word over their soup some nights, and I've caught myself listening, which surprised me more than it would you." } },
       choices = {
-        { text = "Faith and learning belong under the same roof, Dawn.", next = "BACK", reply = "They do, I think, though I'd not say it too loud in this tower. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Faith and learning belong under the same roof, Dawn.", next = "BACK", reply = "I think so too, though I'd not say it too loud in this tower. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayer won't keep a tower standing. Wards will.", next = "BACK", reply = "Wards do the heavy work, but I think the prayers keep the gnomes from going mad. That's worth something too.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Dawn.", next = "BACK" },
       },
@@ -146,7 +146,7 @@ P:NPC {
         { text = "Who are the gnomes in the tower?", next = "gnomes" },
         { text = "What sells best?", next = "sales" },
         { text = "I'm a mage. What would you recommend?", next = "mage", when = { class = "MAGE" } },
-        { text = "Why does Theocritus watch me like I'm a threat to his tower?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Theocritus watches me like a threat to his tower. What's he afraid of?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "I doubt a mage's tower holds much for a warrior.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What do hunters buy from a tower like this?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Nobody in this tower seems the praying sort, Dawn.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -171,7 +171,7 @@ P:NPC {
       lines = { { id = "tm_default", fx = { learn = { "morganth" } }, text = "A mage who studied in Stormwind and was cast out for meddling with shadow. He sits in a tower in Redridge now, commanding gnolls, and Master Theocritus has made watching him his life's work." } },
       choices = {
         { text = "Watching isn't enough. Someone should end him.", next = "BACK", reply = "Master Theocritus would like that, though he'd never say it aloud. Morganth's tower is across the river in Redridge.", fx = { align = { order = -1 } } },
-        { text = "Patience is wiser than charging into a mage's tower.", next = "BACK", reply = "My master says the same, and he's been patient a long while. I sometimes wonder if he's waiting for someone else to do it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Patience is wiser than charging into a mage's tower.", next = "BACK", reply = "My master has been patient a long while. I sometimes wonder if he's waiting for someone else to do it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "It would, and I'd rather teach you to put one there yourself, because a rogue who knows how an enchantment's made can spot a fake one. Most of the enchanted daggers sold in Stormwind's back alleys are plain steel with a bit of glitter, and the buyers never know until it matters." } },
       choices = {
         { text = "Then I'll learn the craft properly.", next = "BACK", reply = "Wonderful, because the world needs fewer glitter daggers. Come back with some dust and we'll start.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Glitter daggers sound like a fine business to me.", next = "BACK", reply = "It is, and that's exactly why I'll not teach you to make one. Learn the real thing first.", fx = { align = { order = -1 } } },
+        { text = "Glitter daggers sound like a fine business to me.", next = "BACK", reply = "A fine business, and that's exactly why I'll not teach you to make one. Learn the real thing first.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Kitta.", next = "BACK" },
       },
     },
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },
         { text = "How does enchanting actually work?", next = "how" },
-        { text = "Why teach in this tower?", next = "tower" },
+        { text = "How did you come to teach in this tower?", next = "tower" },
         { text = "Where do I get the materials?", next = "dust" },
         { text = "The arcane seems a dangerous thing to toy with.", next = "danger" },
         { text = "Should every mage learn enchanting, Kitta?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },

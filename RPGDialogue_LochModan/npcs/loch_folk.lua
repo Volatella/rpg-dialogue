@@ -220,7 +220,7 @@ P:NPC {
         { id = "ltt_default", narr = "She stops forking straw and leans on the handle.", text = "Aye, once, an' I've no' forgiven them for it. A wee pony called Barley, that I'd raised from a foal, wandered off the dam road one evenin', an' the troggs had him in a snare before I'd even missed him. The Mountaineers found the snare the next mornin', an' nothin' else." },
       },
       choices = {
-        { text = "Why do the troggs set snares along the road?", next = "lt_tr_snare" },
+        { text = "What are the troggs snaring along the road for?", next = "lt_tr_snare" },
         { text = "Have you raised another foal since?", next = "lt_tr_foal" },
         { text = "Leave it to the Mountaineers. That's their duty.", next = "lt_tr_guard", fx = { align = { order = 1 } } },
         { text = "Don't wait on the Mountaineers. Clear the snares yourselves.", next = "lt_tr_self", fx = { align = { order = -1 } } },

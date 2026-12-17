@@ -189,13 +189,13 @@ P:NPC {
           text = "Delv Fortuz has been storming about the archives because someone sold Rexxie a history book and she painted it gold! I think it's rather funny, but please never tell him I said so, because he'd never lend me another manual." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Be quick, Niko's eyeing my notes, and I've only got two copies of each, which is one fewer than I'd like." },
+        { id = "h_again", text = "Be quick, Niko's eyeing my notes, and I've only got two copies of each, which is one fewer than I'd like." },
         { id = "h_again2", text = "I've three things half-mended and a fourth looking at me funny. Ask." },
         { id = "h_again3", text = "I can talk and tighten at the same time, so don't stop on my account." },
       },
       choices = {
         { text = "I didn't expect to find a gnome in the Kirin Tor.", next = "gnome" },
-        { text = "Why are there so many cats in Dalaran?", next = "cats" },
+        { text = "Where do all of Dalaran's cats come from?", next = "cats" },
         { text = "What are you fixing?", next = "fixing" },
         { text = "What do you think of Brammold's antiques?", next = "brammold" },
         { text = "I'm an engineer. Can I take a look?", next = "engineer", when = { profession = "Engineering" } },
@@ -357,12 +357,12 @@ P:NPC {
           text = "So you're the one who carried the Horde's end of the bargain up to Archmage Celindra. I can't say I like the Horde on our streets, but I've watched more of this city burn than I'd like, and I'll take allies over ashes." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Zara's waiting for her share of my attention." },
+        { id = "h_again", text = "Briefly, please; Zara's waiting for her share of my attention." },
         { id = "h_again2", text = "Walk with me, if you like, for I've the north stretch still to look over." },
         { id = "h_again3", text = "Zara won't mind, so long as you don't stand in her sun." },
       },
       choices = {
-        { text = "Why call it the Path of Renewal?", next = "name" },
+        { text = "Who named it the Path of Renewal?", next = "name" },
         { text = "You seem very fond of this street.", next = "stones" },
         { text = "What was here before the fall?", next = "before" },
         { text = "That cat seems very much at home here.", next = "zara" },
@@ -417,7 +417,7 @@ P:NPC {
     },
     before_ask = {
       lines = {
-        { id = "ba_default", text = "It was, and I'm glad someone asks. Tell me, did you ever see Dalaran before the fall, or is this the first you've known of it?" },
+        { id = "ba_default", text = "The finest, and I'm glad someone asks. Tell me, did you ever see Dalaran before the fall, or is this the first you've known of it?" },
       },
       choices = {
         { text = "Only the dome, from the road outside.", next = "ba_dome", fx = { trait = { curious = 1 } } },

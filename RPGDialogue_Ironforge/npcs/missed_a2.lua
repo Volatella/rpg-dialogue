@@ -82,7 +82,7 @@ P:NPC {
         { id = "chb_default", narr = "He slows his stride for the first time, and his hand rests on the satchel at his hip.", text = "Every week. Black-sealed letters from Theramore, from the Hinterlands, from Lakeshire. I know 'em by the seal before I ever reach the door. An' I knock anyway, an' I hand it over, an' I stay until they've read it." },
       },
       choices = {
-        { text = "Why stay?", next = "ch_ba_stay" },
+        { text = "What keeps you at this work?", next = "ch_ba_stay" },
         { text = "Does it ever get easier?", next = "ch_ba_easier" },
         { text = "Hand it over and say it plain. Folk deserve the truth.", next = "ch_ba_plain", fx = { align = { honor = 1 } } },
         { text = "Soften it if you can. Grief needs gentleness.", next = "ch_ba_soft", fx = { align = { honor = -1 } } },
@@ -169,7 +169,7 @@ P:NPC {
       big = true,
       lines = { { id = "l_default", text = "Nae losin', but nae winnin' either, and that's a dangerous place to sit. Every post I carry word from is holdin' by its fingernails, and Ironforge is warm and far away from all of them." } },
       choices = {
-        { text = "Then every post deserves an answer.", next = "BACK", reply = "I tell myself so each mornin', and it's good to hear it from another mouth. Light speed ye, wherever ye choose to go.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then every post deserves an answer.", next = "BACK", reply = "That's the oath I start each mornin' with, and it sounds better from another mouth. Light speed ye, wherever ye choose to go.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Let the far posts fend for themselves.", next = "BACK", reply = "They are fendin' for themselves, and that's the trouble. I'll keep walkin', and I'll find someone with more heart.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -274,7 +274,7 @@ P:NPC {
         { id = "h_again2", text = "I can watch and listen both, and that lad's stance is wrong again." },
       },
       choices = {
-        { text = "A fair fight in the Hall teaches more than a dirty win.", next = "BACK", reply = "It does, and the masters would tell ye the same, though they'd shout it louder.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fair fight in the Hall teaches more than a dirty win.", next = "BACK", reply = "The masters would tell ye the same, though they'd shout it louder.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Win however you can. The enemy won't fight fair either.", next = "BACK", reply = "The enemy won't, nae, but the Hall of Arms isnae the enemy, and ye'd do well to remember it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How do the recruits look to you?", next = "recruits" },
         { text = "Who are the masters here?", next = "masters" },
@@ -379,7 +379,7 @@ P:NPC {
       },
       choices = {
         { text = "The goblins would lend to anyone, I suppose.", next = "q4_lend2" },
-        { text = "Why not lend? You'd earn more.", next = "q4_lend2" },
+        { text = "You'd earn more by lending, surely?", next = "q4_lend2" },
         { text = "No loans, then. Another question, briefly.", next = "BACK" },
       },
     },
@@ -442,7 +442,7 @@ P:NPC {
         { text = "Bailey says you find fault with him daily.", next = "bailey" },
         { text = "What keeps you up at night?", next = "ysleep" },
         { text = "Who holds the deepest boxes?", next = "ydeep" },
-        { text = "Does the Vault serve gnomes as well?", next = "BACK", when = { race = "Gnome" }, reply = "It does, and it opened their boxes free the season Gnomeregan fell. I signed that order myself, and I'd sign it again." },
+        { text = "Does the Vault serve gnomes as well?", next = "BACK", when = { race = "Gnome" }, reply = "Gnome, dwarf or human, an' it opened their boxes free the season Gnomeregan fell. I signed that order myself, and I'd sign it again." },
         { text = "Has anyone ever tried to rob the Vault?", next = "w2_rob" },
         { text = "Does the Vault ever lend money?", next = "q4_lend" },
         { text = "What's the strangest thing anyone keeps in a box?", next = "q4_strange" },
@@ -491,7 +491,7 @@ P:NPC {
     },
     ykey = {
       lines = {
-        { id = "ydinita_ykey_d", text = "I think a key that isnae in my hand is a key in someone else's, and that's reason enough to change every lock. Changin' them means openin' every box, though, and some of those boxes have nae been opened in three hundred years." },
+        { id = "ydinita_ykey_d", text = "A key that isnae in my hand is a key in someone else's, and that's reason enough to change every lock. Changin' them means openin' every box, though, and some of those boxes have nae been opened in three hundred years." },
       },
       choices = {
         { text = "Change the locks. Every box, however old.", next = "BACK", reply = "Aye. It'll take a year and cost a fortune, and it's the only honest answer.", fx = { align = { order = 1 } } },
@@ -547,7 +547,7 @@ P:NPC {
         { id = "q4_wire_l", text = "From wire, an' the wire from a bar, drawn through a plate o' hard steel wi' holes in it, each one smaller than the last. I wind it round a rod an' cut it into rings, an' I can tell ye that drawin' wire is the dullest job in the Military Ward, which is why I do it myself." },
       },
       choices = {
-        { text = "Why do the dullest job yourself?", next = "q4_wire2" },
+        { text = "You do the dullest job yourself?", next = "q4_wire2" },
         { text = "Olthran never helps?", next = "q4_wire2" },
         { text = "Wire, then rings, then shirts. Something else.", next = "BACK" },
       },
@@ -611,7 +611,7 @@ P:NPC {
         { text = "Mail should be riveted properly, every link, even where nobody looks.", next = "BACK", reply = "Every link, aye, for the one ye skip is always the one the arrow finds.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Leave the links under the arm loose. Nobody ever looks there.", next = "BACK", reply = "The orc with the spear would look there, and Olthran would have yer hide for sayin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Every single ring?", next = "rings" },
-        { text = "Why choose mail over plate?", next = "plate" },
+        { text = "You chose mail over plate?", next = "plate" },
         { text = "How do you and Olthran get along?", next = "olthran" },
         { text = "Which of you is the better smith, truly?", next = "xo_better" },
         { text = "I'm a hunter. How should mail sit for archery?", next = "xo_hunt", when = { class = "HUNTER" } },
@@ -654,7 +654,7 @@ P:NPC {
         { id = "xos_default", text = "Six weeks for a good hauberk, if my eyes hold out. Four rings through every one, each riveted by hand. I do the riveting at night, when the shop is quiet, because a man cannae count rings with Olthran hammerin' beside him." },
       },
       choices = {
-        { text = "Why not sell cheaper, faster mail?", next = "xo_cheap" },
+        { text = "Couldn't you sell cheaper mail, and faster?", next = "xo_cheap" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -829,7 +829,7 @@ P:NPC {
       },
       choices = {
         { text = "Silence is the deal. Keep everyone's secrets.", next = "BACK", reply = "Aye. That's how the Circle survives, and how I do.", fx = { align = { order = -1 } } },
-        { text = "If you see a crime, the guards should know.", next = "BACK", reply = "Spoken like a citizen. Ye'd make a poor watcher, but likely a better neighbour.", fx = { align = { order = 1 } } },
+        { text = "If you see a crime, the guards should know.", next = "BACK", reply = "A good citizen, then. Ye'd make a poor watcher, but likely a better neighbour.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -877,7 +877,7 @@ P:NPC {
         { id = "q4_wish_l", text = "A sprite darter, from the forests o' Feralas, wee winged things like a dragon the size o' yer thumb, an' they say one'll sit on yer shoulder an' hum if it likes ye. I've never been further than Menethil, mind, so I've only got travellers' word for it." },
       },
       choices = {
-        { text = "Why not go to Feralas yourself?", next = "q4_wish2" },
+        { text = "Have you never thought of going to Feralas yourself?", next = "q4_wish2" },
         { text = "I've seen them. They really do hum.", next = "q4_wish2", when = { minLevel = 40 } },
       },
     },
@@ -936,7 +936,7 @@ P:NPC {
       choices = {
         { text = "What sort of creatures?", next = "creatures" },
         { text = "A dwarf who likes murlocs?", next = "murlocs" },
-        { text = "Why wait down here, of all places?", next = "here" },
+        { text = "Is there a reason you wait down here?", next = "here" },
         { text = "Who exactly are you waiting for?", next = "xa_wait" },
         { text = "I've a pet of my own. Like it?", next = "xa_pet", when = { class = "HUNTER" } },
         { text = "Where did your love of strange creatures start?", next = "w2_start" },

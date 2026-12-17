@@ -26,7 +26,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_grezz_default", text = "One of you holds the line and the other breaks it, and you take turns, because nobody can do either all day. The best pair I ever trained were a brother and sister from the Frostwolf clan, and they never once argued over glory, and both of them are still alive." } },
       choices = {
-        { text = "Glory can be shared. We fight as one shield.", next = "BACK", reply = "Spoken like a Frostwolf, and I'll train you both gladly. One shield, two arms, and nobody counting.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Glory can be shared. We fight as one shield.", next = "BACK", reply = "The Frostwolves taught us that, and I'll train you both gladly. One shield, two arms, and nobody counting.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The stronger warrior leads, and glory goes to whoever earns it.", next = "BACK", reply = "Glory to whoever earns it means a quarrel every fight, and one of you will die arguing. Learn to share it, or train somewhere else.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Grezz.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "Results win wars. Honor fills graves.", next = "BACK", reply = "They fill graves, aye, but they fill them with heroes. Hit me from behind once, and I'll forgive you.", fx = { align = { honor = -1 } } },
-        { text = "Perhaps you're right. Honor counts for something.", next = "BACK", reply = "It does, and I'm glad to hear you say it out loud. Maybe you'll make a warrior yet, rogue.", fx = { align = { honor = 1 } } },
+        { text = "Perhaps you're right. Honor counts for something.", next = "BACK", reply = "Say it louder, then. Maybe you'll make a warrior yet, rogue.", fx = { align = { honor = 1 } } },
         { text = "What does honor mean to you?", next = "honor" },
       },
     },
@@ -161,7 +161,7 @@ P:NPC {
         { id = "wd_orc", when = { race = "Orc", questBefore = TODO_QUEST("Path of Defense") }, text = "Our fathers forgot it, because the demon blood made them charge until they died. Go to Uzzek near Far Watch in the Barrens, and he'll teach you to stand still, which is the hardest thing an orc can learn." },
       },
       choices = {
-        { text = "Why taunt? Let them hit whoever they like.", next = "w_taunt" },
+        { text = "What good is taunting? Let them hit whoever they like.", next = "w_taunt" },
         { text = "Back to the road.", next = "w_road" },
       },
     },
@@ -305,7 +305,7 @@ P:NPC {
     honor = {
       lines = { { id = "o_default", text = "It means you face your enemy and you don't strike his back, even when he'd strike yours. The Warchief taught us that our fathers forgot it, and I won't let my students forget it twice." } },
       choices = {
-        { text = "Honor is what makes us more than beasts.", next = "BACK", reply = "It is, and the Warchief built this city on it. Keep it, and you'll be more than our fathers ever were.", fx = { align = { honor = 1 } } },
+        { text = "Honor is what makes us more than beasts.", next = "BACK", reply = "The Warchief built this city on it. Keep it, and you'll be more than our fathers ever were.", fx = { align = { honor = 1 } } },
         { text = "Honor is fine until it gets you killed.", next = "BACK", reply = "It might, and it's still worth it. Our fathers lived without it, and look where that got them.", fx = { align = { honor = -1 } } },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "You hear its spirits and I read its tracks, and most days we come to the same answer. The difference is that when the earth's angry you ask it why, and I just pack up and hunt somewhere else." } },
       choices = {
-        { text = "Facing the land's anger is the honest path.", next = "BACK", reply = "It is, and I respect you for it. I'm still packing up my camp, though.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Facing the land's anger is the honest path.", next = "BACK", reply = "I respect you for that. I'm still packing up my camp, though.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "There's no shame in leaving a fight you can't win.", next = "BACK", reply = "There isn't. Hunt somewhere else and live to come back, which is more than the brave ones manage.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll track to protect, not to rob.", next = "BACK", reply = "A hunter at heart, whatever you call yourself. Durotar will teach you the rest.", fx = { align = { light = 1 } } },
-        { text = "Prey is prey, whatever the reason.", next = "BACK", reply = "It is, and I can't argue with that. Track well, rogue.", fx = { align = { light = -1 } } },
+        { text = "Prey is prey, whatever the reason.", next = "BACK", reply = "Can't argue with that. Track well, rogue.", fx = { align = { light = -1 } } },
         { text = "Where's the best hunting near Orgrimmar?", next = "hunt" },
       },
     },
@@ -569,7 +569,7 @@ P:NPC {
       },
     },
     o_tauren = {
-      lines = { { id = "ota_default", text = "They do, and I laughed at it the first time I saw Holt Thunderhorn kneel over a plainstrider. Then I watched his hunters for a season, and they never once came home empty, and I stopped laughing and started kneeling. Tell me, do you thank the beast or the Earth Mother?" } },
+      lines = { { id = "ota_default", text = "Each one, and I laughed at it the first time I saw Holt Thunderhorn kneel over a plainstrider. Then I watched his hunters for a season, and they never once came home empty, and I stopped laughing and started kneeling. Tell me, do you thank the beast or the Earth Mother?" } },
       choices = {
         { text = "The beast. It's the one that gave its life.", next = "o_road", fx = { trait = { kind = 1 } } },
         { text = "The Earth Mother, who made it and takes it back.", next = "o_road", fx = { affinity = 1 } },
@@ -669,7 +669,7 @@ P:NPC {
   nodes = {
     prej_kardris = {
       big = true,
-      lines = { { id = "prej_kardris_default", text = "It is, and I'll not hide it. I grew up in the camps on the stories of what the warlocks did to us, how Gul'dan sold our grandfathers to the Legion for power. When an orc comes to me with that stink on him, I see the whole history standing behind him." } },
+      lines = { { id = "prej_kardris_default", text = "Then hear me first, because I'll not hide it. I grew up in the camps on the stories of what the warlocks did to us, how Gul'dan sold our grandfathers to the Legion for power. When an orc comes to me with that stink on him, I see the whole history standing behind him." } },
       choices = {
         { text = "I master the fel so it never masters our people again.", next = "BACK", reply = "Then I'll watch you, and I'll hope you're telling the truth. Master it, and never let it master you.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Power is power. Your spirits never freed us from the camps.", next = "BACK", reply = "The spirits didn't free us, but they waited for us, which is more than the fel ever did. Go, warlock.", fx = { align = { light = -1, order = -1 }, affinity = -1 } },
@@ -762,7 +762,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember. The world is more than power.", next = "BACK", reply = "The spirits will thank you for remembering. Not many warlocks do.", fx = { align = { order = 1 } } },
-        { text = "What I can grasp is what I'll use.", next = "BACK", reply = "The first warlocks said the same, and the spirits went silent. Be careful what you grasp.", fx = { align = { order = -1 } } },
+        { text = "What I can grasp is what I'll use.", next = "BACK", reply = "The first warlocks grasped too, and the spirits went silent. Be careful what you grasp.", fx = { align = { order = -1 } } },
         { text = "What were the orcs before the demons?", next = "before" },
       },
     },
@@ -916,7 +916,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust is stronger than any binding, warlock.", next = "BACK", reply = "Perhaps, but trust can be betrayed, and a binding never forgets. I'll keep my bindings.", fx = { align = { light = 1 } } },
-        { text = "Binding by will sounds more reliable than trust.", next = "BACK", reply = "It is, and it's why I sleep at all, though not soundly. Come and study, if you like.", fx = { align = { light = -1 } } },
+        { text = "Binding by will sounds more reliable than trust.", next = "BACK", reply = "It's why I sleep at all, though not soundly. Come and study, if you like.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "It burned a world and carried us through the Dark Portal, and it cost us everything else, so I suppose that depends on how you count. The Warchief keeps us on a short chain, and I teach my students to remember why, which is more than the Shadow Council ever did." } },
       choices = {
         { text = "Nothing the demons gave was worth what it cost us.", next = "BACK", reply = "Perhaps, and I won't argue it with a shaman. But the power was real, and so were the victories.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power, and only fools refuse a weapon.", next = "BACK", reply = "Spoken like one of us. You've understood the Cleft better than most of the Valley, so welcome, shaman.", fx = { align = { light = -1 } } },
+        { text = "Power is power, and only fools refuse a weapon.", next = "BACK", reply = "One of us, then. You've understood the Cleft better than most of the Valley, so welcome, shaman.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -935,8 +935,8 @@ P:NPC {
         { id = "xrogue_default", text = "Friendly is a strong word, but we understand one another, which is rarer. The rogues keep their secrets and we keep ours, and the Warchief's guards watch us both, so we all behave impeccably." },
       },
       choices = {
-        { text = "Good. The Warchief's watch keeps us all honest.", next = "BACK", reply = "It does, and we behave impeccably for it. You'll find the Cleft very polite.", fx = { align = { order = 1 } } },
-        { text = "Secrets are what keep the Cleft alive.", next = "BACK", reply = "They do, and you understand the Cleft better than most. Keep yours well.", fx = { align = { order = -1 } } },
+        { text = "Good. The Warchief's watch keeps us all honest.", next = "BACK", reply = "Oh, we behave impeccably for it. You'll find the Cleft very polite.", fx = { align = { order = 1 } } },
+        { text = "Secrets are what keep the Cleft alive.", next = "BACK", reply = "You understand the Cleft better than most. Keep yours well.", fx = { align = { order = -1 } } },
         { text = "What is the Cleft of Shadow, really?", next = "cleft" },
       },
     },
@@ -1034,7 +1034,7 @@ P:NPC {
     },
     sell2 = {
       lines = { { id = "se2_default", text = "It's true for the ones who believe it hardest and check it most often. The old warlocks believed it once and stopped checking, and you know what came of them, so I sell the belief and I insist on the checking." } },
-      choices = { { text = "A merchant who insists on quality, then.", next = "BACK", reply = "It is, and my prices are fair, or at least they're Orgrimmar prices." } },
+      choices = { { text = "A merchant who insists on quality, then.", next = "BACK", reply = "Quality first, and my prices are fair, or at least they're Orgrimmar prices." } },
     },
     ruin = {
       lines = { { id = "r_default", text = "The orcs were ruined by bowing to demons, not by learning their names. A warlock commands and a slave obeys, and there is all the difference in the world between them." } },

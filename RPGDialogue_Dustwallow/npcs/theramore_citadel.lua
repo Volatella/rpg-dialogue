@@ -50,7 +50,7 @@ P:NPC {
           text = "From Stormwind? We don't see many of you. Theramore was built by Lordaeron's survivors and Kul Tirans, and we've had to learn to trust Stormwind's people one at a time." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Be brief." },
+        { id = "h_again", text = "Be brief." },
         { id = "h_again2", text = "I'm listening, for the moment." },
         { id = "h_again_b1", text = "I have a watch to inspect, so be quick." },
       },
@@ -105,7 +105,7 @@ P:NPC {
     deserters = {
       lines = { { id = "de_default", text = "Too often, lately. Men slip away from the towers and don't come back, and I hear they're gathering out at the old ruins in the marsh. Captain Vimes takes those reports; I sign them, and I don't enjoy it." } },
       choices = {
-        { text = "Why do they desert?", next = "deserters_why" },
+        { text = "Is it the marsh that drives them to desert?", next = "deserters_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -126,10 +126,10 @@ P:NPC {
     },
     towers = {
       lines = {
-        { id = "b_towers_default", text = "They are, and I'll not pretend otherwise to someone with eyes. North Point and Sentry Point each hold a handful of men, and the marsh between them belongs to whatever crawls through it." },
+        { id = "b_towers_default", text = "Thin as paper, and I'll not pretend otherwise to someone with eyes. North Point and Sentry Point each hold a handful of men, and the marsh between them belongs to whatever crawls through it." },
       },
       choices = {
-        { text = "Why not pull them back to the isle?", next = "towers_pull" },
+        { text = "Wouldn't the men be safer back on the isle?", next = "towers_pull" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -473,7 +473,7 @@ P:NPC {
         { text = "A strong army keeps the peace. Build the engines.", next = "BACK", fx = { align = { order = 1 } },
           reply = "Aye, that's Caz's argument too. Dinnae tell him ye agree." },
         { text = "Engines are a threat. They invite the war they're built for.", next = "BACK", fx = { align = { order = -1 } },
-          reply = "Tervosh says the same. Maybe the both o' ye are right." },
+          reply = "Mebbe so. A gun on the wall never started a war, but a row o' engines might." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

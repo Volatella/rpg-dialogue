@@ -62,7 +62,7 @@ P:NPC {
       big = true,
       lines = { { id = "ch_default", text = "Hard, because nobody listens, and Josie says I'm not really in charge, only bossy. Are you supposed to make people listen, or wait till they want to?" } },
       choices = {
-        { text = "Set the rules and make them stick. That's leading.", next = "BACK", reply = "I think so too, and I'm going to make a rule about bedtimes first, though Josie will probably say I'm being bossy again.", fx = { align = { order = 1 } } },
+        { text = "Set the rules and make them stick. That's leading.", next = "BACK", reply = "Right, and my first rule is about bedtimes, though Josie will probably say I'm being bossy again.", fx = { align = { order = 1 } } },
         { text = "Let them choose. People follow who they trust.", next = "BACK", reply = "Oh, I hadn't thought of it like that, so maybe if I'm nicer to Korben he'll stop hiding under the stairs every time I call him.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -470,7 +470,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Forty-two, forty-three... oh, hello, I'm Korben, and I'm counting the boards. There are three that creak, so if anything ever sneaks in at night, I'll hear it, and I'll know exactly where it is." },
       },
-      again = { { id = "h_again", text = "Anything else? I've lost count now, so I might as well talk." } },
+      again = { { id = "h_again", text = "I've lost count now, so I might as well talk." } },
       choices = {
         { text = "What do you think might sneak in?", next = "sneak" },
         { text = "You never stop pacing, do you?", next = "pace" },
@@ -538,7 +538,7 @@ P:NPC {
     grow = {
       lines = { { id = "gr_default", text = "A guard on the walls, with a lantern that never flickers, or one of the magi who walk round checking the wards at night. Brock says Archmage Celindra checks them every single night, so she must be the bravest one of all." } },
       choices = {
-        { text = "Why not be a soldier somewhere far away?", next = "grow2" },
+        { text = "Wouldn't you rather soldier somewhere far away?", next = "grow2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1010,7 +1010,7 @@ P:NPC {
         { text = "Fixed prices are for cooks who can't haggle.", next = "BACK", reply = "Then find a cook who'll haggle with you, and see how her soup tastes.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Mind the cats?", next = "cats" },
         { text = "How do you feed so many children?", next = "feed" },
-        { text = "Why won't your prices move?", next = "prices" },
+        { text = "Your prices never move?", next = "prices" },
         { text = "How are the children keeping?", next = "kids" },
         { text = "You must have cooked for soldiers in your time.", next = "strom" },
         { text = "A Stromgarde woman, serving the Horde?", next = "xhorde", when = { faction = "Horde" } },
@@ -1034,7 +1034,7 @@ P:NPC {
     strom = {
       lines = { { id = "st_default", text = "In Stromgarde, aye, for the garrison, when there were trolls in the hills before there were ever orcs. You learn to stretch a pot there, because the supply carts are always late and the soldiers never are." } },
       choices = {
-        { text = "Why did you leave?", next = "strom2" },
+        { text = "Leaving can't have been easy?", next = "strom2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1162,7 +1162,7 @@ P:NPC {
     ra_korben = {
       lines = { { id = "ra_ko_l", text = "No, Korben walks round the edges and counts the boards, and I walk straight to the window and back, so we only bump into each other in the middle. He says I'm spoiling his count, and I say he's in my way, and Paige says we're both wearing out her floor." } },
       choices = {
-        { text = "Why does Korben count?", next = "ra_korben2" },
+        { text = "What's Korben counting for?", next = "ra_korben2" },
         { text = "Two boys, one floor. That's a problem.", next = "ra_korben2", fx = { trait = { witty = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1191,7 +1191,7 @@ P:NPC {
       },
     },
     ra_rug = {
-      lines = { { id = "ra_ru_l", text = "Paige said the same, and she turned it round so the path would be on the other side, and now I'm wearing that side out instead. She told me to sit and peel the turnips if I wanted something to do with myself, but I peeled them all in no time and then I had to walk again." } },
+      lines = { { id = "ra_ru_l", text = "Paige noticed too, and she turned it round so the path would be on the other side, and now I'm wearing that side out instead. She told me to sit and peel the turnips if I wanted something to do with myself, but I peeled them all in no time and then I had to walk again." } },
       choices = {
         { text = "Maybe you could help Cody instead?", next = "ra_rug2" },
         { text = "Can we turn to something else?", next = "BACK" },

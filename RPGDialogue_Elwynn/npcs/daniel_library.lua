@@ -105,7 +105,7 @@ P:NPC {
       },
     },
     books_who = {
-      lines = { { id = "bw_default", text = "Brother Paxton thinks the same, though he won't say it at supper. The Abbey has novices coming and going every day, and I'd hate to think it was one of them." },
+      lines = { { id = "bw_default", text = "That thought has kept me up more than one night, though I'd never say it at supper. The Abbey has novices coming and going every day, and I'd hate to think it was one of them." },
       },
       choices = {
         { text = "Then we should find out who.", next = "books_judge" },
@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Knowing who teaches what, and where! There are smiths and tanners and herbalists all over Elwynn, and most novices leave here not knowing a single one of them." },
       },
       choices = {
-        { text = "Why does that matter so much to you?", next = "trades_why" },
+        { text = "That matters a great deal to you, doesn't it?", next = "trades_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "A trade is honest work. Your father was right.", next = "BACK", reply = "He was, though he'd never admit it about anything else. I think he'd have liked you.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "A sword arm earns more, and faster.", next = "BACK", reply = "It does, I suppose, until it doesn't, and then you're very glad of a trade. My father knew a lot of soldiers who ended up mending shoes.", fx = { align = { order = -1 } } },
+        { text = "A sword arm earns more, and faster.", next = "BACK", reply = "Faster, I suppose, until it doesn't, and then you're very glad of a trade. My father knew a lot of soldiers who ended up mending shoes.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

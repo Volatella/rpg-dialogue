@@ -35,7 +35,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Mair than the old folk like, an' fewer than the young ones claim. Every year there's a lad or lass who's been listenin' at the rocks since they were wee, an' now Teo Hammerstorm, the shaman trainer, is tellin' them it isnae daft after all. It's their grandparents who come in here complainin'." } },
       choices = {
-        { text = "A traveller who finds a lost pack should bring it back here.", next = "BACK", reply = "Spoken like a good neighbour, an' I keep a shelf behind the counter for just that.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A traveller who finds a lost pack should bring it back here.", next = "BACK", reply = "That's a good neighbour's thinkin', an' I keep a shelf behind the counter for just that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A pack left in the snow belongs to whoever digs it out.", next = "BACK", reply = "Aye, that's what the troggs think as well, an' ye'll forgive me for no' admirin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The grandparents deserve patience. Change is hard on old dwarves.", next = "BACK", reply = "Aye, that's my thinkin' too, for my own granddad still calls the shamans rock-whisperers, an' he'll no' change his mind for a few more winters yet.", fx = { align = { light = 1 } } },
         { text = "The grandparents had their turn. The young can choose now.", next = "BACK", reply = "Maybe they can, but the grandparents built this town, an' I'd want the young ones tae ask their blessin' before they go talkin' tae the stones.", fx = { align = { light = -1 } } },
@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "That they're big an' hungry an' they come down when the snow's deep, an' a bear form won't make ye bigger than one. Go in pairs, keep a fire, an' don't follow one intae its cave." } },
       choices = {
         { text = "Good advice. I'll heed it and travel carefully.", next = "BACK", reply = "Then ye'll live tae spend more coin in my shop, which is the best outcome for both of us, an' for the yeti too.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "I'll follow where the trail leads. That's a druid's way.", next = "BACK", reply = "Aye, an' I've sold candles tae a few druids who said the same, an' a few o' them didnae come back for more, so mind yerself.", fx = { align = { order = -1 } } },
+        { text = "I'll follow where the trail leads. That's a druid's way.", next = "BACK", reply = "I've sold candles tae a good few druids on that trail, an' some o' them didnae come back for more, so mind yerself.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -98,7 +98,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Most o' them, sooner or later, for the wolves an' the troggs don't care how new ye are. I sell them linen an' send them tae Belm's for a hot meal, an' I tell them tae go easy, though they never listen." } },
       choices = {
         { text = "I'll keep an eye on them. The young ones need guarding.", next = "BACK", reply = "Bless ye for that, for they're bairns half o' them, an' a priest at their back will bring more o' them home tae Belm's for supper.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Let them freeze a bit. Dun Morogh teaches quick.", next = "BACK", reply = "It does, an' I've buried some o' its pupils, so I'll thank ye no' tae make light o' it in my shop.", fx = { align = { light = -1 } } },
+        { text = "Let them freeze a bit. Dun Morogh teaches quick.", next = "BACK", reply = "Quick, an' I've buried some o' its pupils, so I'll thank ye no' tae make light o' it in my shop.", fx = { align = { light = -1 } } },
         { text = "Let me see what you have, Kreg.", next = "BACK" },
       },
     },
@@ -150,7 +150,7 @@ P:NPC {
         { text = "What's Kharanos like?", next = "town" },
         { text = "Plenty of gnomes must come through here.", next = "gnomes" },
         { text = "Do travellers often try to rob you, Kreg?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why are people like me so rare out here in Kharanos?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Do people like me often come through Kharanos?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What's the most useful thing a warrior can buy here?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Which beasts should a hunter watch for in Dun Morogh?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Many young recruits must come back hurt, Kreg.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -176,7 +176,7 @@ P:NPC {
         { id = "ww_default", text = "Gnomes that didnae get out in time, an' the poison got intae them. They're no' right in the head anymore, poor things, an' they'll attack anyone who comes near." },
       },
       choices = {
-        { text = "They deserve pity, not a blade.", next = "BACK", reply = "They do, poor things. But pity willnae stop one o' them from bitin' if ye walk too close.", fx = { align = { light = 1 }, learn = { "gnomeregan" } } },
+        { text = "They deserve pity, not a blade.", next = "BACK", reply = "Poor things. But pity willnae stop one o' them from bitin' if ye walk too close.", fx = { align = { light = 1 }, learn = { "gnomeregan" } } },
         { text = "If they attack, they're enemies. Simple as that.", next = "BACK", reply = "When they're comin' at ye, aye. But they were somebody's neighbours once, an' I'd like that remembered.", fx = { align = { light = -1 }, learn = { "gnomeregan" } } },
       },
     },
@@ -346,7 +346,7 @@ P:NPC {
         { text = "Let me see your weapons.", next = "BUSINESS" },
         { text = "Which weapon would you choose?", next = "choose" },
         { text = "Taking back broken blades seems generous.", next = "back" },
-        { text = "Why make weapons in Kharanos, not Ironforge?", next = "why" },
+        { text = "You chose Kharanos over Ironforge for your forge?", next = "why" },
         { text = "Would you refuse to sell me a dagger?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do mages often buy weapons from you, Grawn?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Which of your blades would hold against a Frostmane troll?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -547,7 +547,7 @@ P:NPC {
         { text = "You wear your own stock, I see.", next = "wear" },
         { text = "What's the worst thing out there in Dun Morogh?", next = "worst" },
         { text = "Is heavy armor worth the weight?", next = "weight" },
-        { text = "Why can't a mage cast spells in your armor?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Could a mage cast spells in your armor?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you not make armor for my sort, Boran?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What armor would you give a warrior heading for the troggs?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What armor suits a hunter in Dun Morogh, Boran?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -652,7 +652,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I've never asked them, an' it's a strange question tae hear in my own shop. The trappers say they thank the beast before they skin it, an' I always took that for an old mountain habit. Ye'd tell me it's more than habit, would ye no'?" } },
       choices = {
         { text = "A trapper should only take what the valley can spare.", next = "BACK", reply = "That's how my da worked the snows, an' there's still wolves out there because of it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Take every pelt you can. The valley will always breed more.", next = "BACK", reply = "Folk said the same about the boars by Shimmer Ridge, an' it's a sorry sight up there now.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Take every pelt you can. The valley will always breed more.", next = "BACK", reply = "Try tellin' that tae Shimmer Ridge. The boars there were hunted the same way, an' it's a sorry sight up there now.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "It's more than habit. Thank the beast, always.", next = "BACK", reply = "I'll do it, then, an' I'll tell the trappers ye said so, for they'll be glad somebody understands why they bother.", fx = { align = { honor = 1 } } },
         { text = "A hide's a hide. Thanks don't keep anyone warm.", next = "BACK", reply = "Maybe no', but the trappers say otherwise, an' I've never seen a bad pelt come from a trapper who thanked the beast.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -662,7 +662,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every day, for I see them go out in the snow in whatever they came in, an' I see some o' them come back blue. The cold in Dun Morogh doesnae care who ye are, an' it's patient." } },
       choices = {
-        { text = "Then they need discipline as much as warm leather.", next = "BACK", reply = "They do, an' I've been tellin' them for years, but discipline doesnae keep the frost out o' yer toes, so they'll need both.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then they need discipline as much as warm leather.", next = "BACK", reply = "I've been tellin' them for years, but discipline doesnae keep the frost out o' yer toes, so they'll need both.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "They'll learn. Some lessons only the cold can teach.", next = "BACK", reply = "Aye, they will, an' some o' them willnae survive it, so I'd rather they learned from me first an' the cold second.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -739,7 +739,7 @@ P:NPC {
         { text = "Coldridge Valley seems quiet enough.", next = "danger" },
         { text = "Where do recruits go after Anvilmar?", next = "after" },
         { text = "Can leather really be made to stay quiet?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why would a warrior need cloth under mail, Durnan?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Does a warrior really need cloth under mail, Durnan?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What leather would you recommend for a young hunter?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "You must worry about the recruits who don't come back, Durnan.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What's the danger here in Coldridge, Durnan?", next = "xapala", when = { class = "PALADIN" } },

@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "I have a writ for you.", next = "BUSINESS" },
         { text = "What do you buy, and why?", next = "writs" },
-        { text = "Why is a Wildhammer in Arathi?", next = "why" },
+        { text = "What brings a Wildhammer to Arathi?", next = "why" },
         { text = "Is it safe out here?", next = "safe" },
         { text = "Tell me about the Wildhammer.", next = "clan" },
         { text = "A Bronzebeard and a Wildhammer. Are we still kin?", next = "x_dwarf", when = { race = "Dwarf" } },
@@ -99,7 +99,7 @@ P:NPC {
         { id = "wr_default", text = "Elixirs o' wisdom for our shamans, who like a clear head when they talk tae the sky, an' golden rods for the folk who put a bit o' magic intae our gear. We make plenty ourselves, but there's never enough, an' a good craftsman's worth payin'." },
       },
       choices = {
-        { text = "Why not make them yourselves?", next = "writs_make" },
+        { text = "Couldn't you make them yourselves?", next = "writs_make" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

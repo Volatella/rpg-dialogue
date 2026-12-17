@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "I'll burn only what needs burning, Mountaineer.", next = "BACK", reply = "Good, an' I'll sleep easier knowin' it. The silver's worth more than the kobolds, an' so's yer skull.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If the roof comes down, the kobolds come down with it.", next = "BACK", reply = "An' you wi' them, an' the silver, an' my whole afternoon. Burn the vermin, no' the beams.", fx = { align = { order = -1 } } },
-        { text = "Why does the mine matter so much?", next = "mine_why" },
+        { text = "Is the mine really worth hiring strangers for?", next = "mine_why" },
       },
     },
     druid_q = {
@@ -314,7 +314,7 @@ P:NPC {
     },
     dw_uld = {
       lines = {
-        { id = "dw_uld_default", text = "It does, an' that's where the troggs came from, if ye ask the League. They dug intae a vault the titans sealed long before there was an Ironforge, an' somethin' down there woke up hungry." },
+        { id = "dw_uld_default", text = "Straight down tae Uldaman, an' that's where the troggs came from, if ye ask the League. They dug intae a vault the titans sealed long before there was an Ironforge, an' somethin' down there woke up hungry." },
       },
       choices = {
         { text = "The titans? Like the ones in the old stories?", next = "dw_uld2" },
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Then my little helper stays away, and your tower stays clean.", next = "BACK", reply = "Clean, aye, that's all I ask. Do it yer way wi'out the beastie, an' ye'll be welcome on my tower.", fx = { align = { light = 1 } } },
-        { text = "What I keep burns troggs all the same, whatever you think.", next = "BACK", reply = "It does, I'll grant ye, an' I've seen it. Keep it away from my tower, though, an' we'll call it even.", fx = { align = { light = -1 } } },
+        { text = "What I keep burns troggs all the same, whatever you think.", next = "BACK", reply = "I'll grant ye that, for I've seen it. Keep it away from my tower, though, an' we'll call it even.", fx = { align = { light = -1 } } },
         { text = "What lies south of the tower?", next = "south" },
       },
     },
@@ -474,7 +474,7 @@ P:NPC {
       },
     },
     troggs_end = {
-      lines = { { id = "te_default", text = "I think a Mountaineer's job is to hold the gate, and the scholars can argue over the bodies. That's enough philosophy for one day." } },
+      lines = { { id = "te_default", text = "A Mountaineer's job is to hold the gate, and the scholars can argue over the bodies. That's enough philosophy for one day." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "troggs" } } } },
     },
     south = {
@@ -824,7 +824,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Only me, mostly, and once Gnoarn's eyebrows, which grew back crooked, and he's never quite forgiven me. Science has a cost, you see, and I try very hard to make sure I'm the one paying it." } },
       choices = {
-        { text = "Then be careful, Bingles. Others' safety matters more than results.", next = "BACK", reply = "They do, yes, you're quite right, and I'll add a third safety valve tonight. Possibly a fourth.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then be careful, Bingles. Others' safety matters more than results.", next = "BACK", reply = "Yes, yes, you're quite right, and I'll add a third safety valve tonight. Possibly a fourth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Progress needs risk. A few eyebrows are a fair price.", next = "BACK", reply = "That's exactly what I told Gnoarn! He didn't agree, but then he had fewer eyebrows to argue with.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Bingles.", next = "BACK" },
       },
@@ -855,7 +855,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Could you ask the earth where my spanner went? And my screwdriver, and my blastencapper, and, well, everything?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm listening, mostly, with about seventy percent of my attention, which is very good for me." },
+        { id = "h_again", text = "I'm listening, mostly, with about seventy percent of my attention, which is very good for me." },
         { id = "h_again2", text = "Yes, yes, what is it? I've a theory brewing, and possibly a small fire, so be quick." },
       },
       choices = {

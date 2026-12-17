@@ -345,7 +345,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are strong in a way the young ones of Narache should learn from, {name}. You protect what is yours, and you do not boast of it." },
+      { id = "rg_1", text = "There is strength in you that the young ones of Narache should learn from, {name}. You protect what is yours, and you do not boast of it." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have helped the young of Narache when you could have walked on, and that is what my mother would have done. I honor you for it." },
       { id = "rg_3", when = { race = "Tauren" }, text = "You carry yourself like a true child of the plains, and my mother would have been proud to call you one of hers. I am proud to know you." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "There is a light in you that the young ones look to, {name}. Guard it, because Narache needs examples like you." },
@@ -393,7 +393,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Keep your demon far from my fire and far from the young ones. Do that long enough, and I may stop counting your steps." },
     },
     spite = {
-      { id = "sp1", text = "I think my mother would have sent you away from this fire, and I think she would have been right. I am only slower to do it than she was." },
+      { id = "sp1", text = "My mother would have sent you away from this fire, and she would have been right. I am only slower to do it than she was." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think whatever you have bound to you will turn on you one day, and I pray to the Earth Mother that no calf of Narache is near when it does." },
     },
     _gated = {
@@ -465,7 +465,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "That you face the quilboar of Brambleblade Ravine and come back with your strength proven. My father led the hunts before me, and one day I'll lead this camp, so I watch every warrior who walks up that ravine to see what kind of brave they'll become." } },
       choices = {
         { text = "I'll face the Rite with honour, Grull.", next = "BACK", reply = "Good, that's what the camp needs, and what my father always hoped for. I'll be watching, and I'll be cheering.", fx = { align = { order = 1 } } },
-        { text = "Rites are old customs. Strength speaks for itself.", next = "BACK", reply = "It does, once you've shown it, and the rite is how we see it. Go up the ravine and let it speak, and we'll listen.", fx = { align = { order = -1 } } },
+        { text = "Rites are old customs. Strength speaks for itself.", next = "BACK", reply = "Once you've shown it, and the rite is how we see it. Go up the ravine and let it speak, and we'll listen.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

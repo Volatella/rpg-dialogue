@@ -59,7 +59,7 @@ P:NPC {
     prej = {
       lines = { { id = "prej_default", text = "I resent it, and I know they had every reason after the Sundering. Your people never trusted mine. The Highborne who stayed here were scholars, not demon-worshippers, and the kaldorei never once troubled to learn the difference." } },
       choices = {
-        { text = "The Highborne nearly ended the world. Caution was wise.", next = "BACK", reply = "It was, and I will not argue it, but caution that lasts ten thousand years begins to look a great deal like an old grudge dressed in its best robes.", fx = { align = { order = 1 } } },
+        { text = "The Highborne nearly ended the world. Caution was wise.", next = "BACK", reply = "I will not argue it, but caution that lasts ten thousand years begins to look a great deal like an old grudge dressed in its best robes.", fx = { align = { order = 1 } } },
         { text = "They should have learned the difference. You were wronged.", next = "BACK", reply = "That is kinder than I expected from anyone wearing Elune's colours, and I will remember it the next time a Sentinel spits at my door.", fx = { align = { order = -1 } } },
         { text = "I'm not my ancestors. Judge me by my own deeds.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What was Shen'dralas like, before?", next = "prej_why" },
@@ -160,7 +160,7 @@ P:NPC {
         { text = "Could these ruins be held against the Magram?", next = "xwarrior", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "What hides in these ruins that I should know of?", next = "xrogue", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "The spirits of this land are uneasy, archmage.", next = "xshaman", when = { class = "SHAMAN" } },
-        { text = "Why do you hold my people's past against me, archmage?", next = "prej", when = { prejudiced = true } },
+        { text = "Will you hold my people's past against me, archmage?", next = "prej", when = { prejudiced = true } },
         { text = "Farewell, archmage.", next = "END" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
     },
     name = {
       lines = {
-        { id = "nm_default", text = "I do, when I am among my own, but there are so few of them now. Sometimes I wonder whether I do the city a disservice by keeping its name alive so long after it has fallen, like dressing a corpse in its wedding clothes." },
+        { id = "nm_default", text = "Among my own, but there are so few of them now. Sometimes I wonder whether I do the city a disservice by keeping its name alive so long after it has fallen, like dressing a corpse in its wedding clothes." },
       },
       choices = {
         { text = "Eldre'Thalas, then. A name is worth keeping.", next = "BACK", reply = "Then I will keep saying it, Eldre'Thalas, for your sake as much as mine, and perhaps it will mean a little more now that two of us say it.", fx = { affinity = 1, align = { order = 1 } } },
@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "That library is said to hold a great many books.", next = "library" },
-        { text = "Why do the night elves hate you?", next = "kaldorei" },
+        { text = "Do the night elves really hate you?", next = "kaldorei" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -532,7 +532,7 @@ P:NPC {
         { id = "xn_default", text = "They were, and I will not insult you by arguing it. We loved the Well and the power in it, and your people paid for our hunger with their homes and their dead, and with a law against the arcane that you keep to this day." },
       },
       choices = {
-        { text = "Why should I believe the Highborne have changed?", next = "xnelf2" },
+        { text = "Should I believe the Highborne have changed?", next = "xnelf2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -543,7 +543,7 @@ P:NPC {
       },
       choices = {
         { text = "The past is the past. I'll judge you as I find you.", next = "BACK", reply = "That is more than I had hoped for from a kaldorei, and I will try to deserve it, though I suspect I will find it harder than you expect.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "The law against the arcane exists for good reason.", next = "BACK", reply = "It does, and I am the proof of it, so I will not argue, though I hope one day your law learns to tell a scholar from a demon-worshipper.", fx = { align = { order = 1 } } },
+        { text = "The law against the arcane exists for good reason.", next = "BACK", reply = "I am the proof of it, so I will not argue, though I hope one day your law learns to tell a scholar from a demon-worshipper.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -618,7 +618,7 @@ P:NPC {
       lines = { { id = "mf_default", text = "So you were taught, after a fashion, by the grandchildren of our exiles, and betrayed by them, an old tradition among those who hold the arcane. My people shut Eldre'Thalas against the kaldorei and the kaldorei shut their forests against us, and every door slammed in this world was slammed by someone who was afraid." } },
       choices = {
         { text = "Then I won't slam doors of my own.", next = "BACK", reply = "The first mage in ten thousand years to manage it, then, and I shall watch with great interest.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then I'll slam them back, and harder.", next = "BACK", reply = "My people said the same of the kaldorei, and we have been slamming them ever since. It has not made the halls any warmer.", fx = { align = { light = -1 } } },
+        { text = "Then I'll slam them back, and harder.", next = "BACK", reply = "We Shen'dralar slammed our doors on the kaldorei long ago, and we have kept slamming them ever since. It has not made the halls any warmer.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -696,7 +696,7 @@ P:NPC {
     xdruid = {
       big = true,
       lines = {
-        { id = "xd_default", text = "It has, and I will grant Malfurion that much, though I have not forgiven him. He turned your people from the arcane to the wilds and cast mine out for refusing, and I sometimes wonder which of us had the harder road." },
+        { id = "xd_default", text = "I will grant Malfurion that much, though I have not forgiven him. He turned your people from the arcane to the wilds and cast mine out for refusing, and I sometimes wonder which of us had the harder road." },
       },
       choices = {
         { text = "The wilds don't destroy the world. Magic did.", next = "BACK", reply = "Perhaps not, but they have their own hungers, druid, and I have seen what an angry forest can do to those who wander into it.", fx = { align = { order = -1 } } },

@@ -83,7 +83,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "A sexton at the chapel here, when Deathknell was only a village with a big graveyard. I dug half these graves myself. It's a strange thing to watch the folk you buried climb back out and ask you for directions." } },
       choices = {
-        { text = "The newly risen need order, or they'll wander back to the Scourge.", next = "BACK", reply = "They do, and that's why I count them. Every one I keep on the right path is one less for the Lich King.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The newly risen need order, or they'll wander back to the Scourge.", next = "BACK", reply = "That's why I count them. Every one I keep on the right path is one less for the Lich King.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Let the newly risen find their own way. Order is just another chain.", next = "BACK", reply = "Another chain, perhaps, but a lighter one than the Lich King's. They'll thank you for it later, or not at all.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you recognise any of them?", next = "yrecog" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -150,7 +150,7 @@ P:NPC {
       choices = { { text = "I'll speak to Arren. Another matter.", next = "BACK" } },
     },
     quiet = {
-      lines = { { id = "q_default", text = "It is, and I've come to prefer it that way. I was a noisy man when I was alive, by all accounts, and it did me very little good in the end." } },
+      lines = { { id = "q_default", text = "Quiet, and I've come to prefer it that way. I was a noisy man when I was alive, by all accounts, and it did me very little good in the end." } },
       choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
   },
@@ -245,7 +245,7 @@ P:NPC {
     yking = {
       lines = { { id = "yking_x", text = "Terenas? I saw him once, at a parade, waving at the crowd from a white horse. He looked tired. I suppose kings do. I served his army nine years and never met him, which is the usual arrangement." } },
       choices = {
-        { text = "The Deathguard's watch is what keeps Deathknell from the Scourge.", next = "BACK", reply = "It is, and most days it's also the only thing keeping me from boredom. Thank you for noticing.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The Deathguard's watch is what keeps Deathknell from the Scourge.", next = "BACK", reply = "Most days it's also the only thing keeping me from boredom. Thank you for noticing.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A graveyard doesn't need guards. The dead aren't going anywhere.", next = "BACK", reply = "Except these dead walk off every morning, {class}, and somebody has to point them toward Brill.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you mourn him?", next = "ymourn" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -288,7 +288,7 @@ P:NPC {
         { text = "Where should someone newly risen go first?", next = "first" },
         { text = "You take death lightly.", next = "lightly" },
         { text = "What was the old king like?", next = "yking" },
-        { text = "Why find death so funny?", next = "yfunny" },
+        { text = "How can you find death so funny?", next = "yfunny" },
         { text = "Is there anything you take seriously?", next = "yserious" },
         { text = "What's the old chapel like inside now?", next = "w3_chapel" },
         { text = "You miss the parades, then?", next = "x3_parade" },
@@ -357,11 +357,11 @@ P:NPC {
     },
     x3_arren2 = {
       lines = {
-        { id = "x3_arren2_1", text = "I think he's right and I hate it, which is the most honest thing a sergeant can say of his commander. If we burned the camp tomorrow we'd win, and then the Crusade would come back with twice the men and the village would burn instead, and Arren knows that better than I do." },
+        { id = "x3_arren2_1", text = "No, he's right and I hate it, which is the most honest thing a sergeant can say of his commander. If we burned the camp tomorrow we'd win, and then the Crusade would come back with twice the men and the village would burn instead, and Arren knows that better than I do." },
       },
       choices = {
         { text = "Then trust him, and keep counting. Something else?", next = "BACK" },
-        { text = "Hating it is part of the job, sergeant.", next = "BACK", reply = "It is, and nobody told me when I signed on. Well, they did, but I wasn't listening." },
+        { text = "Hating it is part of the job, sergeant.", next = "BACK", reply = "Nobody told me that when I signed on. Well, they did, but I wasn't listening." },
       },
     },
     x3_order = {
@@ -425,7 +425,7 @@ P:NPC {
     ypatrol = {
       lines = { { id = "ypatrol_x", text = "Six of us went toward Solliden. Three came back. One of the three was me, which still surprises me. The others are buried in the field, properly this time, and they'll stay down." } },
       choices = {
-        { text = "Why not burn the camp, then?", next = "yorders" },
+        { text = "Then what's stopping you burning the camp?", next = "yorders" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -446,7 +446,7 @@ P:NPC {
         { text = "How close does the Crusade come?", next = "crusade" },
         { text = "You don't think much of the newly risen.", next = "risen" },
         { text = "Who were you in life?", next = "ylife" },
-        { text = "Why are you so hard on the risen?", next = "yhard" },
+        { text = "There must be a reason you're so hard on the risen.", next = "yhard" },
         { text = "What happened to your patrol?", next = "ypatrol" },
         { text = "What happens to the Scarlets you take alive?", next = "w3_prisoners" },
         { text = "What do you make of Executor Arren?", next = "x3_arren" },
@@ -457,7 +457,7 @@ P:NPC {
     crusade = {
       lines = { { id = "c_default", text = "Close enough that I can smell their torches when the wind turns. They've a camp in the hills east of the village, and they send their converts down to prove themselves on whoever is slowest out of the crypt." } },
       choices = {
-        { text = "Why hasn't the watch burned the camp?", next = "burn" },
+        { text = "Surely the watch could burn the camp?", next = "burn" },
         { text = "Enough of that.", next = "BACK" },
       },
     },
@@ -466,7 +466,7 @@ P:NPC {
       choices = { { text = "Enough of that.", next = "BACK" } },
     },
     risen = {
-      lines = { { id = "r_default", text = "I think nothing of them until they've earned it, which is how I was taught and how I teach. Prove you can follow an order and keep your head, and you'll find me civil enough." } },
+      lines = { { id = "r_default", text = "Nothing at all, until they've earned it, which is how I was taught and how I teach. Prove you can follow an order and keep your head, and you'll find me civil enough." } },
       choices = { { text = "I'll remember it. Enough of that.", next = "BACK" } },
     },
   },
@@ -521,12 +521,12 @@ P:NPC {
     },
     x3_world = {
       lines = {
-        { id = "x3_world_1", text = "I do, though the young ones bring me only rumours, and rumours in Deathknell are mostly about the Scarlets. You've walked further than any of them, so tell me plainly: is the world beyond Lordaeron any kinder than what we have here?" },
+        { id = "x3_world_1", text = "Often, though the young ones bring me only rumours, and rumours in Deathknell are mostly about the Scarlets. You've walked further than any of them, so tell me plainly: is the world beyond Lordaeron any kinder than what we have here?" },
       },
       choices = {
         { text = "Kinder in places. There are still fields and harvests.", next = "BACK", reply = "Then somebody's still eating harvest suppers, and I'm glad of it, though I'll never sit at one again.", fx = { trait = { kind = 1 } } },
         { text = "No. It's war everywhere you look.", next = "BACK", reply = "I thought as much. An old man prefers it plain, so thank you for not dressing it up for me.", fx = { trait = { honest = 1 } } },
-        { text = "Why do you want to know?", next = "x3_world2" },
+        { text = "What does it matter to you?", next = "x3_world2" },
       },
     },
     x3_world2 = {
@@ -922,7 +922,7 @@ P:NPC {
       choices = {
         { text = "You look wounded.", next = "wounds" },
         { text = "What comes at you out here?", next = "threats" },
-        { text = "Why not fall back to Brill?", next = "fallback" },
+        { text = "Couldn't you fall back to Brill?", next = "fallback" },
         { text = "Who were you in life?", next = "ylife" },
         { text = "What do you think of Dark Cleric Beryl?", next = "yberyl" },
         { text = "Does anyone come to relieve you?", next = "yrelief" },
@@ -997,7 +997,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep advising. May I ask something else, madam?", next = "BACK" },
-        { text = "A bucket is hardly a campaign.", next = "BACK", reply = "Spoken like someone who has never had to keep a crypt clean. I'll forgive you, once.", fx = { trait = { witty = 1 } } },
+        { text = "A bucket is hardly a campaign.", next = "BACK", reply = "Try keeping a crypt clean before you sneer at buckets. I'll forgive you, once.", fx = { trait = { witty = 1 } } },
       },
     },
     x3_raised = {
@@ -1079,7 +1079,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening, after a fashion." },
       },
       choices = {
-        { text = "Why stay in Deathknell?", next = "stay" },
+        { text = "What keeps you in Deathknell?", next = "stay" },
         { text = "What do you make of the newly risen?", next = "risen" },
         { text = "Do you miss your old life, Maquell?", next = "miss" },
         { text = "Whose household did you run?", next = "yhouse" },
@@ -1155,7 +1155,7 @@ P:NPC {
     },
     w3_felhunter = {
       lines = {
-        { id = "w3_felhunter_1", text = "It does, and it is the only member of this chapel who never makes a mistake. My students are terrified of it, which is useful, since a student who fears the felhunter will cast cleanly so as not to feed it." },
+        { id = "w3_felhunter_1", text = "Without complaint, and it is the only member of this chapel who never makes a mistake. My students are terrified of it, which is useful, since a student who fears the felhunter will cast cleanly so as not to feed it." },
       },
       choices = {
         { text = "A clever arrangement. Something else.", next = "BACK" },
@@ -1185,7 +1185,7 @@ P:NPC {
         { id = "d2_venya_1", text = "She does, and she teaches the trade's spells while I teach the trade's judgement, which is the rarer thing. Venya will show a student how to call an imp, and I shall show him why he should hesitate before he calls the second." },
       },
       choices = {
-        { text = "Why should he hesitate?", next = "d2_venya2" },
+        { text = "What should make him hesitate?", next = "d2_venya2" },
         { text = "Judgement can't be taught, surely.", next = "d2_venya2" },
         { text = "Speak of something else.", next = "BACK" },
       },
@@ -1209,7 +1209,7 @@ P:NPC {
         { id = "h_again2", text = "Continue, and do try to be interesting." },
       },
       choices = {
-        { text = "Why teach demon-binding to the newly risen?", next = "why" },
+        { text = "You teach demon-binding to the newly risen?", next = "why" },
         { text = "How many of your students fail?", next = "fail" },
         { text = "Who is Kayla?", next = "kayla" },
         { text = "What is the first thing one of your students must learn?", next = "first", when = { class = "WARLOCK" } },
@@ -1462,7 +1462,7 @@ P:NPC {
       choices = {
         { text = "That the Scarlets have an eye on the zeppelin tower.", next = "BACK", reply = "Have they, now? That's twice I've heard it, which makes it worth something, and I'll see it reaches the right ear.", fx = { affinity = 1 } },
         { text = "Nothing I'd tell you.", next = "BACK", reply = "Good. Anyone who'd tell me would tell anyone, and then I'd have to stop trusting you straight away.", fx = { trait = { discreet = 1 } } },
-        { text = "Why would you want to know?", next = "x3_turn2" },
+        { text = "What's it to you what I noticed?", next = "x3_turn2" },
       },
     },
     x3_turn2 = {

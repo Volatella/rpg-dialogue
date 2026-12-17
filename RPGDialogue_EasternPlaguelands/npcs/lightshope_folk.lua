@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Badly, and they let me know it with every flight. I wash their feathers every evening and they still come back smelling of the Plaguewood, poor things." } },
       choices = {
         { text = "They deserve better. Spare them the worst routes.", next = "BACK", reply = "I try, I truly do, but the dispatches don't wait. I'll give them an extra wash tonight, an' a bit o' the good fish I've been savin'.", fx = { align = { light = 1 } } },
-        { text = "They're war beasts. They fly where they're sent.", next = "BACK", reply = "They do, an' they fly it, but they're not stone, {class}. A wee bit o' care goes a long way.", fx = { align = { light = -1 } } },
+        { text = "They're war beasts. They fly where they're sent.", next = "BACK", reply = "Aye, an' they fly it, but they're not stone, {class}. A wee bit o' care goes a long way.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -143,7 +143,7 @@ P:NPC {
         { id = "h_again2", text = "Don't keep a gryphon waiting in this air." },
       },
       choices = {
-        { text = "Why do your gryphons hate the plaguebats so much?", next = "dd_bats", when = { killed = { name = "Plaguebat", min = 30 } } },
+        { text = "What have your gryphons got against the plaguebats?", next = "dd_bats", when = { killed = { name = "Plaguebat", min = 30 } } },
         { text = "How do the gryphons bear the foul air?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Where can I fly from here?", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "The gryphons must struggle with the plague.", next = "air" },
@@ -240,8 +240,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Fairly enough, which is more than I expected, though they keep a little farther from my roost than they need to. You'll be a puzzle to them, because you're dead like me and holy like them, and puzzles make knights nervous." } },
       choices = {
-        { text = "Then I'll help them solve it, fighting at their side.", next = "BACK", reply = "You'll solve it faster than they will, {class}. Most of them won't stand within ten feet of my roost.", fx = { align = { honor = 1 } } },
-        { text = "Let them stay nervous. It keeps them honest.", next = "BACK", reply = "It does, I'll grant you, and I rather enjoy watching them flinch. Fly safe.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll help them solve it, fighting at their side.", next = "BACK", reply = "It'll get solved faster that way, {class}. Most of them won't stand within ten feet of my roost.", fx = { align = { honor = 1 } } },
+        { text = "Let them stay nervous. It keeps them honest.", next = "BACK", reply = "I'll grant you that, and I rather enjoy watching them flinch. Fly safe.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -322,7 +322,7 @@ P:NPC {
       },
       choices = {
         { text = "Where can I fly from here?", next = "BUSINESS", when = { faction = "Horde" } },
-        { text = "Why bats, of all creatures?", next = "bats" },
+        { text = "Bats, of all creatures?", next = "bats" },
         { text = "You and the gryphon master seem to keep apart.", next = "khaelyn" },
         { text = "Living among the Argent Dawn must be hard for you.", next = "dawn", when = { race = "Scourge" } },
         { text = "Do your bats mind something extra riding along, Georgia?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
@@ -606,7 +606,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "That's kind, and I'll take whatever you leave, but don't make a habit of it, or the soldiers will never drink from the well again. The Dawn scrubs that water three times, and it's honest water, even if it tastes of iron." } },
       choices = {
         { text = "Then I'll leave a little. It's the least I can do.", next = "BACK", reply = "Bless you, and it'll go to the ones coming back from Corin's Crossing.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Conjured water's mine. They can boil theirs.", next = "BACK", reply = "It is, love, and the well water's theirs. Boiled twice, mind, after what came up in the bucket last spring.", fx = { align = { light = -1 } } },
+        { text = "Conjured water's mine. They can boil theirs.", next = "BACK", reply = "Fine by me, love, and the well water's theirs. Boiled twice, mind, after what came up in the bucket last spring.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -625,7 +625,7 @@ P:NPC {
     safe = {
       lines = { { id = "s_default", text = "The Dawn guards it day and night, and the chapel is holy ground besides. The Scourge prowls all around us, but it doesn't come close, and I've stopped asking why and started being grateful." } },
       choices = {
-        { text = "The Light protects this place.", next = "BACK", reply = "I think so too. Something's watching over us, and the dead have never once got past the chapel steps.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light protects this place.", next = "BACK", reply = "Something's watching over us, and the dead have never once got past the chapel steps.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Good walls and sharp swords protect it.", next = "BACK", reply = "Those too, love, and the soldiers who hold them. I'm grateful for every one.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -699,7 +699,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Dearer than anywhere in the kingdom, because every strap and rivet comes up from the south in a wagon the Scourge would dearly love to stop. A soldier who keeps his kit mended saves the Dawn a funeral, so I sell as cheaply as I can, which isn't very cheaply." } },
       choices = {
-        { text = "Then the price is fair. The drivers earn every copper.", next = "BACK", reply = "They do, and I'll tell them you said so. One of them lost two fingers to a ghoul at Corin's Crossing last month, and he'd like to hear it.", fx = { align = { honor = 1 } } },
+        { text = "Then the price is fair. The drivers earn every copper.", next = "BACK", reply = "To the last copper, and I'll tell them you said so. One of them lost two fingers to a ghoul at Corin's Crossing last month, and he'd like to hear it.", fx = { align = { honor = 1 } } },
         { text = "Profiteering's still profiteering, Farlane, however hard the road.", next = "BACK", reply = "Call it what you like, but my drivers risk their necks for every rivet. I'll not lower the price.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Jase.", next = "BACK" },
       },
@@ -720,7 +720,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "On wagons up from Chillwind and down from Tarren Mill both, and the drivers don't speak to each other, but they unload at the same gate. It's the oddest arrangement I've ever kept the books for, and it works better than anything I saw in Stormwind." } },
       choices = {
-        { text = "Then the Dawn's doing something right. Keep it going.", next = "BACK", reply = "It is, and I'm proud to keep the books for it, strange as it is to write a Forsaken's name under a dwarf's.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then the Dawn's doing something right. Keep it going.", next = "BACK", reply = "I'm proud to keep the books for it, strange as it is to write a Forsaken's name under a dwarf's.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It works until one side gets greedy, Jase.", next = "BACK", reply = "It might, and I'll watch for it. For now, the gate opens for both.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Jase.", next = "BACK" },
       },
@@ -733,7 +733,7 @@ P:NPC {
       },
       choices = {
         { text = "Sensible of you, Jase. I'll pay honestly.", next = "BACK", reply = "Thank you. Honest coin is all I need to know about anyone.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Best not to ask. Ignorance keeps you breathing.", next = "BACK", reply = "It does, and I'm happy in my ignorance. Thread and dye, and nothing else, and I sleep fine.", fx = { align = { honor = -1 } } },
+        { text = "Best not to ask. Ignorance keeps you breathing.", next = "BACK", reply = "I'm happy in my ignorance. Thread and dye, and nothing else, and I sleep fine.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Jase.", next = "BACK" },
       },
     },
@@ -779,7 +779,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken, buying supplies at Light's Hope. Everything here came a long and dangerous way, and so did you, by the look of it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Be quick, there's a wagon to unload and the drivers won't do it themselves." },
+        { id = "h_again", text = "Be quick, there's a wagon to unload and the drivers won't do it themselves." },
         { id = "h_again2", text = "I'll be tallying spools of thread the whole time, but I'm listening." },
       },
       choices = {
@@ -811,7 +811,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "If anyone could open a portal from Stormwind or Orgrimmar to this chapel, I'd kiss them on both cheeks, but no mage I've asked knows how. So the wagons come the long way, across the Thondroril from Chillwind, and I price accordingly." } },
       choices = {
-        { text = "Hard roads are honest work. Don't wish them away.", next = "BACK", reply = "They are, and the drivers would agree. I'd just like them a bit shorter, and with fewer ghouls on them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Hard roads are honest work. Don't wish them away.", next = "BACK", reply = "Honest enough, and the drivers know it. I'd just like them a bit shorter, and with fewer ghouls on them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Any shortcut is worth taking, honest or not.", next = "BACK", reply = "I'll take any you find, and I'll not ask whose. Just tell me where it goes.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

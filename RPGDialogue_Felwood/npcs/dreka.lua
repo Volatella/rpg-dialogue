@@ -52,7 +52,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "The Shadow Council said the same, every last one of them, right up until the demons wore them like cloaks." } },
+      lines = { { id = "op_r2_default", text = "Use it, then break it. That was the Shadow Council's plan too, right up until the demons wore them like cloaks." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r3 = {
@@ -84,7 +84,7 @@ P:NPC {
         { text = "Tell me about your husband.", next = "husband" },
         { text = "Who was the druid he went with?", next = "druid" },
         { text = "I've heard the name Overlord Ror.", next = "ror" },
-        { text = "Why stay at Bloodvenom Post?", next = "post" },
+        { text = "Bloodvenom Post seems a hard place to stay.", next = "post" },
         { text = "The furbolgs are sick, Dreka'Sur. Not evil.", next = "xtauren", when = { race = "Tauren" } },
         { text = "Do the spirits tell you where he fell?", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "I'll take my leave.", next = "END" },

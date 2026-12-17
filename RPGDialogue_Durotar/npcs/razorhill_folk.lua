@@ -59,7 +59,7 @@ P:NPC {
         { id = "h_again2", text = "Don't touch the ladle, and I'll answer what you like." },
       },
       choices = {
-        { text = "Why taillasher eggs?", next = "eggs" },
+        { text = "Taillasher eggs? What's wrong with chicken?", next = "eggs" },
         { text = "Prickly pears grow in Durotar?", next = "pears" },
         { text = "Is it hard, feeding the garrison?", next = "garrison" },
         { text = "What do the grunts complain about most?", next = "complaints" },
@@ -211,7 +211,7 @@ P:NPC {
         { id = "dd_ds_default", text = "Quieter, aye, but a scout learns not to trust quiet. Fizzle Darkstorm had followers, and followers scatter rather than vanish, so I'll be watching the ridges between here and the Barrens for new smoke. If you see any on your way west, tell me or tell Kargal." },
       },
       choices = {
-        { text = "If I see smoke, I'll put it out myself.", next = "BACK", reply = "Spoken like someone Kargal would like. Just come back and tell me afterwards, so I know where to look next.", fx = { align = { order = -1 } } },
+        { text = "If I see smoke, I'll put it out myself.", next = "BACK", reply = "Kargal would like you. Just come back and tell me afterwards, so I know where to look next.", fx = { align = { order = -1 } } },
         { text = "I'll bring word to you first, then.", next = "BACK", reply = "Good. A scout who reports is worth three who don't, and Gar'Thok will hear your name from me.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Takrin.", next = "BACK" },
       },
@@ -410,7 +410,7 @@ P:NPC {
         { id = "dd_eg_default", text = "I don't mind, not really, because a garrison be needin' food and the taillashers lay plenty. But I raise beasts, mon, and every egg in Torka's pan be a raptor I never get to name. What you think, should a hunter feel bad about that?" },
       },
       choices = {
-        { text = "No. Food is food, and the grunts were hungry.", next = "BACK", reply = "Spoken like an orc, even if you not be one. Torka will love you, and my raptors will forgive you eventually.", fx = { align = { light = -1 } } },
+        { text = "No. Food is food, and the grunts were hungry.", next = "BACK", reply = "Ha! You talk like an orc, even if you not be one. Torka will love you, and my raptors will forgive you eventually.", fx = { align = { light = -1 } } },
         { text = "A little. I'll leave the next nest alone.", next = "BACK", reply = "Ah, dat be a good heart talkin'. The raptors don't know it, but I do, and I'll tell them anyway.", fx = { align = { light = 1 } } },
         { text = "Let me take this another way, Shoja'my.", next = "BACK" },
       },

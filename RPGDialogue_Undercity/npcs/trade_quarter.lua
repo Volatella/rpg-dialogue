@@ -97,7 +97,7 @@ P:NPC {
         { id = "h_again2", text = "Still here? All right, ask your question, but quickly." },
       },
       choices = {
-        { text = "Why cockroaches, of all things?", next = "jp_why" },
+        { text = "Cockroaches, of all things? What's to admire?", next = "jp_why" },
         { text = "Why cockroaches, of all things?", next = "roaches" },
         { text = "I can't think who would buy cockroaches.", next = "buyers" },
         { text = "You were Jeremiah Felstone, weren't you?", next = "felstone", when = { questDone = TODO_QUEST("The Jeremiah Blues") } },
@@ -294,7 +294,7 @@ P:NPC {
     fl = {
       lines = { { id = "fl_default", text = "Am I? Forgive me, but I've spent all day among faded grey and canal green, and then you walk in, and suddenly I remember what a summer sky over Lordaeron looked like. I'd wrap you in Capital blue myself, if it weren't so terrible for business." } },
       choices = {
-        { text = "A merchant should tell a buyer when a colour won't suit them.", next = "BACK", reply = "I do, every time, and they're cross with me for a week. Then they thank me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A merchant should tell a buyer when a colour won't suit them.", next = "BACK", reply = "Always, and they're cross with me for a week. Then they thank me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them the green if they'll pay. Their taste isn't your trouble.", next = "BACK", reply = "Green! You wound me. I would rather close the stall than sell a man canal green.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll take the compliment, and pay full price.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "luca_fl_yes" }, clear = { "luca_fl_no" } } } },
         { text = "Your heart doesn't even beat, Luca. What's all this?", next = "fl_pulse" },
@@ -336,7 +336,7 @@ P:NPC {
         { id = "h_again2", text = "More questions, my friend? Ask away; talk is free, though the shirts are not." },
       },
       choices = {
-        { text = "Why only blue?", next = "blue" },
+        { text = "Only blue? Is there a story behind that?", next = "blue" },
         { text = "What did you sell before the Plague, Luca?", next = "lz_before" },
         { text = "Isn't blue just blue?", next = "shades" },
         { text = "I'd not have guessed many folk buy this sort of thing.", next = "buyers" },
@@ -476,7 +476,7 @@ P:NPC {
     },
     om_he_custom = {
       lines = {
-        { id = "omhc_default", text = "Quite right, and I'm glad someone still says so. The plague took our kings and our churches and our names, but it didn't take the year and a day, and I intend to keep it until the vaults fall in." },
+        { id = "omhc_default", text = "Quite right, and how rare it is to hear. The plague took our kings and our churches and our names, but it didn't take the year and a day, and I intend to keep it until the vaults fall in." },
       },
       choices = {
         { text = "Keep it, then.", next = "BACK", reply = "Oh, I shall, with the same stubbornness I keep everything else." },
@@ -485,7 +485,7 @@ P:NPC {
     },
     om_he_now = {
       lines = {
-        { id = "omhw_default", text = "Spoken like someone who has never been mistaken for dead. You'd change your mind quickly enough if you came back from Andorhal and found your pipe in somebody else's mouth." },
+        { id = "omhw_default", text = "You've never been mistaken for dead, I take it. You'd change your mind quickly enough if you came back from Andorhal and found your pipe in somebody else's mouth." },
       },
       choices = {
         { text = "That's a fair point, Ophelia.", next = "BACK", reply = "I'm a banker, darling. All my points are fair, and most of them are sharp." },
@@ -517,7 +517,7 @@ P:NPC {
         { id = "h_scourge", when = { race = "Scourge" }, text = "One of ours. Half the Forsaken who come to my counter have nothing in the vault from before, and the other half have nothing else, and I never ask which you are." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a ledger that's begging to be balanced, and the dead keep dreadful accounts." },
+        { id = "h_again", text = "I've a ledger begging to be balanced, and the dead keep dreadful accounts, so be brief." },
         { id = "h_again2", text = "Whatever you ask, I'll keep as carefully as the vaults, and twice as quietly." },
       },
       choices = {
@@ -668,7 +668,7 @@ P:NPC {
     },
     gv_ap_dark = {
       lines = {
-        { id = "gvad_default", text = "The apothecary said the same, nearly word for word, and it sounded more convincing coming from him. Still, the Scourge doesn't breathe, and I can't help noticing that a mist only troubles things that do." },
+        { id = "gvad_default", text = "Neatly put, and I've no answer to it except this: the Scourge doesn't breathe, and I can't help noticing that a mist only troubles things that do." },
       },
       choices = {
         { text = "Then let them aim it at the Scarlets.", next = "BACK", reply = "I'll leave the aiming to the Society. I only make the nozzles." },
@@ -709,7 +709,7 @@ P:NPC {
         { text = "Let the customer test it. That's what the warranty's for.", next = "BACK", reply = "We don't offer a warranty down here, friend, for exactly that reason.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do the Royal Apothecaries ever ask you to build things?", next = "gv_apoth" },
         { text = "Have you ever had an accident at that bench?", next = "fingers" },
-        { text = "Why do the dead need engineers?", next = "dead" },
+        { text = "What use do the dead have for engineers?", next = "dead" },
         { text = "What does Franklin next door think of you?", next = "franklin" },
         { text = "Gnomish or goblin engineering, Graham?", next = "school", when = { profession = { name = "Engineering", min = 200 } } },
         { text = "Why not just use magic to blow things up?", next = "magic", when = { class = "MAGE" } },
@@ -884,7 +884,7 @@ P:NPC {
         { id = "h_eng", when = { profession = "Engineering" }, text = "An engineer, so you'll know to keep your powder dry and your bench clear. Graham knows it too; he simply doesn't believe it applies to him." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'll be here until the next explosion, and so will the wall." },
+        { id = "h_again", text = "I'll be here until the next explosion, and so will the wall." },
         { id = "h_again2", text = "Nowhere to be for me, and if Graham's fuse is as long as he says, neither have you." },
       },
       choices = {
@@ -905,7 +905,7 @@ P:NPC {
       lines = { { id = "gr_default", text = "Every day for six years, and I've made my peace with it. If he blows up the quarter, at least I won't have to listen to him talk about dragonlings anymore." } },
       choices = {
         { text = "Then move your shop somewhere safer.", next = "BACK", reply = "Safer from Graham? There's no such thing in the whole of the Undercity, friend. I'll keep the shop and my eyebrows close.", fx = { align = { order = 1 } } },
-        { text = "Safe is dull, Franklin. Stay where the sparks are.", next = "BACK", reply = "Spoken like one of Graham's students, and I'll be the one sweeping up after you. Mind the sparks.", fx = { align = { order = -1 } } },
+        { text = "Safe is dull, Franklin. Stay where the sparks are.", next = "BACK", reply = "Graham's students all say that, and I'm the one sweeping up after them. Mind the sparks.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1245,7 +1245,7 @@ P:NPC {
         { text = "If the seams don't show, stitch them as fast as you like.", next = "BACK", reply = "Oh dear. Oh dear, no. I shall have to sit down a moment.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who sewed the purple banners hanging all over the city?", next = "bb_livery" },
         { text = "So you made coats for the court.", next = "court" },
-        { text = "Why do the dead need tailors?", next = "dead" },
+        { text = "The dead need tailors too?", next = "dead" },
         { text = "Does it matter what cloth I wear?", next = "cloth" },
         { text = "What's wrong with my clothes, exactly?", next = "outfit" },
         { text = "Cloth is all I can wear, Bowen.", next = "caster", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },

@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Great broad prints in the snow, wider than my hand, an' a smell like wet fur an' old meat. My da would've said yeti, but whatever it is, it's hungry, an' it's lost its fear o' the ranch." } },
       choices = {
         { text = "Drive it back to the hills. It's only hungry.", next = "BACK", reply = "Aye, maybe, if it'll go, an' I'd rather that than a dead beast on my land, but it's had a taste o' ram now, an' that's a hard thing tae unlearn.", fx = { align = { honor = 1 } } },
-        { text = "Kill it before it takes another ram.", next = "BACK", reply = "My heart says the same, I'll admit, though my granddad would've said a starvin' beast's no' a wicked one, only an unlucky one.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Kill it before it takes another ram.", next = "BACK", reply = "I'm half minded tae, I'll admit, though my granddad would've said a starvin' beast's no' a wicked one, only an unlucky one.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
       },
       choices = {
         { text = "So a bear stole your food.", next = "bear" },
-        { text = "Why live out here alone?", next = "life" },
+        { text = "Don't you get lonely out here?", next = "life" },
         { text = "What's the danger in these hills?", next = "hills" },
         { text = "The cold doesn't trouble a gnome, you know.", next = "gnome", when = { race = "Gnome" } },
         { text = "Why not let a mage conjure you new food?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Tundra MacGrann's Stolen Stash") }, class = "MAGE", faction = "Alliance" } },
@@ -583,7 +583,7 @@ P:NPC {
         { text = "Do you really want a prayer said over your flier?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Is the depot safe out here, pilot?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Your machine must frighten the birds, Pilot.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why are the fuel lines so sensitive, Bellowfiz?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Are the fuel lines really that sensitive, Bellowfiz?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Would you want a shaman's help with the winds, Pilot?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Safe flying.", next = "END" },
       },
@@ -657,9 +657,9 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Every dwarf has a use for a good rifle! Mind, I've heard the earth-talkers say the blast startles the spirits. If that's so, ye'll want a quieter barrel, an' I'll tell ye now that I dinnae make quiet barrels." } },
       choices = {
-        { text = "A rifle should be fired fair, from the front, never at a back.", next = "BACK", reply = "Spoken like a proper hunter, and that's how my da taught me to shoot.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A shot in the back kills as well as one in the front.", next = "BACK", reply = "It does, aye, and that's exactly why I'll nae drink with the dwarf who says so.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A rifle has its place. Discipline's the same either way.", next = "BACK", reply = "Spoken like a proper dwarf, an' I'll find ye a quieter barrel, though I'll no' promise the spirits willnae jump now an' then.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A rifle should be fired fair, from the front, never at a back.", next = "BACK", reply = "That's how my da taught me to shoot, an' you'd have liked him.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A shot in the back kills as well as one in the front.", next = "BACK", reply = "Maybe so, and that's exactly why I'll nae drink with the dwarf who says so.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A rifle has its place. Discipline's the same either way.", next = "BACK", reply = "A sensible answer. I'll find ye a quieter barrel, though I'll no' promise the spirits willnae jump now an' then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll trust the storm over powder any day, Hegnar.", next = "BACK", reply = "Aye, aye, the storm's a fine thing, I'll grant ye, but it doesnae always come when called, an' a gun always does.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -766,7 +766,7 @@ P:NPC {
       },
       choices = {
         { text = "Vagash was bigger than I expected, Hegnar.", next = "dd_hr_vagash", when = { questDone = TODO_QUEST("Protecting the Herd") } },
-        { text = "Why camp out here instead of the city?", next = "camp" },
+        { text = "You chose a camp over a shop in the city?", next = "camp" },
         { text = "What makes a good gun?", next = "guns" },
         { text = "I'm a hunter. What would you recommend?", next = "hunter", when = { class = "HUNTER" } },
         { text = "Do rogues ever buy guns from you?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -775,7 +775,7 @@ P:NPC {
         { text = "Should a priest carry a gun, Hegnar?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Is it honourable to shoot a foe from a ridge?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do your guns ever frighten the wildlife away for good?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why would a mage care about guns, Hegnar?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What use is a gun to a mage, Hegnar?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Does a shaman have any use for a good rifle, Hegnar?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "How did dwarves and guns ever come together?", next = "gun_hist" },
         { text = "My first rifle was my grandsire's, Hegnar.", next = "dw_rifle", when = { race = "Dwarf" } },

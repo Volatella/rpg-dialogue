@@ -34,7 +34,7 @@ P:NPC {
   nodes = {
     x3_town = {
       lines = {
-        { id = "x3_town_1", text = "They do, poor souls, and I see them from the keep's steps when the fog thins: the guardsman on his rounds, Rory at his nets, and the two children racing round the fountain as if the supper bell were about to ring. I used to send the kitchen's spare rolls down to that square." },
+        { id = "x3_town_1", text = "Poor souls, every day, and I see them from the keep's steps when the fog thins: the guardsman on his rounds, Rory at his nets, and the two children racing round the fountain as if the supper bell were about to ring. I used to send the kitchen's spare rolls down to that square." },
       },
       choices = {
         { text = "Do they know what happened to them?", next = "x3_town2" },
@@ -174,7 +174,7 @@ P:NPC {
     },
 
     noble = {
-      lines = { { id = "no_default", text = "You'll know there was always someone like me just behind the door, listening for the bell. I hope you were kind to yours; most of the families were, and the ones who weren't, we remembered." } },
+      lines = { { id = "no_default", text = "Then you know there was always someone like me just behind the door, listening for the bell. I hope you were kind to yours; most of the families were, and the ones who weren't, we remembered." } },
       choices = {
         { text = "I tried to be. I hope I was.", next = "BACK", fx = { affinity = 1 } },
         { text = "I barely noticed them, to tell the truth.", next = "BACK", fx = { affinity = -1 } },

@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "gs_default", text = "Study it first, then sell it, naturally! A scientist who can't fund his own expeditions ends up stuck in a desert with a broken zeppelin, pal, and I should know, because I'm the one stuck." } },
       choices = {
-        { text = "Knowledge first. The money will follow.", next = "BACK", reply = "Spoken like somebody who's never had to pay a zeppelin mechanic, friend, but I like the optimism, and I'll put it on my tab.", fx = { align = { order = 1 } } },
+        { text = "Knowledge first. The money will follow.", next = "BACK", reply = "You've never had to pay a zeppelin mechanic, friend, but I like the optimism, and I'll put it on my tab.", fx = { align = { order = 1 } } },
         { text = "Sell it now, while it's still a mystery.", next = "BACK", reply = "Ooh, you've got the instinct, pal, because a mystery fetches more than an answer ever does, right up until somebody else figures it out first.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Marvon?", next = "BACK" },
       },

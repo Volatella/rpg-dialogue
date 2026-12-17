@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "How did you come by the name Shilent?", next = "name" },
         { text = "How does a gyrodrillmatic excavationator work?", next = "drill" },
-        { text = "Why use a goblin power supply?", next = "goblin" },
+        { text = "A goblin power core? I'd have thought a gnome would turn up her nose.", next = "goblin" },
         { text = "Do you really think you can retake the city?", next = "retake" },
         { text = "I worked on the Gnomeregan defenses myself.", next = "gnome", when = { race = "Gnome" } },
         { text = "Who's on this crew of yours?", next = "crew" },
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Mostly the teeth.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "It was a fine machine. A shame to break it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Why was it down there at all?", next = "deadmines" },
+        { text = "What was a thing like that doing down there?", next = "deadmines" },
       },
     },
 
@@ -237,7 +237,7 @@ P:NPC {
       choices = {
         { text = "Use whatever works. Pride never dug a tunnel.", next = "BACK", reply = "Exactly! Pride never dug a tunnel, pride never drained a canal, and pride certainly never took back Gnomeregan. Write that down for me, would you?", fx = { align = { order = -1 } } },
         { text = "Goblin parts fail. Build it the gnomish way, properly.", next = "BACK", reply = "Goblin parts fail, gnomish parts fail, everybody's parts fail, and the trick is having more parts than failures. I'm about sixty percent there.", fx = { align = { order = 1 } } },
-        { text = "Why is a goblin shredder in the Deadmines?", next = "deadmines" },
+        { text = "How did a goblin shredder end up in the Deadmines?", next = "deadmines" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
       },
       choices = {
         { text = "What troubles your brother?", next = "gershala" },
-        { text = "Why come to Stormwind for help?", next = "why" },
+        { text = "What brought you all the way to Stormwind for help?", next = "why" },
         { text = "What do you make of Stormwind?", next = "city" },
         { text = "Tell me about Auberdine.", next = "auberdine" },
         { text = "How fares Darkshore, brother?", next = "kaldorei", when = { race = "NightElf" } },
@@ -397,7 +397,7 @@ P:NPC {
       },
     },
     gershala_danger = {
-      lines = { { id = "gd_default", text = "It is, and I told him so, and he told me that a brother who worries is a brother with too little to do. So I crossed the sea to find him help, which I suppose proves his point." } },
+      lines = { { id = "gd_default", text = "I told him as much, and he told me that a brother who worries is a brother with too little to do. So I crossed the sea to find him help, which I suppose proves his point." } },
       choices = {
         { text = "Understanding the enemy is worth the risk.", next = "BACK", reply = "He would thank you for that, and so would I, if he lives long enough to share what he learns. I am not as brave as either of you.", fx = { align = { light = -1 } } },
         { text = "Some knowledge costs too much. Tell him to stop.", next = "BACK", reply = "I have told him, many times, and my brother has never once listened to me. Perhaps a stranger's voice would reach him where mine cannot.", fx = { align = { light = 1 } } },

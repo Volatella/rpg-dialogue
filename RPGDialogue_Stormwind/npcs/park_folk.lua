@@ -74,7 +74,7 @@ P:NPC {
         { text = "Has a messenger from our order been looking for me?", next = "msg_home", when = { race = "NightElf", class = "PRIEST" } },
         { text = "Who was the priest asking after me?", next = "msg_cathedral", when = { race = "Human", class = "PRIEST" } },
         { text = "Who are the Priestesses of the Moon?", next = "sisterhood" },
-        { text = "Why teach in a human city?", next = "stormwind" },
+        { text = "How did you come to teach in a human city?", next = "stormwind" },
         { text = "Tell me of Elune.", next = "elune" },
         { text = "You've some interesting neighbours in this Park.", next = "park" },
         { text = "Teach me something beyond the spells, Priestess.", next = "practise", when = { class = "PRIEST" } },
@@ -136,7 +136,7 @@ P:NPC {
       },
     },
     stormwind_walls = {
-      lines = { { id = "swl_default", text = "It does, though the Park helps, and the Cathedral's sunset bell helps more. Sheldras says the trees here try very hard, and he's right; I walk among them at night and pretend the stone isn't there." } },
+      lines = { { id = "swl_default", text = "A little, though the Park helps, and the Cathedral's sunset bell helps more. Sheldras says the trees here try very hard, and he's right; I walk among them at night and pretend the stone isn't there." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -252,7 +252,7 @@ P:NPC {
       },
     },
     xorigin = {
-      lines = { { id = "xo_default", text = "You'll remember the novices' cold feet on the temple floor at dawn, and the pool that never quite warmed. I'd guess you came here thinking a human city could teach you something Darnassus couldn't, and I hope it has." } },
+      lines = { { id = "xo_default", text = "Do you remember the novices' cold feet on the temple floor at dawn, and the pool that never quite warmed? I'd guess you came here thinking a human city could teach you something Darnassus couldn't, and I hope it has." } },
       choices = {
         { text = "It has. Humans pray louder, but no less truly.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
         { text = "Mostly it's taught me how much I miss home.", next = "BACK", fx = { affinity = 1 } },
@@ -273,7 +273,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xl_default", text = "It does, and I won't insult you by pretending otherwise. The thing at your heel was born of the same Legion my people bled to drive from this world, and every bargain your kind makes with it leaves a door open behind you." } },
+      lines = { { id = "xl_default", text = "I won't insult you by pretending otherwise. The thing at your heel was born of the same Legion my people bled to drive from this world, and every bargain your kind makes with it leaves a door open behind you." } },
       choices = {
         { text = "I hold the leash, Nara, and what's on it answers to me.", next = "BACK", reply = "So said many of the Highborne, once, before the Legion answered their call. I hope you are wiser than they were, truly.", fx = { align = { light = -1 } } },
         { text = "Then I'll keep my doors shut beneath your trees.", next = "BACK", reply = "I am sorry for it, and I will not pretend I am not relieved. Elune keep you on whatever road you take.", fx = { affinity = 1, align = { light = 1 } } },
@@ -455,7 +455,7 @@ P:NPC {
       big = true,
       lines = { { id = "xn_default", text = "Their father thinks a merchant's coin should buy a lord's manners, and I can't say he's wrong. There are old houses on the hill with their silver pawned and their roofs leaking, poorer than he is now, and you'd know that better than I would, I expect." } },
       choices = {
-        { text = "Birth still counts for something. Coin can't buy everything.", next = "BACK", reply = "It does, and my mother would agree with you. Still, I've seen birth count for very little when the rent is due.", fx = { align = { order = 1 } } },
+        { text = "Birth still counts for something. Coin can't buy everything.", next = "BACK", reply = "My mother would agree with you. Still, I've seen birth count for very little when the rent is due.", fx = { align = { order = 1 } } },
         { text = "Good. The old houses grew fat and lazy anyway.", next = "BACK", reply = "Hush now, not so loud by the well, the old houses have long ears! Though I'll admit some of them could stand a hard winter.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -539,7 +539,7 @@ P:NPC {
           text = "I'll keep my purse on this side of the bench, if it's all the same to you. I grew up near the canals, too, and I know that walk." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've accounts to finish before Kelly wanders off again." },
+        { id = "h_again", text = "Quickly, then; I've accounts to finish before Kelly wanders off again." },
         { id = "h_again2", text = "Quickly, if you please. Time is coin, and I've less of both than I'd like." },
       },
       choices = {
@@ -585,7 +585,7 @@ P:NPC {
     kristy = {
       lines = { { id = "k_default", text = "Kristy's the middle one, and the brave one, or the foolish one, depending on which of us you ask. She went south two years ago to make the family's fortune in furs and ended up at Thalanaar, a little elven outpost between Feralas and Thousand Needles, and she's never come home since." } },
       choices = {
-        { text = "Why Thalanaar, of all places?", next = "kristy_thalanaar" },
+        { text = "Thalanaar? How does she find it there?", next = "kristy_thalanaar" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -782,7 +782,7 @@ P:NPC {
     park_words = {
       lines = { { id = "pw_default", text = "Ishnu-alah, which is good fortune to you, and Elune-adore, which is a sort of blessing, and shan'do, which means a teacher you honour, though she won't let me call her that. She says I haven't earned a teacher yet, only a nuisance." } },
       choices = {
-        { text = "Why does Shailiea bother teaching you?", next = "park_shailiea" },
+        { text = "What does Shailiea get out of teaching you?", next = "park_shailiea" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1033,7 +1033,7 @@ P:NPC {
       big = true,
       lines = { { id = "ao_default", text = "Cutting it down, mostly. The Warsong orcs have built camps along the eastern edge and they fell the old trees for their war, and every one they take was standing when my mother was a girl." } },
       choices = {
-        { text = "Then they should be driven out, whatever it costs.", next = "BACK", reply = "Spoken like someone who has never seen what it costs, but I'll not argue with the Sentinels' answer. Every tree is worth fighting for.", fx = { align = { light = -1 } } },
+        { text = "Then they should be driven out, whatever it costs.", next = "BACK", reply = "You have not seen what it costs, I think, but I'll not argue with the Sentinels' answer. Every tree is worth fighting for.", fx = { align = { light = -1 } } },
         { text = "There must be terms short of slaughter.", next = "BACK", reply = "Terms, with the Warsong? Go and ask them, if you can find one who'll speak before he swings. I've tried, and I bear the scar.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

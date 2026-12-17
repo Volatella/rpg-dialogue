@@ -178,7 +178,7 @@ P:NPC {
       lines = { { id = "w8_hold_a", text = "Since the fall, give or take, and I've stopped counting days because it's bad for morale and I'm the only morale there is down here. I've got water from a cracked coolant pipe and three crates of biscuits, and I'm on the last crate." } },
       choices = {
         { text = "You'll be out of here soon.", next = "w8_hold2" },
-        { text = "Why didn't you leave with the others?", next = "w8_hold2" },
+        { text = "You didn't leave with the others?", next = "w8_hold2" },
         { text = "Let me ask you about something else, Emi.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
       choices = {
         { text = "What's your plan exactly?", next = "plan" },
         { text = "Where did all these troggs come from?", next = "troggs" },
-        { text = "Why stay down here alone?", next = "stay" },
+        { text = "Doesn't staying down here alone frighten you?", next = "stay" },
         { text = "Those charges look homemade.", next = "charges" },
         { text = "I'm from Gnomeregan too. What's left of it?", next = "home", when = { race = "Gnome" } },
         { text = "I know a little about explosives myself.", next = "engineer", when = { race = { "Dwarf", "Gnome" } } },
@@ -404,7 +404,7 @@ P:NPC {
       },
     },
     xmekka = {
-      lines = { { id = "xme_default", text = "I think the High Tinker will try, and try again, and keep trying until he gets it right, because that's what gnomes do. The real question is whether there'll be anything left down here worth winning." } },
+      lines = { { id = "xme_default", text = "The High Tinker will try, and try again, and keep trying until he gets it right, because that's what gnomes do. The real question is whether there'll be anything left down here worth winning." } },
       choices = {
         { text = "Every gear is worth saving. Rebuild it all.", next = "BACK", reply = "Oh, I like you. I'll put you on the list for the grand reopening.", fx = { align = { order = 1 } } },
         { text = "Better to start fresh somewhere new.", next = "BACK", reply = "Somewhere new? Heresy, but very practical heresy. I'll think about it.", fx = { align = { order = -1 } } },
@@ -509,7 +509,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I patch up the holdouts who defend the Clean Zone, and lately I've been patching faster than they can get hurt again, which is a terrible ratio. The troggs come in waves and the radiation never stops." } },
       again = {
-        { id = "h_again", text = "Anything else? I've got bandages boiling." },
+        { id = "h_again", text = "Be quick; I've got bandages boiling." },
         { id = "xh_again2", text = "Still here? Then sit, and I'll check your pulse while you talk." },
       },
       choices = {
@@ -530,7 +530,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Bad enough that the gnomes who stayed behind went mad and pale, and now they serve Thermaplugg. If you feel a tingle in your teeth, turn around and walk briskly toward the exit." } },
       choices = {
         { text = "Thermaplugg should hang for this.", next = "BACK", reply = "Hanging's too good for him, but I'd settle for it.", fx = { align = { light = -1 } } },
-        { text = "Those lepers were your people once. Pity them.", next = "BACK", reply = "I do, every time I have to fight one. That's what makes it so hard.", fx = { align = { light = 1 } } },
+        { text = "Those lepers were your people once. Pity them.", next = "BACK", reply = "I pity every one I have to fight. That's what makes it so hard.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -661,7 +661,7 @@ P:NPC {
         { text = "I'm an engineer. Can I lend a hand?", next = "xeng", when = { profession = "Engineering" } },
         { text = "Did you lose anyone when the city fell?", next = "ylost" },
         { text = "What would you build if Gnomeregan were yours again?", next = "w8_bld" },
-        { text = "Why do the troggs chew through your cables?", next = "x6_cables" },
+        { text = "Do you know what makes the troggs chew your cables?", next = "x6_cables" },
         { text = "The Medic says you never finish a bandage.", next = "x6_bandage" },
         { text = "Carry on.", next = "END" },
       },

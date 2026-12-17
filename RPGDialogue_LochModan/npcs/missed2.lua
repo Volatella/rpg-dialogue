@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "xth_default", text = "Och, dinnae start that here, or ye'll have the whole inn on its feet. Thunderbrew's fine for Kharanos folk, but a Loch Modan dwarf drinks Loch Modan ale, an' that's the end o' it." } },
       choices = {
         { text = "Thunderbrew is the king of ales. Everyone knows it.", next = "BACK", reply = "Then mind ye say that well outside the door, for I'll no' stop the brawl.", fx = { align = { order = -1 } } },
-        { text = "A town should drink its own. You're right.", next = "BACK", reply = "Spoken like a sensible soul. I'll tell Hearthstove ye said so.", fx = { align = { order = 1 } } },
+        { text = "A town should drink its own. You're right.", next = "BACK", reply = "A sensible soul! I'll tell Hearthstove ye said so.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
         { id = "x6_axe_l0", text = "More than me, near enough, for it was my father's before it was mine. It's notched from orc helms at the gates o' Ironforge an' from a troll's spear in the old days before that, an' I've had it reground so often there's less axe than there was." },
       },
       choices = {
-        { text = "Why not have a new one made?", next = "x6_axe2" },
+        { text = "Wouldn't a new one serve you better?", next = "x6_axe2" },
         { text = "An axe with that history deserves a place on a wall.", next = "x6_axe2" },
       },
     },
@@ -746,7 +746,7 @@ P:NPC {
       choices = {
         { text = "A town stays safe when everyone keeps to the watch rota.", next = "BACK", reply = "It does. A quiet town is a well-ordered one, an' I've a great fondness for quiet.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Rotas are for clerks. A good guard goes where he's needed.", next = "BACK", reply = "Maybe so, but when every guard goes where he's needed, there's naebody left where he was put.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why do you prefer the night?", next = "yhar_why" },
+        { text = "You prefer the night, then?", next = "yhar_why" },
         { text = "A rogue could learn a lot from you.", next = "yhar_rogue", when = { class = "ROGUE" } },
         { text = "What about Honni and her ovens?", next = "yhar_honni" },
         { text = "What does Thelsamar tell you at night?", next = "night" },
@@ -1600,7 +1600,7 @@ P:NPC {
         { text = "My kin are still on the road from Gnomeregan.", next = "yrog_gnome", when = { race = "Gnome" } },
         { text = "Tell me about your eldest.", next = "yrog_ladle" },
         { text = "Is the town safe for children?", next = "safe" },
-        { text = "Why did you become a Mountaineer?", next = "why" },
+        { text = "What turned you to the Mountaineers?", next = "why" },
         { text = "What games do the children of Thelsamar play?", next = "w2_games" },
         { text = "Where do the kobolds come from, anyway?", next = "x6_kobolds" },
         { text = "You ask about family. Mine's far from here.", next = "x6_family" },
@@ -1787,11 +1787,11 @@ P:NPC {
       },
     },
     spies = {
-      lines = { { id = "s_default", text = "I think a Dark Iron's a dwarf, an' can pass for one of us in a hood on a wet night. I look hard at every beard that comes through, an' I'll no' apologise for it." } },
+      lines = { { id = "s_default", text = "A Dark Iron's a dwarf, an' can pass for one of us in a hood on a wet night. I look hard at every beard that comes through, an' I'll no' apologise for it." } },
       choices = { { text = "That's a grim way to live. Something else.", next = "BACK", reply = "It's a grim neighbour we have. What else?" } },
     },
     magic = {
-      lines = { { id = "m_default", text = "It does, an' I'll say so tae yer face rather than behind ye. It was sorcery that buried the Dark Irons' own city in fire, an' I've never seen why we should trust it more than they should have." } },
+      lines = { { id = "m_default", text = "Distrust it? Aye, an' I'll say so tae yer face rather than behind ye. It was sorcery that buried the Dark Irons' own city in fire, an' I've never seen why we should trust it more than they should have." } },
       choices = { { text = "Honest, at least. Something else.", next = "BACK" } },
     },
     yswa_trust = {

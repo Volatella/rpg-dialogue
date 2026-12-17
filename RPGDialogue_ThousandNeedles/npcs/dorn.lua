@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "I fell and died, Dorn. What does that mean?", next = "dd_falling", when = { deathCause = "falling" } },
-        { text = "Why test anyone at all?", next = "why" },
+        { text = "What do your tests show that the elders can't?", next = "why" },
         { text = "Tell me about the leap.", next = "leap" },
         { text = "Something must come after the tests.", next = "after" },
         { text = "What happens to those who fail your tests, Dorn?", next = "nether" },

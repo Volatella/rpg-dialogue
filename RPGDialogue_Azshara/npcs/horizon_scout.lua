@@ -58,14 +58,14 @@ P:NPC {
           text = "A mage! Can you tell me how long a ward like Roland's can hold? Nobody here understands magic, and I've been counting the days on my fingers." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'll keep my eyes on the water while you ask." },
+        { id = "h_again", text = "Ask what you like; I'll keep my eyes on the water while you do." },
         { id = "h_again2", text = "I talk better when I'm not just watching." },
       },
       choices = {
         { text = "You've lost sailors to the sea before?", next = "dd_drown", when = { deathCause = "drowning" } },
         { text = "What happened to the Horizon Scout?", next = "wreck" },
         { text = "Who's trapped down there?", next = "trapped" },
-        { text = "Why not swim down and get them?", next = "swim" },
+        { text = "Can't someone swim down and get them?", next = "swim" },
         { text = "What were you doing in Azshara?", next = "why" },
         { text = "How long can a ward like that hold?", next = "ward", when = { class = "MAGE" } },
         { text = "How did you come to sail?", next = "w_sail" },
@@ -76,7 +76,7 @@ P:NPC {
     wreck = {
       lines = { { id = "wr_default", text = "Naga, in the night. We heard singing, and then the hull went, and the sea came in so fast the lower decks never had a chance. The captain got most of us to the beach, and she hasn't forgiven herself for the ones she didn't." } },
       choices = {
-        { text = "Why would the naga sink you?", next = "wreck_why" },
+        { text = "What would the naga want with your ship?", next = "wreck_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "horizon_scout" } } },
       },
     },
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "How long can you hold the ward?", next = "ward" },
-        { text = "Why don't you just swim out?", next = "out" },
+        { text = "And swimming out isn't an option?", next = "out" },
         { text = "What was aboard that the naga wanted?", next = "cargo" },
         { text = "Who's down here with you?", next = "crew" },
         { text = "Can't Gnomeregan's engineers do something?", next = "gnomer", when = { race = "Gnome" } },

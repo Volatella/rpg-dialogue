@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Orcs can change. Some of them have.", next = "human_r2", fx = { align = { light = 1 } } },
-        { text = "An orc with an axe is an orc with an axe.", next = "BACK", reply = "It is, and that's all I need to know about it. Thank you for not pretending otherwise.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "An orc with an axe is an orc with an axe.", next = "BACK", reply = "That's all I need to know about it. Thank you for not pretending otherwise.", fx = { align = { light = -1 }, affinity = 1 } },
       },
     },
     human_r2 = {
@@ -161,7 +161,7 @@ P:NPC {
         { id = "xcl_bfd_default", text = "Quiet for now, which is the most anyone gets in Ashenvale. The orcs at Zoram'gar will crow that they did it, so let them crow; I know whose boots came back wet, and I'll make sure the Sentinels know it too." },
       },
       choices = {
-        { text = "Let them crow. The deed matters more than the credit.", next = "BACK", reply = "It does, and I'm glad you see it. I'll remember whose boots came back wet.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Let them crow. The deed matters more than the credit.", next = "BACK", reply = "Then you understand Sentinels better than most. I'll remember whose boots came back wet.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell everyone, Raene. I want my name known in Astranaar.", next = "BACK", reply = "Then I'll tell them, and gladly. Astranaar will know who went into the Deeps.", fx = { align = { honor = -1 } } },
         { text = "The Horde at Zoram'gar must have fought down there too.", next = "xcl_bfd2" },
       },
@@ -180,7 +180,7 @@ P:NPC {
         { id = "dds_default", text = "Cleaner, at least, and Velene can stop staring at the water as if it might attack her, which once it did. A mage in the Barrens bending our elementals to his will is exactly the kind of trouble I cannot spare Sentinels to hunt, so I am grateful you did it for us." },
       },
       choices = {
-        { text = "Why can't you spare the Sentinels?", next = "dd_sarilus2" },
+        { text = "Can't you spare any Sentinels?", next = "dd_sarilus2" },
         { text = "Can we turn to something else, Raene?", next = "BACK" },
       },
     },
@@ -271,7 +271,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind has wars of its own. The Defias, the Blackrock.", next = "alliance_r2" },
-        { text = "Then the Alliance is using you.", next = "BACK", reply = "It is, and politely, which is the worst kind of using. Tyrande signs their treaties and I sign the death notices.", fx = { align = { honor = -1 }, opinion = { alliance = "distrust" } } },
+        { text = "Then the Alliance is using you.", next = "BACK", reply = "Politely, which is the worst kind of using. Tyrande signs their treaties and I sign the death notices.", fx = { align = { honor = -1 }, opinion = { alliance = "distrust" } } },
         { text = "Delgren's paladins came. That isn't nothing.", next = "BACK", reply = "It isn't nothing, and Delgren is worth ten of his kingdom's lords. But one company of paladins is a kindness, not an alliance.", fx = { align = { honor = 1 }, opinion = { alliance = "trust" } } },
       },
     },
@@ -328,7 +328,7 @@ P:NPC {
     xorig_well = {
       big = true,
       lines = {
-        { id = "xwe_default", text = "It does, and I'll not pretend otherwise, because I have buried Sentinels those same orcs walked away from. But you kept our moonwells clean when nobody else would stand by them, and you have mended more of my scouts than any priestess in Darnassus. Why pray for them at all?" },
+        { id = "xwe_default", text = "Troubles me, yes, and I'll not pretend otherwise, because I have buried Sentinels those same orcs walked away from. But you kept our moonwells clean when nobody else would stand by them, and you have mended more of my scouts than any priestess in Darnassus. Why pray for them at all?" },
       },
       choices = {
         { text = "Elune's mercy isn't mine to ration, Raene.", next = "BACK", reply = "It isn't, and I'm ashamed I spoke as if it were. Forgive a tired Sentinel.", fx = { align = { light = 1 } } },
@@ -454,7 +454,7 @@ P:NPC {
       choices = {
         { text = "He killed the demon who ruined his people. That's atonement.", next = "BACK", reply = "Perhaps it is, for the orcs. The trees around Demon Fall have stayed dead all the same, and I have stopped waiting for them to forgive anyone.", fx = { align = { honor = 1 } } },
         { text = "Dying well doesn't wash out murder. You're right.", next = "BACK", reply = "I know I am, and I take no comfort in it. Being right has never grown back a single tree.", fx = { align = { honor = -1 } } },
-        { text = "He was a slave to that blood. Blame Mannoroth.", next = "BACK", reply = "I do, every night. But he drank it twice, and the second time he knew exactly what it was.", fx = { align = { order = -1 } } },
+        { text = "He was a slave to that blood. Blame Mannoroth.", next = "BACK", reply = "Some nights I do. But he drank it twice, and the second time he knew exactly what it was.", fx = { align = { order = -1 } } },
         { text = "And the Warsong who cut here today?", next = "kal_first3" },
       },
     },
@@ -546,7 +546,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "You won't, not while your Warchief's lumber camps are eating Ashenvale. Go home, and take the Warsong with you." },
     },
     spite = {
-      { id = "sp1", text = "I think you're one more stranger who sees Ashenvale as a hunting ground. The forest will teach you otherwise, and I hope I'm there to watch." },
+      { id = "sp1", text = "You see Ashenvale as a hunting ground, like every other stranger. The forest will teach you otherwise, and I hope I'm there to watch." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think you're a Warsong axe with a mouth, and my Sentinels would put an arrow in you if I let them." },
     },
     _gated = {
@@ -845,7 +845,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Yes, more than anything! Papa's fixing everything, and then I'll fly. Can your wind spirits teach me?" } },
       choices = {
         { text = "You'll fly one day, Relara. Hold on to that.", next = "BACK", reply = "Really? Then I'll hold on as tight as I can, and I'll fly one day. Thank you.", fx = { align = { honor = 1 } } },
-        { text = "Rest first. Flying can wait.", next = "BACK", reply = "Papa says so too. But when I'm better, I'm flying first thing.", fx = { align = { honor = -1 } } },
+        { text = "Rest first. Flying can wait.", next = "BACK", reply = "Fine, I'll rest. But when I'm better, I'm flying first thing!", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -965,7 +965,7 @@ P:NPC {
         { text = "You seem to like the Sentinels.", next = "sentinels_r" },
         { text = "Would you like to meet my companion?", next = "pet_r", when = { pet = true } },
         { text = "Want to know a secret about gnomes?", next = "gnome_r", when = { race = "Gnome" } },
-        { text = "Why do you want to sneak up on your papa?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Sneaking up on your papa? What for?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Would you like to see a little magic, Relara?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "You'd make a fine warrior when you're well, Relara.", next = "xwarcl", when = { ["not"] = { questDone = TODO_QUEST("Fallen Sky Lake") }, class = "WARRIOR", faction = "Alliance" } },
         { text = "Would you like to be a hunter when you're well, Relara?", next = "xhuntcl", when = { ["not"] = { questDone = TODO_QUEST("Fallen Sky Lake") }, class = "HUNTER", faction = "Alliance" } },
@@ -1051,7 +1051,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I do, though they are the hardest to keep, because they leave in one shape and come back in another. Two of the Circle went toward the Foulweald a month ago, and I have not crossed their names off yet." } },
+      lines = { { id = "xdruid_default", text = "Druids most of all, though they are the hardest to keep, because they leave in one shape and come back in another. Two of the Circle went toward the Foulweald a month ago, and I have not crossed their names off yet." } },
       choices = {
         { text = "Understood. I'll tell you each time before I leave.", next = "BACK", reply = "Thank you, druid. That's one name I'll worry about a little less.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Druids go where the forest calls. Don't count on my word.", next = "BACK", reply = "Then I'll worry, as I do for the others. It's what the book is for.", fx = { align = { order = -1 } } },
@@ -1072,7 +1072,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "A name with no road beside it is a name nobody goes out to find. When someone doesn't come back, the Sentinels first ask me where they were going, and I hate having no answer. The forest spirits can't always tell me." } },
       choices = {
         { text = "Write it down, then. I'll tell you where I'm going.", next = "BACK", reply = "Thank you. You'd be surprised how much that eases my nights.", fx = { align = { order = 1 } } },
-        { text = "My roads are my own business, Faldreas.", next = "BACK", reply = "It is, and I'll not pry. Only, a traveller who never returns leaves me nothing to tell anyone.", fx = { align = { order = -1 } } },
+        { text = "My roads are my own business, Faldreas.", next = "BACK", reply = "Fair, and I'll not pry. Only, a traveller who never returns leaves me nothing to tell anyone.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1159,7 +1159,7 @@ P:NPC {
         { text = "I could say a prayer for the names on your list.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Which road needs a paladin's protection most?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'd guess you keep druids on your list as well, Faldreas.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why do the forest spirits fall quiet around me?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "The forest spirits fall quiet around me. What do they sense?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do many travellers fail to come back, Faldreas?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll keep my eyes open.", next = "END", fx = { affinity = 1 } },
       },
@@ -1243,7 +1243,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I care for as many as I can, because quiet kindness is what keeps this town together. Your spirits might help it along." } },
       choices = {
-        { text = "Quiet kindness is the best kind, Kimlya.", next = "BACK", reply = "It is, and I'm glad you think so. The town needs more of it.", fx = { align = { light = 1 } } },
+        { text = "Quiet kindness is the best kind, Kimlya.", next = "BACK", reply = "Then you'll fit in here. The town needs more of it.", fx = { align = { light = 1 } } },
         { text = "Kindness won't win the war.", next = "BACK", reply = "No, but it might help someone survive it. That's enough for me.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1295,7 +1295,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The Whitemoon girl, Relara, and her father almost as much, for he hasn't slept properly in weeks. I send them broth every night, but broth doesn't mend a heart, and you might." } },
       choices = {
         { text = "I'll visit them both before I leave Astranaar.", next = "BACK", reply = "Thank you, truly. The little one will be glad of a new face.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Their troubles are their own, Kimlya.", next = "BACK", reply = "They are, and I'll not press you. But a visit costs so little.", fx = { align = { light = -1 } } },
+        { text = "Their troubles are their own, Kimlya.", next = "BACK", reply = "Their own, and I'll not press you. But a visit costs so little.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1326,7 +1326,7 @@ P:NPC {
       },
       choices = {
         { text = "The Sentinels can't be everywhere. Don't blame them.", next = "BACK", reply = "I don't, truly. I only wish the High Priestess would send more of them south, and I say so to anyone who will listen.", fx = { align = { order = 1 } } },
-        { text = "Then Astranaar should stop waiting for Sentinels and act.", next = "BACK", reply = "Spoken like someone who has never had to keep an inn full of frightened travellers calm. Still, you're not wrong, and that's what worries me.", fx = { align = { order = -1 } } },
+        { text = "Then Astranaar should stop waiting for Sentinels and act.", next = "BACK", reply = "Try keeping an inn full of frightened travellers calm first. Still, you're not wrong, and that's what worries me.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Kimlya.", next = "BACK" },
       },
     },
@@ -1354,7 +1354,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Sit down, please. I send broth up to a sick child every night, and I wonder whether your spirits care for the sick as Elune does." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Take your time; the fire's lit." },
+        { id = "h_again", text = "Take your time; the fire's lit." },
       },
       choices = {
         { text = "Healing the forest is worth any cost.", next = "BACK", reply = "It is. You have done more than most.", fx = { align = { light = 1 } } },
@@ -1368,7 +1368,7 @@ P:NPC {
         { text = "You must get a few rogues at your inn, Kimlya.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do the warriors from the front come here to rest?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do hunters bring meat for your kitchen, Kimlya?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why do the scouts flinch at my companion so?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "What makes the scouts flinch at my companion so?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Somebody in Astranaar must need a priest badly, Kimlya.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Does Astranaar really feel safe to its people, Kimlya?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you have any use for a mage at your inn, Kimlya?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -1500,7 +1500,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I admire them, for they heal the land as surely as we heal the wounded. But they speak of balance where I would speak of evil, and with the Dark Strand nesting in that tower, I'm not sure balance is what's called for." } },
       choices = {
-        { text = "The balance is the law of the forest. Respect it here.", next = "BACK", reply = "It is, and I'll respect it while I'm here. But I'll still call the Dark Strand evil.", fx = { align = { order = 1 } } },
+        { text = "The balance is the law of the forest. Respect it here.", next = "BACK", reply = "I'll respect it while I'm here. But I'll still call the Dark Strand evil.", fx = { align = { order = 1 } } },
         { text = "Balance or not, I'll do whatever the moment needs.", next = "BACK", reply = "Then we'll do what's needed together, and argue about the rest later.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1615,7 +1615,7 @@ P:NPC {
       choices = {
         { text = "Then we stop them.", next = "BACK", reply = "We do, and I'll be glad of the company when we go.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Power is power, and I can't blame them for wanting it.", next = "BACK", reply = "I can, friend, and I do. Power bought from demons is never yours.", fx = { align = { light = -1 } } },
-        { text = "Why do people join them?", next = "elves" },
+        { text = "What drives people to join them?", next = "elves" },
       },
     },
     elves = {

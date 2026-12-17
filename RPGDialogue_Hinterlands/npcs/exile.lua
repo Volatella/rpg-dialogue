@@ -159,7 +159,7 @@ P:NPC {
         { id = "pr_default", text = "That the summoning of Hakkar the Soulflayer will grant the Atal'ai immortality, and return the glory of the old empire. Jammal'an believes it utterly, and a man who believes utterly cannot be warned, not by his priests and not by the loa." },
       },
       choices = {
-        { text = "Why not believe it?", next = "prophecy_why" },
+        { text = "You don't believe the prophecy?", next = "prophecy_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

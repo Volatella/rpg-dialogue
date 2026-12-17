@@ -36,7 +36,7 @@ P:NPC {
     rv_ashe = {
       lines = { { id = "rva_1", text = "Bone charms, mostly, and twists of copper wire, and little discs carved with a hammer over a broken circle. Ashe says the carving means nothing in itself, but the cultists won't give them up without a fight, and that interests me more than what they are." } },
       choices = {
-        { text = "Why would they fight for a worthless charm?", next = "rv_ashe2" },
+        { text = "Would they really fight for a worthless charm?", next = "rv_ashe2" },
         { text = "I'm a mage. I could look at those trinkets.", next = "BACK", when = { class = "MAGE" }, reply = "Then take it up with Ashe; she guards them more jealously than I guard the prisoners. Tell her I sent you, and watch her face when you do." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -83,7 +83,7 @@ P:NPC {
         { text = "Hurt them until they talk. They'd do worse to us.", next = "BACK", reply = "They would, and they'd learn nothing, which is why I don't take my lessons from cultists.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do the cultists tell you?", next = "cultists" },
         { text = "How do you make them talk?", next = "methods" },
-        { text = "Why the questions? I'm on your side.", next = "trust" },
+        { text = "What's with the questions? I'm on your side.", next = "trust" },
         { text = "These whispers. I've heard the like before.", next = "whisper", when = { class = { "PRIEST", "WARLOCK" } } },
         { text = "What does Ashe Amberhall make of the cultists' trinkets?", next = "rv_ashe" },
         { text = "You question me as if I were one of your prisoners.", next = "rv_you" },
@@ -157,7 +157,7 @@ P:NPC {
     },
 
     whisper = {
-      lines = { { id = "wh_default", text = "You'll understand why I don't like the sound of it. The prisoners won't name what speaks to them, and when I press them, they laugh, and that's the only time any of them laugh." } },
+      lines = { { id = "wh_default", text = "Then you understand why I don't like the sound of it. The prisoners won't name what speaks to them, and when I press them, they laugh, and that's the only time any of them laugh." } },
       choices = {
         { text = "Whatever it is, it isn't the Light.", next = "BACK", fx = { trait = { pious = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },

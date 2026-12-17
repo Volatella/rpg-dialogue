@@ -154,7 +154,7 @@ P:NPC {
         { id = "ww_default", text = "Bath'rah, they call him the Windwatcher, a troll hermit at Chillwind Point in the Alterac Mountains. He makes weapons from the heart of a wind lord called Cyclonian, if you can face the thing when it's summoned, and every warrior I've sent him came back with something worth the cold." },
       },
       choices = {
-        { text = "Why send me so far for a weapon?", next = "w_windwatcher2" },
+        { text = "You'd send me this far for a weapon?", next = "w_windwatcher2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

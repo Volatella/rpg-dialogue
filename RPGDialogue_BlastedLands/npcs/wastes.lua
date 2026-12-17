@@ -168,7 +168,7 @@ P:NPC {
         { text = "Not every warrior fights for greed, Kum'isha.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Did your people hunt, before you came here?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Did you know shamans on your world, Kum'isha?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
-        { text = "Why do you distrust shamans, Kum'isha?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "You don't trust shamans, Kum'isha?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll keep my eyes open for crystals.", next = "END", fx = { affinity = 1 } },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
       lines = { { id = "prejwhy_default", text = "A spear in the shoulder from an Amani raiding party on the edge of Eversong, which healed badly and ached every winter. He told me trolls feel no pain, and I believed him until I read the anatomy texts, which say otherwise rather firmly." } },
       choices = {
         { text = "Then trust the texts over the old stories.", next = "BACK", reply = "I try to, and mostly I succeed, which is more than my shoulder can say. Texts don't ache in the rain.", fx = { align = { order = 1 } } },
-        { text = "Old wounds teach lessons books can't.", next = "BACK", reply = "They do, and my shoulder teaches them every winter. I'll grant the old wounds their lessons, then.", fx = { align = { order = -1 } } },
+        { text = "Old wounds teach lessons books can't.", next = "BACK", reply = "My shoulder teaches them every winter. I'll grant the old wounds their lessons, then.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Bloodmage?", next = "BACK" },
       },
     },
@@ -563,11 +563,11 @@ P:NPC {
         { text = "There's another bloodmage at this camp, I see.", next = "sister" },
         { text = "Strength in a bottle? I'm listening.", next = "warrior", when = { class = { "WARRIOR", "ROGUE", "PALADIN" } } },
         { text = "Your elixirs might work on my beast.", next = "k_hunter", when = { class = "HUNTER", pet = { type = "Beast" } } },
-        { text = "Why call yourselves bloodmages, Drazial?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Bloodmages, Drazial? What does that mean?", next = "xmage", when = { class = "MAGE" } },
         { text = "The fel feeds the beasts here, as it feeds me.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Is the Light just another strength to bottle, Drazial?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What have you learned from the beasts out here, Drazial?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why do you care what the spirits say, Drazial?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What do the spirits matter to you, Drazial?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Tell me about the scorpoks.", next = "scorpok" },
         { text = "Who were your other test subjects?", next = "subjects" },
         { text = "What does Nethergarde make of you two?", next = "keep" },
@@ -669,7 +669,7 @@ P:NPC {
       big = true,
       lines = { { id = "sk_default", text = "They know it's boar and hyena and something that used to be a basilisk, and they know I'm smiling, and most of them drink it anyway. I tell them everything I know, which admittedly isn't everything there is to know; that's rather the point of a study." } },
       choices = {
-        { text = "Then every drink is a gamble with someone's life.", next = "BACK", reply = "It is, and they know it, and they drink anyway. I only offer, and they choose.", fx = { align = { light = 1 }, affinity = -1 } },
+        { text = "Then every drink is a gamble with someone's life.", next = "BACK", reply = "They know it, and they drink anyway. I only offer, and they choose.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "They chose to drink. That's on them, not you.", next = "BACK", reply = "Exactly, and I'm glad you see it. I label every flask in two languages, which is more than the Dalaran alchemists ever did.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -717,7 +717,7 @@ P:NPC {
     },
     home_people = {
       big = true,
-      lines = { { id = "hp_default", text = "I think my people need strength more than they need comfort just now, and strength is what I can bottle. My sister would say they need their minds kept whole, and so she studies what she does, and perhaps we're both right, though I'd never tell her so." } },
+      lines = { { id = "hp_default", text = "My people need strength more than they need comfort just now, and strength is what I can bottle. My sister would say they need their minds kept whole, and so she studies what she does, and perhaps we're both right, though I'd never tell her so." } },
       choices = {
         { text = "Comfort heals a people. Strength alone only hardens them.", next = "BACK", reply = "Perhaps, and Lynnore would agree with you. But my people need strength first, and comfort after.", fx = { align = { order = -1 } } },
         { text = "Strength first. Grief can wait until they're safe.", next = "BACK", reply = "Exactly, and that's what I keep telling my sister. Grief will keep, and the trolls will not.", fx = { align = { order = 1 } } },
@@ -825,7 +825,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Everything worth knowing, because a basilisk lies so still on the rocks that you step on it before you see it, and then you stop moving altogether. My brother bottles their strength, but I would rather understand their patience, which no elixir has ever captured." } },
       choices = {
-        { text = "Patience is a discipline. I'll study it, Lynnore.", next = "BACK", reply = "You'll be a fine rogue, and a patient one. Watch the basilisks, and learn.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience is a discipline. I'll study it, Lynnore.", next = "BACK", reply = "Study it well and you'll make a fine rogue, and a patient one. Watch the basilisks, and learn.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd sooner bottle the strength and be done with it.", next = "BACK", reply = "My brother would say the same, and he has the scorch marks on his sleeves to show for it. Watch the basilisks first.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -834,7 +834,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Its instinct and its will to live, the thing that makes a basilisk freeze and a vulture wait, and it can be drawn out and studied if one is careful. You would call it sacred and I would call it data, but we both agree it is real, which already puts us ahead of my brother." } },
       choices = {
-        { text = "A spirit isn't data, Lynnore. It deserves respect.", next = "BACK", reply = "It does, and I try to give it, in my way. But my people need what it knows.", fx = { align = { honor = 1 } } },
+        { text = "A spirit isn't data, Lynnore. It deserves respect.", next = "BACK", reply = "I try to give it, in my way. But my people need what it knows.", fx = { align = { honor = 1 } } },
         { text = "Study it as you like. Knowledge is knowledge.", next = "BACK", reply = "I'm glad someone understands. Drazial thinks I'm too soft with them, and the priests at Nethergarde think I'm too hard, so I must be doing something right.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -880,7 +880,7 @@ P:NPC {
         { text = "Could you study the bond between a hunter and a beast?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What do basilisks know about moving quietly, Lynnore?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What do you think a beast's spirit is, Lynnore?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why do the vultures thrive on the taint?", next = "vultures" },
+        { text = "How do the vultures thrive on the taint?", next = "vultures" },
         { text = "What price do you ask for your help, Lynnore?", next = "price" },
         { text = "What do you make of the mages at Nethergarde?", next = "keep" },
         { text = "Do you miss Quel'Thalas?", next = "home" },
@@ -1094,7 +1094,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "You call a bear out of yourself and command it, and I call a demon out of the Nether and command it, and the price of losing control is about the same. I have paid my price, and you can see it on me, and I wonder sometimes what yours will look like." } },
       choices = {
         { text = "A druid's bond is with nature, given freely. Yours is theft.", next = "BACK", reply = "Theft, is it? Perhaps, child, but nature takes its price too, only slower. We all pay in the end.", fx = { align = { light = 1 } } },
-        { text = "Perhaps you're right, Daio. All power has a price.", next = "BACK", reply = "It does, child, and I've paid more than most. Remember that, when your bear asks for its due.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Perhaps you're right, Daio. All power has a price.", next = "BACK", reply = "I've paid more than most, child. Remember that, when your bear asks for its due.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },
@@ -1163,7 +1163,7 @@ P:NPC {
         { text = "You don't like that Kazzak is gone?", next = "dd_kazzak", when = { killed = { name = "Kazzak" } } },
         { text = "What would I have to sacrifice?", next = "sacrifice" },
         { text = "How do you conjure a demon?", next = "conjure" },
-        { text = "Why live here, of all places?", next = "scar" },
+        { text = "You live here, of all places?", next = "scar" },
         { text = "I have come to learn, Daio.", next = "warlock", when = { class = "WARLOCK" } },
         { text = "I've called down infernals. A Doomguard can't be much worse.", next = "infernal", when = { class = "WARLOCK", minLevel = 50 } },
         { text = "Did you study in Dalaran once, Daio?", next = "past" },
@@ -1201,7 +1201,7 @@ P:NPC {
       },
     },
     daio_why = {
-      lines = { { id = "dw_default", text = "You'll learn it anyway, from a book or a cultist or a voice in the dark. Better to learn it from someone who'll tell you the price." } },
+      lines = { { id = "dw_default", text = "Because you'd learn it anyway, from a book or a cultist or a voice in the dark. Better to learn it from someone who'll tell you the price." } },
       choices = { { text = "Then I'm glad it's you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     daio_grin = {
@@ -1269,7 +1269,7 @@ P:NPC {
     past = {
       lines = { { id = "pa_default", text = "Studied there, and lived there, and wore the violet like the rest of them, before you were born. I don't wear it now, and the Kirin Tor would rather I didn't mention it, so I mention it as little as I can." } },
       choices = {
-        { text = "Why did you leave?", next = "past2" },
+        { text = "What drove you out?", next = "past2" },
         { text = "Let's leave Dalaran be.", next = "BACK" },
       },
     },

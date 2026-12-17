@@ -76,7 +76,7 @@ P:NPC {
       choices = { { text = "I have another question for you, Magistrate.", next = "BACK" } },
     },
     op_dragons_3 = {
-      lines = { { id = "op_dragons_r3", text = "Spoken like a bailiff, and I mean that kindly. Soldiers first, then, and the truth when someone has time to climb the Spire and ask for it." } },
+      lines = { { id = "op_dragons_r3", text = "A bailiff's answer, and I mean that kindly. Soldiers first, then, and the truth when someone has time to climb the Spire and ask for it." } },
       choices = { { text = "Let's speak of something else, Magistrate.", next = "BACK" } },
     },
     op_dragons_4 = {
@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_ubrs_default", text = "I said so in forty letters, and the forty-first is on my desk now, informing the Keep that the matter was resolved by a private citizen at no cost to the crown. I'd hoped to feel vindicated, but mostly I feel tired, because the Blackrock are still in my hills and no dragon's death will move them." } },
       choices = {
-        { text = "Send the letter anyway, Magistrate. The record matters.", next = "BACK", reply = "It does, and I will, because someday a clerk in Stormwind will read it and wonder why nobody listened. I'd like them to know the answer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Send the letter anyway, Magistrate. The record matters.", next = "BACK", reply = "I will, because someday a clerk in Stormwind will read it and wonder why nobody listened. I'd like them to know the answer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stop writing. Stormwind won't listen, so Lakeshire should act alone.", next = "BACK", reply = "I've been tempted, believe me, more than once a week. But a town that stops writing to its king is a town that's forgotten it has one.", fx = { align = { order = -1 } } },
         { text = "Who was Drakkisath, Magistrate?", next = "xcl_ubrs2" },
       },
@@ -383,7 +383,7 @@ P:NPC {
     },
     so_fo_firm = {
       lines = {
-        { id = "soff_default", text = "Spoken like a soldier, and I won't argue it. Lakeshire is still standing because somebody was willing to be unpopular. I'd simply rather that somebody were not always me." },
+        { id = "soff_default", text = "I won't argue it. Lakeshire is still standing because somebody was willing to be unpopular. I'd simply rather that somebody were not always me." },
       },
       choices = {
         { text = "That's the burden of leadership.", next = "BACK", fx = { affinity = 1 } },
@@ -406,7 +406,7 @@ P:NPC {
       choices = {
         { text = "What's the worst of it?", next = "need_worst" },
         { text = "I'll help where I can.", next = "BACK", reply = "That's more help than the Crown has been this season. Report to Marshal Marris, if you would.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
-        { text = "That's a lot to ask.", next = "BACK", reply = "It is, and I've been asking for a year. I'll keep asking until someone says yes.", fx = { align = { order = -1 }, affinity = -1 } },
+        { text = "That's a lot to ask.", next = "BACK", reply = "I've been asking for a year. I'll keep asking until someone says yes.", fx = { align = { order = -1 }, affinity = -1 } },
       },
     },
     need_worst = {
@@ -462,7 +462,7 @@ P:NPC {
       },
       choices = {
         { text = "What about the throne?", next = "amiss" },
-        { text = "Then soldiers are coming.", next = "BACK", reply = "The letter says so, at least. I've learned not to hold my breath for the marching.", fx = { align = { order = 1 } } },
+        { text = "Then soldiers are coming.", next = "BACK", reply = "So the letter promises. I've learned not to hold my breath for the marching.", fx = { align = { order = 1 } } },
         { text = "Soldiers won't come, and Lakeshire should stop waiting for them.", next = "BACK", reply = "I'd agree, and then I'd write another letter, because it's what I do. You'll forgive me the habit.", fx = { align = { order = -1 } } },
       },
     },
@@ -715,7 +715,7 @@ P:NPC {
           text = "City Guard, by your bearing. Then you know how it feels to be told the kingdom has no soldiers to spare while the kingdom's soldiers polish the Trade District." },
       },
       choices = {
-        { text = "Why the east wall?", next = "warrior_east" },
+        { text = "What's the trouble with the east wall?", next = "warrior_east" },
         { text = "A town should fight for itself before it begs for soldiers.", next = "BACK", reply = "We are fighting, friend, with farmers and fishermen. We're begging because we've run out of both.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll stand where the Marshal puts me.", next = "BACK", reply = "Good, and he'll put you somewhere useful, which is everywhere. Thank you, warrior.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
         { text = "Let me take this another way, Magistrate.", next = "BACK" },
@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     gnome = {
-      lines = { { id = "gn_default", text = "It does, and I'm sorry for it; I read the reports when they came through. Lakeshire hasn't fallen yet, and I'd be glad of advice from anyone who has seen how a city is lost." } },
+      lines = { { id = "gn_default", text = "I'm sorry for it; I read the reports when they came through. Lakeshire hasn't fallen yet, and I'd be glad of advice from anyone who has seen how a city is lost." } },
       choices = {
         { text = "It starts when help is promised and doesn't come.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 } } },
         { text = "Build your defenses before you need them.", next = "BACK", fx = { affinity = 1 } },
@@ -821,7 +821,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I think you are one of the very few who have answered Lakeshire's call without first asking what it pays. The court has noted it, and so have I, privately." },
-      { id = "rg_2", text = "I think you're useful, {name}, and I mean that as the highest praise in my vocabulary. This town has had enough sympathy to last a century, and far too little help." },
+      { id = "rg_2", text = "You're useful, {name}, and I mean that as the highest praise in my vocabulary. This town has had enough sympathy to last a century, and far too little help." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done more for this valley in a season than Stormwind has in a year of letters. I've written that down, and I may yet send it to the Regent." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You honour the law even here, where the law has little enough to show for itself. The court finds in your favour, {name}, without reservation." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You have, I suspect, broken several of the kingdom's statutes on your way through my valley. The court has elected not to notice, on account of the orcs you broke at the same time." },
@@ -875,7 +875,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Show this valley that your craft can be turned against the Blackrock and not against us. Until then, the law and I will both keep our distance." },
     },
     spite = {
-      { id = "sp1", text = "I think you are one more thing this township must endure while it waits for help that never comes. I have endured a great deal, and I shall endure you." },
+      { id = "sp1", text = "This township must endure a great deal while it waits for help that never comes, and you are one more thing. I have endured much, and I shall endure you." },
       { id = "sp_town", when = { grudge = { worst = "town" } }, text = "I think Lakeshire would be glad to see your back on the road to Elwynn, and I would sign the order myself if the law allowed it." },
     },
     kaldorei = { { id = "tp_kaldorei", text = "The court has no quarrel with the night elves, only with how quickly Stormwind answers their letters. It notes the difference, and it notes it often." } },

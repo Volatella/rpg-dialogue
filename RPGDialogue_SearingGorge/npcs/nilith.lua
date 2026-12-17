@@ -55,7 +55,7 @@ P:NPC {
         { text = "What is shadow silk?", next = "silk" },
         { text = "Who else troubles your trade here?", next = "market" },
         { text = "Tell me about Raze.", next = "raze" },
-        { text = "Why live here, so near Blackrock Mountain?", next = "camp" },
+        { text = "Isn't it dangerous living so near Blackrock Mountain?", next = "camp" },
         { text = "How do you weave shadow silk?", next = "xtailor", when = { profession = "Tailoring" } },
         { text = "Few warlocks have the nerve to bind an infernal.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Who buys your shadow silk?", next = "w9_buy" },
@@ -114,7 +114,7 @@ P:NPC {
         { id = "ma_default", text = "The Undermarket, cutthroat traders who'll sell, move or trade anything for the right price, and they've set up a base here with close ties to the Dark Iron. Trade Master Kovic runs it, with a great lump named Clunk to do his lifting." },
       },
       choices = {
-        { text = "Why do you care about traders?", next = "market_why" },
+        { text = "What's your quarrel with the traders?", next = "market_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
           text = "They undercut honest merchants, they bought from my poachers, and they armed the Dark Iron. You struck them a decisive blow, and their leaders will think twice before sending more cronies to this gorge." },
       },
       choices = {
-        { text = "An honest trade deserves protecting.", next = "BACK", reply = "It does, and I'm glad someone outside the trade understands it. Vizzklick will drink to you.", fx = { align = { order = 1 } } },
+        { text = "An honest trade deserves protecting.", next = "BACK", reply = "I'm glad someone outside the trade understands it. Vizzklick will drink to you.", fx = { align = { order = 1 } } },
         { text = "Honest? You're just clearing out rivals.", next = "BACK", reply = "Rivals who sell to the Dark Iron, yes, and I'll not apologise for it. Think what you like.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

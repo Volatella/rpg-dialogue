@@ -55,7 +55,7 @@ P:NPC {
       },
     },
     op_league_1 = {
-      lines = { { id = "op_league_r1", text = "Spoken like a League {g:lad|lass} already! Go tae the Hall o' Explorers an' say that tae Magellas; he'll have ye diggin' by supper." } },
+      lines = { { id = "op_league_r1", text = "Now there's a League {g:lad|lass} in the makin'! Go tae the Hall o' Explorers an' say that tae Magellas; he'll have ye diggin' by supper." } },
       choices = { { text = "Let's speak of something else, Brohann.", next = "BACK" } },
     },
     op_league_2 = {
@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "I've never heard of the Temple of Atal'Hakkar.", next = "temple" },
-        { text = "Why give up exploring?", next = "retire" },
+        { text = "Are you really done with exploring?", next = "retire" },
         { text = "What happened to your gryphon pilot?", next = "pilot" },
         { text = "What's the best thing you ever found?", next = "stories" },
         { text = "This corner of Stormwind smells like a forge.", next = "district" },
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help you finish it.", next = "BACK", fx = { affinity = 2 } },
         { text = "What will you do once you've retired?", next = "retire_after" },
-        { text = "Why retire in Stormwind, and not Ironforge?", next = "retire_stormwind" },
+        { text = "You'd retire in Stormwind over Ironforge?", next = "retire_stormwind" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

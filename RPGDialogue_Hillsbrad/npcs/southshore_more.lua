@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "What's happened in Dalaran?", next = "trouble" },
-        { text = "Why keep it quiet?", next = "secret" },
+        { text = "The council would rather keep it quiet?", next = "secret" },
         { text = "Someone in Dalaran must have sent you.", next = "modera" },
         { text = "I'd heard Dalaran was in ruins.", next = "ruins" },
         { text = "I trained in Dalaran's ways. Tell me plainly.", next = "mage", when = { class = "MAGE" } },
@@ -135,7 +135,7 @@ P:NPC {
         { text = "Why should a paladin help the Kirin Tor, Emissary?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What would Dalaran do with soldiers, Emissary?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "I could look for your missing courier on the Alterac roads.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why should the Circle help Dalaran, Emissary?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "What has the Circle to gain from helping Dalaran?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Would Dalaran's mages really want to study me?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll think on it, Emissary.", next = "END" },
       },
@@ -171,7 +171,7 @@ P:NPC {
     },
     secret_you = {
       lines = {
-        { id = "sy_default", text = "I think we can't keep up the charade forever, and that I'm standing in a town hall in Southshore asking strangers for help. That should tell you what I think." },
+        { id = "sy_default", text = "We can't keep up the charade forever, and here I am in a town hall in Southshore asking strangers for help. That should tell you what I think." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -389,7 +389,7 @@ P:NPC {
         { text = "What's happening up in the Alterac foothills?", next = "strahnbrad" },
         { text = "Alterac seems to have fallen a long way.", next = "alterac" },
         { text = "What about Tarren Mill?", next = "tarren" },
-        { text = "Why does history matter, out here?", next = "matter" },
+        { text = "Does history matter much, out here?", next = "matter" },
         { text = "Dwarves fought over these hills in the Second War too.", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "Southshore's history must have a thief or two worth writing about.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "How do the accounts of Dalaran's fall disagree, Kundric?", next = "xmage", when = { class = "MAGE" } },
@@ -786,7 +786,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Watch, mostly, and be ready, because I can't prove what the Forsaken are brewing and Southshore can't afford to start a war on a guess. If it turns out I'm right, though, I'd rather a knight of the Light was the first to know." } },
       choices = {
         { text = "Then I'll watch and wait for proof, Phin.", next = "BACK", reply = "Good. Proof will win the Marshal over, and the Marshal will win the town.", fx = { align = { order = 1 } } },
-        { text = "They're walking dead. That's proof enough to ride.", next = "BACK", reply = "They are, and that's not proof of anything except that they're dead. The Marshal needs more.", fx = { align = { order = -1 } } },
+        { text = "They're walking dead. That's proof enough to ride.", next = "BACK", reply = "That's not proof of anything except that they're dead. The Marshal needs more.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -901,7 +901,7 @@ P:NPC {
       choices = {
         { text = "Then strike Tarren Mill before it's finished.", next = "BACK", reply = "My heart says yes, but my head says the Marshal would never forgive me. Bring me something we can show him.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Find proof first. We can't act on suspicion.", next = "BACK", reply = "Exactly, and that's why I'm still standing here and not marching up the hill.", fx = { align = { honor = 1 } } },
-        { text = "Why would they do it?", next = "plague_why" },
+        { text = "What would they gain by it?", next = "plague_why" },
       },
     },
     plague_why = {
@@ -927,9 +927,9 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "You'll understand, then. The Kirin Tor wanted me reading in a tower while the plague was being brewed a day's ride from Southshore, and I'd rather be wrong out here than right up there." } },
+      lines = { { id = "xma_default", text = "A fellow mage understands, then. The Kirin Tor wanted me reading in a tower while the plague was being brewed a day's ride from Southshore, and I'd rather be wrong out here than right up there." } },
       choices = {
-        { text = "Knowledge matters more than one village.", next = "BACK", reply = "It does, in a tower, but people live in villages, and the plague went to them first. I'd make the same choice again.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "Knowledge matters more than one village.", next = "BACK", reply = "In a tower, perhaps, but people live in villages, and the plague went to them first. I'd make the same choice again.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "You chose right. Theory never stopped a plague.", next = "BACK", reply = "Thank you. You're the first mage who's said that to me since I left.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "What's being brewed?", next = "plague" },
       },
@@ -1075,7 +1075,7 @@ P:NPC {
         { id = "h_again2", text = "The horses don't mind listenin'. Mind where ye step, though, for I've not mucked the end stall since Tuesday." },
       },
       choices = {
-        { text = "Why do you think the lions have grown so bold?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "What's made the lions so bold, do you think?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You seem to have it in for the mountain lions.", next = "lions" },
         { text = "I'd guess lions aren't the only ones taking your horses.", next = "thieves" },
         { text = "Tell me about your horses.", next = "horses" },
@@ -1188,10 +1188,10 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, or so I believe, for the murlocs eat everything that crawls up the beach, and the turtles have more sense than to come where they're eaten. If a shaman can't call them back, perhaps you can thin out the murlocs, and then the sea might forgive us for my bisque." } },
+      lines = { { id = "xdsham_default", text = "The turtles might listen, or so I believe, for the murlocs eat everything that crawls up the beach, and the turtles have more sense than to come where they're eaten. If a shaman can't call them back, perhaps you can thin out the murlocs, and then the sea might forgive us for my bisque." } },
       choices = {
         { text = "I'll clear the shore properly, so it stays safe.", next = "BACK", reply = "Bless you. A safe beach means fresh turtle, and fresh turtle means a happy kitchen.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the sea sort itself out, Jessen. It always does.", next = "BACK", reply = "It does, aye, but rarely in time for supper. I'll keep my eye on the shore all the same.", fx = { align = { order = -1 } } },
+        { text = "Let the sea sort itself out, Jessen. It always does.", next = "BACK", reply = "Aye, but rarely in time for supper. I'll keep my eye on the shore all the same.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1333,7 +1333,7 @@ P:NPC {
         { id = "w_default", text = "Now you sound like my mother. A town that can't eat well forgets why it bothers fighting at all, but no bowl of soup's worth a life, not even mine." },
       },
       choices = {
-        { text = "A good meal is worth fighting for.", next = "BACK", reply = "It is, aye, and it's a comfort to hear someone say so. Sit, and I'll prove it to you.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "A good meal is worth fighting for.", next = "BACK", reply = "A comfort to hear someone say so. Sit, and I'll prove it to you.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "Soup's soup. Stay home and stay alive.", next = "BACK", reply = "Maybe so, but stay home and you'll eat my stew every night. There are worse fates.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1342,7 +1342,7 @@ P:NPC {
       lines = { { id = "xhu_default", text = "Along the coast north of here, where the murlocs have made themselves at home, more's the pity. A hunter who can bring me turtle meat without bringing home a murloc spear in the leg would be the finest friend this kitchen ever had." } },
       choices = {
         { text = "I'll bring you turtle.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Why is the bisque so important?", next = "bisque" },
+        { text = "What's the trouble with the bisque?", next = "bisque" },
       },
     },
   },
@@ -1400,7 +1400,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Hard enough to make them ready for war, which is what Stormwind pays for. I'll not pretend they love the work, but they're fed better than half of Southshore, and they've the sea air." } },
       choices = {
-        { text = "War horses earn their keep. That's the bargain.", next = "BACK", reply = "It is, and they earn it, and they eat better than most soldiers.", fx = { align = { order = 1 } } },
+        { text = "War horses earn their keep. That's the bargain.", next = "BACK", reply = "Fair bargain, and they eat better than most soldiers for it.", fx = { align = { order = 1 } } },
         { text = "Be gentle with them. They didn't choose this war.", next = "BACK", reply = "I'm as gentle as I can be, and they know it. War isn't gentle, though, and they'll need to be ready.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1421,8 +1421,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Different, but no worse, since {pet} hasn't spooked a single horse in the paddock, and that's a beast that's been well loved. I'd sell to you on the strength of that alone, if you were buying." },
       },
       choices = {
-        { text = "Breeding and training make a sound animal. That's the right way.", next = "BACK", reply = "It does, and I've always thought so. Some of my mares go back five generations, and you can see it in how they stand.", fx = { align = { order = 1 } } },
-        { text = "The wild makes the best companions. No pedigree needed.", next = "BACK", reply = "It does, and I've seen it. I'll keep my pedigrees, but I'll not argue with your bond.", fx = { align = { order = -1 } } },
+        { text = "Breeding and training make a sound animal. That's the right way.", next = "BACK", reply = "I've always thought so. Some of my mares go back five generations, and you can see it in how they stand.", fx = { align = { order = 1 } } },
+        { text = "The wild makes the best companions. No pedigree needed.", next = "BACK", reply = "I've seen it happen. I'll keep my pedigrees, but I'll not argue with your bond.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1431,7 +1431,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Blessed grain, that was my sin. I said the Light could touch a beast as surely as a knight, and that a horse fed on it might carry its rider past death itself. They laughed at me, and the paladins laughed louder, and now they come to my door with gold and long faces." } },
       choices = {
         { text = "The Light touches every creature. You were right.", next = "BACK", reply = "Thank you. It's good to hear it from someone who knows the Light.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Bold claims deserve doubt until they're proven.", next = "BACK", reply = "They do, and I've been doubted plenty. One day I'll prove it, and you can tell them you were wrong.", fx = { align = { light = -1 } } },
+        { text = "Bold claims deserve doubt until they're proven.", next = "BACK", reply = "I've been doubted plenty. One day I'll prove it, and you can tell them you were wrong.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1439,7 +1439,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I've seen it done, by smooth-talking men with Stormwind papers that turned out to be forged by the Syndicate. I check every buyer now, and if that makes me mad, the Silver Hand were right about me after all." } },
       choices = {
-        { text = "You're right to be careful. Trust is earned.", next = "BACK", reply = "It is, and I've lost a horse or two learning it. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right to be careful. Trust is earned.", next = "BACK", reply = "I've lost a horse or two learning that. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A horse sold is a horse sold. You can't control the rest.", next = "BACK", reply = "Maybe so, but I'll not sell to a man I don't trust. A horse deserves a good master.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Merideth.", next = "BACK" },
       },
@@ -1488,13 +1488,13 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. You'll want a horse that won't bolt the first time you set your sleeves on fire, I expect, and I breed them steady, but only for Stormwind's own." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The horses are watching you, and so am I." },
+        { id = "h_again", text = "The horses are watching you, and so am I." },
         { id = "h_again2", text = "Keep it gentle, and don't spook the mares." },
       },
       choices = {
         { text = "Let me see your horses.", next = "BUSINESS", when = { any = { { race = "Human" }, { reputation = { faction = "Stormwind", min = "exalted" } } } } },
-        { text = "Why won't you sell to everyone?", next = "trust" },
-        { text = "Why did the Silver Hand call you mad?", next = "mad" },
+        { text = "You won't sell to just anyone?", next = "trust" },
+        { text = "What did you say that made the Silver Hand laugh?", next = "mad" },
         { text = "I need feed for a spirit horse.", next = "feed", when = { class = "PALADIN", minLevel = 60 } },
         { text = "The Silver Hand seems to have been wrong about you.", next = "silverhand" },
         { text = "My people ride nightsabers. Why horses?", next = "xnightelf", when = { race = "NightElf" } },
@@ -1637,7 +1637,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "That most of the work is waiting, and that you don't get to choose what comes up on the line. The Silver Hand rode out to save every town in Lordaeron at once, and I think they'd have done better to watch the water longer before they cast." } },
       choices = {
-        { text = "Wise words. Better to wait for sure orders than rush in.", next = "BACK", reply = "I'd have said the same, if I'd ever been a knight. Lindea says I'm patient enough for three of them.", fx = { align = { order = 1 } } },
+        { text = "Wise words. Better to wait for sure orders than rush in.", next = "BACK", reply = "If I'd ever been a knight, I'd have been that sort. Lindea says I'm patient enough for three of them.", fx = { align = { order = 1 } } },
         { text = "Waiting costs lives. A knight must act at once.", next = "BACK", reply = "Maybe so, but a fisherman who jerks the line loses the fish. I'll leave the knights to you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

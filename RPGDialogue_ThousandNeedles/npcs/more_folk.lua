@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "cold_d", text = "I do not know its name for certain, but I have felt it. When I go near the great maw the air turns cold enough to frost the briars, even at midday, and the quilboar mutter of a master who never sleeps and never warms." } },
       choices = {
         { text = "That sounds like a lich.", next = "cold_lich" },
-        { text = "Then the cold is your warning.", next = "BACK", reply = "It is, and I listen to it. Stay out of the maw alone, I beg you." },
+        { text = "Then the cold is your warning.", next = "BACK", reply = "I listen to it, too. Stay out of the maw alone, I beg you." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -134,7 +134,7 @@ P:NPC {
     },
     alone = {
       lines = {
-        { id = "al_default", text = "It is, and I would rather have companions, but the Sentinels have their hands full in Ashenvale. A scholar can go where a warband cannot, and quilboar pay little mind to a single figure sitting very still on a hill." },
+        { id = "al_default", text = "Unusual, and I would rather have companions, but the Sentinels have their hands full in Ashenvale. A scholar can go where a warband cannot, and quilboar pay little mind to a single figure sitting very still on a hill." },
         { id = "al_horde", when = { race = { "Orc", "Troll", "Tauren", "Scourge" } }, text = "It is, and I will admit I did not expect to share my hill with the Horde. But the Scourge is everyone's enemy, so sit, and we will speak of it." },
       },
       choices = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a wind rider apprentice do?", next = "work" },
-        { text = "Why eggs, and not grown wyverns?", next = "eggs" },
+        { text = "Eggs, and not grown wyverns?", next = "eggs" },
         { text = "You seem anxious to begin.", next = "anxious" },
         { text = "Who else keeps Freewind Post?", next = "post" },
         { text = "I'll go to Highperch for you.", next = "highperch", when = { questActive = TODO_QUEST("Wind Rider") } },
@@ -251,7 +251,7 @@ P:NPC {
     work_sense = {
       big = true,
       lines = {
-        { id = "work_sense_d", text = "It is, and I know it is, and I still watch every rider take off with my heart in my mouth. I have learned which wyvern favours its left wing and which one hates the rain, and I have never been higher than this platform." },
+        { id = "work_sense_d", text = "I know it is, and I still watch every rider take off with my heart in my mouth. I have learned which wyvern favours its left wing and which one hates the rain, and I have never been higher than this platform." },
       },
       choices = {
         { text = "The ground-work makes the rider. Be patient.", next = "BACK", reply = "That is what Nyse says, in nearly those words. I suppose two of you cannot both be wrong.", fx = { align = { order = 1 } } },
@@ -270,7 +270,7 @@ P:NPC {
     },
     eggs_trouble = {
       lines = {
-        { id = "eggs_trouble_d", text = "It does, more than I admit to Nyse. But the Galak centaur and the Grimtotem take those eggs too, and not to raise them, so I tell myself that ours are the lucky ones." },
+        { id = "eggs_trouble_d", text = "More than I admit to Nyse. But the Galak centaur and the Grimtotem take those eggs too, and not to raise them, so I tell myself that ours are the lucky ones." },
       },
       choices = {
         { text = "They are. Here they'll be cared for.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -389,7 +389,7 @@ P:NPC {
       choices = {
         { text = "What exactly is this tonic?", next = "tonic" },
         { text = "How did a goblin end up among the tauren?", next = "camp" },
-        { text = "Why not fetch the moonwell water yourself?", next = "well" },
+        { text = "Couldn't you fetch the moonwell water yourself?", next = "well" },
         { text = "What's a hypercapacitor gizmo doing in a panther cage?", next = "gizmo" },
         { text = "I know machines. Tell me how your robot works.", next = "robot", when = { profession = "Engineering" } },
         { text = "Night elves won't mind one of their own at the well.", next = "nelf", when = { race = "NightElf" } },
@@ -566,7 +566,7 @@ P:NPC {
       choices = {
         { text = "What are the silithid?", next = "silithid" },
         { text = "Tell me about the raid on the dwarves.", next = "raid" },
-        { text = "Why keep a camp here at all?", next = "camp" },
+        { text = "What's the camp here for?", next = "camp" },
         { text = "Korran in the Barrens spoke of you.", next = "korran" },
         { text = "Orgrimmar should send you more blades.", next = "blades", when = { race = "Orc" } },
         { text = "I've seen insects like these in Tanaris.", next = "tanaris", when = { minLevel = 40 } },
@@ -743,7 +743,7 @@ P:NPC {
       choices = {
         { text = "Let me see your reagents.", next = "BUSINESS" },
         { text = "What does a lorekeeper keep?", next = "keep" },
-        { text = "Why build a post on top of a mesa?", next = "mesa" },
+        { text = "How did a post come to stand on a mesa?", next = "mesa" },
         { text = "Tell me about the Grimtotem here.", next = "grim" },
         { text = "What do the spirits of this canyon say?", next = "spirits", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Which spire did my ancestors camp beneath?", next = "ancestors", when = { race = "Tauren" } },
@@ -758,7 +758,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kind thing to do.", next = "w7_first2" },
-        { text = "Why remember a calf over chieftains?", next = "w7_first3" },
+        { text = "A calf, remembered over chieftains?", next = "w7_first3" },
         { text = "I have another question for you, Montarr.", next = "BACK" },
       },
     },
@@ -966,7 +966,7 @@ P:NPC {
         { id = "respect_sell_d", text = "Five years to make an archer, one season to make a rifleman. A young brave with a rifle can hold the lift this season, and the Grimtotem and the Galak do not care how elegantly they are shot." },
       },
       choices = {
-        { text = "Practical. The post comes before pride.", next = "BACK", reply = "It does. I tell myself so each time I hand one over.", fx = { align = { order = 1 } } },
+        { text = "Practical. The post comes before pride.", next = "BACK", reply = "Though it stings a little each time I hand one over.", fx = { align = { order = 1 } } },
         { text = "A craftsman shouldn't sell what he doesn't believe in.", next = "BACK", reply = "A fair blow. I have thought it myself, on quiet evenings, and then the centaur come and I stop thinking it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1329,7 +1329,7 @@ P:NPC {
       },
       choices = {
         { text = "It's brass and springs, Laer. It can't mind.", next = "BACK", reply = "So I suppose. I shall go on turning it around when he is not looking, all the same.", fx = { trait = { skeptical = 1 } } },
-        { text = "Turn it away from the rock, to be safe.", next = "BACK", reply = "I do, when he is not looking. I am glad I am not the only one who would.", fx = { trait = { kind = 1 } } },
+        { text = "Turn it away from the rock, to be safe.", next = "BACK", reply = "When he is not looking, always. I am glad I am not the only one who would.", fx = { trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1438,7 +1438,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your guns.", next = "BUSINESS" },
-        { text = "Why sell guns at a racetrack?", next = "why" },
+        { text = "Guns, at a racetrack?", next = "why" },
         { text = "The goblin crew must be good customers.", next = "crew" },
         { text = "What's out on the Flats that needs shooting?", next = "flats" },
         { text = "Do you sell to the gnomes as well?", next = "gnomes" },
@@ -1790,7 +1790,7 @@ P:NPC {
       choices = {
         { text = "I'll have some ice cream.", next = "BUSINESS" },
         { text = "How do you keep ice cream frozen out here?", next = "frozen" },
-        { text = "Why sell ice cream in a desert?", next = "why" },
+        { text = "Ice cream, in a desert? Who thought of that?", next = "why" },
         { text = "You only sell the one flavour.", next = "flavour" },
         { text = "Who buys the most?", next = "buys" },
         { text = "I could frost that crate for you.", next = "frost", when = { class = "MAGE" } },

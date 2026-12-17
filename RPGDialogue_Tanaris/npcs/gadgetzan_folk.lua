@@ -137,7 +137,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Plenty of strange things, though I'm paid not to say which, so let's just say some of the deposits hum at night. Steamwheedle doesn't ask what goes in, only that it's paid for, and that rule has kept the peace in this town for years." } },
       choices = {
-        { text = "Neutrality keeps the peace. Your rule is wise.", next = "BACK", reply = "It is, friend, and it's kept this vault standing through two wars and a very nervous gnome, so I'll keep to it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Neutrality keeps the peace. Your rule is wise.", next = "BACK", reply = "Wise and profitable, friend, and it's kept this vault standing through two wars and a very nervous gnome, so I'll keep to it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some things shouldn't be kept, paid for or not.", next = "BACK", reply = "Shouldn't is a big word, friend, and the Cartel's never once used it, which is how it got so rich.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -387,7 +387,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "She keeps Theramore standing with the Horde on its doorstep, and that takes nerve as well as magic. I fly her people in and out of Dustwallow often enough, and I've never yet seen one of them complain about the heat, which I count to her credit." } },
       choices = {
-        { text = "Theramore's peace with the Horde is wise.", next = "BACK", reply = "I think so too, and it takes a braver sort to make peace than to make war, which is why I like the lady.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Theramore's peace with the Horde is wise.", next = "BACK", reply = "Wise, and it takes a braver sort to make peace than to make war, which is why I like the lady.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Making peace with the Horde is a mistake.", next = "BACK", reply = "Maybe so, but it's working, and I'll not argue with a peace that lets my birds land in Dustwallow without an arrow in them.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -397,7 +397,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Now that would be telling, and I'm not a telling sort of dwarf. Let's just say Stormwind keeps an eye on the goblins, and the goblins know it, and both of them pretend otherwise over a pint at the inn." } },
       choices = {
         { text = "Stormwind's right to keep watch.", next = "BACK", reply = "Aye, and the goblins would say the same about watching Stormwind, so everybody's watching everybody and the ale's still cold.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Spying on neutral ground is dishonest.", next = "BACK", reply = "It is, but so's half of what happens in Gadgetzan, and I'd rather know who's dishonest than pretend nobody is.", fx = { align = { honor = -1 } } },
+        { text = "Spying on neutral ground is dishonest.", next = "BACK", reply = "So's half of what happens in Gadgetzan, and I'd rather know who's dishonest than pretend nobody is.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Bera?", next = "BACK" },
       },
     },
@@ -458,7 +458,7 @@ P:NPC {
         { id = "h_dd_fall", when = { deathCause = "falling" }, text = "Ye've taken a long fall somewhere and walked back from it, I can tell by how ye eye the edge of the roost. Hold the reins and let the gryphon do the flyin', and ye'll never meet the ground that fast again." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The birds are restless in this heat, and frankly so am I; it's no' a dwarf's climate." },
+        { id = "h_again", text = "The birds are restless in this heat, and frankly so am I; it's no' a dwarf's climate." },
         { id = "h_again2", text = "I've a bucket of water to fetch before the gryphons start complaining, so ask." },
       },
       choices = {
@@ -632,7 +632,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Badly, at first. The hot air rises off the dunes and throws them about, and the young ones fight it, so I teach them to ride it instead, the way an old shaman once taught me to ride my temper." } },
       choices = {
-        { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "Spoken like a young rider, and I was one once, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
+        { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "I was a young rider once too, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
         { text = "Ride it, never rein it. The wind won't be owned.", next = "BACK", reply = "That is what the old shaman told me, word for word, and it took me ten years to understand it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -653,7 +653,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "In Orgrimmar, nothing; the Shattered Hand do the Warchief good work in back alleys. Here, a sly look is enough to get you thrown out into the sand, and I'd sooner not fly you home with Bruiser bruises on you." } },
       choices = {
-        { text = "The Shattered Hand serve the Horde with honor.", next = "BACK", reply = "They do, and they do it far from here, which is how I prefer it in Gadgetzan.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Shattered Hand serve the Horde with honor.", next = "BACK", reply = "With honor, and far from here, which is how I prefer it in Gadgetzan.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honor doesn't win wars. Shadows do.", next = "BACK", reply = "Shadows do not win wars, they only stab people in their beds, and I have seen enough of that to last a lifetime.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
@@ -727,7 +727,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think of dwarves?", next = "op_dwarves" },
-        { text = "Peace with the Alliance is worth keeping.", next = "BACK", reply = "It is, though I did not think I would ever say so, and I am still getting used to the taste of the words.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Peace with the Alliance is worth keeping.", next = "BACK", reply = "I did not think I would ever say so, and I am still getting used to the taste of the words.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A truce bought by goblins won't last.", next = "BACK", reply = "Maybe not, but it has held a year, and that is longer than any truce my father ever saw.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -809,7 +809,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The desert, pal, which holds more meat than anyone thinks, and all of it free for the catching. Basilisk, scorpid, the odd roc that strays too close, and if you've a problem with any of it, the fire certainly doesn't." } },
       choices = {
-        { text = "Thank the beasts' spirits for what you take, chef.", next = "BACK", reply = "I do, friend, every morning, with a pinch of salt and a squeeze of cactus lime, which is the finest thanks any beast ever got.", fx = { align = { honor = 1 } } },
+        { text = "Thank the beasts' spirits for what you take, chef.", next = "BACK", reply = "At dawn, friend, with a pinch of salt and a squeeze of cactus lime, which is the finest thanks any beast ever got.", fx = { align = { honor = 1 } } },
         { text = "Meat is meat. The spirits can find their own supper.", next = "BACK", reply = "A chef after my own heart, pal, and I'll cook you something that'll make the spirits weep with envy.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1133,7 +1133,7 @@ P:NPC {
         { text = "Rogues do favor a good gun, Blizrik.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "A wand never needs powder or shot.", next = "xmage", when = { class = "MAGE" } },
         { text = "Do you ever think about who your guns are pointed at, Blizrik?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would a warrior need a gun, Blizrik?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "What use is a gun to a warrior, Blizrik?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What makes a good hunting rifle in this heat, Blizrik?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "I'd guess Horde and Alliance both buy your guns, Blizrik.", next = "xapala", when = { class = "PALADIN" } },
         { text = "Has anything ever exploded in your shop, Blizrik?", next = "xlock", when = { class = "WARLOCK" } },
@@ -1367,7 +1367,7 @@ P:NPC {
         { text = "Not every mage follows the Highborne's road.", next = "xmage", when = { class = "MAGE" } },
         { text = "You'll still work for someone like me?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Which kind of priest would you trust, Trenton?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why do you need troll temper so badly, Trenton?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "What's so special about troll temper, Trenton?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What can you tell from my hammer, Trenton?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you ever think about what your weapons are used for, Trenton?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "I'll bring you their temper.", next = "END", when = { questBefore = TODO_QUEST("Troll Temper") }, fx = { affinity = 2 } },
@@ -1476,7 +1476,7 @@ P:NPC {
       choices = {
         { text = "Then we finish it. Every altar to Hakkar should fall.", next = "BACK", reply = "That's the spirit, mon, and Yeh'kinya will tell you where de altars be, if you promise to break them well.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power like that shouldn't be wasted. Someone should study it first.", next = "BACK", reply = "Study it, mon? De Atal'ai studied it, and look where dey ended up, so Yeh'kinya will study it from very far away.", fx = { align = { light = -1 } } },
-        { text = "Why do green dragons guard that temple?", next = "xcl_st2" },
+        { text = "Green dragons guard that temple? Whatever for?", next = "xcl_st2" },
       },
     },
     xcl_st2 = {
@@ -1614,7 +1614,7 @@ P:NPC {
         { text = "What do the spirits of Tanaris say, Yeh'kinya?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Which of the troll gods do you study?", next = "hakkar" },
         { text = "Why study the old gods at all?", next = "why" },
-        { text = "Why live among goblins at a port?", next = "port" },
+        { text = "A troll scholar living among goblins at a port?", next = "port" },
         { text = "My elders never spoke of such gods.", next = "darkspear", when = { race = "Troll" } },
         { text = "Is the Atal'ai god still a danger, old one?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do you put stock in book magic, Yeh'kinya?", next = "xmage", when = { class = "MAGE" } },
@@ -1622,7 +1622,7 @@ P:NPC {
         { text = "Which loa should a priest fear in Tanaris, Yeh'kinya?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do you mourn the Sandfury trolls I've fought, Yeh'kinya?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What were the old ways of the troll hunters, Yeh'kinya?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why study gods so dangerous, Yeh'kinya?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Doesn't studying such dangerous gods frighten you, Yeh'kinya?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Are all your people's gods terrible, Yeh'kinya?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "I've been to the bottom of the Sunken Temple, Yeh'kinya.", next = "xcl_st", when = { cleared = "The Temple of Atal'Hakkar" } },
         { text = "What stories should a troll know, Yeh'kinya?", next = "xpt_yehkinya", when = { party = { race = "Troll" } } },

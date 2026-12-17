@@ -83,7 +83,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "We make use of them when they serve the kaldorei, because the Warsong scouts can't be caught by arrows alone. But a blade in the dark can serve anyone who pays for it, so I judge a rogue by whose coin they carry, and I watch them longer than most." } },
       choices = {
-        { text = "My blade serves Ashenvale, not whoever pays most.", next = "BACK", reply = "Spoken like a Sentinel. You'll find Astranaar a friend, and I'll remember your face.", fx = { align = { honor = 1 } } },
+        { text = "My blade serves Ashenvale, not whoever pays most.", next = "BACK", reply = "Good. You'll find Astranaar a friend, and I'll remember your face.", fx = { align = { honor = 1 } } },
         { text = "Coin is coin. I take the best offer.", next = "BACK", reply = "Then I'll be watching who pays you, rogue. The Sentinels keep careful lists.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -205,7 +205,7 @@ P:NPC {
         { id = "pr2_default", text = "They talk to me, which is not the same thing. A village at war has to know who it can trust, and I would rather learn it from neighbours than from graves." },
       },
       choices = {
-        { text = "That's wise. Trust has to be earned.", next = "BACK", reply = "It is, and I'm glad you see it. Every newcomer gets watched for a season, and most never notice.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "That's wise. Trust has to be earned.", next = "BACK", reply = "Every newcomer gets watched for a season, and most never notice. I'm glad you see why.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "It sounds like spying on your own people.", next = "BACK", reply = "It may sound so, and I'll not argue. But a village at war cannot afford blind trust.", fx = { align = { order = -1 }, affinity = -1 } },
       },
     },
@@ -358,7 +358,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Whenever we fly over Splintertree, so I fly them low over the canopy now, where the orcs can't see us coming. If one comes in hurt while you're here, I'd be grateful for your hands." } },
       choices = {
         { text = "I'll tend any bird that comes in wounded.", next = "BACK", reply = "Thank you, priest. I'll send for you if one comes in.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Birds heal on their own. I've people to tend.", next = "BACK", reply = "They do, mostly, but not all of them. I'll manage, then.", fx = { align = { light = -1 } } },
+        { text = "Birds heal on their own. I've people to tend.", next = "BACK", reply = "Mostly, but not all of them. I'll manage, then.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -414,7 +414,7 @@ P:NPC {
         { text = "My home's a long way off. How far can they go?", next = "far_d", when = { race = { "Human", "Dwarf", "Gnome" } } },
         { text = "Do you ever fly rogues behind the Warsong lines?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do your birds mind a mage on their backs?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why do you fly so low over the forest, Daelyshia?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "You fly awfully low over the forest, Daelyshia. Is that wise?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "The Warsong must shoot at your hippogryphs.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should the Alliance strike Splintertree before they strike us?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do the hippogryphs fear druids who change shape near them?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },

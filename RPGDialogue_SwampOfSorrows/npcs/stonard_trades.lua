@@ -165,7 +165,7 @@ P:NPC {
       big = true,
       lines = { { id = "wa_default", text = "The Horde has always fought beside wolves, and the wolves have never complained, but I've buried enough of them to wonder. A beast follows because it trusts you, and that trust is a heavy thing to spend." } },
       choices = {
-        { text = "A beast that trusts you deserves to be kept from harm.", next = "BACK", reply = "It does, and I've tried to keep them so. You speak like someone who has had a beast of their own.", fx = { align = { light = 1 } } },
+        { text = "A beast that trusts you deserves to be kept from harm.", next = "BACK", reply = "I've tried to keep them so. You speak like someone who has had a beast of their own.", fx = { align = { light = 1 } } },
         { text = "A beast is a weapon. Weapons get used.", next = "BACK", reply = "A weapon, yes, until it looks at you the morning before a battle. Then tell me it's only a weapon.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -226,7 +226,7 @@ P:NPC {
         { id = "rt_pois_d", narr = "He straightens a vial that was already perfectly straight.", text = "Every week, and I tell them all the same thing: I sell the bottle, not what goes into it. The rogues buy my thinnest vials, and I know very well what they fill them with in the back of the inn. So long as it isn't done on my shelf, it's none of my business." },
       },
       choices = {
-        { text = "Why do the rogues want the thin vials?", next = "rt_po_thin" },
+        { text = "Do the rogues really prefer the thin vials?", next = "rt_po_thin" },
         { text = "Has anyone ever been poisoned by mistake?", next = "rt_po_mistake" },
         { text = "Poison is a coward's weapon. You shouldn't sell to them.", next = "rt_po_coward", fx = { align = { honor = 1 } } },
         { text = "A blade's a blade. Sell them whatever they want.", next = "rt_po_sell", fx = { align = { honor = -1 } } },
@@ -236,7 +236,7 @@ P:NPC {
     rt_po_thin = {
       lines = { { id = "rt_po_thin_d", text = "Quick, or so I'm told. A narrow neck lets them coat a blade without wasting a drop. I don't ask for details. I only order more from the caravans and charge a little extra for the trouble." } },
       choices = {
-        { text = "A sensible way to stay out of it.", next = "BACK", reply = "It is, and it's kept me out of a good deal more than poison.", fx = { affinity = 1 } },
+        { text = "A sensible way to stay out of it.", next = "BACK", reply = "It's kept me out of a good deal more than poison.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -327,14 +327,14 @@ P:NPC {
           text = "A warlock, and I can see you eyeing the dark bottles, but those are for Rogvar's work and not for whatever you're summoning. The ordinary vials are on the left." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Carefully, now." },
+        { id = "h_again", text = "Carefully, now. Nothing on these shelves likes to be rushed." },
         { id = "h_again2", text = "Tuck your elbows in, and I'll answer." },
         { id = "h_again3", text = "Yes? Mind the lower shelf while you ask." },
       },
       choices = {
         { text = "Let me see your stock.", next = "BUSINESS" },
         { text = "Do folk ever come to you asking for poisons?", next = "rt_pois" },
-        { text = "Why does the order of the shelf matter so much?", next = "order" },
+        { text = "Does the order of the shelf really matter so much?", next = "order" },
         { text = "What's Rogvar like to work beside?", next = "rogvar" },
         { text = "What does the swamp do to reagents?", next = "damp" },
         { text = "Do you stock anything rare for an alchemist?", next = "xalch", when = { profession = "Alchemy" } },
@@ -444,7 +444,7 @@ P:NPC {
 
     ban_cr1 = {
       lines = {
-        { id = "ban_cr1_1", text = "I do, because what a body buys tells you more than what they say. Thralosh buys thread by the spool and complains about every spool, Gharash buys flux and never complains about anything, and Rogvar's alchemists buy empty vials as if they meant to bottle the whole swamp." },
+        { id = "ban_cr1_1", text = "By heart, because what a body buys tells you more than what they say. Thralosh buys thread by the spool and complains about every spool, Gharash buys flux and never complains about anything, and Rogvar's alchemists buy empty vials as if they meant to bottle the whole swamp." },
       },
       choices = {
         { text = "What does Thralosh complain about?", next = "ban_cr2" },
@@ -546,7 +546,7 @@ P:NPC {
         { text = "Where did an orc learn to haggle like you do?", next = "bn_learn" },
         { text = "Where do your goods come from?", next = "goods" },
         { text = "Who owes you the most in Stonard?", next = "ledger" },
-        { text = "Why are your prices so high?", next = "prices" },
+        { text = "Your prices run high, don't they?", next = "prices" },
         { text = "Does your thread really hold up in the damp?", next = "xtailor", when = { profession = { "Tailoring", "Leatherworking" } } },
         { text = "You know every crafter in Stonard by their purchases.", next = "ban_cr1" },
         { text = "The caravans pass through some rough country.", next = "ban_car1" },
@@ -677,7 +677,7 @@ P:NPC {
     },
     stonard = {
       lines = {
-        { id = "sn_default", text = "It does, for an outpost. Hartash makes the weapons and Grimnal sells the mail and plate, and both of them need coal, flux and whetstones every day. Thralosh has the cloth and leather, so he needs nothing from me and says so often." },
+        { id = "sn_default", text = "Busy enough, for an outpost. Hartash makes the weapons and Grimnal sells the mail and plate, and both of them need coal, flux and whetstones every day. Thralosh has the cloth and leather, so he needs nothing from me and says so often." },
       },
       choices = {
         { text = "Honest iron starts with honest coal.", next = "BACK", reply = "Now that's a smith's thinking. Bad coal makes brittle steel, and brittle steel breaks in battle.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -758,7 +758,7 @@ P:NPC {
       choices = {
         { text = "Let me see the supplies.", next = "BUSINESS" },
         { text = "Do you take on apprentices at the forge?", next = "gh_appr" },
-        { text = "Why is the swamp a bad place to work iron?", next = "swamp" },
+        { text = "Is the swamp a bad place to work iron?", next = "swamp" },
         { text = "Where does your ore come from?", next = "ore" },
         { text = "Do you work with Hartash, the weaponsmith?", next = "hartash" },
         { text = "What's the secret to working iron in the damp?", next = "xsmith", when = { profession = "Blacksmithing" } },
@@ -773,7 +773,7 @@ P:NPC {
     swamp = {
       lines = { { id = "sw_default", text = "Damp coal smokes instead of burning, and the iron rusts between the forge and the quench. I spend my mornings keeping things dry and my evenings fixing what got wet anyway." } },
       choices = {
-        { text = "Why not move the forge somewhere drier?", next = "swamp_move" },
+        { text = "Couldn't you move the forge somewhere drier?", next = "swamp_move" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

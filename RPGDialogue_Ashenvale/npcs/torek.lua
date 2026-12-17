@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "Senani's hunt was no easy thing, Torek.", next = "dd_hunt", when = { questDone = TODO_QUEST("The Hunt Completed") } },
-        { text = "Why attack Silverwing Outpost?", next = "why" },
+        { text = "What's the plan for Silverwing Outpost?", next = "why" },
         { text = "Who is Duriel Moonfire?", next = "duriel" },
         { text = "You seem eager for scars.", next = "scars" },
         { text = "Thrall wants peace. Is this wise?", next = "thrall" },

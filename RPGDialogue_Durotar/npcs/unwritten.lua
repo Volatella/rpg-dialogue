@@ -92,7 +92,7 @@ P:NPC {
         { text = "What's the hardest thing to get here?", next = "yhard" },
         { text = "Do you trust the goblin traders?", next = "ygob" },
         { text = "What about the humans at Tiragarde Keep?", next = "ytiragarde" },
-        { text = "Why count everything so carefully?", next = "ycamp" },
+        { text = "You count everything so carefully. Is that an old habit?", next = "ycamp" },
         { text = "What's the oddest thing you've ever counted?", next = "w2odd" },
         { text = "What's the inn like, behind you?", next = "x4_inn" },
         { text = "Did the camps teach you anything worth keeping?", next = "x4_tar" },
@@ -102,7 +102,7 @@ P:NPC {
     need = {
       lines = { { id = "n_default", text = "Timber, mostly, and there is none of it in this red dirt. Every plank in this town came down from Ashenvale or over the sea, and the night elves are not glad to see either road used." } },
       choices = {
-        { text = "Then take the wood. Ashenvale has plenty.", next = "BACK", reply = "Spoken like a Warsong grunt. Plenty of them have said that, and plenty of them are buried under it.", fx = { align = { honor = -1 } } },
+        { text = "Then take the wood. Ashenvale has plenty.", next = "BACK", reply = "Plenty of Warsong grunts have said that, and plenty of them are buried under it.", fx = { align = { honor = -1 } } },
         { text = "Better to trade fairly than start another war.", next = "BACK", reply = "Thrall would agree with you, and so do I most days. The elves do not seem to, though.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -218,7 +218,7 @@ P:NPC {
         { id = "x4_spear_1", text = "It be my father's, mon, made on de Echo Isles from black wood an' a point of bone, wit' Bwonsamdi carved on de haft so de loa knows whose hand holds it. It killed more murlocs dan I can count." },
       },
       choices = {
-        { text = "Why carve Bwonsamdi on it?", next = "x4_spear2" },
+        { text = "What does carving Bwonsamdi on it do?", next = "x4_spear2" },
         { text = "A spear with a story. That's rare.", next = "x4_spear2" },
         { text = "I'll leave you to your watch. Something else.", next = "BACK" },
       },
@@ -249,7 +249,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I be watchin' de water, {class}, because de Echo Isles still belong to Zalazane and his mad witch doctors. One day we take dem back, but today we just watch." } },
       again = { { id = "h_again", text = "Somethin' else, mon? I still got eyes on de islands." } },
       choices = {
-        { text = "Watching the water keeps Sen'jin safe.", next = "BACK", reply = "It does, mon. De Echo Isles be close.", fx = { align = { order = 1 } } },
+        { text = "Watching the water keeps Sen'jin safe.", next = "BACK", reply = "Day an' night, mon. De Echo Isles be close.", fx = { align = { order = 1 } } },
         { text = "The water's safe. Nobody comes from the sea.", next = "BACK", reply = "De Kul Tirans do, mon. Keep walkin'.", fx = { align = { order = -1 } } },
         { text = "Who is Zalazane?", next = "zalazane" },
         { text = "Why did your people leave the isles?", next = "left" },
@@ -372,7 +372,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I keep the peace for the Steamwheedle Cartel, friend, which means nobody breaks nothin' that belongs to a paying customer. Horde, Alliance, it's all the same coin to me." } },
       again = { { id = "h_again", text = "Still here? Talkin' to me don't cost you nothin', so go on." } },
       choices = {
-        { text = "The Cartel keeps the peace for everyone.", next = "BACK", reply = "It does, pal. That's business.", fx = { align = { order = 1 } } },
+        { text = "The Cartel keeps the peace for everyone.", next = "BACK", reply = "Peace is good for business, pal. That's the whole idea.", fx = { align = { order = 1 } } },
         { text = "The Cartel's just a bunch of crooks.", next = "BACK", reply = "Easy, pal. That kind of talk gets billed.", fx = { align = { order = -1 } } },
         { text = "You'd guard an Alliance merchant too?", next = "neutral" },
         { text = "What happens if someone breaks the peace?", next = "peace" },
@@ -527,7 +527,7 @@ P:NPC {
     de_command2 = {
       lines = { { id = "de_command2_l", text = "Some of it carried on, and some of it walked the other way and joined the Scourge, or the Crusade, which is worse. I was a corporal once, and now I am elite, and the promotion came with a great deal less pay and a great deal more discipline." } },
       choices = {
-        { text = "Loyalty to the Dark Lady should come before all else.", next = "BACK", reply = "It does, for us. She broke the Lich King's hold when no one else could, and a soldier does not forget who struck off his chains.", fx = { align = { order = 1 } } },
+        { text = "Loyalty to the Dark Lady should come before all else.", next = "BACK", reply = "For us, before all. She broke the Lich King's hold when no one else could, and a soldier does not forget who struck off his chains.", fx = { align = { order = 1 } } },
         { text = "A soldier who obeys without question is only a puppet.", next = "BACK", reply = "I was a puppet once, living one, and I know the difference better than you. This is a choice, and I make it every night.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "scourge" } } },
       },
@@ -652,7 +652,7 @@ P:NPC {
       choices = { { text = "Then I'll remember it too.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     er_orcs = {
-      lines = { { id = "er_orcs_l", text = "They do, and I do not mind it. A young grunt asked me yesterday whether the moon was a god, and I told him she was a mother, and he went away thinking very hard, which is the best gift a festival can give." } },
+      lines = { { id = "er_orcs_l", text = "I do not mind it. A young grunt asked me yesterday whether the moon was a god, and I told him she was a mother, and he went away thinking very hard, which is the best gift a festival can give." } },
       choices = {
         { text = "Orcs have their own ancestors to honour.", next = "er_orcs2" },
         { text = "Do the orcs keep any festival like this one?", next = "er_orcs2" },
@@ -660,7 +660,7 @@ P:NPC {
       },
     },
     er_orcs2 = {
-      lines = { { id = "er_orcs2_l", text = "They do, and their shaman speak to the spirits much as ours do, which Thrall has tried to teach them again after the dark years. A people who forgot their ancestors and then remembered them are a people worth standing beside, young one." } },
+      lines = { { id = "er_orcs2_l", text = "Their shaman speak to the spirits much as ours do, which Thrall has tried to teach them again after the dark years. A people who forgot their ancestors and then remembered them are a people worth standing beside, young one." } },
       choices = {
         { text = "The Horde's peoples should learn each other's ways.", next = "BACK", reply = "So the Earth Mother would wish, and so Cairne believes. Every rite shared is a thread in a strong rope.", fx = { align = { order = 1 } } },
         { text = "Each people should keep their rites their own.", next = "BACK", reply = "There is wisdom in that too, for a rite worn by everyone can lose its meaning. But I will not turn away a curious grunt.", fx = { align = { order = -1 } } },
@@ -700,7 +700,7 @@ P:NPC {
       choices = {
         { text = "What does a druid elder make of the orc shamans here?", next = "rt_shaman" },
         { text = "What is the Lunar Festival, to the tauren?", next = "festival" },
-        { text = "Why stand here, among the orcs of Razor Hill?", next = "here" },
+        { text = "What brings a tauren to stand among the orcs of Razor Hill?", next = "here" },
         { text = "I've come to honour you, elder.", next = "honour", when = { questActive = TODO_QUEST("Runetotem the Elder") } },
         { text = "Tell me of the Runetotem tribe.", next = "tribe", when = { race = "Tauren" } },
         { text = "The orcs here watch you with some curiosity.", next = "er_orcs" },
@@ -834,7 +834,7 @@ P:NPC {
       choices = { { text = "A lesson for both of you.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     hs_trolls = {
-      lines = { { id = "hs_trolls_l", text = "They do, Darkspear with spears longer than they are, and they laugh more than any orc recruit I have ever trained. I distrusted that laughter at first, and then I watched one of them laugh his way through a Razormane ambush." } },
+      lines = { { id = "hs_trolls_l", text = "Darkspear with spears longer than they are, and they laugh more than any orc recruit I have ever trained. I distrusted that laughter at first, and then I watched one of them laugh his way through a Razormane ambush." } },
       choices = {
         { text = "So you respect them now.", next = "hs_trolls2" },
         { text = "Laughter in battle seems unwise.", next = "hs_trolls2" },
@@ -900,7 +900,7 @@ P:NPC {
       lines = { { id = "f_default", text = "They are sent home with no shame, if they tried. The Horde needs farmers and fishers and peons as much as it needs blades, and an orc who knows his place serves better than a fool who doesn't." } },
       choices = {
         { text = "Every orc should be given the chance to fight.", next = "BACK", reply = "Every orc is. Not every orc is given the chance to fight twice.", fx = { align = { order = -1 } } },
-        { text = "Discipline is what keeps the Horde alive.", next = "BACK", reply = "Spoken like a sergeant. You may yet be worth the trouble.", fx = { align = { order = 1 } } },
+        { text = "Discipline is what keeps the Horde alive.", next = "BACK", reply = "Now you sound like a sergeant. You may yet be worth the trouble.", fx = { align = { order = 1 } } },
       },
     },
     camps = {

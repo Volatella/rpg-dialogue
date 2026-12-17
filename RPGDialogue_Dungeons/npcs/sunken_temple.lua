@@ -66,7 +66,7 @@ P:NPC {
       },
     },
     w8_grn = {
-      lines = { { id = "w8_grn_a", text = "They do, though they do not speak to me, for they are troubled in their sleep and their eyes see something I cannot. Each festival I sing them an old kaldorei song from before the Sundering, and each year they listen a little less." } },
+      lines = { { id = "w8_grn_a", text = "They know me, though they do not speak to me, for they are troubled in their sleep and their eyes see something I cannot. Each festival I sing them an old kaldorei song from before the Sundering, and each year they listen a little less." } },
       choices = {
         { text = "What troubles their sleep?", next = "w8_grn2" },
         { text = "Keep singing to them, Elder.", next = "w8_grn2" },
@@ -93,7 +93,7 @@ P:NPC {
       again = { { id = "h_again", text = "The festival will not last forever, young one, so let us talk while it does." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
-        { text = "Why wait in this cursed temple?", next = "why" },
+        { text = "Doesn't this cursed temple trouble you, elder?", next = "why" },
         { text = "I have come for your blessing, elder.", next = "blessing" },
         { text = "Elune be with you, elder.", next = "nelf", when = { race = "NightElf" } },
         { text = "Do you remember the old kaldorei?", next = "yold" },
@@ -114,7 +114,7 @@ P:NPC {
     festival2 = {
       lines = { { id = "f2_default", text = "That pride is a long fall, and the Atal'ai learned it here when the Green Dragonflight drowned their temple. Remember them, and remember your own ancestors, and you will not repeat their folly." } },
       choices = {
-        { text = "The old ways keep us humble.", next = "BACK", reply = "They do, and humility has saved more lives than any sword.", fx = { align = { order = 1 } } },
+        { text = "The old ways keep us humble.", next = "BACK", reply = "Humility has saved more lives than any sword.", fx = { align = { order = 1 } } },
         { text = "The future matters more than the past.", next = "BACK", reply = "Perhaps, but the future is built on the past, whether we wish it or not.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

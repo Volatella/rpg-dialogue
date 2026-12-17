@@ -38,7 +38,7 @@ P:NPC {
   nodes = {
     xpt_maybell = {
       big = true,
-      lines = { { id = "xpt_maybell_default", text = "I think about it every time one rides past, and then I think about Tommy Joe on the other side of the river and I stay put. Running off is only romantic if you're running toward something, and he's right here." } },
+      lines = { { id = "xpt_maybell_default", text = "It crosses my mind every time one rides past, and then I think about Tommy Joe on the other side of the river and I stay put. Running off is only romantic if you're running toward something, and he's right here." } },
       choices = {
         { text = "Your family needs you. Don't throw that away lightly.", next = "BACK", reply = "I know they do, and I'd not leave them for anything in the world. But I'll not give up Tommy Joe either.", fx = { align = { order = 1 } } },
         { text = "Follow your heart, Maybell. Rules are no reason to stay.", next = "BACK", reply = "My heart's right across the river, so it hasn't far to go. I'll stay, but thank you for saying it.", fx = { affinity = 1, align = { order = -1 } } },
@@ -157,11 +157,11 @@ P:NPC {
         { text = "Shall I bless the two of you? Quietly.", next = "priest", when = { class = "PRIEST" } },
         { text = "I could teach you to move unseen.", next = "rogue", when = { class = "ROGUE" } },
         { text = "You should tell your family the truth.", next = "truth", fx = { opinion = { maybell_tommy = "honest" } } },
-        { text = "Why would you need a letter carried in secret?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What letter would need carrying in secret?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Something seems to be bothering you down by the river.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why do you want to know how to go unseen?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "What do you want with going unseen?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "You want me to lie for you, Maybell.", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would talking to me make you wicked, Maybell?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "How would talking to me make you wicked, Maybell?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "I'd wager there's a boy across the river, Maybell.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Would you ever run off with a company of adventurers, Maybell?", next = "xpt_maybell", when = { party = true } },
         { text = "Your secret's safe with me.", next = "END", fx = { affinity = 1, opinion = { maybell_tommy = "romantic" } } },
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "That's honest.", next = "BACK", fx = { affinity = 1 } },
         { text = "Guilt means you should tell them.", next = "truth", fx = { align = { order = 1 } } },
-        { text = "Some secrets are worth keeping, if they keep you happy.", next = "BACK", reply = "I tell myself so at supper, and it helps, mostly. Thank you for understanding.", fx = { align = { order = -1 } } },
+        { text = "Some secrets are worth keeping, if they keep you happy.", next = "BACK", reply = "Some days that's the only thing that gets me through supper. Thank you for understanding.", fx = { align = { order = -1 } } },
       },
     },
 

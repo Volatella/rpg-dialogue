@@ -99,10 +99,10 @@ P:NPC {
       },
       choices = {
         { text = "The guards should clear Old Town by force.", next = "BACK", reply = "Then they'd clear the honest poor along with the thieves. That's how Stormwind does most things.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Old Town should be left to look after itself.", next = "BACK", reply = "It does, and it always has, because nobody else ever came to look.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Old Town should be left to look after itself.", next = "BACK", reply = "Always has, because nobody else ever came to look.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Who was Mac to you, Nikova?", next = "mac" },
         { text = "Something happened in the Stockade, I take it.", next = "death" },
-        { text = "Why the bandanas?", next = "bandanas", when = { any = { { questActive = TODO_QUEST("The Color of Blood") }, { questDone = TODO_QUEST("The Color of Blood") } } } },
+        { text = "What is it about the bandanas?", next = "bandanas", when = { any = { { questActive = TODO_QUEST("The Color of Blood") }, { questDone = TODO_QUEST("The Color of Blood") } } } },
         { text = "What's Old Town like these days?", next = "oldtown" },
         { text = "I stood shifts at the Stockade. I knew him, a little.", next = "xguard", when = { origin = "human_city_guard" } },
         { text = "My guild never meant for this, Nikova.", next = "xmason", when = { origin = "human_stonemason_child" } },

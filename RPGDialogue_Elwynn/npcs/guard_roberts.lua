@@ -83,7 +83,7 @@ P:NPC {
           text = "It gets cold by the water at night, and the wolves come down to drink. I keep very still and hope they think I'm a log." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask it slow; the leg sets the pace round here, not me." },
+        { id = "h_again", text = "Take your time; the leg sets the pace round here, not me." },
         { id = "h_again2", text = "It takes my mind off the leg, so keep talking." },
       },
       choices = {

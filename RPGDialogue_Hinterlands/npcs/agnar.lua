@@ -38,7 +38,7 @@ P:NPC {
         { id = "w2_trouble_l", text = "An old gryphon named Thunderclaw, who outlived his rider an' won't take another. He sits on the high ledge an' screams at the young ones, an' he'll only eat if I bring the meat up myself, in person, at dawn." },
       },
       choices = {
-        { text = "Why not let someone else feed him?", next = "w2_trouble2" },
+        { text = "Must it be you who feeds him?", next = "w2_trouble2" },
         { text = "Let me take this another way, Agnar.", next = "BACK" },
       },
     },
@@ -92,7 +92,7 @@ P:NPC {
         { text = "Tell me about faerie dragons.", next = "faerie" },
         { text = "How do you raise a gryphon?", next = "gryphons" },
         { text = "A beast handler must have plenty to do here.", next = "work" },
-        { text = "Why are you jealous of my egg?", next = "jealous", when = { questDone = TODO_QUEST("The Newest Member of the Family") } },
+        { text = "Are you jealous of my egg?", next = "jealous", when = { questDone = TODO_QUEST("The Newest Member of the Family") } },
         { text = "How do you tame a beast like mine?", next = "hunter", when = { class = "HUNTER" } },
         { text = "Do the Wildhammers think the beasts have spirits, Agnar?", next = "dw_spirit" },
         { text = "We keep rams in Dun Morogh. Is a gryphon much different?", next = "dw_ram", when = { race = "Dwarf" } },

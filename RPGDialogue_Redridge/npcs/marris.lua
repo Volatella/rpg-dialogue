@@ -240,7 +240,7 @@ P:NPC {
       },
       choices = {
         { text = "Put me to work, Marshal.", next = "BUSINESS", fx = { affinity = 1, standing = { lakeshire = 1 } } },
-        { text = "Why the shadowcasters?", next = "orbs" },
+        { text = "What makes the shadowcasters so dangerous?", next = "orbs" },
       },
     },
     orbs = {
@@ -315,7 +315,7 @@ P:NPC {
     warrior = {
       lines = { { id = "wa_default", text = "I've got three posts and one guard for each, and you'd make two of them. Take the bridge road at dusk, when the Blackrock scouts like to test us, and count every orc you put down." } },
       choices = {
-        { text = "Why count them?", next = "warrior_count" },
+        { text = "What good does counting them do?", next = "warrior_count" },
         { text = "Done.", next = "BACK", fx = { affinity = 2, standing = { lakeshire = 1 } } },
       },
     },

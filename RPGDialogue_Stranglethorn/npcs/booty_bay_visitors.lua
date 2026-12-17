@@ -98,7 +98,7 @@ P:NPC {
         { text = "Some great threat must have brought you all this way.", next = "hakkar" },
         { text = "Tell me about Molthor and Yojamba Isle.", next = "molthor" },
         { text = "What waits inside Zul'Gurub?", next = "zg" },
-        { text = "Why stand here, among goblins and pirates?", next = "bay" },
+        { text = "What brings you here, among goblins and pirates?", next = "bay" },
         { text = "You call me cousin. The Darkspear owe you nothing.", next = "k_dark", when = { race = "Troll" } },
         { text = "Why would a troll ask the Alliance for help?", next = "k_alliance", when = { faction = "Alliance" } },
         { text = "Is this danger a loa, like the others?", next = "x_loa", when = { class = { "PRIEST", "SHAMAN" } } },
@@ -112,7 +112,7 @@ P:NPC {
         { id = "zd_horde", when = { faction = "Horde" }, text = "We are de first tribe, from which every other troll is sprung, Darkspear and Gurubashi and Amani alike. Our priests have kept de histories of our race on our islands far to de south, and we rarely leave them." },
       },
       choices = {
-        { text = "Why leave your islands now, after so long?", next = "zandalar_leave" },
+        { text = "What made you leave your islands now, after so long?", next = "zandalar_leave" },
         { text = "First tribe? The other trolls must resent that.", next = "zandalar_rank" },
         { text = "Let us speak of something else.", next = "BACK" },
       },
@@ -647,7 +647,7 @@ P:NPC {
         { id = "rd_done", when = { questDone = TODO_QUEST("Akiris by the Bundle") }, text = "You know it better than I do now, shipmate! It grows in the warm shallows, the murlocs hate sharing it, and the Saltpenny's seams drink it up faster than I can buy it." },
       },
       choices = {
-        { text = "Why don't you cut it yourself?", next = "reed_why" },
+        { text = "Couldn't you cut it yourself?", next = "reed_why" },
         { text = "You seem to need an awful lot of it.", next = "reed_more" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -690,7 +690,7 @@ P:NPC {
         { id = "sh_default", text = "The Saltpenny, shipmate, a sloop small enough to slip through the reefs where the big Bloodsail brigs can't follow, and fast enough to run when there's three of them. I named her for the first coin I ever earned at sea, which I still keep sewn in my hat." },
       },
       choices = {
-        { text = "Why keep the coin?", next = "ship_coin" },
+        { text = "What does that coin mean to you?", next = "ship_coin" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -710,7 +710,7 @@ P:NPC {
     raiders = {
       lines = { { id = "rr_default", text = "Good sailors and hard drinkers, shipmate, and we're on the same side, mostly. Fleet Master Seahorn runs a tighter ship than I do, though, and he'd sooner I sailed under his flag than under my own paper." } },
       choices = {
-        { text = "Why not join them?", next = "raiders_join" },
+        { text = "Did you ever think of joining them?", next = "raiders_join" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

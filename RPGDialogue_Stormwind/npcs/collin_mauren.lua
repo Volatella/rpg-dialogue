@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "I don't see how you make a spell from scales.", next = "craft" },
         { text = "Who is Gaxim Rustfizzle?", next = "gaxim", when = { any = { { questActive = TODO_QUEST("A Scroll from Mauren") }, { questDone = TODO_QUEST("A Scroll from Mauren") } } } },
-        { text = "Why the Charred Vale basilisks?", next = "vale" },
+        { text = "What's special about the Charred Vale basilisks?", next = "vale" },
         { text = "Why would anyone want a dust devil?", next = "devils" },
         { text = "Where did you learn your craft?", next = "learned" },
         { text = "You must have interesting neighbours in the Quarter.", next = "quarter" },
@@ -190,7 +190,7 @@ P:NPC {
     },
     vale_travel = {
       big = true,
-      lines = { { id = "vt_default", text = "Everyone says so, and I'm sure they're right, but I get seasick on the boat to Auberdine and lost in Elwynn. I'm a man who reads about mountains, and I've decided to be at peace with it." },
+      lines = { { id = "vt_default", text = "I'm sure that's right, but I get seasick on the boat to Auberdine and lost in Elwynn. I'm a man who reads about mountains, and I've decided to be at peace with it." },
       },
       choices = {
         { text = "Knowledge you haven't earned with your own feet is only borrowed.", next = "BACK", reply = "That's a hard thing to hear from someone with mud on their boots, because it's true. Still, my feet and the Vale disagree about almost everything.", fx = { align = { honor = 1 } } },
@@ -322,7 +322,7 @@ P:NPC {
       },
     },
     xdalaran = {
-      lines = { { id = "xd_default", text = "You'll know the smell of the violet halls, that mix of old paper and ozone. Did you ever see the reagent vaults below the Citadel? I only ever saw the door, and I've dreamed about that door for twenty years." },
+      lines = { { id = "xd_default", text = "Do you miss the smell of the violet halls, that mix of old paper and ozone? Did you ever see the reagent vaults below the Citadel? I only ever saw the door, and I've dreamed about that door for twenty years." },
       },
       choices = {
         { text = "I saw them once. They were very orderly.", next = "BACK", fx = { affinity = 1 } },

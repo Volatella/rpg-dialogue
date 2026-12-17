@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Water's fine. A clear head keeps the spells sharp.", next = "BACK", reply = "Wise of you, though I'll miss the profit. Water's free, at least, so I can't complain about the price.", fx = { align = { order = 1 } } },
         { text = "Then I'll drink and complain like everyone else.", next = "BACK", reply = "Now you're one of us, friend. Pull up a stool, and we'll grumble about the road together.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Why is the bar so dry?", next = "dry" },
+        { text = "The bar's run dry? What happened?", next = "dry" },
       },
     },
     xlock = {
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Mostly, though a dry bar makes for short tempers, and I've had two scuffles this week over the last of the milk. The Marshal's lads are good boys, but they've nowhere to put their fear except on each other." } },
       choices = {
         { text = "They need discipline. The Marshal should come down hard.", next = "BACK", reply = "He might, but I'd rather they had a drink and a laugh. Discipline doesn't fill a mug.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them brawl a little. It's better than breaking.", next = "BACK", reply = "I think so too, as long as they don't break my stools. I've only got the six left.", fx = { align = { order = -1 } } },
+        { text = "Let them brawl a little. It's better than breaking.", next = "BACK", reply = "Better a brawl than a breakdown, as long as they don't break my stools. I've only got the six left.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Daniels?", next = "BACK" },
       },
     },
@@ -161,7 +161,7 @@ P:NPC {
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've a bar and very little behind it since the orcs cut the road. If your spirits can conjure ale, you're hired." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The stool's yours as long as you want it." },
+        { id = "h_again", text = "Stay a while; the stool's yours as long as you want it." },
         { id = "h_again2", text = "I'm listening; a barkeep's half ears anyway." },
       },
       choices = {
@@ -298,7 +298,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some do, after what the Blackrock have done. But fear's no excuse for bad manners in my inn. You're welcome here." } },
       choices = {
-        { text = "Thank you, Brianna. Kindness answers fear best.", next = "BACK", reply = "It does, and I'll keep telling them so. Welcome, love, you're one of mine while you're under this roof.", fx = { align = { light = 1 } } },
+        { text = "Thank you, Brianna. Kindness answers fear best.", next = "BACK", reply = "I'll keep telling them so. Welcome, love, you're one of mine while you're under this roof.", fx = { align = { light = 1 } } },
         { text = "Fear keeps people alive. I don't blame them.", next = "BACK", reply = "No, nor do I, but they'll not show it rudely here. Fear's welcome; bad manners aren't.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

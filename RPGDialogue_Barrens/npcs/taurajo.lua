@@ -39,7 +39,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_jorn_default", text = "Cairne marched beside the orcs when many tauren thought them savages, and now Mulgore is safe from the centaur. Left to ourselves, we would choose allies who agree with us and learn nothing from them. I would say the Earth Mother knew best." } },
       choices = {
-        { text = "Strangers become kin once they've shared the hunt.", next = "BACK", reply = "They do, and the fire burns warmer for every new face around it. Hunt beside us long enough, and Taurajo will call you kin without your asking.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Strangers become kin once they've shared the hunt.", next = "BACK", reply = "The fire burns warmer for every new face around it. Hunt beside us long enough, and Taurajo will call you kin without your asking.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some strangers stay strangers. I trust my own judgment.", next = "BACK", reply = "Trust it, then, but let it grow with the seasons, as the grass does. I've misjudged a stranger or two myself, and I was glad to be wrong.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Jorn.", next = "BACK" },
       },
@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "xcl_rfk_default", text = "So you've seen where the quilboar were born, or where they believe they were. The Kraul grew from the body of Agamaggan, the great boar, and the quilboar guard it like a temple while their crone Charlga whispers to powers that should never have been invited in. I've never once sent a student in there." } },
       choices = {
         { text = "It's their sacred ground, Jorn. I went in with respect.", next = "BACK", reply = "Then the great boar's spirit may have noticed, and so have I. I've watched proud hunters walk into those thorns and not walk out.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Sacred or not, the quilboar raid our caravans.", next = "BACK", reply = "They do, and I won't pretend otherwise when the caravans come in bleeding. Strike at the raiders if you must, but leave the thorns their sleep.", fx = { align = { honor = -1 } } },
+        { text = "Sacred or not, the quilboar raid our caravans.", next = "BACK", reply = "I won't pretend otherwise when the caravans come in bleeding. Strike at the raiders if you must, but leave the thorns their sleep.", fx = { align = { honor = -1 } } },
         { text = "Charlga must be hiding something down there.", next = "xcl_rfk2" },
       },
     },
@@ -70,7 +70,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "A patient hunter seldom needs one, but the Barrens punishes the impatient, and I have carried more than one young student back from the Gold Road. My people pray to the Earth Mother and not to your loa or your shadow, but I have never turned a healer away from Taurajo." } },
       choices = {
-        { text = "Then I'll guard your students' lives as you guard their lessons.", next = "BACK", reply = "You'll be welcome at my side, and the young ones will be glad of you. I've sung over too many young ones who hunted bravely and never came home.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll guard your students' lives as you guard their lessons.", next = "BACK", reply = "Then walk at my side, and the young ones will be glad of you. I've sung over too many young ones who hunted bravely and never came home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Impatient students learn from their wounds. I'd let them.", next = "BACK", reply = "Some lessons cost blood, it's true, but I'd rather they paid in scratches than in graves. Stay near enough to keep it to scratches, if you can.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Jorn?", next = "BACK" },
       },
@@ -110,7 +110,7 @@ P:NPC {
         { id = "xmage_default", text = "They are uneasy, because the arcane smells strange to them, the way the air does before a storm. Tauren have always been wary of that kind of power, so do your casting away from the herds, and the beasts will learn to forgive you in time." },
       },
       choices = {
-        { text = "I'll keep away from the herds. They have their ways.", next = "BACK", reply = "They do, and the kodo will remember your kindness long after they've forgotten your smell. So will the herders, which counts for more in Taurajo.", fx = { align = { order = 1 } } },
+        { text = "I'll keep away from the herds. They have their ways.", next = "BACK", reply = "The kodo will remember your kindness long after they've forgotten your smell. So will the herders, which counts for more in Taurajo.", fx = { align = { order = 1 } } },
         { text = "The beasts will just have to get used to me.", next = "BACK", reply = "They will, eventually, as the grass gets used to a storm. But the storm never asks the grass, and I'd hoped you'd be a gentler weather.", fx = { align = { order = -1 } } },
         { text = "What's the first thing a hunter learns?", next = "first" },
       },
@@ -411,7 +411,7 @@ P:NPC {
       choices = {
         { text = "Everything kneels eventually, quilboar. Even your god.", next = "BACK", reply = "*snort* The demon-talker sounds just like the voices Charlga hears. Agamaggan will not kneel, and neither will Mangletooth, so go and kneel to your fire-thing yourself.", fx = { align = { light = -1 } } },
         { text = "Then we agree on one thing. Demons can't be trusted, mine included.", next = "BACK", reply = "*snort* Then the warlock is smarter than most warlocks. Keep the fire-thing on a short leash, and keep it far away from Mangletooth's cage.", fx = { align = { light = 1 } } },
-        { text = "Why would you help us at all?", next = "why" },
+        { text = "What does a caged quilboar gain by helping us?", next = "why" },
       },
     },
     xdruid = {
@@ -541,7 +541,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Plenty, because a priest's staff has cracked more quilboar skulls than any sermon. I've a troll's ritual knife and a Forsaken's chipped mace in my notes already, and both had prayers carved where the grip wears down." } },
       choices = {
-        { text = "A priest's true weapon is the healing, not the staff.", next = "BACK", reply = "Spoken like a true healer, and I'll note it beside the knife and the mace. Still, I've seen the staff, and the healing didn't crack that skull.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A priest's true weapon is the healing, not the staff.", next = "BACK", reply = "I'll note that beside the knife and the mace. Still, I've seen the staff, and the healing didn't crack that skull.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A good staff settles arguments faster than prayers do.", next = "BACK", reply = "Ha! That's what the troll told me, almost word for word. I'll put you down as agreeing with him, then, and leave the sermons to the shaman.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Tatternack.", next = "BACK" },
       },
@@ -553,7 +553,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your weapon tells me you shoot more than you clean, but your {pet} is the better weapon, and the one I can't study. Steel doesn't love its wielder." },
       },
       choices = {
-        { text = "I'll learn from every people's weapons, as you have.", next = "BACK", reply = "Spoken like a smith, whatever your trade is. Bring me anything strange you take off the dwarves or the quilboar, and I'll write down what it teaches.", fx = { align = { honor = 1 } } },
+        { text = "I'll learn from every people's weapons, as you have.", next = "BACK", reply = "Then you think like a smith, whatever your trade is. Bring me anything strange you take off the dwarves or the quilboar, and I'll write down what it teaches.", fx = { align = { honor = 1 } } },
         { text = "Only the Horde's weapons matter to me. The rest is junk.", next = "BACK", reply = "Junk that killed plenty of our grunts at Bael Modan, all the same. Look harder at what kills you, hunter, before you call it junk.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -762,7 +762,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The quilboar of Razorfen to the south, and the Bristlebacks especially, who grow bolder every season. The dwarves at Bael Modan are no friends either, though they mostly dig and leave us be, so a warrior here will find more than enough to keep {g:his|her} axe busy." } },
       choices = {
         { text = "I'll help keep Taurajo safe, Byula.", next = "BACK", reply = "My fire is yours as long as you like. Taurajo is small, and every spear that guards it is counted.", fx = { align = { honor = 1 } } },
-        { text = "I'll go where the fighting's thickest and the loot best.", next = "BACK", reply = "You'll find both to the south, and you'll find the Razorfen thorns as well. Come back and tell me which hurt more.", fx = { align = { honor = -1 } } },
+        { text = "I'll go where the fighting's thickest and the loot best.", next = "BACK", reply = "South has plenty of both, and the Razorfen thorns besides. Come back and tell me which hurt more.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -782,7 +782,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Their laughing keeps me up long after the fire burns low, and when it stops, I lie awake waiting for it. The camp's shamans say the hyenas out there are hungry rather than cursed, which makes me feel better, though not enough to sleep through it." } },
       choices = {
-        { text = "Hungry beasts deserve pity more than hatred.", next = "BACK", reply = "They do, and I'm glad someone else thinks so. Perhaps the rains will come, and the hyenas will go back to the plains where they belong.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Hungry beasts deserve pity more than hatred.", next = "BACK", reply = "I'm glad someone else thinks so. Perhaps the rains will come, and the hyenas will go back to the plains where they belong.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then hunt them until the laughing stops.", next = "BACK", reply = "The herders would thank you, and I'd sleep better, though I'd not cheer. Hunt them if you must, but hunt them quickly.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -793,7 +793,7 @@ P:NPC {
         { id = "xrogue_default", text = "Once, a young orc tried it, and the kodo herders caught him halfway to Bael Modan and walked him back to settle his bill. We keep no guard at the door because the whole camp is the guard, and you'd do well to remember it while you're under my roof." },
       },
       choices = {
-        { text = "I always settle my debts, kodo herders or no.", next = "BACK", reply = "Spoken like a good guest. The herders will never need to walk you anywhere, and you're welcome back any time. Rest well, traveller.", fx = { align = { order = 1 } } },
+        { text = "I always settle my debts, kodo herders or no.", next = "BACK", reply = "Then the herders will never need to walk you anywhere, and you're welcome back any time. Rest well, traveller.", fx = { align = { order = 1 } } },
         { text = "A good thief wouldn't get caught halfway.", next = "BACK", reply = "A good thief wouldn't try it at Taurajo at all, because the whole camp is watching. Settle your bill like everyone else, and we'll stay friends.", fx = { align = { order = -1 } } },
         { text = "What's life like here in Taurajo?", next = "camp" },
       },

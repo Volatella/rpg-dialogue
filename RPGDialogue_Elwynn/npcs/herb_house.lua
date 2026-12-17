@@ -136,7 +136,7 @@ P:NPC {
         { text = "I'd have thought an alchemist would work in the city.", next = "house" },
         { text = "Something's brewing on your bench.", next = "brew" },
         { text = "Sam Sarsaparilla sent me about a camp.", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Alchemy") } },
-        { text = "Why shouldn't a mage use spells in alchemy?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What's wrong with using spells in alchemy?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What reason would you have to keep nightshade high?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "How many healing potions should a warrior carry?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What would an alchemist ask a hunter to bring?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I'd say they do, and kindly ones. Every herb grows where it's happy and sulks where it isn't, and my mint sulks worse than my husband." } },
       choices = {
         { text = "Take only what the plant can spare, and it'll grow back.", next = "BACK", reply = "That's it exactly, dear. The earthroot will thank you next spring.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Pull up the whole earthroot; there's always more in the next field.", next = "BACK", reply = "There isn't, dear, not if everyone thinks the same. Leave a little in the ground.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Pull up the whole earthroot; there's always more in the next field.", next = "BACK", reply = "There isn't, dear, not once every picker reasons that way. Leave a little in the ground.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The hills deserve gentle hands, Pomeroy. You have them.", next = "BACK", reply = "That's sweet of you to say, and the mint will be pleased to hear it too. Come by in spring and I'll show you the beds.", fx = { align = { light = 1 } } },
         { text = "Herbs are herbs. Gather them and move on.", next = "BACK", reply = "That's the way of it for most folk, and why the hills keep getting barer. I'll keep humming, and you keep moving.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -242,7 +242,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They do, and they're picky about it, which I like in a customer. One of them asked me for something that grows only on graves, and I told him I don't gather in Duskwood and never will, and he went off looking disappointed." },
+        { id = "xlock_default", text = "Picky ones, too, which I like in a customer. One of them asked me for something that grows only on graves, and I told him I don't gather in Duskwood and never will, and he went off looking disappointed." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they're picky about it, which I like in a customer, though they usually leave their company outside. Your {pet} keeps leaning over my peacebloom, and two pots have wilted already, so I'd be grateful if it waited by the door." },
       },
       choices = {
@@ -255,7 +255,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Earthroot, chewed, for a bruise that won't settle, and bark of the silver birch for a sore head. Mallory will tell you a potion's better, and he's right, but a root in your pocket costs nothing." } },
       choices = {
-        { text = "I'll carry the root. Every little help counts.", next = "BACK", reply = "It does, and it's a lot cheaper than a trip to the Abbey. Chew it slowly, mind, because it tastes like a cellar.", fx = { align = { order = 1 } } },
+        { text = "I'll carry the root. Every little help counts.", next = "BACK", reply = "And it's a lot cheaper than a trip to the Abbey. Chew it slowly, mind, because it tastes like a cellar.", fx = { align = { order = 1 } } },
         { text = "I'll leave the roots to farmers.", next = "BACK", reply = "Suit yourself, though the farmers walk home on their own two feet more often than the warriors do. Mallory's potions will do you, I suppose.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

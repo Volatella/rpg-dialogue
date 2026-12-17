@@ -33,7 +33,7 @@ P:NPC {
         { id = "q4_first_l", text = "Rough blastin' powder an' a handful o' copper bolts, same as I did, an' same as every engineer in Khaz Modan. Then an arclight spanner, for ye'll want a proper tool before ye try anythin' wi' a fuse, an' after that ye can make yer first wee stick o' dynamite an' run." },
       },
       choices = {
-        { text = "Why the spanner before the dynamite?", next = "q4_first2" },
+        { text = "A spanner before I'm allowed dynamite?", next = "q4_first2" },
         { text = "I've made all that already, Bronk.", next = "q4_first2", when = { profession = "Engineering" } },
         { text = "Powder, bolts, spanner. Got it. Something else.", next = "BACK" },
       },
@@ -103,7 +103,7 @@ P:NPC {
         { text = "Does an engineer need a miner?", next = "ore", when = { profession = "Mining" } },
         { text = "What's the worst thing a student's ever built here?", next = "w2_student" },
         { text = "What should a beginner build first?", next = "q4_first" },
-        { text = "Why the tankard at the workbench?", next = "q4_tankard" },
+        { text = "Is that a tankard on your workbench?", next = "q4_tankard" },
         { text = "I'll let you get back to it.", next = "END" },
       },
     },
@@ -196,7 +196,7 @@ P:NPC {
         { id = "q4_smelt_l", text = "Aye, for ore's nae use tae anyone till it's been through the fire. Copper on its own, then copper an' tin together for bronze, an' ye'll need a forge tae do it, which is why I keep sendin' folk back tae the Depot an' Kharanos wi' their bags full." },
       },
       choices = {
-        { text = "Why not just sell the raw ore?", next = "q4_smelt2" },
+        { text = "Couldn't I just sell the raw ore?", next = "q4_smelt2" },
         { text = "I already smelt my own copper.", next = "q4_smelt2", when = { profession = "Mining" } },
         { text = "Fire and ore, then. Another question, Yarr.", next = "BACK" },
       },
@@ -273,7 +273,7 @@ P:NPC {
     where = {
       lines = { { id = "w_default", text = "Follow the hillsides around Kharanos an' the Depot, an' look fer the green stain where copper's weathered. Stay clear o' Gol'Bolar Quarry tae the east fer now, though, for the troggs have come up through the diggin's there.", fx = { learn = { "troggs" } } } },
       choices = {
-        { text = "Why do troggs come up where dwarves dig?", next = "troggs" },
+        { text = "Is it true troggs come up wherever dwarves dig?", next = "troggs" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -308,10 +308,10 @@ P:NPC {
       },
     },
     deeper = {
-      lines = { { id = "xdeeper_default", text = "They do, an' the young ones especially, fer the deep seams pay an' the shallow ones dinnae. I teach them tae stop where the stone says stop, but there's a few who say the mountain only gives tae the bold. What would ye teach?" } },
+      lines = { { id = "xdeeper_default", text = "The young ones especially, fer the deep seams pay an' the shallow ones dinnae. I teach them tae stop where the stone says stop, but there's a few who say the mountain only gives tae the bold. What would ye teach?" } },
       choices = {
         { text = "Stop where the stone tells you. No ore's worth a life.", next = "BACK", reply = "Aye, that's the lesson, an' I'd have ye carry it tae every miner ye meet. Thank ye fer hearin' it.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Dig deep. The bold find the best seams.", next = "BACK", reply = "They do, an' some o' them find a cave-in. I'll pray ye're one o' the lucky ones, fer I've buried enough.", fx = { align = { order = -1 } } },
+        { text = "Dig deep. The bold find the best seams.", next = "BACK", reply = "Some o' them find a cave-in instead. I'll pray ye're one o' the lucky ones, fer I've buried enough.", fx = { align = { order = -1 } } },
       },
     },
     rich = {
@@ -389,7 +389,7 @@ P:NPC {
         { text = "Where do your hides come from?", next = "hides" },
         { text = "Is Brewnall a safe place to keep shop?", next = "safe" },
         { text = "How do you tan hides in this cold?", next = "tan" },
-        { text = "Why do trappers come here for ale?", next = "trappers" },
+        { text = "What draws the trappers here for ale?", next = "trappers" },
         { text = "What armor suits someone who works quietly?", next = "quiet", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "I skin hides myself. Would you buy them?", next = "skin", when = { profession = "Skinning" } },
         { text = "What's the finest hide you've ever worked?", next = "w2_finest" },
@@ -489,10 +489,10 @@ P:NPC {
   nodes = {
     q4_cask = {
       lines = {
-        { id = "q4_cask_l", text = "It is, near enough! Elwynn oak, that, brought up the long road from the human lands, for there's nae tree in Dun Morogh straight enough tae stave a barrel. I've had her twenty years, an' she's held every brew the Barleybrews ever made an' never leaked a drop." },
+        { id = "q4_cask_l", text = "Near as I've got! Elwynn oak, that, brought up the long road from the human lands, for there's nae tree in Dun Morogh straight enough tae stave a barrel. I've had her twenty years, an' she's held every brew the Barleybrews ever made an' never leaked a drop." },
       },
       choices = {
-        { text = "Why not use Ironforge iron for the barrels?", next = "q4_cask2" },
+        { text = "Wouldn't iron barrels last longer?", next = "q4_cask2" },
         { text = "Twenty years with one cask is loyalty.", next = "q4_cask2" },
         { text = "I'll let you two be. Something else, Keeg.", next = "BACK" },
       },
@@ -574,7 +574,7 @@ P:NPC {
       },
     },
     think = {
-      lines = { { id = "t_default", text = "I think a wise ale merchant drinks both an' praises whichever brewer's in the room. Between ourselves, though, I'd walk through a blizzard fer a Barleybrew stout, an' I'd only walk through light snow fer a Thunderbrew." } },
+      lines = { { id = "t_default", text = "A wise ale merchant drinks both an' praises whichever brewer's in the room. Between ourselves, though, I'd walk through a blizzard fer a Barleybrew stout, an' I'd only walk through light snow fer a Thunderbrew." } },
       choices = { { text = "A careful answer. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     wine = {
@@ -714,7 +714,7 @@ P:NPC {
         { text = "What are you watching for?", next = "watch" },
         { text = "You never go far before you turn back.", next = "far" },
         { text = "What prints did you find?", next = "prints", when = { class = "HUNTER" } },
-        { text = "Why does the road fall to you?", next = "why" },
+        { text = "How did the road come to be yours to watch?", next = "why" },
         { text = "What do you do once it's dark?", next = "night" },
         { text = "I could walk the road with you a while.", next = "walk", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "Has the road ever brought trouble to Brewnall?", next = "w2_trouble" },
@@ -833,7 +833,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, go on, the fish can wait, an' so can Paxton." },
       },
       choices = {
-        { text = "Why fish out here on the ice?", next = "ice" },
+        { text = "What's the draw of fishing on the ice?", next = "ice" },
         { text = "Something's troubling you.", next = "thief", when = { ["not"] = { questDone = TODO_QUEST("Frosthowl") } } },
         { text = "Tell me about your husband.", next = "paxton" },
         { text = "What bait do the fish take here?", next = "bait", when = { profession = "Fishing" } },

@@ -93,7 +93,7 @@ P:NPC {
         { id = "yarcommanderamaren3", text = "Three hundred men, a hundred horse and a siege engine. I have eighty men and twelve horses. Some say I should beg Stormwind for aid, and some say Stromgarde begs no one." },
       },
       choices = {
-        { text = "Stromgarde begs no one. Hold and build.", next = "BACK", reply = "Spoken like a Trollbane. I'll tell Galen, and he'll like you for it.", fx = { align = { honor = 1 } } },
+        { text = "Stromgarde begs no one. Hold and build.", next = "BACK", reply = "Galen would like you for that. I'll tell him you said it.", fx = { align = { honor = 1 } } },
         { text = "Ask for help. Pride won't take back the keep.", next = "BACK", reply = "It's what I've written to Stormwind three times. No answer yet.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
       },
     },
     stromgarde = {
-      lines = { { id = "stromgarde_default", text = "They do, and I mean to see them get it. Prince Galen's at the keep, and as long as he holds, so do we." } },
+      lines = { { id = "stromgarde_default", text = "I mean to see them get it. Prince Galen's at the keep, and as long as he holds, so do we." } },
       choices = {
         { text = "Back to what we were saying.", next = "BACK" },
       },
@@ -210,7 +210,7 @@ P:NPC {
         { id = "w2_orcs2_l", text = "One grunt tried to pay me in ogre teeth once. Drum Fel heard about it and made him pay twice, in coin, and the grunt's been my best customer ever since. Respect's a funny thing with orcs." },
       },
       choices = {
-        { text = "Good. A commander should keep his grunts honest.", next = "BACK", reply = "Ha! I said the same! Rules are good for business, as long as somebody else enforces 'em.", fx = { align = { order = 1 } } },
+        { text = "Good. A commander should keep his grunts honest.", next = "BACK", reply = "Now you're talking! Rules are good for business, as long as somebody else enforces 'em.", fx = { align = { order = 1 } } },
         { text = "You should've taken the teeth and kept the grunt sweet.", next = "BACK", reply = "Sweet doesn't pay the wind riders, pal. Teeth are teeth, and coin is coin.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -225,7 +225,7 @@ P:NPC {
         { text = "What do orcs order most?", next = "xorder" },
         { text = "Who robs the supply wagons?", next = "xrob" },
         { text = "A goblin feeding Hammerfall. Does Orgrimmar know?", next = "xorg", when = { faction = "Horde" } },
-        { text = "Why sell in Hammerfall?", next = "why" },
+        { text = "Who'd choose to sell in Hammerfall?", next = "why" },
         { text = "What's Smokywood Pastures doing here?", next = "company" },
         { text = "Where do you get your stock out here?", next = "w2_stock" },
         { text = "How do you get on with the orcs?", next = "w2_orcs" },
@@ -415,7 +415,7 @@ P:NPC {
     wulmort = {
       lines = { { id = "wulmort_default", text = "Cousin, on my mother's side, and he got the cushy Ironforge job while I got Arathi. Family's family, but I'll tell ya, I'd trade places with him in a heartbeat." } },
       choices = {
-        { text = "Why not ask for a transfer?", next = "transfer" },
+        { text = "Have you tried asking for a transfer?", next = "transfer" },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
         { id = "xb1", text = "First time, Syndicate torches in the night, all very dramatic. Second time was a cook fire, and the cook was me, and I'd prefer we didn't discuss it further, friend." },
       },
       choices = {
-        { text = "Why rebuild here at all?", next = "xwhy" },
+        { text = "What's worth rebuilding here?", next = "xwhy" },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
   start = "hello",
   nodes = {
     q7_goat = {
-      lines = { { id = "q7_goat_l", text = "It does, though it wasn't my choosing. I told Elsie about it in a letter, and she wrote back that its name is Sir Whiskers and that it's a knight now, so the whole camp calls it Sir Whiskers." } },
+      lines = { { id = "q7_goat_l", text = "A grand one, though it wasn't my choosing. I told Elsie about it in a letter, and she wrote back that its name is Sir Whiskers and that it's a knight now, so the whole camp calls it Sir Whiskers." } },
       choices = {
         { text = "What does Captain Nials think of that?", next = "q7_goat2" },
         { text = "A fine name for a goat. Something else.", next = "BACK" },
@@ -657,7 +657,7 @@ P:NPC {
     q7_road = {
       lines = { { id = "q7_road_l", text = "Quiet as far as the Thandol Span, and then it stops being a road at all. The Dark Iron dwarves blew the great bridge years back, and now you cross to the Wetlands on what's left of it, if your nerve holds." } },
       choices = {
-        { text = "Why would the Dark Irons blow it?", next = "q7_road2" },
+        { text = "What would the Dark Irons gain by blowing it?", next = "q7_road2" },
         { text = "I'll keep my nerve. Something else.", next = "BACK" },
       },
     },
@@ -887,7 +887,7 @@ P:NPC {
       again = { { id = "h_again", text = "More, friend? The hides can spare me." }, { id = "h_again2", text = "The hides are drying and the wind is slow, friend, so I have time for your words." } },
       choices = {
         { text = "What is elemental leatherworking?", next = "elemental" },
-        { text = "Why camp so far from Hammerfall?", next = "camp" },
+        { text = "You camp a long way from Hammerfall, don't you?", next = "camp" },
         { text = "The ogres of Boulder'gor are close.", next = "ogres" },
         { text = "I'm a leatherworker. Can you teach me?", next = "teach", when = { profession = "Leatherworking" } },
         { text = "Where is the Winterhoof tribe?", next = "ytribe" },
@@ -927,7 +927,7 @@ P:NPC {
       },
     },
     ogres = {
-      lines = { { id = "ogres_default", text = "They are, and they are not quiet neighbours. But they leave me alone, mostly, for they fear the spirits I call." } },
+      lines = { { id = "ogres_default", text = "Close, and not quiet neighbours. But they leave me alone, mostly, for they fear the spirits I call." } },
       choices = {
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1019,7 +1019,7 @@ P:NPC {
         { text = "What's your mother like?", next = "xmother" },
         { text = "Do you and Marcel get along?", next = "xmarcel" },
         { text = "Have you ever thought of leaving?", next = "xleave" },
-        { text = "Why keep a militia on a farm?", next = "militia" },
+        { text = "A militia, on a farm?", next = "militia" },
         { text = "Folk say your family has sticky fingers.", next = "thieves" },
         { text = "What's the best thing about the farm?", next = "ybest" },
         { text = "What would you do if you could leave?", next = "yleave2" },
@@ -1168,7 +1168,7 @@ P:NPC {
     hard = {
       lines = { { id = "h2_default", text = "Hard as they've ever been since the trolls came back and the Horde set up at Hammerfall. Half our neighbours packed up for Refuge Pointe or gave up and went south, but the Dabyries stay." } },
       choices = {
-        { text = "Why not leave too?", next = "leave" },
+        { text = "You never thought of leaving too?", next = "leave" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1470,7 +1470,7 @@ P:NPC {
         { id = "xm1", text = "Too many to count and more every month, Witherbark and some others from the hills. They creep into the lower keep at night and the Syndicate holds the upper towers, and we hold a broken wall in between." },
       },
       choices = {
-        { text = "Why not wait for reinforcements?", next = "xwait" },
+        { text = "Can't you wait for reinforcements?", next = "xwait" },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -1579,7 +1579,7 @@ P:NPC {
         { text = "Do you miss Ironforge?", next = "xmiss" },
         { text = "What do you grow here?", next = "xgrow" },
         { text = "Fellow dwarf here. Farming suits you?", next = "xdwarf", when = { race = "Dwarf" } },
-        { text = "Why so far from anyone?", next = "far" },
+        { text = "Isn't it lonely, so far from anyone?", next = "far" },
         { text = "A dwarf farmer? That's unusual.", next = "unusual" },
         { text = "Are you a Bronzebeard?", next = "yclan" },
         { text = "What's the hardest part of farming here?", next = "yhard" },

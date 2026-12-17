@@ -50,7 +50,7 @@ P:NPC {
         { text = "How safe is your vault, really?", next = "safe" },
         { text = "Does the bank serve both factions?", next = "factions" },
         { text = "Who banks in Everlook, anyway?", next = "clients" },
-        { text = "Why would a goblin bank at the end of the world?", next = "why" },
+        { text = "A goblin bank, at the end of the world?", next = "why" },
         { text = "Any work going for a quick pair of hands?", next = "rogue", when = { class = "ROGUE" } },
         { text = "What happens to vaults nobody claims?", next = "w9_vault" },
         { text = "Goodbye, Izzy.", next = "END" },
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "How does the dimensional imploder work?", next = "imploder" },
-        { text = "Why do you call yourself unbalanced?", next = "unbalanced" },
+        { text = "You call yourself unbalanced?", next = "unbalanced" },
         { text = "Teach me what you know.", next = "BUSINESS", when = { profession = "Engineering" } },
         { text = "Why build it here, in Everlook?", next = "where" },
         { text = "The gnomes build transporters too, don't they?", next = "gnomes" },

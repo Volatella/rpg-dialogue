@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "My soul's my own. I bargain on my terms.", next = "BACK", reply = "On your terms, then, and we shall see how long they last. The dreadsteeds are fond of confident warlocks.", fx = { align = { light = 1 } } },
-        { text = "Any price is fair for real power.", next = "BACK", reply = "Spoken like a true customer, little one. Power always costs exactly what you can bear, and a little more.", fx = { align = { light = -1 } } },
+        { text = "Any price is fair for real power.", next = "BACK", reply = "My favourite kind of customer, little one. Power always costs exactly what you can bear, and a little more.", fx = { align = { light = -1 } } },
         { text = "I'll keep my thoughts to myself.", next = "BACK" },
       },
     },
@@ -218,7 +218,7 @@ P:NPC {
       narr = "He smiles, and it shows rather more teeth than a smile should.",
       lines = { { id = "na2_default", text = "Strings is such a crude word, though I'll allow it. Your little craft turns our soldiers against us, and the masters find that amusing for now, so let me make you an offer: serve them knowingly, and they'll give you more than any trainer in your cellar ever could." } },
       choices = {
-        { text = "I bind demons. I don't serve them.", next = "BACK", reply = "Every warlock says so, right up to the evening they don't. I'll keep the offer warm for you, because I always do.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "I bind demons. I don't serve them.", next = "BACK", reply = "Until the evening you do, warlock. I'll keep the offer warm for you, because I always do.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Power is power. I'll hear what they offer.", next = "BACK", reply = "Then we understand each other, and that is a dangerous thing for you and a delightful one for me. Come back when you've decided what you'll trade.", fx = { affinity = 1, align = { light = -1 }, taint = 2 } },
         { text = "I'll take my leave of this conversation.", next = "BACK" },
       },

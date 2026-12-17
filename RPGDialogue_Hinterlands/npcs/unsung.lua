@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "Kin should stand together, above or below.", next = "BACK", reply = "Aye, they should, an' when it matters, they do. I'll say no more.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "The sky suits you better than any mountain hall.", next = "BACK", reply = "It does, an' I'll no' argue. Ironforge can keep its halls; I'll keep the clouds.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The sky suits you better than any mountain hall.", next = "BACK", reply = "I'll no' argue. Ironforge can keep its halls; I'll keep the clouds.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -258,9 +258,9 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Never once, an' I've asked it nicely an' rudely an' every way between, but Fraggar says the earth only answers them that listen first. Ye've the knack o' listenin', by the look o' ye, so mebbe ye could put in a word for a tired old cart on a bad road." } },
       choices = {
-        { text = "Coal carried up a mountain earns its price, fair and square.", next = "BACK", reply = "It does, an' my back would thank ye for sayin' so, if it could talk.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Coal carried up a mountain earns its price, fair and square.", next = "BACK", reply = "My back would thank ye for sayin' so, if it could talk.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the flux a bit; nobody up here will notice.", next = "BACK", reply = "Every smith at the Peak would notice by the next blade, an' they'd come lookin' for me wi' hammers.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Hard work honours the earth more than any favour, Harggan.", next = "BACK", reply = "Fraggar says the same, an' I suppose he's right. I'll keep askin' anyway.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Hard work honours the earth more than any favour, Harggan.", next = "BACK", reply = "Maybe so, but the earth's a stubborn listener. I'll keep askin' anyway.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time, just steal a mule from the trolls.", next = "BACK", reply = "Steal a mule from the trolls? Ha! I'd lose an arm an' the mule both. Still, it's a thought.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your stock.", next = "BUSINESS" },
-        { text = "Why not mine the ore up here?", next = "ore" },
+        { text = "Is there no ore worth mining up here?", next = "ore" },
         { text = "Someone at the Peak must be buying all this iron.", next = "buyers" },
         { text = "The road up the mountain looks dangerous.", next = "road" },
         { text = "I'm a smith myself.", next = "smith", when = { profession = "Blacksmithing" } },

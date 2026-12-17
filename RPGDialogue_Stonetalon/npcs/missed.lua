@@ -192,7 +192,7 @@ P:NPC {
         { id = "x8_talon_2", when = { class = "DRUID" }, text = "The Druids of the Talon, who take the bird's shape and keep the peaks as you keep the groves. You may one day learn their ways yourself, child of the Dream, for they teach those who come to the Den with patience." },
       },
       choices = {
-        { text = "Why do they not drive the goblins out?", next = "x8_talon2" },
+        { text = "Can't the druids drive the goblins out?", next = "x8_talon2" },
         { text = "Watching from above must be its own kind of torment.", next = "x8_talon2" },
       },
     },
@@ -201,7 +201,7 @@ P:NPC {
         { id = "x8_talon2_1", text = "They are scholars of the wind, not soldiers, and a druid who goes to war comes back changed. They send what they see to the council, and the council counsels patience, and the patience goes on while the trees go down." },
       },
       choices = {
-        { text = "Patience has a cost too.", next = "BACK", reply = "It does, and I count it every day at this gate." },
+        { text = "Patience has a cost too.", next = "BACK", reply = "I count it every day at this gate." },
       },
     },
     x8_look = {

@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "What's in fashion this season?", next = "hats" },
         { text = "I doubt kings really buy from you.", next = "kings" },
-        { text = "Why set up shop at Steamwheedle Port?", next = "port" },
+        { text = "Is there a reason you set up shop here at the port?", next = "port" },
         { text = "What's wrong with how I dress?", next = "dress" },
         { text = "As a tailor, what's your secret?", next = "tailor", when = { profession = "Tailoring" } },
         { text = "Let me see what you sell.", next = "BUSINESS" },

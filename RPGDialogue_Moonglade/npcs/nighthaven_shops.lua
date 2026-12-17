@@ -42,12 +42,12 @@ P:NPC {
           text = "A druid of the Circle. Leather's best for you, I think; it moves when you change shape, which cloth never quite forgives." },
       },
       again = {
-        { id = "h_again", text = "Anything else? My needle's waiting." },
+        { id = "h_again", text = "My needle's waiting, but not impatiently." },
         { id = "h_again2", text = "I can stitch and talk at once." },
         { id = "h_again3", text = "Something more? Hold this seam flat while you think, would you." },
       },
       choices = {
-        { text = "Why is that cloak covered in little burn holes?", next = "kh_fest" },
+        { text = "What happened to that cloak? It's full of little burn holes.", next = "kh_fest" },
         { text = "You stock armor for the young, mostly?", next = "young" },
         { text = "What happens to armor when a druid shifts?", next = "shift" },
         { text = "What are these trials the young druids face?", next = "trials" },
@@ -244,7 +244,7 @@ P:NPC {
           text = "A druid? Most of you buy a staff, lean on it for a century, and never once hit anything with it. I'll sell you one anyway; it's good wood." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The forge doesn't watch itself." },
+        { id = "h_again", text = "The forge doesn't watch itself." },
         { id = "h_again2", text = "The iron's heating, so there's time." },
         { id = "h_again3", text = "More questions? Pass me that file while you ask them." },
       },
@@ -295,7 +295,7 @@ P:NPC {
         { id = "b_default", text = "Sometimes, when I see a blade I made leave with someone I wouldn't trust with a kitchen knife. But a sword at someone's side keeps a good many fights from starting, and I've decided I'm in the business of keeping the peace, from a distance." },
       },
       choices = {
-        { text = "A good blade in good hands keeps the peace.", next = "BACK", reply = "I tell myself so, and on most days I believe it. The rest of the time I hope the Keeper is watching.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A good blade in good hands keeps the peace.", next = "BACK", reply = "Most days I believe that. The rest of the time I hope the Keeper is watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Blades make fights. Don't fool yourself.", next = "BACK", reply = "Maybe so, but a fight will start whether I sell the blade or not. At least mine are well made, and they end things quickly.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -355,7 +355,7 @@ P:NPC {
         { id = "w_strange_default", text = "A sword that couldn't cut, for a young druid who wanted to carry one into the glade without breaking the Keeper's peace. I made him a blade of blunt bronze with no edge at all, and he wore it proudly for a year and never once drew it." },
       },
       choices = {
-        { text = "Why would he want that?", next = "w_strange2" },
+        { text = "What did he want it for?", next = "w_strange2" },
         { text = "A sword that couldn't cut.", next = "w_strange2" },
       },
     },
@@ -603,7 +603,7 @@ P:NPC {
     dn_cl_letters = {
       lines = { { id = "dncl_default", text = "Short ones, about the weather in Astranaar and whether the moonwell runs clear. She never mentions the fighting, which is how I know there's been a great deal of it. I read the tears in the cloak instead, and they tell me more than she ever does." } },
       choices = {
-        { text = "That's a sad way to read a letter.", next = "BACK", reply = "It is, but I'd rather a torn cloak than no cloak coming home at all." },
+        { text = "That's a sad way to read a letter.", next = "BACK", reply = "Sad, but I'd rather a torn cloak than no cloak coming home at all." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -628,14 +628,14 @@ P:NPC {
         { id = "h_tailor", when = { profession = "Tailoring" }, text = "I am Darnall, and you're a tailor, so you'll understand why I'd rather you didn't finger the silks. Ask me anything about thread; I've waited all week for someone who'd follow the answer." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quickly, if you please; the dye's setting." },
+        { id = "h_again", text = "Quickly, if you please; the dye's setting." },
         { id = "h_again2", text = "Yes? I'm listening, with half an ear." },
         { id = "h_again3", text = "Still here? Then mind the indigo, it stains." },
       },
       choices = {
         { text = "Which colours do the druids approve of?", next = "colours" },
         { text = "What's the finest thing you've ever sewn?", next = "dn_cloak" },
-        { text = "Why do druids need so many robes?", next = "robes" },
+        { text = "Do druids really need so many robes?", next = "robes" },
         { text = "Where does all this cloth come from?", next = "thread" },
         { text = "You and Geenia must work closely.", next = "geenia" },
         { text = "What thread would you use for fine work?", next = "tailor", when = { profession = "Tailoring" } },
@@ -661,7 +661,7 @@ P:NPC {
       },
       choices = {
         { text = "Good for him. The young should find their own colours.", next = "BACK", reply = "I told myself so when I sold him the cloth. Still, I'll not be dyeing anything purple, no matter who asks.", fx = { align = { order = -1 } } },
-        { text = "Traditions exist for reasons. Green suits a druid.", next = "BACK", reply = "They do, and I've no quarrel with green, it's served the Circle well for ten thousand years. But the young never listen to tradition until they're old themselves.", fx = { align = { order = 1 } } },
+        { text = "Traditions exist for reasons. Green suits a druid.", next = "BACK", reply = "Green's served the Circle well for ten thousand years, and I've no quarrel with it. But the young never listen to tradition until they're old themselves.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
         { id = "ro_default", text = "Bear claws, swamp water, the lake trial, moonwell stains, and an astonishing amount of honey. A druid's robe lives a hard life, and I'm the one who has to sell them the thread to mend it." },
       },
       choices = {
-        { text = "Why honey, of all things?", next = "honey" },
+        { text = "Honey, of all things?", next = "honey" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "What's in these elixirs?", next = "elixirs" },
-        { text = "Why travel all over with a cart?", next = "cart" },
+        { text = "A cart? Wouldn't a shop be easier?", next = "cart" },
         { text = "You sell to both sides?", next = "sides" },
         { text = "Where'd a peddler learn to teach weapons?", next = "weapons" },
         { text = "What's Gadgetzan like?", next = "gadgetzan" },
@@ -110,7 +110,7 @@ P:NPC {
     gadgetzan = {
       lines = { { id = "gz_default", text = "Hot, sandy, loud and run by the best-paid guards in Kalimdor, and you'll never meet a nicer bunch of crooks. Everybody's sellin', everybody's buyin', and the Bruisers make sure nobody shoots anybody inside the walls, which is a real comfort when you're carryin' fireworks." } },
       choices = {
-        { text = "Why leave a town like that?", next = "gadgetzan_leave" },
+        { text = "You left a town like that? Whatever for?", next = "gadgetzan_leave" },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "gadgetzan" } } },
       },
     },

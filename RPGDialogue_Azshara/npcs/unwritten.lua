@@ -35,7 +35,7 @@ P:NPC {
     },
     x8_water2 = {
       lines = {
-        { id = "x8_water2_1", text = "I do, because nobody else wanted to, and because the sick need it first. Patrick backs me when the bosun grumbles, and Lindros takes his share without a word of thanks, which I've decided to count as a small mercy rather than an insult." },
+        { id = "x8_water2_1", text = "Me, because nobody else wanted to, and because the sick need it first. Patrick backs me when the bosun grumbles, and Lindros takes his share without a word of thanks, which I've decided to count as a small mercy rather than an insult." },
       },
       choices = {
         { text = "Fair rationing is its own kind of healing.", next = "BACK", reply = "I hadn't thought of it that way, but I'll hold on to it tonight. Thank you." },
@@ -105,7 +105,7 @@ P:NPC {
         { text = "Where did you learn to heal?", next = "xlearn" },
         { text = "I'm a priest. Let me help with the wounded.", next = "xpriest", when = { class = "PRIEST" } },
 
-        { text = "Why did you come to Azshara?", next = "why" },
+        { text = "What brought you to Azshara?", next = "why" },
         { text = "How are the wounded?", next = "wounded" },
         { text = "What keeps you going, out here?", next = "w_going" },
         { text = "How are you keeping everyone fed and watered?", next = "x8_water" },
@@ -233,7 +233,7 @@ P:NPC {
         { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Good, a strong arm and a steady head. We need both. Watch the waterline with me, if you've a moment." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I need to keep my eyes on the water." },
+        { id = "h_again", text = "Talk if you like, but I need to keep my eyes on the water." },
         { id = "h_again2", text = "Listening and watching at once is half my job, friend." },
       },
       choices = {
@@ -253,7 +253,7 @@ P:NPC {
     wreck = {
       lines = { { id = "wr_default", text = "Naga, singing in the dark, and then the hull split open. The captain got most of us ashore, but the naga still come up the beach at night to see who's left." } },
       choices = {
-        { text = "Then we strike them before they strike again.", next = "BACK", reply = "Spoken like a soldier. I'll follow your lead, if you'll go.", fx = { align = { honor = 1 } } },
+        { text = "Then we strike them before they strike again.", next = "BACK", reply = "Then we strike first. I'll follow your lead, if you'll go.", fx = { align = { honor = 1 } } },
         { text = "Better to hold the camp and wait for rescue.", next = "BACK", reply = "That's my thinking too. Our first duty is to the living.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -278,7 +278,7 @@ P:NPC {
       },
       choices = {
         { text = "Gentleness is strength.", next = "BACK", fx = { align = { light = 1 } }, reply = "I hope so. It's the only strength I've got that the naga can't take." },
-        { text = "Watch him closely instead.", next = "BACK", fx = { align = { light = -1 } }, reply = "I do, both ways. Being gentle doesn't mean being blind." },
+        { text = "Watch him closely instead.", next = "BACK", fx = { align = { light = -1 } }, reply = "Both ways. Being gentle doesn't mean being blind." },
         { text = "Let me ask you about something else, Patrick.", next = "BACK" },
       },
     },
@@ -350,7 +350,7 @@ P:NPC {
     xnaga = {
       lines = { { id = "xnaga_default", text = "That they were Highborne once, the Queen's own court, and the sea changed them. Their sorceresses still wield magic I'd give my right hand to study. Patrick thinks that's madness. Is it?" } },
       choices = {
-        { text = "Some knowledge isn't worth the hand.", next = "BACK", reply = "Spoken like a paladin. How dull.", fx = { align = { order = 1 } } },
+        { text = "Some knowledge isn't worth the hand.", next = "BACK", reply = "A paladin's answer. How dull.", fx = { align = { order = 1 } } },
         { text = "No. Understanding them may be our best defense.", next = "BACK", reply = "Finally, a mind that isn't asleep.", fx = { align = { order = -1 } } },
       },
     },
@@ -377,7 +377,7 @@ P:NPC {
         { text = "What business does a mage have in Azshara?", next = "business" },
         { text = "The others don't trust you, you know.", next = "trust" },
         { text = "Who sent you here, really?", next = "ysent" },
-        { text = "Why don't you trust Patrick?", next = "ypatrick" },
+        { text = "You don't trust Patrick?", next = "ypatrick" },
         { text = "What did you see in Dalaran, before?", next = "w_dalaran" },
         { text = "Fine. Keep your secrets.", next = "END" },
       },
@@ -386,7 +386,7 @@ P:NPC {
       lines = { { id = "bu_default", text = "Azshara is littered with the ruins of the Highborne, the greatest arcanists this world has known. Any mage worth the name would want to see them, wouldn't you agree?" } },
       choices = {
         { text = "Knowledge is worth the risk.", next = "BACK", reply = "Finally, someone sensible.", fx = { align = { light = -1 } } },
-        { text = "The Highborne's magic destroyed the world. Leave it buried.", next = "BACK", reply = "Spoken like someone who has never read a page of it.", fx = { align = { light = 1 } } },
+        { text = "The Highborne's magic destroyed the world. Leave it buried.", next = "BACK", reply = "You have never read a page of it, I take it.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -514,7 +514,7 @@ P:NPC {
         { id = "h_again2", text = "Stay a while, child; the night is long." },
       },
       choices = {
-        { text = "Why stand here, among these ruins?", next = "ruins" },
+        { text = "What keeps you here, among these ruins?", next = "ruins" },
         { text = "What does the festival mean to you?", next = "festival" },
         { text = "You watch the stars very closely.", next = "stars" },
         { text = "Are these the ruins of Queen Azshara's realm?", next = "queen", when = { race = "NightElf" } },
@@ -550,7 +550,7 @@ P:NPC {
       choices = { { text = "That's a lovely way to pass the night.", next = "BACK" } },
     },
     queen = {
-      lines = { { id = "q_default", text = "They are, and her name still sits on this land like a curse. We do not speak it lightly, child, and you would do well not to either." } },
+      lines = { { id = "q_default", text = "Her realm, yes, and her name still sits on this land like a curse. We do not speak it lightly, child, and you would do well not to either." } },
       choices = { { text = "I'll remember.", next = "BACK" } },
     },
     w_queen = {
@@ -625,7 +625,7 @@ P:NPC {
         { id = "yh_gnome", when = { race = "Gnome" }, text = "A gnome! Come look at my rotor coupling, would you? I swear she rattles at altitude and I can't find why." },
         { id = "yh_hunter", when = { class = "HUNTER" }, text = "A hunter! Keep that pet clear of Fizzle's rotor, would you? Last wolf that sniffed her lost the tip of its tail, and it's never forgiven me." },
       },
-      again = { { id = "h_again", text = "Anything else? I've a long flight home." } },
+      again = { { id = "h_again", text = "Quick, if there's more; I've a long flight home." } },
       choices = {
         { text = "What brings a dwarf pilot this far?", next = "why" },
         { text = "Is flying that thing safe?", next = "safe" },
@@ -654,7 +654,7 @@ P:NPC {
       },
     },
     maps = {
-      lines = { { id = "ma_default", text = "I do, from the air, with a pencil in my teeth and one hand on the stick. Half the coast's not on any chart in Ironforge yet, and the half that is, I drew wrong the first time." } },
+      lines = { { id = "ma_default", text = "Me, from the air, with a pencil in my teeth and one hand on the stick. Half the coast's not on any chart in Ironforge yet, and the half that is, I drew wrong the first time." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     satyrs = {
@@ -681,7 +681,7 @@ P:NPC {
         { id = "w_crash_default", text = "Into the Bay of Storms, two summers back, when a gust came off the cliffs and flipped me tail over goggles. I swam to shore holding the propeller, because a dwarf doesnae leave his propeller, and a naga watched me the whole way without lifting a finger." },
       },
       choices = {
-        { text = "Why didn't it attack?", next = "w_crash2" },
+        { text = "It didn't attack you? How did you manage that?", next = "w_crash2" },
         { text = "You saved the propeller?", next = "w_crash2" },
       },
     },

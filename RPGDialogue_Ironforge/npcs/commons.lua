@@ -46,7 +46,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Display it? I'd build it a hall! Mind ye, the Senate's old guard would call it a Wildhammer curio an' want it in the back, behind the Titan carvings, where it couldnae embarrass anyone. History's no' kind tae new things, but it's always interested in them." } },
       choices = {
-        { text = "Put it in the back. The Titan relics deserve the place of honour.", next = "BACK", reply = "Spoken like the old guard, an' they'd be glad o' ye, though I'd still want it somewhere folk could see it without a lantern.", fx = { align = { order = 1 } } },
+        { text = "Put it in the back. The Titan relics deserve the place of honour.", next = "BACK", reply = "The old guard would be glad o' ye, though I'd still want it somewhere folk could see it without a lantern.", fx = { align = { order = 1 } } },
         { text = "Put it in front. Ironforge should see what it's ignored.", next = "BACK", reply = "Ha, now ye're talkin' my language, an' I'll put it right by the door, where every senator has tae walk past it on the way in.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "A few, aye: a cracked censer from the old chapel by the Great Forge, an' a prayer-stone some explorer dug out o' Uldaman wi' runes nobody can read. I'll confess I like the stone better, for it's a mystery, an' I've never met a mystery I didnae want tae put in a case." } },
       choices = {
         { text = "Holy things belong where people can kneel before them, Curator.", next = "BACK", reply = "Ye may be right. If ye know a chapel that would have them, I'd be glad tae send them home.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A relic's a relic. Behind glass is as good a place as any.", next = "BACK", reply = "I tell myself so, but I'll admit I sometimes catch the old priests prayin' at the glass when they think I'm no' lookin'.", fx = { align = { light = -1 } } },
+        { text = "A relic's a relic. Behind glass is as good a place as any.", next = "BACK", reply = "Glass keeps the dust off, right enough, but I'll admit I sometimes catch the old priests prayin' at it when they think I'm no' lookin'.", fx = { align = { light = -1 } } },
         { text = "Let's see the rest of the hall.", next = "BACK" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
         { text = "Which pieces in the museum belonged to warriors, Curator?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Have you ever kept relics of faith in the museum, Curator?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Whose gauntlet is that by the north wall, Curator?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why must my companion wait by the door, Curator?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "My companion has to wait by the door, Curator?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Would the museum ever display a shaman's totem, Curator?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "What's the best find a company ever brought you?", next = "xpt_thorius", when = { party = true } },
         { text = "Another time, Curator.", next = "END" },
@@ -419,7 +419,7 @@ P:NPC {
         { id = "ti_default", key = true, text = "An old work on the titans, the makers the Explorers' League keeps findin' traces of in Uldaman an' elsewhere. There was a copy in the Monastery library in Tirisfal, an' as far as I know, it's still there." },
       },
       choices = {
-        { text = "Why does Ironforge want it?", next = "titans_why" },
+        { text = "What does Ironforge want with it?", next = "titans_why" },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "uldaman", "explorers_league" } } },
       },
     },
@@ -681,7 +681,7 @@ P:NPC {
         { id = "h_again2", text = "Very well; I'll listen for a minute more." },
       },
       choices = {
-        { text = "Why does that trouble a historian so much?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "Why do books matter so much to a historian, Karnik?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You look deep in some work, Historian.", next = "work" },
         { text = "Tell me about Hammertoe Grez.", next = "hammertoe" },
         { text = "Who threatens your work in Uldaman?", next = "shadowforge" },
@@ -690,7 +690,7 @@ P:NPC {
         { text = "I hear spirits too, historian. Through the earth.", next = "k_shaman", when = { race = "Dwarf", class = "SHAMAN" } },
         { text = "What do you hope a mage would see in the Uldaman tablets?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Does a historian have opinions about my sort, Karnik?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why would the League need warriors more than scholars?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Does the League really need warriors more than scholars?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Does the Explorers' League ever need hunters, Historian?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What would you have a paladin do about the Shadowforge?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would you buy relics from a rogue, Historian?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -1024,7 +1024,7 @@ P:NPC {
     },
     advisor_power = {
       lines = {
-        { id = "ap_default", text = "It is, an' I don't forget it. I use the King's name only where he'd use it himself, an' if ever I'm wrong, he'll tell me, loudly, in front o' everyone." },
+        { id = "ap_default", text = "I don't forget it. I use the King's name only where he'd use it himself, an' if ever I'm wrong, he'll tell me, loudly, in front o' everyone." },
       },
       choices = {
         { text = "A king needs trusted hands to act for him.", next = "BACK", reply = "I try tae be worthy o' the trust, though the King has a way o' remindin' me how heavy it is.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -1190,7 +1190,7 @@ P:NPC {
       },
       choices = {
         { text = "They rebuild every time. That's worth admiring, Grand Mason.", next = "BACK",
-          reply = "It is, it is! I'll admit there's nobody on this world better at startin' over, an' maybe that's the trick o' livin' short.",
+          reply = "Oh, it is, it is! I'll admit there's nobody on this world better at startin' over, an' maybe that's the trick o' livin' short.",
           fx = { align = { order = 1 }, opinion = { humans = "respect" } } },
         { text = "A people who won't pay their masons don't deserve stone.", next = "BACK",
           reply = "Ha! Now ye sound like the Stonemasons' Guild, an' I'll no' say they're wrong, though I'll no' say it near a Stormwind envoy either.",
@@ -1347,7 +1347,7 @@ P:NPC {
         { text = "Who steals granite, Grand Mason?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Could magic not help with the memorial?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Whose names have you been carving, Grand Mason?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why would a hunter make a good mason?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "What could a hunter bring to masonry?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the families ask for prayers carved on the memorials?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "There must be paladins among the names you've carved.", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would my little companion really harm your granite, Grand Mason?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -1362,7 +1362,7 @@ P:NPC {
         { id = "st_default", text = "Grain, an' weight, an' how it sings when ye tap it. Alterac granite rings like a bell, an' Dun Morogh stone thuds like a dwarf fallin' off a stool, an' each has its uses." },
       },
       choices = {
-        { text = "Why go so far for granite?", next = "stone_far" },
+        { text = "Your granite comes all the way from Alterac?", next = "stone_far" },
         { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -1547,7 +1547,7 @@ P:NPC {
         { id = "xmage_default", text = "Can a portal show ye Dun Morogh's peaks? It cannae, an' I'd say that's half the reason tae travel at all. A portal takes ye tae three cities an' no further, an' my birds will take ye anywhere there's a roost." },
       },
       choices = {
-        { text = "The view's worth the ride, Gryth.", next = "BACK", reply = "It is, an' ye'll never forget it, for there's nothin' like Dun Morogh's peaks at dawn from the back o' a gryphon.", fx = { align = { order = 1 } } },
+        { text = "The view's worth the ride, Gryth.", next = "BACK", reply = "Ye'll never forget it, for there's nothin' like Dun Morogh's peaks at dawn from the back o' a gryphon.", fx = { align = { order = 1 } } },
         { text = "Speed matters more than views.", next = "BACK", reply = "Fair enough, but a portal never took anybody tae Thelsamar, so ye'll be back on my birds sooner or later.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
@@ -1586,7 +1586,7 @@ P:NPC {
         { text = "How do your gryphons stand the heat of the Forge?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Your riders must come back wounded often, Gryth.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Have your gryphons ever flown paladins into battle?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why fly a gryphon when I can teleport, Gryth?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What does a gryphon offer someone who can teleport, Gryth?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do your gryphons ever sense a storm before you do, Gryth?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Farewell, Gryth.", next = "END" },
       },
@@ -1774,7 +1774,7 @@ P:NPC {
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "What is the Hidden Circle?", next = "circle" },
-        { text = "Why do the guards have trouble with you?", next = "guards" },
+        { text = "What's the trouble between you and the guards?", next = "guards" },
         { text = "The King's guards were muttering about some heist.", next = "heist", when = { any = { { questActive = TODO_QUEST("Kingly Shakedown") }, { questDone = TODO_QUEST("Kingly Shakedown") } } } },
         { text = "What does the Circle want from me now?", next = "k_rogue", when = { class = "ROGUE" } },
         { text = "The Forlorn Cavern seems to be up to something, Blackbeard.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -1783,7 +1783,7 @@ P:NPC {
         { text = "Do hunters and rogues ever work together, Blackbeard?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your rogues ever need a priest, Blackbeard?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Why shouldn't a paladin turn your Circle over to the guards?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would the Hidden Circle want anything from a druid?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "What could the Hidden Circle want from a druid?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Does the stone down here tell secrets, Hulfdan?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll keep your secret.", next = "END" },
       },

@@ -85,7 +85,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think about them every time I write a trophy into the book. A hunter honors his quarry by taking it clean, and if the spirits mind, they've never said so to me." } },
+      lines = { { id = "xdsham_default", text = "They cross my mind every time I write a trophy into the book. A hunter honors his quarry by taking it clean, and if the spirits mind, they've never said so to me." } },
       choices = {
         { text = "A hunt with rules honors the beast. I'll hunt as you do.", next = "BACK", reply = "Welcome at my fire, shaman, and I'll show you how to read the trails. Clean and fair, and the spirits can come and check my work.", fx = { align = { order = 1 } } },
         { text = "Beasts aren't trophies, Hemet. The spirits want them free.", next = "BACK", reply = "Free to eat the next traveller, aye, and the spirits can explain that to his widow. I'll not quarrel with you, but I'll not stop either.", fx = { align = { order = -1 } } },
@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I'd hunt with anyone who walks quiet and shoots fair, and I've no quarrel with the dead so long as they don't scare the cats. The Light's a strange companion on a hunt, but I'll take a steady hand over a pretty face any day." } },
       choices = {
-        { text = "Face the quarry fair. That's a paladin's way too.", next = "BACK", reply = "It is, and I'm glad to hear it from one of your kind. Walk quiet and face the cat, and you'll be welcome on any hunt of mine.", fx = { align = { honor = 1 } } },
+        { text = "Face the quarry fair. That's a paladin's way too.", next = "BACK", reply = "Glad to hear it from one of your kind. Walk quiet and face the cat, and you'll be welcome on any hunt of mine.", fx = { align = { honor = 1 } } },
         { text = "A clean kill is a kill. Fair doesn't come into it.", next = "BACK", reply = "Fair comes into everything out here, friend, or you're just a butcher with a gun. I'll take the clean kill, but I want it fair as well.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "It's use, aye, but it's no sport. I watched a mage freeze a tiger once and then stroll up to it like it was a statue, and there's no glory in that, only a cold cat and a smug mage." } },
       choices = {
-        { text = "A fair fight's the only fight worth having.", next = "BACK", reply = "Spoken like a true hunter, and I'm proud to hear it. The tiger deserves its chance, and so do you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A fair fight's the only fight worth having.", next = "BACK", reply = "Now that's a hunter's creed, and I'm proud to hear it. The tiger deserves its chance, and so do you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A dead tiger's a dead tiger. Glory doesn't skin it.", next = "BACK", reply = "No, but it makes a poor story in the book, and the book's what lasts. Skin it if you like, I'll not be writing it down.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -248,7 +248,7 @@ P:NPC {
         { id = "hnt_pet", when = { pet = { type = "Beast" } }, text = "Like your {pet}, you mean? I've thought about it on long nights, and I haven't the patience, for a tamed beast is a friend for life and I've only ever known how to be its enemy. You've chosen the harder road, and I'll not pretend otherwise." },
       },
       choices = {
-        { text = "A beast at your side beats one on your wall.", next = "BACK", reply = "It does, I'll grant you, and I'd say so in the book if Barnil let me. But the wall doesn't need feeding.", fx = { align = { light = 1 } } },
+        { text = "A beast at your side beats one on your wall.", next = "BACK", reply = "Can't argue, and I'd say so in the book if Barnil let me. But the wall doesn't need feeding.", fx = { align = { light = 1 } } },
         { text = "A trophy is honest. A tamed beast never chose you.", next = "BACK", reply = "Ha! Now there's a hunter after my own heart, though I'd not say that in front of Ajeck.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Hemet.", next = "BACK" },
       },
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "hne_default", text = "Seen it, aye, on a hunter who came through on his way to the Blackrock spire, and he'd pulled the pieces off things in Scholomance and Stratholme that I'll not describe at supper. Fine mail, and he moved in it like it was leather, but I'll keep my old coat and my rifle." } },
       choices = {
         { text = "I mean to wear the whole set one day.", next = "BACK", reply = "Then come back in it and let Barnil sketch you for the book, for he's run out of tigers to draw.", fx = { trait = { brave = 1 } } },
-        { text = "A good coat and a true rifle are enough.", next = "BACK", reply = "Spoken like a hunter, and I'll pour you one for it.", fx = { affinity = 1 } },
+        { text = "A good coat and a true rifle are enough.", next = "BACK", reply = "Ha! I'll pour you one for that.", fx = { affinity = 1 } },
       },
     },
     hn_dwarf = {
@@ -456,7 +456,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "I've stood my ground with a pack of raptors coming through the brush, and you're not half so quick nor so hungry. Sit down before you embarrass yourself." },
-        { id = "f2", text = "You'll not frighten me in my own camp, for I've a rifle, a steady hand and a lifetime of things far uglier than you glaring at me. Try that on the trolls and see how you fare." },
+        { id = "f2", text = "Frighten me in my own camp? I've a rifle, a steady hand and a lifetime of things far uglier than you glaring at me. Try that on the trolls and see how you fare." },
       },
     },
   },
@@ -524,7 +524,7 @@ P:NPC {
       { id = "am_rival", when = { grudge = "rival" }, text = "Stop doing Kebok's fetching, and I'll stop counting you as one of his. It's as simple as that." },
     },
     spite = {
-      { id = "sp1", text = "I think you're the sort who'd shoot a tiger in its sleep and call it sport. I'd not put your name in my book if you were the last hunter alive." },
+      { id = "sp1", text = "Anyone who'd shoot a tiger in its sleep and call it sport has no place in my book, and I'd not put your name there if you were the last hunter alive." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you're a butcher with a bow, and the jungle will remember you for it. It always does, sooner or later." },
     },
     knows = {
@@ -747,7 +747,7 @@ P:NPC {
         { text = "Nesingwary must be hard to impress, Barnil.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "I'll look for the pages.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") } }, fx = { affinity = 2 } },
         { text = "You miss a fight? I'm a warrior, so spar with me.", next = "k_warrior", when = { class = "WARRIOR" } },
-        { text = "Why are the pages of Nesingwary's book loose, Barnil?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "What happened to the pages of Nesingwary's book, Barnil?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Why won't Nesingwary move the book indoors, Barnil?", next = "xmage", when = { class = "MAGE" } },
         { text = "What does the master think of the Forsaken, Barnil?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Does Nesingwary's book have room for a dwarf shaman?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -805,7 +805,7 @@ P:NPC {
       },
       choices = {
         { text = "Come with me next time.", next = "fight_offer", fx = { affinity = 1, trait = { generous = 1 } } },
-        { text = "The camp needs you here.", next = "BACK", reply = "It does, an' I'll stay as long as it does. A soldier knows where he's needed, even when he'd rather be elsewhere.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "The camp needs you here.", next = "BACK", reply = "Aye, an' I'll stay as long as it does. A soldier knows where he's needed, even when he'd rather be elsewhere.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "You should fight where you choose, not where you're posted.", next = "BACK", reply = "Ach, ye sound like a young {g:man|woman} wi' no sergeant tae shout at ye. I chose this post, friend, an' I'll stand at it.", fx = { align = { order = -1 } } },
       },
     },
@@ -889,7 +889,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "It could, but I won't let it, because my father took his tigers with patience and a bow. If I find Sin'Dall with a spell, I'll have found him, but I won't have earned him, and that matters to me more than it ought to." } },
       choices = {
         { text = "Then earn him the way your father did.", next = "BACK", reply = "I will, or I'll die trying, which is probably what he'd have said too. He never once used a trick on a cat he respected.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A kill is a kill. I'd use every trick I had.", next = "BACK", reply = "You'll never know what my father knew, and I pity you a little for it. Use your tricks on the young ones, not on him.", fx = { align = { honor = -1 } } },
+        { text = "A kill is a kill. I'd use every trick I had.", next = "BACK", reply = "My father knew something you never will, and I pity you a little for it. Use your tricks on the young ones, not on him.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -971,12 +971,12 @@ P:NPC {
         { text = "Tracking a tiger must take a deal of patience.", next = "track" },
         { text = "Want to compare bows?", next = "bows", when = { class = "HUNTER" } },
         { text = "What if one of the cats you hunt is a druid?", next = "druid", when = { class = "DRUID" } },
-        { text = "Why are you so set on taking Sin'Dall, Ajeck?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "What draws you to Sin'Dall, Ajeck?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you hunt Sin'Dall with a warrior beside you, Ajeck?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Would you take a paladin on the hunt for Sin'Dall, Ajeck?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'll hunt with you.", next = "END", fx = { affinity = 2, trait = { brave = 1 } } },
         { text = "Darkspear hunters track tigers too, Ajeck.", next = "k_troll", when = { race = "Troll" } },
-        { text = "Why won't you let anyone else take Sin'Dall, Ajeck?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "You won't let anyone else take Sin'Dall, Ajeck?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "I've heard Sin'Dall can smell demons, Ajeck.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Why not tame Sin'Dall instead of killing him?", next = "aj_tame", when = { class = "HUNTER" } },
         { text = "How do you survive when a tiger turns on you?", next = "aj_feign", when = { class = "HUNTER", minLevel = 30 } },
@@ -1159,7 +1159,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest danger beats false friends. You chose well.", next = "BACK", reply = "I did, and I sleep better for it, even with the panthers coughing outside the tent. One walked past my boots last week and didn't so much as ask my rank.", fx = { align = { honor = 1 } } },
-        { text = "Nobles are prey too, if you know how to hunt them.", next = "BACK", reply = "They are, and I hunted a few myself in the House, though only with words. It never gave me the satisfaction of a clean shot.", fx = { align = { honor = -1 } } },
+        { text = "Nobles are prey too, if you know how to hunt them.", next = "BACK", reply = "I hunted a few myself in the House, though only with words. It never gave me the satisfaction of a clean shot.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1186,7 +1186,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I left Stormwind's court for the jungle and found the panthers more honest than the people I left behind. A rogue tells you plainly what he wants; a noble smiles at you while he takes it." } },
       choices = {
         { text = "Honesty is rare. You were right to leave.", next = "BACK", reply = "I was, and I'm glad someone outside the court sees it. Half my old colleagues still think I came to Stranglethorn on a dare.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A smile is a tool. Nobles use theirs well.", next = "BACK", reply = "They do, and I used mine as well as any of them, to my shame. I'd like to think I've forgotten how.", fx = { align = { honor = -1 } } },
+        { text = "A smile is a tool. Nobles use theirs well.", next = "BACK", reply = "I used mine as well as any of them, to my shame. I'd like to think I've forgotten how.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Sir Erlgadin.", next = "BACK" },
       },
     },
@@ -1240,11 +1240,11 @@ P:NPC {
         { text = "My family sits in that House.", next = "noble", when = { origin = "human_minor_noble" } },
         { text = "The Defias drove my family off our farm.", next = "farmhand", when = { origin = "human_westfall_farmhand" } },
         { text = "Did Stormwind's nobles treat their soldiers poorly, Sir Erlgadin?", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why are panthers better company than nobles, Sir Erlgadin?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "Are panthers really better company than nobles, Sir Erlgadin?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "I'll hunt panthers.", next = "END", fx = { affinity = 2 } },
         { text = "A paladin doesn't walk away from his post, Sir.", next = "k_paladin", when = { class = "PALADIN" } },
-        { text = "Why do you miss rogues more than nobles, Sir Erlgadin?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why didn't you trust the court's mages, Sir Erlgadin?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Do you truly miss rogues more than nobles, Sir Erlgadin?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "You never trusted the court's mages, Sir Erlgadin?", next = "xmage", when = { class = "MAGE" } },
         { text = "This camp must need to take a good many panthers, Sir Erlgadin.", next = "xdruid", when = { class = "DRUID" } },
         { text = "Would Stormwind's nobles fear a dwarf shaman, Sir Erlgadin?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Not many humans hunt with a beast at their side.", next = "er_human", when = { race = "Human", class = "HUNTER" } },
@@ -1368,7 +1368,7 @@ P:NPC {
       choices = {
         { text = "You should have stayed and fought them.", next = "BACK", reply = "Perhaps I should have, and some nights I think so. But I'd lost the stomach for it, and a man without stomach wins nothing in that hall.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Some benches deserve to stay empty.", next = "BACK", reply = "Some do, and mine's one of them. Let it gather dust, and let them wonder why.", fx = { align = { order = -1 }, affinity = 2 } },
-        { text = "Why did you leave the House of Nobles?", next = "nobles" },
+        { text = "What made you leave the House of Nobles?", next = "nobles" },
       },
     },
   },

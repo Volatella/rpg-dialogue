@@ -34,7 +34,7 @@ P:NPC {
   nodes = {
     x8_fel = {
       lines = {
-        { id = "x8_fel_1", text = "I do, little one, the way a living tree feels a beetle boring into its heartwood. The fel has a sound to it, a thin hum like an insect in the ear, and when the corrupted beasts come near, it grows loud enough that I can barely hear the wind." },
+        { id = "x8_fel_1", text = "Every time, little one, the way a living tree feels a beetle boring into its heartwood. The fel has a sound to it, a thin hum like an insect in the ear, and when the corrupted beasts come near, it grows loud enough that I can barely hear the wind." },
         { id = "x8_fel_2", when = { class = "WARLOCK" }, text = "I do, little one, and I feel it on you as well, a thin hum like an insect in the ear. I will not hold it against you, for you are leading me home, but I would be lying if I said it did not ache." },
       },
       choices = {

@@ -96,7 +96,7 @@ P:NPC {
         { id = "cp_default", text = "Boil the meat off, dry the claw in the sun for three days, then grind the inside edge on beach stone till it bites your thumb. I've become quick at it, so your weapon won't take long once you bring the claws." },
       },
       choices = {
-        { text = "Using every part of the kill is good sense.", next = "BACK", reply = "It is, and every orc of the old clans knew it. The swamp gives little enough; waste nothing it gives.", fx = { align = { order = 1 } } },
+        { text = "Using every part of the kill is good sense.", next = "BACK", reply = "The old clans knew it, every orc of them. The swamp gives little enough; waste nothing it gives.", fx = { align = { order = 1 } } },
         { text = "Seems a lot of work. Steel's simpler.", next = "BACK", reply = "Simpler, aye, until the steel rusts in a week. A claw doesn't rust, and a murloc knows the shape of it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
         { id = "ca_default", text = "Katar runs the patrols, and he hates the sea more than anything alive, which makes him good at his job and terrible at supper. The rest are louts, mostly, but they're our louts." },
       },
       choices = {
-        { text = "Why does Katar hate the sea?", next = "camp_katar" },
+        { text = "What has Katar got against the sea?", next = "camp_katar" },
         { text = "Who supplies the camp from Stonard?", next = "camp_dar" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -170,7 +170,7 @@ P:NPC {
         { id = "xs_default", text = "A smith! Then look here: you grind the claw from the inside, never the outside, or the edge splits along the grain. Stonard's smiths laughed at me for using claws until they saw what they could do." },
       },
       choices = {
-        { text = "Good craft is good craft, whatever it's made from.", next = "BACK", reply = "It is, and you're the first smith who's said so without laughing. Come back and I'll show you the grinding.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Good craft is good craft, whatever it's made from.", next = "BACK", reply = "You're the first smith who's said so without laughing. Come back and I'll show you the grinding.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'll stick to proper steel, thanks.", next = "BACK", reply = "Suit yourself, but steel rusts on this beach before supper. Come back when your blade's orange.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

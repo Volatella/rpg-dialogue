@@ -94,7 +94,7 @@ P:NPC {
         { text = "Did our people always trade this way?", next = "xnelf", when = { race = "NightElf" } },
         { text = "What happens to lots that never sell?", next = "w_unsold" },
         { text = "Tell me about Cazarez.", next = "x5_cazarez" },
-        { text = "Why does the house take a deposit at all?", next = "x5_fee" },
+        { text = "Must the house take a deposit at all?", next = "x5_fee" },
         { text = "Good day, Auctioneer.", next = "END" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
         { id = "w_unsold2_w1", when = { class = "WARRIOR" }, text = "You fight for a living, so you will understand why I keep it a little longer than the rule allows. I would rather break a rule than her hope." },
       },
       choices = {
-        { text = "Keep it a while longer.", next = "BACK", fx = { align = { order = -1 } }, reply = "I think I shall. The rule can be patient with me this once." },
+        { text = "Keep it a while longer.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then I shall. The rule can be patient with me this once." },
         { text = "A rule kept is a rule trusted.", next = "BACK", fx = { align = { order = 1 } }, reply = "You are right, and that is why it troubles me. I will send it on at the new moon." },
         { text = "I hope she comes for it.", next = "BACK" },
       },
@@ -282,7 +282,7 @@ P:NPC {
     },
     go_correct = {
       lines = {
-        { id = "go_correct_1", text = "I do, every evening, and he thanks me for it as if I had given him a gift. I do not mind, for his talk brings in buyers and my columns keep them, and the house prospers from both." },
+        { id = "go_correct_1", text = "Every evening, and he thanks me for it as if I had given him a gift. I do not mind, for his talk brings in buyers and my columns keep them, and the house prospers from both." },
       },
       choices = {
         { text = "A good partnership, then.", next = "BACK" },
@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "Numbers are the more honest company.", next = "BACK", reply = "You understand me, then, which I did not expect before noon.", fx = { align = { order = 1 } } },
-        { text = "People are worth the trouble of the puzzle.", next = "BACK", reply = "Cazarez says the same. He is often late with his tallies.", fx = { align = { order = -1 } } },
+        { text = "People are worth the trouble of the puzzle.", next = "BACK", reply = "Though Cazarez is late with his tallies for exactly that reason.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -474,7 +474,7 @@ P:NPC {
         { id = "collect_default", text = "In here, in my head. I have never been further than Auberdine. But a human tells me about Stormwind's canals, and a gnome tells me about a city that was lost to poison, and I put each in its place. I have a very good map by now, and none of it is on paper." },
       },
       choices = {
-        { text = "Why not go and see it all yourself?", next = "collect2" },
+        { text = "Have you never wanted to see it all yourself?", next = "collect2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -534,7 +534,7 @@ P:NPC {
         { id = "w_bid_default", text = "A map, and a good one, of anywhere I have not been, which is everywhere. Last spring a human sold a sea chart of the coast of Stranglethorn, and I watched it go to a dwarf for nine silver and I have not stopped thinking about it." },
       },
       choices = {
-        { text = "Why not bid on it?", next = "w_bid2" },
+        { text = "Couldn't you bid on it yourself?", next = "w_bid2" },
         { text = "You'd never use a sea chart.", next = "w_bid2" },
       },
     },
@@ -638,7 +638,7 @@ P:NPC {
         { text = "A two-handed weapon demands discipline.", next = "BACK", reply = "It does. A two-handed blade punishes every lazy step, and it punishes them at once.", fx = { align = { order = 1 } } },
         { text = "A big weapon just needs a strong arm.", next = "BACK", reply = "Then hit yourself with it.", fx = { align = { order = -1 } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
-        { text = "Why would you ask what I'll do with it?", next = "why" },
+        { text = "You want to know what I'll do with it?", next = "why" },
         { text = "Do night elves use great blades much?", next = "use" },
         { text = "Who buys from you, these days?", next = "buys" },
         { text = "Watch my cut, then, and judge.", next = "xwar", when = { class = { "WARRIOR", "PALADIN" } } },
@@ -851,7 +851,7 @@ P:NPC {
     },
     contempt2 = {
       lines = {
-        { id = "contempt2_default", text = "I do, naturally. But I shall admit this to a stranger. When the Sentinels came to buy for Ashenvale, they bought from all three of us and in nearly equal measure. So perhaps a war needs every kind of fool. What do you favour?" },
+        { id = "contempt2_default", text = "Why, I have, naturally. But I shall admit this to a stranger. When the Sentinels came to buy for Ashenvale, they bought from all three of us and in nearly equal measure. So perhaps a war needs every kind of fool. What do you favour?" },
       },
       choices = {
         { text = "Speed. A quick blade decides the fight.", next = "BACK", reply = "A person of sense! Stand there where Ealyshia can hear you say it.", fx = { affinity = 1 } },
@@ -878,7 +878,7 @@ P:NPC {
     },
     judge = {
       lines = {
-        { id = "judge_default", text = "I do, and I am seldom wrong. A notched edge that has never been honed tells me that its owner is lazy. One honed to a razor that has never met a bone tells me they are vain. Yours has been used and cared for in fair proportion. I have no complaint to make." },
+        { id = "judge_default", text = "Always, and I am seldom wrong. A notched edge that has never been honed tells me that its owner is lazy. One honed to a razor that has never met a bone tells me they are vain. Yours has been used and cared for in fair proportion. I have no complaint to make." },
       },
       choices = {
         { text = "And what does your own blade say?", next = "judge2" },
@@ -978,7 +978,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more from the racks? I have plain steel and nothing fancy, which is how I like it." },
-        { id = "h_again2", text = "You'll get plain answers from me, as I give plain steel." },
+        { id = "h_again2", text = "Plain answers from me, as I give plain steel." },
         { id = "h_again3", text = "Yes, friend? Nothing fancy here, but ask." },
       },
       choices = {
@@ -1410,7 +1410,7 @@ P:NPC {
       },
       choices = {
         { text = "You were right. A tool is no sin by itself.", next = "BACK", reply = "So I think. It is the hand and the tree that make the difference.", fx = { align = { order = -1 } } },
-        { text = "She had a point. Symbols matter to a people.", next = "BACK", reply = "They do, and so I keep a quiet stall and hang no axe above the door.", fx = { align = { order = 1 } } },
+        { text = "She had a point. Symbols matter to a people.", next = "BACK", reply = "That is why I keep a quiet stall and hang no axe above the door.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1480,7 +1480,7 @@ P:NPC {
       },
       choices = {
         { text = "A tool is only as good as its wielder.", next = "BACK", fx = { align = { order = -1 } }, reply = "Just so. I say it to every matron who glares at my stall, and they never agree." },
-        { text = "Some weapons carry their history with them.", next = "BACK", fx = { align = { order = 1 } }, reply = "They do, and I remember it every time I hang one up. I simply sell them anyway." },
+        { text = "Some weapons carry their history with them.", next = "BACK", fx = { align = { order = 1 } }, reply = "I remember it every time I hang one up. I simply sell them anyway." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1540,7 +1540,7 @@ P:NPC {
         { text = "A weapon that doesn't draw blood is still a weapon.", next = "BACK", reply = "It is. A mace does its work through the armor, and the armor never notices until too late.", fx = { align = { light = 1 } } },
         { text = "Only blades matter in battle.", next = "BACK", reply = "Then go to Merelyssa.", fx = { align = { light = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
-        { text = "Why do the priestesses fight without an edge?", next = "edge" },
+        { text = "The priestesses fight without an edge?", next = "edge" },
         { text = "You know them by their staves?", next = "know" },
         { text = "How do you and Andrus divide the trade?", next = "andrus" },
         { text = "Which mace would the Temple choose for me?", next = "xpriest", when = { class = "PRIEST" } },
@@ -1813,7 +1813,7 @@ P:NPC {
         { id = "wood2_default", text = "By the league. I am told they burn what they do not build with. A stave of that wood holds four thousand years of rings, and they warm their hands at it. I try to remember that they do not know what it is. I do not always succeed." },
       },
       choices = {
-        { text = "Not knowing is no excuse. They should be stopped.", next = "BACK", reply = "I think so too, in my worse hours, and I have a good many of those lately.", fx = { align = { light = -1 } } },
+        { text = "Not knowing is no excuse. They should be stopped.", next = "BACK", reply = "In my worse hours I agree, and I have a good many of those lately.", fx = { align = { light = -1 } } },
         { text = "Ignorance can be taught. There's hope in that.", next = "BACK", reply = "You are more generous than I am this year. I shall try to borrow some of it.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1932,7 +1932,7 @@ P:NPC {
     },
     x5_mathy2 = {
       lines = {
-        { id = "x5_mathy2_default", text = "It is, and the best kind, since it blocks before the blow is ever struck. But a reputation can be lost in one bad night, and an oak shield cannot, so she carries both." },
+        { id = "x5_mathy2_default", text = "The best kind, since it blocks before the blow is ever struck. But a reputation can be lost in one bad night, and an oak shield cannot, so she carries both." },
       },
       choices = {
         { text = "Then let's both hope she never needs the oak.", next = "BACK" },
@@ -2144,7 +2144,7 @@ P:NPC {
         { text = "Mail is too heavy for elves.", next = "BACK", reply = "Then wear cloth.", fx = { align = { order = -1 } } },
         { text = "Show me your mail.", next = "BUSINESS" },
         { text = "You were a quartermaster?", next = "quarter" },
-        { text = "Why does it matter where I'm bound?", next = "bound" },
+        { text = "Does it matter where I'm bound?", next = "bound" },
         { text = "Who else sells armor on this terrace?", next = "others" },
         { text = "How do I keep mail quiet?", next = "xhunter", when = { class = { "HUNTER", "WARRIOR", "ROGUE" } } },
         { text = "What's wrong with mixing links?", next = "xdwarf", when = { race = { "Dwarf", "Human", "Gnome" } } },
@@ -2295,7 +2295,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Tell me who you mean to be seen by." },
       },
       choices = {
-        { text = "Cloth armor is graceful and practical.", next = "BACK", reply = "It is, and the priestesses have known it for ten thousand years. Steel is not the only way to be protected.", fx = { align = { order = 1 } } },
+        { text = "Cloth armor is graceful and practical.", next = "BACK", reply = "The priestesses have known it for ten thousand years. Steel is not the only way to be protected.", fx = { align = { order = 1 } } },
         { text = "Cloth is no protection at all.", next = "BACK", reply = "Then wear mail.", fx = { align = { order = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "Why ask what company I keep?", next = "company" },
@@ -2314,7 +2314,7 @@ P:NPC {
         { id = "vi_colours_1", text = "From the moon and the forest, mostly, silver and violet and deep green. The outlanders want brighter colours, red and gold, and I sell them those too, but I keep the kaldorei colours on the top shelf." },
       },
       choices = {
-        { text = "Why the top shelf?", next = "vi_shelf" },
+        { text = "The top shelf is kept for something special?", next = "vi_shelf" },
         { text = "I prefer the kaldorei colours myself.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -2357,7 +2357,7 @@ P:NPC {
     },
     armor = {
       lines = {
-        { id = "armor_default", text = "It is, of its own kind. It will not turn a blade, and I should never say that it would. But a close weave turns the wind and the damp, and a few of mine carry a small working from Taladan's bench besides. For one who fights from behind the line, to be able to move is to be safe." },
+        { id = "armor_default", text = "Of its own kind. It will not turn a blade, and I should never say that it would. But a close weave turns the wind and the damp, and a few of mine carry a small working from Taladan's bench besides. For one who fights from behind the line, to be able to move is to be safe." },
       },
       choices = {
         { text = "Taladan enchants for you?", next = "armor2" },
@@ -2421,7 +2421,7 @@ P:NPC {
         { id = "w_dress2_default", text = "Everyone dresses for someone, and I only make it deliberate. The priestess had good opinions all along; she simply needed the matrons to look up long enough to hear them. Cloth cannot make anyone wise, but it can make the wise harder to ignore." },
       },
       choices = {
-        { text = "Appearances do matter.", next = "BACK", fx = { align = { order = 1 } }, reply = "They do, for good or ill. I would rather they matter for good." },
+        { text = "Appearances do matter.", next = "BACK", fx = { align = { order = 1 } }, reply = "For good or ill. I would rather they matter for good." },
         { text = "People should be judged on deeds alone.", next = "BACK", fx = { align = { order = -1 } }, reply = "They should. Until they are, I shall keep selling grey." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2600,7 +2600,7 @@ P:NPC {
     },
     w_teach2 = {
       lines = {
-        { id = "w_teach2_default", text = "I do, and she would have laughed at me for it. My hands have done it only a few thousand times, which is not enough to stop checking. Trianna does not measure at all, which is why her robes are so interesting and mine are so correct." },
+        { id = "w_teach2_default", text = "Twice, and she would have laughed at me for it. My hands have done it only a few thousand times, which is not enough to stop checking. Trianna does not measure at all, which is why her robes are so interesting and mine are so correct." },
         { id = "w_teach2_w1", when = { profession = "Tailoring" }, text = "You sew yourself, so you will know the difference between a hand that is certain and a hand that only hopes. Measure until you stop hoping." },
       },
       choices = {
@@ -2680,8 +2680,8 @@ P:NPC {
         { id = "yl_good_1", text = "A strong seam, a good strap, and a closure that does not open when you are hanging upside down from a tree. Most bags have the first two, and few have the third, which is why I make my own." },
       },
       choices = {
-        { text = "Why would someone hang upside down?", next = "yl_upside" },
-        { text = "A strong seam is the heart of it.", next = "BACK", reply = "It is, and few understand that." },
+        { text = "Who would ever hang upside down?", next = "yl_upside" },
+        { text = "A strong seam is the heart of it.", next = "BACK", reply = "Few understand that." },
       },
     },
     yl_upside = {
@@ -2777,7 +2777,7 @@ P:NPC {
         { id = "w_pack_default", text = "A spare strap, a needle with waxed thread, two days' bread and one river stone from Lake Al'Ameth. The stone is the only thing in there that has no use at all, and so it is the only thing I would grieve to lose." },
       },
       choices = {
-        { text = "Why that stone?", next = "w_pack2" },
+        { text = "What's the story behind that stone?", next = "w_pack2" },
         { text = "I would have guessed more straps.", next = "w_pack2" },
       },
     },
@@ -2898,7 +2898,7 @@ P:NPC {
         { id = "where_default", text = "The Temple of the Moon lies south across the water, and you cannot miss it. The bank is the bear tree in the middle. The Cenarion Enclave is to the north, over the bridge, and you should lower your voice there. The Craftsmen's Terrace is across from us, and the Warrior's Terrace stands by the gate." },
       },
       choices = {
-        { text = "Why lower my voice in the Enclave?", next = "where2" },
+        { text = "I should lower my voice in the Enclave?", next = "where2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3281,7 +3281,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Keep your hands where I can see them, please." },
       },
       choices = {
-        { text = "Plain speech serves everyone.", next = "BACK", reply = "It does, and I will speak plainly: these vials are not toys, and I do not sell them to the careless.", fx = { align = { honor = 1 } } },
+        { text = "Plain speech serves everyone.", next = "BACK", reply = "Then I will speak plainly: these vials are not toys, and I do not sell them to the careless.", fx = { align = { honor = 1 } } },
         { text = "Poison is a coward's weapon.", next = "BACK", reply = "Then don't buy it.", fx = { align = { honor = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "How does a night elf come to sell poison?", next = "come" },
@@ -3379,7 +3379,7 @@ P:NPC {
         { id = "w_danger2_w1", when = { class = "ROGUE" }, text = "You are of this trade, so hear it from me: the poison you respect will never hurt you. It is the one you stop thinking about." },
       },
       choices = {
-        { text = "Caution saves lives.", next = "BACK", fx = { align = { order = 1 } }, reply = "It does, though it never earns any thanks. I have made my peace with that." },
+        { text = "Caution saves lives.", next = "BACK", fx = { align = { order = 1 } }, reply = "Though it never earns any thanks. I have made my peace with that." },
         { text = "Students should learn from their own mistakes.", next = "BACK", fx = { align = { order = -1 } }, reply = "They do. I would only like them to survive the lesson." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3440,7 +3440,7 @@ P:NPC {
         { text = "The druids' work is important.", next = "BACK", reply = "It is. I supply them gladly.", fx = { align = { light = 1 } } },
         { text = "Druids are slow and dreamy.", next = "BACK", reply = "They dream for us all.", fx = { align = { light = -1 } } },
         { text = "Show me your reagents.", next = "BUSINESS" },
-        { text = "Why call a reagent a promise?", next = "promise" },
+        { text = "A reagent can be a promise?", next = "promise" },
         { text = "What do the druids use most?", next = "most" },
         { text = "How is the Enclave, these days?", next = "enclave" },
         { text = "I have been raising the fallen often.", next = "xdruid", when = { class = { "DRUID", "PRIEST", "PALADIN" } } },
@@ -3508,7 +3508,7 @@ P:NPC {
     },
     most2 = {
       lines = {
-        { id = "most2_default", text = "It is, and each one is somebody who fell and was called back. So I cannot grudge them. But I gather the seeds myself, from the ironwoods at the foot of the Enclave, and those trees give only what they give. I have begun asking the students to bring back what they do not use, and a few of them do." },
+        { id = "most2_default", text = "Each one is somebody who fell and was called back. So I cannot grudge them. But I gather the seeds myself, from the ironwoods at the foot of the Enclave, and those trees give only what they give. I have begun asking the students to bring back what they do not use, and a few of them do." },
       },
       choices = {
         { text = "I'll return any I don't need.", next = "BACK", reply = "Thank you. The trees will not know of it, but I shall.", fx = { affinity = 1, trait = { generous = 1 } } },
@@ -3553,7 +3553,7 @@ P:NPC {
         { id = "w_self_default", text = "A single seed of the old forest, from a tree that stood in Ashenvale before the Sundering. It will never be planted, because there is no soil left that it remembers, and I keep it in a small wooden box behind the counter." },
       },
       choices = {
-        { text = "Why keep a seed you'll never plant?", next = "w_self2" },
+        { text = "You keep a seed you'll never plant?", next = "w_self2" },
         { text = "That seed must be very old.", next = "w_self2" },
       },
     },
@@ -3642,7 +3642,7 @@ P:NPC {
         { id = "x5_lysheana2_default", text = "Dozens. She refused one called the Shadow Thorns because there was already a Thorns in Stormwind, and another because the founder spelled Elune wrong on the charter. I think she enjoys it a little." },
       },
       choices = {
-        { text = "Rules keep things orderly.", next = "BACK", reply = "They do, and Lysheana keeps the rules.", fx = { align = { order = 1 } } },
+        { text = "Rules keep things orderly.", next = "BACK", reply = "Lysheana keeps the rules, and the rules keep the rest of us.", fx = { align = { order = 1 } } },
         { text = "She sounds like a petty tyrant.", next = "BACK", reply = "She is, and a fair one, and the two are not as different as you would think.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Ellaercia?", next = "BACK" },
       },
@@ -3660,7 +3660,7 @@ P:NPC {
         { text = "A tabard should show what a company stands for.", next = "BACK", reply = "It should. A company that cannot say in colour what it believes will not say it in battle either.", fx = { align = { honor = 1 } } },
         { text = "A tabard is just colours.", next = "BACK", reply = "Then pick any colours.", fx = { align = { honor = -1 } } },
         { text = "I'd like a tabard designed.", next = "BUSINESS" },
-        { text = "Why ask what a company has sworn?", next = "sworn" },
+        { text = "What has a company's oath to do with its emblem?", next = "sworn" },
         { text = "What makes an emblem good?", next = "good" },
         { text = "How do you three share the work?", next = "three" },
         { text = "Draw me the something better.", next = "xhuman", when = { race = "Human" } },
@@ -3685,7 +3685,7 @@ P:NPC {
         { id = "sworn2_default", text = "I send them away to decide. Some are offended by that. But I have seen companies break apart within a season because half of them thought that they had joined for glory and the other half for coin. If my question makes them have that quarrel a little early, I have done them a service." },
       },
       choices = {
-        { text = "You have. A banner should mean something.", next = "BACK", reply = "Lysheana says the same, across the room, and rather more sternly.", fx = { align = { order = 1 } } },
+        { text = "You have. A banner should mean something.", next = "BACK", reply = "Then I shall stitch it with care. A banner no one believes in is only a tablecloth on a pole.", fx = { align = { order = 1 } } },
         { text = "It's only cloth. Let them wear what they like.", next = "BACK", reply = "They may. I shall draw it, and take their coin, and think my own thoughts.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -3756,7 +3756,7 @@ P:NPC {
       },
       choices = {
         { text = "An emblem should tell the truth.", next = "BACK", fx = { align = { order = 1 } }, reply = "It should, and it should tell it to strangers at a distance, which is harder." },
-        { text = "A company's emblem is its own business.", next = "BACK", fx = { align = { order = -1 } }, reply = "It is, until they wear it where others must look at it." },
+        { text = "A company's emblem is its own business.", next = "BACK", fx = { align = { order = -1 } }, reply = "Its own, so long as they don't wear it where others must look at it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

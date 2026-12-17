@@ -157,7 +157,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Every day, and they think I don't notice. Young Shawn from the docks is the boldest of them, and I let him, because the lad's got nothing much and a stolen apple tastes better than a bought one." } },
       choices = {
         { text = "Letting them steal teaches them to steal.", next = "BACK", reply = "Maybe it does, and maybe I'm a soft old fool. But Shawn's got little enough, and an apple's a small thing.", fx = { align = { order = 1 } } },
-        { text = "A kind turn. Children need that now.", next = "BACK", reply = "It is, and they need it more than I need the coin. Thank you for seeing it.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "A kind turn. Children need that now.", next = "BACK", reply = "They need it more than I need the coin. Thank you for seeing it.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -214,7 +214,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not much, no, because a smith works with honest hands. Your spirits may be handy, but I'd still like to see you strike iron." } },
       choices = {
-        { text = "A pick sold as good iron had better be good iron.", next = "BACK", reply = "It is, every one. I've seen what a bad pick does to a miner's hands, and I'll not sell that.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A pick sold as good iron had better be good iron.", next = "BACK", reply = "Good iron, all of it. I've seen what a bad pick does to a miner's hands, and I'll not sell that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell soft iron while the bridge crew's too desperate to check.", next = "BACK", reply = "Oslow's crew are holding this town together with bent nails, friend. I'll not rob them for it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Honest work earns respect. I'll swing a hammer gladly.", next = "BACK", reply = "Gladly? Then you're welcome at my counter any day. Mind your thumbs.", fx = { align = { honor = 1 } } },
         { text = "Lightning's just as honest. Hammers aren't everything.", next = "BACK", reply = "Honest enough, I suppose, but you can't sharpen an axe with lightning. Hammers are still my trade.", fx = { align = { honor = -1 } } },
@@ -275,7 +275,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Fewer every month, since the gnolls started digging the Rethban seam themselves and don't care for company. The ones who come back buy more picks than before, because they dropped theirs running, and I sell them without asking what they ran from." } },
       choices = {
         { text = "Then I'll pray over the miners before they go up.", next = "BACK", reply = "They'd like that, I think, though they'd never say. The ones who come back need it most.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Miners know the risks, Karen. That's the trade.", next = "BACK", reply = "It is, and they know it, but it doesn't make the running any easier. I sell them picks either way.", fx = { align = { light = -1 } } },
+        { text = "Miners know the risks, Karen. That's the trade.", next = "BACK", reply = "They know it, but it doesn't make the running any easier. I sell them picks either way.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Karen.", next = "BACK" },
       },
     },
@@ -283,7 +283,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Can't blame them, I suppose, since a horse with no shoes hurts nobody and a guard with no sword hurts everybody. But Verner shoes the patrol horses too, and they forget that when they're carting his bars off." } },
       choices = {
-        { text = "The Guard's need comes first. That's how a town survives.", next = "BACK", reply = "It does, and I know it. I'd just like the Guard to say thank you once.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Guard's need comes first. That's how a town survives.", next = "BACK", reply = "I know it. I'd just like the Guard to say thank you once.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Guard takes too much. Verner deserves his iron.", next = "BACK", reply = "Verner's been short all season, and the Guard knows it. Say it louder than I can.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Karen.", next = "BACK" },
       },
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why can't Verner keep his iron?", next = "verner" },
+        { text = "Where does all Verner's iron go?", next = "verner" },
         { text = "These hills must hold some ore.", next = "ore" },
         { text = "Where does your stock come from?", next = "stock" },
         { text = "I'm a smith myself.", next = "smith", when = { profession = "Blacksmithing" } },
@@ -335,8 +335,8 @@ P:NPC {
     verner = {
       lines = { { id = "v_default", text = "Round and round it goes. The Guard needs blades and arrowheads first, so Verner has no iron to shoe the horses, and a lame horse ends up as a gnoll's supper." } },
       choices = {
-        { text = "The soldiers have to come first.", next = "BACK", reply = "They do, I know it, and I'll not argue. But someone should mind the horses too.", fx = { align = { order = 1 } } },
-        { text = "A town needs its horses too. That's poor planning.", next = "BACK", reply = "It is, and I've said so to anyone who'd listen. Verner agrees.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The soldiers have to come first.", next = "BACK", reply = "I know, and I'll not argue. But someone should mind the horses too.", fx = { align = { order = 1 } } },
+        { text = "A town needs its horses too. That's poor planning.", next = "BACK", reply = "Poor's the word, and I've said so to anyone who'd listen. Verner agrees.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -504,7 +504,7 @@ P:NPC {
         { text = "Do hunters ever buy your shields, Kara?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the soldiers who carry your shields come home, Kara?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Will a paladin's shield stand against the Blackrock, Kara?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would I need a shield when I can wear a bear's hide?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "What use is a shield to someone who wears a bear's hide?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Should a rogue really carry a shield, Kara?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do you think what guards me needs a shield, Kara?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "A shield seems a small thing to fuss over, Kara.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -582,7 +582,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They catch most of them, I'd swear, since they've overrun the lake shore, and my hooks go unsold." } },
       choices = {
-        { text = "A tackle seller should tell folk where the fish really are.", next = "BACK", reply = "I do, and it costs me nothing but a few fish I'd never have caught anyway.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A tackle seller should tell folk where the fish really are.", next = "BACK", reply = "Always, and it costs me nothing but a few fish I'd never have caught anyway.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Send the greenhorns to the empty shallows, and sell them more bait.", next = "BACK", reply = "Ha! That's how the murlocs would run a shop, and I'd rather sleep at night.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then we'll drive them back fairly, Vernon.", next = "BACK", reply = "Fairly, aye, and with good line. Thank you, friend.", fx = { align = { honor = 1 } } },
         { text = "Poison the water, then. The murlocs won't last a week.", next = "BACK", reply = "And kill every fish in the lake with them? Then I'd have no business at all. No, thank you.", fx = { align = { honor = -1 } } },
@@ -708,7 +708,7 @@ P:NPC {
     murlocs = {
       lines = { { id = "m_default", text = "Bad enough that Dockmaster Baren can't keep a boat on the water without losing the catch. They come up the shore at night and take whatever's in the nets, and they've started taking the nets too." } },
       choices = {
-        { text = "Why have they come?", next = "murlocs_why" },
+        { text = "What brought the murlocs here?", next = "murlocs_why" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -716,7 +716,7 @@ P:NPC {
       big = true,
       lines = { { id = "mw_default", text = "Same reason we did, I expect, which is the fish. Baren says they're poaching, and they'd likely say the same of us, if anyone could understand a word they said." } },
       choices = {
-        { text = "The lake belongs to Lakeshire. Drive them out.", next = "BACK", reply = "Baren says so, and I'll not argue. The fish would thank you, maybe.", fx = { align = { light = -1 } } },
+        { text = "The lake belongs to Lakeshire. Drive them out.", next = "BACK", reply = "I'll not argue with that. The fish would thank you, maybe.", fx = { align = { light = -1 } } },
         { text = "Maybe there's enough lake for both.", next = "BACK", reply = "Maybe there is, if they'd stop taking the boots. I'll think about it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -770,7 +770,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I'd wager so, since every beast I cut tells me where it lived and what it ate. Your spirits might know the rest." } },
       choices = {
         { text = "Good meat, fair weight, and no thumb on the scale.", next = "BACK", reply = "That's the butcher's whole creed, friend, and Gloria would skin me if I broke it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Old mutton sells as lamb if you salt it heavy enough.", next = "BACK", reply = "It does, until somebody's stomach finds you out. Then you're the one being salted.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Old mutton sells as lamb if you salt it heavy enough.", next = "BACK", reply = "Until somebody's stomach finds you out. Then you're the one being salted.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Respect the beasts, Sherman. Waste nothing.", next = "BACK", reply = "Waste nothing, aye, that's my father's rule and mine. Thank you for saying it.", fx = { align = { honor = 1 } } },
         { text = "Beasts are meat, butcher. Cut it and sell it.", next = "BACK", reply = "That's my trade, friend, but there's more to it than that. Respect the beast, and the meat's better.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -783,7 +783,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Bones, blood, the odd heart, and I said no every time, though none of them brought the thing along to sniff at my hooks the way yours is doing now. A butcher's trade is feeding people, friend, so call it away from the block before I lose my appetite and my custom both." },
       },
       choices = {
-        { text = "You're right. Your trade should stay clean.", next = "BACK", reply = "It is, and it'll stay that way. Feeding people's enough for one man.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right. Your trade should stay clean.", next = "BACK", reply = "Clean it'll stay. Feeding people's enough for one man.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bones and blood are only leftovers to you.", next = "BACK", reply = "They're not leftovers, they're someone's dinner or broth. Not for sale, friend.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Sherman.", next = "BACK" },
       },
@@ -831,7 +831,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The best cuts go to Chef Breanna, and the best of hers go to the barracks, so in a roundabout way I feed them every day. I send a bone for broth along with it, because a man who can't chew can still drink, and I learned that from my father." } },
       choices = {
-        { text = "That's a kindness, Sherman. They'll mend faster for it.", next = "BACK", reply = "They do, I've seen it. Thank you for noticing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's a kindness, Sherman. They'll mend faster for it.", next = "BACK", reply = "I've seen it. Thank you for noticing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Feed the fighting men first. The wounded can wait.", next = "BACK", reply = "They can, but they shouldn't have to. I'll keep sending the bones.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Sherman.", next = "BACK" },
       },
@@ -840,7 +840,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Once, against a gnoll who'd come down off the hill after the smell, and I sent him back up with the flat of my cleaver and a lesson in manners. I'm not a fighting man, but nobody takes from my block without paying." } },
       choices = {
-        { text = "A man defending his own does honest work, Sherman.", next = "BACK", reply = "It is, and I'd do it again. Nobody takes from my block.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A man defending his own does honest work, Sherman.", next = "BACK", reply = "I'd do it again. Nobody takes from my block.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time, keep the gnoll and sell him as boar.", next = "BACK", reply = "Ha! Don't tempt me, friend. Breanna would know the difference.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Sherman.", next = "BACK" },
       },
@@ -871,7 +871,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more before I get back to this side of pork?" },
-        { id = "h_again2", text = "You'll need to shout; I can't hear over the chopping." },
+        { id = "h_again2", text = "Speak up; I can't hear over the chopping." },
       },
       choices = {
         { text = "Show me your meat.", next = "BUSINESS" },
@@ -965,7 +965,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The ones posted out by Alther's Mill and the ridge past it, and that's not like them, because they always come for supper. I'd go myself, but Chef Breanna would skin me, so I'm asking anyone with a sword." } },
       choices = {
         { text = "I'll check on them, and bring you word.", next = "BACK", reply = "Thank you, truly, and come back quick, if you can. They always come for supper.", fx = { align = { honor = 1 } } },
-        { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "They do, I know, but these are mine. I'll keep asking.", fx = { align = { honor = -1 } } },
+        { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "I know, but these are mine. I'll keep asking.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Gretchen?", next = "BACK" },
       },
     },

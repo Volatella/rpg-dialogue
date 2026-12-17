@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience is a hunter's first virtue. I respect that.", next = "BACK", reply = "A small virtue in a small creature, but a true one. Perhaps you will live long enough to learn the rest of it.", fx = { align = { order = 1 } } },
-        { text = "A hunter who waits a hundred years has already lost.", next = "BACK", reply = "Spoken like a creature who will not live a hundred years. When you are dust, little one, I will still be waiting, and I will still win.", fx = { align = { order = -1 } } },
+        { text = "A hunter who waits a hundred years has already lost.", next = "BACK", reply = "Says a creature who will not live a hundred years. When you are dust, little one, I will still be waiting, and I will still win.", fx = { align = { order = -1 } } },
         { text = "I will speak of something else.", next = "BACK" },
       },
     },
@@ -142,7 +142,7 @@ P:NPC {
         { text = "Steel would serve me well enough against you, dragon.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do dragons hunt, Cyrus, or only hoard?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What does the Flight think of the green dragons, Cyrus?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why does my bond with the elements amuse you, dragon?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "My bond with the elements amuses you, dragon?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -200,7 +200,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Then the Light is a fool, and so are you, which is at least consistent. Walk carefully, little one; the dark is very large, and it has been patient for a very long time." } },
       choices = {
         { text = "So has the Light, dragon.", next = "BACK", reply = "And still it has not won, priest, which tells you something about its patience. Go on, then, and keep your little candle lit.", fx = { align = { light = 2 }, affinity = -1 } },
-        { text = "You might be right. The dark does seem to keep winning.", next = "BACK", reply = "It does, and you are wiser for noticing. Remember that when the candle in your hand starts to gutter.", fx = { align = { light = -2 } } },
+        { text = "You might be right. The dark does seem to keep winning.", next = "BACK", reply = "You are wiser for noticing. Remember that when the candle in your hand starts to gutter.", fx = { align = { light = -2 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "Are you really a mystic?", next = "mystic" },
         { text = "Tell my fortune, then.", next = "fortune" },
-        { text = "Why sell wrapping paper out here?", next = "paper" },
+        { text = "Wrapping paper? Who buys that on a mountain road?", next = "paper" },
         { text = "How did you end up with a goblin partner?", next = "xaphod" },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "Plenty of travellers pass on this road, I'd guess.", next = "road" },
@@ -236,7 +236,7 @@ P:NPC {
         { id = "h_again2", text = "I'm all ears, pal. Big ears, for listening to customers." },
       },
       choices = {
-        { text = "Why sell mining picks out here?", next = "picks" },
+        { text = "Do many folk need a mining pick out here?", next = "picks" },
         { text = "Is that a kitten you're selling, Xaphod?", next = "kitten" },
         { text = "What's a Booty Bay goblin doing in Stonetalon?", next = "bootybay" },
         { text = "Are you with the Venture Company?", next = "venture" },

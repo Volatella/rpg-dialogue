@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.22.0 (2026-12-17): Every Tongue Its Own
+- Lines that leaned on someone else's opinion rewritten in each NPC's own words.
+
 ## 1.21.0 (2026-12-17): Small Hours
 - Many NPCs answer in their own voice instead of the same "Because..." cadence.
 

@@ -130,7 +130,7 @@ P:NPC {
         { id = "rg_default", text = "Twice since the thaw, and they took the water and left the bread, so the Grimtotem know exactly what Sun Rock can't live without. Maggran wants an escort on every caravan, and the tauren want to talk to the Grimtotem first, and while they argue I lose water." },
       },
       choices = {
-        { text = "Talk first. They're still tauren.", next = "BACK", reply = "They are, and the tauren will thank you for saying it. Just remember the Grimtotem took the water, so talk with your hand near your axe.", fx = { align = { light = 1 } } },
+        { text = "Talk first. They're still tauren.", next = "BACK", reply = "Tauren still, and the tauren will thank you for saying it. Just remember the Grimtotem took the water, so talk with your hand near your axe.", fx = { align = { light = 1 } } },
         { text = "Escort every caravan and strike back hard.", next = "BACK", reply = "Maggran wants the same, and I can't say he's wrong. Strike back hard, and the next caravan might reach me with its water.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -248,7 +248,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do I find Hgarth?", next = "hgarth" },
-        { text = "Why do you sell enchanting formulas here?", next = "formulas" },
+        { text = "Enchanting formulas, out here at Sun Rock?", next = "formulas" },
         { text = "What does the mountain give a crafter?", next = "mountain" },
         { text = "I'm no crafter. Should I learn something?", next = "learn", when = { maxLevel = 30 } },
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -269,7 +269,7 @@ P:NPC {
     w5_finest2 = {
       lines = { { id = "w5_finest2_l", text = "Of course. If my rods make wands like that, they're worth more than I've been charging. She laughed and paid it, and so have the others since. A crafter should be proud of what she sells. Pride costs a little extra." } },
       choices = {
-        { text = "Pride costs extra. That's fair.", next = "BACK", reply = "It is, {class}. And humility is free, but nobody wants to buy it." },
+        { text = "Pride costs extra. That's fair.", next = "BACK", reply = "Fair, {class}. And humility is free, but nobody wants to buy it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -471,7 +471,7 @@ P:NPC {
     meat_taste = {
       big = true,
       lines = {
-        { id = "mt_default", text = "It does, sour and tough, and the tauren say it's the spirit's anger and I say it's the fear in the blood. Either way, kill quick or don't bother bringing it to me." },
+        { id = "mt_default", text = "Sour and tough, and the tauren say it's the spirit's anger and I say it's the fear in the blood. Either way, kill quick or don't bother bringing it to me." },
       },
       choices = {
         { text = "Then the spirits are right to be angry.", next = "BACK", reply = "Then they'll be angry at the ones who killed it badly, not me. I'm only the butcher, but I'll take a clean kill any day.", fx = { align = { order = 1 } } },
@@ -586,11 +586,11 @@ P:NPC {
           text = "Yes, an orc who makes bows, and yes, my father would have spat. My father never had to fight harpies on a cliff, though, so he can keep his opinions." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I can talk and string at the same time." },
+        { id = "h_again", text = "Stay and talk; I can talk and string at the same time." },
         { id = "h_again2", text = "The glue's drying either way." },
       },
       choices = {
-        { text = "Why does an orc make bows?", next = "why" },
+        { text = "An orc bowyer? I'd have thought you'd favour an axe.", next = "why" },
         { text = "What makes a good bow up here?", next = "wood" },
         { text = "Who buys from you?", next = "buyers" },
         { text = "Let me see your stock.", next = "BUSINESS" },
@@ -631,7 +631,7 @@ P:NPC {
         { id = "wm_default", text = "Some did, until I shot a harpy off the rock above their heads. An orc fights with what wins, and anyone who says an axe is more honourable than an arrow hasn't buried enough friends." },
       },
       choices = {
-        { text = "Honour is in how you fight, not what you carry.", next = "BACK", reply = "Spoken like a tauren, and I won't argue with you. I'll keep my bow, and you keep your honour, and we'll both stay alive.", fx = { align = { honor = 1 } } },
+        { text = "Honour is in how you fight, not what you carry.", next = "BACK", reply = "A tauren's answer, and I won't argue with you. I'll keep my bow, and you keep your honour, and we'll both stay alive.", fx = { align = { honor = 1 } } },
         { text = "Winning matters. Honour can wait for the songs.", next = "BACK", reply = "Now you're talking like a soldier, and I'll sell you the best bow I've got. Let the songs say what they like.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

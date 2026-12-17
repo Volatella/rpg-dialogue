@@ -109,7 +109,7 @@ P:NPC {
           text = "In Stratholme, deep in what is now the Scarlet Bastion, under a painting of our twin moons. Chip away at the paint until you uncover it, and may the Light guide your hand." },
       },
       choices = {
-        { text = "Why hide it?", next = "portrait_hide" },
+        { text = "You hid it? From whom?", next = "portrait_hide" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -189,7 +189,7 @@ P:NPC {
       },
     },
     light = {
-      lines = { { id = "li_default", text = "You'll understand why I loved to paint him. Most knights stood for me as if they were on parade. Tirion sat on a rock with his boots off and let his son climb on him, and the Light was in that more than in any armour." } },
+      lines = { { id = "li_default", text = "Then you understand why I loved to paint him. Most knights stood for me as if they were on parade. Tirion sat on a rock with his boots off and let his son climb on him, and the Light was in that more than in any armour." } },
       choices = {
         { text = "That's the Light I was taught, too.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "The Scourge did this?", next = "scourge" },
-        { text = "Why do you remember?", next = "remember" },
+        { text = "How is it that you remember?", next = "remember" },
         { text = "Who were the less fortunate?", next = "unfortunate" },
         { text = "What was the fishing like, before?", next = "fishing" },
         { text = "Tell me about the day it happened.", next = "day" },
@@ -587,7 +587,7 @@ P:NPC {
       },
     },
     bm_la_duty = {
-      lines = { { id = "bm_la_duty_l", text = "My father would have said the same, and he'd have marched round to the farm with a switch. But a lad who's poorly is poorly, and an apprentice's indenture doesn't cover fevers. He'll come back to his post when he's well, and not a day before." } },
+      lines = { { id = "bm_la_duty_l", text = "In my father's day, he'd have marched round to the farm with a switch. But a lad who's poorly is poorly, and an apprentice's indenture doesn't cover fevers. He'll come back to his post when he's well, and not a day before." } },
       choices = {
         { text = "Fair enough. Duty can wait on a fever.", next = "BACK", reply = "It can, and the dough can wait on him. I'll knead for two until then." },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -851,7 +851,7 @@ P:NPC {
     town = {
       lines = { { id = "t_default", text = "The Barovs sold the cellars of their house to the Cult, and a sickness came up out of them before there was any Scourge to blame. None survived. Most of my people walk here still, cursed to repeat their last contented hour." } },
       choices = {
-        { text = "Why were you spared the forgetting?", next = "town2" },
+        { text = "Were you spared the forgetting somehow?", next = "town2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1186,7 +1186,7 @@ P:NPC {
       },
     },
     quiet = {
-      lines = { { id = "q_default", text = "It is, isn't it? Nobody's shouted at us to stop running. Usually the magistrate comes out and says the square isn't a racetrack. He just stands by the school door now and looks sad. I waved, and he waved back, but slowly." } },
+      lines = { { id = "q_default", text = "So quiet! Nobody's shouted at us to stop running. Usually the magistrate comes out and says the square isn't a racetrack. He just stands by the school door now and looks sad. I waved, and he waved back, but slowly." } },
       choices = {
         { text = "He has a lot on his mind.", next = "BACK", reply = "Grown-ups always do. I'm never going to have things on my mind. I'm going to race." },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1308,7 +1308,7 @@ P:NPC {
         { text = "Does Melia really cheat?", next = "cheat" },
         { text = "Have you noticed anything odd lately?", next = "odd" },
         { text = "Tell me about your uncle on the wall.", next = "uncle" },
-        { text = "Why don't you like the school?", next = "school" },
+        { text = "Don't you like the school?", next = "school" },
         { text = "Here. Hold the hilt, carefully.", next = "sword", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "I'm not ill, Sammy. I'm only different.", next = "ill", when = { race = "Scourge" } },
         { text = "What will you do when the race is done?", next = "w9_after" },

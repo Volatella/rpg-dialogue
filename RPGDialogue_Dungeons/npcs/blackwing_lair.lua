@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "w8_how_a", text = "I came alone, mortals, because I thought one red dragon could do what an army could not. He let me reach this hall, and then the chains rose from the floor, and I understood that he had been waiting for me." } },
       choices = {
         { text = "You came to stop him alone? Brave.", next = "w8_how2" },
-        { text = "Why didn't the red flight come with you?", next = "w8_how2" },
+        { text = "Where is the rest of the red flight?", next = "w8_how2" },
         { text = "Ask me something else.", next = "BACK" },
       },
     },
@@ -221,7 +221,7 @@ P:NPC {
         { text = "What are you breeding up here?", next = "chromatic" },
         { text = "Your sister plays at being a noble too.", next = "onyxia" },
         { text = "Your war with Ragnaros is lost.", next = "ragnaros" },
-        { text = "Why let us get this far?", next = "why" },
+        { text = "You let us get this far on purpose?", next = "why" },
         { text = "Rend Blackhand betrayed the Horde for you.", next = "rend", when = { race = { "Orc", "Troll" } } },
         { text = "Bolvar will see through Lady Prestor in time.", next = "prestor", when = { faction = "Alliance" } },
         { text = "What spellwork binds a dragon's blood?", next = "mage_blood", when = { class = "MAGE" } },
@@ -310,7 +310,7 @@ P:NPC {
     chromaggus = {
       lines = { { id = "cg_default", text = "My finest hound, and my proudest early failure, because he is beautiful and quite insane. He waits in the halls ahead, and he is always hungry." } },
       choices = {
-        { text = "Why call him a failure if he's so strong?", next = "chromaggus_fail" },
+        { text = "He's so strong, and you call him a failure?", next = "chromaggus_fail" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -406,7 +406,7 @@ P:NPC {
       { id = "sp_values", when = { grudge = { worst = "values" } }, text = "I think you are exactly the sort of hero my sister collects at court, and she keeps a whole drawer of them, all very still." },
     },
     regard = {
-      { id = "rg_1", text = "I think you are a remarkable specimen, my dear guest, and I do not use the word lightly. Most of your kind break long before they reach my door." },
+      { id = "rg_1", text = "What a remarkable specimen you are, my dear guest, and I do not use the word lightly. Most of your kind break long before they reach my door." },
       { id = "rg_2", text = "You amuse me, and you came up through the Spire alive, which is more than most of Rend's visitors can say. I find myself curious about what you will become." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "There is a darkness in you that you have not yet learned to love. Do not worry; it is patient, and so am I." },
       { id = "rg_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You lie well and you scheme better, and you have the grace not to apologise for either. My sister would adore you, and I mean that as a warning." },

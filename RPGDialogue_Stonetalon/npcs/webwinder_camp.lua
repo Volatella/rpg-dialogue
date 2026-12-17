@@ -179,7 +179,7 @@ P:NPC {
         { id = "lo_default", text = "An old friend in Tinker Town, and the only person alive who can make Nitromirglyceronium, which we call NG-5 because nobody can say it twice. He's grumpy and suspicious and brilliant, and he'll accuse you of lying the moment you mention my name." },
       },
       choices = {
-        { text = "Why would he think I'm lying?", next = "lomac_why" },
+        { text = "What makes him think I'd lie?", next = "lomac_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
         { text = "What happened to the Charred Vale?", next = "vale" },
         { text = "Do you miss your home, Kaela?", next = "home" },
         { text = "You seem unsure of Gaxim.", next = "gaxim_k" },
-        { text = "Why are the treants corrupted?", next = "treants", when = { any = { { questActive = TODO_QUEST("Wounded Ancients") }, { questDone = TODO_QUEST("Enraged Spirits") } } } },
+        { text = "What's corrupting the treants?", next = "treants", when = { any = { { questActive = TODO_QUEST("Wounded Ancients") }, { questDone = TODO_QUEST("Enraged Spirits") } } } },
         { text = "I know Thenysil in Astranaar.", next = "thenysil", when = { questDone = TODO_QUEST("On Guard in Stonetalon") } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "Sun Rock is close. Do the Sentinels watch the Horde here?", next = "sunrock" },
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "Then hunt the goblins too. They earned it.", next = "BACK", reply = "They earned it, and I've been tempted more nights than I'd admit. But the Sentinels need me with the trees, not chasing torches.", fx = { align = { light = -1 } } },
-        { text = "Mend the land first. Vengeance can wait.", next = "BACK", reply = "I tell myself so every morning, and I'm glad to hear it from someone else. The goblins will still be there when the saplings are standing.", fx = { align = { light = 1 } } },
+        { text = "Mend the land first. Vengeance can wait.", next = "BACK", reply = "Every morning I remind myself of that, and I'm glad to hear it from someone else. The goblins will still be there when the saplings are standing.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

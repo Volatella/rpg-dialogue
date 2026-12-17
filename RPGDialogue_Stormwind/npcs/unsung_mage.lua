@@ -60,7 +60,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I wish it every day, but someone must teach, and duty does not bend because a heart is restless. Your spirits must understand that better than most." } },
       choices = {
-        { text = "Duty kept is the truest honour, Lilyssia.", next = "BACK", reply = "It is, and I remind myself of it each morning at this bench. Thank you for saying it aloud.", fx = { align = { honor = 1 } } },
+        { text = "Duty kept is the truest honour, Lilyssia.", next = "BACK", reply = "I remind myself of it each morning at this bench. Thank you for saying it aloud.", fx = { align = { honor = 1 } } },
         { text = "Go and fight, then. Duty can wait.", next = "BACK", reply = "If only it were so simple. Duty waits for nothing, and neither would the Sentinels if I abandoned my post.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "Then teach me to heal. I'll take the lesson.", next = "BACK", reply = "Gladly. Come back tomorrow, and I will show you how a healing draught is made.", fx = { align = { light = 1 } } },
-        { text = "Burning has its uses too, Lilyssia.", next = "BACK", reply = "It has, and the Legion knew them well. I would rather you learned the other kind.", fx = { align = { light = -1 } } },
+        { text = "Burning has its uses too, Lilyssia.", next = "BACK", reply = "The Legion knew them well. I would rather you learned the other kind.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me alchemy.", next = "BUSINESS" },
-        { text = "Why not go and fight, then?", next = "fight" },
+        { text = "Doesn't teaching here make you restless to fight?", next = "fight" },
         { text = "I'm not sure what I should brew first.", next = "brew" },
         { text = "You can't keep this place alone.", next = "shop" },
         { text = "Why would your sisters frown at teaching mages?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't make you regret it, Eldraeith.", next = "BACK", reply = "Thank you. I will hold you to that, gently.", fx = { align = { light = 1 } } },
-        { text = "Old memories, Eldraeith. What I study is my own affair.", next = "BACK", reply = "They are, but they are ours, and we cannot forget them. I hope your arts stay your own.", fx = { align = { light = -1 } } },
+        { text = "Old memories, Eldraeith. What I study is my own affair.", next = "BACK", reply = "Old, yes, but they are ours, and we cannot forget them. I hope your arts stay your own.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Eldraeith.", next = "BACK" },
       },
     },
@@ -329,7 +329,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That they are brave and bound by promises, which my people value above most things. We have long memories, and a people who keep their oaths are remembered kindly." } },
       choices = {
         { text = "An oath is everything. I'll keep mine.", next = "BACK", reply = "You will be remembered well. My people never forget a kept oath.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Oaths bend when the world does. That's wisdom, not weakness.", next = "BACK", reply = "They do, sometimes, and my people know it too well. Still, I would rather keep mine.", fx = { align = { honor = -1 } } },
+        { text = "Oaths bend when the world does. That's wisdom, not weakness.", next = "BACK", reply = "Sometimes they must, and my people know it too well. Still, I would rather keep mine.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -355,7 +355,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your supplies.", next = "BUSINESS" },
-        { text = "Why carry them all this way?", next = "why" },
+        { text = "Is it worth carrying them all this way?", next = "why" },
         { text = "Stormwind must seem strange after your forests.", next = "city" },
         { text = "I'd wager night elves have rogues of their own.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Couldn't a portal to Darnassus have spared you the voyage?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -457,7 +457,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Ah, but I remember every measurement I take, you see, and a careful man in your trade shouldn't want to be remembered. The SI:7 people sew their own, and I've always taken that as a compliment to the craft." } },
       choices = {
         { text = "I've nothing to hide, Georgio. Measure away.", next = "BACK", reply = "Wonderful, darling! Stand still and let me work.", fx = { align = { honor = 1 } } },
-        { text = "Then I'll learn to sew and stay forgotten.", next = "BACK", reply = "You'll never look as good as I could make you, darling. A tragedy.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll learn to sew and stay forgotten.", next = "BACK", reply = "Forgotten, and never as handsome as I could have made you, darling. A tragedy.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -477,7 +477,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Dozens a month, now that so many new adventurers are coming through, and every one wants the lion of Stormwind sewn just so. I'll tell you a secret: the stitching on the lion's mane takes longer than all the rest of it together." } },
       choices = {
-        { text = "I'll wear the lion proudly. It means something.", next = "BACK", reply = "It does, darling, and I sew every lion with love. Wear it well.", fx = { align = { order = 1 } } },
+        { text = "I'll wear the lion proudly. It means something.", next = "BACK", reply = "Oh, it means everything, darling, and I sew every lion with love. Wear it well.", fx = { align = { order = 1 } } },
         { text = "A tabard's just cloth. I don't need a badge.", next = "BACK", reply = "Just cloth? Darling, you wound me twice in one day.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -498,7 +498,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They cut for humility, which is to say they don't care whether anything fits. I have nothing against modesty, but a priest who's comfortable prays better, I'm quite certain of it." } },
       choices = {
-        { text = "Humility matters more than comfort, Georgio.", next = "BACK", reply = "It does, darling, but a little comfort never hurt anyone. I'll make it modest and fitted.", fx = { align = { light = 1 } } },
+        { text = "Humility matters more than comfort, Georgio.", next = "BACK", reply = "Perhaps, darling, but a little comfort never hurt anyone. I'll make it modest and fitted.", fx = { align = { light = 1 } } },
         { text = "You're right. I'd pray better in a robe that fits.", next = "BACK", reply = "Exactly, darling! I won't say the Light listens better to the well dressed, but I've never heard it complain.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -537,7 +537,7 @@ P:NPC {
         { text = "Why so many new adventurers?", next = "new" },
         { text = "You can't be the only one working here.", next = "shop" },
         { text = "There must be more to good tailoring than it looks.", next = "good" },
-        { text = "Why would it matter who knows my size?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "What does it matter who knows my size?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I expect warriors buy a good many tabards, Georgio.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Can you mend a hunter's clothing properly, Georgio?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "I'd guess a few of the Lamb's people learn tailoring from you.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -640,7 +640,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Roots and bark from Elwynn, mostly, and a blue from Lordaeron that I can't get any more since the plague. I pay the gatherers fairly and ask them not to strip the trees, though I can't swear they listen." } },
       choices = {
-        { text = "Make them swear it, and check on them yourself.", next = "BACK", reply = "I do, and I will. I've already turned one gatherer away for bringing me bark stripped right round the trunk.", fx = { align = { order = 1 } } },
+        { text = "Make them swear it, and check on them yourself.", next = "BACK", reply = "Already done, and I will. I've turned one gatherer away for bringing me bark stripped right round the trunk.", fx = { align = { order = 1 } } },
         { text = "You can't police every gatherer. Trust them and move on.", next = "BACK", reply = "You can't, I suppose, but I'll still ask. It's the least I can do.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -819,7 +819,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I think so, because every thread holds the others and pulling one loose unravels the rest. My teacher says that's sentimental, but I've never seen a forest or a cloth that proves me wrong." } },
+      lines = { { id = "xdruid_default", text = "Yes, because every thread holds the others and pulling one loose unravels the rest. My teacher says that's sentimental, but I've never seen a forest or a cloth that proves me wrong." } },
       choices = {
         { text = "Every thread matters. That's the whole truth of the forest.", next = "BACK", reply = "I've always thought so, and you've put it better than I ever could.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Forests aren't cloth, Lawrence. Some threads must be cut.", next = "BACK", reply = "Maybe they aren't, but Master Bolero says that too, and I'm still not sure he's right.", fx = { align = { honor = -1 } } },
@@ -831,7 +831,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "It's meant as one, though I'd rather you used those hands on a needle than on someone's purse. Every seam can be unpicked and sewn again, and every life can too, if you start soon enough." } },
       choices = {
         { text = "My hands are honest, Lawrence. I'd swear to it.", next = "BACK", reply = "I believe you. Your hands look like they could hold a needle.", fx = { align = { honor = 1 } } },
-        { text = "Purses and needles both pay, in their way.", next = "BACK", reply = "They do, but only one lets you sleep at night. I'd choose the needle.", fx = { align = { honor = -1 } } },
+        { text = "Purses and needles both pay, in their way.", next = "BACK", reply = "Only one lets you sleep at night, though. I'd choose the needle.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -867,7 +867,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "I think so, because without it the weft has nothing to cling to and the cloth falls apart in your hands. Master Bolero says I'm too fond of my metaphors, but he's never actually disagreed with one." } },
+      lines = { { id = "xapriest_default", text = "Without it the weft has nothing to cling to, and the cloth falls apart in your hands. Master Bolero says I'm too fond of my metaphors, but he's never actually disagreed with one." } },
       choices = {
         { text = "Faith holds us together. You've put it well, Lawrence.", next = "BACK", reply = "Thank you. Master Bolero says I'm too fond of metaphors, but I think this one's true.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith is a loose thread, Lawrence. Pull it and see.", next = "BACK", reply = "I'd rather not, if you don't mind. The whole cloth might come apart.", fx = { align = { light = -1 } } },
@@ -899,7 +899,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Weaving is like the world, you know, all threads crossing and holding each other up. Do your spirits weave?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've got a lesson in a moment." },
+        { id = "h_again", text = "Be quick, if you can; I've got a lesson in a moment." },
         { id = "h_again2", text = "I don't mind talking. What is it?" },
       },
       choices = {
@@ -986,8 +986,8 @@ P:NPC {
       big = true,
       lines = { { id = "arc_default", text = "Whoever made it, mostly, because a wand remembers the hand that bound it. Hers come out a little cross and very loyal, and mine come out polite, and I've never decided which a mage ought to want." } },
       choices = {
-        { text = "Polite. A tool should do as it's told.", next = "BACK", reply = "You'll like my stock, and I'll like you, which is a happy ending for a shopkeeper.", fx = { align = { order = 1 } } },
-        { text = "Cross and loyal. A tool with spirit serves better.", next = "BACK", reply = "Spoken like one of Tabetha's, and I'll not argue. Just keep it away from my polite ones.", fx = { align = { order = -1 } } },
+        { text = "Polite. A tool should do as it's told.", next = "BACK", reply = "Then my stock will suit you, and you'll suit me, which is a happy ending for a shopkeeper.", fx = { align = { order = 1 } } },
+        { text = "Cross and loyal. A tool with spirit serves better.", next = "BACK", reply = "Tabetha would say the same, and I'll not argue. Just keep it away from my polite ones.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Ardwyn.", next = "BACK" },
       },
     },
@@ -1053,7 +1053,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Not usually, because a bow does the same work and never needs recharging. Your {pet} is staring at the wands as though they might move. Clever beast; some of them do, a little, when the enchantment's fresh." },
       },
       choices = {
-        { text = "A bow is honest work. No magic needed.", next = "BACK", reply = "It is, and I'll not argue. The ranger only carried his for convenience.", fx = { align = { order = 1 } } },
+        { text = "A bow is honest work. No magic needed.", next = "BACK", reply = "No argument here. The ranger only carried his for convenience.", fx = { align = { order = 1 } } },
         { text = "If a wand lights a fire, I'll take one.", next = "BACK", reply = "Then I've just the thing, and it'll never fail you on a wet night.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1102,7 +1102,7 @@ P:NPC {
         { text = "I'd never have thought a wand's hum could give it away.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "How can a warrior tell a dangerous mage, Ardwyn?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do hunters ever use wands, Ardwyn?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why do shadow wands crack, Ardwyn?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "What makes shadow wands crack, Ardwyn?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Can a wand carry holy power, Ardwyn?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you still grieve for Dalaran's workshops, Ardwyn?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you know where your wands' wood was grown, Ardwyn?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -1178,7 +1178,7 @@ P:NPC {
       big = true,
       lines = { { id = "chr2_default", text = "A rune that's wrong by a hair sets you down a hair to the left of Ironforge, which is inside a mountain. I'd rather pay the gnome and sleep at night, and so would you, if you thought about it for long." } },
       choices = {
-        { text = "Paying a master is worth every copper.", next = "BACK", reply = "It is, and it's the one thing in this shop I'll never haggle over.", fx = { align = { order = 1 } } },
+        { text = "Paying a master is worth every copper.", next = "BACK", reply = "Worth more than that, and it's the one thing in this shop I'll never haggle over.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn to cut my own and save the coin.", next = "BACK", reply = "Then send me a letter from inside the mountain, and I'll frame it beside the others.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Charys.", next = "BACK" },
       },
@@ -1224,7 +1224,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They send their apprentices, who swear the purchases are for study, and I've sold the same lucky charm three times to the same master's three apprentices. Even the wise like a little luck, it seems, now that Dalaran's gates are closed to them." } },
       choices = {
         { text = "Luck is a crutch. I'd rather trust my training.", next = "BACK", reply = "The masters say the same, and then they send their apprentices for charms.", fx = { align = { order = 1 } } },
-        { text = "A little luck never hurt anyone, master or not.", next = "BACK", reply = "Spoken like one of my regulars. The apprentices always come back for more, whatever their masters say.", fx = { align = { order = -1 } } },
+        { text = "A little luck never hurt anyone, master or not.", next = "BACK", reply = "My regulars would agree with you. The apprentices always come back for more, whatever their masters say.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1307,7 +1307,7 @@ P:NPC {
         { text = "Where do your reagents come from, Charys?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What sort of things do you keep at the back?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do any of your trinkets carry dark magic, Charys?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why would your trinkets react to a paladin, Charys?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Your trinkets react to a paladin, Charys?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What have you got that came from Kalimdor, Charys?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do your trinkets ever go missing, Charys?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do your trinkets really listen, Charys?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -1372,11 +1372,11 @@ P:NPC {
   start = "hello",
   nodes = {
     wy_andro = {
-      lines = { { id = "wya_default", text = "You'll need the carrion recluse silk from Duskwood, and you'll need to bring it to me yourself, because Thurman faints at spiders. Andromath's robes are always the same cut, plain and dark and very slightly too long, and I've stopped arguing with him about it." } },
+      lines = { { id = "wya_default", text = "It takes carrion recluse silk from Duskwood, and you'd have to bring it to me yourself, because Thurman faints at spiders. Andromath's robes are always the same cut, plain and dark and very slightly too long, and I've stopped arguing with him about it." } },
       choices = {
         { text = "A robe merchant should cut every robe to fit its wearer.", next = "BACK", reply = "Exactly so, and that's why my robes are a little looser for kneeling.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell robes from the bottom of the pile at full price.", next = "BACK", reply = "And let the priests kneel in robes that split at the seams? Not from my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why slightly too long?", next = "wy_long" },
+        { text = "Slightly too long? On purpose?", next = "wy_long" },
         { text = "I had something else on my mind, Wynne.", next = "BACK" },
       },
     },
@@ -1415,7 +1415,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I could, but I won't, because the last fellow who borrowed a priest's robe got as far as the Cathedral steps before a novice asked him to lead the evening prayer. The Watch still laughs about it." } },
       choices = {
-        { text = "Wearing a priest's robe falsely is wrong, Wynne.", next = "BACK", reply = "It is, and the novice agreed with you. I'll not lend one.", fx = { align = { honor = 1 } } },
+        { text = "Wearing a priest's robe falsely is wrong, Wynne.", next = "BACK", reply = "The novice agreed with you, in the end. I'll not lend one.", fx = { align = { honor = 1 } } },
         { text = "A good disguise is worth a little blasphemy.", next = "BACK", reply = "A little? It was a lot, by the time the novice was done. No, I'll not lend one.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1467,7 +1467,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Under the plate, sometimes, and for oath-takings at the Cathedral, which is when I sell most of them. They come in so solemn about the fit that I hardly dare make a joke." } },
       choices = {
         { text = "Ceremony matters. It reminds us what we've sworn.", next = "BACK", reply = "I'm proud to sew for it. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Ceremony is for show. The oath lives in deeds.", next = "BACK", reply = "It does, but the robe still needs to fit. I'll make it fit.", fx = { align = { order = -1 } } },
+        { text = "Ceremony is for show. The oath lives in deeds.", next = "BACK", reply = "But the robe still needs to fit. I'll make it fit.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -118,7 +118,7 @@ P:NPC {
           text = "You're Warsong blood, then, and Grom's name still means something in this camp. I won't speak ill of him here, but I'll say this: he freed your people, and this forest paid for it." },
       },
       choices = {
-        { text = "The Horde needs the lumber. That's the end of it.", next = "BACK", reply = "It is, perhaps, for the Warchief. But the forest will remember who took more than they needed.", fx = { align = { order = 1 } } },
+        { text = "The Horde needs the lumber. That's the end of it.", next = "BACK", reply = "For the Warchief, perhaps. But the forest will remember who took more than they needed.", fx = { align = { order = 1 } } },
         { text = "We take too much. I've seen it.", next = "BACK", reply = "Honest eyes, young one. I am glad someone in Splintertree sees it.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "What would you have the Warsong do?", next = "war_s" },
       },
@@ -167,7 +167,7 @@ P:NPC {
         { text = "The elf hunters here are good. They track us like prey.", next = "hnt_elves", when = { class = "HUNTER", minLevel = 22 } },
         { text = "When I finish the Hunt, what comes after?", next = "hnt_after", when = { class = "HUNTER", questDone = TODO_QUEST("The Hunt Completed") } },
         { text = "I'll take on the Hunt.", next = "END", fx = { affinity = 1 } },
-        { text = "Why should a warrior care how beautiful this forest is?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "Should a warrior care how beautiful this forest is?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Can the Horde take wood here without wounding the forest?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
       },
     },
@@ -213,10 +213,10 @@ P:NPC {
     },
     hnt_elves = {
       big = true,
-      lines = { { id = "hel_d", text = "They are, and I will not pretend otherwise, because I have watched a kaldorei huntress stalk a Warsong scout for an hour without a leaf moving. They have hunted this forest for longer than my people have had a name, and I think they see us as the orcs once saw the humans, as something that came to take." } },
+      lines = { { id = "hel_d", text = "Better than good, and I will not pretend otherwise, because I have watched a kaldorei huntress stalk a Warsong scout for an hour without a leaf moving. They have hunted this forest for longer than my people have had a name, and I think they see us as the orcs once saw the humans, as something that came to take." } },
       choices = {
         { text = "Then we should respect them as hunters, even in war.", next = "BACK", reply = "That is what I believe. Respect does not mean you lower your bow, only that you never stop seeing who is at the end of it.", fx = { align = { honor = 1 } } },
-        { text = "Then we must hunt them first, and better.", next = "BACK", reply = "Spoken like an orc of the Warsong. I will not stop you, but I will not cheer, either.", fx = { align = { honor = -1 } } },
+        { text = "Then we must hunt them first, and better.", next = "BACK", reply = "The Warsong talk that way. I will not stop you, but I will not cheer, either.", fx = { align = { honor = -1 } } },
       },
     },
     hnt_after = {

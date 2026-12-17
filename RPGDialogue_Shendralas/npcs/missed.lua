@@ -224,7 +224,7 @@ P:NPC {
         { text = "How can I be king? I'm not an ogre.", next = "king" },
         { text = "What does a king of the Gordok get?", next = "tribute" },
         { text = "How many kings have you served?", next = "many" },
-        { text = "Why didn't you ever want to be king?", next = "ynever" },
+        { text = "You never wanted to be king?", next = "ynever" },
         { text = "What happens to old kings?", next = "yold" },
         { text = "A rogue appreciates a crafty ogre.", next = "BACK", when = { class = "ROGUE" }, reply = "Mizzle sees you, sneaky one. Mizzle likes sneaky. Sneaky lives longer than smashy." },
         { text = "Does Mizzle have any friends among the Gordok?", next = "w9_friends" },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "ythecra_yold_d", text = "They get smashed, mostly, and the new king takes their stuff. Some kings, Mizzle hides. One old king lives in a back room and counts rocks. He thinks he is still king. Mizzle lets him think so." },
       },
       choices = {
-        { text = "Why hide him?", next = "yhide" },
+        { text = "You hid him? Whatever for?", next = "yhide" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

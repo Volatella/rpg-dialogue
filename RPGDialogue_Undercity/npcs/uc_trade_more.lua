@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Glossy wings matter to a bat?", next = "w3_gloss" },
-        { text = "Sounds like the bats eat better than you.", next = "BACK", reply = "They do, and they've the manners of drunken sailors about it. A Garrett used to dine with candles, you know." },
+        { text = "Sounds like the bats eat better than you.", next = "BACK", reply = "Much better, and with the manners of drunken sailors about it. A Garrett used to dine with candles, you know." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -63,13 +63,13 @@ P:NPC {
           text = "Uldaman, the South Common Hall, the Garrett chest! I'd go myself, but the bats would take the place over in a day, and then where would the flight master be?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? I can lean on my broom and talk for a while, it's my one luxury." },
+        { id = "h_again", text = "I can lean on my broom and talk a while longer. It's my one luxury." },
         { id = "h_again2", text = "The bats are asleep, more or less, and Lord Ashby snores, so ask away." },
         { id = "h_again3", text = "By all means, ask. Conversation is the one thing down here that doesn't need sweeping." },
       },
       choices = {
         { text = "What's in the Garrett family chest?", next = "chest" },
-        { text = "Why would the Garretts have a chest in Uldaman?", next = "uldaman" },
+        { text = "How did the Garretts come to have a chest in Uldaman?", next = "uldaman" },
         { text = "How bad can sweeping bat pens be?", next = "bats" },
         { text = "Are you related to the flight master?", next = "michael" },
         { text = "The bats seem to like you well enough.", next = "fond" },
@@ -149,7 +149,7 @@ P:NPC {
       },
     },
     dig = {
-      lines = { { id = "dg_default", text = "You'll know there's a right way to shore a trench and a great many wrong ones. We Garretts dug for the dwarves by the yard and were paid by the find, and my grandfather held that a clean trench wall was the mark of a gentleman." } },
+      lines = { { id = "dg_default", text = "There's a right way to shore a trench and a great many wrong ones, as you'll know. We Garretts dug for the dwarves by the yard and were paid by the find, and my grandfather held that a clean trench wall was the mark of a gentleman." } },
       choices = {
         { text = "He'd approve of your floors, then.", next = "BACK", reply = "Do you know, I believe he would. That's the kindest thing anyone has said in this tower.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "Were you glad of that?", next = "w3_glad" },
-        { text = "Then she's at rest, at least.", next = "BACK", reply = "I tell myself so. It's easier to believe on the days I don't walk past the churchyard." },
+        { text = "Then she's at rest, at least.", next = "BACK", reply = "I'd like to believe it. It's easier on the days I don't walk past the churchyard." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
       },
     },
     kitchen2 = {
-      lines = { { id = "ki2_default", text = "She says so, and she sends her best students to me with a question now and then. I answer them. A sauce is only heat and time and patience, and I can still teach those, so long as nobody hands me a spoon." } },
+      lines = { { id = "ki2_default", text = "She does, in her way, and she sends her best students to me with a question now and then. I answer them. A sauce is only heat and time and patience, and I can still teach those, so long as nobody hands me a spoon." } },
       choices = {
         { text = "Then you're still a chef, in part.", next = "BACK", reply = "In the part that remembers. I'd not call it more than that.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -420,7 +420,7 @@ P:NPC {
         { id = "h_again2", text = "If I don't know, I'll make something up, and it'll be funnier than the truth." },
       },
       choices = {
-        { text = "Why tell jokes if they don't land?", next = "jokes" },
+        { text = "What's the use of jokes if they never land?", next = "jokes" },
         { text = "Why Dragonmaw shinbones?", next = "shinbones" },
         { text = "Who were you making armour for, before?", next = "before" },
         { text = "What makes armour brutal?", next = "brutal" },

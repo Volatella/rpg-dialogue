@@ -65,7 +65,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "I've the back of the inn to walk yet, so be quick." },
-        { id = "h_again", text = "Anything else? I've another round to walk." },
+        { id = "h_again", text = "Walk with me if there's more; I've another round to walk." },
         { id = "h_again2", text = "Quickly, mind; I'm on my rounds." },
       },
       choices = {
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "gn_default", text = "Bad enough that the farms on the north road are empty, and worse every month. Redridge gnolls used to be a nuisance, and now they come in packs with orcs behind them.", fx = { learn = { "redridge_gnolls" } } } },
       choices = {
         { text = "Then the watch should push them back into the hills.", next = "BACK", reply = "With what men? Talk to the Marshal; he'll tell you how many we've got.", fx = { align = { order = -1 } } },
-        { text = "Hold the town. The town's what matters.", next = "BACK", reply = "The Magistrate says the same, and I'll do it. But the farms will be gone by spring.", fx = { align = { order = 1 } } },
+        { text = "Hold the town. The town's what matters.", next = "BACK", reply = "Then that's what I'll do. But the farms will be gone by spring.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -112,7 +112,7 @@ P:NPC {
         { id = "inside_1", text = "Brianna behind the desk, Wental at the bar, and Darcy carrying trays between men who don't deserve her patience. There's a tailor and a cook's supplier by the hearth, and Wiley the Black upstairs, who I'm told not to mind." },
       },
       choices = {
-        { text = "Why aren't you to mind Wiley?", next = "wiley" },
+        { text = "You've been told not to mind Wiley?", next = "wiley" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -219,7 +219,7 @@ P:NPC {
       },
     },
     q7_family2 = {
-      lines = { { id = "q7_family2_l", text = "It was, until the First War burned it to the stones. The cornerstone survived, so we built the new house on top of it, and the fish is still there by my door. That's why I'll not be the one who leaves." } },
+      lines = { { id = "q7_family2_l", text = "Was, until the First War burned it to the stones. The cornerstone survived, so we built the new house on top of it, and the fish is still there by my door. That's why I'll not be the one who leaves." } },
       choices = {
         { text = "Then the fish is in good hands.", next = "BACK", reply = "Good hands and a sharp sword. My great-grandfather would approve of both." },
         { text = "Let's talk of something else.", next = "BACK" },
@@ -278,7 +278,7 @@ P:NPC {
         { id = "families_1", text = "The Jainroses, with their herbs, and the Femmels, and Verner Osgood, who says his forge is too heavy to move. Magistrate Solomon could have had a seat in Stormwind twice over, and he's stayed with us." },
       },
       choices = {
-        { text = "Why does the Magistrate stay?", next = "solomon" },
+        { text = "What keeps the Magistrate here?", next = "solomon" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -397,7 +397,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Something more? The bridge is quiet." },
-        { id = "h_again", text = "Anything else? I've a bridge to watch." },
+        { id = "h_again", text = "Keep it short; I've a bridge to watch." },
         { id = "h_again2", text = "Speak, then." },
       },
       choices = {
@@ -729,7 +729,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "What is it? I've a batch going off behind me." },
-        { id = "h_again", text = "Anything else? The mortar won't mix itself." },
+        { id = "h_again", text = "Talk while I stir; the mortar won't mix itself." },
         { id = "h_again2", text = "I'm stirring, but I can hear you fine." },
       },
       choices = {
@@ -740,7 +740,7 @@ P:NPC {
         { text = "Have you been wrong about the weather?", next = "wrong" },
         { text = "I've some sway over the weather myself.", next = "sway", when = { class = { "MAGE", "SHAMAN", "DRUID" } } },
         { text = "You mentioned working under canvas.", next = "e3_canvas" },
-        { text = "Why never trust a red sky over Stonewatch?", next = "q7_red" },
+        { text = "What's wrong with a red sky over Stonewatch?", next = "q7_red" },
         { text = "How exactly do you smell rain on the lake?", next = "q7_smell" },
         { text = "Good day.", next = "END" },
       },
@@ -898,7 +898,7 @@ P:NPC {
         { id = "hello_2", when = { faction = "Horde" }, text = "Guard Ashlock, bridge watch. You'll go no further than this plank, and I'd turn round while the turning's easy." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? I'm due at the far end." },
+        { id = "hello_again1", text = "Quickly, now; I'm due at the far end." },
         { id = "hello_again2", text = "Walk with me, if you like." },
         { id = "hello_again3", text = "Yes, {class}?" },
       },
@@ -1126,7 +1126,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair. You're keeping the trades alive here.", next = "BACK", reply = "Thank you. I'd rather be thought honest than cheap.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Everyone has a reason. The poor still pay it.", next = "BACK", reply = "They do, and I know every one of them by name. I've not found the answer.", fx = { align = { light = -1 } } },
+        { text = "Everyone has a reason. The poor still pay it.", next = "BACK", reply = "I know every one of them by name, and I've not found the answer.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1160,7 +1160,7 @@ P:NPC {
         { id = "e3_gryphon_l0", text = "A single jar of Stormwind indigo dye, wrapped in straw and wool and sat on a gryphon's back for two hours, and the rider charged me as though it were a passenger. Kimberly Hiett bought it for her fletching and I made a copper on it, after all that." },
       },
       choices = {
-        { text = "Why sell it so cheap, then?", next = "e3_gryphon2" },
+        { text = "Isn't that awfully cheap, then?", next = "e3_gryphon2" },
         { text = "A copper is still profit.", next = "BACK" },
       },
     },
@@ -1258,7 +1258,7 @@ P:NPC {
         { text = "Good cloth should be sold for what it is, never more.", next = "BACK", reply = "Quite right. A tailor who calls linen silk deserves to wear burlap for life.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Call it Stormwind silk and charge accordingly.", next = "BACK", reply = "Oh, dear me, no. My customers know their cloth, and my name is on every bolt.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your cloth and thread.", next = "BUSINESS" },
-        { text = "Why sell from an inn?", next = "inn" },
+        { text = "Isn't an inn a strange place for a shop?", next = "inn" },
         { text = "What does Lakeshire wear, these days?", next = "wear" },
         { text = "Fine cloth is wasted on a town at war.", next = "wasted" },
         { text = "What would you make, with my skill?", next = "make", when = { profession = "Tailoring" } },
@@ -1342,7 +1342,7 @@ P:NPC {
     },
     e3_gentleman2 = {
       lines = {
-        { id = "e3_gentleman2_l0", text = "I think he's somebody's eyes, though whose I couldn't tell you, and I've decided not to wonder aloud. Guard Adams says the Marshal knows about him, so I sew my hems and keep my ears where they belong." },
+        { id = "e3_gentleman2_l0", text = "He's somebody's eyes, though whose I couldn't tell you, and I've decided not to wonder aloud. Guard Adams says the Marshal knows about him, so I sew my hems and keep my ears where they belong." },
       },
       choices = {
         { text = "Sensible man. Something else.", next = "BACK" },
@@ -1566,7 +1566,7 @@ P:NPC {
       lines = { { id = "d6_dye_a", text = "Oak galls and iron filings, steeped in vinegar for a month, and it takes a hide as black as a worg's back. Wilma swears it's the iron that does it, and I swear it's the waiting, and we've never settled it." } },
       choices = {
         { text = "My beast's hide is darker than any dye.", next = "d6_dye2", when = { class = "HUNTER" } },
-        { text = "Why does anyone want black leather?", next = "d6_dye2" },
+        { text = "Who buys black leather, anyway?", next = "d6_dye2" },
         { text = "A month's a long time to wait for colour.", next = "d6_dye2" },
       },
     },
@@ -1633,7 +1633,7 @@ P:NPC {
     },
     danger = {
       lines = {
-        { id = "danger_1", text = "It is, with the Blackrock orcs holding the valley beyond her. But she's skinned things bigger than an orc, and she says they've only troubled her the once and didn't trouble her twice." },
+        { id = "danger_1", text = "With the Blackrock orcs holding the valley beyond her, aye. But she's skinned things bigger than an orc, and she says they've only troubled her the once and didn't trouble her twice." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

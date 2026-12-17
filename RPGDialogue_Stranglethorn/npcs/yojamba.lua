@@ -63,7 +63,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is Hakkar the Soulflayer?", next = "hakkar" },
-        { text = "Why have the Zandalar come here?", next = "why" },
+        { text = "What brings the Zandalar here?", next = "why" },
         { text = "What must be done in Zul'Gurub?", next = "zg" },
         { text = "Tell me about your people on this isle.", next = "isle" },
         { text = "Do you trust outsiders with this, Molthor?", next = "outsiders" },
@@ -135,7 +135,7 @@ P:NPC {
     isle = {
       lines = { { id = "is_default", text = "Exzhal speaks for de king, Vinchaxa tends de altar of Zanza, and Jin'rokh deals with warriors because he is one. Al'tabim, Maywiki and Falthir trade with dose who walk other paths, and Rin'wosho sells to any friend of de tribe, and does not let you forget it." } },
       choices = {
-        { text = "Why this island, of all places?", next = "isle_why" },
+        { text = "You chose this island over all the others?", next = "isle_why" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -209,7 +209,7 @@ P:NPC {
     },
 
     heart = {
-      lines = { { id = "he_default", text = "It is, and it will never beat in dis world again if de Zandalar can help it. We will take it home to Zandalar, where it will be watched by people who have watched such things for longer dan your kingdoms have had names." } },
+      lines = { { id = "he_default", text = "In my hands, and it will never beat in dis world again if de Zandalar can help it. We will take it home to Zandalar, where it will be watched by people who have watched such things for longer dan your kingdoms have had names." } },
       choices = {
         { text = "And what will you do now?", next = "after" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -372,7 +372,7 @@ P:NPC {
       choices = {
         { text = "What is your homeland of Zandalar like?", next = "ez_home" },
         { text = "Who is the prisoner in the circle?", next = "prisoner" },
-        { text = "Why collect the heads?", next = "heads" },
+        { text = "What do you do with the heads?", next = "heads" },
         { text = "What is King Rastakhan like?", next = "king" },
         { text = "You speak very highly of yourself.", next = "pride" },
         { text = "Do the Zandalar look down on the Darkspear?", next = "darkspear", when = { race = "Troll" } },
@@ -599,7 +599,7 @@ P:NPC {
       choices = {
         { text = "What becomes of the Zandalar who fall at Zul'Gurub?", next = "vx_fallen" },
         { text = "Who is Zanza?", next = "zanza" },
-        { text = "Why do you want the old coins?", next = "coins" },
+        { text = "Tell me about the old coins you're after.", next = "coins" },
         { text = "What happens to a bijou on the altar?", next = "bijou" },
         { text = "May an outsider pray at your altar?", next = "pray", when = { class = { "PRIEST", "SHAMAN", "DRUID" } } },
         { text = "How does Zanza's blessing get into a potion?", next = "d6_elix" },
@@ -784,7 +784,7 @@ P:NPC {
         { text = "What is a dire troll?", next = "dire" },
         { text = "What armor does the tribe make for my kind?", next = "armor", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Have you fought inside Zul'Gurub yourself?", next = "d6_fought" },
-        { text = "Why only warriors and paladins?", next = "d6_only" },
+        { text = "You only serve warriors and paladins?", next = "d6_only" },
         { text = "How does the tribe forge armor this far from Zandalar?", next = "w8_forge" },
         { text = "I'll bring you what you want.", next = "END" },
       },

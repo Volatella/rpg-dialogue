@@ -66,7 +66,7 @@ P:NPC {
         { text = "What's the fighting like there?", next = "ground" },
         { text = "What does Vol'jin say about all this?", next = "voljin" },
         { text = "What brings a Darkspear recruiter all the way here?", next = "city" },
-        { text = "Why should a Darkspear go back there?", next = "k_troll", when = { race = "Troll" } },
+        { text = "What's left for a Darkspear back there?", next = "k_troll", when = { race = "Troll" } },
         { text = "Our Warchief landed on those islands, didn't he?", next = "k_orc", when = { race = "Orc" } },
         { text = "The tauren have no quarrel with Theramore.", next = "k_tauren", when = { race = "Tauren" } },
         { text = "Why should the dead care about troll islands?", next = "k_forsaken", when = { race = "Scourge" } },

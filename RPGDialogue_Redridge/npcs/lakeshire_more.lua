@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "What's this challenge of yours?", next = "gauntlet" },
         { text = "What are you pouring there, Yorus?", next = "scalder" },
-        { text = "Why Redridge, of all places?", next = "redridge" },
+        { text = "What brings a dwarf like you to Redridge?", next = "redridge" },
         { text = "Drinking before a fight hardly seems wise.", next = "wisdom" },
         { text = "I'm no warrior. Can I still run it?", next = "notwarrior", when = { class = { "PRIEST", "MAGE", "WARLOCK", "ROGUE", "HUNTER", "DRUID", "PALADIN", "SHAMAN" } } },
         { text = "A dwarf can hold his drink, Yorus.", next = "dwarf", when = { race = "Dwarf" } },
@@ -205,7 +205,7 @@ P:NPC {
       },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "Every dwarf says so, and every dwarf who's run my gauntlet came back swearing the Scalder was brewed by a dragon. Hold it you might, friend, but run on it? That's the test." } },
+      lines = { { id = "dw_default", text = "Every dwarf does, by his own account, and every one who's run my gauntlet came back swearing the Scalder was brewed by a dragon. Hold it you might, friend, but run on it? That's the test." } },
       choices = {
         { text = "Pour it. I'll show you a dwarf running.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
         { text = "A dwarf doesn't run. He walks, steady.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -292,7 +292,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Plenty, and they all think a lock is a puzzle to be solved with a fireball. Come back when you can open a door without leaving a scorch mark, and we'll talk." } },
       choices = {
         { text = "Fine. Finesse over force, then.", next = "BACK", reply = "That's the way, and you'll find doors open easier for it. Come back and show me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A scorched door opens just as well.", next = "BACK", reply = "It does, and so does a broken one, and the guards hear both. Finesse, mage, finesse.", fx = { align = { order = -1 } } },
+        { text = "A scorched door opens just as well.", next = "BACK", reply = "So does a broken one, and the guards hear both. Finesse, mage, finesse.", fx = { align = { order = -1 } } },
         { text = "Who are you, really?", next = "who" },
       },
     },
@@ -543,7 +543,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Only a bit, because Hilary says they just want to be left alone, and I think she's right, mostly. But one of them took her necklace, and that's not leaving us alone, is it?" } },
       choices = {
-        { text = "A thief should give back what it took. That's only fair.", next = "BACK", reply = "I think so too, and Hilary should get her necklace back. It's only fair.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A thief should give back what it took. That's only fair.", next = "BACK", reply = "Then Hilary should get her necklace back. It's only fair.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Hilary's right. Leave the murlocs alone and they'll leave you.", next = "BACK", reply = "Maybe, but I still want the necklace back. Do you think they'd just give it?", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -569,7 +569,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the necklace.", next = "necklace", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } } },
-        { text = "Why don't you swim for it?", next = "swim", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } } },
+        { text = "Can't you just swim for it?", next = "swim", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } } },
         { text = "Do you really want to be a hero?", next = "hero" },
         { text = "It doesn't look like you're catching much.", next = "fish" },
         { text = "This is {pet}. Want to say hello?", next = "hunter", when = { class = "HUNTER", pet = { type = "Beast" } } },
@@ -723,7 +723,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Plenty, friend, for both are about waiting quietly for the right moment and then moving quick. The difference is that a fish doesn't hold a grudge, and from what I hear, the people you rob do." } },
       choices = {
         { text = "I'd rather fish than rob, Matthew.", next = "BACK", reply = "The lake will be glad of you, lad, and you'll make a fine fisherman, I think.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Grudges are a risk of the trade.", next = "BACK", reply = "They are, and fish are kinder. Think on it, friend.", fx = { align = { honor = -1 } } },
+        { text = "Grudges are a risk of the trade.", next = "BACK", reply = "Grudges, debts and the odd knife. Fish are kinder. Think on it, friend.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Matthew?", next = "BACK" },
       },
     },
@@ -732,7 +732,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A fair bit, because both are about waiting for the right moment and then not hesitating. The murlocs taught me that, since they hit the line fast and you've got to be faster, or they'll take your rod as well." } },
       choices = {
         { text = "Patience first, then the strike. I like that.", next = "BACK", reply = "That's the way of it, and you'd make a fair angler. Grab a rod and see.", fx = { align = { order = 1 } } },
-        { text = "I'll stick to fighting. Fish don't fight back.", next = "BACK", reply = "They do, if they're murlocs. Mind your fingers.", fx = { align = { order = -1 } } },
+        { text = "I'll stick to fighting. Fish don't fight back.", next = "BACK", reply = "Murlocs do. Mind your fingers.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Matthew.", next = "BACK" },
       },
     },
@@ -842,7 +842,7 @@ P:NPC {
       },
       choices = {
         { text = "Then drive them out. The lake's ours.", next = "BACK", reply = "Ours, aye, mostly. I'll fish it, and they'll fish it, and we'll see who blinks first.", fx = { align = { order = 1 } } },
-        { text = "Share the lake. They were hungry first.", next = "BACK", reply = "I think so too. The lake's big enough for all of us, if the poachers would only leave the shallows alone.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Share the lake. They were hungry first.", next = "BACK", reply = "The lake's big enough for all of us, if the poachers would only leave the shallows alone.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -933,7 +933,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "Don't tempt me, friend, because I'd be first in line and Bailiff Conacher would be second. The Magistrate's ruled no ale till the road's clear, and I've got to live here after you've gone." } },
       choices = {
         { text = "Laws are laws. I'll keep to them.", next = "BACK", reply = "That's the spirit, and Conacher will be pleased. Bread and milk, then?", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Rules bend for ale, Wental.", next = "BACK", reply = "They do, friend, but not in this inn and not today. Sorry.", fx = { align = { honor = -1 } } },
+        { text = "Rules bend for ale, Wental.", next = "BACK", reply = "Not in this inn, friend, and not today. Sorry.", fx = { align = { honor = -1 } } },
         { text = "Why no ale, then?", next = "noale" },
       },
     },
@@ -947,9 +947,9 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "They do, and they pay what they can, and Brianna and I square the rest at the end of the week without telling Daniels. Nobody goes hungry under this roof, and the day someone does, I'll hand in my apron." } },
+      lines = { { id = "xapriest_default", text = "Most nights, and they pay what they can, and Brianna and I square the rest at the end of the week without telling Daniels. Nobody goes hungry under this roof, and the day someone does, I'll hand in my apron." } },
       choices = {
-        { text = "That's charity rightly done, Wental.", next = "BACK", reply = "It is, and I'm glad someone sees it. Don't tell Daniels.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's charity rightly done, Wental.", next = "BACK", reply = "Someone sees it, then. Don't tell Daniels.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Brianna's too soft. The inn will go under that way.", next = "BACK", reply = "Too soft, maybe, but nobody's gone hungry yet. I'll take the risk.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Wental.", next = "BACK" },
       },
@@ -968,7 +968,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "From the Jainrose farm and the two herds still grazing by the lake, though they lose a cow to the gnolls every week or so. Martie says she'll keep milking till the last one's gone, and I believe her." } },
       choices = {
         { text = "Bring the herds inside the town. Safety comes first.", next = "BACK", reply = "Inside? There's no room inside, friend, not for cows. I'll tell Martie you said so, though.", fx = { align = { order = 1 } } },
-        { text = "Cows need open pasture. Let them graze, and guard them.", next = "BACK", reply = "Martie says so, and I believe her. Guard them, if you can.", fx = { align = { order = -1 } } },
+        { text = "Cows need open pasture. Let them graze, and guard them.", next = "BACK", reply = "That's Martie's way, and she knows cows better than I do. Guard them, if you can.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1014,7 +1014,7 @@ P:NPC {
         { id = "na_default", text = "I know, I know, I've heard every joke there is. Somebody hung the sign before I took the job, and Daniels said changing it would confuse the regulars, so here I am." },
       },
       choices = {
-        { text = "Why not sell ale yourself?", next = "noale_why" },
+        { text = "Ever thought of selling ale yourself?", next = "noale_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1086,12 +1086,12 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They are, and the orcs and gnolls trample them more each day. Your spirits might help them heal." } },
+      lines = { { id = "xdsham_default", text = "Trampled flat, and the orcs and gnolls trample them more each day. Your spirits might help them heal." } },
       choices = {
         { text = "An herbalist should leave enough root for the plant to return.", next = "BACK", reply = "Yes, exactly that. Take a little from every patch, and the hills will feed you for years.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the whole patch; someone else will pick it if I don't.", next = "BACK", reply = "And then nobody picks it next year, dear. The hills only give as much as we leave them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then let's help them heal, Alma. Gently.", next = "BACK", reply = "Gently, yes, that's the only way. Thank you for understanding.", fx = { align = { light = 1 } } },
-        { text = "Gardens grow back. Don't fret about it.", next = "BACK", reply = "They do, but slowly, and the gnolls don't wait. I'll fret, thank you.", fx = { align = { light = -1 } } },
+        { text = "Gardens grow back. Don't fret about it.", next = "BACK", reply = "Slowly, though, and the gnolls don't wait. I'll fret, thank you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1128,7 +1128,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Reagents are herbs someone in Stormwind dried, put in a pretty bottle and charged you double for. Learn to pick your own, mage, and you'll never pay the Mage Quarter's prices again." } },
       choices = {
-        { text = "The proper reagents come from proper shops.", next = "BACK", reply = "They do, and they cost double. Suit yourself, mage.", fx = { align = { order = 1 } } },
+        { text = "The proper reagents come from proper shops.", next = "BACK", reply = "At double the price. Suit yourself, mage.", fx = { align = { order = 1 } } },
         { text = "I'll pick my own, then. Teach me.", next = "BACK", reply = "Gladly, and you'll save a fortune. Come back in the morning.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "What grows around here?", next = "herbs" },
       },
@@ -1136,8 +1136,8 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Some do, and I know which ones, and I don't pick them. Grave moss is for necromancers and fools, and Redridge has had enough of both since the sorcerer Morganth took his tower in the foothills." } },
       choices = {
-        { text = "Wise. Leave the grave moss in the ground.", next = "BACK", reply = "It is, and I'm glad you see it. Redridge has had enough of that.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power grows where it grows, Alma.", next = "BACK", reply = "It does, and some of it should stay buried. Leave it, please.", fx = { align = { light = -1 } } },
+        { text = "Wise. Leave the grave moss in the ground.", next = "BACK", reply = "Redridge has had enough of that, so thank you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Power grows where it grows, Alma.", next = "BACK", reply = "Some of it should stay buried. Leave it, please.", fx = { align = { light = -1 } } },
         { text = "Do you teach Martie?", next = "martie" },
       },
     },
@@ -1186,7 +1186,7 @@ P:NPC {
         { text = "Some plants grow better where there's been death.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "The hills can't always have been this trampled, Alma.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you gather herbs for the wounded out in gnoll country?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would you warn a rogue off certain herbs, Alma?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "You'd warn a rogue off certain herbs, Alma?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do you think the hills are a trampled garden, Alma?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Thank you, Alma.", next = "END" },
       },
@@ -1231,7 +1231,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach everyone. Healing belongs to all.", next = "BACK", reply = "Maybe you're right, and I'll think on it tonight. Healing does belong to everyone.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Guard it. Careless hands kill the land.", next = "BACK", reply = "My heart says the same, though I feel guilty for it. Careful hands only, then.", fx = { align = { light = -1 } } },
+        { text = "Guard it. Careless hands kill the land.", next = "BACK", reply = "I lean that way, though I feel guilty for it. Careful hands only, then.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1281,7 +1281,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I carry every block of it, and Oslow complains, and I complain about Oslow. Your spirits might lighten the load." } },
       choices = {
-        { text = "Honest work's its own reward, Trent.", next = "BACK", reply = "It is, and it's the only reward Oslow gives. I'll keep hauling.", fx = { align = { honor = 1 } } },
+        { text = "Honest work's its own reward, Trent.", next = "BACK", reply = "The only reward Oslow gives, too. I'll keep hauling.", fx = { align = { honor = 1 } } },
         { text = "Let the spirits carry it. You've earned a rest.", next = "BACK", reply = "Rest? Oslow'd have my hide. I'll keep hauling, thank you.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1330,7 +1330,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Could you? Then why have I been doing it with my back for eight months? Don't tell Oslow, because he'll have you on the payroll before supper." } },
       choices = {
-        { text = "Honest labour builds a better bridge.", next = "BACK", reply = "Oslow says so, and he's right, I suppose. Back to the stones.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Honest labour builds a better bridge.", next = "BACK", reply = "Builds sore shoulders too. Back to the stones.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Work smarter, Trent. A good spell beats a sore back.", next = "BACK", reply = "A good spell, aye, but who pays the mage? I'll keep my back.", fx = { align = { order = -1 } } },
         { text = "What's Oslow like to work for?", next = "oslow" },
       },
@@ -1348,7 +1348,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They should, but they won't, and Oslow says a bridge built with our own hands is worth two built under guard. I'd still like a guard, mind, because I'm not as proud as the foreman." } },
       choices = {
-        { text = "Stormwind should send soldiers. That's what the crown is for.", next = "BACK", reply = "It is, and they should, and they don't, so here we are, masons playing soldier with a trowel in one hand.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Stormwind should send soldiers. That's what the crown is for.", next = "BACK", reply = "They should, and they don't, so here we are, masons playing soldier with a trowel in one hand.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait on Stormwind. Arm the crew yourselves.", next = "BACK", reply = "With what, hammers? We'd do it if we could. Oslow would lead the charge.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Trent.", next = "BACK" },
       },

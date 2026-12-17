@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "What are you watching for up here, Windwatcher?", next = "cyclonian" },
-        { text = "Why do you watch this place?", next = "watch" },
+        { text = "How long have you watched this place?", next = "watch" },
         { text = "Why are the spirits angry with you?", next = "spirits" },
         { text = "How do you forge a weapon from a storm?", next = "forge" },
         { text = "Teach me about the wind, Windwatcher.", next = "shaman", when = { class = "SHAMAN" } },
@@ -127,7 +127,7 @@ P:NPC {
         { id = "cy_default", text = "A lord of de wind, bound in dis place long ago, and he be sleepin' under de stones by de river. Summon him with the right offerings, and he comes angry, and if you defeat him, his whirlwind heart be yours." },
       },
       choices = {
-        { text = "Why would you want to summon him?", next = "cyclonian_why" },
+        { text = "What would you gain by summoning him?", next = "cyclonian_why" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

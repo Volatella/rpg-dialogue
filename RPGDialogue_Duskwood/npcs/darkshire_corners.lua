@@ -43,7 +43,7 @@ P:NPC {
           text = "Quiet so far tonight, friend, but the night's long, and my bell's never far from my hand." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm saving my voice, but I can spare a few words." },
+        { id = "h_again", text = "I'm saving my voice, but I can spare a few words." },
         { id = "h_again2", text = "Quietly, friend, if you would." },
       },
       choices = {
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "an_default", text = "Curfews, missing persons, the price of lamp oil, and every now and then a wedding, which I shout extra loud because it's good news. Mostly it's warnings, though, because Duskwood keeps giving me reasons." } },
       choices = {
         { text = "Who's gone missing lately?", next = "missing" },
-        { text = "Why a curfew? The dead don't keep hours.", next = "curfew" },
+        { text = "A curfew? The dead don't keep hours.", next = "curfew" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -124,7 +124,7 @@ P:NPC {
     },
 
     funerals = {
-      lines = { { id = "fu_default", text = "I do, and I hate it, {class}. I keep a softer voice for those, and I read the name slow so the families can hear it properly, because some days it's the last time anyone says it aloud." } },
+      lines = { { id = "fu_default", text = "Every one, and I hate it, {class}. I keep a softer voice for those, and I read the name slow so the families can hear it properly, because some days it's the last time anyone says it aloud." } },
       choices = {
         { text = "The Light keeps every name. You do it honor.", next = "BACK", fx = { affinity = 1 },
           reply = "Thank you, {class}. I'll remember that the next time my voice cracks." },
@@ -212,7 +212,7 @@ P:NPC {
         { text = "A good engineer shows the guild every flaw in a design.", next = "BACK", reply = "Exactly right! Half the accidents in Gnomeregan came from somebody hiding a cracked valve, and I was standing next to most of them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If the gadget works, nobody needs to know how it nearly didn't.", next = "BACK", reply = "Hmm, that's how the third-level east workshop got its scorch marks, and its new ceiling, and its very short memorial plaque.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { profession = "Engineering" } },
-        { text = "Why Darkshire, of all places?", next = "why" },
+        { text = "What brought you to Darkshire, of all places?", next = "why" },
         { text = "Do you know Viktori's star device?", next = "viktori" },
         { text = "What do you build for the town?", next = "build" },
         { text = "Your workbench has scorch marks on every inch.", next = "scorch" },
@@ -352,7 +352,7 @@ P:NPC {
         { id = "x6_shelf_l0", text = "The little green bottle at the back, which I don't sell to anyone, at any price. It's a distillation my teacher left half finished, and I've never learned what it was meant to do, only that a drop of it killed a rat so fast the rat didn't seem to notice." },
       },
       choices = {
-        { text = "Why keep it, if you won't sell it?", next = "x6_shelf2" },
+        { text = "You keep it, though you won't sell it?", next = "x6_shelf2" },
         { text = "That sounds like something to pour away.", next = "x6_shelf2" },
       },
     },
@@ -400,7 +400,7 @@ P:NPC {
         { text = "Even with poison, you should look your enemy in the eye.", next = "BACK", reply = "Some do, I'm told, and most of them are buried on Raven Hill. I only sell the vials; what you do with them is between you and the Light.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Poison is just a quicker way to win an unfair fight.", next = "BACK", reply = "That's the Duskwood way of seeing it, and it's why the Watch pretends not to see me. Keep your voice down when you say it, though.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your wares.", next = "BUSINESS" },
-        { text = "Why sell back here?", next = "why" },
+        { text = "You sell from back here, out of sight?", next = "why" },
         { text = "Do poisons work on the undead?", next = "undead" },
         { text = "Who taught you the trade?", next = "teacher" },
         { text = "Who buys from you, besides rogues?", next = "buyers" },
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "Poison is dishonorable. I'd rather fight fair.", next = "BACK", reply = "Then fight fair, and I hope Duskwood returns the courtesy. Should you change your mind after a night on the Raven Hill road, my corner will still be here.", fx = { align = { honor = 1 } } },
         { text = "Fair fights are for people who like losing.", next = "BACK", reply = "You'd be surprised how few people in Darkshire will say that aloud, though plenty of them buy as if they believed it. Mind the vials; they don't care whose hands they're in.", fx = { align = { honor = -1 } } },
-        { text = "Why does the councilman object?", next = "wh_council" },
+        { text = "What's the councilman's objection?", next = "wh_council" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

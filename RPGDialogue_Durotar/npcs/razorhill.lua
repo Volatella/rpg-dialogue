@@ -106,7 +106,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "We take what it gives and we don't complain, because it's ours and nobody gave it to us. The Warchief named it for his father, and every orc here would bleed into that red dirt before he let it go." } },
       choices = {
-        { text = "A land won by blood must be held by blood.", next = "BACK", reply = "Spoken like an orc who remembers the camps. Hold it, and the red dirt will hold you.", fx = { align = { honor = 1 } } },
+        { text = "A land won by blood must be held by blood.", next = "BACK", reply = "You remember the camps, I see. Hold it, and the red dirt will hold you.", fx = { align = { honor = 1 } } },
         { text = "A land is held by tending it, not bleeding on it.", next = "BACK", reply = "Tending's for farmers, and we'll get to it once the Kul Tirans are gone. Until then, we bleed for it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -276,7 +276,7 @@ P:NPC {
     },
     hyjal_now = {
       lines = {
-        { id = "hn_default", text = "They do, and I'd hang any Sentinel I caught at it. But I watched them stand against the Legion when they could have run, so nobody calls them cowards in my barracks, and that includes you." },
+        { id = "hn_default", text = "I'd hang any Sentinel I caught at it. But I watched them stand against the Legion when they could have run, so nobody calls them cowards in my barracks, and that includes you." },
       },
       choices = {
         { text = "Respect them and fight them. Both can be honest.", next = "BACK", reply = "Now you sound like a grunt worth keeping. Respect the arrow and kill the archer, and come home to tell me about it.", fx = { align = { light = 1 } } },
@@ -300,7 +300,7 @@ P:NPC {
       choices = { { text = "I'll find their camps.", next = "BACK", fx = { affinity = 2, standing = { razor_hill = 1 } } } },
     },
     troll = {
-      lines = { { id = "tr_default", text = "They do, and they keep better watch at night than my orcs, which I'll deny if you repeat it. The Darkspear hold Sen'jin and I hold Razor Hill, and between us the coast stays ours." } },
+      lines = { { id = "tr_default", text = "Better than my orcs at night, which I'll deny if you repeat it. The Darkspear hold Sen'jin and I hold Razor Hill, and between us the coast stays ours." } },
       choices = { { text = "Your secret's safe, commander.", next = "BACK", fx = { affinity = 2 } } },
     },
     keep_op = {
@@ -382,7 +382,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you do the work in front of you and don't make speeches about it. Razor Hill could use more like you, {class}." },
+      { id = "rg_1", text = "You do the work in front of you and don't make speeches about it, and Razor Hill could use more like that, {class}." },
       { id = "rg_2", when = { fondness = "earned" }, text = "Your name's been in my reports more than once, and always for the right reasons. I read every report, so that counts for something." },
       { id = "rg_3", when = { fondness = "town" }, text = "The grunts on the wall speak well of you, and they don't speak well of anybody. That's enough for me." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you finish what you're given, and that's the whole of soldiering. Too many young ones think discipline is for peons." },
@@ -430,7 +430,7 @@ P:NPC {
       { id = "am_prejud", when = { grudge = "prejudice" }, text = "Throw away the demons. Until you do, keep your distance from my barracks." },
     },
     spite = {
-      { id = "sp1", text = "I think you're soft, and Durotar kills the soft ones first." },
+      { id = "sp1", text = "You're soft, and Durotar kills the soft ones first." },
       { id = "sp_prejud", when = { grudge = "prejudice" }, text = "I think you'd sell the Horde back to the Legion for a little more power. Your kind always do." },
     },
     _gated = {
@@ -509,7 +509,7 @@ P:NPC {
     },
     prej_orgnil = {
       big = true,
-      lines = { { id = "prej_orgnil_default", text = "I do, and I'll keep it there until you give me cause to move it. The Burning Blade are cutting through Skull Rock and the Valley of Trials, and half of them were respectable warlocks in Orgrimmar a year ago. The fel has a voice, and it is very patient." } },
+      lines = { { id = "prej_orgnil_default", text = "Until you give me cause to move it, there it stays. The Burning Blade are cutting through Skull Rock and the Valley of Trials, and half of them were respectable warlocks in Orgrimmar a year ago. The fel has a voice, and it is very patient." } },
       choices = {
         { text = "I've heard that voice and I refuse it, every day.", next = "BACK", reply = "Stronger than most, if it's true, and I'll keep watching to be sure. Refuse it long enough, and I'll trust you.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Your fear makes you blind. Power isn't the same as the Legion.", next = "BACK", reply = "Blind? I've seen too much to be blind, warlock. Prove me wrong, and I'll apologize.", fx = { align = { light = -1 }, affinity = -1 } },
@@ -623,7 +623,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "It is, though slower than they'd like. Where they work their demon magic the scrub dies and the scorpids go mad, and I've seen the ground around their caves gone black." } },
+      lines = { { id = "dq_default", text = "Slower than they'd like. Where they work their demon magic the scrub dies and the scorpids go mad, and I've seen the ground around their caves gone black." } },
       choices = {
         { text = "Even cultists can be turned back to the Horde.", next = "BACK", reply = "Maybe some, if they're caught early. I've seen it happen once, and I'll hope for more.", fx = { align = { light = 1 } } },
         { text = "Root them out, every last one of them.", next = "BACK", reply = "Every last one, and I'll lead the way myself. Skull Rock will be empty by the time we're done.", fx = { align = { light = -1 } } },
@@ -654,7 +654,7 @@ P:NPC {
         { id = "hum_s_default", text = "They're an enemy, and a real one, but they're the kind you can see coming over a hill. The rot I hunt sits at the next fire and calls you brother, and I'd rather face a Kul Tiran shield wall than one cultist I didn't spot." },
       },
       choices = {
-        { text = "Then save your hate for the demons, not the humans.", next = "BACK", reply = "The Warchief says so, and he's earned the right to say it. I've buried enough orcs to agree.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
+        { text = "Then save your hate for the demons, not the humans.", next = "BACK", reply = "I've buried enough orcs to agree. The demons made us what we were, and they'll pay for it first.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "There's hate enough for both. I'll spend it freely.", next = "BACK", reply = "Hate spent freely runs out at the worst moment, {class}. Spend it on the Blade first, and keep a little for the humans if you must.", fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -889,7 +889,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Only the ones in the barrel, and those I can handle. The old grunts say the fire spirits like Durotar because it's half on fire already, and on summer nights I'm inclined to believe them." } },
       choices = {
-        { text = "Every hearth deserves an offering, as the old ways teach.", next = "BACK", reply = "They do, and the old grunts always pour a little for them. I'll pour one with you, if you like.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Every hearth deserves an offering, as the old ways teach.", next = "BACK", reply = "The old grunts always pour a little for them. I'll pour one with you, if you like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The spirits can mind themselves, and you can mind the ale.", next = "BACK", reply = "Ha! The ale's minded, don't you worry about that, and the spirits have never once paid for a drink.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -897,7 +897,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Cactus, mostly, and the peons cut it for the fruit. There's a bit of green down by the coast and up in Thunder Ridge, but nobody who lives here calls this land kind." } },
       choices = {
-        { text = "Even a hard land deserves care.", next = "BACK", reply = "It does, and some of the trolls try with their little gardens by the wall. But it'll take more than kindness to grow anything in this dirt.", fx = { align = { light = 1 } } },
+        { text = "Even a hard land deserves care.", next = "BACK", reply = "Some of the trolls try with their little gardens by the wall. But it'll take more than kindness to grow anything in this dirt.", fx = { align = { light = 1 } } },
         { text = "Kind land makes soft people. This one suits orcs.", next = "BACK", reply = "That's the way of it, and the land suits us well enough. Nobody ever came to Durotar for the soft grass.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1004,7 +1004,7 @@ P:NPC {
   nodes = {
     dd_kultiras = {
       lines = {
-        { id = "dd_kt_default", text = "It does, more than I like to admit. The marines march the same way the camp guards did, and they shout the same orders, so when I see their banner I'm a slave again for a breath. Then I remember the keys are gone, and that some of them fell to people like you." },
+        { id = "dd_kt_default", text = "More than I like to admit. The marines march the same way the camp guards did, and they shout the same orders, so when I see their banner I'm a slave again for a breath. Then I remember the keys are gone, and that some of them fell to people like you." },
       },
       choices = {
         { text = "Every one I put down is one less hand on a key.", next = "BACK", reply = "That's how it feels, though I know it isn't quite true. Still, I'll write it down that way tonight, because I'd like to sleep.", fx = { align = { honor = -1 } } },
@@ -1065,7 +1065,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "That it's never as empty as it looks, because there's always a raptor in the scrub or a quilboar behind the rock. The orcs call it barren, but I've filled three journals with what lives here." } },
       choices = {
         { text = "Then somebody should protect it, instead of just enduring it.", next = "BACK", reply = "Maybe someone should, and maybe you're the one. I just write it down, and leave the protecting to braver folk.", fx = { align = { light = 1 } } },
-        { text = "Whatever lives here had better learn to fight.", next = "BACK", reply = "It does, every day, and that's what makes it worth writing about. Durotar breeds fighters.", fx = { align = { light = -1 } } },
+        { text = "Whatever lives here had better learn to fight.", next = "BACK", reply = "Everything here fights, every day, and that's what makes it worth writing about. Durotar breeds fighters.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

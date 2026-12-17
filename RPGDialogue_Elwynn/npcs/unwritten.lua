@@ -32,7 +32,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Rob Bridenbecker, and this is our place, such as it is. My wife Kim keeps it running, and the children keep it loud." } },
       again = {
-        { id = "h_again", text = "Anything else? I've a fence post waiting, but it won't run off." },
+        { id = "h_again", text = "I've a fence post waiting, but it won't run off." },
         { id = "h_again2", text = "The post can wait a bit longer. What's on your mind?" },
       },
       choices = {
@@ -61,7 +61,7 @@ P:NPC {
       },
     },
     quiet = {
-      lines = { { id = "q_default", text = "It is, most days, and that's why we stayed when half our neighbours went to the city. You can hear the stream from the doorstep at night, and nobody's quarrelling under your window." } },
+      lines = { { id = "q_default", text = "Quiet most days, and that's why we stayed when half our neighbours went to the city. You can hear the stream from the doorstep at night, and nobody's quarrelling under your window." } },
       choices = { { text = "That's worth a leaky roof. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     safe = {
@@ -194,7 +194,7 @@ P:NPC {
       lines = { { id = "k_default", text = "She could, and I'd be proud, but I've seen the boys come home from the wars. I'd rather she baked bread for the knights than rode out beside them, though I'll never tell her so." } },
       choices = {
         { text = "Let her choose her own path, when it's time.", next = "BACK", reply = "I will, when it's time, and I'll cry about it in the kitchen where she can't see.", fx = { align = { order = -1 } } },
-        { text = "A good mother steers her daughter right.", next = "BACK", reply = "My mother said the same, and look where it got me, wed to a man who can't mend a fence. Still, I'm happy.", fx = { align = { order = 1 } } },
+        { text = "A good mother steers her daughter right.", next = "BACK", reply = "Steered me straight into a man who can't mend a fence, my mother did. Still, I'm happy.", fx = { align = { order = 1 } } },
       },
     },
     market = {
@@ -519,7 +519,7 @@ P:NPC {
       choices = { { text = "That's a long way to walk around. Something else.", next = "BACK" } },
     },
     slow = {
-      lines = { { id = "s_default", text = "It is, with all the young ones gone off to fight in Westfall or join the guard. Folk passing on the road would sooner buy at Goldshire than walk up our lane, but the ones who walk up come back." } },
+      lines = { { id = "s_default", text = "Slow as treacle, with all the young ones gone off to fight in Westfall or join the guard. Folk passing on the road would sooner buy at Goldshire than walk up our lane, but the ones who walk up come back." } },
       choices = { { text = "I'll be one of those. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     ybest = {
@@ -687,7 +687,7 @@ P:NPC {
       narr = "He spins a little brass widget on one long finger while he thinks.",
       lines = { { id = "yj_default", text = "Rinling be leavin' de islands young, mon, with a head full of gears and no tribe dat wanted dem. De Faire wagons come through Stranglethorn, and Silas Darkmoon look at Rinling's first little whirligig and laugh so hard he hire me on the spot." } },
       choices = {
-        { text = "Why didn't your tribe want you?", next = "ytribe" },
+        { text = "Your tribe didn't want you?", next = "ytribe" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -780,7 +780,7 @@ P:NPC {
         { text = "A tauren this far into human lands?", next = "far" },
         { text = "What's on the grill today?", next = "grill" },
         { text = "Let me see what you're selling.", next = "BUSINESS" },
-        { text = "Why did you leave Mulgore?", next = "yleave" },
+        { text = "Tell me how you came to leave Mulgore.", next = "yleave" },
         { text = "Who taught you to cook?", next = "ytaught" },
         { text = "Earth Mother's blessing, brother.", next = "ycousin", when = { race = "Tauren" } },
         { text = "You grill frogs for the crowd?", next = "e3_frogs" },
@@ -867,7 +867,7 @@ P:NPC {
       },
       choices = {
         { text = "Has Sayge ever read your fortune?", next = "q7_faire2" },
-        { text = "A frog-racing boy feeds a frog-grilling cook. Tidy.", next = "BACK", reply = "It is, though he does not know where the slow ones go, and I do not tell him." },
+        { text = "A frog-racing boy feeds a frog-grilling cook. Tidy.", next = "BACK", reply = "Tidy, though he does not know where the slow ones go, and I do not tell him." },
       },
     },
     q7_faire2 = {
@@ -957,14 +957,14 @@ P:NPC {
     work = {
       lines = { { id = "w_default", text = "The carnies wear through their boots and jerkins faster than you'd credit, and the Faire's tents need patching besides. Bring me leather goods and armour kits, and I'll mark you down for Darkmoon prize tickets in a hand that never fades.", fx = { learn = { "darkmoon_faire" } } } },
       choices = {
-        { text = "Why do the carnies go through so much?", next = "carnies" },
+        { text = "Do the carnies really go through that much?", next = "carnies" },
         { text = "I'll bring what I can.", next = "BACK" },
       },
     },
     carnies = {
       lines = { { id = "c_default", text = "Stilts, crocolisks and angry customers, friend, and leather is the first thing to give. Last season the Crocolisk Boy wore out four jerkins in a week, and the Bearded Murloc chewed a fifth." } },
       choices = {
-        { text = "Hard work deserves good gear, paid fairly.", next = "BACK", reply = "Spoken like an honest tradesman. Silas would like you; he pays fairly too, after his fashion.", fx = { align = { honor = 1 } } },
+        { text = "Hard work deserves good gear, paid fairly.", next = "BACK", reply = "An honest tradesman talking. Silas would like you; he pays fairly too, after his fashion.", fx = { align = { honor = 1 } } },
         { text = "Fools who wrestle crocolisks deserve what they get.", next = "BACK", reply = "Perhaps, but fools fill the tents, and full tents keep me in ledgers.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1093,7 +1093,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I serve Archmage Theocritus here in the Tower of Azora, dusting tomes, sorting reagents and keeping the wards fed, which is roughly eighty percent of the job. The other twenty percent is apologising to visitors." } },
-      again = { { id = "h_again", text = "Anything else? I have a cauldron I really ought to be watching." } },
+      again = { { id = "h_again", text = "I have a cauldron I really ought to be watching." } },
       choices = {
         { text = "Who is Theocritus?", next = "master" },
         { text = "Why are gnomes serving out here?", next = "gnomes" },
@@ -1123,7 +1123,7 @@ P:NPC {
       },
     },
     gnomeregan = {
-      lines = { { id = "gn_default", text = "High Tinker Mekkatorque says so, and I believe him, mostly, though the radiation figures I've read are not encouraging. Until then I'll sort spell components and dream of gears." } },
+      lines = { { id = "gn_default", text = "High Tinker Mekkatorque has promised as much, and I believe him, mostly, though the radiation figures I've read are not encouraging. Until then I'll sort spell components and dream of gears." } },
       choices = { { text = "I hope you see it again. Something else.", next = "BACK" } },
     },
     xhard = {
@@ -1336,7 +1336,7 @@ P:NPC {
         { id = "e3_spear_l0", text = "Royal armoury, ash shaft, iron head, and as dull as the day they handed it to me until I bought a whetstone in Goldshire with my own pay. The quartermaster at Westbrook, Hicks, sharpens his own garrison's blades, and I'd swap posts with them just for that." },
       },
       choices = {
-        { text = "Why doesn't the armoury sharpen them?", next = "e3_spear2" },
+        { text = "Can't the armoury sharpen them?", next = "e3_spear2" },
         { text = "A dull spear's worse than none.", next = "BACK" },
       },
     },

@@ -148,8 +148,8 @@ P:NPC {
         { text = "A new warrior can't afford every piece at once, Agustus.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "When should a hunter start wearing mail, Agustus?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the paladins give people like me trouble here, Agustus?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why do you bless the armour you sell, Agustus?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why call your shop Righteous Plates, Agustus?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "You bless every piece of armour you sell, Agustus?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Is Righteous Plates a name meant for paladins, Agustus?", next = "xapala", when = { class = "PALADIN" } },
         { text = "A bear in armour hardly seems like a prayer, Agustus.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "I doubt plate would ever suit a mage, Agustus.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you think armour can be holy, Agustus?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -166,7 +166,7 @@ P:NPC {
     name2 = {
       lines = { { id = "n2_default", text = "I'm no priest, but I say a prayer over every piece before it leaves the shop. Some customers laugh at that, and some come back to tell me it worked." } },
       choices = {
-        { text = "Faith and good steel are a fine pairing.", next = "BACK", reply = "They are, friend, and I'll keep pairing them for as long as my knees allow.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Faith and good steel are a fine pairing.", next = "BACK", reply = "Finest there is, friend, and I'll keep pairing them for as long as my knees allow.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "It's the steel that saves them, not the prayer.", next = "BACK", reply = "Maybe so, friend, but I've never had a customer complain about the prayer.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -320,7 +320,7 @@ P:NPC {
         { text = "Priests and mages seem to wear much the same robes.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do warriors and priests travel together often, Theresa?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do you sell anything for hunters, Theresa?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why do the clergy fret about black robes?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "What's the clergy's trouble with black robes?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you bless the paladins who come here, Theresa?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would you bless someone who prays to Elune, Theresa?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Would the Light take notice of someone like me, Theresa?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -410,7 +410,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Aye, they kick in their sleep like they're runnin', an' the old mare whinnies at nothin' some nights. I take them out tae the Elwynn road when I can, but a stable's a stable, an' I'll not pretend otherwise." } },
       choices = {
-        { text = "A stable keeps them fed and safe. That's a fair trade.", next = "BACK", reply = "It is, an' I'd like tae think they know it. Still, I'll take 'em out when I can.", fx = { align = { order = 1 } } },
+        { text = "A stable keeps them fed and safe. That's a fair trade.", next = "BACK", reply = "Fair enough, an' I'd like tae think they know it. Still, I'll take 'em out when I can.", fx = { align = { order = 1 } } },
         { text = "A beast belongs in the fields. Take them out more often.", next = "BACK", reply = "I would if I could, but the Elwynn road's not what it was. I do my best.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -486,7 +486,7 @@ P:NPC {
       choices = {
         { text = "I'd like to see the stables.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "I'd wager you've kept some strange beasts.", next = "strange" },
-        { text = "Why keep stables in Stormwind?", next = "why" },
+        { text = "How did a dwarf end up keeping stables here?", next = "why" },
         { text = "I'd welcome your advice for my pet.", next = "advice", when = { class = "HUNTER" } },
         { text = "Can a rogue ever sneak past a beast?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I'd guess few warriors keep animals, Jenova.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

@@ -225,7 +225,7 @@ P:NPC {
         { text = "I've been clearing the roads for the Watch, Dodds.", next = "dd_dodds_w", when = { questDone = TODO_QUEST("The Night Watch") } },
 
         { text = "What about the spiders?", next = "spiders", when = { ["not"] = { questDone = TODO_QUEST("Eight-Legged Menaces") } } },
-        { text = "Why can't the Watch handle them?", next = "manpower" },
+        { text = "Can't the Watch handle them?", next = "manpower" },
         { text = "What's it like, holding this camp?", next = "camp" },
         { text = "What do you think of the commander?", next = "althea" },
         { text = "How do you keep the camp's fire lit?", next = "e3_fire" },

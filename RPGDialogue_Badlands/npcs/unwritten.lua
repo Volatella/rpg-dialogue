@@ -32,7 +32,7 @@ P:NPC {
         { id = "q4_path_lw", when = { profession = "Leatherworking" }, text = "You already have the salt in your hands, so you know what I will ask. Tough scorpid armour, a breastplate and gloves of your own making, and then we will see whether a dragon's hide will forgive your knife." },
       },
       choices = {
-        { text = "Why scorpid? It's nothing like dragon hide.", next = "q4_path2" },
+        { text = "Is scorpid really good practice for dragon hide?", next = "q4_path2" },
         { text = "There are other schools of leather, surely.", next = "q4_path2" },
         { text = "Scorpids, then. Let me ask something else.", next = "BACK" },
       },
@@ -42,7 +42,7 @@ P:NPC {
         { id = "q4_path2_l", text = "Scorpid plate is the hardest hide a beginner can cut, and a crafter who ruins it will ruin a whelp's scale twice as fast. There are other paths, yes, elemental and tribal, but you walk one of them to the end or none at all, because a tanner with three masters serves none of them well." },
       },
       choices = {
-        { text = "One path, walked to the end, is the only way to master anything.", next = "BACK", reply = "Spoken like a crafter, and a stubborn one. Good. Stubborn hands make good armour.", fx = { align = { order = 1 } } },
+        { text = "One path, walked to the end, is the only way to master anything.", next = "BACK", reply = "Stubborn, too. Good. Stubborn hands make good armour.", fx = { align = { order = 1 } } },
         { text = "I'd rather know a little of everything.", next = "BACK", reply = "A little of everything, and armour that fits a little. That is your choice, not mine.", fx = { align = { order = -1 } } },
         { text = "I'll think on it while we talk.", next = "BACK" },
       },
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "How did you earn the name Dragoneye?", next = "name" },
         { text = "Hunting whelps for leather sounds dangerous work.", next = "whelps" },
-        { text = "Why camp out here instead of Kargath?", next = "camp" },
+        { text = "You'd rather camp out here than in Kargath?", next = "camp" },
         { text = "What were the internment camps like?", next = "ycamps" },
         { text = "Have you ever met a grown dragon?", next = "ygrown" },
         { text = "Do you have any family?", next = "yfamily" },
@@ -200,7 +200,7 @@ P:NPC {
     },
     q4_angor = {
       lines = {
-        { id = "q4_angor_l", text = "They do, and they send patrols from it to scout Kargath's walls. When our grunts catch one alive, he comes to me before he comes to the block, because a Dark Iron who talks is worth more than one who bleeds." },
+        { id = "q4_angor_l", text = "A thorn in our side, that fortress. They send patrols from it to scout Kargath's walls. When our grunts catch one alive, he comes to me before he comes to the block, because a Dark Iron who talks is worth more than one who bleeds." },
       },
       choices = {
         { text = "Do they ever talk?", next = "q4_angor2" },

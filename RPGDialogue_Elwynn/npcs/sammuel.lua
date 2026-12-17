@@ -212,7 +212,7 @@ P:NPC {
         { id = "a_never", text = "Every winter, and then a recruit comes in frightened and asks something I can answer. Doubt goes quiet when there's work to do." },
       },
       choices = {
-        { text = "I'll try to be that for someone.", next = "BACK", reply = "You'll be that, and better than you think. It's the frightened recruits who need it most.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll try to be that for someone.", next = "BACK", reply = "I've no doubt of it, and you'll do better than you think. It's the frightened recruits who need it most.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Some doubts don't go quiet, however busy I keep.", next = "BACK", reply = "Some don't, I know, and I've a few of those myself. Bring them to the chapel, and we'll sit with them together.", fx = { align = { light = -1 } } },
       },
     },
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "And after the war?", next = "abbey_after" },
-        { text = "They died healing. That's hard to hear.", next = "BACK", reply = "It is, and it should be. We remember them every morning, and you're welcome to join us.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They died healing. That's hard to hear.", next = "BACK", reply = "Hard, and it should be. We remember them every morning, and you're welcome to join us.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Healers who walk into a war should expect to die.", next = "BACK", reply = "They knew it, and they went anyway, and that's what made them brave. I'd not call it foolish.", fx = { align = { light = -1 } } },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
         { id = "ah_default", text = "It broke in the north, with Lordaeron, but not here. Oaths outlast orders if you keep them, and I keep mine every morning on this floor." },
       },
       choices = {
-        { text = "Then I'll keep my oath the same way.", next = "BACK", reply = "You'll be in good company on this floor, and I'll be glad of it. Every morning, mind.", fx = { learn = { "northshire_abbey" }, align = { order = 1 } } },
+        { text = "Then I'll keep my oath the same way.", next = "BACK", reply = "Then you're in good company on this floor, and I'll be glad of it. Every morning, mind.", fx = { learn = { "northshire_abbey" }, align = { order = 1 } } },
         { text = "An oath to a broken order seems a waste to me.", next = "BACK", reply = "An oath isn't kept for the order, it's kept for the people the order swore to protect. They're still here, and so am I.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

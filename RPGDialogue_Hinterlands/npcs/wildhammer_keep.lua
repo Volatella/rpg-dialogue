@@ -102,7 +102,7 @@ P:NPC {
         { id = "tb_brawl_l", narr = "He leans on the bar an' grins like a man who's been waitin' all night tae be asked.", text = "Och, that'd be the night a party o' Ironforge mountaineers told the riders that gryphons were just big chickens wi' bad manners. Somebody threw a mug, somebody else threw a stool, an' by the end the Thane himself was standin' on a table shoutin' for order wi' a ham in his hand. I've still got the dent in the bar tae prove it." },
       },
       choices = {
-        { text = "Why was the Thane holding a ham?", next = "tb_br_ham" },
+        { text = "The Thane fought holding a ham?", next = "tb_br_ham" },
         { text = "So who won the fight in the end?", next = "tb_br_won" },
         { text = "A brawl between cousins shames the whole keep.", next = "tb_br_shame", fx = { align = { order = 1 } } },
         { text = "A good brawl clears the air between cousins.", next = "tb_br_air", fx = { align = { order = -1 } } },
@@ -363,7 +363,7 @@ P:NPC {
         { text = "Do the trolls in these hills work leather too?", next = "dw_troll" },
         { text = "Train me.", next = "BUSINESS", when = { profession = "Leatherworking" } },
         { text = "What creatures are you talking about?", next = "beasts" },
-        { text = "Why do you want tall tales?", next = "tales" },
+        { text = "Tall tales? What do stories have to do with leather?", next = "tales" },
         { text = "Your hair's black. Aren't Wildhammer usually fair?", next = "hair" },
         { text = "What's the finest thing you ever made?", next = "finest" },
         { text = "Who else works a craft in this keep?", next = "crafters" },
@@ -496,7 +496,7 @@ P:NPC {
         { id = "fy_default", text = "A gryphon carries a rider an' two sacks, an' nae more, an' Guthrum Thunderfist charges me for the bird's supper besides. So everythin' on these shelves has flown further than most folk in the keep, an' it's priced like it." },
       },
       choices = {
-        { text = "Why not a wagon up the western road?", next = "flying_road" },
+        { text = "Wouldn't a wagon up the western road be cheaper?", next = "flying_road" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
       },
     },
     nd_cr_settle = {
-      lines = { { id = "nd_cr_settle_l", text = "That's how my mother ran this stall, an' I'd have said the same once, for a ledger that forgives is a ledger that empties. But his sister's got two bairns an' nae rider's wage comin' in. I'll keep my sums tight wi' the livin' an' let the dead rest." } },
+      lines = { { id = "nd_cr_settle_l", text = "That's how my mother ran this stall, an' once I'd have nodded along, for a ledger that forgives is a ledger that empties. But his sister's got two bairns an' nae rider's wage comin' in. I'll keep my sums tight wi' the livin' an' let the dead rest." } },
       choices = {
         { text = "Fair enough. The living can pay their way.", next = "BACK", reply = "They can, an' they will, or they'll hear from me.", fx = { affinity = 1 } },
         { text = "Let me ask you something else.", next = "BACK" },

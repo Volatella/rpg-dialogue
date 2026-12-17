@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you get that scar?", next = "scar" },
-        { text = "Why is the axe the best weapon?", next = "axe" },
+        { text = "The axe beats every other weapon, you'd say?", next = "axe" },
         { text = "What do you think of Seril and Lilith?", next = "rivals" },
         { text = "What does an axesmith learn?", next = "learn", when = { profession = "Blacksmithing" } },
         { text = "How does a troll end up in Everlook?", next = "everlook" },
@@ -215,7 +215,7 @@ P:NPC {
         { id = "h_again_b1", text = "Ask, then, or go. I've steel waiting." },
       },
       choices = {
-        { text = "Why do they call you Scourgebane?", next = "name" },
+        { text = "How did you earn the name Scourgebane?", next = "name" },
         { text = "What is the blade Corruption?", next = "corruption" },
         { text = "Why are swords the best?", next = "sword" },
         { text = "What do you think of Kilram and Lilith?", next = "rivals" },
@@ -241,7 +241,7 @@ P:NPC {
     corruption = {
       lines = { { id = "co_default", text = "A great blade, black and heavy, forged with a craft the Black Guard should never have had. The plans were a smith's work, and the Scourge took them the way they took everything else in Lordaeron, and their swordsmith in Stratholme keeps them now." } },
       choices = {
-        { text = "Why make a sword called Corruption?", next = "corruption_name" },
+        { text = "Who names a sword Corruption?", next = "corruption_name" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -268,7 +268,7 @@ P:NPC {
     },
     wall = {
       lines = {
-        { id = "b_wall_default", text = "I do, and I'll go on doing it. I turned my back once on people I'd known all my life, and they'd been dead an hour and hadn't the decency to lie down." },
+        { id = "b_wall_default", text = "Always, and I'll go on doing it. I turned my back once on people I'd known all my life, and they'd been dead an hour and hadn't the decency to lie down." },
       },
       choices = {
         { text = "Nothing here will come at you from behind.", next = "wall_safe" },
@@ -382,8 +382,8 @@ P:NPC {
       },
       choices = {
         { text = "Why do you dance?", next = "dance" },
-        { text = "Why do you want Serenity so badly?", next = "serenity" },
-        { text = "Why the hammer over the sword or axe?", next = "hammer" },
+        { text = "Serenity seems to matter a great deal to you.", next = "serenity" },
+        { text = "The hammer, over a sword or an axe?", next = "hammer" },
         { text = "How does a Forsaken end up in Everlook?", next = "everlook" },
         { text = "Do you dance in Undercity too?", next = "uc", when = { race = "Scourge" } },
         { text = "What's Seril Scourgebane like, from where you stand?", next = "seril" },
@@ -460,7 +460,7 @@ P:NPC {
       },
     },
     seril3 = {
-      lines = { { id = "lssr3_default", text = "They do, and Kilram makes it a set of three. A paladin's man, a troll and a dead woman, all sweating over the same coals for goblin coin. If the Light has a sense of humour, darling, I'm sure it laughs at us every morning." } },
+      lines = { { id = "lssr3_default", text = "Stranger still with Kilram, which makes it a set of three. A paladin's man, a troll and a dead woman, all sweating over the same coals for goblin coin. If the Light has a sense of humour, darling, I'm sure it laughs at us every morning." } },
       choices = { { text = "I'm sure it does. Something else.", next = "BACK" } },
     },
     before = {

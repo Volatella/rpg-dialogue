@@ -43,11 +43,11 @@ P:NPC {
           text = "One of the trade. Everything you need for your blades is here, and I'll not ask what they're for." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Lower your voice, friend; my wares don't care for noise, and nor do my customers." },
+        { id = "h_again", text = "Lower your voice, friend; my wares don't care for noise, and nor do my customers." },
         { id = "h_again2", text = "I'm discreet, not deaf." },
       },
       choices = {
-        { text = "A fence should still deal fairly with the folk he serves.", next = "BACK", reply = "I do, which is why I'm still in business and still breathing. Nobody comes back to a man who cheats them.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fence should still deal fairly with the folk he serves.", next = "BACK", reply = "Always, which is why I'm still in business and still breathing. Nobody comes back to a man who cheats them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "In your trade, I'd cheat any buyer too green to notice.", next = "BACK", reply = "Small towns talk, and Lakeshire's a small town. You'd soon run out of buyers, green or otherwise.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who buys poison in a town like this?", next = "who" },
         { text = "This trade seems a little dishonourable to me.", next = "honour" },

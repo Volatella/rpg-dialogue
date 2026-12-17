@@ -93,7 +93,7 @@ P:NPC {
           text = "Things from the Badlands, past the Valley o' Kings an' through the southern gate, an' I'll no' send ye there yet. Come back when ye've a few more scars, an' I'll tell ye what I need." },
       },
       choices = {
-        { text = "Why not use what grows here?", next = "reagents_why" },
+        { text = "Won't the herbs that grow here do?", next = "reagents_why" },
         { text = "Is the Badlands that dangerous?", next = "badlands" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -139,7 +139,7 @@ P:NPC {
         { id = "pt_default", text = "Diggers from Ironband's camp, mostly, an' the Mountaineers off the Valley o' Kings. The diggers come in scared an' the Mountaineers come in laughin', an' I'm no' sure which worries me more." },
       },
       choices = {
-        { text = "Why do the Mountaineers laugh?", next = "patients_laugh" },
+        { text = "How can the Mountaineers laugh, after all that?", next = "patients_laugh" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -172,7 +172,7 @@ P:NPC {
           text = "Aye, an' I mended some o' your sort too, for a wound doesnae wear a banner. Dinnae make me regret tellin' ye that." },
       },
       choices = {
-        { text = "Healing the enemy is the mark of a good healer.", next = "BACK", reply = "My old teacher said the same, an' I didnae believe him at the time. I believe him now, mostly.", fx = { align = { honor = 1 } } },
+        { text = "Healing the enemy is the mark of a good healer.", next = "BACK", reply = "I didnae believe that when I was learnin'. I believe it now, mostly.", fx = { align = { honor = 1 } } },
         { text = "Every orc you mended killed dwarves later.", next = "BACK", reply = "Aye, some o' them did, an' I've thought about that every night since. But a healer doesnae choose who bleeds.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "What old things are in this valley?", next = "ruins" },
-        { text = "Why does Jern keep you in town?", next = "jern" },
+        { text = "What does Jern need you in town for?", next = "jern" },
         { text = "What's the League after, really?", next = "league" },
         { text = "My people remember the ancient world.", next = "xnelf", when = { race = "NightElf" } },
         { text = "What's the hardest part of running the post?", next = "tq_post" },
@@ -345,7 +345,7 @@ P:NPC {
     },
     tq_sad = {
       lines = {
-        { id = "tq_sad_1", text = "It is, an' it's why I'd sooner be down a hole. At least a hole tells ye somethin' honest about the world, an' doesnae ask ye tae carry it tae Ironforge." },
+        { id = "tq_sad_1", text = "Sad enough that I'd sooner be down a hole. At least a hole tells ye somethin' honest about the world, an' doesnae ask ye tae carry it tae Ironforge." },
       },
       choices = {
         { text = "I'd rather be in a hole too.", next = "BACK" },
@@ -524,7 +524,7 @@ P:NPC {
       choices = {
         { text = "You trained an apprentice once?", next = "jordan" },
         { text = "What makes a good weapon?", next = "craft" },
-        { text = "Why did you give up the forge?", next = "retire" },
+        { text = "What made you give up the forge?", next = "retire" },
         { text = "I'm training at the anvil myself.", next = "xsmith", when = { profession = { name = "Blacksmithing", min = 1 } } },
         { text = "You still keep an eye on Thelsamar's steel.", next = "town" },
         { text = "I've met Jordan Stilwell in Ironforge.", next = "metjordan", when = { any = { { class = "PALADIN" }, { profession = "Blacksmithing" } } } },

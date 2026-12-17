@@ -91,7 +91,7 @@ P:NPC {
         { text = "The Scourge, this far south?", next = "scourge" },
         { text = "What does the idol do?", next = "idol" },
         { text = "Who are you, really?", next = "who" },
-        { text = "Why would the quilboar side with the dead?", next = "quilboar" },
+        { text = "What could the dead offer the quilboar?", next = "quilboar" },
         { text = "My elders say Agamaggan's blood made these thorns.", next = "agamaggan", when = { race = "Tauren" } },
         { text = "There's something unnatural about you, Belnistrasz.", next = "sense", when = { class = { "MAGE", "DRUID", "PRIEST" } } },
         { text = "I'll help you destroy the idol.", next = "BUSINESS" },
@@ -220,7 +220,7 @@ P:NPC {
       again = { { id = "h_again", text = "Talking keeps my mind off the ropes, friend, and off the dead pigs." } },
       choices = {
         { text = "What recipes do you know?", next = "recipes" },
-        { text = "Why come into the Downs at all?", next = "why" },
+        { text = "What's worth coming into the Downs for?", next = "why" },
         { text = "What have you seen down here?", next = "seen" },
         { text = "You don't look like a herbalist, Henry.", next = "herbalist" },
         { text = "I've brewed a few things with Darkspear herbs myself.", next = "darkspear", when = { race = "Troll" } },

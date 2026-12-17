@@ -36,7 +36,7 @@ P:NPC {
   start = "hello",
   nodes = {
     pj_nat = {
-      lines = { { id = "pj_nat_default", text = "I think gnomes can do anythin' they set their minds to, which is the trouble. Fishin' is about not settin' your mind to anythin' at all, and I've never met one of your folk who could sit still long enough to let a fish make the first move." } },
+      lines = { { id = "pj_nat_default", text = "Gnomes can do anythin' they set their minds to, which is the trouble. Fishin' is about not settin' your mind to anythin' at all, and I've never met one of your folk who could sit still long enough to let a fish make the first move." } },
       choices = {
         { text = "What happened with the gnome who fished here?", next = "pj_nat2" },
         { text = "Patience is a choice, and I'll sit as long as it takes.", next = "BACK", reply = "Well, now, that's the first gnome I ever heard say it. Pull up a stump, then, and we'll see which of us the fish like better.", fx = { align = { order = 1 } } },

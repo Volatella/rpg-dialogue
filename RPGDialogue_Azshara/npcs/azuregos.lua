@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Who do you answer to, dragon?", next = "az_master" },
         { text = "What are you guarding here?", next = "guard" },
-        { text = "Why does everyone try to kill you?", next = "attackers" },
+        { text = "Does everyone you meet try to kill you?", next = "attackers" },
         { text = "This place must have been grand once.", next = "eldarath" },
         { text = "What do you think of mortals and magic?", next = "magic" },
         { text = "I study the arcane too. Teach me something.", next = "mage", when = { class = "MAGE" } },
@@ -84,7 +84,7 @@ P:NPC {
         { id = "azm_default", narr = "The great blue head tilts, and frost drifts from his nostrils.", text = "Malygos, the Spell-Weaver, Aspect of Magic and father of my flight. Though answering him is a generous way to put it. He has not spoken to most of us in a very long time, and I am far from home." },
       },
       choices = {
-        { text = "Why hasn't he spoken to you?", next = "az_ma_silent" },
+        { text = "He hasn't spoken to you? Not once?", next = "az_ma_silent" },
         { text = "Where is your home?", next = "az_ma_home" },
         { text = "A flight needs its master's word. You should go back.", next = "az_ma_back", fx = { align = { order = 1 } } },
         { text = "Then you're free. Act on your own judgment.", next = "az_ma_own", fx = { align = { order = -1 } } },
@@ -165,7 +165,7 @@ P:NPC {
       lines = { { id = "aw_default", text = "Usually, though not always, and the losses are humiliating rather than permanent. They come in whole war bands now, which I find frankly insulting to everyone involved." } },
       choices = {
         { text = "A whole war band? That seems excessive.", next = "attackers_stance" },
-        { text = "Why not just leave Azshara?", next = "attackers_stance" },
+        { text = "Have you ever thought of leaving Azshara?", next = "attackers_stance" },
       },
     },
     attackers_stance = {
@@ -279,7 +279,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Bring me something the Highborne left behind instead of pocketing it. Then I may revise my opinion of you, slightly." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a brief, noisy thing that will be dust while I am still guarding these ruins. It is the only comfort you have given me." },
+      { id = "sp1", text = "You are a brief, noisy thing that will be dust while I am still guarding these ruins. It is the only comfort you have given me." },
       { id = "sp_persua", when = { grudge = "persuade" }, text = "I think you are fortunate that I have grown patient over the centuries. My younger self would have frozen you where you stand." },
     },
     _gated = {

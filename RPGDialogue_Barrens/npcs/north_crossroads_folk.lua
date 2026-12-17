@@ -40,7 +40,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Out with it, then. I've customers, and an orc's time is worth steel." }, { id = "h_again2", text = "Keep your fingers off the edges, and I'll answer what I can." } },
       choices = {
-        { text = "A good weapon honors its wielder.", next = "BACK", reply = "It does, and a poor wielder shames a good weapon. Hold it like you mean it.", fx = { align = { honor = 1 } } },
+        { text = "A good weapon honors its wielder.", next = "BACK", reply = "And a poor wielder shames a good weapon. Hold it like you mean it.", fx = { align = { honor = 1 } } },
         { text = "Any weapon kills.", next = "BACK", reply = "Then use a rock.", fx = { align = { honor = -1 } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "Where do your weapons come from?", next = "source" },
@@ -188,7 +188,7 @@ P:NPC {
   nodes = {
     jw_first = {
       lines = {
-        { id = "jw_first_l", narr = "He sets down his awl and smiles slowly.", text = "I do, as every tauren does. In Mulgore a young brave goes out alone at dawn to bring back a single beast, and the tribe will not call him grown until he returns with it. I carried a spear taller than I was, and I came back with a plainstrider and a cut on my chin that my mother never let me forget." },
+        { id = "jw_first_l", narr = "He sets down his awl and smiles slowly.", text = "Every tauren does. In Mulgore a young brave goes out alone at dawn to bring back a single beast, and the tribe will not call him grown until he returns with it. I carried a spear taller than I was, and I came back with a plainstrider and a cut on my chin that my mother never let me forget." },
       },
       choices = {
         { text = "What became of that plainstrider?", next = "jw_fi_strider" },
@@ -215,7 +215,7 @@ P:NPC {
     jw_fi_hard = {
       lines = { { id = "jw_fi_hard_l", text = "Yes. The Earth Mother does not make the plains easy, and a brave who has never been afraid on them has not truly walked them. I was afraid that morning, and I am glad of it now, because fear taught me to listen." } },
       choices = {
-        { text = "Fear is a good teacher, if you listen.", next = "BACK", reply = "Spoken like one who has listened. Walk well, friend.", fx = { affinity = 1 } },
+        { text = "Fear is a good teacher, if you listen.", next = "BACK", reply = "Few do. Walk well, friend.", fx = { affinity = 1 } },
         { text = "I'd like to change the subject.", next = "BACK" },
       },
     },
@@ -259,7 +259,7 @@ P:NPC {
     hunt = {
       lines = { { id = "hu_default", text = "I did, when I was young and quick. Now I buy from the hunters who come through, and I don't buy from the ones who leave carcasses rotting in the grass." } },
       choices = {
-        { text = "Waste dishonors the hunt.", next = "BACK", reply = "It does, and you'd be surprised how many young hunters have never been taught it. The Earth Mother gives us the beast, and we owe her every part of it back.", fx = { align = { light = 1 } } },
+        { text = "Waste dishonors the hunt.", next = "BACK", reply = "You'd be surprised how many young hunters have never been taught that. The Earth Mother gives us the beast, and we owe her every part of it back.", fx = { align = { light = 1 } } },
         { text = "A dead beast doesn't care what happens to it.", next = "BACK", reply = "The beast may not care, but the land does, and so do I. Bring me your hides when you've learned that, and we'll talk about leather then.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -391,12 +391,12 @@ P:NPC {
     wt_ta_proper = {
       lines = { { id = "wt_ta_proper_l", text = "Thank you! A guard in a clean tabard tells every raider on the road that the Crossroads is watched by people who care. A guard in a rag tells them the opposite, and they notice, whatever the grunts like to think." } },
       choices = {
-        { text = "Then keep stitching. The wall needs you.", next = "BACK", reply = "It does, though nobody on that wall will ever admit it.", fx = { affinity = 1 } },
+        { text = "Then keep stitching. The wall needs you.", next = "BACK", reply = "Nobody on that wall will ever admit it, mind.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wt_ta_fight = {
-      lines = { { id = "wt_ta_fight_l", text = "Every grunt says so, right up until a messenger from Orgrimmar rides in and they all come running to me for a clean one. Nobody cares what they wear in a fight, perhaps, but everyone cares what they wear in front of the Warchief's people." } },
+      lines = { { id = "wt_ta_fight_l", text = "That's grunt talk, right up until a messenger from Orgrimmar rides in and they all come running to me for a clean one. Nobody cares what they wear in a fight, perhaps, but everyone cares what they wear in front of the Warchief's people." } },
       choices = {
         { text = "Fair point. Vanity wins out in the end.", next = "BACK", reply = "It always does, and it pays for my thread.", fx = { affinity = 1 } },
         { text = "Can we speak of other things?", next = "BACK" },
@@ -416,7 +416,7 @@ P:NPC {
         { text = "Clean cloth makes fine clothing.", next = "BACK", reply = "It does! Finally, someone listens.", fx = { align = { order = 1 } } },
         { text = "A little dust never hurt cloth.", next = "BACK", reply = "It does! Wipe your hands.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why sell cloth out here?", next = "why" },
+        { text = "Who buys cloth this far out on the road?", next = "why" },
         { text = "Those dyes didn't come from anywhere in the Barrens.", next = "dye" },
         { text = "You keep glaring at the bakery.", next = "flour" },
         { text = "Why are you staring at my hem?", next = "hem" },
@@ -437,7 +437,7 @@ P:NPC {
       lines = { { id = "w5_kilhala2_l", text = "Grudgingly. A grunt will wear the same tunic until it walks off his back on its own. But they dress for the road, and the road out here is mostly dust and centaur arrows, so maybe the grunts have the right of it and Kil'hala and I are the fools." } },
       choices = {
         { text = "Clothes ought to show pride, even out here.", next = "BACK", reply = "Say that to Kil'hala and he'll give you a discount. Say it to me and I'll sell you a brush.", fx = { align = { honor = 1 } } },
-        { text = "Out here, a tunic only needs to keep the sun off.", next = "BACK", reply = "Spoken like a grunt. I'll still charge you for the thread when it tears.", fx = { align = { honor = -1 } } },
+        { text = "Out here, a tunic only needs to keep the sun off.", next = "BACK", reply = "Until it tears, sure. I'll still charge you for the thread.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -458,7 +458,7 @@ P:NPC {
     dye = {
       lines = { { id = "dy_default", text = "Orgrimmar for the reds, the tauren of Mulgore for the earth colors, and goblins in Ratchet for anything bright, at goblin prices. I'd rather pay the goblins than go without blue." } },
       choices = {
-        { text = "Fair trade with goblins is still fair trade.", next = "BACK", reply = "It is, and the goblins know it too, which is why they keep coming back. I'd rather have honest prices from a greedy goblin than no blue at all.", fx = { align = { order = -1 } } },
+        { text = "Fair trade with goblins is still fair trade.", next = "BACK", reply = "The goblins know it too, which is why they keep coming back. I'd rather have honest prices from a greedy goblin than no blue at all.", fx = { align = { order = -1 } } },
         { text = "The Horde should make its own dyes.", next = "BACK", reply = "It should, and one day it will, when someone finds blue in Durotar's red dirt. Until then, the goblins have the indigo, and I have to swallow my pride.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -733,10 +733,10 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Time's money, buddy, and I'm losin' both, so what'll it be?" } },
       choices = {
-        { text = "A stable master should care for the beasts.", next = "BACK", reply = "I do, pal! Mostly.", fx = { align = { light = 1 } } },
+        { text = "A stable master should care for the beasts.", next = "BACK", reply = "Care? Pal, I'd marry half of 'em. Mostly.", fx = { align = { light = 1 } } },
         { text = "A stable's just a business.", next = "BACK", reply = "You get it, pal. Pay first.", fx = { align = { light = -1 } } },
         { text = "I need the stable.", next = "BUSINESS" },
-        { text = "Why does a goblin run a Horde stable?", next = "why", when = { faction = "Horde" } },
+        { text = "A goblin running a Horde stable? How did that happen?", next = "why", when = { faction = "Horde" } },
         { text = "What's the hardest beast you've boarded?", next = "hardest" },
         { text = "Will you take good care of my {pet}?", next = "care", when = { class = "HUNTER", pet = { type = "Beast" } } },
         { text = "What does it cost to keep a beast out here?", next = "costs" },
@@ -758,7 +758,7 @@ P:NPC {
       lines = { { id = "w5_raid2_l", text = "Lanterns, a bell, and a cousin of mine who sleeps in the hay with a blunderbuss. When the bell goes, I've got a choice: open the gates so the beasts can run, or bar the gates and hope the walls hold. Neither one's covered by the boarding fee." } },
       choices = {
         { text = "Open the gates. A beast deserves a chance to run.", next = "BACK", reply = "Sure, and then I spend a week chasing kodo across the Barrens. Sentiment's expensive.", fx = { align = { light = 1 } } },
-        { text = "Bar the gates. You were paid to keep them penned.", next = "BACK", reply = "Yeah, the contract says so, and I do it. Doesn't mean I sleep well.", fx = { align = { light = -1 } } },
+        { text = "Bar the gates. You were paid to keep them penned.", next = "BACK", reply = "Yeah, that's the contract, and I do it. Doesn't mean I sleep well.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -923,7 +923,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Halga Bloodeye. I trade at the Crossroads because this is where the roads meet, and where the roads meet, there's always someone who needs something they didn't pack." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it worth my while, {class}." },
+        { id = "h_again", text = "Make it worth my while, {class}. Time is copper." },
         { id = "h_again2", text = "I've been shouting prices since dawn, so you'll have to talk louder than that." },
         { id = "h_again3", text = "Well? A bargain doesn't wait, and neither do I." },
       },
@@ -1121,7 +1121,7 @@ P:NPC {
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "Who are your two friends?", next = "guards" },
         { text = "The road must be dangerous for a merchant.", next = "road" },
-        { text = "Why not sell at the Crossroads like everyone else?", next = "rivals" },
+        { text = "You don't sell at the Crossroads like everyone else?", next = "rivals" },
         { text = "What's stopping me from just taking a blade?", next = "rogue", when = { class = "ROGUE" } },
         { text = "Who do you work for, the Cartel or yourself?", next = "cartel", when = { race = "Goblin" } },
         { text = "Where do all these blades come from, Lizzarik?", next = "w5_source" },

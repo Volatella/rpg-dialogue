@@ -98,7 +98,7 @@ P:NPC {
         { text = "Do you ever see the naga here?", next = "xnaga" },
         { text = "Any tips for a fellow angler?", next = "xtip", when = { profession = "Fishing" } },
 
-        { text = "Why fish out here, so far from Auberdine?", next = "far" },
+        { text = "Isn't Auberdine's dock closer than this?", next = "far" },
         { text = "Ameth'Aran is just up the hill. Have you been?", next = "ruins" },
         { text = "Show me your catch.", next = "BUSINESS" },
         { text = "Tell me about your sister.", next = "y_sister" },
@@ -290,7 +290,7 @@ P:NPC {
     astranaar2 = {
       lines = { { id = "a2_default", text = "Orcs with axes, satyrs in the woods, and furbolgs gone mad. It isn't pretty, but you'll learn more there in a week than you would in a year on this pier." } },
       choices = {
-        { text = "Good. I want a real fight.", next = "BACK", reply = "You'll find one there. Try not to find two at once.", fx = { align = { honor = 1 } } },
+        { text = "Good. I want a real fight.", next = "BACK", reply = "Astranaar has plenty. Try not to find two at once.", fx = { align = { honor = 1 } } },
         { text = "I'd rather find work that pays than fights.", next = "BACK", reply = "Astranaar has both, if you're clever about it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -503,7 +503,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened at the ruins of Ameth'Aran?", next = "sw_ameth" },
-        { text = "Why return to Darkshore?", next = "shore" },
+        { text = "What brought you back to Darkshore?", next = "shore" },
         { text = "What is the Lunar Festival to the kaldorei?", next = "festival" },
         { text = "Darkshore seems troubled these days.", next = "troubled" },
         { text = "I serve Elune too, Elder.", next = "priest", when = { class = "PRIEST" } },

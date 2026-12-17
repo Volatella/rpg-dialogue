@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "In Tinker Town? No, but in the Commons there's a trader who sells flux he hasn't tested, and he knows it, and I've told the guards, and they've done nothing. A paladin who'd have a word with him would do more good than I can." } },
       choices = {
         { text = "I'll have a word. Cheating buyers is theft with a smile.", next = "BACK", reply = "Would you? Oh, that would be marvellous, and if he argues, ask him to light a match near his own flux, because I already know how that ends.", fx = { align = { order = 1 } } },
-        { text = "Let the market punish him. Buyers should test their own parts.", next = "BACK", reply = "The guards said the same, more or less, and in the meantime the market punishes my customers' eyebrows, which seems a very slow kind of justice.", fx = { align = { order = -1 } } },
+        { text = "Let the market punish him. Buyers should test their own parts.", next = "BACK", reply = "It will, eventually, and in the meantime it punishes my customers' eyebrows, which seems a very slow kind of justice.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Gearcutter.", next = "BACK" },
       },
     },
@@ -140,7 +140,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've wondered whether a lightning totem would charge a battery. Purely theoretically, of course. I wouldn't sell it without testing it twice." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a box of springs to count, four hundred and twelve at last tally, and I'd like to know if it's still four hundred and twelve." },
+        { id = "h_again", text = "Don't mind me. I've a box of springs to count, four hundred and twelve at last tally, and I'd like to know if it's still four hundred and twelve." },
         { id = "h_again2", text = "Next question, please, and in order of size, if you can manage it." },
       },
       choices = {
@@ -182,7 +182,7 @@ P:NPC {
         { id = "pa_default", text = "From the Great Forge, mostly, which makes good bronze but very silly bolts. In Gnomeregan we had our own foundries, but those are full of troggs and leper gnomes now, and nobody's going back for the machinery." },
       },
       choices = {
-        { text = "Then someone should go and reclaim it.", next = "BACK", reply = "Someone should, and the High Tinker says someone will, though I've noticed nobody ever volunteers to be the first someone through the door.", fx = { align = { honor = 1 }, trait = { brave = 1 }, learn = { "gnomeregan" } } },
+        { text = "Then someone should go and reclaim it.", next = "BACK", reply = "Someone should, and someone will, they keep promising, though I've noticed nobody ever volunteers to be the first someone through the door.", fx = { align = { honor = 1 }, trait = { brave = 1 }, learn = { "gnomeregan" } } },
         { text = "Better to start over than die for old machines.", next = "BACK", reply = "That's the sensible view, and I hold it on Mondays and Thursdays, but on the other days I miss my old foundry so much I could weep into my washers.", fx = { align = { honor = -1 }, trait = { cautious = 1 }, learn = { "gnomeregan" } } },
       },
     },
@@ -235,7 +235,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think the earth has put up with gnomes for a very long time and complained remarkably little. If I abolish the wheel, it'll be rolled over less, so I like to imagine it's on my side. You might ask it for me, though, in case it's grown fond of carts." } },
+      lines = { { id = "xdsham_default", text = "The earth has put up with gnomes for a very long time and complained remarkably little. If I abolish the wheel, it'll be rolled over less, so I like to imagine it's on my side. You might ask it for me, though, in case it's grown fond of carts." } },
       choices = {
         { text = "An engineer should test an invention before selling it.", next = "BACK", reply = "Absolutely, which is why there's a hole in my ceiling, because testing is how you learn.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell it untested. The buyer will find the bugs for you.", next = "BACK", reply = "The buyer finds them, yes, usually while flying through the air, and then I get the letters.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -279,7 +279,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "That's precisely the question, and my best guess is that the arcane doesn't like going in circles. Gnomeregan's engineers had it solved before the fall, but their notes are in the radiation, so I'm starting from nothing." } },
       choices = {
         { text = "Then we'll solve it again, safely, from the beginning.", next = "BACK", reply = "From the beginning is the only way, and the safest, and I've already started on page one, though page one has been rewritten eleven times.", fx = { align = { order = 1 } } },
-        { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Spoken like a gnome at heart, and I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
+        { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Oh, a gnome at heart! I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -350,7 +350,7 @@ P:NPC {
         { text = "What's the difference between gnomish and goblin engineering?", next = "spec" },
         { text = "You look like you've been hurt by an invention or two.", next = "hurt" },
         { text = "I studied tinkering in Gnomeregan as well.", next = "k_tinker", when = { origin = "gnome_tinker_apprentice" } },
-        { text = "Why would an arcane wheel replacement keep exploding?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What keeps blowing up your arcane wheel replacement?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Did your last prototype really catch fire on its own?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What would replace the wheel on a battlefield, Springspindle?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What have hunters' beasts taught you, Springspindle?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -408,7 +408,7 @@ P:NPC {
 
     k_tinker = {
       lines = {
-        { id = "kt_default", text = "You'll know what we lost, then, all those workshops and half-finished machines. I keep telling myself we'll have the city back soon, and then I'll finish everything I left on the bench, the legs included." },
+        { id = "kt_default", text = "So you've seen what we lost, all those workshops and half-finished machines. I keep telling myself we'll have the city back soon, and then I'll finish everything I left on the bench, the legs included." },
       },
       choices = {
         { text = "I'd like to help build the new machines.", next = "BACK", fx = { affinity = 2, learn = { "gnomeregan" } } },
@@ -476,7 +476,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Healing, first and always, and an elixir of strength if you're going up against the ogres of Mo'grosh. I've watched warriors come back from Loch Modan with nothing in their packs but empty vials, and I take it as a compliment." } },
       choices = {
         { text = "I'll carry plenty and save them for need.", next = "BACK", reply = "Good, because the warriors who save them are the ones who come back to buy more, and I'd like to see you back here, healthy and spending.", fx = { align = { order = 1 } } },
-        { text = "I'll drink them freely. That's what they're for.", next = "BACK", reply = "They are, I suppose, but please don't drink them all before you've even reached Loch Modan, or you'll be very healthy and very broke.", fx = { align = { order = -1 } } },
+        { text = "I'll drink them freely. That's what they're for.", next = "BACK", reply = "Of course, but please don't drink them all before you've even reached Loch Modan, or you'll be very healthy and very broke.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -565,7 +565,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me alchemy.", next = "BUSINESS" },
-        { text = "Why sell potions and mixed drinks together?", next = "drinks" },
+        { text = "Potions and mixed drinks from one counter?", next = "drinks" },
         { text = "Where can I find herbs near Ironforge?", next = "herbs" },
         { text = "What's the most useful potion?", next = "useful" },
         { text = "Why won't you teach poisons, Tally?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -574,7 +574,7 @@ P:NPC {
         { text = "Which herbs do hunters bring you, Tally?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do potions and prayer work well together, Tally?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you ever brew anything to protect others, Tally?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why does your shop smell of sulfur, Tally?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Your shop smells of sulfur, Tally. Something go wrong?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Does a shaman pick herbs differently, Tally?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "You've measured that same vial three times, Tally.", next = "fl_vial", when = { flirt = true } },
         { text = "Goodbye, Tally.", next = "END" },

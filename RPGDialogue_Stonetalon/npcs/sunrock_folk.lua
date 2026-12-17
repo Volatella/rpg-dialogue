@@ -165,7 +165,7 @@ P:NPC {
         { id = "sh_default", text = "Restless is a gentle word for it. The riders feel it too, and they fight the updrafts over Windshear Crag where the goblins cut the trees away, as if the wind has lost its resting place." },
       },
       choices = {
-        { text = "The goblins must be driven out before the wind will settle.", next = "BACK", reply = "Maggran says the same, and the riders agree with him. Clear the goblins, and perhaps the wind will settle back into the trees.", fx = { align = { light = -1 } } },
+        { text = "The goblins must be driven out before the wind will settle.", next = "BACK", reply = "Clear the goblins, and perhaps the wind will settle back into the trees. The riders are ready to try.", fx = { align = { light = -1 } } },
         { text = "Give the land time and care, and the wind will follow.", next = "BACK", reply = "That is the old way of my people, and the land usually proves it true. I hope you are right, for my riders are tired of fighting the air.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

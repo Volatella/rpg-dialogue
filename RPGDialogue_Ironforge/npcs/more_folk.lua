@@ -49,7 +49,7 @@ P:NPC {
         { id = "q4_guards2_l", text = "Less than they think and more than they should, mostly about which thane has gone in angry and come out angrier. I keep it to myself, because a petitioner who repeats the stair's gossip doesn't stay on the stair for long." },
       },
       choices = {
-        { text = "Wise. Discretion keeps you welcome.", next = "BACK", reply = "It does, and so does knowing when to stop talking, which is now." },
+        { text = "Wise. Discretion keeps you welcome.", next = "BACK", reply = "So does knowing when to stop talking, which is now." },
         { text = "You'd make a fine spy, Deliana.", next = "BACK", reply = "Hush. Say that a little louder and I'll be waiting in a cell instead of on a stair." },
       },
     },
@@ -96,12 +96,12 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Saving the Best for Last") }, text = "There you are, wearing it well. I'll admit I had my doubts that anyone would see the whole business through, and I'm glad you proved me wrong." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I have nowhere to be, as it happens." },
+        { id = "h_again", text = "Take your time. I have nowhere to be, as it happens." },
         { id = "h_again2", text = "The king's door isn't opening any faster, so we may as well keep talking." },
       },
       choices = {
         { text = "What's your proposition?", next = "offer" },
-        { text = "Why do you need King Magni?", next = "king" },
+        { text = "What business do you have with King Magni?", next = "king" },
         { text = "You look like you've been standing here a while.", next = "waiting" },
         { text = "I've found Anthion Harmon in Stratholme.", next = "anthion", when = { questActive = TODO_QUEST("In Search of Anthion") } },
         { text = "What do you do with yourself, waiting here so long?", next = "w2_pass" },
@@ -153,7 +153,7 @@ P:NPC {
       },
     },
     king_thanes = {
-      lines = { { id = "kt_default", text = "They do, and the guards tell me the king's had little time for anyone since the Dark Irons grew bold again. I don't blame him for that, but it does make for a long queue." } },
+      lines = { { id = "kt_default", text = "The guards tell me the king's had little time for anyone since the Dark Irons grew bold again. I don't blame him for that, but it does make for a long queue." } },
       choices = { { text = "I'll leave you to it.", next = "BACK" } },
     },
     waiting = {
@@ -284,7 +284,7 @@ P:NPC {
         { text = "What sort of knowledge do you collect?", next = "lore" },
         { text = "You've work for me?", next = "work" },
         { text = "This cavern seems a dark place for a shop.", next = "cavern" },
-        { text = "Why would a dwarf want warlock books?", next = "why", when = { class = { "PRIEST", "PALADIN" } } },
+        { text = "Wouldn't a dwarf sooner burn warlock books?", next = "why", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "Which book in here is the most dangerous?", next = "w2_book" },
         { text = "Whose skulls are those on the shelf?", next = "q4_skulls" },
         { text = "Do Alexander Calder's students buy from you?", next = "q4_calder" },
@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "Then I'll know somethin' nobody else in Ironforge knows, an' that's worth more tae me than gold. Ye'll forgive me if I don't say what I'd do with it." } },
       choices = {
         { text = "Share what you learn with the Library.", next = "BACK", reply = "Share it wi' those dusty old beards? Maybe, if they ask nicely, which they never do.", fx = { align = { order = 1 } } },
-        { text = "Keep it to yourself. Secrets are worth more hoarded.", next = "BACK", reply = "Spoken like a shopkeeper. Ye'd do well down here.", fx = { align = { order = -1 } } },
+        { text = "Keep it to yourself. Secrets are worth more hoarded.", next = "BACK", reply = "Ye think like a shopkeeper. Ye'd do well down here.", fx = { align = { order = -1 } } },
       },
     },
     work_who = {
@@ -512,7 +512,7 @@ P:NPC {
     },
     gnomer = {
       big = true,
-      lines = { { id = "gn_default", text = "I think so, yes, and it frightens me a little, because it means the radiation made something new. I'd love to study them, but I'm not going back down there, not for all the gears in Tinker Town." } },
+      lines = { { id = "gn_default", text = "Yes, and it frightens me a little, because it means the radiation made something new. I'd love to study them, but I'm not going back down there, not for all the gears in Tinker Town." } },
       choices = {
         { text = "Someday we'll take the city back and you can.", next = "BACK", reply = "Someday, yes! I'll bring extra jars. Lots of them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let the city rot. It's poisoned anyway.", next = "BACK", reply = "Oh, don't say that, please. Even poisoned, it's home.", fx = { align = { light = -1 } } },
@@ -600,7 +600,7 @@ P:NPC {
     test = {
       lines = { { id = "te_default", text = "There's a frost troll called Vejrek who's been raidin' the high passes, an' I want his head. A warrior who can bring it back has earned a proper weapon." } },
       choices = {
-        { text = "Why Vejrek, and not some other troll?", next = "test_vejrek" },
+        { text = "What makes Vejrek the one to hunt?", next = "test_vejrek" },
         { text = "What happens after I bring it?", next = "test_after" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -668,7 +668,7 @@ P:NPC {
     kin = {
       lines = { { id = "ki_default", text = "Then they fight for all of us, an' I'll raise a glass tae them in the Stonefire tonight. Vanndar holds Dun Baldar wi' too few, so if ye've a mind tae join them, Lieutenant Rotimer in the Commons can tell ye where tae go." } },
       choices = {
-        { text = "I'll go when I'm ready. The clan comes first.", next = "BACK", reply = "Spoken like a Stormpike. I'll tell yer kin ye said so.", fx = { affinity = 2 } },
+        { text = "I'll go when I'm ready. The clan comes first.", next = "BACK", reply = "Clan first, aye, that's the Stormpike way. I'll tell yer kin ye said so.", fx = { affinity = 2 } },
         { text = "I'll make my own name before the clan's.", next = "BACK", reply = "Hmph. Every Stormpike says that once, an' then comes home tae Alterac.", fx = { trait = { stern = 1 } } },
       },
     },
@@ -786,7 +786,7 @@ P:NPC {
         { text = "I've outgrown your grey iron, Tormus.", next = "outgrown", when = { class = "WARRIOR", minLevel = 25, questDone = TODO_QUEST("Grey Iron Weapons") } },
         { text = "Can you teach me a thing or two?", next = "smithtalk", when = { profession = "Blacksmithing" } },
         { text = "Who taught you to work iron?", next = "w2_taught" },
-        { text = "Why make warriors earn your blades twice?", next = "q4_earn" },
+        { text = "Warriors have to earn your blades twice?", next = "q4_earn" },
         { text = "Has a blade of yours ever come back broken?", next = "q4_broken" },
         { text = "I'll leave you to it.", next = "END" },
       },
@@ -807,7 +807,7 @@ P:NPC {
     },
     iron_spies = {
       big = true,
-      lines = { { id = "is_default", text = "I think a Dark Iron can shave his beard an' wash the soot off his face like any other dwarf. Tell me, would ye report a neighbour if ye only suspected him?" } },
+      lines = { { id = "is_default", text = "A Dark Iron can shave his beard an' wash the soot off his face like any other dwarf, an' that's what worries me. Tell me, would ye report a neighbour if ye only suspected him?" } },
       choices = {
         { text = "Yes. Better safe than sorry.", next = "BACK", reply = "Aye, that's what I'd do, though my wife says I'm too suspicious by half.", fx = { align = { order = 1 } } },
         { text = "No. Suspicion alone isn't proof.", next = "BACK", reply = "That's fair, an' maybe kinder than me, but keep yer eyes open all the same.", fx = { align = { order = -1 } } },
@@ -830,7 +830,7 @@ P:NPC {
       choices = {
         { text = "The axe. Stubborn suits me.", next = "BACK", reply = "Ha! A proper dwarf's answer, that.", fx = { affinity = 1 } },
         { text = "The mace. I'll wait for the right blow.", next = "BACK", reply = "Good, patience is the rarest metal in this hall.", fx = { trait = { cautious = 1 } } },
-        { text = "The sword. Quick hands win fights.", next = "BACK", reply = "They do, until they meet a dwarf wi' a mace. Choose it anyway.", fx = { trait = { brave = 1 } } },
+        { text = "The sword. Quick hands win fights.", next = "BACK", reply = "Until they meet a dwarf wi' a mace. Choose it anyway.", fx = { trait = { brave = 1 } } },
       },
     },
     outgrown = {
@@ -907,14 +907,14 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Something more? Go on, the ship's late anyway, and so is everything else this week." },
-        { id = "h_again", text = "Anything else? I've letters to write and a ship to catch." },
+        { id = "h_again", text = "Be quick about it. I've letters to write and a ship to catch." },
         { id = "h_again2", text = "Walk with me, if you don't mind, and talk as we go." },
       },
       choices = {
         { text = "What's in Desolace worth recovering?", next = "desolace" },
         { text = "What does Reclaimers Inc. do, exactly?", next = "company" },
         { text = "You're pacing a groove into the Library floor.", next = "pacing" },
-        { text = "Why recruit in a library, of all places?", next = "library" },
+        { text = "A library seems an odd place to recruit, doesn't it?", next = "library" },
         { text = "I know what Desolace reagents are worth.", next = "reagents", when = { profession = { "Alchemy", "Herbalism" } } },
         { text = "I've finished your company's business in Desolace.", next = "done", when = { questDone = TODO_QUEST("Reclaimers' Business in Desolace") } },
         { text = "What's the best thing Reclaimers ever recovered?", next = "w2_best" },
@@ -970,7 +970,7 @@ P:NPC {
       choices = { { text = "I'll remember that. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     reagents = {
-      lines = { { id = "re_default", text = "You'll know the trouble, too, which is that everything worth picking out there grows beside something that wants to kill you. We pay by the bundle at Nijel's Point, and we pay better for bundles that aren't crushed." } },
+      lines = { { id = "re_default", text = "You know the trouble, too: everything worth picking out there grows beside something that wants to kill you. We pay by the bundle at Nijel's Point, and we pay better for bundles that aren't crushed." } },
       choices = {
         { text = "I pack my herbs properly.", next = "BACK", reply = "That puts you ahead of our last three hires, and I mean that kindly.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1111,7 +1111,7 @@ P:NPC {
     },
     brothers_dirty = {
       big = true,
-      lines = { { id = "bd_default", text = "I've said the same, an' they won't hear it. What would ye do, if ye were them?" } },
+      lines = { { id = "bd_default", text = "Tell them that, an' they'll no' hear it. I've tried. What would ye do, if ye were them?" } },
       choices = {
         { text = "Win clean. Let the goblins disgrace themselves.", next = "BACK", reply = "Aye, they'd say the same, an' I'm proud o' them for it, even if it costs them.", fx = { align = { honor = 1 } } },
         { text = "Sabotage the goblins first. Fair's fair.", next = "BACK", reply = "Ha! I like ye, but don't tell the brothers I said so.", fx = { align = { honor = -1 } } },
@@ -1126,7 +1126,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hall = {
-      lines = { { id = "hl_default", text = "It is, but the airfield's a long cold climb an' the Hall has a fire an' folk tae talk at. Muren Stormpike lets me sit so long as I don't tell his young warriors that the real fightin' is done from the air." } },
+      lines = { { id = "hl_default", text = "Odd, but the airfield's a long cold climb an' the Hall has a fire an' folk tae talk at. Muren Stormpike lets me sit so long as I don't tell his young warriors that the real fightin' is done from the air." } },
       choices = {
         { text = "And do you tell them anyway?", next = "hall_tell" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1256,7 +1256,7 @@ P:NPC {
         { id = "h_again2", text = "Louder, if ye've more tae ask!" },
       },
       choices = {
-        { text = "Why do you hate bows?", next = "bows" },
+        { text = "You really hate bows, don't you?", next = "bows" },
         { text = "What did you do on the walls?", next = "walls" },
         { text = "My bow has served me well.", next = "defend", when = { class = "HUNTER" } },
         { text = "The Commons is a quiet post for a gunner.", next = "commons" },
@@ -1386,7 +1386,7 @@ P:NPC {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "I'm tired of walking everywhere.", next = "steed", when = { class = "WARLOCK", minLevel = 40 } },
         { text = "What do you teach that the gnomes don't?", next = "power", when = { class = "WARLOCK" } },
-        { text = "Why teach here, and not in Stormwind?", next = "stormwind" },
+        { text = "You chose Ironforge over Stormwind to teach?", next = "stormwind" },
         { text = "Isn't what you teach dangerous?", next = "danger" },
         { text = "You teach out of the back of a bookshop.", next = "shop" },
         { text = "The Light has no quarrel with you, if you keep control.", next = "holy", when = { class = { "PALADIN", "PRIEST" } } },
@@ -1427,7 +1427,7 @@ P:NPC {
       big = true,
       lines = { { id = "dc_default", text = "I've controlled it for twenty years, and I'm still here. Tell me, do you think power should be feared, or mastered?" } },
       choices = {
-        { text = "Feared. Some power should never be touched.", next = "BACK", reply = "You'll never be a warlock, and perhaps that's for the best.", fx = { align = { light = 1 } } },
+        { text = "Feared. Some power should never be touched.", next = "BACK", reply = "Then the warlock's path isn't yours, and perhaps that's for the best.", fx = { align = { light = 1 } } },
         { text = "Mastered. Fear is for the weak.", next = "BACK", reply = "Now that's an answer I can respect, and I'd ask you to remember it the first time you're afraid.", fx = { align = { light = -1 } } },
       },
     },
@@ -1770,7 +1770,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hall = {
-      lines = { { id = "hl_default", text = "It is, an' the warriors grumble about the smell, an' I tell them they smell worse after drill. Regnus an' Daera Brightspear teach the huntin', Ulbrek Firehand stables the beasts, an' I teach the beasts their manners." } },
+      lines = { { id = "hl_default", text = "Fur an' feathers everywhere, an' the warriors grumble about the smell, an' I tell them they smell worse after drill. Regnus an' Daera Brightspear teach the huntin', Ulbrek Firehand stables the beasts, an' I teach the beasts their manners." } },
       choices = {
         { text = "Which beasts do dwarves take to best?", next = "hall_beasts" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1896,7 +1896,7 @@ P:NPC {
       lines = { { id = "d0cl_default", text = "Aye, Ironforge dwarves through an' through, an' Vanndar's kin have served this mountain for generations. The expedition went north wi' the king's blessin', so when the Frostwolves came at them, they came at Ironforge." } },
       choices = {
         { text = "So the throne backs the war?", next = "d0_clan_throne" },
-        { text = "Then their fight is my clan's fight too.", next = "BACK", when = { race = "Dwarf" }, reply = "Spoken like a true child o' the mountain! Tell that tae Dun Baldar when ye get there, an' they'll stand ye a drink." },
+        { text = "Then their fight is my clan's fight too.", next = "BACK", when = { race = "Dwarf" }, reply = "Now that's a mountain heart talkin'! Tell that tae Dun Baldar when ye get there, an' they'll stand ye a drink." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

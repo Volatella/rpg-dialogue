@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "I'll find him and drag him to you in irons.", next = "BACK", reply = "In irons, aye, an' I'll have the cell swept for him. Thank ye, friend.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If he's spying, I'll quietly make him disappear.", next = "BACK", reply = "Disappear? Ironforge wants him talkin', no' vanished. Bring him in, or ye'll answer tae the King's men.", fx = { align = { honor = -1 } } },
-        { text = "Why would he want the dam?", next = "spy_dam" },
+        { text = "What would he want with the dam?", next = "spy_dam" },
       },
     },
     xmage = {
@@ -816,7 +816,7 @@ P:NPC {
       },
       choices = {
         { text = "Dig slower. The stone doesn't like being rushed.", next = "BACK", reply = "Slower, aye, an' maybe gentler. I'll tell the lads tae ease off the deep cut for a week.", fx = { align = { order = -1 }, affinity = -1 } },
-        { text = "Dig on. Ironforge needs what's down there.", next = "BACK", reply = "It does, an' so does the League. On we go, then, an' may the stone forgive us.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "Dig on. Ironforge needs what's down there.", next = "BACK", reply = "So does the League. On we go, then, an' may the stone forgive us.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -948,7 +948,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "The loch at dawn, when the mist sits on it an' the fish rise. The dam keeps the water deep, though the old folk say the valley looked different before it was built." } },
       choices = {
-        { text = "The dam was worth building. Look at the town.", next = "BACK", reply = "It was, an' the town's grown for it. Thelsamar's no' a bad place, troggs an' all.", fx = { align = { order = 1 } } },
+        { text = "The dam was worth building. Look at the town.", next = "BACK", reply = "Worth every stone, an' the town's grown for it. Thelsamar's no' a bad place, troggs an' all.", fx = { align = { order = 1 } } },
         { text = "Dams change the land. I'd like to see it old.", next = "BACK", reply = "So would I, some days. My granda swore the valley was all meadow before the water came, though I've only ever known the loch.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -967,7 +967,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Once a week, regular as a mine bell, an' always over the same argument: whose clan dug the deepest. I let them go two rounds an' then I bring out the stool-leg, an' that's the end o' it." } },
       choices = {
         { text = "Two rounds is too many. Stop it before it starts.", next = "BACK", reply = "Too many, aye, an' I've thought so too. But they need the first round, an' I need the coin.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them settle it. A good brawl clears the air.", next = "BACK", reply = "It does, an' my chairs pay for it. Still, they're better friends after, so I let them.", fx = { align = { order = -1 } } },
+        { text = "Let them settle it. A good brawl clears the air.", next = "BACK", reply = "Clears the air an' breaks my chairs. Still, they're better friends after, so I let them.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Hearthstove.", next = "BACK" },
       },
     },
@@ -976,7 +976,7 @@ P:NPC {
         { id = "dd_hs_dam1", text = "He did, an' he counted every copper of it twice. That dam holds back the whole loch, friend, an' if it went, the Stoutlager would be lodgin' fish by mornin', so the whole town drank tae ye whether ye were here or no'." },
       },
       choices = {
-        { text = "The dam's safe. That's reward enough for me.", next = "BACK", reply = "Spoken like a Mountaineer, an' I'll tell Hinderweir ye said so. He'll go red tae the beard.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The dam's safe. That's reward enough for me.", next = "BACK", reply = "There's a Mountaineer's answer. I'll tell Hinderweir ye said so, an' he'll go red tae the beard.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tell Hinderweir the next round should be mine to drink, not his.", next = "BACK", reply = "Ha! I'll tell him, an' I'll watch his face while I do it. That alone's worth the trouble.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "Let's speak of something else, Hearthstove.", next = "BACK" },
       },
@@ -1192,7 +1192,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Bear meat, boar guts, a dash o' spider ichor an' a secret I'll take tae my grave. Ye needn't look so pale, for I waste no part o' any beast I'm given." } },
       choices = {
-        { text = "Wasting nothing honors the beast. I respect that.", next = "BACK", reply = "It does, an' I'm glad ye see it. Every bit o' the beast goes tae good use in my kitchen.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Wasting nothing honors the beast. I respect that.", next = "BACK", reply = "Nothin' wasted in my kitchen, no' a scrap. I'm glad ye see it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Some creatures deserve better than a sausage, Vidra.", next = "BACK", reply = "Better? There's nothin' better than one o' my sausages, love. Ye'll change yer mind when ye taste them.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1420,7 +1420,7 @@ P:NPC {
     },
     opn_wildhammer_r_kin = {
       lines = {
-        { id = "opn_wildhammer_r_kin", text = "They do, don't they? I'd never thought of it that way. Madoran and Khardros, looking south together, and neither one of them willing to turn his head." },
+        { id = "opn_wildhammer_r_kin", text = "Don't they? I'd never thought of it that way. Madoran and Khardros, looking south together, and neither one of them willing to turn his head." },
       },
       choices = {
         { text = "Let me take this another way, Captain.", next = "BACK" },
@@ -1456,7 +1456,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "With a shield wall at the cave mouths and Bronzebeard stubbornness, for the troggs have no discipline but there's no end to them. Hold a line for me and you'll learn more about war here than in any yard in Ironforge." } },
       choices = {
-        { text = "I'll take my place in the shield wall.", next = "BACK", reply = "You'll fit in here, and the lads will be glad to have another shoulder beside them. Hold firm, and we'll hold the valley.", fx = { align = { order = 1 } } },
+        { text = "I'll take my place in the shield wall.", next = "BACK", reply = "Good. The lads will be glad to have another shoulder beside them. Hold firm, and we'll hold the valley.", fx = { align = { order = 1 } } },
         { text = "I'll go into the caves and end them at the source.", next = "BACK", reply = "Into the caves? That's where good soldiers go to die, and I've lost enough of them. Go if you must, but go knowing it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

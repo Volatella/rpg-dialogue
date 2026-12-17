@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Every scourgestone should be counted honestly, every time.", next = "BACK", reply = "Precisely! An honest tally is the backbone of the Dawn, and a crooked one would be its undoing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A few extra marks in the ledger never hurt anyone.", next = "BACK", reply = "They would hurt me, friend, because I'd find them, and I'd have to write a very stern report.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Deeds should be all that matter. The Dawn has it right.", next = "BACK", reply = "It does, and I'm glad you see it, because the ledger's only as fair as the people who trust it. Bring me Scourgestones and the column will speak for you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Deeds should be all that matter. The Dawn has it right.", next = "BACK", reply = "I'm glad you see it, because the ledger's only as fair as the people who trust it. Bring me Scourgestones and the column will speak for you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Belief matters, Quartermaster. A ledger can't see a heart.", next = "BACK", reply = "It can't, no, and I've never pretended it could. But a heart is very hard to audit, {class}, and a tally is very easy.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Quartermaster.", next = "BACK" },
       },
@@ -88,7 +88,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "It welcomes anyone who'll stand against the Scourge, and that's the whole point of us. A priest of Stormwind and a Forsaken apothecary have both bought holy water from my shelves, and the Dawn doesn't ask which church they'd rather pray in." } },
       choices = {
-        { text = "The Light should judge, not the Dawn. That's wise.", next = "BACK", reply = "It is, and it saves me a great many arguments at the counter. Holy water for anyone who fights.", fx = { align = { order = -1 } } },
+        { text = "The Light should judge, not the Dawn. That's wise.", next = "BACK", reply = "Wise, and it saves me a great many arguments at the counter. Holy water for anyone who fights.", fx = { align = { order = -1 } } },
         { text = "Faith should have rules. The Cathedral's order matters.", next = "BACK", reply = "The Cathedral can keep its order in Stormwind. Out here, the Scourge doesn't care who's ordained.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -97,8 +97,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "It serves everyone who fights the Scourge, and the ledger doesn't know an orc from a dwarf, only a name and a tally. Some of the soldiers here grumble about it, and I let them, because grumbling is cheaper than arguing, and the Scourge doesn't grumble about anything." } },
       choices = {
-        { text = "One enemy, one ledger. The Dawn has it right.", next = "BACK", reply = "It does, and I'm very pleased to hear you say so. One ledger, one tally, one enemy.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The soldiers have a point. Old grudges run deep.", next = "BACK", reply = "They do, and I let them grumble, because grumbling is cheaper than fighting. The tally stays the same.", fx = { align = { honor = -1 } } },
+        { text = "One enemy, one ledger. The Dawn has it right.", next = "BACK", reply = "I'm very pleased to hear you say so. One ledger, one tally, one enemy.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The soldiers have a point. Old grudges run deep.", next = "BACK", reply = "Deep as wells, and I let them grumble, because grumbling is cheaper than fighting. The tally stays the same.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Quartermaster.", next = "BACK" },
       },
     },
@@ -164,7 +164,7 @@ P:NPC {
         { text = "Does the Dawn welcome priests of the Cathedral, Quartermaster?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "The Dawn's knights look like the Silver Hand by another name.", next = "xapala", when = { class = "PALADIN" } },
         { text = "What does the Dawn give the soldiers who fight for it?", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why are the Dawn's stores short on arrows?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "How did the Dawn's stores run short on arrows?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Should the Dawn share its stores with all who ask?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Does the Dawn really serve the Horde as well, Quartermaster?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "I doubt the Dawn really trusts my sort, Quartermaster.", next = "xlock", when = { class = "WARLOCK" } },
@@ -205,7 +205,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Folk who'll fight the Scourge without caring what race or kingdom stands beside them. Lord Tyrosus leads us from Light's Hope Chapel, out east, and nobody asks your colours at the door." },
         { id = "d_scourge", when = { race = "Scourge" }, text = "Folk who'll fight the Scourge beside anyone willing, even the dead who've slipped their chains, like you. Lord Tyrosus leads us from Light's Hope Chapel, and he's not the sort to turn away help." } },
       choices = {
-        { text = "That's how it should be. Everyone against the Scourge.", next = "BACK", reply = "It is, and it's the only way we'll win. Light's Hope welcomes anyone who means it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's how it should be. Everyone against the Scourge.", next = "BACK", reply = "It's the only way we'll win. Light's Hope welcomes anyone who means it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd sooner fight beside my own people.", next = "BACK", reply = "Then fight beside them, and fight the Scourge while you do it. The Dawn won't mind which side of the line you stand on.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -261,7 +261,7 @@ P:NPC {
         { text = "A plagued hide should be burned, whatever it would fetch.", next = "BACK", reply = "Good. Then you and I will get along, because I burn three a day and sleep the better for it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell plagued hides far away, where no one knows the source.", next = "BACK", reply = "And let some Westfall farmer's children wear the plague? Get away from my bench.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Every beast deserves thanks for its hide, Porter.", next = "BACK", reply = "My old master used to say so, and I'd forgotten it until now. Thank you, {class}.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A hide's a hide. Skin it and sell it.", next = "BACK", reply = "It was, before Andorhal. Now I want to know what it was first, and whether it'll stay dead.", fx = { align = { light = -1 } } },
+        { text = "A hide's a hide. Skin it and sell it.", next = "BACK", reply = "Before Andorhal, maybe. Now I want to know what it was first, and whether it'll stay dead.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -282,7 +282,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave the last clean packs alone to breed.", next = "BACK", reply = "That's a hunter with sense. There'll be pelts next year, if we're careful.", fx = { align = { light = 1 } } },
-        { text = "Clean pelts fetch the best price. I'll take them while they last.", next = "BACK", reply = "They do, and I'll buy them, but leave a few for next season, eh? There won't be any left otherwise.", fx = { align = { light = -1 } } },
+        { text = "Clean pelts fetch the best price. I'll take them while they last.", next = "BACK", reply = "I'll buy them, but leave a few for next season, eh? There won't be any left otherwise.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Leonard?", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Saddles and sword belts, every year before the plague, and they paid on the nail and never haggled, which I can't say for this lot. I made Uther a belt once, and I don't know where it lies now, but I hope it's with him." } },
       choices = {
         { text = "He'd want it on a knight still fighting, not in a grave.", next = "BACK", reply = "He might, at that, and I'd be proud to see it. Find me a knight still worth it.", fx = { align = { honor = -1 } } },
-        { text = "Then it's where it belongs, with an honoured man.", next = "BACK", reply = "It is, and I'll rest easier thinking so. He wore it well.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then it's where it belongs, with an honoured man.", next = "BACK", reply = "I'll rest easier thinking so. He wore it well.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -299,7 +299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "One of the chaplains tried, and it did some good, I'll grant him, but I still wouldn't make boots out of it. I burn what's tainted and say a word over the smoke, which is the closest I come to praying these days." } },
       choices = {
-        { text = "Prayer and fire together. That's the right way here.", next = "BACK", reply = "It is, and I'm glad a priest agrees. The smoke goes up either way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Prayer and fire together. That's the right way here.", next = "BACK", reply = "I'm glad a priest agrees. The smoke goes up either way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn it all and save the prayers for people.", next = "BACK", reply = "Fair enough, and practical. I'll keep saying my word anyway.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -348,7 +348,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. You'll not be needing leather, I expect, {class}, but if you can freeze a hide without cracking it, I've a few soldiers who'd thank you for their boots." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've hides soaking, and they won't wait long." },
+        { id = "h_again", text = "Be quick; I've hides soaking, and they won't wait long." },
         { id = "h_again2", text = "I'm listening, and I'm still working." },
       },
       choices = {
@@ -363,8 +363,8 @@ P:NPC {
         { text = "Did the Silver Hand ever buy leather from you?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Leather can't matter much to a warrior in plate.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Where do the clean wolves still run, Leonard?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why would anyone freeze a hide, Leonard?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why do you ask about the beasts' spirits, Porter?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "What's the point of freezing a hide, Leonard?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "You asked about the beasts' spirits, Porter. What prompted that?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Goodbye.", next = "END" },
       },
     },

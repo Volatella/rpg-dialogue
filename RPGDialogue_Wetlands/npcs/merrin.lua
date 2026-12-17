@@ -175,7 +175,7 @@ P:NPC {
         { id = "ta_default", text = "Does he now? He's a weaver in Menethil, gentle as a summer rain an' about as much use in a fight. I've written him every week, an' when the letters stopped, I knew he'd be pacin' the harbour bridge." },
       },
       choices = {
-        { text = "Why did you come out here without him?", next = "tarrel_why" },
+        { text = "You came out here without him?", next = "tarrel_why" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

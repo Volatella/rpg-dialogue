@@ -86,7 +86,7 @@ P:NPC {
         { id = "hl_default", text = "Aye, I do. There's a yeti the hunters call Vagash that's been comin' down at dusk tae take our rams, an' I've a hammer by the anvil that I made wi' him in mind." },
       },
       choices = {
-        { text = "Why not hunt him yourself?", next = "hunt", when = { ["not"] = { questDone = TODO_QUEST("Protecting the Herd") } } },
+        { text = "You'd not hunt him yourself?", next = "hunt", when = { ["not"] = { questDone = TODO_QUEST("Protecting the Herd") } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

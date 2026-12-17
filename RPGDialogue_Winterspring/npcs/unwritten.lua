@@ -47,7 +47,7 @@ P:NPC {
         { id = "x8_feel_1", text = "A warmth I do not deserve, and then a longing I cannot answer. The living walk by the lake as if it were only ice, and I want to tell each of them what it was, and I want them never to know, and both wishes come at once." },
       },
       choices = {
-        { text = "Why would you want them never to know?", next = "x8_feel2" },
+        { text = "You'd rather they never knew?", next = "x8_feel2" },
         { text = "I'm here now. Tell me what it was.", next = "x8_feel2" },
       },
     },
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "What happened here at Kel'Theril?", next = "kel" },
         { text = "What is the crystal of Zin-Malor?", next = "crystal" },
-        { text = "Why do you remain here?", next = "remain" },
+        { text = "What holds you here still?", next = "remain" },
         { text = "Your people destroyed the world. Why should I help you?", next = "hate", when = { race = "NightElf" } },
         { text = "Did you have a name, once?", next = "yname" },
         { text = "Do you remember the city before?", next = "ycity" },
@@ -236,7 +236,7 @@ P:NPC {
         { text = "How do you eat out here?", next = "xfood" },
         { text = "A fellow dwarf! Where are you from?", next = "xkin", when = { race = "Dwarf" } },
 
-        { text = "Why not stay out with Jaron at the ruins?", next = "jaron" },
+        { text = "Wouldn't you rather be out with Jaron at the ruins?", next = "jaron" },
         { text = "What's a barrow den?", next = "barrow" },
         { text = "Do you miss Ironforge?", next = "ymiss" },
         { text = "Have you seen ghosts here?", next = "yghost" },
@@ -369,7 +369,7 @@ P:NPC {
         { text = "Got any tips for a fellow goblin?", next = "xgoblin", when = { race = "Goblin" } },
 
         { text = "Who runs Everlook?", next = "who" },
-        { text = "Why would anyone trade in this cold?", next = "cold" },
+        { text = "Is there really trade worth having in this cold?", next = "cold" },
         { text = "What's the worst deal you've seen?", next = "yworst" },
         { text = "Do you trust anyone in Everlook?", next = "ytrust" },
         { text = "Does anyone ever catch you watching?", next = "ycaught" },
@@ -478,7 +478,7 @@ P:NPC {
         { id = "x8_hb_2", when = { race = "NightElf" }, text = "I see her, child, and she sees me, though we do not speak. In life I guarded the wells her people poisoned with pride, and now she grieves where I stood watch. You are kaldorei, and you may find, as I did, that hate wears thin with the years." },
       },
       choices = {
-        { text = "Why can't you hate her?", next = "x8_hb2" },
+        { text = "You can't bring yourself to hate her?", next = "x8_hb2" },
         { text = "Grief and guard, side by side. That's a strange peace.", next = "x8_hb2" },
         { text = "Leave her to her grief. Let me ask something else.", next = "BACK" },
       },
@@ -522,7 +522,7 @@ P:NPC {
         { text = "Did you know the Highborne of Kel'Theril?", next = "yknew" },
         { text = "Do you forgive them?", next = "yforgive" },
         { text = "What would you have me remember?", next = "yremember" },
-        { text = "Why carry a spear, even in death?", next = "w9_spear" },
+        { text = "You still carry a spear, even in death?", next = "w9_spear" },
         { text = "Do you see the Remorseful Highborne by the lake?", next = "x8_hb" },
         { text = "What would you stand guard over, if you were me?", next = "x8_guard" },
         { text = "Farewell.", next = "END" },
@@ -689,7 +689,7 @@ P:NPC {
     pev_mercy = {
       lines = { { id = "pev_mercy_l", text = "Even goblins, yes, though I confess that some nights the word sticks in my throat. Elune's light falls on Everlook as surely as it falls on Darnassus. If I cannot see her in a goblin's kindness, I have no business tending her shrines." } },
       choices = {
-        { text = "That is a hard faith to keep.", next = "BACK", reply = "It is, here especially. The cold makes every heart a little smaller.", fx = { affinity = 1 } },
+        { text = "That is a hard faith to keep.", next = "BACK", reply = "Here especially. The cold makes every heart a little smaller.", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
       },
     },

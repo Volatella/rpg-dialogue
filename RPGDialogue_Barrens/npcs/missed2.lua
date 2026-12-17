@@ -43,7 +43,7 @@ P:NPC {
         { id = "x4_okla2_1", text = "Maybe. She did find the best rock ever last week, a black one with a sharp edge, and she says the loa told her where. If she gives it to me for my spear, I'll believe in the loa forever." },
       },
       choices = {
-        { text = "That's a fair trade.", next = "BACK", reply = "I think so too! I'm going to ask her nicely, and maybe give her my bread end.", fx = { affinity = 1 } },
+        { text = "That's a fair trade.", next = "BACK", reply = "Yeah! I'm going to ask her nicely, and maybe give her my bread end.", fx = { affinity = 1 } },
         { text = "Make your own point, Gruk.", next = "BACK", reply = "I tried, but I just broke two rocks and my thumb." },
       },
     },
@@ -199,7 +199,7 @@ P:NPC {
         { id = "h_again2", text = "You can ask, but I'm watching the pot." },
       },
       choices = {
-        { text = "Cooking for the family is important.", next = "BACK", reply = "It is! Papa says so too.", fx = { align = { order = 1 } } },
+        { text = "Cooking for the family is important.", next = "BACK", reply = "It is! Everybody's happier with a full belly.", fx = { align = { order = 1 } } },
         { text = "Cooking is boring work.", next = "BACK", reply = "It's not! You're mean.", fx = { align = { order = -1 } } },
         { text = "What are you cooking?", next = "cook" },
         { text = "Your brother gives you trouble, I think.", next = "trok" },
@@ -255,7 +255,7 @@ P:NPC {
         { id = "yyshaman_d", text = "Papa says I've got the patience for it, and Trok doesn't. But I like cooking, and fire is good for both, so maybe I'll be a cooking shaman. Is that a thing?" },
       },
       choices = {
-        { text = "It is if you make it one.", next = "BACK", reply = "I think so too! A cooking shaman!", fx = { affinity = 1 } },
+        { text = "It is if you make it one.", next = "BACK", reply = "Ooh, a cooking shaman!", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -421,7 +421,7 @@ P:NPC {
     where = {
       lines = { { id = "wh_default", text = "By the dry creek, where the water used to be, because the water rubbed them smooth before it went away. And sometimes in the dirt by the road, where the kodo carts kick them up, but Papa doesn't like me going near the road." } },
       choices = {
-        { text = "Why doesn't he like the road?", next = "where2" },
+        { text = "What has he got against the road?", next = "where2" },
         { text = "Water makes the prettiest rocks, I think.", next = "where2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1063,7 +1063,7 @@ P:NPC {
         { id = "yydream_d", text = "A steam-driven digger that'd do the work of forty dwarves and never once complain about the sand. The diggers would hate it, of course, for it'd put half of them on the boat home." },
       },
       choices = {
-        { text = "Progress is worth it. Build the machine.", next = "BACK", reply = "Spoken like an engineer! I'll sketch it tonight and pretend it's a joke tomorrow.", fx = { align = { order = -1 } } },
+        { text = "Progress is worth it. Build the machine.", next = "BACK", reply = "Ha! I'll sketch it tonight and pretend it's a joke tomorrow.", fx = { align = { order = -1 } } },
         { text = "Keep the diggers. Folk need honest work.", next = "BACK", reply = "Aye, there's that. I'd nae want to be the one who sent them home.", fx = { align = { order = 1 } } },
       },
     },
@@ -1194,7 +1194,7 @@ P:NPC {
       choices = { { text = "You carry more than the kegs, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     name = {
-      lines = { { id = "n_default", text = "It is, and there's a whole clan of us scattered about with taps in our hands. I'm the only Barleybrew daft enough to set up in a desert, and my kin write to remind me of it every winter." } },
+      lines = { { id = "n_default", text = "A whole clan of us, scattered about with taps in our hands. I'm the only Barleybrew daft enough to set up in a desert, and my kin write to remind me of it every winter." } },
       choices = { { text = "Can we turn to something else, Malgin?", next = "BACK" } },
     },
     drink = {

@@ -38,7 +38,7 @@ P:NPC {
       lines = { { id = "x7_patch_l", text = "A small patch behind the tents, where the wall keeps off the raptors. Peacebloom and a little silverleaf, carried here in a sack of Durotar dirt, because nothing I plant in the jungle soil comes up the way it should." } },
       choices = {
         { text = "Durotar dirt? You carried it here?", next = "x7_patch2" },
-        { text = "Why doesn't jungle soil suit them?", next = "x7_patch2" },
+        { text = "How do you even bring dirt across the sea?", next = "x7_patch2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -59,7 +59,7 @@ P:NPC {
     },
     x7_kin2 = {
       lines = {
-        { id = "x7_kin2_l", text = "They do, and they are never what you expect; he once asked me for a single feather from a jungle bird, and laughed for a week when I brought it. I trade him herbs for knowledge now, which suits us both, though he always wins the trade." },
+        { id = "x7_kin2_l", text = "Years, sometimes, and they are never what you expect; he once asked me for a single feather from a jungle bird, and laughed for a week when I brought it. I trade him herbs for knowledge now, which suits us both, though he always wins the trade." },
         { id = "x7_kin2_tr", when = { race = "Troll" }, text = "You know your own people's ways, so you will not be surprised: he once asked me for a single feather from a jungle bird, and laughed for a week when I brought it. I trade him herbs for knowledge now, and he always wins the trade." },
       },
       choices = {
@@ -286,7 +286,7 @@ P:NPC {
         { text = "Dry the outside, and the inside's the buyer's problem.", next = "BACK", reply = "Then the buyer's jerkin rots off his back in a week, and he comes looking for me with an axe. I will keep my head, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armour.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "The jungle rots leather that badly?", next = "rot" },
-        { text = "Why not sell mail and plate?", next = "plate" },
+        { text = "You don't sell mail or plate here?", next = "plate" },
         { text = "Light armour is for cowards.", next = "coward" },
         { text = "Where do your hides come from?", next = "hides" },
         { text = "You fight mould the way grunts fight trolls.", next = "fight" },
@@ -460,7 +460,7 @@ P:NPC {
         { text = "Clean water should be sold fair; men die without it.", next = "BACK", reply = "Yes, and I boil every jug of it myself. I could charge more, but a dead grunt buys nothing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water's scarce, so charge what the thirsty will pay.", next = "BACK", reply = "The goblins at Booty Bay think as you do. In Grom'gol we are Horde, and the Horde does not bleed its own for a drink.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your food.", next = "BUSINESS", when = { faction = "Horde" } },
-        { text = "Why is your water better than the river?", next = "water" },
+        { text = "What's wrong with drinking from the river?", next = "water" },
         { text = "You and Mudduk don't get along?", next = "mudduk" },
         { text = "Hunters should live off the jungle, not bought bread.", next = "live" },
         { text = "How do you keep bread in this heat?", next = "bread" },
@@ -751,7 +751,7 @@ P:NPC {
         { text = "Hunt for food and for the fight, never for trophies.", next = "BACK", reply = "Yes! The humans at Nesingwary's camp shoot tigers to hang on their walls, but an orc hunts to eat and to test himself.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A trophy proves the kill, and that's all that matters.", next = "BACK", reply = "Then go to Nesingwary and his humans, and hang your heads on their walls. You will learn nothing from me that way.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why is Stranglethorn the greatest hunting ground?", next = "ground" },
+        { text = "The greatest hunting ground? What sets Stranglethorn apart?", next = "ground" },
         { text = "What do you make of Nesingwary's camp?", next = "nesingwary" },
         { text = "What's the hardest hunt here?", next = "hardest" },
         { text = "How do you hear a troll before he hears you?", next = "hear" },
@@ -982,7 +982,7 @@ P:NPC {
         { id = "hello_again3", text = "Stand where I can see your armour while you talk, and I'll tell you what's wrong with it." },
       },
       choices = {
-        { text = "An armourer should tell a warrior plainly when the plate is weak.", next = "BACK", reply = "I do, with this hammer, and the ring tells the truth even when I do not want to hear it. A warrior should know before the troll does.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An armourer should tell a warrior plainly when the plate is weak.", next = "BACK", reply = "With this hammer, and the ring tells the truth even when I do not want to hear it. A warrior should know before the troll does.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the flawed plate anyway; a grunt only dies once.", next = "BACK", reply = "A grunt dies once, and then his brothers come to my stall. I would not live long, selling that.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armour.", next = "BUSINESS" },
         { text = "Where is your armour forged?", next = "forged" },
@@ -1138,7 +1138,7 @@ P:NPC {
       lines = { { id = "d6_skins_a", text = "They peel the heads for trophies and sell the rest to the goblins at Booty Bay, and the goblins sell it back to us at three times the price. I have bought tiger hide that a human shot, and I have hated every stitch I put through it." } },
       choices = {
         { text = "Good hide is good hide, whoever shot it.", next = "d6_skins2" },
-        { text = "Why not hunt the tigers yourself?", next = "d6_skins2" },
+        { text = "Couldn't you hunt the tigers yourself?", next = "d6_skins2" },
         { text = "Let me ask you about something else, Brawn.", next = "BACK" },
       },
     },
@@ -1522,7 +1522,7 @@ P:NPC {
         { text = "Any smith can make armour. Why an Order?", next = "why" },
         { text = "I work a forge. Would the Order have me?", next = "have", when = { profession = "Blacksmithing" } },
         { text = "I've met Galvan. He's as loud as you said.", next = "met", when = { questDone = TODO_QUEST("The Mithril Order") } },
-        { text = "Why wait for smiths in Booty Bay?", next = "port" },
+        { text = "You wait in Booty Bay for smiths to come to you?", next = "port" },
         { text = "Why mithril, of all the metals?", next = "d6_mith" },
         { text = "Does the Order take smiths of the Horde?", next = "d6_horde" },
         { text = "Have you ever turned a smith away?", next = "w8_turn" },
@@ -1698,7 +1698,7 @@ P:NPC {
         { text = "It's a great deal of fuss over fish.", next = "fuss" },
         { text = "Where do the Tastyfish school?", next = "school", when = { profession = "Fishing" } },
         { text = "I won your tournament. What now?", next = "won", when = { questDone = TODO_QUEST("Master Angler") } },
-        { text = "Why does the Baron pay for a fishing contest?", next = "baron" },
+        { text = "What does the Baron get out of a fishing contest?", next = "baron" },
         { text = "What happens to all those Tastyfish afterwards?", next = "d6_fish" },
         { text = "The coast is full of murlocs and sharks.", next = "d6_coast" },
         { text = "Who's the best angler you've ever seen?", next = "w8_best" },
@@ -1846,7 +1846,7 @@ P:NPC {
       },
     },
     d6_sew2 = {
-      lines = { { id = "d6_sew2_a", text = "It was, and it wasn't even a pirate; it was one of the merchant's crew I came in with. I knew his name, and none of the Bloodsail did, so I said it over him when they let him go over the side, and that's the bravest thing I've done in this camp." } },
+      lines = { { id = "d6_sew2_a", text = "Hardest thing I've done, and it wasn't even a pirate; it was one of the merchant's crew I came in with. I knew his name, and none of the Bloodsail did, so I said it over him when they let him go over the side, and that's the bravest thing I've done in this camp." } },
       choices = {
         { text = "That was brave, Crosby. I mean it.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1864,10 +1864,10 @@ P:NPC {
         { id = "hello_again3", text = "Yes? Yes, what is it?" },
       },
       choices = {
-        { text = "Stay neutral, Crosby, and tell both sides the same truth.", next = "BACK", reply = "I do, I do, I tell everyone I'm neutral six times a day! The truth's the only thing I've got that nobody wants to steal.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Stay neutral, Crosby, and tell both sides the same truth.", next = "BACK", reply = "Six times a day, I tell everyone I'm neutral! The truth's the only thing I've got that nobody wants to steal.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell each side what it wants to hear, and live longer.", next = "BACK", reply = "Oh, I've tried that, and it turns out the Bloodsail compare notes. I'm not built for it, friend; my nerves can't take it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
-        { text = "Why trade in a pirate camp?", next = "why" },
+        { text = "How did you end up trading in a pirate camp?", next = "why" },
         { text = "How did you get that name?", next = "name" },
         { text = "You're no neutral. You're supplying pirates.", next = "supply" },
         { text = "What patterns did you keep back?", next = "patterns", when = { profession = "Tailoring" } },
@@ -2038,7 +2038,7 @@ P:NPC {
         { id = "hello_2", when = { faction = "Horde" }, text = "Knaz Blunderflame, engineering supplies. You're Horde, and I'm a gnome on a hill with a great many explosives, so let's agree that science is neutral and that you'd like to buy something." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? I've a fuse running, but it's a long one." },
+        { id = "hello_again1", text = "The fuse is running, but it's a long one." },
         { id = "hello_again2", text = "Proceed! I'm listening with at least sixty percent of my attention!" },
         { id = "hello_again3", text = "Yes? Ask, ask, I don't mind." },
       },
@@ -2046,7 +2046,7 @@ P:NPC {
         { text = "Sell supplies honestly, even up here where nobody's watching.", next = "BACK", reply = "Especially up here! The ogres can't read a price tag, but I'd know, and I'd never sleep for it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Out here nobody can complain, so charge what you like.", next = "BACK", reply = "Hmm, that's true, statistically, but the people who climb this far are my only customers. Fleecing them would be poor engineering.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why set up shop above an ogre mound?", next = "why" },
+        { text = "You set up shop right above an ogre mound?", next = "why" },
         { text = "What are you testing up here?", next = "testing" },
         { text = "This is reckless. You'll get yourself killed.", next = "reckless" },
         { text = "What schematics won't a shop insure?", next = "schematics", when = { profession = "Engineering" } },
@@ -2169,7 +2169,7 @@ P:NPC {
     },
     w8_feed2 = {
       lines = {
-        { id = "w8_feed2_a", text = "It is, and I'll take it. Out here a cook can't fix the war or bring the lads home, but he can put something hot in their hands at the end of the day, and that's worth a sergeant's grumbling." },
+        { id = "w8_feed2_a", text = "Respect's the word, and I'll take it. Out here a cook can't fix the war or bring the lads home, but he can put something hot in their hands at the end of the day, and that's worth a sergeant's grumbling." },
         { id = "w8_feed2_cook", when = { profession = "Cooking" }, text = "Salt it the night before and cook it slow, and if it's raptor, beat it with the flat of a shield first, which the lads enjoy more than they should. Krazek's pot does the slow part on its own, which is why I'd have sold my boots to get it mended." },
       },
       choices = {

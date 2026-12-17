@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "From behind, and in pairs, the way hungry ones always do. One shows you its teeth while the other goes for your legs, so watch the one you can't see and let the noisy one wait." } },
       choices = {
         { text = "I'll watch my back and fight them properly.", next = "BACK", reply = "Good, that's the way to come home with both legs. Mind the quiet one.", fx = { align = { order = 1 } } },
-        { text = "Then I'll charge the noisy one and be done fast.", next = "BACK", reply = "You'll be done fast, aye, with the other one hanging off your leg. Suit yourself.", fx = { align = { order = -1 } } },
+        { text = "Then I'll charge the noisy one and be done fast.", next = "BACK", reply = "Fast, aye, with the other one hanging off your leg. Suit yourself.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

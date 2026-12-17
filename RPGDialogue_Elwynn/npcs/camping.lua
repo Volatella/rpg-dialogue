@@ -182,7 +182,7 @@ P:NPC {
         { id = "cr_default", text = "Sit, properly sit. A few minutes by the fire and you'll feel it settle in you: rested, sharper and ready for the road." },
       },
       choices = {
-        { text = "Why not in town?", next = "camp_town" },
+        { text = "Couldn't you camp in town?", next = "camp_town" },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "camping" } } },
       },
     },

@@ -66,7 +66,7 @@ P:NPC {
       },
     },
     tg_sleep = {
-      lines = { { id = "tg_sleep_d", text = "Spoken like someone who's never heard a rifle click when it should have roared. Sleep's precious, I'll grant ye, and I'd trade a week's pay for a cool night of it, but I'd sooner be tired and alive. Clean yer weapon, recruit, and sleep when the war's done." } },
+      lines = { { id = "tg_sleep_d", text = "Ye've never heard a rifle click when it should have roared, have ye? Sleep's precious, I'll grant ye, and I'd trade a week's pay for a cool night of it, but I'd sooner be tired and alive. Clean yer weapon, recruit, and sleep when the war's done." } },
       choices = {
         { text = "Maybe a short nap in between.", next = "BACK", reply = "In the shade, aye, if Bloodfist leaves me any." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do I find Marshal Bluewall?", next = "camp", when = { faction = "Alliance" } },
-        { text = "Why is the Brigade in Silithus at all?", next = "why" },
+        { text = "Is it true the Brigade came for the crystals?", next = "why" },
         { text = "How do you keep the sand out of that rifle?", next = "tg_rifle" },
         { text = "How many recruits actually come back?", next = "back" },
         { text = "You make the desert sound like a grave.", next = "grave" },
@@ -643,7 +643,7 @@ P:NPC {
     w9_cult2 = {
       lines = { { id = "w9_cult2_d", text = "I did, friend, because I didn't know what he was until he'd gone, and then I told the Circle and they went quiet in a way I didn't care for. I've thought since about whether I'd sell to him again, and I still haven't settled it." } },
       choices = {
-        { text = "A merchant sells to all. That's the Circle's rule too.", next = "BACK", fx = { align = { order = 1 } }, reply = "I tell myself so, and it's even true. It only sits badly at night." },
+        { text = "A merchant sells to all. That's the Circle's rule too.", next = "BACK", fx = { align = { order = 1 } }, reply = "True enough, by day. It only sits badly at night." },
         { text = "Turn them away. Coin from cultists is poison.", next = "BACK", fx = { align = { order = -1 } }, reply = "Aye, I think you're right, though I'll have to learn to spot them first." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

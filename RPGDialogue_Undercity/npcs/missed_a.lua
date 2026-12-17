@@ -207,7 +207,7 @@ P:NPC {
     },
     x3_front = {
       lines = {
-        { id = "x3_front_1", text = "I do, more than anything, and nobody here will tell me straight because they think it'll put me off. You've fought out there, so tell me, what's the first thing that surprises you in a real fight?" },
+        { id = "x3_front_1", text = "More than anything, and nobody here will tell me straight because they think it'll put me off. You've fought out there, so tell me, what's the first thing that surprises you in a real fight?" },
       },
       choices = {
         { text = "How fast it's over.", next = "BACK", reply = "Fast? Houser drills us for an hour at a time. I'd better learn to do it all in a minute, then." },
@@ -217,7 +217,7 @@ P:NPC {
     },
     x3_front2 = {
       lines = {
-        { id = "x3_front2_1", text = "Houser says the same, word for word, and I'm starting to think every soldier in the world agreed on it before I was born. Fine, then, I'll find out, and when I do, I'll come and tell you whether you were right not to warn me." },
+        { id = "x3_front2_1", text = "That's the soldier's answer, word for word, and I'm starting to think every soldier in the world agreed on it before I was born. Fine, then, I'll find out, and when I do, I'll come and tell you whether you were right not to warn me." },
       },
       choices = {
         { text = "I'll look forward to it. Something else.", next = "BACK" },
@@ -391,7 +391,7 @@ P:NPC {
         { id = "w3_loud_1", text = "Marla Fowler, and it's not close, friend, since she can make herself heard through three walls and a summoning. We've bet against each other every bout for a season, and we're so even that neither of us has made a copper, which is a great nuisance and the best fun I have." },
       },
       choices = {
-        { text = "Why not bet on the same side?", next = "w3_side" },
+        { text = "Wouldn't it be simpler to bet on the same side?", next = "w3_side" },
         { text = "You two sound like old friends.", next = "BACK", reply = "Friends? We're rivals, and I'll thank you not to say otherwise in front of her, or she'll never let me hear the end of it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -470,7 +470,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     cruel = {
-      lines = { { id = "cr_default", text = "It is, and I'll not pretend otherwise. We were farmers and clerks until the Scourge made corpses of us, and a little cruelty at a safe distance is what we have instead of a harvest fair." } },
+      lines = { { id = "cr_default", text = "Cruel, and I'll not pretend otherwise. We were farmers and clerks until the Scourge made corpses of us, and a little cruelty at a safe distance is what we have instead of a harvest fair." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },

@@ -111,7 +111,7 @@ P:NPC {
         { text = "I heal, but I'll stand behind you.", next = "xhealer", when = { class = { "PRIEST", "DRUID", "SHAMAN", "PALADIN" } } },
         { text = "Teach me to walk like the wind.", next = "xblade", when = { class = { "WARRIOR", "ROGUE" } } },
         { text = "Do you hate everyone who still bargains with demons?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Why fight alone, brother?", next = "xorc", when = { race = "Orc" } },
+        { text = "You fight alone, brother? Where is Orgrimmar in this?", next = "xorc", when = { race = "Orc" } },
         { text = "May the wind guide your blade.", next = "END" },
       },
     },
@@ -134,7 +134,7 @@ P:NPC {
         { id = "wv_default", text = "Vengeance, I think, though I tell myself it is duty on the days I want to sleep. The demons will come seeking dominance when they see my fires, and they will find vengeance waiting instead, and I will not be sorry." },
       },
       choices = {
-        { text = "Vengeance keeps the blade sharp. Use it.", next = "BACK", reply = "It does, and I will not pretend otherwise, not to you. But there are nights by the fire when I look at my own hands and wonder whose they are.", fx = { align = { light = -1 } } },
+        { text = "Vengeance keeps the blade sharp. Use it.", next = "BACK", reply = "I will not pretend otherwise, not to you. But there are nights by the fire when I look at my own hands and wonder whose they are.", fx = { align = { light = -1 } } },
         { text = "Fight for the living, not the dead.", next = "BACK", reply = "You speak like Thrall. I will try to remember the living when I light the next fire, though I warn you, the dead are louder.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -368,7 +368,7 @@ P:NPC {
       { id = "am_wr", when = { grudge = "wronged" }, text = "Speak to me as one warrior speaks to another. That is all I ask, and it is not a small thing." },
     },
     spite = {
-      { id = "sp_1", text = "I think you are a blade without a temper, and you will shatter on the first demon that matters." },
+      { id = "sp_1", text = "A blade without a temper shatters on the first demon that matters, and that is what you are." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think you would have stayed in the camps, if someone had fed you well enough. I would not." },
     },
     regard = {

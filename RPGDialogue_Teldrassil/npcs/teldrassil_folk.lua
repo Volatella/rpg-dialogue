@@ -81,7 +81,7 @@ P:NPC {
         { id = "ddt_default", text = "The Council keeps account of everyone who walks beneath Teldrassil, and Priestess Amara's report on the northern road now stands in yours. Keep giving them reasons to write such things, and you will find the forest's laws sit lightly on you." },
       },
       choices = {
-        { text = "Good. A forest needs its laws kept.", next = "BACK", reply = "It does, and it is rare to hear a newcomer say so without being asked. I will remember it.", fx = { align = { order = 1 } } },
+        { text = "Good. A forest needs its laws kept.", next = "BACK", reply = "Rare to hear a newcomer say so without being asked. I will remember it.", fx = { align = { order = 1 } } },
         { text = "I didn't clear that road for the Council's ledger.", next = "BACK", reply = "Nobody asked why you did it, {class}, only that it was done. The Council writes it down either way.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -98,7 +98,7 @@ P:NPC {
           text = "You killed nature's creatures for a satyr, and the Council has heard of it. You must redeem yourself in its eyes if you wish to remain a friend of Teldrassil." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Be brief; the Council's business is never finished." },
+        { id = "h_again", text = "Be brief; the Council's business is never finished." },
         { id = "h_again2", text = "Say what you need to." },
       },
       choices = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it hard, keeping watch when nothing happens?", next = "ky_oa_dull" },
-        { text = "Why did you take the oath?", next = "ky_oa_why" },
+        { text = "What led you to take the oath?", next = "ky_oa_why" },
         { text = "Obedience is a guard's first duty.", next = "ky_oa_obey", fx = { align = { order = 1 } } },
         { text = "A guard should think for herself, not just obey.", next = "ky_oa_think", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "co_default", text = "Elders of the Sentinels and the druids, who see to the forest's laws while Darnassus sees to the city's. The Arch Druid and the High Priestess have the final word, but the Council has the first, and the first is the one most people hear." } },
       choices = {
         { text = "The forest needs its laws. I'll respect them.", next = "BACK", reply = "Good, and the Council will be glad of it. The forest has kept its own laws longer than any city.", fx = { align = { order = 1 } } },
-        { text = "A forest has no use for councils.", next = "BACK", reply = "Spoken like someone new to Teldrassil, {class}. The forest has a great use for them, and so do the Sentinels.", fx = { align = { order = -1 } } },
+        { text = "A forest has no use for councils.", next = "BACK", reply = "You are new to Teldrassil, {class}. The forest has a great use for them, and so do the Sentinels.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       lines = { { id = "ru_default", text = "The Oracle Tree sent a runner to Darnassus with a report, and the harpies caught her on the road and tore her apart. We found her satchel, but not the report, and we still don't know what the Tree wanted to say." } },
       choices = {
         { text = "Then we make the harpies pay.", next = "BACK", reply = "They will, and Elune knows they have earned it. But do not let vengeance make you careless on that road.", fx = { align = { light = -1 } } },
-        { text = "Protect the next runner. That matters more.", next = "BACK", reply = "It does, and you see more clearly than most of my Sentinels. Guard the next one well, and we will deal with the harpies after.", fx = { align = { light = 1 } } },
+        { text = "Protect the next runner. That matters more.", next = "BACK", reply = "You see more clearly than most of my Sentinels. Guard the next one well, and we will deal with the harpies after.", fx = { align = { light = 1 } } },
         { text = "Couldn't the Tree simply say it again?", next = "runner_again" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -582,7 +582,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "A young Sentinel who patrols the road south of town and refuses to come in when she's hurt, because she says a wound is no reason to leave a post. I send students to her because she won't come to me." } },
       choices = {
         { text = "Duty before comfort. She's right.", next = "BACK", reply = "She thinks so, and I admire her for it, even when it drives me to distraction. I only wish she would let me look at her arm.", fx = { align = { order = 1 } } },
-        { text = "She should come in. Pride kills good soldiers.", next = "BACK", reply = "It does, and I have told her so many times. Perhaps she would listen to you.", fx = { align = { order = -1 } } },
+        { text = "She should come in. Pride kills good soldiers.", next = "BACK", reply = "I have told her so many times. Perhaps she would listen to you.", fx = { align = { order = -1 } } },
         { text = "How does she keep getting hurt?", next = "shaya_hurt" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -696,7 +696,7 @@ P:NPC {
         { text = "Tell me about Syurna.", next = "syurna" },
         { text = "Paintings?", next = "paintings" },
         { text = "Have you ever actually spoken to her?", next = "spoken" },
-        { text = "Why not go to Darnassus yourself?", next = "go" },
+        { text = "Darnassus isn't far. Have you never gone yourself?", next = "go" },
         { text = "How did someone like you become a rogue?", next = "rogue" },
         { text = "Is this how all elves go courting?", next = "court", when = { race = { "Human", "Dwarf", "Gnome" } } },
         { text = "What would you say to Syurna, if you were brave?", next = "w_say" },
@@ -785,7 +785,7 @@ P:NPC {
     },
     w_say2 = {
       lines = {
-        { id = "w_say2_default", text = "Everyone says so, and they are right, and I cannot seem to leave it out. Perhaps I shall send her the list instead and let her draw her own conclusions. A rogue ought to appreciate a careful record. That is what I tell myself at night." },
+        { id = "w_say2_default", text = "I know, I know, and still I cannot seem to leave it out. Perhaps I shall send her the list instead and let her draw her own conclusions. A rogue ought to appreciate a careful record. That is what I tell myself at night." },
         { id = "w_say2_w1", when = { class = "ROGUE" }, text = "You are one of us, so tell me honestly: if a rogue sent you a list of your own best work, would you be flattered or would you move house?" },
       },
       choices = {
@@ -852,7 +852,7 @@ P:NPC {
           text = "A hunter, and a companion with you, or soon to be! I'm Seriadne, and whatever you tame out there, I'll look after it here as if it were my own." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The sabers are napping, so we can talk." },
+        { id = "h_again", text = "The sabers are napping, so we can talk." },
         { id = "h_again2", text = "The sabers are watching you, but they mean no harm." },
         { id = "h_again3", text = "I've a brush in my hand but my ears are free." },
       },
@@ -894,7 +894,7 @@ P:NPC {
       lines = { { id = "gn_default", text = "They didn't use to. The Gnarlpine were friends once, and now the animals smell them coming and hide in the back of the stalls. It breaks my heart a little every time." } },
       choices = {
         { text = "They may still be saved. Don't give up on them.", next = "BACK", reply = "I hope you are right, and so do the animals, I think. They still remember the Gnarlpine who were kind.", fx = { align = { light = 1 } } },
-        { text = "Friends or not, they're a danger now.", next = "BACK", reply = "They are, and I have to keep the animals safe from them. But I will not stop hoping they come back to themselves.", fx = { align = { light = -1 } } },
+        { text = "Friends or not, they're a danger now.", next = "BACK", reply = "I have to keep the animals safe from them. But I will not stop hoping they come back to themselves.", fx = { align = { light = -1 } } },
         { text = "What do the animals smell on them?", next = "gn_smell" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1045,7 +1045,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the oldest record you keep?", next = "dy_oldest" },
-        { text = "Why turtles, of all things?", next = "turtles" },
+        { text = "Turtles, of all things?", next = "turtles" },
         { text = "Why don't you travel yourself?", next = "travel" },
         { text = "What's in Feralas: A History?", next = "feralas" },
         { text = "What should I see in Winterspring?", next = "winterspring", when = { minLevel = 50 } },
@@ -1064,7 +1064,7 @@ P:NPC {
       },
       choices = {
         { text = "May I see it?", next = "dy_ol_see" },
-        { text = "Why keep it locked away?", next = "dy_ol_lock" },
+        { text = "Must it stay locked away?", next = "dy_ol_lock" },
         { text = "Something that old should be guarded, not handled.", next = "dy_ol_guard", fx = { align = { order = 1 } } },
         { text = "What good is a record nobody reads?", next = "dy_ol_share", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1075,7 +1075,7 @@ P:NPC {
         { id = "dyos_default", text = "Only if you hold your breath, and promise not to sneeze, and keep your hands behind your back. There. You see? Every tree had a name. Imagine loving a forest that much." },
       },
       choices = {
-        { text = "It's beautiful.", next = "BACK", reply = "It is, isn't it? I take it out on bad days, just to look.", fx = { affinity = 1 } },
+        { text = "It's beautiful.", next = "BACK", reply = "Isn't it? I take it out on bad days, just to look.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1116,7 +1116,7 @@ P:NPC {
     turtle_mind = {
       lines = { { id = "tm_default", text = "Not as we do, but she knows where the warm sand is and where the sharks wait, and she knew it before the humans built anything up there. That's a kind of history, even if it isn't written down." } },
       choices = {
-        { text = "All life holds wisdom. That's worth studying.", next = "BACK", reply = "It is, and I am glad someone besides me thinks so. The turtle has seen more of the world than any of us.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "All life holds wisdom. That's worth studying.", next = "BACK", reply = "Someone besides me thinks so, at last! The turtle has seen more of the world than any of us.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "History is what's written. The rest is guessing.", next = "BACK", reply = "Perhaps, but the turtle was there before anyone wrote anything. That seems worth guessing about.", fx = { align = { order = 1 } } },
       },
     },
@@ -1134,8 +1134,8 @@ P:NPC {
     feralas_stance = {
       lines = { { id = "fs_default", text = "Easy to say when it isn't your only copy. But you're right, I suppose, and Troyas will look after it, or I'll hear about it." } },
       choices = {
-        { text = "Knowledge shared grows; knowledge locked away just dies.", next = "BACK", reply = "It does, and you are right, though it still pains me to lend it. Troyas had better take good care of it.", fx = { align = { light = 1 } } },
-        { text = "Keep it safe. Borrowers rarely return things.", next = "BACK", reply = "They do, and I will remind Troyas of that in every letter. Still, knowledge locked away does no one any good either.", fx = { align = { light = -1 } } },
+        { text = "Knowledge shared grows; knowledge locked away just dies.", next = "BACK", reply = "You are right, though it still pains me to lend it. Troyas had better take good care of it.", fx = { align = { light = 1 } } },
+        { text = "Keep it safe. Borrowers rarely return things.", next = "BACK", reply = "Rarely indeed, and I will remind Troyas of that in every letter. Still, knowledge locked away does no one any good either.", fx = { align = { light = -1 } } },
       },
     },
     winterspring = {

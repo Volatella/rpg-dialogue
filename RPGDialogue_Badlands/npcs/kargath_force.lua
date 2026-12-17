@@ -274,7 +274,7 @@ P:NPC {
         { text = "What do you see from here?", next = "watch" },
         { text = "Who is Commander Gor'shak?", next = "gorshak" },
         { text = "Tell me about the worgs of Blackrock.", next = "worgs" },
-        { text = "Why do they call you the Marksman?", next = "name" },
+        { text = "How did you earn the name Marksman?", next = "name" },
         { text = "What makes a good hunter, Galamav?", next = "xhunter", when = { class = "HUNTER" } },
         { text = "What do you make of Warlord Goretooth?", next = "goretooth" },
         { text = "What do you count, leaving Kargath?", next = "w9_count" },
@@ -791,7 +791,7 @@ P:NPC {
     },
     gg_respect = {
       lines = {
-        { id = "gg_respect_1", text = "I do, and I would die for him, though I hope he does not ask. The Blackrock orcs shame our blood in the mountain to the north, and Goretooth keeps us here to show them the true Horde has not forgotten." },
+        { id = "gg_respect_1", text = "A fine name and a finer orc, and I would die for him, though I hope he does not ask. The Blackrock orcs shame our blood in the mountain to the north, and Goretooth keeps us here to show them the true Horde has not forgotten." },
       },
       choices = {
         { text = "That's a good reason to stand firm.", next = "BACK" },
@@ -840,7 +840,7 @@ P:NPC {
         { id = "pa_default", key = true, text = "An initiate, quick with a knife and quicker with his mouth. He'll be a good fighter if he lives, and he'll live if I'm in front of him." },
       },
       choices = {
-        { text = "The young need someone to shield them.", next = "BACK", reply = "They do, and Amakkar needs it more than most. He'll learn, if I keep him alive long enough.", fx = { align = { order = 1 } } },
+        { text = "The young need someone to shield them.", next = "BACK", reply = "Amakkar needs it more than most. He'll learn, if I keep him alive long enough.", fx = { align = { order = 1 } } },
         { text = "Let him learn by bleeding. That's how orcs learn.", next = "BACK", reply = "He'll bleed plenty, don't worry. I just mean to make sure he's still alive afterward to remember the lesson.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -909,7 +909,7 @@ P:NPC {
     },
     mountain_ugly = {
       lines = {
-        { id = "mu_default", text = "It is, and I've stopped noticing, the way you stop noticing a splinter. Razal'blade says the spirits won't go near it, and I've never seen that troll scared of anything else." },
+        { id = "mu_default", text = "I've stopped noticing, the way you stop noticing a splinter. Razal'blade says the spirits won't go near it, and I've never seen that troll scared of anything else." },
       },
       choices = {
         { text = "Then listen to him before you go running in.", next = "BACK", fx = { trait = { cautious = 1 } } },
@@ -965,7 +965,7 @@ P:NPC {
         { id = "h_again3", text = "Still here? Good, because nobody else in this camp lets me finish a sentence." },
       },
       choices = {
-        { text = "Why are you so keen to get inside?", next = "keen" },
+        { text = "What's so good about getting inside?", next = "keen" },
         { text = "What's an initiate?", next = "initiate" },
         { text = "Gargal says he stands in front of you.", next = "gargal", when = { heardLine = "bl_gargal.pa_default" } },
         { text = "Patience, Amakkar. Your time will come.", next = "patience" },

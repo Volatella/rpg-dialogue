@@ -176,7 +176,7 @@ P:NPC {
       lines = { { id = "bk_default", text = "In my room at the inn, or under it, or behind it, but somewhere at the inn! The ghouls wander in and out of there all day, so you'll want a sword or a spell or a very good excuse." } },
       choices = {
         { text = "I'll fetch your book for you.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Why does a receipt book matter so much?", next = "book_why" },
+        { text = "What's so precious about a receipt book?", next = "book_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

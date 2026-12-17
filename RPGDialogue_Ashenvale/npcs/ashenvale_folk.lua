@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "How did you and Kerlonian meet?", next = "li_met" },
         { text = "Who is Kerlonian?", next = "kerlonian" },
-        { text = "Why does he keep falling asleep?", next = "dream" },
+        { text = "Does he always fall asleep like that?", next = "dream" },
         { text = "He told me he was going home to Auberdine.", next = "auberdine" },
         { text = "What's Maestra's Post like?", next = "post" },
         { text = "Was it worth the wait?", next = "after", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") } },
@@ -130,7 +130,7 @@ P:NPC {
       },
     },
     exhausting = {
-      lines = { { id = "ex_default", text = "It is, thank you, someone finally said it. Everyone else sighs and tells me how lucky I am to love a druid, and they're not the ones sitting on a wall for a season." } },
+      lines = { { id = "ex_default", text = "Thank you, someone finally said it! Everyone else sighs and tells me how lucky I am to love a druid, and they're not the ones sitting on a wall for a season." } },
       choices = { { text = "I had something else on my mind, then.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
 
@@ -239,7 +239,7 @@ P:NPC {
   start = "hello",
   nodes = {
     well = {
-      lines = { { id = "we_default", text = "It is, and it frightens me a little to say so aloud. The streams to the west run past the furbolg villages and come out tasting of something sour, and the ones to the east run past the orcs' saws. This one comes up from under the hill, where nothing has touched it yet." } },
+      lines = { { id = "we_default", text = "It frightens me a little to say so aloud. The streams to the west run past the furbolg villages and come out tasting of something sour, and the ones to the east run past the orcs' saws. This one comes up from under the hill, where nothing has touched it yet." } },
       choices = {
         { text = "What would you do if it soured too?", next = "well2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -254,7 +254,7 @@ P:NPC {
       },
     },
     xdruid = {
-      lines = { { id = "xd_default", text = "You'll know why the treants hurt so much to look at. In the Dream they are still whole, green and slow and kind, and it's only here that the sickness has them. If you can, speak to them the old way before you have to strike, because some part of them might hear it." } },
+      lines = { { id = "xd_default", text = "Then the treants must pain you as they pain me. In the Dream they are still whole, green and slow and kind, and it's only here that the sickness has them. If you can, speak to them the old way before you have to strike, because some part of them might hear it." } },
       choices = { { text = "I will speak first. Something else.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } } },
     },
     xrace = {
@@ -298,7 +298,7 @@ P:NPC {
     rod = {
       lines = { { id = "ro_default", text = "Dartol was a druid with clever hands, and he made a rod that could let its bearer wear another shape for a while. When he died, his friends broke it apart and hid the pieces, because a thing like that shouldn't be found by just anyone." } },
       choices = {
-        { text = "Why does Raene want it?", next = "raene" },
+        { text = "Does Raene have some use for it?", next = "raene" },
         { text = "Should it be put back together at all?", next = "rod_should" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -354,7 +354,7 @@ P:NPC {
     },
     w_leave2 = {
       lines = {
-        { id = "w_leave2_default", text = "It is, a little, but Raene's scouts stop to drink and tell me what they've seen. And the birds still come. When the forest is well again, I want to walk the whole of it, root to root, and see everything I've only heard about." },
+        { id = "w_leave2_default", text = "Braver or lonelier, I couldn't say, but Raene's scouts stop to drink and tell me what they've seen. And the birds still come. When the forest is well again, I want to walk the whole of it, root to root, and see everything I've only heard about." },
         { id = "w_leave2_w1", when = { race = "NightElf" }, text = "You're kaldorei; you'll have seen the parts of Ashenvale I haven't. Tell me about one place I should go first, when I can." },
       },
       choices = {
@@ -466,7 +466,7 @@ P:NPC {
     help = {
       lines = { { id = "he_default", text = "I don't know. But every satyr that falls is one fewer that can do to someone else what was done to her, and that has to count for something, doesn't it?" } },
       choices = {
-        { text = "It counts. Every one stopped saves a life.", next = "BACK", reply = "It does, doesn't it? Thank you, I needed to hear someone say it.", fx = { align = { light = -1 } } },
+        { text = "It counts. Every one stopped saves a life.", next = "BACK", reply = "Doesn't it? Thank you, I needed to hear someone say it.", fx = { align = { light = -1 } } },
         { text = "Revenge won't heal you. Mourn her instead.", next = "BACK", reply = "I know, and I'll mourn her too, I promise. But I can't sit still while the satyrs are out there.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -554,7 +554,7 @@ P:NPC {
   start = "hello",
   nodes = {
     camp = {
-      lines = { { id = "ca_default", text = "It is, isn't it? I keep meaning to move it up the slope, but then I couldn't see the towers at low tide, and I'd miss the one hour a day when the ruins show themselves. So I sleep lightly and I keep my boots on." } },
+      lines = { { id = "ca_default", text = "Very close, isn't it? I keep meaning to move it up the slope, but then I couldn't see the towers at low tide, and I'd miss the one hour a day when the ruins show themselves. So I sleep lightly and I keep my boots on." } },
       choices = {
         { text = "Does anyone know you're out here?", next = "camp2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -599,7 +599,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Ask, please, ask, because the alternative is that I go back to listening for splashing." },
-        { id = "h_again", text = "Anything else? I'm always glad of someone to talk at." },
+        { id = "h_again", text = "I'm always glad of someone to talk at." },
         { id = "h_again2", text = "You're a welcome change; I've been talking to the statuette." },
       },
       choices = {
@@ -721,7 +721,7 @@ P:NPC {
           text = "A druid, and the sabers lifted their heads when you came up the path, which they only do for kin. I am Maluressian, and I keep the stables here; you'll forgive me if I talk to them more than to you." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Speak softly." },
+        { id = "h_again", text = "Speak softly; the water is listening." },
         { id = "h_again2", text = "Before the next rider comes in, may I do anything more for you?" },
       },
       choices = {

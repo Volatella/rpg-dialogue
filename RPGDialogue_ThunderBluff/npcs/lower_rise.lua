@@ -175,7 +175,7 @@ P:NPC {
       },
     },
     forsaken_want = {
-      lines = { { id = "fw_default", text = "I think they want to be what they were, and that they'll take whatever path leads there, including paths through us. Apothecary Zamah smiles very nicely down in the Pools of Vision, and I have never once seen what she sends home to the Undercity." } },
+      lines = { { id = "fw_default", text = "They want to be what they were, and they'll take whatever path leads there, including paths through us. Apothecary Zamah smiles very nicely down in the Pools of Vision, and I have never once seen what she sends home to the Undercity." } },
       choices = {
         { text = "Then what should Cairne do?", next = "forsaken_do" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -199,7 +199,7 @@ P:NPC {
         { id = "cp_default", text = "A human book, kept by the Scarlet Crusade in the library of their monastery in Tirisfal Glades. It is said to tell how the plague came to Lordaeron and how the dead were raised, and I would like to read that history from someone other than the dead." },
       },
       choices = {
-        { text = "Why not just ask the Forsaken?", next = "compendium_ask", fx = { learn = { "scarlet_monastery" } } },
+        { text = "Wouldn't the Forsaken tell you themselves?", next = "compendium_ask", fx = { learn = { "scarlet_monastery" } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "scarlet_monastery" } } },
       },
     },
@@ -242,7 +242,7 @@ P:NPC {
       big = true,
       lines = { { id = "df_default", text = "No, though the council fears it might. If the titans shaped the stone, someone gave them the stone to shape, and the Earth Mother is patient enough to have let them think they were in charge." } },
       choices = {
-        { text = "Old truths should be dug up, whatever they say.", next = "BACK", reply = "Spoken like a seeker of truth, and the council would frown at you as they frown at me. Whatever the discs say, the Earth Mother will still be there afterward.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Old truths should be dug up, whatever they say.", next = "BACK", reply = "The council would frown at you as they frown at me, seeker. Whatever the discs say, the Earth Mother will still be there afterward.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some things are better left buried in Uldaman.", next = "BACK", reply = "The council would agree with you, and maybe they're wiser than I am. But a truth left in the dark doesn't stop being true, it only waits for someone less careful.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -348,7 +348,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you ask good questions, {name}, which is rarer than you'd imagine. Most people ask questions they already know the answer to." },
+      { id = "rg_1", text = "You ask good questions, {name}, which is rarer than you'd imagine. Most people ask questions they already know the answer to." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You've brought me answers I couldn't have found alone, and you didn't pretend to know more than you did. That honesty is worth more to me than any tome." },
       { id = "rg_3", when = { fondness = "values" }, text = "You're careful and curious in equal measure, which is the right balance for a scholar or a scout. I've met few who manage both." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You respect the law and you keep your word, and those two things make you more trustworthy than half the council. I've checked." },
@@ -378,7 +378,7 @@ P:NPC {
       { id = "fv_2", text = "If you ever go into the Scarlet Monastery's library, look for the Compendium of the Fallen. I'd be in your debt for the rest of my life." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, and I don't say that lightly, because I trust very few people. You're one of them." },
+      { id = "fr_1", text = "You're one of very few, {name}, and I don't say that lightly. I trust almost no one, and I trust you." },
       { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You've helped me when I needed it and asked for nothing, which is what a friend does. I'm grateful, more than I usually say." },
     },
     never_told = {
@@ -396,7 +396,7 @@ P:NPC {
       { id = "am_pers", when = { grudge = "persuade" }, text = "Next time, bring evidence instead of a raised voice. I'm very easy to convince with the right page." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a footnote, and not an interesting one. When I write the history of these years, I'll spell your name wrong on purpose." },
+      { id = "sp1", text = "A footnote, and not an interesting one. When I write the history of these years, I'll spell your name wrong on purpose." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you'd sell the High Chieftain to Magatha for a good story and a full purse. I've written that down, too." },
     },
     _gated = {
@@ -461,7 +461,7 @@ P:NPC {
         { id = "h_again2", text = "The feathers aren't going anywhere, friend, and neither am I." },
       },
       choices = {
-        { text = "Why does Ruul stand before the chieftain?", next = "ruul" },
+        { text = "Ruul stands before the chieftain? What for?", next = "ruul" },
         { text = "What ceremonies do you prepare?", next = "ceremony" },
         { text = "Why harpy feathers, of all things?", next = "feathers" },
         { text = "Ruul tested me at Bloodhoof Village.", next = "tested", when = { questDone = TODO_QUEST("Dangers of the Windfury") } },
@@ -512,7 +512,7 @@ P:NPC {
     windfury_ruul = {
       lines = { { id = "windfury_ruul_d", text = "He does, and most of them come back. The ones who do not, I prepare for the ceremony of the dead, and that is the hardest part of my work, for they are always so young." } },
       choices = {
-        { text = "That's a heavy burden.", next = "BACK", reply = "It is, but someone must carry it. I am glad it is me, and not a stranger." },
+        { text = "That's a heavy burden.", next = "BACK", reply = "Someone must carry it. I am glad it is me, and not a stranger." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -535,7 +535,7 @@ P:NPC {
       big = true,
       lines = { { id = "rm_default", text = "Sometimes, when I was younger. Now I think the one who climbs and the one who catches are both needed, and the Earth Mother doesn't care which of us the songs remember." } },
       choices = {
-        { text = "The quiet work matters as much as the glory.", next = "BACK", reply = "It does, and I'm glad someone outside the ceremonies sees it. The songs are loud, but the ground they're sung on was made by quiet hands.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The quiet work matters as much as the glory.", next = "BACK", reply = "I'm glad someone outside the ceremonies sees it. The songs are loud, but the ground they're sung on was made by quiet hands.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather be the one who climbs.", next = "BACK", reply = "Then climb, and I'll wish you strong legs and good weather. Only remember someone below is holding the rope, and thank them when you reach the top.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -693,7 +693,7 @@ P:NPC {
     },
     spirits = {
       lines = {
-        { id = "spirits_d", text = "They do, and that is the trouble with being a shaman who has lost his people. I hear the Stonespire in every wind that comes up from the south, and they do not ask me for peace." },
+        { id = "spirits_d", text = "Always, and that is the trouble with being a shaman who has lost his people. I hear the Stonespire in every wind that comes up from the south, and they do not ask me for peace." },
       },
       choices = {
         { text = "What do they ask for?", next = "spirits_ask" },
@@ -766,11 +766,11 @@ P:NPC {
           text = "Every leatherworker on the Bluff starts the same way, with a kodo hide bag stitched badly and carried proudly. Bring me the leather and I'll show you how it's done." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've hides to turn, but I can talk while I do it, same as my mother did." },
+        { id = "h_again", text = "I've hides to turn, but I can talk while I do it, same as my mother did." },
       },
       choices = {
         { text = "What makes good leather?", next = "leather" },
-        { text = "Why do the young start with a kodo bag?", next = "bag" },
+        { text = "Is a kodo bag always the first thing the young make?", next = "bag" },
         { text = "Do tauren still hunt kodo?", next = "kodo" },
         { text = "I'm a druid. Should skinning trouble me?", next = "druid", when = { class = "DRUID" } },
         { text = "Have you work for me?", next = "BUSINESS" },
@@ -798,7 +798,7 @@ P:NPC {
       lines = { { id = "buyers_d", text = "Una's tent on the middle rise takes most of it, and Ahanu on the lower rise takes what Una doesn't want. The rest goes to the young ones who are learning, so they have something to spoil that isn't worth much." } },
       choices = {
         { text = "Una must be particular.", next = "buyers_una" },
-        { text = "The young need something to practise on.", next = "BACK", reply = "They do, and every hide they spoil is one they'll never spoil again." },
+        { text = "The young need something to practise on.", next = "BACK", reply = "Better they spoil my scraps than a good hide; every one they ruin is one they'll never ruin again." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -818,7 +818,7 @@ P:NPC {
       },
     },
     mate_fair = {
-      lines = { { id = "mate_fair_d", text = "It is, and I don't complain, not where she can hear. She knew what she was getting when we were joined, and she took me anyway, which I think is the bravest thing anyone on this bluff has ever done." } },
+      lines = { { id = "mate_fair_d", text = "Fair, and I don't complain, not where she can hear. She knew what she was getting when we were joined, and she took me anyway, which I think is the bravest thing anyone on this bluff has ever done." } },
       choices = {
         { text = "She sounds remarkable.", next = "BACK" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -843,7 +843,7 @@ P:NPC {
       lines = { { id = "le_default", text = "Most good things are, when you look at them long enough. My grandfather thanked every beast he skinned, and his hides were the best on the plains, and he never once said which was the cause." } },
       choices = {
         { text = "Thank the beast. It's the right thing.", next = "BACK", reply = "Your heart's in a good place, and so was my grandfather's. Thank the beast, then, and see if your hides come out better than mine.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A hide's a hide. Skill makes it good.", next = "BACK", reply = "Spoken like a crafter, and you're not entirely wrong, I'll grant. But I've never met a skilled hand that didn't also have a grateful heart.", fx = { align = { honor = -1 } } },
+        { text = "A hide's a hide. Skill makes it good.", next = "BACK", reply = "Not entirely wrong, I'll grant. But I've never met a skilled hand that didn't also have a grateful heart.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

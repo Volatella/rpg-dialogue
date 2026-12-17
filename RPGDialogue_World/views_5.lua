@@ -82,7 +82,7 @@ P:Views { topic = "prestor", views = {
 P:Views { topic = "magni", views = {
   { id = "admire", when = { faction = "Alliance" }, text = "Magni's a king who still swings a hammer. I respect that.", fx = { opinion = { magni = "respect" }, trait = { brave = 1 }, align = { order = 1, honor = 1 } }, replies = {
     { id = "a", text = "Aye, and he's earned it. He took his brother's loss hard, with Muradin gone in the north, but he's never once let it bend his back before his people.", fx = { affinity = 1 } },
-    { id = "b", text = "You'll hear no argument from me. A king who drinks at the Stonefire Tavern now and then knows what his people are thinking." },
+    { id = "b", text = "No argument from me. A king who drinks at the Stonefire Tavern now and then knows what his people are thinking." },
   } },
   { id = "insular", when = { faction = "Alliance" }, text = "Ironforge looks after Ironforge first, and Magni's no different.", fx = { opinion = { magni = "doubt" }, trait = { skeptical = 1 }, align = { order = -1 } }, replies = {
     { id = "a", text = "And who could blame him, with the Dark Irons at his back door and the troggs in his deeps? Stormwind wasn't so quick to help when Gnomeregan fell.", fx = { affinity = -1 } },
@@ -167,7 +167,7 @@ P:Views { topic = "booty_bay", views = {
 
 P:Views { topic = "gadgetzan", views = {
   { id = "law", text = "The bruisers keep better order than most kings manage.", fx = { align = { order = 1 }, opinion = { gadgetzan = "respect" }, trait = { practical = 1 } }, replies = {
-    { id = "a", text = "They do, because order's good for business. Start a brawl in Gadgetzan and you'll be picking yourself out of the sand outside the wall before you've finished swinging.", fx = { affinity = 1 } },
+    { id = "a", text = "Because order's good for business. Start a brawl in Gadgetzan and you'll be picking yourself out of the sand outside the wall before you've finished swinging.", fx = { affinity = 1 } },
     { id = "b", text = "Better order, maybe, but not cheaper. Everything in that town has a price, water most of all." },
   } },
   { id = "heat", text = "Gadgetzan's lovely, if you like being slowly baked alive.", fx = { align = { order = -1 }, opinion = { gadgetzan = "wry" }, trait = { witty = 1 } }, replies = {
@@ -225,7 +225,7 @@ P:Views { topic = "dalaran", views = {
     { id = "b", text = "Say that near any mage and you'll find yourself a sheep for an afternoon. Some of them lost everyone they knew there.", fx = { affinity = -1 } },
   } },
   { id = "dome", text = "I want to see that violet dome for myself someday.", fx = { opinion = { dalaran = "curious" }, trait = { curious = 1 } }, replies = {
-    { id = "a", text = "You'll see it from the hills well enough, but you'll not get through. The Kirin Tor let in only those they choose, and they choose very few.", fx = { affinity = 1 } },
+    { id = "a", text = "The hills give a fine view of it, but that's as close as most get. The Kirin Tor let in only those they choose, and they choose very few.", fx = { affinity = 1 } },
     { id = "b", text = "Mind the road, then. Alterac is full of Syndicate thieves and ogres, and none of them care that you only came to look." },
   } },
 } }
@@ -306,7 +306,7 @@ P:Views { topic = "zul_farrak", views = {
   } },
   { id = "loot", text = "A troll city full of old gold, sitting out in the sand.", fx = { align = { honor = -1 }, opinion = { zul_farrak = "profit" }, trait = { greedy = 1 } }, replies = {
     { id = "a", text = "Old gold and old curses, usually in the same chest. The goblins pay well for what comes out, though, if you live to sell it." },
-    { id = "b", text = "Ha! Every treasure hunter in Tanaris has said the same thing, and the Sandfury have a lovely collection of their skulls." },
+    { id = "b", text = "Ha! The Sandfury keep a lovely collection of treasure hunters' skulls, and there's always room on the shelf." },
   } },
   { id = "heat", text = "I'd sooner fight a hundred trolls than cross that desert again.", fx = { opinion = { zul_farrak = "wry" }, trait = { witty = 1 } }, replies = {
     { id = "a", text = "Ha! Good news, then, because you'll have to do both. The heat in Zul'Farrak is worse than the trolls, or so the survivors tell me.", fx = { affinity = 1 } },
@@ -385,7 +385,7 @@ P:Views { topic = "blackfathom", views = {
     { id = "b", text = "There's no shame in that, {class}, because some places the sea took back for a reason." },
   } },
   { id = "ruin", text = "It's a shame about the temple, which must have been beautiful once.", fx = { opinion = { blackfathom = "pity" }, trait = { kind = 1 } }, replies = {
-    { id = "a", text = "It was, by the old carvings. The sundering pulled it under the waves, and nothing that's moved in since has cared for beauty.", fx = { affinity = 1 } },
+    { id = "a", text = "Beautiful, by the old carvings. The sundering pulled it under the waves, and nothing that's moved in since has cared for beauty.", fx = { affinity = 1 } },
     { id = "b", text = "Beautiful, and long gone. The moonwells there are dark now, and that's a sad thing whatever you think of the elves." },
   } },
 } }
@@ -606,7 +606,7 @@ P:Views { topic = "earth_mother", views = {
   } },
   { id = "land", text = "Whatever you call her, the land deserves better care than it gets.", fx = { opinion = { earth_mother = "respect" }, trait = { kind = 1 } }, replies = {
     { id = "a", text = "True words. Look at Desolace, or what the Venture Company is doing to Stonetalon, and tell me the land isn't paying for our greed.", fx = { affinity = 1 } },
-    { id = "b", text = "It does, though care costs time and coin, and both are short. Still, it's good someone thinks it." },
+    { id = "b", text = "Better care costs time and coin, and both are short. Still, it's good someone thinks it." },
   } },
 } }
 
@@ -676,7 +676,7 @@ P:Views { topic = "mages", views = {
     { id = "b", text = "Birthright, is it? That's how the night elves say the Highborne talked, just before the sea came in.", fx = { affinity = -1 } },
   } },
   { id = "craft", when = { class = "MAGE" }, text = "It's a craft like any other. What matters is what you do with it.", fx = { opinion = { mages = "craft" }, trait = { honest = 1 } }, replies = {
-    { id = "a", text = "Spoken like someone who's done some good with it, and I'll take you at your word. A smith's hammer kills too, if you swing it wrong.", fx = { affinity = 1 } },
+    { id = "a", text = "You've done some good with it, I'd guess, and I'll take you at your word. A smith's hammer kills too, if you swing it wrong.", fx = { affinity = 1 } },
     { id = "b", text = "A craft that turns a man into a sheep isn't like any craft I know, {class}. The cobbler down my street has never once done that." },
     { id = "c", when = { disposition = { max = 34 } }, text = "That's what every mage says, {class}, right up until the curtains catch." },
   } },
@@ -747,7 +747,7 @@ P:Views { topic = "druids", views = {
     { id = "b", text = "And yet the tauren druids heal orc wounds in the Barrens every day. Perhaps they're better at forgiving than you think." },
   } },
   { id = "blight", when = { race = "Scourge" }, text = "Nothing grows where my people walk. The druids look at us like blight.", fx = { opinion = { druids = "wary" }, trait = { stern = 1 } }, replies = {
-    { id = "a", text = "They do, and they're not shy about it, but I'd not take it personally, since they look at goblins the same way.", fx = { affinity = 1 } },
+    { id = "a", text = "They're not shy about it either, but I'd not take it personally, since they look at goblins the same way.", fx = { affinity = 1 } },
     { id = "b", text = "Perhaps they're only waiting to see whether you'll plant something. You never know with druids." },
   } },
   { id = "sleepers", text = "Slept for centuries while the world burned? Some guardians.", fx = { opinion = { druids = "wary" }, trait = { skeptical = 1 } }, replies = {
@@ -885,7 +885,7 @@ P:Views { topic = "thrall", views = {
 
 P:Views { topic = "sylvanas", views = {
   { id = "w2_queen", when = { race = "Scourge" }, text = "She tore us out of the Lich King's grip. My loyalty is hers.", fx = { opinion = { sylvanas = "loyal" }, trait = { proud = 1 }, align = { order = 1 } }, replies = {
-    { id = "a", text = "Spoken like one of her own, and I'd expect nothing else. The Dark Lady keeps a long memory for the faithful, so I'm told.", fx = { affinity = 1 } },
+    { id = "a", text = "I'd expect nothing else from one of her own. The Dark Lady keeps a long memory for the faithful, so I'm told.", fx = { affinity = 1 } },
     { id = "b", text = "And what did she ask for in return? I've never yet met a queen who freed anyone for nothing." },
   } },
   { id = "w2_own_mind", when = { race = "Scourge" }, text = "I broke free of one master. I'll not kneel blindly to another.", fx = { opinion = { sylvanas = "wary" }, trait = { stern = 1 }, align = { order = -1 } }, replies = {
@@ -911,7 +911,7 @@ P:Views { topic = "gnomeregan", views = {
 
 P:Views { topic = "internment", views = {
   { id = "w2_never", when = { race = "Orc" }, text = "I'll never wear a human collar again. I'd die on the field first.", fx = { opinion = { internment = "defiant" }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "Spoken like one who remembers the pens, and I'd not expect any orc to say otherwise. Thrall made sure no orc ever has to.", fx = { affinity = 1 } },
+    { id = "a", text = "No orc who remembers the pens would say otherwise. Thrall made sure no orc ever has to.", fx = { affinity = 1 } },
     { id = "b", text = "Good, though the Warchief would rather you lived free than died proud. Remember that before you charge alone." },
   } },
   { id = "w2_mercy", when = { faction = "Alliance" }, text = "The camps were a mercy. The alternative was killing every orc we caught.", fx = { opinion = { internment = "necessary" }, trait = { practical = 1 } }, replies = {

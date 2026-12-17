@@ -283,7 +283,7 @@ P:NPC {
     },
     eyes = {
       lines = {
-        { id = "e_default", text = "They are, and when I was a calf the others said I had a prairie wolf for a father. My grandmother told me the Earth Mother gives odd eyes to those she wants to look harder, and I chose to believe her." },
+        { id = "e_default", text = "Rare enough that when I was a calf the others said I had a prairie wolf for a father. My grandmother told me the Earth Mother gives odd eyes to those she wants to look harder, and I chose to believe her." },
         { id = "e_tauren", when = { race = "Tauren" }, text = "As you would know. The calves called me wolf-born, and my grandmother said the Earth Mother gives odd eyes to those she wants to look harder, and I have tried to prove her right." },
       },
       choices = { { text = "She sounds wise. Something else.", next = "BACK", fx = { affinity = 1 } } },
@@ -379,7 +379,7 @@ P:NPC {
         { id = "pwf_fire_l", narr = "She takes a pinch of something grey-green from a pouch at her belt and lets it fall into the smoke.", text = "Sage, mostly, and sweetgrass from the plains below, and sometimes a lock of hair that the living bring me for the ones they miss. My grandmother taught me which herbs carry a name upward and which only make the eyes water. The shamans smile at how seriously I take it, but they come to me for sweetgrass all the same." },
       },
       choices = {
-        { text = "Why sweetgrass in particular?", next = "pwf_grass" },
+        { text = "Is there something special about sweetgrass?", next = "pwf_grass" },
         { text = "Whose hair do the living bring you?", next = "pwf_hair" },
         { text = "The old rites should be kept exactly as they were taught.", next = "pwf_exact", fx = { align = { order = 1 } } },
         { text = "Each tauren should mourn in whatever way their heart asks.", next = "pwf_heart", fx = { align = { order = -1 } } },
@@ -444,7 +444,7 @@ P:NPC {
       },
     },
     w5_ask2 = {
-      lines = { { id = "w5_ask2_l", text = "I think because no one else will. The living who knew those names are gone or are afraid of them. A name spoken in kindness is a small thing to give. My family feeds the living with bread. I feed the dead with this." } },
+      lines = { { id = "w5_ask2_l", text = "Because no one else will. The living who knew those names are gone or are afraid of them. A name spoken in kindness is a small thing to give. My family feeds the living with bread. I feed the dead with this." } },
       choices = {
         { text = "That's a kind of tending only you could do.", next = "BACK", reply = "Perhaps. My mother says I am the strangest Mistrunner. I think that is a compliment." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -594,7 +594,7 @@ P:NPC {
     sz_share = {
       lines = { { id = "sz_share_d", text = "You sound like my cousins, who are druids and think everything belongs to the whole world. Perhaps they are right, and the Earth Mother's heartbeat is not for the tauren alone. But I sent the Forsaken away all the same, because he wanted a drum to own, not to play." } },
       choices = {
-        { text = "Then you chose well with that one.", next = "BACK", reply = "I think so. His gold was cold, and so were his hands." },
+        { text = "Then you chose well with that one.", next = "BACK", reply = "Well enough. His gold was cold, and so were his hands." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -795,7 +795,7 @@ P:NPC {
       choices = {
         { text = "What does it mean to be a Ragetotem?", next = "rt_name" },
         { text = "Does anyone ever trouble the bank?", next = "bank" },
-        { text = "Why do hunters stand guard here?", next = "hunters" },
+        { text = "Don't the Bluffwatchers usually keep this post?", next = "hunters" },
         { text = "An apprentice smith thinks you carry his spearhead.", next = "spear", when = { heardLine = "thrag_stonehoof.b_default" } },
         { text = "What did you hunt in the Barrens?", next = "x_bar" },
         { text = "A guard should never hope for trouble.", next = "x_st" },
@@ -843,7 +843,7 @@ P:NPC {
         { id = "xb1", text = "Centaur, mostly, the Kolkar of the Barrens, and the occasional quilboar who strayed too far from the thorns. The centaur were the worthiest game, though I would never say so to one of them." },
       },
       choices = {
-        { text = "Why were they worthy?", next = "x_bar2" },
+        { text = "The centaur were worthy, even so?", next = "x_bar2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1194,7 +1194,7 @@ P:NPC {
     },
     x_ne = {
       lines = {
-        { id = "xn1", text = "They are, and good ones, though they hunt with bows and moonlight while we hunt with spears and sun. I would like to see a nightsaber run against a plainstrider someday." },
+        { id = "xn1", text = "Good ones, though they hunt with bows and moonlight while we hunt with spears and sun. I would like to see a nightsaber run against a plainstrider someday." },
       },
       choices = {
         { text = "That would be a race. Something else.", next = "BACK" },

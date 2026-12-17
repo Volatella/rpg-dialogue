@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I'd rather you bought a good line first and asked the fish after, so we both come out of it well. Donald would tell you it's about patience and respect for the bay, and he'd be right, though I'd add that it's also about my rent." } },
       choices = {
-        { text = "A fishing supplier should tell you which bait the Lordamere fish won't touch.", next = "BACK", reply = "I do, love, every time, because I'd rather sell you the right bait than see you back here empty-handed.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fishing supplier should tell you which bait the Lordamere fish won't touch.", next = "BACK", reply = "Always, love, because I'd rather sell you the right bait than see you back here empty-handed.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the useless bait first. They'll be back for the good stuff.", next = "BACK", reply = "Ha! They would, but they'd also tell Donald, and then I'd never hear the end of it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll fish the honest way, with hook and line.", next = "BACK", reply = "Donald will be thrilled to hear it, and he'll probably want to buy you a drink and tell you about his best catch. I'd run, if I were you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the spirits can save me the wait, I'll use them.", next = "BACK", reply = "I won't tell Donald, then, because he'd take it personally. Just buy your line from me first, so the spirits aren't the only ones paid.", fx = { align = { honor = -1 } } },
@@ -86,7 +86,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The old ones touch the post at the end of the pier and say a word to the Light, and the young ones laugh at them until their first storm. I sell them all the same line, but I notice it's the praying ones who keep coming back for more." } },
       choices = {
-        { text = "Faith keeps them steady when the sea doesn't.", next = "BACK", reply = "It does, and I've seen it work on the worst nights. I touch that post myself, though I'd never admit it to the young ones.", fx = { align = { light = 1 } } },
+        { text = "Faith keeps them steady when the sea doesn't.", next = "BACK", reply = "I've seen it work on the worst nights. I touch that post myself, though I'd never admit it to the young ones.", fx = { align = { light = 1 } } },
         { text = "Good line keeps them alive. The praying's just comfort.", next = "BACK", reply = "True enough, but I notice they all touch the post after their first storm. Comfort's not nothing on a dark sea.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -104,7 +104,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He'd be heartbroken, though he'd never show it, since he believes fishing is about patience, not power. I tell him the fish don't care how they're caught, and he tells me that's why I'll never understand fishing." } },
       choices = {
-        { text = "Donald's right. The waiting is half the pleasure.", next = "BACK", reply = "You'll make his day if you tell him that yourself. Mind you, he'll keep you talking about patience till the tide comes in.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Donald's right. The waiting is half the pleasure.", next = "BACK", reply = "Tell him that yourself and you'll make his day. Mind you, he'll keep you talking about patience till the tide comes in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The fish don't care how they're caught. Neither do I.", next = "BACK", reply = "Ha! Don't let him hear you, though, or I'll never hear the end of it.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -351,7 +351,7 @@ P:NPC {
         { text = "What herbs grow in Hillsbrad?", next = "herbs" },
         { text = "A town like this must go through a lot of potions.", next = "buyers" },
         { text = "The Light could help those sick farms.", next = "priest", when = { class = { "PRIEST", "PALADIN" } } },
-        { text = "Why are reagents from Alterac so hard to come by, Nandar?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Are reagents from Alterac hard to come by, Nandar?", next = "xmage", when = { class = "MAGE" } },
         { text = "What reagents do you sell for the quieter rituals, Nandar?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What antidote would protect me from the Forsaken, Nandar?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Which streams have the Forsaken fouled, Nandar?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -501,7 +501,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Hardly any since the Silver Hand broke, and I used to sell more buckles and polish than anything else on the cart. Now it's mostly Stormwind soldiers passing through, and they don't keep their kit half so well." } },
       choices = {
-        { text = "The order's discipline deserves remembering.", next = "BACK", reply = "It does, and I miss them, buckles and all. They were the tidiest customers I ever had.", fx = { align = { order = 1 } } },
+        { text = "The order's discipline deserves remembering.", next = "BACK", reply = "I miss them, buckles and all. They were the tidiest customers I ever had.", fx = { align = { order = 1 } } },
         { text = "Polish never won a war. The soldiers fight just as well.", next = "BACK", reply = "Maybe not, but it won a good many sales for me. I'll stock less of it, then, and more rope.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -519,7 +519,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every week, from people who say they've lost their keys, and I send each one to the Magistrate. Southshore's a small town, and if a lock gets picked, everyone knows who bought the tools." } },
       choices = {
-        { text = "You're right. A small town needs honest traders.", next = "BACK", reply = "It does, and I've seen what happens when trust breaks in a place like this. I'll keep sending them to the Magistrate.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right. A small town needs honest traders.", next = "BACK", reply = "I've seen what happens when trust breaks in a place like this. I'll keep sending them to the Magistrate.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A lockpick is just a tool. You could sell it to honest folk.", next = "BACK", reply = "Sell them to whom, though? Honest folk don't need lockpicks, so I'll leave that trade to the dwarves and keep my good name.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Micha.", next = "BACK" },
       },
@@ -614,7 +614,7 @@ P:NPC {
         { id = "cs_default", text = "Alterac's old nobility and the thieves who work for them, holed up in Durnholde Keep. They call it reclaiming their lands, and everyone else calls it banditry, and I call it a tax I never voted for." },
       },
       choices = {
-        { text = "They're no better than bandits.", next = "BACK", reply = "Southshore says so too, and they're none of them wrong. I just wish the bandits would stop robbing my carts.", fx = { align = { order = 1 } } },
+        { text = "They're no better than bandits.", next = "BACK", reply = "Bandits with a banner, aye. I just wish the bandits would stop robbing my carts.", fx = { align = { order = 1 } } },
         { text = "Maybe they have a claim, after what Alterac lost.", next = "BACK", reply = "A claim, maybe, but they sold their kingdom to the orcs, and that's a hard thing to forgive. Not that they'd ask me.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

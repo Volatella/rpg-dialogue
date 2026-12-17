@@ -61,7 +61,7 @@ P:NPC {
     },
     op_reg_trust = {
       lines = {
-        { id = "oprt_default", text = "I'd have said the same a year ago, and I'd like to say it again. He held the city when the king vanished, and that's no small thing, but holding isn't the same as acting." },
+        { id = "oprt_default", text = "A year ago I'd have agreed with every word, and I'd like to again. He held the city when the king vanished, and that's no small thing, but holding isn't the same as acting." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -79,11 +79,11 @@ P:NPC {
     },
     xpt_company = {
       big = true,
-      lines = { { id = "xpt_company_default", text = "You'll fight them on their ground, which is ash and fire and slopes that favour whoever stands highest, and they always stand highest. I'd ask you to hold the road to Redridge before you go hunting glory at the Spire, because if the Vigil falls, Lakeshire is next." } },
+      lines = { { id = "xpt_company_default", text = "Fight them on their ground and it's ash and fire and slopes that favour whoever stands highest, and they always stand highest. I'd ask you to hold the road to Redridge before you go hunting glory at the Spire, because if the Vigil falls, Lakeshire is next." } },
       choices = {
         { text = "We hold the road. Lakeshire's people come first.", next = "BACK", reply = "More sense than half the officers I trained with. Hold the road, and Lakeshire will never know how close it came.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We take the fight to the Spire. Waiting never won a war.", next = "BACK", reply = "Waiting's kept this camp alive, deputy, but I'll not stop you. Bring back something I can put in a report, and bring yourselves back too.", fx = { align = { order = -1 } } },
-        { text = "Why does the Vigil hold so few soldiers?", next = "xpt_company2" },
+        { text = "The Vigil holds so few soldiers. How does it stand?", next = "xpt_company2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "Something seems wrong with Oralius.", next = "vigil_oralius" },
-        { text = "Why call it Morgan's Vigil?", next = "vigil_name" },
+        { text = "Who named it Morgan's Vigil?", next = "vigil_name" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -333,7 +333,7 @@ P:NPC {
     },
 
     priest = {
-      lines = { { id = "pr_default", text = "They do, and they'd never say so. Half of them haven't seen a priest since they marched out of Stormwind; a word and a blessing would do more for this camp than another crate of arrows." } },
+      lines = { { id = "pr_default", text = "Badly, and they'd never say so. Half of them haven't seen a priest since they marched out of Stormwind; a word and a blessing would do more for this camp than another crate of arrows." } },
       choices = {
         { text = "I'll walk the camp before I go.", next = "BACK", reply = "Thank you, and they'll be the better for it. Start with the ones by the north fire.", fx = { affinity = 3, align = { light = 2 }, standing = { morgans_vigil = 2 } },
           journal = { first = "Marshal Maxwell's soldiers hadn't seen a priest in months. I walked the camp at Morgan's Vigil and blessed them.",
@@ -489,7 +489,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the best help this camp has had since Windsor was taken, deputy, and I don't hand out praise in the Steppes. There's not enough of anything up here to waste it." },
+      { id = "rg_1", text = "You're the best help this camp has had since Windsor was taken, deputy, and I don't hand out praise in the Steppes. There's not enough of anything up here to waste it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've gone down into those camps for us again and again, and you've never once asked for a medal. Windsor would have liked you, and that's the best thing I know how to say." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you see them through, even when nobody's watching but the ash. That's a soldier, and I've had too few of them lately." },
       { id = "rg_paladin", when = { class = "PALADIN" }, text = "You carry the Light into a place that's forgotten what it looks like, and the men stand straighter when you walk through camp. I've noticed, even if they won't say it." },
@@ -737,7 +737,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Watched, until we know who arms them, because the Blackrock clan answers to Rend in the Spire and Rend answers to something older that I don't yet understand. To strike blindly at an enemy you don't understand is how wars are lost, and I have lived long enough to see it happen more than once." } },
       choices = {
         { text = "Patience, then. We strike when we understand them.", next = "BACK", reply = "Patience is what I have. I have watched this mountain through many seasons now, and I have learned more from its smoke than the Marshal's scouts have learned from the roads.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Every day we watch, they raid. Strike now.", next = "BACK", reply = "They do, and that is the grief of it. Strike if you must, but strike at what you understand.", fx = { align = { order = -1 } } },
+        { text = "Every day we watch, they raid. Strike now.", next = "BACK", reply = "That is the grief of it. Strike if you must, but strike at what you understand.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -745,7 +745,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The Burning Legion, ten thousand years ago, when the Highborne's magic burned so brightly it was seen from beyond the world. I don't blame you for their sins, but I'd ask you to remember them here, in a land that burned for less." } },
       choices = {
-        { text = "Your caution is wise. Magic needs a firm hand.", next = "BACK", reply = "It does, and I am glad a mage says so. Remember it when your power is tempted.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your caution is wise. Magic needs a firm hand.", next = "BACK", reply = "Coming from a mage, that means something. Remember it when your power is tempted.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Magic should be free to grow, whatever the risk.", next = "BACK", reply = "So the Highborne said, and the sea now covers their city. I hope you are wiser than they were.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Helendis.", next = "BACK" },
       },
@@ -820,7 +820,7 @@ P:NPC {
         { text = "This land looks as if it burned long ago.", next = "ruins" },
         { text = "Why are the dragonkin here?", next = "dragons" },
         { text = "Where do the Blackrock get their worgs?", next = "worgs" },
-        { text = "Why would Darnassus care about these mountains?", next = "why" },
+        { text = "What does Darnassus care about these mountains?", next = "why" },
         { text = "You're far from the forests, brother.", next = "kaldorei", when = { race = "NightElf" } },
         { text = "I can feel the land here. It hurts.", next = "druid", when = { class = "DRUID" } },
         { text = "Is it right to pity the beasts we kill?", next = "pity", when = { class = { "PRIEST", "HUNTER" } } },
@@ -833,7 +833,7 @@ P:NPC {
         { text = "You've been watching someone, I can tell.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Should the Blackrock orcs be fought, or only watched, Helendis?", next = "xapala", when = { class = "PALADIN" } },
         { text = "How do you see the Blackrock orcs, Helendis?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why did you come so far from Kalimdor?", next = "xpt_kaldorei", when = { party = { race = "NightElf" }, faction = "Alliance" } },
+        { text = "What brought you so far from Kalimdor?", next = "xpt_kaldorei", when = { party = { race = "NightElf" }, faction = "Alliance" } },
         { text = "What do you make of humans, Helendis?", next = "hu_view" },
         { text = "Do humans seem like mayflies to you, Helendis?", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "helendis_human_soft" } } },
         { text = "Elune keep you, Helendis.", next = "END" },
@@ -1003,7 +1003,7 @@ P:NPC {
       choices = {
         { text = "The side that rebelled against the prince.", next = "k_sky_shal" },
         { text = "We kept our magic. We won't apologise for it.", next = "BACK", reply = "Honest, at least, and I will not ask you to apologize. But I will remember it.", fx = { align = { order = -1 }, affinity = -2 } },
-        { text = "That quarrel is ten thousand years old. Let it rest.", next = "BACK", reply = "It is, and perhaps you are right to let it rest. I will try, though my memory is long.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "That quarrel is ten thousand years old. Let it rest.", next = "BACK", reply = "Perhaps you are right to let it rest. I will try, though my memory is long.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
     k_sky_shal = {
@@ -1068,7 +1068,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are young, as all your kind are young to me, but you listen and you learn quickly. That is rarer than courage, and I have met a great deal of courage in the Steppes." },
+      { id = "rg_1", text = "You are young, as all your kind are young to me, but you listen and you learn quickly. That is rarer than courage, and I have met a great deal of courage in the Steppes." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak to me with a courtesy I had stopped expecting from anyone outside Darnassus. It reminds me of home, and I am grateful for it." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is a light about you that Elune would know, even here under the smoke. When you are in camp, I find I can see the stars a little more clearly." },
       { id = "rg_nightelf", when = { race = "NightElf" }, text = "You carry the forest with you even this far from Teldrassil, and I can smell the leaves on your cloak. I had not realised how much I missed it." },
@@ -1319,7 +1319,7 @@ P:NPC {
           text = "Phase one, we bleed the Firegut ogres until they reel. Phase two, we take the head of their brute lord, and phase three, we stick it on a pike on top of their own mountain, and they run!" },
       },
       choices = {
-        { text = "Why the ogres first?", next = "orders_why" },
+        { text = "The ogres first? Not the Blackrock?", next = "orders_why" },
         { text = "That's a gruesome plan.", next = "orders_terror" },
         { text = "I had something else on my mind, sir.", next = "BACK" },
       },
@@ -1347,7 +1347,7 @@ P:NPC {
       lines = { { id = "ec_default", text = "Somebody's got to be in charge of all this, soldier, and it isn't the Marshal, bless him. Until Control answers, I give the orders, and you follow them." } },
       choices = {
         { text = "Yes, sir.", next = "BACK", reply = "Good soldier! At last, someone who understands the chain of command.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I don't take orders from you, friend.", next = "BACK", reply = "You'll be reported, soldier, to Control, when Control answers. Winky's taking notes.", fx = { align = { order = -1 } } },
+        { text = "I don't take orders from you, friend.", next = "BACK", reply = "Reported, soldier, to Control, when Control answers. Winky's taking notes.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -1544,7 +1544,7 @@ P:NPC {
       },
       choices = {
         { text = "You mean Ragnaros.", next = "mountain_name" },
-        { text = "Why go in at all, then?", next = "mountain_why" },
+        { text = "Is it worth going in at all, then?", next = "mountain_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1594,7 +1594,7 @@ P:NPC {
       },
       choices = {
         { text = "Then send my little ones in first. It saves lives.", next = "BACK", reply = "It might, and I've been tempted, really, I've even worked out the binding sums. But I'm terribly afraid of what Maxwell would say, and of them, a little.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Maxwell's right. Some help costs too much.", next = "BACK", reply = "I think so too, and it's good to hear someone else say it. Thank you.", fx = { align = { light = 1 } } },
+        { text = "Maxwell's right. Some help costs too much.", next = "BACK", reply = "Some help does, and it's good to hear someone else say it. Thank you.", fx = { align = { light = 1 } } },
       },
     },
   },
@@ -2038,7 +2038,7 @@ P:NPC {
         { text = "Will your gryphons carry someone who smells like me, Borgus?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do your gryphons feel the spirits, Borgus?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "A dwarf flying gryphons over Blackrock. That takes nerve.", next = "dw_nerve", when = { race = "Dwarf" } },
-        { text = "Why are dwarves here at all, so far from Ironforge?", next = "dw_why" },
+        { text = "Dwarves here, so far from Ironforge? What brings you?", next = "dw_why" },
         { text = "Not today, Borgus.", next = "END" },
       },
     },
@@ -2051,7 +2051,7 @@ P:NPC {
       },
     },
     routes_drakes = {
-      lines = { { id = "rd_default", text = "They do, and they're bigger than my birds and twice as mean. We go round the long way, and nobody complains about the fare twice." } },
+      lines = { { id = "rd_default", text = "Whenever they can, and they're bigger than my birds and twice as mean. We go round the long way, and nobody complains about the fare twice." } },
       choices = { { text = "Long way it is.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     heat = {

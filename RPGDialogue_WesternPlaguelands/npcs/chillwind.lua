@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "No one gets left behind. We bring back our own.", next = "BACK", reply = "Good. That's the rule I'd have every company swear to, and it's kept more of my soldiers alive than any sword.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If one falls, the rest press on. The fight comes first.", next = "BACK", reply = "I've heard that before, {class}, usually from someone I later wrote a letter about. Press on if you must, but count heads first.", fx = { align = { honor = -1 } } },
-        { text = "Why would the Scourge want just one of us?", next = "xpt_company2" },
+        { text = "What would the Scourge want with just one of us?", next = "xpt_company2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -92,7 +92,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_scholo_default", text = "Then the school that taught Kel'Thuzad's students to raise our dead has lost its headmaster, and I'll write that to Stormwind in my own hand. Most of the necromancers in Andorhal learned their trade on that island, so you've done more for my soldiers than a regiment of reinforcements would have." } },
       choices = {
-        { text = "The credit belongs to everyone who went in with me.", next = "BACK", reply = "Spoken like a soldier, and I'll write every one of their names beside yours.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The credit belongs to everyone who went in with me.", next = "BACK", reply = "Then I'll write every one of their names beside yours.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then make sure Stormwind knows my name, Commander.", next = "BACK", reply = "They'll know it, {class}, and they'll know it from me. You've earned that much.", fx = { align = { honor = -1 } } },
         { text = "Won't the Cult of the Damned just find another headmaster?", next = "xcl_scholo2" },
       },
@@ -225,7 +225,7 @@ P:NPC {
         { text = "Can a shaman be of use against Andorhal, Commander?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Darkmaster Gandling is dead, Commander. The Scholomance has no master.", next = "xcl_scholo", when = { cleared = "Scholomance", faction = "Alliance" } },
         { text = "We're here to fight the Scourge as a company, Commander.", next = "xpt_company", when = { party = { size = 4 }, faction = "Alliance" } },
-        { text = "Why should Stormwind bleed for Lordaeron, Commander?", next = "hu_val", when = { race = "Human" } },
+        { text = "Does Stormwind owe Lordaeron its blood, Commander?", next = "hu_val", when = { race = "Human" } },
         { text = "Point me at the dead.", next = "END", fx = { affinity = 1, standing = { chillwind_camp = 1 }, trait = { brave = 1 } } },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They operate wherever Stormwind has a worry, and Hearthglen, the Crusade's stronghold, worries someone. Kirsta Deepshadow's out in the Northridge Hills testing the Crusade's defenses now, and if she doesn't come back, I'll want somebody quiet to find out why." } },
       choices = {
-        { text = "Spies win wars that armies can't.", next = "BACK", reply = "They do, and Kirsta's won more than her share. I'll want her back, all the same.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Spies win wars that armies can't.", next = "BACK", reply = "Kirsta's won more than her share. I'll want her back, all the same.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Spying on the Crusade shames an honest army.", next = "BACK", reply = "Honest armies don't last long out here, {class}. I'll take any edge Stormwind gives me.", fx = { align = { honor = 1 } } },
         { text = "Let's talk about the camp.", next = "BACK" },
       },
@@ -243,7 +243,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Dalaran's still rebuilding and slow to open its gates, and the Kirin Tor are busy deciding whose fault the plague was. Meanwhile Andorhal sits a day's march from my gate, so I'll take any mage who'll stand on the line." } },
       choices = {
         { text = "They should have come. That was their duty.", next = "BACK", reply = "They should, and they didn't, and I've written to say so. You came, and that counts for more.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Duty's cheap. Every city looks after itself first.", next = "BACK", reply = "It is, out here, and Chillwind Camp is all I've got. Thank you for looking after it with me.", fx = { align = { honor = -1 } } },
+        { text = "Duty's cheap. Every city looks after itself first.", next = "BACK", reply = "Out here, maybe, and Chillwind Camp is all I've got. Thank you for looking after it with me.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Why not more soldiers?", next = "need_men" },
+        { text = "Can't Stormwind spare more soldiers?", next = "need_men" },
       },
     },
     need_men = {
@@ -457,7 +457,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a fine soldier, {name}, whether or not Stormwind ever pays you like one. Chillwind's better for having you through the gate." },
+      { id = "rg_1", text = "Stormwind may never pay you like a soldier, {name}, but you're a fine one. Chillwind's better for having you through the gate." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done more for this camp than half the regiment I asked for and never got. I've mentioned you in my reports to Stormwind, and I don't do that lightly." },
       { id = "rg_paladin", when = { class = "PALADIN" }, text = "Shadowbreaker sends me good paladins, and you're one of the best of them. You hold the Light the way a soldier holds a shield, steady and without fuss." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders, you finish the work and you come back to report it. That's the whole of soldiering, and you've got it down." },
@@ -508,7 +508,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Put that power aside and fight with steel and the Light like the rest of us. Until you do, I'll not trust you near my lines." },
     },
     spite = {
-      { id = "sp1", text = "I think you'd step over a wounded soldier to reach a sack of loot. I've written letters to the widows of better people than you." },
+      { id = "sp1", text = "Put a wounded soldier between you and a sack of loot, and you'd step right over him. I've written letters to the widows of better people than you." },
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think you're one bargain away from becoming the very thing we're fighting. When that day comes, I'll not hesitate, and neither will my soldiers." },
     },
     knows = {
@@ -642,7 +642,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Each one has a cauldron lord standing over it and a crowd of the dead around it, and the lords carry the keys. You knock them down and I'll see to the dosing, and between your shield and my prayers we'll make a proper mess of their brewing." } },
       choices = {
         { text = "My shield is yours, Priestess, and the Light guide us both.", next = "BACK", reply = "And yours, {class}. Lift that shield high and I'll do the rest.", fx = { align = { light = 1 } } },
-        { text = "Keep your prayers. Out there, my shield does the work.", next = "BACK", reply = "It does, and you'll still get the prayers, whether you like it or not.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers. Out there, my shield does the work.", next = "BACK", reply = "Your shield and my prayers, then, whether you like it or not.", fx = { align = { light = -1 } } },
         { text = "Tell me something else.", next = "BACK" },
       },
     },
@@ -766,7 +766,7 @@ P:NPC {
         { text = "I've been to the bottom of Stratholme, High Priestess.", next = "xcl_strat", when = { cleared = "Stratholme", faction = "Alliance" } },
         { text = "My companion is a paladin. What became of the Silver Hand?", next = "xpt_pala", when = { party = { class = "PALADIN" }, faction = "Alliance" } },
         { text = "Can this land ever be healed, High Priestess?", next = "hu_mac", when = { race = "Human" } },
-        { text = "Why do humans fight so hard for dead land?", next = "hu_mac_x", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
+        { text = "What is it about this dead land that humans won't let go?", next = "hu_mac_x", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "I'll get your samples.", next = "END", fx = { affinity = 1, standing = { chillwind_camp = 1 }, learn = { "plague_cauldrons" } } },
       },
     },
@@ -781,7 +781,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Arbington says the same, and he's right, curse him, so we brew the counter agent first. But once the plague's dead in the pot, I want you to melt the thing to slag, and I'll stand there and pray over the puddle." } },
+      lines = { { id = "xmage_default", text = "Arbington won that argument, curse him, so we brew the counter agent first. But once the plague's dead in the pot, I want you to melt the thing to slag, and I'll stand there and pray over the puddle." } },
       choices = {
         { text = "Do it properly. Counter agent first, then fire.", next = "BACK", reply = "That's the right order, and I'm glad you see it. Counter agent, then fire, then prayers.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd burn it now and pray the wind is kind.", next = "BACK", reply = "The wind's never kind out here, and the Bulwark would breathe it by dawn. Wait for the agent.", fx = { align = { order = -1 } } },
@@ -794,7 +794,7 @@ P:NPC {
       },
       choices = {
         { text = "Poison against poison.", next = "BACK", reply = "Poison against poison, and may the Scourge choke on it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "It's a tidy answer, and it keeps the farmers alive.", next = "BACK", reply = "It does, and that's the whole of my sermon this morning.", fx = { align = { order = 1 } } },
+        { text = "It's a tidy answer, and it keeps the farmers alive.", next = "BACK", reply = "That's the whole of my sermon this morning.", fx = { align = { order = 1 } } },
         { text = "That hardly seems the Light's way.", next = "light" },
       },
     },
@@ -866,7 +866,7 @@ P:NPC {
         { id = "xw_default", text = "Is it, now? I'll take any hand that turns the Scourge's poison back on them, but don't mistake us for the same sort: I ask the Light for strength, and I've a feeling you ask something else entirely. Bring me the samples, and keep whatever rides in that satchel well away from my jars." },
       },
       choices = {
-        { text = "The dead fall either way, Priestess. How hardly matters.", next = "BACK", reply = "They do, and I'll grant you that much. Just keep whatever you carry away from my cauldrons.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "The dead fall either way, Priestess. How hardly matters.", next = "BACK", reply = "I'll grant you that much. Just keep whatever you carry away from my cauldrons.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Understood. What I carry stays well away from your jars.", next = "BACK", reply = "Thank you, and keep it there. I'll not have anything sniffing at the counter agent.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1082,7 +1082,7 @@ P:NPC {
         { id = "ke_default", text = "A key to the Scholomance, and a skeleton key in the most literal sense, I'm sorry to say. Bone fragments for the body, a mold to shape it, a fire hot enough to set it, and Araj's scarab for the head, and every one of those is somebody else's errand, which is to say yours." },
       },
       choices = {
-        { text = "Why a mold from Gadgetzan?", next = "key_krinkle" },
+        { text = "A mold all the way from Gadgetzan?", next = "key_krinkle" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1107,7 +1107,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll bless the carriers.", next = "BACK", reply = "Thank you. They'll carry the potions further for it, I think.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "A good potion does more than any blessing.", next = "BACK", reply = "It does, but don't tell MacDonnell I agreed. She has a very heavy hand.", fx = { align = { light = -1 } } },
+        { text = "A good potion does more than any blessing.", next = "BACK", reply = "Often, but don't tell MacDonnell I agreed. She has a very heavy hand.", fx = { align = { light = -1 } } },
       },
     },
     alch = {
@@ -1237,7 +1237,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Left on their own? They'd go to weeds and wolves, druid, and then who would pay the rents? No, Caer Darrow needs a Barov to run it, and it'll have one, once my brother stops being so tiresome about being dead." } },
       choices = {
         { text = "The land needs healing, not a landlord.", next = "BACK", reply = "Healing is all very well, but someone has to sign the papers. Caer Darrow needs a lord.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "A lord who rebuilds is better than wild ruin.", next = "BACK", reply = "Spoken like a sensible person. I'll remember you when the rents come in.", fx = { align = { order = 1 } } },
+        { text = "A lord who rebuilds is better than wild ruin.", next = "BACK", reply = "A sensible view. I'll remember you when the rents come in.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else, Barov.", next = "BACK" },
       },
     },
@@ -1343,7 +1343,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Too well, I'm afraid, for he was a guest at Caer Darrow more often than I care to remember, and my parents were charmed by every word. I got out with my life and Alexi didn't, and somehow he still claims to be the clever one." } },
       choices = {
-        { text = "Your family sold out its people. That's unforgivable.", next = "BACK", reply = "It is, and I've said so in every tavern from here to Southshore. Not that anyone listens to a Barov.", fx = { align = { honor = 1 } } },
+        { text = "Your family sold out its people. That's unforgivable.", next = "BACK", reply = "I've said so in every tavern from here to Southshore. Not that anyone listens to a Barov.", fx = { align = { honor = 1 } } },
         { text = "Plenty were fooled. Your parents were only unlucky.", next = "BACK", reply = "Unlucky, yes, and greedy, and very fond of a flattering guest. I'll take unlucky, if you're offering.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else, Barov.", next = "BACK" },
       },
@@ -1368,7 +1368,7 @@ P:NPC {
       choices = {
         { text = "I'm sorry.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "You ran and left your family to it.", next = "darrow_ran", fx = { affinity = -2, align = { honor = 1 } } },
-        { text = "Running was the sensible thing to do.", next = "BACK", reply = "It was, and the only sensible thing any Barov has done in a generation. I'm rather proud of it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Running was the sensible thing to do.", next = "BACK", reply = "The only sensible thing any Barov has done in a generation. I'm rather proud of it.", fx = { affinity = 1, align = { honor = -1 } } },
       },
     },
     darrow_ran = {
@@ -1534,7 +1534,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_priest_default", text = "Rarer than it should be, because the bold young things who come north think a sharp blade is all they need, and the plague teaches them otherwise within a day or two. The Dawn will take any soul willing to fight the Scourge, but I'll always think a little better of the ones who plan on coming back." } },
       choices = {
-        { text = "Every company should travel with a healer. It's only sense.", next = "BACK", reply = "It is, and I wish more of them knew it before they came north. Welcome, healer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Every company should travel with a healer. It's only sense.", next = "BACK", reply = "I wish more of them knew it before they came north. Welcome, healer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A quick blade ends the fight before healing ever matters.", next = "BACK", reply = "Ends it, aye, until the plague gets in through a scratch. Carry a bandage, at least.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1645,7 +1645,7 @@ P:NPC {
         { text = "Does that hold even for the darker arts, officer?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "I'm surprised mages of both sides work together here.", next = "xmage", when = { class = "MAGE" } },
         { text = "Does the Dawn ever need something done quietly?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why must a soldier's weapon stay by the door?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Must every weapon stay by the door?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "I doubt Horde and Alliance hunters really work together here.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "There must be life left under the Plaguelands' rot.", next = "xdruid", when = { class = "DRUID" } },
         { text = "I fought my way through Stratholme, Officer.", next = "xcl_strat", when = { cleared = "Stratholme" } },
@@ -1664,7 +1664,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "They do, though they argue over Dalaran's history the whole time. I've seen a gnome and a Forsaken trade spells over a burning ghoul, and if that's possible, I think almost anything is." } },
+      lines = { { id = "xmage_default", text = "Shoulder to shoulder, though they argue over Dalaran's history the whole time. I've seen a gnome and a Forsaken trade spells over a burning ghoul, and if that's possible, I think almost anything is." } },
       choices = {
         { text = "Old hatreds don't matter against the Scourge.", next = "BACK", reply = "They don't, not out here, and I'm glad to hear someone say so. Sit with us sometime.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some hatreds are earned. A truce isn't friendship.", next = "BACK", reply = "It isn't, not yet, but a truce is a start, and a start is more than most get. I'll take it.", fx = { align = { light = -1 } } },
@@ -1690,14 +1690,14 @@ P:NPC {
       },
       choices = {
         { text = "You chose rightly.", next = "BACK", reply = "I like to think so. It was the hardest thing I've ever done, and the easiest.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Hate or not, the Crusade gets results against the dead.", next = "BACK", reply = "It does, and it kills plenty of the living too. I'll not count that as a result.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Hate or not, the Crusade gets results against the dead.", next = "BACK", reply = "Results, and plenty of dead living besides. I'll not count that as a result.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "The Crusade still fights the Scourge.", next = "crusade" },
         { text = "Can the Silver Hand ever be what it was?", next = "op_silver_hand" },
       },
     },
     crusade = {
       lines = {
-        { id = "c_default", text = "They do, and bravely, but they'd also burn a good many people in this camp for being the wrong sort of alive. I'll pray for them gladly, but I won't march with them." },
+        { id = "c_default", text = "Bravely, but they'd also burn a good many people in this camp for being the wrong sort of alive. I'll pray for them gladly, but I won't march with them." },
       },
       choices = { { text = "Understood.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1808,7 +1808,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "That they'd stood longer than any kingdom and would outlast this one, which turned out truer than he'd have liked. The Scarlet Crusade is cutting them now, and if those trees have spirits, I'd hate to know what they think of us." } },
       choices = {
-        { text = "The mill's yours, but the forest deserves respect, Nathaniel.", next = "BACK", reply = "It does, and my father would agree. He always said the trees were older than the deed.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The mill's yours, but the forest deserves respect, Nathaniel.", next = "BACK", reply = "My father would agree. He always said the trees were older than the deed.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Trees are timber. Take back the mill and cut freely.", next = "BACK", reply = "Freely, perhaps, but not foolishly. My father planted two for every one he cut.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1838,7 +1838,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Some of them were knights once, and some were farmers who picked up a sword when the plague came, and I'd be glad to share a fire with either sort. But they took the mill from the family that built it and called it purging, and I can't call that anything but theft." } },
       choices = {
-        { text = "The law of the land says the mill is yours.", next = "BACK", reply = "It does, and it's nice to hear someone still believes in the law. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The law of the land says the mill is yours.", next = "BACK", reply = "It's nice to hear someone still believes in the law. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Lordaeron's law died with its king. The strong hold what they take.", next = "BACK", reply = "Then I'll be strong and take it back. I'd rather the law did, though.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1896,7 +1896,7 @@ P:NPC {
       },
       choices = {
         { text = "Your family must have suffered in the plague.", next = "family" },
-        { text = "Why termites?", next = "termites" },
+        { text = "Termites? Against a whole garrison?", next = "termites" },
         { text = "Tell me about the mill.", next = "mill" },
         { text = "I fled Lordaeron too, when I was young.", next = "refugee", when = { origin = "human_lordaeron_refugee" } },
         { text = "Termites in a mill? Nature can be cruel.", next = "x_druid", when = { class = "DRUID" } },
@@ -1924,7 +1924,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The wheel's sound as far as I know, and the river doesn't care who won the war. It's the land around it that worries me, for the plague's in the soil, and you can't build homes on poisoned ground with any spell I've heard of." } },
       choices = {
-        { text = "The land will heal. It always does, in time.", next = "BACK", reply = "It does, given time and care. I saw clover by the mill race last week, and I nearly wept.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The land will heal. It always does, in time.", next = "BACK", reply = "Given time and care. I saw clover by the mill race last week, and I nearly wept.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to burn it all and start fresh.", next = "BACK", reply = "Fresh, maybe, but my father's wheel turned on that river for thirty years. I'll heal what's left.", fx = { align = { light = -1 } } },
         { text = "Let's talk of other things.", next = "BACK" },
       },
@@ -2084,7 +2084,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I think they feel something, because Thundermane, my oldest bird, won't fly over Uther's tomb at all, he just circles wide and goes quiet. I asked a dwarf about it once and he said a gryphon knows a holy place better than a priest does, and then he told me I owed him an ale." } },
       choices = {
-        { text = "Every creature knows holy ground. The Light is in all things.", next = "BACK", reply = "I think so too! Thundermane certainly does, at any rate.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every creature knows holy ground. The Light is in all things.", next = "BACK", reply = "Thundermane certainly knows it, whatever the rest of them do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're animals, Bibilfaz. They just don't like the smell.", next = "BACK", reply = "The smell! Oh, I'd never thought of that. No, I still think it's holy.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2138,7 +2138,7 @@ P:NPC {
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf druid! You'll want to fly as a bird, I'd wager, but the gryphons are faster, and they don't mind the smell as much as you'd think." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Oh dear, the gryphons won't like that smell, no, not one bit, but they'll fly you anyway, because I've told them you're on our side, and I'm very persuasive." },
       },
-      again = { { id = "h_again", text = "Anything else? The birds aren't going anywhere without me, so take your time; I've measured their patience at about eleven minutes, give or take a feather." } },
+      again = { { id = "h_again", text = "Take your time; the birds aren't going anywhere without me. I've measured their patience at about eleven minutes, give or take a feather." } },
       choices = {
         { text = "Do the towers really trouble your gryphons?", next = "dd_towers", when = { questDone = TODO_QUEST("All Along the Watchtowers") } },
         { text = "Where's safest to fly?", next = "routes" },

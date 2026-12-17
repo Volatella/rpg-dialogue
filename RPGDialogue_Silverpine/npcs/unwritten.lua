@@ -232,14 +232,14 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "The Deathguard hold the Sepulcher and the roads around it for the Dark Lady. Between the worgen, the Scourge and Gilneas behind its wall, we're never short of work." },
       },
-      again = { { id = "h_again", text = "Anything else? I'm on watch, and the pines are never quiet for long." } },
+      again = { { id = "h_again", text = "I'm on watch, and the pines are never quiet for long." } },
       choices = {
         { text = "What's it like holding the Sepulcher?", next = "xsep" },
         { text = "Do you fear the worgen?", next = "xfear" },
         { text = "I'm newly risen. Any advice for Silverpine?", next = "xnew", when = { race = "Scourge" } },
         { text = "What are the worgen?", next = "worgen" },
         { text = "What lies beyond the Greymane Wall?", next = "gilneas" },
-        { text = "Why do you serve Sylvanas?", next = "serve" },
+        { text = "How did you come to serve Sylvanas?", next = "serve" },
         { text = "Who were you, in life?", next = "ylife" },
         { text = "What do you think of the Gilneans?", next = "ygilneans" },
         { text = "What's the worst watch you've stood out here?", next = "w3_worst" },
@@ -285,7 +285,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn the woods and smoke the worgen out.", next = "BACK", reply = "Tempting. We'd lose the Sepulcher's cover too, mind.", fx = { align = { order = -1 } } },
-        { text = "Hold the road, and let the worgen come to you.", next = "BACK", reply = "Hadrec says so, and Hadrec's usually right.", fx = { align = { order = 1 } } },
+        { text = "Hold the road, and let the worgen come to you.", next = "BACK", reply = "That's the High Executor's order, and he's usually right.", fx = { align = { order = 1 } } },
       },
     },
     xnew = {

@@ -74,7 +74,7 @@ P:NPC {
         { text = "What happened to your reputation?", next = "rumor" },
         { text = "Who is this competitor?", next = "competitor" },
         { text = "Tell me about the necklace.", next = "necklace" },
-        { text = "Why does your mark turn up in odd places?", next = "mark" },
+        { text = "How does your mark end up in such odd places?", next = "mark" },
         { text = "I found your ring in Gnomeregan.", next = "ring", when = { questDone = TODO_QUEST("Return of the Ring") } },
         { text = "Where do you get your gems?", next = "d0_gems" },
         { text = "Your cases look sad without any stock.", next = "d0_cases" },
@@ -97,7 +97,7 @@ P:NPC {
       },
     },
     d0_cases = {
-      lines = { { id = "d0ca_default", text = "They are, aren't they? I used to fill them every morning and empty them by supper, and now I polish the glass and rearrange the three rings I have left. A gnome came in yesterday, looked about, and asked whether I was closing down." } },
+      lines = { { id = "d0ca_default", text = "Sad as a widow's parlour. I used to fill them every morning and empty them by supper, and now I polish the glass and rearrange the three rings I have left. A gnome came in yesterday, looked about, and asked whether I was closing down." } },
       choices = {
         { text = "Are you?", next = "d0_cases_close" },
         { text = "Gnomes would buy again, if your name were cleared.", next = "BACK", when = { race = "Gnome" }, reply = "Do you think so? Then tell them when it is, and loudly, all through Tinker Town." },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "h_again2", text = "The runes have waited ten thousand years, they can wait a wee bit more." },
       },
       choices = {
-        { text = "Why does a dwarf study elven magic?", next = "why" },
+        { text = "A dwarf studying elven magic? How did that start?", next = "why" },
         { text = "What do the runes say?", next = "runes" },
         { text = "Who else wants the ruins?", next = "rivals" },
         { text = "Who is Pilot Xiggs?", next = "xiggs" },

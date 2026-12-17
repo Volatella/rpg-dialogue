@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "What happens in Warsong Gulch?", next = "gulch" },
         { text = "Who are the Silverwing Sentinels?", next = "sentinels" },
-        { text = "Why is the Horde fighting over trees?", next = "trees" },
+        { text = "Is the war in Ashenvale really about timber?", next = "trees" },
         { text = "My people honor the forest. Why should I fight there?", next = "tauren", when = { race = "Tauren" } },
         { text = "I've bled in that gulch more than once.", next = "veteran", when = { honorKills = { min = 50 } } },
         { text = "Send me to the gulch.", next = "BUSINESS" },
@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "gg_default", text = "Nobody decides, and that's the trouble. Every young grunt wants to carry it home and have his name shouted in the Valley of Strength, and too many die chasing it while the rest sit in camp guarding nothing." } },
       choices = {
         { text = "Glory belongs to the band, not the one holding the banner.", next = "BACK", reply = "Now that's the answer I give them, and they never listen. Bring it home together, and shout together.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Whoever brings it home has earned the shouting.", next = "BACK", reply = "Spoken like every young grunt I've buried. Earn it, then, but don't die chasing it alone.", fx = { align = { honor = -1 } } },
+        { text = "Whoever brings it home has earned the shouting.", next = "BACK", reply = "I've buried a lot of young grunts who said that. Earn it, then, but don't die chasing it alone.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
       big = true,
       lines = { { id = "tr_default", text = "Orgrimmar is built of timber as much as stone, and Durotar doesn't grow any worth cutting. The Warchief would rather trade for it than take it, but the night elves don't trade with orcs. So the Outriders take it, and the gulch decides who keeps it." } },
       choices = {
-        { text = "The city needs wood. That's reason enough.", next = "BACK", reply = "It is, for me, and for the Warchief too, though he'd rather trade. Ashenvale has timber to spare.", fx = { align = { order = 1 }, opinion = { ashenvale = "necessary" } } },
+        { text = "The city needs wood. That's reason enough.", next = "BACK", reply = "For me, and for the Warchief too, though he'd rather trade. Ashenvale has timber to spare.", fx = { align = { order = 1 }, opinion = { ashenvale = "necessary" } } },
         { text = "We should find another way than more war.", next = "BACK", reply = "Find it, then, and I'll be the first to cheer. Until then, the Outriders cut, and we guard them.", fx = { align = { order = -1 }, opinion = { ashenvale = "wrong" } } },
         { text = "Who are the Warsong Outriders?", next = "outriders" },
       },
@@ -206,7 +206,7 @@ P:NPC {
       choices = { { text = "She's earned that.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     kd_ogunaro = {
-      lines = { { id = "kd_ogunaro_l", text = "They are, because Ogunaro breeds them from the best of the wolves that came over with the Frostwolves. A wild Durotar wolf is lean and mean, and one of Ogunaro's is lean and mean and twice the size." } },
+      lines = { { id = "kd_ogunaro_l", text = "Bigger by half, because Ogunaro breeds them from the best of the wolves that came over with the Frostwolves. A wild Durotar wolf is lean and mean, and one of Ogunaro's is lean and mean and twice the size." } },
       choices = {
         { text = "How does he choose which to breed?", next = "kd_ogunaro2" },
         { text = "I'd hate to meet one in the dark.", next = "kd_ogunaro2" },
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens to a wolf too old to ride?", next = "ki_old" },
-        { text = "Why do orcs ride wolves?", next = "wolves" },
+        { text = "How did orcs come to ride wolves?", next = "wolves" },
         { text = "What does it take to learn riding?", next = "learn" },
         { text = "I'd like a wolf of my own someday.", next = "buy" },
         { text = "Would you teach a Forsaken to ride, Kildar?", next = "forsaken", when = { race = "Scourge" } },
@@ -273,12 +273,12 @@ P:NPC {
     ki_ol_miss = {
       lines = { { id = "ki_ol_miss_l1", text = "Every time the young ones go out the gate, she lifts her head and watches until the dust settles. Then she lies down again and sighs like an old grunt hearing about a war he missed." } },
       choices = {
-        { text = "Take her out for a slow walk.", next = "BACK", reply = "I do, every evening, and she pretends she's leading.", fx = { affinity = 1 } },
+        { text = "Take her out for a slow walk.", next = "BACK", reply = "Every evening, and she pretends she's leading.", fx = { affinity = 1 } },
         { text = "Something else, Kildar.", next = "BACK" },
       },
     },
     ki_ol_keep = {
-      lines = { { id = "ki_ol_keep_l1", text = "I do, out of my own purse, and the warlords pretend not to know. A few of the riders she carried bring her bones when they pass through, which tells you more about them than their medals ever could." } },
+      lines = { { id = "ki_ol_keep_l1", text = "Out of my own purse, and the warlords pretend not to know. A few of the riders she carried bring her bones when they pass through, which tells you more about them than their medals ever could." } },
       choices = {
         { text = "That's good of them.", next = "BACK", reply = "It's what a rider owes. Remember it when you have a wolf of your own.", fx = { affinity = 1 } },
         { text = "Let's talk of other things.", next = "BACK" },
@@ -314,7 +314,7 @@ P:NPC {
     },
     wolves_debt = {
       big = true,
-      lines = { { id = "wd_default", text = "It is, and the Warchief knows it better than anyone, since the Frostwolves took him in when he had nothing. I tell every orc I teach that he's riding on someone else's kindness, and the good ones remember it." } },
+      lines = { { id = "wd_default", text = "A debt we can't repay, and the Warchief knows it better than anyone, since the Frostwolves took him in when he had nothing. I tell every orc I teach that he's riding on someone else's kindness, and the good ones remember it." } },
       choices = {
         { text = "A debt like that should be repaid with loyalty.", next = "BACK", reply = "It should, and the good ones repay it every time they ride. The wolves remember who's grateful.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll pay for my wolf in gold. That settles it.", next = "BACK", reply = "Gold buys the wolf, aye, but not his loyalty. Remember that, or he'll throw you in the first river.", fx = { align = { honor = -1 } } },
@@ -324,7 +324,7 @@ P:NPC {
     learn = {
       lines = { { id = "le_default", text = "Seasons on the road first, so that your legs are strong and your nerve is steady, and a heavy purse, because the training doesn't come cheap. Most grunts save for years, so don't be ashamed if you have to do the same." } },
       choices = {
-        { text = "Why does it cost so much?", next = "learn_cost" },
+        { text = "That's a steep price. What makes a wolf so costly?", next = "learn_cost" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -439,7 +439,7 @@ P:NPC {
       big = true,
       lines = { { id = "hs_default", text = "Harder than most, because I came out of the camps angry at everything. An old Frostwolf warrior made me stand still in the rain until I stopped shaking, and I didn't understand the lesson until years later." } },
       choices = {
-        { text = "Stillness is strength. Rage only wastes it.", next = "BACK", reply = "It is, and I learned it far later than I should have. Stand still in the rain sometime, and you'll see.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Stillness is strength. Rage only wastes it.", next = "BACK", reply = "I learned that far later than I should have. Stand still in the rain sometime, and you'll see.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Anger is a weapon. I'd keep mine sharp.", next = "BACK", reply = "Keep it, then, but keep it sheathed until you need it. Rage unchecked is how the camps took us.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -459,7 +459,7 @@ P:NPC {
     stance_def = {
       lines = { { id = "sd_default", text = "Some of your bite, because you hit softer behind a shield, and the young ones hate that. In exchange, you're still standing when the fight ends, and so is whoever you were guarding." } },
       choices = {
-        { text = "Softer blows are a fair price for living brothers.", next = "BACK", reply = "Spoken like a Frostwolf. Grukar would have liked you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Softer blows are a fair price for living brothers.", next = "BACK", reply = "Grukar would have liked you. He lived by that, and his brothers lived because of it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather hit hard and trust my armor.", next = "BACK", reply = "Then trust it, until it fails you, and come back to me when it has.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -468,7 +468,7 @@ P:NPC {
       lines = { { id = "sb_default", text = "It costs you your guard, because you'll take more from every blow while you deal more with every swing. That's why I don't like it much, and why I make sure every warrior I send to Fray Island knows how to step back out of it." } },
       choices = {
         { text = "Then I'll step out of it before the rage owns me.", next = "BACK", reply = "Good, and do it early, because it never feels like the right time.", fx = { align = { order = 1 } } },
-        { text = "If the rage owns me, so much the worse for them.", next = "BACK", reply = "The old Horde said the same, and the Legion was glad to hear it.", fx = { align = { order = -1 } } },
+        { text = "If the rage owns me, so much the worse for them.", next = "BACK", reply = "The Legion loved to hear orcs talk like that. Think on why.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -478,7 +478,7 @@ P:NPC {
         { id = "ws_forsaken", when = { race = "Scourge" }, text = "The same places I send the orcs, though the road from the Undercity is longer, so take the zeppelin and don't complain to me about it. Uzzek near Far Watch first, then Ruga at Camp Taurajo, then Klannoc on Fray Island at thirty." },
       },
       choices = {
-        { text = "Why Ruga? I thought the tauren kept to Mulgore.", next = "w_ruga", when = { minLevel = 18 } },
+        { text = "Ruga? I thought the tauren kept to Mulgore.", next = "w_ruga", when = { minLevel = 18 } },
         { text = "Let me ask you about something else, Sorek.", next = "BACK" },
       },
     },
@@ -546,7 +546,7 @@ P:NPC {
       },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "They do, and it's a good thing to watch, because a tauren warrior doesn't hurry and doesn't stop, like a herd on the move. I've learned more about patience from the tauren who come through this yard than they've ever learned about fighting from me." } },
+      lines = { { id = "ta_default", text = "A tauren in a fight is a good thing to watch, because a tauren warrior doesn't hurry and doesn't stop, like a herd on the move. I've learned more about patience from the tauren who come through this yard than they've ever learned about fighting from me." } },
       choices = {
         { text = "The Earth Mother teaches patience to all of us.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -592,7 +592,7 @@ P:NPC {
         { id = "sy_shield_l", narr = "He knocks his knuckles on a battered round shield hanging by the rack.", text = "When I was young, most grunts thought a shield was for humans and cowards, and the Alliance footmen taught us otherwise one battle at a time. A line of footmen with good shields stopped more orc charges than any wall of stone. Now I make every warrior who comes here carry one for a week, and they all hate me for it." },
       },
       choices = {
-        { text = "Why make them carry it for a whole week?", next = "sy_sh_week" },
+        { text = "A whole week of carrying it? What does that teach them?", next = "sy_sh_week" },
         { text = "What makes a good shield, then?", next = "sy_sh_good" },
         { text = "A shield guards the warrior beside you. Hold the line.", next = "sy_sh_line", fx = { align = { order = 1 } } },
         { text = "A shield slows you down. Strike first and strike hard.", next = "sy_sh_first", fx = { align = { order = -1 } } },
@@ -616,7 +616,7 @@ P:NPC {
     sy_sh_line = {
       lines = { { id = "sy_sh_line_l", text = "That's the lesson the footmen taught us, and it cost us dearly to learn it. A Horde that holds together can take a beating and still be standing at sundown." } },
       choices = {
-        { text = "Then I'll carry one for my week.", next = "BACK", reply = "You'll carry it for two, since you volunteered. Off you go." },
+        { text = "Then I'll carry one for my week.", next = "BACK", reply = "Two weeks, then, since you volunteered. Off you go." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
@@ -634,7 +634,7 @@ P:NPC {
         { id = "h_young", when = { maxLevel = 15 }, text = "I'm Sayoc, and you're young enough that nobody's broken your weapon for you yet. Learn a second one now, while you've still got time to be bad at it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I have blades to oil." },
+        { id = "h_again", text = "I'll be here, with blades to oil." },
         { id = "h_again2", text = "And loosen that grip, you're strangling the poor thing. Now, what is it?" },
       },
       choices = {
@@ -645,7 +645,7 @@ P:NPC {
         { text = "What do you make of Hanashi?", next = "hanashi" },
         { text = "Judge my weapon, then.", next = "judge" },
         { text = "I've mastered the axe. Why learn anything else?", next = "axe_only", when = { class = "WARRIOR" } },
-        { text = "Why a mace, for a rogue?", next = "rogue_mace", when = { class = "ROGUE" } },
+        { text = "A mace, for a rogue? I'd have thought daggers.", next = "rogue_mace", when = { class = "ROGUE" } },
         { text = "I want to learn a new weapon.", next = "BUSINESS" },
         { text = "Farewell, Sayoc.", next = "END" },
       },
@@ -752,10 +752,10 @@ P:NPC {
   nodes = {
     hn_forsaken = {
       lines = {
-        { id = "hn_forsaken_l", narr = "Hanashi runs a thumb slowly along the shaft of a spear.", text = "They do, mon, and they bring the swords they carried when they were alive in Lordaeron. Those blades be the saddest spirits I ever met, because they remember a different hand holding them. So I teach the Forsaken the staff first, and let them learn something new with a weapon that never knew them before." },
+        { id = "hn_forsaken_l", narr = "Hanashi runs a thumb slowly along the shaft of a spear.", text = "Some, mon, and they bring the swords they carried when they were alive in Lordaeron. Those blades be the saddest spirits I ever met, because they remember a different hand holding them. So I teach the Forsaken the staff first, and let them learn something new with a weapon that never knew them before." },
       },
       choices = {
-        { text = "Why are their old swords so sad?", next = "hn_fo_sad" },
+        { text = "How can an old sword be sad?", next = "hn_fo_sad" },
         { text = "Do the Forsaken learn quickly?", next = "hn_fo_learn" },
         { text = "Keep the old blades. A soldier should carry the past.", next = "hn_fo_keep", fx = { align = { order = 1 } } },
         { text = "Melt them down. A new life deserves a new blade.", next = "hn_fo_melt", fx = { align = { order = -1 } } },
@@ -925,7 +925,7 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "Xao'tsu, and you be a tauren, so your people already know a beast be a person with four legs. Most orcs need a few seasons in this valley to learn that." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The beasts be getting hungry." },
+        { id = "h_again", text = "Make it quick, mon. The beasts be getting hungry." },
         { id = "h_again2", text = "Something else? Your beast be bored, I can tell, so be quick about it." },
       },
       choices = {
@@ -962,7 +962,7 @@ P:NPC {
         { id = "zb_again2", text = "De beasts be patient, mon, so I be patient too. Ask." },
       },
       choices = {
-        { text = "Why can't my beast learn everything at once?", next = "z_points" },
+        { text = "Is there a way to teach my beast everything at once?", next = "z_points" },
         { text = "What can you teach that the wild can't?", next = "z_growl" },
         { text = "Which beasts learn the strangest tricks?", next = "z_families", when = { minLevel = 20 } },
         { text = "My beast is far behind me in strength.", next = "z_level", when = { minLevel = 12, pet = { type = "Beast" } } },
@@ -1138,7 +1138,7 @@ P:NPC {
       },
     },
     goblins_op = {
-      lines = { { id = "go_default", text = "I do, friend, though the grunts mutter that a tauren should not traffic with goblins. My suppliers are all goblins, so tell me honestly: what do you think of them?" } },
+      lines = { { id = "go_default", text = "Well enough, friend, though the grunts mutter that a tauren should not traffic with goblins. My suppliers are all goblins, so tell me honestly: what do you think of them?" } },
       choices = {
         { text = "They make the best machines in Kalimdor. I respect that.", next = "go_respect", fx = { affinity = 2, opinion = { goblins = "respect" } } },
         { text = "They'd sell the Horde's guns to the Alliance tomorrow.", next = "go_distrust", fx = { affinity = -1, opinion = { goblins = "distrust" } } },
@@ -1315,7 +1315,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "A bow be quiet, a bow don't blow up in your face, and a bow you can fix yourself in the middle of the jungle. A gun breaks, and you need a goblin to fix it, and then you owe that goblin money forever." } },
       choices = {
         { text = "Quiet and simple. A bow is the hunter's way.", next = "BACK", reply = "That be the hunter's way, mon, and the jungle's way too. A bow never blow up in your face.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A gun hits harder. I'll take the noise.", next = "BACK", reply = "You'll be owin' a goblin forever, mon. Enjoy the noise.", fx = { align = { order = -1 } } },
+        { text = "A gun hits harder. I'll take the noise.", next = "BACK", reply = "A goblin gonna own you forever, mon. Enjoy the noise.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

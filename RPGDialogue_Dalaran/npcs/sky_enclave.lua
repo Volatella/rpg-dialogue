@@ -73,7 +73,7 @@ P:NPC {
           text = "Alfina tells me you fetched her sample from the central garden, and that you came back with all your fingers. Some of those plants have opinions now, so that's a better result than most apprentices manage." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've time until the next skycutter comes in, and I'd much rather talk than watch the sky." },
+        { id = "h_again", text = "I've time until the next skycutter comes in, and I'd much rather talk than watch the sky." },
         { id = "h_again2", text = "Visitors are the best part of this post, so stay a moment." },
       },
       choices = {
@@ -299,7 +299,7 @@ P:NPC {
           text = "Wind's greetings. You're from Stormwind, perhaps? I'd ask you a hundred questions about it, if I didn't think it would be rude." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've nowhere to be but here, and the ley lines under this city are louder than anything I knew on Zephras, so I'm glad of a voice to listen to instead." },
+        { id = "h_again", text = "I've nowhere to be but here, and the ley lines under this city are louder than anything I knew on Zephras, so I'm glad of a voice to listen to instead." },
       },
       choices = {
         { text = "Only Skyborne come through that portal, I notice.", next = "only" },
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "I don't know this Alfina you mention.", next = "alfina" },
-        { text = "Why do your people need cloth?", next = "cloth" },
+        { text = "Your people need cloth?", next = "cloth" },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
@@ -453,7 +453,7 @@ P:NPC {
     },
     craft = {
       lines = {
-        { id = "cr_default", text = "It does, though I'm careful not to make too much of it to outsiders. Our weavers kept the old patterns alive through every drift of the isles, and I'd like them to have something worth weaving down here." },
+        { id = "cr_default", text = "Great store, though I'm careful not to make too much of it to outsiders. Our weavers kept the old patterns alive through every drift of the isles, and I'd like them to have something worth weaving down here." },
       },
       choices = {
         { text = "I hope they do.", next = "BACK", fx = { affinity = 1 } },
@@ -692,7 +692,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "I've seedlings to see to, but they're patient." } },
       choices = {
-        { text = "Why would a druid teach in Dalaran?", next = "why" },
+        { text = "A druid, teaching in Dalaran?", next = "why" },
         { text = "All this magic can't be good for the land.", next = "land" },
         { text = "I didn't know the Skyborne had druids.", next = "skydruids" },
         { text = "Train me.", next = "BUSINESS", when = { class = "DRUID" } },
@@ -743,7 +743,7 @@ P:NPC {
       },
       choices = {
         { text = "Cleanse it. Even tainted ground can heal.", next = "BACK", reply = "I hope you're right, and the Cenarion Circle has seen Felwood's edges heal before, but it takes patience, and the Kirin Tor have very little of that.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Burn it out before it spreads.", next = "BACK", reply = "Spoken like a Sentinel, and I'm half inclined to agree, though fire in a city of mages is its own kind of trouble.", fx = { align = { light = -1 } } },
+        { text = "Burn it out before it spreads.", next = "BACK", reply = "Fire and arrows, the Sentinel way, and I'm half inclined to agree, though fire in a city of mages is its own kind of trouble.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -156,7 +156,7 @@ P:NPC {
     },
     crusade_fight = {
       big = true,
-      lines = { { id = "cf_default", text = "They do, and bravely; I'll give them that much. But a sword that cuts the Scourge and the farmer behind it is not a weapon I'd want in the Dawn's hands, however sharp it is." } },
+      lines = { { id = "cf_default", text = "Bravely, too; I'll give them that much. But a sword that cuts the Scourge and the farmer behind it is not a weapon I'd want in the Dawn's hands, however sharp it is." } },
       choices = {
         { text = "Then the Crusade has to be stopped too.", next = "BACK", reply = "Stopped, or turned, if any of them can still be turned. I'd rather the second, but I'll accept the first.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "We need every sword. Work with them where we can.", next = "BACK", reply = "Where we can, aye, and carefully, with one hand on the hilt. I'll not trust them further than that.", fx = { align = { order = 1 } } },
@@ -240,7 +240,7 @@ P:NPC {
     runes = {
       lines = { { id = "ru_default", text = "Rather too much, and not comfortably. The Cult writes its necromancy the way clerks write ledgers, neat and joyless, and that frightens me more than any ranting would." } },
       choices = {
-        { text = "Why does neatness frighten you?", next = "runes_neat" },
+        { text = "Neatness frightens you?", next = "runes_neat" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

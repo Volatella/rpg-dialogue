@@ -100,7 +100,7 @@ P:NPC {
     home = {
       lines = { { id = "h2_default", text = "Every day. Some mornings I'd climb down a drainpipe if I thought it led out of this crater, and I'm a dwarf, so I know a thing or two about pipes." } },
       choices = {
-        { text = "Why not just leave with the next escort?", next = "home_leave" },
+        { text = "There's an escort coming. Won't you go with it?", next = "home_leave" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

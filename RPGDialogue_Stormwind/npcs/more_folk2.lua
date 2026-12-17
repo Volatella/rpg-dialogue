@@ -216,14 +216,14 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Aye? There's more to say about guns than I've said yet." },
-        { id = "h_again", text = "Anything else? I've a blunderbuss I'm dying to show someone." },
+        { id = "h_again", text = "Wait, before you go, I've a blunderbuss I'm dying to show someone." },
         { id = "h_again2", text = "Mind ye don't point anything at the window. Now, what is it?" },
       },
       choices = {
         { text = "A gunsmith should stamp his name on every barrel he sells.", next = "BACK", reply = "Aye, an' mine's on every one o' these, for I'll answer for the lot.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell a cracked barrel to a human; he'll never know.", next = "BACK", reply = "He'll know when it bursts in his face, an' then the whole district'll know who sold it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your guns.", next = "BUSINESS" },
-        { text = "Why are guns better than bows?", next = "bows" },
+        { text = "Are guns really better than bows?", next = "bows" },
         { text = "Where do your guns come from?", next = "source" },
         { text = "Guns are loud and clumsy.", next = "clumsy" },
         { text = "Is there a Mrs. Flintcrag, then?", next = "wife" },
@@ -404,7 +404,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Something else? I've glasses to polish, but they'll wait." },
-        { id = "h_again", text = "Anything else? I'm only polishing glasses." },
+        { id = "h_again", text = "Take your time; I'm only polishing glasses." },
         { id = "h_again2", text = "Another round of questions, then?" },
       },
       choices = {
@@ -442,7 +442,7 @@ P:NPC {
       big = true,
       lines = { { id = "s_default", text = "I hear everything, and I repeat nothing, which is why the mages keep coming back. A barman who talks is a barman with an empty room." } },
       choices = {
-        { text = "Good. A man's word is worth keeping.", next = "BACK", reply = "It is, and it's worth more than the wine. Thank you for saying so.", fx = { align = { honor = 1 } } },
+        { text = "Good. A man's word is worth keeping.", next = "BACK", reply = "Worth more than the wine, too. Thank you for saying so.", fx = { align = { honor = 1 } } },
         { text = "A little gossip never hurt anyone.", next = "BACK", reply = "You've never been the subject of it. I'll keep my silence.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -579,7 +579,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Another question? Ask it, and I'll look at your hat while you do." },
-        { id = "h_again", text = "Anything else? I've a feathered cap you'd look splendid in." },
+        { id = "h_again", text = "Before you go, I've a feathered cap you'd look splendid in." },
         { id = "h_again2", text = "Yes, yes? I'm listening and measuring." },
       },
       choices = {
@@ -759,7 +759,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Something more? Speak up over the wheel, friend, I'm grinding as we talk." },
-        { id = "h_again", text = "Anything else? I've an edge to put on that broadsword." },
+        { id = "h_again", text = "Talk while I work; I've an edge to put on that broadsword." },
         { id = "h_again2", text = "I've a minute between whetstones. Ask." },
       },
       choices = {
@@ -805,7 +805,7 @@ P:NPC {
     },
     thumb = {
       lines = {
-        { id = "thumb_1", text = "I do, and it's cost me most of the feeling in it. A stone tells you a blade's sharp, but only skin tells you how it's sharp, whether it bites or slides, and the customer's the one who has to live with the difference." },
+        { id = "thumb_1", text = "Thumb and all, and it's cost me most of the feeling in it. A stone tells you a blade's sharp, but only skin tells you how it's sharp, whether it bites or slides, and the customer's the one who has to live with the difference." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -942,7 +942,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Something else? I've only the shelf to dust." },
-        { id = "h_again", text = "Anything else? I've a bottle open, and Suzetta's not looking, so ask quickly." },
+        { id = "h_again", text = "Quickly, then! I've a bottle open, and Suzetta's not looking." },
         { id = "h_again2", text = "I'm only dusting the bottles, so ask away." },
       },
       choices = {
@@ -1186,7 +1186,7 @@ P:NPC {
     },
     soldiers = {
       lines = {
-        { id = "soldiers_1", text = "They are, and I've thought about why. A lad who's just had his first pay and knows where he's being sent next looks at an old man on the ground and sees how things can go. He gives so that it won't be him." },
+        { id = "soldiers_1", text = "Always, and I've thought about why. A lad who's just had his first pay and knows where he's being sent next looks at an old man on the ground and sees how things can go. He gives so that it won't be him." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1622,7 +1622,7 @@ P:NPC {
     trade = { { id = "tp_y_trade", text = "Rank determines eligibility and coin determines purchase. I've a chart, if you'd like to see the chart." } },
     ironforge = { { id = "tp_y_ironforge", text = "Tinker Town is very hospitable and forty percent too small. I visit quarterly, and I bring my own stool." } },
     background = { { id = "tp_background", text = "An armourer's apprentice in Gnomeregan, and an exile since. I hold a lieutenant's commission, which I earned at a desk and am not ashamed of." } },
-    gnomeregan = { { id = "tp_gnomeregan", text = "I think about it daily, at a rate I've stopped measuring. Every weapon I pass across this counter is one more argument for going back." } },
+    gnomeregan = { { id = "tp_gnomeregan", text = "Daily, at a rate I've stopped measuring. Every weapon I pass across this counter is one more argument for going back." } },
     rumors = { { id = "tp_rumors", text = "Biggins tells me the Horde's officers carry axes too heavy for any human to lift. I'd need to weigh one before I believed it." } },
     advice = { { id = "tp_advice", text = "Choose the weapon you can swing for an hour, not the one you can swing once impressively." } },
     _none = { { id = "tp_none", text = "I've no figures on that, and I never guess. Try the Sergeant Major." } },
@@ -1675,7 +1675,7 @@ P:NPC {
       lines = { { id = "d6_cloak_a", text = "Wool for the sergeants and something better as you climb, with the lion of Stormwind or the Alliance crest worked in. A cloak's a soldier's blanket, tent and flag, all at once, and the best ones I stock have all three in mind." } },
       choices = {
         { text = "A cloak's mostly for hiding in, if you ask me.", next = "d6_cloak2", when = { class = "ROGUE" } },
-        { text = "Why does a cloak matter to an officer?", next = "d6_cloak2" },
+        { text = "Does an officer's cloak make any difference in a fight?", next = "d6_cloak2" },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
@@ -1702,7 +1702,7 @@ P:NPC {
       },
       choices = {
         { text = "An insignia means nothing unless the soldier truly earned it.", next = "BACK", reply = "Exactly, and that's why I polish every one as if it were my own.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Wear a higher insignia than you've earned; nobody checks.", next = "BACK", reply = "I do, my friend, and so does the Sergeant Major, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Wear a higher insignia than you've earned; nobody checks.", next = "BACK", reply = "Ha! So does the Sergeant Major, my friend, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "What counts as an accessory?", next = "counts" },
         { text = "Who wears your insignia?", next = "wears" },
@@ -1748,7 +1748,7 @@ P:NPC {
       },
       choices = {
         { text = "Being seen for what you've done matters. You're right.", next = "BACK", reply = "There, you understand, so have a biscuit.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Soldiers should fight for the cause, not for ribbons.", next = "BACK", reply = "They do, friend. The ribbon's only how the cause says thank you.", fx = { align = { light = -1 } } },
+        { text = "Soldiers should fight for the cause, not for ribbons.", next = "BACK", reply = "Most of them do, friend. The ribbon's only how the cause says thank you.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1885,7 +1885,7 @@ P:NPC {
         { text = "What do you make of Stormwind?", next = "stormwind" },
         { text = "You stand apart from the others here.", next = "apart" },
         { text = "I've fought at Warsong Gulch. Is that your war?", next = "warsong", when = { pvpRank = { min = 1 } } },
-        { text = "Why does a Sentinel wear a human rank?", next = "rank", when = { race = "NightElf" } },
+        { text = "A Sentinel with a human rank? How did that happen?", next = "rank", when = { race = "NightElf" } },
         { text = "Who else keeps this hall?", next = "others" },
         { text = "Do you miss Ashenvale?", next = "d6_miss" },
         { text = "What do the Sentinels think of human soldiers?", next = "d6_humans" },
@@ -2025,7 +2025,7 @@ P:NPC {
       big = true,
       lines = { { id = "gat_default", text = "Whoever told you that has fought beside priests and shamans, and they're right, though it's an ugly truth. Kill the one who makes the others stand up again, and the battle shortens itself." } },
       choices = {
-        { text = "It feels a low thing, striking the healers first.", next = "BACK", reply = "It is, and I've done it, and the soldiers who came home because of it don't think it low. Carry it anyway.", fx = { align = { honor = 1 } } },
+        { text = "It feels a low thing, striking the healers first.", next = "BACK", reply = "Low, and I've done it, and the soldiers who came home because of it don't think it low. Carry it anyway.", fx = { align = { honor = 1 } } },
         { text = "It's efficient. I'll aim for them first.", next = "BACK", reply = "Efficient is the word, and I'm sorry it's the right one. Don't let it become the only word you know.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Archmage.", next = "BACK" },
       },
@@ -2052,7 +2052,7 @@ P:NPC {
         { text = "Magic wins wars. You should be proud of it.", next = "proud" },
         { text = "What should a mage know before the battlegrounds?", next = "know", when = { class = "MAGE" } },
         { text = "What should a soldier know about fighting beside mages?", next = "beside", when = { class = { "WARRIOR", "PALADIN", "ROGUE", "HUNTER" } } },
-        { text = "Why keep a mage in a soldiers' hall?", next = "hall" },
+        { text = "A mage in a soldiers' hall? Who arranged that?", next = "hall" },
         { text = "What is Counterspell worth in a real battle?", next = "ga_counter", when = { class = "MAGE", minLevel = 24 } },
         { text = "I've been told to aim for the healers first.", next = "ga_target", when = { class = "MAGE", minLevel = 20 } },
         { text = "Do the Blackrock orcs in Redridge use magic?", next = "ga_blackrock" },
@@ -2224,7 +2224,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes? I'm glad of the company, truthfully." },
       },
       choices = {
-        { text = "A guard's duty is to keep order, whoever stands at the door.", next = "BACK", reply = "Hammon says the same, and he's been on this door longer than I've been alive.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A guard's duty is to keep order, whoever stands at the door.", next = "BACK", reply = "That's the oath, and I've no quarrel with it.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The rules at this door bend for the right friends.", next = "BACK", reply = "Not while I'm standing at it, they don't, and you'd do well to remember that.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What do you write in those notes?", next = "notes" },
         { text = "What's it like, guarding heroes?", next = "heroes" },
@@ -2549,7 +2549,7 @@ P:NPC {
         { text = "Tell me about your brother.", next = "brother" },
         { text = "You should stop blaming yourself.", next = "blame" },
         { text = "Was it a bad roof, or was it brought down?", next = "roof", when = { profession = "Mining" } },
-        { text = "Why not go home to Ironforge?", next = "home", when = { race = "Dwarf" } },
+        { text = "Have you thought of going home to Ironforge?", next = "home", when = { race = "Dwarf" } },
         { text = "I brought back their union cards. Who were they?", next = "cards", when = { questDone = TODO_QUEST("Collecting Memories") } },
         { text = "This pub's very quiet for the Dwarven District.", next = "e3_pub" },
         { text = "What dig did your brother want in the Badlands?", next = "q7_dig" },
@@ -2628,7 +2628,7 @@ P:NPC {
     },
     e3_pub = {
       lines = {
-        { id = "e3_pub_l0", text = "It is, an' that's why I drink here. The loud places are full o' dwarves who'll want tae buy me a round an' hear about Moonbrook, an' I've told it enough times tae know it doesnae get lighter for the tellin'." },
+        { id = "e3_pub_l0", text = "Quiet's why I drink here. The loud places are full o' dwarves who'll want tae buy me a round an' hear about Moonbrook, an' I've told it enough times tae know it doesnae get lighter for the tellin'." },
         { id = "e3_pub_l1", when = { race = "Dwarf" }, text = "It is, an' ye'll know why a dwarf would want that. The Stonefire's full o' our kin who'd buy me a round an' ask about Moonbrook, an' I've told it enough tae know it doesnae get lighter for the tellin'." },
       },
       choices = {
@@ -2911,7 +2911,7 @@ P:NPC {
       lines = { { id = "d6_house_a", text = "A dark ale brewed for us out in Goldshire, which the footmen call Pig's Revenge, for reasons that become clear on the morning after. The officers drink something finer, and then they come back down to the dark ale by midnight, every one of them." } },
       choices = {
         { text = "Got anything from Thunderbrew?", next = "d6_house2", when = { race = "Dwarf" } },
-        { text = "Why do they always come back to the cheap stuff?", next = "d6_house2" },
+        { text = "They always come back to the cheap stuff?", next = "d6_house2" },
         { text = "I'll take your word on the ale.", next = "d6_house2" },
       },
     },
@@ -3145,7 +3145,7 @@ P:NPC {
     },
     brisk = {
       lines = {
-        { id = "brisk_1", text = "It is, and I'd be happier if it weren't. Farmers from Westfall come in for a coat of rings with their harvest money, and a farmer doesn't buy mail because the year is going well." },
+        { id = "brisk_1", text = "Brisker than I'd like. Farmers from Westfall come in for a coat of rings with their harvest money, and a farmer doesn't buy mail because the year is going well." },
       },
       choices = {
         { text = "What do they tell you?", next = "farmers" },
@@ -3679,7 +3679,7 @@ P:NPC {
         { text = "You must know every craftsman in the city.", next = "crafters" },
         { text = "Crafters ought to make their own supplies.", next = "own" },
         { text = "I'm new to my craft. What do I need?", next = "new", when = { maxLevel = 15 } },
-        { text = "Why does the dye cost so much?", next = "dye", when = { profession = "Tailoring" } },
+        { text = "What makes the dye so dear?", next = "dye", when = { profession = "Tailoring" } },
         { text = "How do you know what every craft is short of?", next = "e3_ledger" },
         { text = "Do you lose much stock to thieves?", next = "q7_thief" },
         { text = "You've not asked what my own craft is.", next = "q7_craft" },
@@ -3860,7 +3860,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A recruiter should tell the lads the truth about the front.", next = "BACK", reply = "I do, friend, and the ones who sign anyway are the ones worth having.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A recruiter should tell the lads the truth about the front.", next = "BACK", reply = "The whole truth, friend, and the ones who sign anyway are the ones worth having.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Promise them glory and good pay; the truth can wait.", next = "BACK", reply = "The truth catches up in Redridge, and then they desert, and I've wasted a whole spring.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who are you recruiting for?", next = "who" },
         { text = "How do you pick someone out of a crowd?", next = "pick" },
@@ -3912,7 +3912,7 @@ P:NPC {
         { id = "short_1", text = "I'll not say that in the square, with folk listening. I'll say the regiments are in Redridge and the Burning Steppes passes, and Westfall's holding itself together with farmers. You can do the sum yourself." },
       },
       choices = {
-        { text = "Why not send the army to Westfall?", next = "westfall" },
+        { text = "Surely the army could be sent to Westfall?", next = "westfall" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -4095,7 +4095,7 @@ P:NPC {
         { id = "small_1", text = "Maybe it is. But people come in here worried about the war and the taxes, and they go out with something good wrapped in paper, and for a moment they aren't worried. I think that's worth a life's work." },
       },
       choices = {
-        { text = "Small comforts hold a city together.", next = "BACK", reply = "I think so too, and I'll tell my mother someone agreed with me.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Small comforts hold a city together.", next = "BACK", reply = "I'll tell my mother someone agreed with me.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "There's a war on, and you're selling cheese.", next = "BACK", reply = "I know there is. Soldiers eat cheese too, friend, and I'd sooner feed them than be no use at all.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -4225,7 +4225,7 @@ P:NPC {
         { text = "A merchant to the Cathedral should sell honestly, as the Light asks.", next = "BACK", reply = "So I try to, friend, every day, because the brothers trust me with their lives.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The Cathedral's coin spends like any other; charge them double.", next = "BACK", reply = "Then I'd deserve the Light's judgment, and I've no wish to meet it early.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you have.", next = "BUSINESS" },
-        { text = "Why maces, and no blades?", next = "why" },
+        { text = "Only maces here? No blades at all?", next = "why" },
         { text = "You sell to the Cathedral?", next = "cathedral" },
         { text = "The sign says maces. Why the staves?", next = "staves" },
         { text = "A weapon is a weapon, whatever the Church says.", next = "weapon" },
@@ -4357,7 +4357,7 @@ P:NPC {
         { id = "hello_1", text = "Erika Tate. Stephen Ryback does the cooking here and teaches it, Reese pours, and I sell what goes in the pot. The price is the price, friend, and I've never changed it for a king or a beggar." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? The slate's got all day, and so have I, while the stew's on." },
+        { id = "hello_again1", text = "The slate's got all day, and so have I, while the stew's on." },
         { id = "hello_again2", text = "I'm only weighing pepper, so talk." },
         { id = "hello_again3", text = "Well?" },
       },
@@ -4372,7 +4372,7 @@ P:NPC {
         { text = "What's cooking in the city these days?", next = "city" },
         { text = "What would you put in a soldier's stew?", next = "stew", when = { profession = "Cooking" } },
         { text = "Who chalked up the prices on your slate?", next = "e3_slate" },
-        { text = "Why sell from a table by the hearth?", next = "q7_hearth" },
+        { text = "Is the hearth a good spot for business?", next = "q7_hearth" },
         { text = "I've eaten worse than army stew out on the road.", next = "q7_meal" },
         { text = "Good day, Erika.", next = "END" },
       },
@@ -4396,7 +4396,7 @@ P:NPC {
     },
     ribs = {
       lines = {
-        { id = "ribs_1", text = "They do, and he'll tell you it's all his own recipe, which it is, apart from the part that's mine. I grind the pepper blend myself each morning. He knows what's in it and he's not allowed to say." },
+        { id = "ribs_1", text = "He'll tell you it's all his own recipe, which it is, apart from the part that's mine. I grind the pepper blend myself each morning. He knows what's in it and he's not allowed to say." },
       },
       choices = {
         { text = "What's in it?", next = "blend" },
@@ -4478,7 +4478,7 @@ P:NPC {
         { id = "q7_hearth2_l0", text = "New recruits, once each, usually on a dare from their sergeant. I point at the slate and say nothing, and the whole room says the price for me, and the lad pays it red to the ears and buys a round to recover." },
       },
       choices = {
-        { text = "The whole room enforces it?", next = "BACK", reply = "They do, friend, because every one of them was that red-eared lad once." },
+        { text = "The whole room enforces it?", next = "BACK", reply = "To a man, friend, because every one of them was that red-eared lad once." },
         { text = "A good lesson for a recruit. I've another question.", next = "BACK" },
       },
     },
@@ -4558,7 +4558,7 @@ P:NPC {
         { text = "Who buys leather in Old Town?", next = "oldtown" },
         { text = "What would you teach an apprentice first?", next = "first", when = { profession = "Leatherworking" } },
         { text = "What happened to the scout whose seam opened?", next = "e3_scout" },
-        { text = "Why do you leave the talking to Alyssa?", next = "q7_quiet" },
+        { text = "Alyssa does all the talking for you?", next = "q7_quiet" },
         { text = "Would you look at my armour's seams?", next = "q7_seam" },
         { text = "Good day, Seoman.", next = "END" },
       },
@@ -4797,7 +4797,7 @@ P:NPC {
       },
       choices = {
         { text = "An army that won't shoe its soldiers properly fails them.", next = "BACK", reply = "I tell every officer that when he comes in for his own fine pair. One or two have even listened.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Hardship makes soldiers. Soft boots make soft men.", next = "BACK", reply = "Spoken like someone who's never drained a heel. Hard marching makes soldiers, dear, and bad boots only make cripples.", fx = { align = { light = -1 } } },
+        { text = "Hardship makes soldiers. Soft boots make soft men.", next = "BACK", reply = "You've never drained a heel, then. Hard marching makes soldiers, dear, and bad boots only make cripples.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -4837,7 +4837,7 @@ P:NPC {
     },
     q7_pint = {
       lines = {
-        { id = "q7_pint_l0", text = "I do, love, and I've earned it after a day bent over a last. Reese keeps my chair by the window where I can see the barracks door, because I like to watch which of my boots come home." },
+        { id = "q7_pint_l0", text = "Like clockwork, love, and I've earned it after a day bent over a last. Reese keeps my chair by the window where I can see the barracks door, because I like to watch which of my boots come home." },
       },
       choices = {
         { text = "Are any due home soon?", next = "q7_pint2" },
@@ -5102,7 +5102,7 @@ P:NPC {
         { text = "Armour's for stopping blades, not for show.", next = "show" },
         { text = "Where do your hides come from?", next = "hides" },
         { text = "I can skin. What makes a hide worth having?", next = "skin", when = { profession = "Skinning" } },
-        { text = "Why do you check yourself in every buckle?", next = "e3_buckle" },
+        { text = "Do you always check your reflection in the buckles?", next = "e3_buckle" },
         { text = "Your collar's crooked, Randal.", next = "q7_collar" },
         { text = "Who chooses the dyes for your work?", next = "q7_dye" },
         { text = "Good day, Randal.", next = "END" },
@@ -5352,7 +5352,7 @@ P:NPC {
       },
       choices = {
         { text = "A tool that knows its master deserves respect.", next = "BACK", reply = "There, you see it. I sell to people like you with a lighter heart.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Power is in the caster. The rest is merchandise.", next = "BACK", reply = "You'll want the cheapest one, by the door, and it will serve you exactly as well as you expect.", fx = { align = { light = -1 } } },
+        { text = "Power is in the caster. The rest is merchandise.", next = "BACK", reply = "Then the cheapest one by the door is yours, and it will serve you exactly as well as you expect.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -5568,7 +5568,7 @@ P:NPC {
     },
     e3_sign = {
       lines = {
-        { id = "e3_sign_l0", text = "I do, painted gold on blue by a sign-writer from the Trade District who charged me more than my first year's rent. Every time a customer complains about a seam, I walk out and look at that name, and then I come back in and fix the seam myself." },
+        { id = "e3_sign_l0", text = "Painted gold on blue by a sign-writer from the Trade District who charged me more than my first year's rent. Every time a customer complains about a seam, I walk out and look at that name, and then I come back in and fix the seam myself." },
       },
       choices = {
         { text = "You said you can barely sew.", next = "e3_sign2" },
@@ -5660,7 +5660,7 @@ P:NPC {
       lines = { { id = "d6_quarter_a", text = "Loud, bright and occasionally on fire, dear, though never our shop, touch wood. A student turned my cat into a sheep last spring for a dare, and it came back as a cat after an hour, but it's never once forgiven me." } },
       choices = {
         { text = "My kin treat you well, I hope.", next = "d6_quarter2", when = { race = "NightElf" } },
-        { text = "Why does your cat blame you?", next = "d6_quarter2" },
+        { text = "Your cat blames you?", next = "d6_quarter2" },
         { text = "Mages ought to be fined for that.", next = "d6_quarter2" },
       },
     },
@@ -5981,7 +5981,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did you find him?", next = "q7_grind2" },
-        { text = "Sparks in a reagent shop sounds risky.", next = "BACK", reply = "It is, which is why the candles live on the far wall." },
+        { text = "Sparks in a reagent shop sounds risky.", next = "BACK", reply = "Why do you think the candles live on the far wall?" },
       },
     },
     q7_grind2 = {
@@ -6100,7 +6100,7 @@ P:NPC {
     cheats = {
       big = true,
       lines = {
-        { id = "cheats_1", text = "The druids at the Park have said the same to me, gently. A wound that closes in a breath did not heal as wounds were meant to. Still, I have not found the place in nature where it is written that the wounded must wait." },
+        { id = "cheats_1", text = "The druids at the Park have chided me for it, gently. A wound that closes in a breath did not heal as wounds were meant to. Still, I have not found the place in nature where it is written that the wounded must wait." },
       },
       choices = {
         { text = "Easing pain is no offence against the balance.", next = "BACK", reply = "So I have come to think, in this city of short lives. Lilyssia agrees, though she took a century to say so.", fx = { align = { light = 1 }, affinity = 1 } },

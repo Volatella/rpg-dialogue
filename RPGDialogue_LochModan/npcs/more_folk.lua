@@ -111,7 +111,7 @@ P:NPC {
         { id = "dw_riders_default", text = "Like cats an' dogs. The Wildhammers say a flyin' machine is a coffin wi' a propeller, an' we say a gryphon's a coffin wi' feathers an' an opinion. We've both buried friends, so neither of us is entirely wrong." },
       },
       choices = {
-        { text = "Machines are the future. The gryphons had their day.", next = "BACK", reply = "Spoken like a gnome, an' I'll drink tae it. Just don't say it within earshot o' Aerie Peak.", fx = { align = { order = 1 } } },
+        { text = "Machines are the future. The gryphons had their day.", next = "BACK", reply = "Ha! I'll drink tae that. Just don't say it within earshot o' Aerie Peak.", fx = { align = { order = 1 } } },
         { text = "A living beast beats any machine in a pinch.", next = "BACK", reply = "Aye, until it gets hungry or homesick. Still, I'll grant ye a gryphon doesnae run out o' fuel over the mountains.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "A fair hunter gives the beast a fair chance.", next = "BACK", reply = "Aye, that's the Farstrider way: a clean shot an' nae cruelty, an' the hills will provide.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Bait, snares and poison all put meat on the table.", next = "BACK", reply = "They do, but they'll no' make ye a hunter. That takes patience, an' the wind.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Bait, snares and poison all put meat on the table.", next = "BACK", reply = "Meat, aye, but they'll no' make ye a hunter. That takes patience, an' the wind.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "What's the secret to a good shot?", next = "shot" },
         { text = "What do the Farstriders hunt?", next = "farstriders" },
@@ -281,7 +281,7 @@ P:NPC {
       },
     },
     hp_lodge = {
-      lines = { { id = "hpl_default", text = "It is, an' it's meant tae be. Every dwarf hunter worth the name comes through the Farstrider Lodge sooner or later, tae drink an' brag an' put somethin' on the wall, an' the Lodge remembers every one o' them." } },
+      lines = { { id = "hpl_default", text = "Meant tae be. Every dwarf hunter worth the name comes through the Farstrider Lodge sooner or later, tae drink an' brag an' put somethin' on the wall, an' the Lodge remembers every one o' them." } },
       choices = {
         { text = "Then I'll earn my place on the wall.", next = "BACK", reply = "Aye, ye will, an' I'll be the one tae nail it up.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -297,7 +297,7 @@ P:NPC {
     hp_human = {
       lines = { { id = "hph_default", text = "I can credit it, for I've seen a few o' ye come through lately, an' none o' ye were as hopeless as the Lodge expected. Hold yer breath before ye shoot an' dinnae let the crocolisks see ye flinch, an' ye'll do fine." } },
       choices = {
-        { text = "High praise, from a Farstrider.", next = "BACK", reply = "It is, so dinnae waste it.", fx = { affinity = 1 } },
+        { text = "High praise, from a Farstrider.", next = "BACK", reply = "The highest, so dinnae waste it.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
     },
     x6_boom2 = {
       lines = {
-        { id = "x6_boom2_l0", text = "It is, which is exactly why I do it and nobody else does! The Dark Irons would bring a barrel and hope, and I bring a slide rule and a very small fuse. The difference between engineering and sabotage is mostly arithmetic." },
+        { id = "x6_boom2_l0", text = "Exactly why I do it, and why nobody else does! The Dark Irons would bring a barrel and hope, and I bring a slide rule and a very small fuse. The difference between engineering and sabotage is mostly arithmetic." },
       },
       choices = {
         { text = "Mostly arithmetic. That's reassuring, somehow.", next = "BACK" },
@@ -455,7 +455,7 @@ P:NPC {
         { text = "Patent a rival's idea first, and the glory is yours.", next = "BACK", reply = "That's exactly how Gnomeregan's worst feuds started, and they ended in smoke and lawsuits!", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me in engineering.", next = "BUSINESS", when = { profession = "Engineering" } },
         { text = "Tell me about the dam.", next = "dam" },
-        { text = "Why train here, and not Ironforge?", next = "why" },
+        { text = "You train here, not in Ironforge?", next = "why" },
         { text = "Who works the dam with you?", next = "crew" },
         { text = "You keep looking over the edge.", next = "edge" },
         { text = "How do the sluice gears work?", next = "gears", when = { any = { { profession = "Engineering" }, { race = "Gnome" } } } },
@@ -786,7 +786,7 @@ P:NPC {
     },
     xg_bears = {
       lines = {
-        { id = "xg_bears_1", text = "They are, an' the hunters say it's the troggs pushin' them down out o' the hills, so they come lookin' for an easier meal. I've had a black bear on the porch twice this month, an' the second time it took a sack o' oats wi' it." },
+        { id = "xg_bears_1", text = "Thick as fleas this year, an' the hunters say it's the troggs pushin' them down out o' the hills, so they come lookin' for an easier meal. I've had a black bear on the porch twice this month, an' the second time it took a sack o' oats wi' it." },
       },
       choices = {
         { text = "A bear stole your oats?", next = "xg_oats" },
@@ -1059,7 +1059,7 @@ P:NPC {
         { id = "h_human", when = { race = "Human" }, text = "Cliff Hadin, bowyer, and it's good to hear a voice from home. You'll have noticed everyone here is rather shorter and louder than us, and you get used to it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm only waxing a string." },
+        { id = "h_again", text = "I'm only waxing a string, so there's time." },
         { id = "h_again2", text = "There's no hurrying this glue anyway." },
         { id = "h_again3", text = "Yes? Take your time; I always do." },
       },
@@ -1089,7 +1089,7 @@ P:NPC {
     },
     ch_wait = {
       lines = {
-        { id = "ch_wait_1", text = "It is, and the dwarves think I'm mad to bother when a rifle needs no waiting at all. But a bow made that way will outlast its archer, and I've two in the rafters now that I'll finish when I'm old." },
+        { id = "ch_wait_1", text = "Two years, and the dwarves think I'm mad to bother when a rifle needs no waiting at all. But a bow made that way will outlast its archer, and I've two in the rafters now that I'll finish when I'm old." },
       },
       choices = {
         { text = "Patience is its own craft.", next = "BACK", fx = { affinity = 1 } },
@@ -1135,7 +1135,7 @@ P:NPC {
     },
     craft_wait = {
       big = true,
-      lines = { { id = "cw_default", text = "It is, and there are faster ways. You can dry a stave by the fire in a month and sell it by spring, and most buyers will never know until it cracks on some cold morning. Plenty of bowyers do it, and I can't say they starve." } },
+      lines = { { id = "cw_default", text = "There are faster ways. You can dry a stave by the fire in a month and sell it by spring, and most buyers will never know until it cracks on some cold morning. Plenty of bowyers do it, and I can't say they starve." } },
       choices = {
         { text = "Do it properly, or don't do it.", next = "BACK", reply = "That's how I was taught, and it's why I'm poor and my bows are not. Thank you for saying it.", fx = { align = { honor = 1 } } },
         { text = "A man has to eat. Sell the quick ones too.", next = "BACK", reply = "I've been tempted, some winters. But I'd know, every time I heard one draw.", fx = { align = { honor = -1 } } },
@@ -1218,7 +1218,7 @@ P:NPC {
         { id = "h_leather", when = { class = { "HUNTER", "ROGUE", "DRUID" } }, text = "Kat Sampson, and you're my sort of customer. Leather moves with you and doesn't clank, and out by the loch, quiet matters more than thick." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a jerkin half stitched." },
+        { id = "h_again", text = "I've a jerkin half stitched, so talk while I sew." },
         { id = "h_again2", text = "Needle's moving and my ears are open. I can sew and talk at once." },
         { id = "h_again3", text = "Yes? Ask, and pass me that awl while you're there." },
       },
@@ -1242,7 +1242,7 @@ P:NPC {
         { id = "ks_strange_1", text = "A trogg's, which I refused, and then a buzzard's, which I didn't know what to do with. The trogg hide was a dare from one of the younger dwarves, and Marek made him bury it before it made the whole lodge smell." },
       },
       choices = {
-        { text = "Why refuse the trogg hide?", next = "ks_trogg" },
+        { text = "You won't take the trogg hide?", next = "ks_trogg" },
         { text = "A dare gone very wrong.", next = "BACK", reply = "And a smell that lasted a week." },
       },
     },
@@ -1267,7 +1267,7 @@ P:NPC {
     },
     ks_trust = {
       lines = {
-        { id = "ks_trust_1", text = "They do, and they trust me with their boots, which is about the highest honour a dwarf can give. Marek Ironheart wore a pair of mine to Ironforge last year and came back telling everyone a human made them." },
+        { id = "ks_trust_1", text = "With their boots, even, which is about the highest honour a dwarf can give. Marek Ironheart wore a pair of mine to Ironforge last year and came back telling everyone a human made them." },
       },
       choices = {
         { text = "That's high praise.", next = "BACK" },
@@ -1300,7 +1300,7 @@ P:NPC {
       big = true,
       lines = { { id = "hb_default", text = "Cut it small for straps and patches, and pay the lad half. Some of them say I should pay full price, since the beast was just as hard to kill. I say an animal that died for a ruined hide died for nothing, and that ought to cost somebody." } },
       choices = {
-        { text = "You're right. Waste a kill and you owe for it.", next = "BACK", reply = "That's it exactly. Dargh says the same to his students, and they listen to him even less than to me.", fx = { align = { light = 1 } } },
+        { text = "You're right. Waste a kill and you owe for it.", next = "BACK", reply = "That's it exactly. I've been telling the young ones for years, and they listen about as well as wolves do.", fx = { align = { light = 1 } } },
         { text = "Pay them full. The risk was the same.", next = "BACK", reply = "Then they'd never learn to use the knife properly. But I can tell you've done the killing yourself.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1567,7 +1567,7 @@ P:NPC {
     },
     gb_troggs2 = {
       lines = {
-        { id = "gb_troggs2_1", text = "They do, an' they come in a rush, so ye want somethin' tae put between ye an' the rush. Mountaineer Kadrell will tell ye the same, an' he's lost more shields tae trogg teeth than anyone in the valley." },
+        { id = "gb_troggs2_1", text = "Like beasts, aye, an' they come in a rush, so ye want somethin' tae put between ye an' the rush. Mountaineer Kadrell will tell ye the same, an' he's lost more shields tae trogg teeth than anyone in the valley." },
       },
       choices = {
         { text = "I'll ask Kadrell about the troggs.", next = "BACK", fx = { learn = { "troggs" } } },
@@ -1681,7 +1681,7 @@ P:NPC {
         { text = "A mace should be built to last a lifetime, not a season.", next = "BACK", reply = "Aye! A good hammer outlives the dwarf who swings it, an' that's how it should be.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Make them weak, and they'll come back to buy another.", next = "BACK", reply = "That's a merchant's trick, no' a smith's, an' I'd sooner starve than sell a soft head.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your maces.", next = "BUSINESS" },
-        { text = "Why a mace over a blade?", next = "why" },
+        { text = "A mace? I'd have thought a dwarf would favour the axe.", next = "why" },
         { text = "Why sell on the dam?", next = "dam" },
         { text = "What makes a good mace?", next = "craft" },
         { text = "Fit me for a hammer.", next = "fit", when = { class = { "PALADIN", "WARRIOR", "PRIEST" } } },
@@ -1703,7 +1703,7 @@ P:NPC {
     },
     na_load = {
       lines = {
-        { id = "na_load_1", text = "It is, an' it's the best test o' a mace ye'll find, for I ken the balance o' every one by the time I've carried it up. If it doesnae sit right on my shoulder, it doesnae sit right in a guard's hand either." },
+        { id = "na_load_1", text = "Heavy as sin, an' it's the best test o' a mace ye'll find, for I ken the balance o' every one by the time I've carried it up. If it doesnae sit right on my shoulder, it doesnae sit right in a guard's hand either." },
       },
       choices = {
         { text = "Testing by carrying. Clever.", next = "BACK", fx = { affinity = 1 } },

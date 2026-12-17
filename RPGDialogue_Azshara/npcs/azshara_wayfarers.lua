@@ -61,9 +61,9 @@ P:NPC {
       big = true,
       lines = { { id = "an_default", text = "Before they crossed the sea to found Quel'Thalas, yes. The kaldorei call them exiles and the Highborne call them fools, and I call them the reason I exist. Some of my people would rather forget this place, and I think forgetting is how you lose things." } },
       choices = {
-        { text = "Some history is best left buried.", next = "BACK", reply = "Spoken like a kaldorei, and I've heard it a hundred times. My ancestors were buried quite enough by everyone else, thank you.", fx = { align = { order = 1 } } },
+        { text = "Some history is best left buried.", next = "BACK", reply = "Every kaldorei I meet says that, and I've heard it a hundred times. My ancestors were buried quite enough by everyone else, thank you.", fx = { align = { order = 1 } } },
         { text = "Dig it all up. Knowledge belongs to everyone.", next = "BACK", reply = "At last, someone with sense, and you're not even one of us. I'll dig, and I'll write it all down, and Quel'Thalas can thank me later.", fx = { align = { order = -1 }, learn = { "highborne" } } },
-        { text = "Why did they cross the sea at all?", next = "exile" },
+        { text = "What drove them across the sea?", next = "exile" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -199,7 +199,7 @@ P:NPC {
           text = "Rayan Dawnrisen, of Quel'Thalas, and you have the look of someone who has read a book all the way to the end, which is rarer up here than you'd think. I copy the inscriptions Joy finds, so that something survives the naga and the satyrs." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I can talk and copy at the same time." },
+        { id = "h_again", text = "Carry on; I can talk and copy at the same time." },
         { id = "h_again2", text = "I've only just refilled the ink, so take your time." },
       },
       choices = {
@@ -237,7 +237,7 @@ P:NPC {
       big = true,
       lines = { { id = "da_default", text = "Very. The Spitelash on the coast, the satyrs in the old courts, and the blue dragon in the south, though he mostly ignores us. Joy wants to go deeper into Eldarath next month, and I want to go home with what we have." } },
       choices = {
-        { text = "Go home. Your copies are worth more than a risk.", next = "BACK", reply = "They are, and I've told her the same a dozen times. Perhaps she'll listen if it comes from someone else.", fx = { align = { order = 1 } } },
+        { text = "Go home. Your copies are worth more than a risk.", next = "BACK", reply = "I've told her the same a dozen times. Perhaps she'll listen if it comes from someone else.", fx = { align = { order = 1 } } },
         { text = "Go deeper. You came all this way.", next = "BACK", reply = "Joy says the same, and she'll be delighted to hear it from you. I'll be the one packing the bandages.", fx = { align = { order = -1 } } },
         { text = "A blue dragon ignores you?", next = "dragon" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -282,7 +282,7 @@ P:NPC {
         { id = "w_moved_default", text = "A child's name, scratched low on a doorframe in the old courts, below a line of grander carving about the Queen's glory. Somebody's daughter had stood there with a knife and written herself into the stone. I copied it three times, which I've never done for anything else." },
       },
       choices = {
-        { text = "Why three times?", next = "w_moved2" },
+        { text = "Three times? Was once not enough?", next = "w_moved2" },
         { text = "A child's name among the Highborne.", next = "w_moved2" },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "The gate must be guarded, always.", next = "BACK", reply = "Yes. Rageroar has guarded it many winters, and will guard it many more.", fx = { align = { order = 1 } } },
         { text = "Gates only keep friends out as well as enemies.", next = "BACK", reply = "Rageroar decides who is friend. Rageroar has not decided about you.", fx = { align = { order = -1 } } },
-        { text = "Why guard this end so closely?", next = "why" },
+        { text = "You guard this end very closely. What's out there?", next = "why" },
         { text = "What lies in Azshara for the Timbermaw?", next = "azshara" },
         { text = "What happened to the other furbolgs?", next = "others" },
         { text = "How do I earn the Timbermaw's trust?", next = "trust" },

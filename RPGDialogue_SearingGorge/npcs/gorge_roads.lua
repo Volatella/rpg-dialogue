@@ -154,7 +154,7 @@ P:NPC {
         { text = "I'd wager anyone at home has no idea you're out here.", next = "thorius" },
         { text = "I'm a dwarf of Ironforge. I'll stand with you.", next = "dwarf", when = { race = "Dwarf" } },
         { text = "Could I scout the Dark Iron camps ahead of you, Dorius?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why would the Dark Irons want the Suntara Stones?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What would the Dark Irons want with the Suntara Stones?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Should I pray for your missing team, Dorius?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Does every Dark Iron in this Gorge answer to the Firelord?", next = "xapala", when = { class = "PALADIN" } },
         { text = "How do these Dark Iron fight, compared to your lot?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -192,7 +192,7 @@ P:NPC {
     team = {
       lines = { { id = "t_default", text = "They went deeper intae the Gorge after a lead, an' the Dark Irons took them. I hear they're bein' worked like slaves, an' it's eatin' me alive." } },
       choices = {
-        { text = "Why not wait for help from Ironforge?", next = "team_wait" },
+        { text = "Wouldn't it be wiser to wait for Ironforge?", next = "team_wait" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

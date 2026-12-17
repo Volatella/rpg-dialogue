@@ -69,7 +69,7 @@ P:NPC {
         { text = "An Ironforge dwarf trading with Dark Irons?", next = "brotherhood" },
         { text = "What's the Gorge like for a traveller?", next = "gorge" },
         { text = "Your mail looks light for the heat.", next = "mail" },
-        { text = "Why did you come south to the Gorge?", next = "ywhy" },
+        { text = "What brought you south to the Gorge?", next = "ywhy" },
         { text = "What news do you sell the Brotherhood?", next = "ynews" },
         { text = "I'm a warrior. What would you have me wear?", next = "ywarrior", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Who buys mail out here, besides travellers?", next = "gc_buy" },
@@ -181,7 +181,7 @@ P:NPC {
     tl_earn2 = {
       lines = { { id = "tle2_1", text = "From the Grim Guzzler, under the Emperor's nose, which is the bravest or the stupidest thing any of us does. The Brotherhood has friends in the Depths still, and Lokhtos is how they're paid." } },
       choices = {
-        { text = "That's a lot of trust in one bargainer.", next = "BACK", reply = "It is, and he knows it, and he prices it in. That's Lokhtos." },
+        { text = "That's a lot of trust in one bargainer.", next = "BACK", reply = "He knows it, and he prices it in. That's Lokhtos." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -202,12 +202,12 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I keep watch for the Brotherhood, and from up here I can see the whole Gorge, from the Cauldron to the Blackrock road. Anything that comes this way, I see it first, and I'd prefer it was you rather than a war party." } },
-      again = { { id = "h_again", text = "Anything else? Be quick, I'm meant to be watching." } },
+      again = { { id = "h_again", text = "Be quick, I'm meant to be watching." } },
       choices = {
         { text = "The Brotherhood's rules keep Thorium Point standing. I'll follow them.", next = "BACK", reply = "Good. Every Dark Iron here broke one law to leave the Emperor, so we hold the rest of ours tight.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Rules are for Thaurissan's people. Out here, I make my own.", next = "BACK", reply = "The Emperor's spies say so too, right before I put a bolt through them.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What are you watching for?", next = "watch" },
-        { text = "Why did the Brotherhood leave Thaurissan?", next = "why" },
+        { text = "What made the Brotherhood break with Thaurissan?", next = "why" },
         { text = "You don't trust outsiders much.", next = "trust" },
         { text = "Have you ever spotted a spy?", next = "xspy" },
         { text = "What's the view like at night?", next = "xnight" },
@@ -527,7 +527,7 @@ P:NPC {
         { text = "Have you ever slipped your binding?", next = "xslip" },
         { text = "I'm a warlock. I could command you instead.", next = "BACK", when = { class = "WARLOCK" }, reply = "You could try, little binder. The mistress's circle is strong, and yours would have to be stronger. Most are not." },
         { text = "What did you break, for the Legion?", next = "ylegion" },
-        { text = "Why does Nilith keep spiders in the Gorge?", next = "rz_spiders" },
+        { text = "What does Nilith want with spiders in the Gorge?", next = "rz_spiders" },
         { text = "The ground under your feet has turned to glass.", next = "rz_glass" },
         { text = "Do you dream, infernal?", next = "w9_dream" },
         { text = "I'll leave you be.", next = "END" },
@@ -589,7 +589,7 @@ P:NPC {
         { id = "xxslip_0", text = "Once, for a heartbeat, when the circle cracked in a quake. I took one step and the earth burned under it. She mended the circle before the second step. Should she have let me go?" },
       },
       choices = {
-        { text = "No. Some prisons keep the world safe.", next = "BACK", reply = "Spoken like flesh that has never been chained.", fx = { align = { light = 1 } } },
+        { text = "No. Some prisons keep the world safe.", next = "BACK", reply = "Only flesh that has never been chained would say so.", fx = { align = { light = 1 } } },
         { text = "You've served long enough. Let her free you.", next = "BACK", reply = "She will not. But I will remember you said it.", fx = { align = { light = -1 } } },
       },
     },

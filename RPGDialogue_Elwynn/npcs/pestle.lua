@@ -164,7 +164,7 @@ P:NPC {
         { id = "cb_default", text = "Morgan runs Pestle's Apothecary in the Trade District. He minds the shop and I mind the wax, and he thinks he has the better half of the bargain, which he does." },
       },
       choices = {
-        { text = "Why are you out here, then?", next = "candles_why" },
+        { text = "What brings you out here, then?", next = "candles_why" },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "kobolds" } } },
       },
     },

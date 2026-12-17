@@ -86,7 +86,7 @@ P:NPC {
         { text = "Who is the prisoner?", next = "prisoner" },
         { text = "You sound tired of guard duty.", next = "duty" },
         { text = "What does Stonard fight out there?", next = "fight" },
-        { text = "Why not simply kill the spy?", next = "kill", when = { class = { "WARRIOR", "ROGUE", "HUNTER" } } },
+        { text = "Wouldn't an axe settle the spy faster?", next = "kill", when = { class = { "WARRIOR", "ROGUE", "HUNTER" } } },
         { text = "Tell me about Zuul.", next = "tha_zuul1" },
         { text = "You said you'd sooner be hunting in the marsh.", next = "tha_hunt1" },
         { text = "Hold your post, grunt.", next = "END" },

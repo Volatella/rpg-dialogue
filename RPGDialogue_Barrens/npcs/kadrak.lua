@@ -48,7 +48,7 @@ P:NPC {
         { id = "dd_hn_default", text = "So you've stood where we stand. The night elves fight like the forest itself is angry at us, and maybe it is, because Grom killed their demigod and they've never forgiven any of us for it. Do you think the Warsong should keep cutting, or leave the forest be?" },
       },
       choices = {
-        { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "Spoken like a Warsong, and that's the answer I give the Warchief every season. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
+        { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "That's the answer I give the Warchief every season, word for word. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
         { text = "We could take less and bleed less for it.", next = "BACK", reply = "Maybe, but the elves would call any axe at all an insult. You'll learn that on the next charge, I think, so watch your flanks.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Kadrak.", next = "BACK" },
       },
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "What do you make of humans, Kadrak?", next = "hu_view" },
         { text = "I've been fighting the Silverwing in the gulch, Kadrak.", next = "dd_honor", when = { honorKills = { min = 50 } } },
-        { text = "Why is the Horde pushing into Ashenvale?", next = "ashenvale" },
+        { text = "What does the Horde want with Ashenvale?", next = "ashenvale" },
         { text = "Tell me about the Warsong.", next = "warsong" },
         { text = "The night elves must be hard enemies in those woods.", next = "elves" },
         { text = "I'm Warsong blood too.", next = "kin", when = { race = "Orc" } },
@@ -168,7 +168,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     go_both = {
-      lines = { { id = "gobo_default", text = "Fair, and Grom would've said the same, in fewer words and louder. The Warsong don't hide what he did, because the end means nothing without the beginning." } },
+      lines = { { id = "gobo_default", text = "Fair, and Grom himself never shied from it. The Warsong don't hide what he did, because the end means nothing without the beginning." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     go_orc = {

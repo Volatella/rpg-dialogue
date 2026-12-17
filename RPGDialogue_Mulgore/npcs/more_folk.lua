@@ -68,7 +68,7 @@ P:NPC {
     x7_watch3 = {
       lines = { { id = "x7_watch3_l", text = "Ha! You sound like I did before Baine put me on the gate. A brave who chases the first noise into the dark leaves the village open to the second, and the Palemane are clever enough to make the first noise on purpose." } },
       choices = {
-        { text = "Then the gate is harder than it looks.", next = "BACK", reply = "It is, friend. Most of what I do is decide not to move." },
+        { text = "Then the gate is harder than it looks.", next = "BACK", reply = "Much harder, friend. Most of what I do is decide not to move." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -230,7 +230,7 @@ P:NPC {
         { text = "Walk me down the hunter's road, Lanka.", next = "l_road", when = { class = "HUNTER" } },
         { text = "What makes a good hunter?", next = "good" },
         { text = "Tell me about the beasts of Red Cloud Mesa.", next = "mesa" },
-        { text = "Why should a hunter serve the tribe?", next = "tribe" },
+        { text = "Must a hunter serve the tribe?", next = "tribe" },
         { text = "How do I choose a beast to tame?", next = "tame", when = { class = "HUNTER" } },
         { text = "I'll be on my way, Lanka.", next = "END" },
       },
@@ -445,7 +445,7 @@ P:NPC {
       },
       choices = {
         { text = "Who drives the kodo?", next = "w7_flour2" },
-        { text = "Why not grow it up here?", next = "w7_flour3" },
+        { text = "Will wheat not grow up here on the mesa?", next = "w7_flour3" },
         { text = "Let me ask you about something else, Moodan.", next = "BACK" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
     },
     honey_bees = {
       lines = {
-        { id = "honey_bees_d", text = "I do, with a smoking branch and a great deal of complaining, because the bees do not care how kindly I ask. Seer Graytongue says the stings are good for my humility, and he laughs every time I come back swollen." },
+        { id = "honey_bees_d", text = "Me, with a smoking branch and a great deal of complaining, because the bees do not care how kindly I ask. Seer Graytongue says the stings are good for my humility, and he laughs every time I come back swollen." },
       },
       choices = {
         { text = "He may be right about the humility.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -529,7 +529,7 @@ P:NPC {
     raid = {
       big = true,
       lines = {
-        { id = "raid_d", text = "They do, and twice this season they have come up from Brambleblade Ravine and carried off whole sacks of my flour. Brave Windfeather chased the last ones off, but a quilboar who has tasted good bread always comes back for more." },
+        { id = "raid_d", text = "Twice this season they have come up from Brambleblade Ravine and carried off whole sacks of my flour. Brave Windfeather chased the last ones off, but a quilboar who has tasted good bread always comes back for more." },
       },
       choices = {
         { text = "Then the braves should burn out the ravine.", next = "BACK", reply = "Some of them say so, and after the second sack I nearly agreed with them. The Chief will decide, and I will feed whoever goes.", fx = { align = { light = -1 } } },
@@ -784,7 +784,7 @@ P:NPC {
         { text = "Teach me fishing.", next = "BUSINESS" },
         { text = "What lives in Stonebull Lake?", next = "lake" },
         { text = "You never seem to hurry.", next = "patience" },
-        { text = "Why would a camp need a fish bowl?", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Fishing") } },
+        { text = "A fish bowl, in a camp? What's it for?", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Fishing") } },
         { text = "Tell me about the fish you never landed.", next = "bigone" },
         { text = "Who buys your catch?", next = "catch" },
         { text = "The wells near here were fouled, I heard.", next = "wells" },
@@ -859,7 +859,7 @@ P:NPC {
         { id = "bigone_again_d", text = "Perhaps, on a still morning, when neither of us has anything better to do. I am not sure I want to win, because a lake with no great fish left in it is only a pond." },
       },
       choices = {
-        { text = "Leave it be. Some things should stay uncaught.", next = "BACK", reply = "I think so too, most days. It is good to hear that someone else would let the line go slack.", fx = { align = { light = 1 } } },
+        { text = "Leave it be. Some things should stay uncaught.", next = "BACK", reply = "Most days, I agree. It is good to hear that someone else would let the line go slack.", fx = { align = { light = 1 } } },
         { text = "A fisherman who won't land his fish isn't one.", next = "BACK", reply = "That may be so, young one. Then I am only an old bull who sits by the water, and I find I do not mind that either.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1000,7 +1000,7 @@ P:NPC {
     },
     w7_teach3 = {
       lines = {
-        { id = "w7_teach3_l1", text = "It was, and I was offended for a whole day. Then I understood, and I have been grateful ever since." },
+        { id = "w7_teach3_l1", text = "I was offended for a whole day. Then I understood, and I have been grateful ever since." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1062,7 +1062,7 @@ P:NPC {
     },
     wounds = {
       lines = {
-        { id = "wounds_d", text = "It does, and they are close enough to walk to. The Venture Company has cut a mine into the hills and fouled the wells, and the dwarves at Bael'dun tear at the earth in the south-west as if nothing lived above it." },
+        { id = "wounds_d", text = "Close enough to walk to. The Venture Company has cut a mine into the hills and fouled the wells, and the dwarves at Bael'dun tear at the earth in the south-west as if nothing lived above it." },
       },
       choices = {
         { text = "What does the Ring do about it?", next = "wounds_ring" },
@@ -1242,7 +1242,7 @@ P:NPC {
     },
     bristle = {
       lines = {
-        { id = "bristle_d", text = "They do, and it troubles me more than their spears. Their thornweavers ask the earth for brambles to wall us out, and the earth gives them, because it does not take our side merely because we love it." },
+        { id = "bristle_d", text = "That troubles me more than their spears. Their thornweavers ask the earth for brambles to wall us out, and the earth gives them, because it does not take our side merely because we love it." },
       },
       choices = {
         { text = "Why take your salve from them, then?", next = "bristle_salve" },
@@ -1332,7 +1332,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me what you know.", next = "BUSINESS" },
-        { text = "Why send shamans so far from Mulgore?", next = "far" },
+        { text = "Must shamans really travel so far from Mulgore?", next = "far" },
         { text = "Your kin teach on Spirit Rise, I hear.", next = "kin" },
         { text = "Bloodhoof's wells have gone foul.", next = "wells" },
         { text = "I'm ready to seek the fire.", next = "fire", when = { class = "SHAMAN" } },
@@ -2450,7 +2450,7 @@ P:NPC {
     },
     plain = {
       lines = {
-        { id = "plain_d", text = "They are, and I mean them to be. A young brave with a carved and feathered axe thinks about the axe, and a young brave with a plain one thinks about the boar." },
+        { id = "plain_d", text = "I mean them to be. A young brave with a carved and feathered axe thinks about the axe, and a young brave with a plain one thinks about the boar." },
       },
       choices = {
         { text = "Then where do the fine weapons come from?", next = "plain_fine" },
@@ -2606,7 +2606,7 @@ P:NPC {
     },
     w7_tough3 = {
       lines = {
-        { id = "w7_tough3_l1", text = "It does, and that is the young for you. I would not want them without it; pride gets them up when they fall." },
+        { id = "w7_tough3_l1", text = "That is the young for you. I would not want them without it; pride gets them up when they fall." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -2746,7 +2746,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your armor.", next = "BUSINESS" },
-        { text = "Why a shield before a weapon?", next = "shield" },
+        { text = "A shield before a weapon? I'd have thought the reverse.", next = "shield" },
         { text = "The Steelrage is a tribe I do not know.", next = "tribe" },
         { text = "Marjak says nothing was ever won by blocking.", next = "marjak" },
         { text = "What makes a shield fail?", next = "fail" },
@@ -3007,7 +3007,7 @@ P:NPC {
         { text = "What does a plainstrider eat, or a swoop?", next = "r_feed" },
         { text = "How do I know my companion has come to trust me?", next = "r_loyal" },
         { text = "How does a companion learn to dive or to claw?", next = "r_learn", when = { minLevel = 10 } },
-        { text = "Why may no hunter tame a kodo?", next = "r_kodo" },
+        { text = "Is it true no hunter may tame a kodo?", next = "r_kodo" },
         { text = "What happens when a companion falls?", next = "r_fall", when = { minLevel = 10 } },
         { text = "Enough of the keeping, Reban.", next = "BACK" },
       },
@@ -3200,7 +3200,7 @@ P:NPC {
     },
     road = {
       lines = {
-        { id = "road_d", text = "I do, and I will tell you why. My name is Longstride, and I have stood behind these baskets so many seasons that my legs have forgotten what it meant." },
+        { id = "road_d", text = "There is a reason for that. My name is Longstride, and I have stood behind these baskets so many seasons that my legs have forgotten what it meant." },
       },
       choices = {
         { text = "Then why not walk it yourself?", next = "road_why" },
@@ -3499,7 +3499,7 @@ P:NPC {
         { text = "What wounds do you see most in Mulgore?", next = "wounds" },
         { text = "Do your patients ever try your patience, Vira?", next = "patients" },
         { text = "Where does your linen come from?", next = "linen" },
-        { text = "Why learn bandages when I can call on the spirits?", next = "spirits", when = { class = { "SHAMAN", "DRUID", "PRIEST" } } },
+        { text = "What use are bandages when I can call on the spirits?", next = "spirits", when = { class = { "SHAMAN", "DRUID", "PRIEST" } } },
         { text = "I've bound wounds with dirty cloth before now.", next = "dirty" },
         { text = "Who was your hardest patient?", next = "w7_patient" },
         { text = "Earth Mother keep you, Vira.", next = "END" },
@@ -3584,7 +3584,7 @@ P:NPC {
         { id = "patients_told_d", text = "That the inn was behind him and the log was in front of him, and that he was going to sit on the log. He did, and he wept a little while I worked, and I have never told anyone which brave it was." },
       },
       choices = {
-        { text = "Pride like that gets young braves killed.", next = "BACK", reply = "It does, and I say so to each of them. Half of them hear it, and I count that a good season.", fx = { align = { light = 1 } } },
+        { text = "Pride like that gets young braves killed.", next = "BACK", reply = "I say so to each of them. Half of them hear it, and I count that a good season.", fx = { align = { light = 1 } } },
         { text = "A brave who hides pain has strength worth honouring.", next = "BACK", reply = "Strength, yes, and I honoured it. Then I asked him what use that strength would have been with the leg gone.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -3719,7 +3719,7 @@ P:NPC {
         { id = "chair_d", text = "You stretch the hide over a frame of lashed branches while it is still green, and you let it dry there, so that it shrinks tight and takes the shape. A kodo hide is best, but good wolf will bear your weight." },
       },
       choices = {
-        { text = "Why does a camp need a chair at all?", next = "chair_why" },
+        { text = "Does a camp truly need a chair?", next = "chair_why" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3910,7 +3910,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave your fish alone.", next = "BACK", fx = { affinity = 1 } },
-        { text = "I think the fish is winning.", next = "BACK", reply = "It is, by four lures. I am a patient bull, and I mean to lose slowly.", fx = { trait = { witty = 1 } } },
+        { text = "I think the fish is winning.", next = "BACK", reply = "By four lures. I am a patient bull, and I mean to lose slowly.", fx = { trait = { witty = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3929,7 +3929,7 @@ P:NPC {
         { id = "bridge_believe_d", text = "Baine Bloodhoof asked me once whether I was a merchant who fished or a fisher who sold things. I said I would think on it and tell him, and that was two summers ago." },
       },
       choices = {
-        { text = "A village needs those who sit and watch the water.", next = "BACK", reply = "I think so too. Somebody ought to be still while the rest are running, if only to notice which way they ran.", fx = { align = { light = 1 } } },
+        { text = "A village needs those who sit and watch the water.", next = "BACK", reply = "Somebody ought to be still while the rest are running, if only to notice which way they ran.", fx = { align = { light = 1 } } },
         { text = "With gnolls and goblins about, every bull should do more.", next = "BACK", reply = "Perhaps you are right. I feed a fair few of the braves who do the running, and I had counted that as my share.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

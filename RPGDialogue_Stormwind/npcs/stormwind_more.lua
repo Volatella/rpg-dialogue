@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "That's cruel, to let a student walk into that.", next = "BACK", reply = "Cruel? He walked in of his own will, and I warned him, as I warn everyone, and the cellar doesn't hold hands.", fx = { align = { honor = 1 } } },
-        { text = "A hard lesson, but the cellar's stronger for it.", next = "BACK", reply = "It is, and every student since has listened a little harder, which is what he bought us.", fx = { align = { honor = -1 } } },
+        { text = "A hard lesson, but the cellar's stronger for it.", next = "BACK", reply = "Stronger, and every student since has listened a little harder, which is what he bought us.", fx = { align = { honor = -1 } } },
         { text = "Jarel knows more than he lets on, then.", next = "BACK" },
       },
     },
@@ -140,7 +140,7 @@ P:NPC {
         { id = "hd_default", text = "We don't stay hidden, not really. Everyone in the Mage Quarter knows what goes on below the Lamb, and the city has decided it would rather have its warlocks where it can find them." },
       },
       choices = {
-        { text = "Why would Stormwind allow it?", next = "hidden_city" },
+        { text = "Stormwind lets this go on beneath its streets?", next = "hidden_city" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -149,7 +149,7 @@ P:NPC {
         { id = "hc_default", text = "Someone ought to know how such things are done. The Horde had warlocks, and the Scourge has necromancers. The Crown doesn't thank us, but it doesn't send the guard down these stairs either, and we keep our end of that silence." },
       },
       choices = {
-        { text = "The city's right. Better to know the enemy's tools.", next = "BACK", reply = "It is, though it would sooner not say so, and somebody has to read the enemy's books.", fx = { align = { order = 1 } } },
+        { text = "The city's right. Better to know the enemy's tools.", next = "BACK", reply = "Right, though it would sooner not say so, and somebody has to read the enemy's books.", fx = { align = { order = 1 } } },
         { text = "A coven shouldn't need the Crown's blessing.", next = "BACK", reply = "It doesn't, and it never asked. The Crown's tolerance is a convenience, not a requirement.", fx = { align = { order = -1 } } },
         { text = "Let's leave the Crown out of it.", next = "BACK" },
       },
@@ -194,7 +194,7 @@ P:NPC {
         { id = "psa_default", text = "He thinks a warlock should understand his demons, and I think a warlock should fear them, and we've argued it for longer than you've been alive. His students are cleverer than mine, and mine are more often alive, and neither of us has ever conceded the point." },
       },
       choices = {
-        { text = "Fear has kept you alive this long.", next = "BACK", reply = "It has, and it will keep you alive too, if you let it.", fx = { align = { order = 1 } } },
+        { text = "Fear has kept you alive this long.", next = "BACK", reply = "All these years, and it will keep you alive too, if you let it.", fx = { align = { order = 1 } } },
         { text = "Understanding sounds like the better path.", next = "BACK", reply = "Go and tell Sandahl, then, and ask him how many of his clever ones I've buried.", fx = { align = { order = -1 } } },
         { text = "I'll ask Sandahl himself.", next = "BACK" },
       },
@@ -414,7 +414,7 @@ P:NPC {
         { text = "Which curses do you favour?", next = "curses" },
         { text = "You and Demisette don't seem close.", next = "demisette" },
         { text = "Where does fel power come from?", next = "portal" },
-        { text = "Why teach at all, if most students fail?", next = "why" },
+        { text = "Is it worth teaching, if most students fail?", next = "why" },
         { text = "Do the souls in the shards feel anything?", next = "feel", when = { class = "WARLOCK", minLevel = 10 } },
         { text = "Gakin says felhunters are past his teaching.", next = "felhunter", when = { class = "WARLOCK", minLevel = 30 } },
         { text = "I'm a gnome, and I treat my imp like a machine.", next = "xgnome", when = { race = "Gnome", class = "WARLOCK" } },
@@ -531,7 +531,7 @@ P:NPC {
       },
       choices = {
         { text = "A quick, clean kill is the better way.", next = "BACK", reply = "Better for the victim, perhaps, though I'm rarely thinking of the victim.", fx = { align = { honor = 1 } } },
-        { text = "A slow death teaches the onlookers too.", next = "BACK", reply = "It does, and the onlookers rarely forget it. You learn quickly.", fx = { align = { honor = -1 } } },
+        { text = "A slow death teaches the onlookers too.", next = "BACK", reply = "The onlookers rarely forget it. You learn quickly.", fx = { align = { honor = -1 } } },
         { text = "Back to the lessons.", next = "BACK" },
       },
     },
@@ -579,7 +579,7 @@ P:NPC {
         { id = "po_default", text = "It turned a people of shamans into a horde of butchers, and it's still in the blood of the orcs who survived, by all accounts. I keep that in mind whenever a student tells me he can stop whenever he likes." },
       },
       choices = {
-        { text = "That's a warning you should give every student.", next = "BACK", reply = "I do, every one, and most of them don't listen, though perhaps you will.", fx = { align = { light = 1 } } },
+        { text = "That's a warning you should give every student.", next = "BACK", reply = "I warn them all, and most of them don't listen, though perhaps you will.", fx = { align = { light = 1 } } },
         { text = "The orcs were weak. We won't make their mistakes.", next = "BACK", reply = "Everyone says that until they make them, so watch yourself.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -621,7 +621,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they should be hunted down.", next = "BACK", reply = "They should, and SI:7 does, when it remembers, and I'd help if I were asked.", fx = { align = { order = 1 } } },
-        { text = "Let them blunder. They'll eat each other.", next = "BACK", reply = "They do, eventually, but they take a few villages with them first.", fx = { align = { order = -1 } } },
+        { text = "Let them blunder. They'll eat each other.", next = "BACK", reply = "Eventually, but they take a few villages with them first.", fx = { align = { order = -1 } } },
         { text = "Which mistake?", next = "why_page", when = { class = "WARLOCK" } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -717,7 +717,7 @@ P:NPC {
         { text = "Is there anything between the Light and the dark, Jalane?", next = "shadow" },
         { text = "What is Shadoweave, exactly?", next = "weave" },
         { text = "Who buys cloth like that?", next = "buyers" },
-        { text = "Why sew down here, with the warlocks?", next = "coven" },
+        { text = "Doesn't sewing next to warlocks bother you?", next = "coven" },
         { text = "What do the tailors upstairs think of you?", next = "upstairs" },
         { text = "I'm a tailor. What would it take to learn?", next = "xtailor", when = { profession = { name = "Tailoring", min = 1 } } },
         { text = "I walk in shadow too. I'm a priest.", next = "xpriest", when = { class = "PRIEST" } },
@@ -878,7 +878,7 @@ P:NPC {
     },
     xpriest = {
       lines = {
-        { id = "xp_default", text = "You'll understand my work better than any warlock does, for you've felt both sides of the lamp. Does your order still frown on it, or have they learned to look the other way like the rest of the city?" },
+        { id = "xp_default", text = "My work should make more sense to you than to any warlock, for you've felt both sides of the lamp. Does your order still frown on it, or have they learned to look the other way like the rest of the city?" },
       },
       choices = {
         { text = "They frown, and they're right to.", next = "BACK", reply = "I'll not argue with them. But they still come to me for robes, frowning all the way to the fitting.", fx = { align = { order = 1 } } },
@@ -990,7 +990,7 @@ P:NPC {
         { text = "I've been down those stairs, Jarel.", next = "xcellar", when = { origin = "human_lamb_cellar" } },
         { text = "I served in the City Watch. We knew about this place.", next = "xguard", when = { origin = "human_city_guard" } },
         { text = "How long have you kept this bar?", next = "years" },
-        { text = "Why call a tavern the Slaughtered Lamb?", next = "name" },
+        { text = "How did a tavern come to be called the Slaughtered Lamb?", next = "name" },
         { text = "What brought you behind a bar like this?", next = "self" },
         { text = "Lordaeron Lambic? I haven't tasted that since home.", next = "drink_lambic", when = { origin = "human_lordaeron_refugee" } },
         { text = "I've worked the canals. I know the corner trade.", next = "xrogue", when = { origin = "human_canal_pickpocket" } },
@@ -1079,7 +1079,7 @@ P:NPC {
           fx = { learn = { "scarlet_crusade" } } },
       },
       choices = {
-        { text = "The north needs men willing to fight the plague.", next = "BACK", reply = "It does, and they're willing, I'll give them that. I'd still not drink with them.", fx = { align = { order = 1 } } },
+        { text = "The north needs men willing to fight the plague.", next = "BACK", reply = "Willing, I'll give them that. I'd still not drink with them.", fx = { align = { order = 1 } } },
         { text = "Zealots. You were right to send him off.", next = "BACK", reply = "I was, and I'd do it again. Their kind of purity spoils good wine.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1207,7 +1207,7 @@ P:NPC {
       },
       choices = {
         { text = "They were cheated. I understand their anger.", next = "BACK", reply = "So do I, most nights. I pour for the faces I knew.", fx = { align = { order = -1 } } },
-        { text = "Cheated or not, they're outlaws now.", next = "BACK", reply = "They are, and I'll not argue. But I'll still pour for them, if they come in.", fx = { align = { order = 1 } } },
+        { text = "Cheated or not, they're outlaws now.", next = "BACK", reply = "Outlaws, and I'll not argue. But I'll still pour for them, if they come in.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1285,7 +1285,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should answer for that.", next = "BACK", reply = "Someone should, and nobody will, not while the Crown looks the other way.", fx = { align = { order = 1 } } },
-        { text = "He chose to go down. That's on him.", next = "BACK", reply = "Gakin said the same. It's no comfort.", fx = { align = { order = -1 } } },
+        { text = "He chose to go down. That's on him.", next = "BACK", reply = "Perhaps. Knowing it was his choice has never been a comfort.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1409,7 +1409,7 @@ P:NPC {
       choices = {
         { text = "A paladin's strength is earned through vigil and honest training.", next = "BACK", reply = "As the Silver Hand has always held, and as Uther himself taught.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Use whatever trick you must to win; the Light will forgive it.", next = "BACK", reply = "The Light is not a cloak for your shortcuts, {class}, and you'll learn that the hard way.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why do they call you the Pure?", next = "name" },
+        { text = "Who first called you the Pure?", next = "name" },
         { text = "What is the Silver Hand now that Uther's gone?", next = "silverhand" },
         { text = "What do you make of the Scarlet Crusade?", next = "scarlet" },
         { text = "Tell me about Grayson and Arthur.", next = "trio" },
@@ -1491,7 +1491,7 @@ P:NPC {
       },
       choices = {
         { text = "They've gone too far. They're lost.", next = "BACK", reply = "Lost to the Light, perhaps, though not to their own courage. I'll pray for them.", fx = { align = { light = 1 } } },
-        { text = "In a war like that, mercy gets people killed.", next = "BACK", reply = "It does, sometimes, and I've buried those who learned it. But cruelty kills more.", fx = { align = { light = -1 } } },
+        { text = "In a war like that, mercy gets people killed.", next = "BACK", reply = "Sometimes, and I've buried those who learned it. But cruelty kills more.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1649,7 +1649,7 @@ P:NPC {
         { text = "What's life like in the Cathedral?", next = "cathedral" },
         { text = "What's the Archbishop like?", next = "benedictus" },
         { text = "How did you come to take your vows?", next = "vow" },
-        { text = "Why do mages buy feathers from a priest?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Mages buy their feathers from a priest?", next = "xmage", when = { class = "MAGE" } },
         { text = "I studied here as a novice, Brother.", next = "xnovice", when = { origin = { "human_abbey_novice", "gnome_cathedral_pupil" } } },
         { text = "What do druids buy from you?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Flash powder, from a Brother of the Light?", next = "xrogue", when = { class = "ROGUE" } },
@@ -1910,7 +1910,7 @@ P:NPC {
       },
       choices = {
         { text = "Family deserves honesty, not leverage.", next = "BACK", reply = "Perhaps it does, but mine never offered me any. Leverage was what was left.", fx = { align = { honor = 1 } } },
-        { text = "Clever. Leverage beats pleading every time.", next = "BACK", reply = "It does, and it's kept me alive and myself. You'd make a fine Romano.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Clever. Leverage beats pleading every time.", next = "BACK", reply = "Nearly always, and it's kept me alive and myself. You'd make a fine Romano.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1929,7 +1929,7 @@ P:NPC {
         { id = "fs_default", text = "There is, and I've buried a few honourable men who'd agree with you if they could. I'd rather have the soldiers alive and dishonoured, though I don't often say that in front of the Highlord." },
       },
       choices = {
-        { text = "Honor's what makes us better than the Horde.", next = "BACK", reply = "It is, and I'd not argue in front of the Cathedral. Down here, I prefer the living.", fx = { align = { honor = 1 } } },
+        { text = "Honor's what makes us better than the Horde.", next = "BACK", reply = "Up in the Cathedral, perhaps, and I'd not argue there. Down here, I prefer the living.", fx = { align = { honor = 1 } } },
         { text = "Winning's what keeps us alive. Honor's a luxury.", next = "BACK", reply = "Exactly so, friend. Honour is lovely on a gravestone.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2034,7 +2034,7 @@ P:NPC {
         { id = "xn_default", text = "You know the game we were raised to play, and you've chosen to play a better one. Tell me, do you still use the title, or do you leave it at the door like I try to?" },
       },
       choices = {
-        { text = "I use it. A title opens doors.", next = "BACK", reply = "It does, and it opens the wrong ones as easily. Use it carefully.", fx = { align = { order = 1 } } },
+        { text = "I use it. A title opens doors.", next = "BACK", reply = "The wrong ones as easily as the right. Use it carefully.", fx = { align = { order = 1 } } },
         { text = "I left it behind. It was a cage.", next = "BACK", reply = "Freer than I'll ever be. I admire it, a little.", fx = { align = { order = -1 } } },
       },
     },
@@ -2094,7 +2094,7 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter always knows what they want, which makes you my favourite sort of customer. Bow or gun, friend, and don't say both, because Frederick's listening and he'll sulk." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've barrels to count." },
+        { id = "h_again", text = "Be quick about it; I've barrels to count." },
         { id = "h_again2", text = "Got another? I like talking shop." },
         { id = "h_again3", text = "Powder's my side of the counter, friend; my brother can tell you all you like about bows." },
       },
@@ -2103,7 +2103,7 @@ P:NPC {
         { text = "Sell a warped bow to a recruit; he'll never know the difference.", next = "BACK", reply = "He'll know when it snaps in his hands in Westfall, and so will his sergeant.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where do your guns come from?", next = "guns" },
         { text = "You and Frederick really argue that much?", next = "frederick" },
-        { text = "Why call the shop the Empty Quiver?", next = "shop" },
+        { text = "Who named the shop the Empty Quiver?", next = "shop" },
         { text = "Who buys from you, mostly?", next = "customers" },
         { text = "Is trade hard these days?", next = "roads" },
         { text = "Ironforge makes the finest guns in the world, lass.", next = "xdwarf", when = { race = "Dwarf" } },
@@ -2122,7 +2122,7 @@ P:NPC {
         { id = "gu_default", text = "Ironforge, mostly, by cart down through the Loch and the Wetlands road, and now and then a gnomish piece that's either brilliant or about to explode. The dwarves have made guns since before my grandmother was born, and they still won't sell me their best ones." },
       },
       choices = {
-        { text = "Why won't they sell you the best?", next = "guns_source" },
+        { text = "They won't sell you the best barrels?", next = "guns_source" },
         { text = "Are guns really better than bows?", next = "guns_vs_bows" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2141,7 +2141,7 @@ P:NPC {
         { id = "gb_default", text = "A gun hits harder and a bow shoots faster, and a gun needs powder and a bow needs nothing but a tree. I sell guns because the world's changing, friend, and Frederick sells bows because he's afraid it is." },
       },
       choices = {
-        { text = "The old ways last. Give me a good bow.", next = "BACK", reply = "They do, and Frederick would kiss you for saying it. He's at the back of the shop.", fx = { align = { order = 1 } } },
+        { text = "The old ways last. Give me a good bow.", next = "BACK", reply = "Frederick would kiss you for saying that. He's at the back of the shop.", fx = { align = { order = 1 } } },
         { text = "You're right. Powder's the future.", next = "BACK", reply = "Exactly, friend! You'll be the loudest hunter in Elwynn.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2224,7 +2224,7 @@ P:NPC {
 
     xdwarf = {
       lines = {
-        { id = "xd_default", text = "They do, and I'll say so to anyone, so long as you'll tell your cousins in Ironforge to sell me a few. Which clan's gunsmiths do you swear by, then?" },
+        { id = "xd_default", text = "The finest, an' I'll say so to anyone, so long as you'll tell your cousins in Ironforge to sell me a few. Which clan's gunsmiths do you swear by, then?" },
       },
       choices = {
         { text = "Bronzebeard's own. There's none finer.", next = "BACK", fx = { affinity = 1 } },
@@ -2790,7 +2790,7 @@ P:NPC {
         { text = "A fireworks seller should always warn the buyer about the danger.", next = "BACK", reply = "Absolutely, which is why there's a warning label on everything, even the sparklers.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the faulty rockets cheap and let them find out.", next = "BACK", reply = "They'd find out with their eyebrows, and the Mage Quarter would have my licence.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Tell me about the fireworks.", next = "fireworks" },
-        { text = "Why has trade been hard since Dalaran fell?", next = "dalaran" },
+        { text = "Has trade been hard since Dalaran fell?", next = "dalaran" },
         { text = "Who makes your goods now?", next = "lucan" },
         { text = "When do people buy fireworks?", next = "festivals" },
         { text = "Don't your neighbours mind the bangs?", next = "neighbors" },
@@ -2909,10 +2909,10 @@ P:NPC {
     },
     neighbors_stance = {
       lines = {
-        { id = "ns_default", text = "They do, and they chose to live in the Mage Quarter, which was their first mistake. I test my rockets out past the city gates now, out of respect, and I only test the small ones in the yard." },
+        { id = "ns_default", text = "Then they shouldn't have chosen the Mage Quarter, which was their first mistake. I test my rockets out past the city gates now, out of respect, and I only test the small ones in the yard." },
       },
       choices = {
-        { text = "That's fair. A city has to keep its peace.", next = "BACK", reply = "It does, and I'll keep my rockets outside. The Mage Quarter thanks me.", fx = { align = { order = 1 } } },
+        { text = "That's fair. A city has to keep its peace.", next = "BACK", reply = "Which is why the rockets stay outside. The Mage Quarter thanks me.", fx = { align = { order = 1 } } },
         { text = "Test them wherever you like. Life should be loud.", next = "BACK", reply = "Ha! I'd love to, friend, but the guard has opinions. Outside the gate it is.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2937,7 +2937,7 @@ P:NPC {
     },
     xengineer = {
       lines = {
-        { id = "xe_default", text = "You'll know how fine a line it is between a celebration and a crater. Engineers buy my rockets to take apart, and I've come to take it as flattery." },
+        { id = "xe_default", text = "So you've seen how fine a line it is between a celebration and a crater. Engineers buy my rockets to take apart, and I've come to take it as flattery." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3137,7 +3137,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier follows orders. That's how it should be.", next = "BACK", reply = "That's how I've kept my post for eleven years. Thank you.", fx = { align = { order = 1 } } },
-        { text = "Some orders deserve to be questioned, Major.", next = "BACK", reply = "They do, but not by me, and not today. I'll keep my rank, thank you.", fx = { align = { order = -1 } } },
+        { text = "Some orders deserve to be questioned, Major.", next = "BACK", reply = "Not by me, and not today. I'll keep my rank, thank you.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -3512,7 +3512,7 @@ P:NPC {
     },
     xdwarf = {
       lines = {
-        { id = "xd_default", text = "They do, and every map I have of Blackrock Depths came from an Ironforge scout who didn't come back the second time. I'd value your people's advice on that mountain above anyone's." },
+        { id = "xd_default", text = "Hold it and dig deeper every year. Every map I have of Blackrock Depths came from an Ironforge scout who didn't come back the second time. I'd value your people's advice on that mountain above anyone's." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -3629,7 +3629,7 @@ P:NPC {
 
     mounts_care = {
       lines = {
-        { id = "mc_default", text = "I do, with two grooms and a farrier who drinks, and the tiger has a Sentinel who comes on her rest days to brush it. I was cavalry before I was a quartermaster, and I'd still rather muck out a stall than sign a requisition." },
+        { id = "mc_default", text = "Me, two grooms and a farrier who drinks, and the tiger has a Sentinel who comes on her rest days to brush it. I was cavalry before I was a quartermaster, and I'd still rather muck out a stall than sign a requisition." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -3697,7 +3697,7 @@ P:NPC {
         { id = "rw_default", text = "For a war mount, a seat in the Hall and the respect of every soldier in Stormwind, I'd say so. But I've seen good folk spend a year in the battlegrounds and come out of it with nothing but a rank and a temper." },
       },
       choices = {
-        { text = "Glory's worth the price. Rank means something.", next = "BACK", reply = "It does, and you'll earn it. Report to the Hall when you're ready.", fx = { align = { order = 1 } } },
+        { text = "Glory's worth the price. Rank means something.", next = "BACK", reply = "Earn it, then. Report to the Hall when you're ready.", fx = { align = { order = 1 } } },
         { text = "A title's nothing. I fight for my own reasons.", next = "BACK", reply = "Then fight for them, and you'll still get the mount. That's how it works.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3723,7 +3723,7 @@ P:NPC {
     },
     xnelf = {
       lines = {
-        { id = "xn_default", text = "I do, for the Sentinels' sake, and it was trained in Ashenvale before it came here. It doesn't like me, it likes your people, and I've stopped taking it personally." },
+        { id = "xn_default", text = "For the Sentinels' sake, and it was trained in Ashenvale before it came here. It doesn't like me, it likes your people, and I've stopped taking it personally." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },

@@ -48,7 +48,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the humans here treat you badly?", next = "hu_shizzle_2" },
-        { text = "Why would they think it's a bomb?", next = "hu_shizzle_2" },
+        { text = "How do the Refuge folk treat you, then?", next = "hu_shizzle_2" },
         { text = "I have another question for you, Shizzle.", next = "BACK" },
       },
     },
@@ -138,7 +138,7 @@ P:NPC {
         { text = "Let me see your engine work.", next = "xeng", when = { profession = "Engineering" } },
         { text = "The pterrordax don't scare me, Shizzle.", next = "dd_pterrordax", when = { killed = { name = "Pterrordax", min = 20 } } },
         { text = "What do you make of humans, Shizzle?", next = "hu_shizzle" },
-        { text = "Why so jumpy around humans, Shizzle?", next = "hu_shizzle_x", when = { race = "Human" } },
+        { text = "Are humans what make you jumpy, Shizzle?", next = "hu_shizzle_x", when = { race = "Human" } },
         { text = "Is the flyer any closer to flying, Shizzle?", next = "hu_shizzle_ns", when = { race = "Human", npcFlagBefore = "shizzle_human_soft" } },
         { text = "I'll leave you to your bolts.", next = "END" },
       },
@@ -557,7 +557,7 @@ P:NPC {
         { id = "w9_worst_v1", when = { class = "HUNTER" }, text = "Spears, and you of all people oughta know better, pal! A spear keeps a raptor at a nice long distance, but every hunter who comes through wants an axe for when the beast gets close, and the beast always gets close." },
       },
       choices = {
-        { text = "Why not drop the price?", next = "w9_worst2" },
+        { text = "Have you thought of dropping the price?", next = "w9_worst2" },
         { text = "An axe does sound better.", next = "w9_worst2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },

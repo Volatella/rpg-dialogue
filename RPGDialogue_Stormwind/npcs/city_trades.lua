@@ -21,11 +21,11 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think they hear it only faintly. The earth here is fenced and trimmed, and I suspect your spirits would find it as quiet as I do." } },
+      lines = { { id = "xdsham_default", text = "Faintly, if at all. The earth here is fenced and trimmed, and I suspect your spirits would find it as quiet as I do." } },
       choices = {
         { text = "The knowledge of herbs should be learned slowly, season by season.", next = "BACK", reply = "Yes, as the druids learned it, one turning of the moon at a time.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the field bare; there's always more growing somewhere.", next = "BACK", reply = "That is the thinking of the loggers in Ashenvale, and the forest weeps for it.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Even trimmed earth deserves care and respect, Tannysa.", next = "BACK", reply = "It does, and you are kind to say so. I tend these beds as gently as I would a grove, and some mornings they almost answer.", fx = { align = { order = 1 } } },
+        { text = "Even trimmed earth deserves care and respect, Tannysa.", next = "BACK", reply = "You are kind to say so. I tend these beds as gently as I would a grove, and some mornings they almost answer.", fx = { align = { order = 1 } } },
         { text = "Tidy gardens are dead gardens. Let them grow wild.", next = "BACK", reply = "They would, and the gardeners would weep, and the nobles would summon the guard. I let them grow a little wild where nobody looks.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Several, and you know it already, I think, because your kind always asks that before anything else. I teach which leaves kill so that people know what to avoid, and what they do with that knowledge rests on their own hearts." } },
       choices = {
         { text = "Then I'll use what I learn to heal, not to harm.", next = "BACK", reply = "You are welcome in my garden, and I will teach you gladly. Few who ask about poisons say that.", fx = { align = { light = 1 } } },
-        { text = "Knowledge of poison is a weapon like any other.", next = "BACK", reply = "It is, and that is why I teach it carefully. A weapon in a careless hand is how forests burn.", fx = { align = { light = -1 } } },
+        { text = "Knowledge of poison is a weapon like any other.", next = "BACK", reply = "That is why I teach it carefully. A weapon in a careless hand is how forests burn.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "We learned that it hungers, and that those who feed it are one day fed upon, and so the kaldorei turned from it after the Sundering. I do not ask you to give it up, but I ask you to remember the price." } },
       choices = {
         { text = "I'll remember the price, Tannysa, and wield it carefully.", next = "BACK", reply = "That is all I ask. Remember it when the hunger comes, because it will.", fx = { align = { light = 1 } } },
-        { text = "The price was your people's, Tannysa. I'll take my chances.", next = "BACK", reply = "My people said the same once, and then there was no Well and no Highborne. I hope your chances are better.", fx = { align = { light = -1 } } },
+        { text = "The price was your people's, Tannysa. I'll take my chances.", next = "BACK", reply = "The Highborne took that chance, and then there was no Well and no Highborne. I hope your chances are better.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },
-        { text = "Why teach here, and not in Darnassus?", next = "a" },
+        { text = "You chose Stormwind over Darnassus to teach?", next = "a" },
         { text = "Elwynn is thick with herbs along every road.", next = "b" },
         { text = "Do the herbs of Elwynn hide any poisons, Tannysa?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Your people learned hard lessons about the arcane, I hear.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -268,7 +268,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They matter more than ever, because there are never enough healers, and the refugees from Lordaeron don't come with a priest each. A bandage tied well buys you an hour, and an hour is often all you need to reach someone like you." } },
       choices = {
-        { text = "Every life saved matters, whether by bandage or by prayer.", next = "BACK", reply = "They do, and I'm glad you see it. The Cathedral and I don't always agree, but on that, we do.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every life saved matters, whether by bandage or by prayer.", next = "BACK", reply = "Glad you see it. The Cathedral and I don't always agree, but on that, we do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bandages are for those the healers can't spare time for.", next = "BACK", reply = "Then there'll always be plenty of work for bandages. I hope you'll lend a hand.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -298,7 +298,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Good, can you bandage? The spirits might heal, but I'll take honest linen and steady hands." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've linen to roll." },
+        { id = "h_again", text = "Talk while I work; I've linen to roll." },
         { id = "h_again2", text = "My hands keep working while I talk, so don't mind them." },
       },
       choices = {
@@ -453,7 +453,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every knight in the old wars rode with archers behind him, though you'd never know it from the statues. The bows soften the line, the knights break it, and the bards remember only the knights." } },
       choices = {
-        { text = "Then the archers deserve their share of the glory.", next = "BACK", reply = "They do, friend, and you're the first knight to say so. I'll tell the archers at the Barracks.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then the archers deserve their share of the glory.", next = "BACK", reply = "You're the first knight to say so, friend. I'll tell the archers at the Barracks.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Knights break the line. The glory goes where it's earned.", next = "BACK", reply = "Maybe so, friend, but the knights still ride home on the archers' work. I'll leave it there.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -664,7 +664,7 @@ P:NPC {
         { text = "I expect soldiers buy flowers before they march, Felicia.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Which flowers grow wild near Stormwind, Felicia?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your flowers often wilt near people, Felicia?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why are there so many funerals lately, Felicia?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "So many funerals lately, Felicia. What's happening out there?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Who do knights buy flowers for, Felicia?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Is forcing a flower to bloom early really so bad, Felicia?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do the mages buy flowers from you, Felicia?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },

@@ -80,7 +80,7 @@ P:NPC {
       },
     },
     d0_valley = {
-      lines = { { id = "d0va_default", text = "It is, an' it's meant tae be. A recruit who learns in the snow cannae be surprised by it later, an' Anvilmar has the only warm fire for a mile, so they learn tae earn it." } },
+      lines = { { id = "d0va_default", text = "Cold by design. A recruit who learns in the snow cannae be surprised by it later, an' Anvilmar has the only warm fire for a mile, so they learn tae earn it." } },
       choices = {
         { text = "What does the valley teach them first?", next = "d0_valley_first" },
         { text = "Gnomes were sent here too, after Gnomeregan.", next = "d0_valley_gnomes", when = { race = "Gnome" } },
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "Pulled everyone back behind Anvilmar's walls. Lives first.", next = "BACK", reply = "Aye, an' I tell myself the same every night, but Anvilmar's walls didnae save the lads already out at the camp, an' that's what keeps me up.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Held the camp. Running teaches the troggs that it works.", next = "BACK", reply = "My gut said the same, an' I didnae listen, so maybe ye're right, an' maybe that's why the troggs keep comin' back hungrier every time.", fx = { align = { honor = -1 } } },
+        { text = "Held the camp. Running teaches the troggs that it works.", next = "BACK", reply = "Maybe ye're right. We ran, an' the troggs keep comin' back hungrier every time, so they learned somethin' from it.", fx = { align = { honor = -1 } } },
         { text = "I'd rather not say.", next = "BACK" },
       },
     },

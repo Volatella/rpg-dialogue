@@ -53,7 +53,7 @@ P:NPC {
     x7_buyers = {
       lines = { { id = "x7_buyers_l", text = "The militia at the north post, who freeze all night watching for the dead from Tarren Mill. Their captain buys one cloak a season and they pass it from man to man at the change of watch, which wounds Bartolo deeply." } },
       choices = {
-        { text = "Why does it wound you?", next = "x7_buyers2" },
+        { text = "What is it about the cloaks that wounds you?", next = "x7_buyers2" },
         { text = "That's a soldier's sense, sharing it.", next = "x7_buyers2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -125,7 +125,7 @@ P:NPC {
         { id = "cl_default", text = "Yeti fur from the Alterac snows, which keeps out a cold that would freeze a dwarf's beard solid. Then wool beneath and a sturdy Hillman's cloak at its heart, and the stitches of Bartolo binding them, which is the part nobody else can copy." },
       },
       choices = {
-        { text = "Why a Hillman's cloak at its heart?", next = "cloak_hillman" },
+        { text = "Tell me about the Hillman's cloak.", next = "cloak_hillman" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

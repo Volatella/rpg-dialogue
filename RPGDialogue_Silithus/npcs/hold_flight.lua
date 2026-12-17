@@ -126,7 +126,7 @@ P:NPC {
       },
     },
     tauren2 = {
-      lines = { { id = "tn2_default", text = "It is, and I do not hide it. But the Earth Mother is here too, under all this sand, and she is troubled by what sleeps beneath the wall. Someone of the people should stand beside her while she is troubled, and it may as well be a slow one." } },
+      lines = { { id = "tn2_default", text = "I do not hide it. But the Earth Mother is here too, under all this sand, and she is troubled by what sleeps beneath the wall. Someone of the people should stand beside her while she is troubled, and it may as well be a slow one." } },
       choices = {
         { text = "I'm tauren. The plains will wait for us both.", next = "tauren3", when = { race = "Tauren" } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
@@ -180,7 +180,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Cloud Skydancer, and these are my hippogryphs, the finest in Silithus, which isn't saying much, since they're the only ones. They fly to Feathermoon, Gadgetzan and Un'Goro Crater, and they'd fly to Elune's moon itself if I asked." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The birds are getting impatient, and so is the sun." },
+        { id = "h_again", text = "The birds are getting impatient, and so is the sun." },
         { id = "h_again2", text = "I can preen and listen at the same time." },
       },
       choices = {
@@ -217,7 +217,7 @@ P:NPC {
     desert = {
       lines = { { id = "d_default", text = "Not well, the poor dears. Sand gets in their feathers and they spend half the night preening, and so do I, with a brush, until my arms ache." } },
       choices = {
-        { text = "Why not send them home?", next = "desert_home" },
+        { text = "Couldn't you send them home?", next = "desert_home" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -246,7 +246,7 @@ P:NPC {
       choices = { { text = "Sing it for me sometime.", next = "BACK", fx = { affinity = 1 } } },
     },
     feathermoon = {
-      lines = { { id = "fm_default", text = "It is, over the Feralas forests and out across the water to the island, and the birds love it, because the air turns wet and green halfway there. I go along now and then to stretch my own wings, so to speak, and Shandris's Sentinels are always glad of news from the desert." } },
+      lines = { { id = "fm_default", text = "Over the Feralas forests and out across the water to the island, and the birds love it, because the air turns wet and green halfway there. I go along now and then to stretch my own wings, so to speak, and Shandris's Sentinels are always glad of news from the desert." } },
       choices = {
         { text = "What news do you bring them?", next = "feathermoon2" },
         { text = "A little green would do anyone good out here.", next = "feathermoon2" },

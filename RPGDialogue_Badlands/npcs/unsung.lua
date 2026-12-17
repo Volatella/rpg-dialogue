@@ -137,7 +137,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Talk fast, friend, because I'm paid by the sale, not by the chat." },
-        { id = "h_again2", text = "Anything else? Ask away, buddy, and keep one eye on the door for me, would you?" },
+        { id = "h_again2", text = "Ask away, buddy, and keep one eye on the door for me, would you?" },
         { id = "h_again3", text = "Sparks and sprockets, you're still here? Good, good, a customer who lingers is a customer who buys." },
       },
       choices = {

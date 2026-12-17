@@ -43,7 +43,7 @@ P:NPC {
         { id = "h_again2", text = "Life is full of questions, and you will never answer them all." },
       },
       choices = {
-        { text = "Why should a warrior bother with lore?", next = "br_lore" },
+        { text = "What does a warrior gain from lore?", next = "br_lore" },
         { text = "What is the Test of Lore?", next = "test" },
         { text = "Where is Dor'danil?", next = "dordanil" },
         { text = "You blame everyone for the world's pain.", next = "blame" },
@@ -150,7 +150,7 @@ P:NPC {
     },
     blame = {
       big = true,
-      lines = { { id = "bl_default", text = "I do, because there is blame enough for everyone. The Forsaken and the orcs are not the only ones who have wounded Kalimdor and Lordaeron, and anyone who says otherwise is selling you something, most likely a goblin." } },
+      lines = { { id = "bl_default", text = "There is blame enough for everyone. The Forsaken and the orcs are not the only ones who have wounded Kalimdor and Lordaeron, and anyone who says otherwise is selling you something, most likely a goblin." } },
       choices = {
         { text = "Then the Horde must own its share.", next = "BACK", reply = "It must, and the strongest of us do. That is the beginning of wisdom.", fx = { align = { honor = 1 } } },
         { text = "The Horde did what it had to do.", next = "BACK", reply = "So does everyone, in their own telling. That is exactly the trouble.", fx = { align = { honor = -1 } } },
@@ -179,7 +179,7 @@ P:NPC {
     },
     shaman = {
       lines = {
-        { id = "shaman_d", text = "They do, and you will learn that weight yourself before long. The spirits of this pass carry every axe-stroke from Ashenvale down the tunnel to me, and a shaman who listens cannot choose to hear only the pleasant part." },
+        { id = "shaman_d", text = "You will learn that weight yourself before long. The spirits of this pass carry every axe-stroke from Ashenvale down the tunnel to me, and a shaman who listens cannot choose to hear only the pleasant part." },
       },
       choices = {
         { text = "I'd rather hear it all than be deaf.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -615,7 +615,7 @@ P:NPC {
         { id = "nzc_pay_l", narr = "He laughs too loudly and checks over his shoulder before he leans closer.", text = "Pay? Pal, I'm on commission, which is Venture talk for 'not much.' I get a cut of every helm I sell, minus the rent on this platform, minus the fee for haulin' crates, minus the fine for the time I sneezed during inspection. Some months I owe them money just for showin' up." },
       },
       choices = {
-        { text = "Why not quit and work somewhere else?", next = "nzc_quit" },
+        { text = "Have you thought about quitting?", next = "nzc_quit" },
         { text = "Who checks up on you out here?", next = "nzc_boss" },
         { text = "You signed the contract. Keep your word.", next = "nzc_word", fx = { align = { honor = 1 } } },
         { text = "Skim a little off the top. They'd never notice.", next = "nzc_skim", fx = { align = { honor = -1 } } },
@@ -664,7 +664,7 @@ P:NPC {
       choices = {
         { text = "What does the Venture Company pay you for this?", next = "nzc_pay" },
         { text = "Show me your armour.", next = "BUSINESS" },
-        { text = "Why sell armour on a waterwheel?", next = "wheel" },
+        { text = "Armour, sold from a waterwheel? Whose idea was that?", next = "wheel" },
         { text = "You seem on edge, Nizzik.", next = "edge" },
         { text = "What is the wheel for?", next = "pool" },
         { text = "If this wheel came down, where would you go?", next = "down", when = { faction = "Horde" } },
@@ -677,7 +677,7 @@ P:NPC {
     w5_flinch = {
       lines = { { id = "w5_flinch_l", text = "'Cause the last fella who had this platform is somewhere at the bottom of Cragpool, pal. A strut went, the wheel lurched, and splash. The Company sent me up the next morning with his stock and his apron. The apron still smells like him." } },
       choices = {
-        { text = "Why take the job, knowing that?", next = "w5_flinch2" },
+        { text = "And you took the job anyway, knowing that?", next = "w5_flinch2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
         { id = "wheel_d", text = "On account of I asked the supervisor for a transfer, pal. I meant a transfer to Ratchet. He's got a sense of humour, Wrenchwhistle, it's the only thing about him that ain't made of iron." },
       },
       choices = {
-        { text = "Why did you want a transfer?", next = "wheel_transfer" },
+        { text = "What made you ask for a transfer?", next = "wheel_transfer" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

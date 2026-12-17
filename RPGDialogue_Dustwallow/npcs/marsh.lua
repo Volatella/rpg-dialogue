@@ -32,7 +32,7 @@ P:NPC {
       big = true,
       lines = { { id = "tbw_default", text = "I want you to have touched every piece, that's why. A wand is a little vessel that holds a mage's spare breath, and it learns the hand that gathered it. Jade holds the charge, a lightning-struck bramble gives it a spark, and an old book tells me how to bind the two without blowing my roof off." } },
       choices = {
-        { text = "Gathering it myself is the honest way.", next = "BACK", reply = "It is, dear, and you'll be able to say so in every tavern in the Alliance, which is half the pleasure of it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Gathering it myself is the honest way.", next = "BACK", reply = "The honest way, dear, and you'll be able to say so in every tavern in the Alliance, which is half the pleasure of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A wand's a tool. I'd sooner buy one and save the bother.", next = "BACK", reply = "Then Ardwyn Cailen in Stormwind will sell you a very polite one, and you'll never know what you missed.", fx = { align = { honor = -1 } } },
         { text = "Which old book?", next = "tb_book" },
       },
@@ -141,10 +141,10 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I think the spirits were here long before the mana pooled, and they put up with it the way neighbors put up with a noisy house. The ogres and the dragons disturb them far more than I ever could." } },
+      lines = { { id = "xhsham_default", text = "The spirits were here long before the mana pooled, and they put up with it the way neighbors put up with a noisy house. The ogres and the dragons disturb them far more than I ever could." } },
       choices = {
         { text = "Then be a quiet neighbor, Tabetha. The spirits deserve that.", next = "BACK", reply = "I try, and I like to think they've noticed. It's the ogres they ought to be complaining about.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The spirits can adapt. Your research matters more.", next = "BACK", reply = "Spoken like a Kirin Tor apprentice, and I'll take it as a compliment. Still, I'll keep my voice down, just in case.", fx = { align = { honor = -1 } } },
+        { text = "The spirits can adapt. Your research matters more.", next = "BACK", reply = "A very Kirin Tor thing to say, and I'll take it as a compliment. Still, I'll keep my voice down, just in case.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Tabetha?", next = "BACK" },
       },
     },
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Not as much as living in Theramore did, with everyone wanting a spell for this and a ward for that. The marsh is lonely, true, but the loneliness is quiet, and out here I can finally hear myself think." } },
       choices = {
         { text = "Theramore needs mages like you, Tabetha, not hermits.", next = "BACK", reply = "Maybe it does, and the Lady would agree with you. But I serve it better from here, I think.", fx = { align = { order = 1 } } },
-        { text = "Good for you. The wild suits a free mind.", next = "BACK", reply = "It does, and I'm glad someone understands. Come back if you ever need a quiet place to think.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good for you. The wild suits a free mind.", next = "BACK", reply = "I'm glad someone understands. Come back if you ever need a quiet place to think.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you, Tabetha.", next = "BACK" },
       },
     },
@@ -269,7 +269,7 @@ P:NPC {
         { text = "Doesn't living alone in this swamp weigh on you, Tabetha?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "A mage in this swamp hardly needs a warrior, I'd think.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What should a hunter watch for in the southern marsh?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why do people think you're up to something, Tabetha?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What do people suspect you of, Tabetha?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Why must I gather a wand's makings myself?", next = "tb_wand", when = { class = "MAGE", minLevel = 26 } },
         { text = "Who is Magus Tirth, and how did he lose your book?", next = "tb_tirth", when = { any = { { questActive = TODO_QUEST("Hidden Secrets") }, { questActive = TODO_QUEST("Rituals of Power") }, { questDone = TODO_QUEST("Hidden Secrets") } } } },
         { text = "The Scarlet Crusade has the book in their library.", next = "tb_scarlet", when = { questActive = TODO_QUEST("Rituals of Power") } },
@@ -308,7 +308,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Some say a mage should serve the city that shelters her, but I've found I serve better from out here, where no one tells me how." } },
-      choices = { { text = "Every hand matters. Theramore needs its mages.", next = "BACK", reply = "It does, and I'll answer when she calls, I promise. I just answer from a little further off than most.", fx = { affinity = 1, align = { order = 1 } } }, { text = "You owe nobody your solitude. Stay out here.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
+      choices = { { text = "Every hand matters. Theramore needs its mages.", next = "BACK", reply = "I'll answer when she calls, I promise. I just answer from a little further off than most.", fx = { affinity = 1, align = { order = 1 } } }, { text = "You owe nobody your solitude. Stay out here.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -350,7 +350,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "They might, or they might just stare long enough for you to leave. Nobody in Theramore listens to old Jarl, and nobody there would listen to you either, so we've got that in common, you and me." } },
       choices = {
         { text = "I'll keep the peace and stay clear of Theramore.", next = "BACK", reply = "That's the sensible thing, and I'll not tell anyone you were here. Nobody listens to old Jarl anyway.", fx = { align = { order = 1 } } },
-        { text = "Let them try. I'll answer any blade.", next = "BACK", reply = "You'll be answering a great many of them, I'd wager. Sit on my porch a while, and let them forget you.", fx = { align = { order = -1 } } },
+        { text = "Let them try. I'll answer any blade.", next = "BACK", reply = "A great many of them will want answering, I'd wager. Sit on my porch a while, and let them forget you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -371,7 +371,7 @@ P:NPC {
       },
       choices = {
         { text = "Whatever lurks out here, Theramore should hear about it.", next = "BACK", reply = "It should, but they'll not listen to old Jarl. Tell them yourself, and maybe they'll hear it.", fx = { align = { order = 1 } } },
-        { text = "What a man does off the road is his own business.", next = "BACK", reply = "It is, until he's carrying something he shouldn't. Mind your own business, then, but keep your eyes open.", fx = { align = { order = -1 } } },
+        { text = "What a man does off the road is his own business.", next = "BACK", reply = "Until he's carrying something he shouldn't. Mind your own business, then, but keep your eyes open.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -388,7 +388,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "There are lights over the water at night and voices where nobody's standing, and the Theramore lot call me mad for mentioning it. I've lived here longer than they have, so I'll trust my own eyes over their sneers any day." } },
       choices = {
-        { text = "Trust your eyes, Jarl. The marsh shows you true.", next = "BACK", reply = "It does, if you watch it long enough. Thank you for not laughing at me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Trust your eyes, Jarl. The marsh shows you true.", next = "BACK", reply = "If you watch it long enough. Thank you for not laughing at me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Lights and voices? The marsh water's gone to your head.", next = "BACK", reply = "The Theramore lot say the same, and they've been here half as long. Suit yourself, but watch the water at night.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -418,7 +418,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they went looking for power they couldn't handle. Fools.", next = "BACK", reply = "They did, and the dragons don't forgive greed. I've stopped warning them.", fx = { align = { order = 1 } } },
-        { text = "They knew the risk. Power is worth the risk.", next = "BACK", reply = "It is, and they paid for it. I just wish they'd not walk past my porch on the way.", fx = { align = { order = -1 } } },
+        { text = "They knew the risk. Power is worth the risk.", next = "BACK", reply = "They paid for it. I just wish they'd not walk past my porch on the way.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -473,7 +473,7 @@ P:NPC {
         { text = "I've seen strange lights over the water out here.", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
         { text = "What moves out in the swamp lately, Jarl?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What have you seen in the swamp?", next = "b1_1" },
-        { text = "Why live out here?", next = "b2_1" },
+        { text = "What brought you out to the marsh?", next = "b2_1" },
         { text = "Do you trust Theramore?", next = "b3_1" },
         { text = "Theramore's people aren't all bad.", next = "x_1", when = { race = "Human" } },
         { text = "Why not move into Theramore?", next = "s_1" },
@@ -482,7 +482,7 @@ P:NPC {
         { text = "What have you seen pass by your house, Jarl?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Heavy boots seem no great problem in the marsh, Jarl.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What have you tracked out in the marsh, Jarl?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why don't Theramore's paladins come out to the marsh, Jarl?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
+        { text = "Do Theramore's paladins ever come out to the marsh, Jarl?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
         { text = "Not much gets past you out here, Jarl.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Would Theramore's paladins really strike me down, Jarl?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Farewell.", next = "END" },
@@ -669,7 +669,7 @@ P:NPC {
         { text = "Can an ogre really change?", next = "s_1" },
         { text = "Do ogres use magic to rule each other, Ogron?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Why does my magic smell like the ogre magi, Ogron?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why did you leave your clan's ways behind, Ogron?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "You left your clan's ways behind, Ogron?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do the soldiers of Theramore treat you fairly, Ogron?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
         { text = "I'd guess ogres fight like warriors, Ogron.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What do you hunt in the marsh, Ogron?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -760,7 +760,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Mostly it hides the road, and whoever's on it, which is the trouble. Since the inn burned, every shape in the fog looks like a Horde raider to my lads, and I'm the one who tells them it's only a heron." } },
       choices = {
-        { text = "Shooting at shapes in fog is how wars start.", next = "BACK", reply = "It is, and I tell my lads that every night. A heron's no Horde raider, however big it looks in the fog.", fx = { align = { honor = 1 } } },
+        { text = "Shooting at shapes in fog is how wars start.", next = "BACK", reply = "I tell my lads that every night. A heron's no Horde raider, however big it looks in the fog.", fx = { align = { honor = 1 } } },
         { text = "Better a dead heron than a dead guard.", next = "BACK", reply = "Can't fault you, and my lads would cheer you for it. Still, a dead heron is a waste of an arrow.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -796,7 +796,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "It's the Lady's peace, and I'll hold it because she asked, though every time an orc rides past Sentry Point my hand goes to my sword without asking me. Some days I think the peace is the hardest duty in Theramore." } },
       choices = {
-        { text = "Orders are orders. Hold the peace, even when it chafes.", next = "BACK", reply = "They are, and I'll hold it, chafing or not. The Lady asked, and I'm a soldier.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders. Hold the peace, even when it chafes.", next = "BACK", reply = "Chafing or not, I'll hold it. The Lady asked, and I'm a soldier.", fx = { align = { order = 1 } } },
         { text = "The peace is only paper. Trust your sword hand.", next = "BACK", reply = "Maybe it is, but it's the Lady's paper, and I'll hold it. My sword hand will just have to wait.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -808,7 +808,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Raptors, mostly, and Horde scouts, and fewer travellers than ought to come down this road, and you've brought something I'll have to put in my report. I keep my orders and I watch the north, and I'll write down that demon of yours like everything else, though I'll leave out how it looked at me." },
       },
       choices = {
-        { text = "Good. Orders are what keep a post like this alive.", next = "BACK", reply = "They do, and I'll keep to them as long as I'm here. Somebody's got to watch the north.", fx = { align = { order = 1 } } },
+        { text = "Good. Orders are what keep a post like this alive.", next = "BACK", reply = "I'll keep to them as long as I'm here. Somebody's got to watch the north.", fx = { align = { order = 1 } } },
         { text = "Maybe you should ask. Orders aren't everything.", next = "BACK", reply = "Maybe I should, and maybe I'd not like the answers. I'll keep my head down and my eyes on the road.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -838,7 +838,7 @@ P:NPC {
         { text = "Lonely posts make soft soldiers.", next = "x_1", when = { class = "WARRIOR" } },
         { text = "Should Theramore make peace with the Horde?", next = "s_1" },
         { text = "How hard is it to slip past Sentry Point, Hendel?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why does Sentry Point need a ward, Hendel?", next = "xmage", when = { class = "MAGE" } },
+        { text = "What's the trouble at Sentry Point, Hendel?", next = "xmage", when = { class = "MAGE" } },
         { text = "What's coming up the northern road lately, Private?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Does keeping the peace with the Horde sit well with you?", next = "xapala", when = { class = "PALADIN" } },
         { text = "The raptors seem to be closing in on Sentry Point.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -1063,7 +1063,7 @@ P:NPC {
         { text = "I'm strong enough to fight for you.", next = "x_1", when = { class = "WARRIOR" } },
         { text = "Should the Stonemaul serve the Horde?", next = "s_1" },
         { text = "Do you trust Draz'Zilb's magic, Overlord?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why would you want a demon, Overlord? They bite their masters.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "What would you do with a demon, Overlord? They bite their masters.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "What does the overlord like to hunt, then?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "A shining dead thing seems to scare Mok'Morokk.", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Onyxia is dead, Overlord. Your chief is avenged.", next = "xcl_ony", when = { cleared = "Onyxia's Lair" } },
@@ -1155,7 +1155,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The Stonemaul value whatever won the last fight, and for an ogre that is usually strength, hence the size of the overlord's chair. I have found that wits only earn respect when they arrive standing behind a large club, so I keep several large friends." } },
       choices = {
-        { text = "Strength should serve wise counsel, not the other way round.", next = "BACK", reply = "Spoken like an advisor, and I could not have put it better. Do not say so near the overlord, however.", fx = { align = { order = 1 } } },
+        { text = "Strength should serve wise counsel, not the other way round.", next = "BACK", reply = "I could not have put it better myself. Do not say so near the overlord, however.", fx = { align = { order = 1 } } },
         { text = "Strength rules, and wits should know their place.", next = "BACK", reply = "Ah, the ogre view, from someone who is not an ogre. You would fit in well at the overlord's table, small one.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1202,7 +1202,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every advisor keeps ears in the village, because the overlord's moods change faster than the weather over the marsh. Nazeer and I share what we learn about Theramore, and we each keep a little back, which is how friends in the Horde stay friends." } },
       choices = {
-        { text = "Keep your secrets. A wise advisor always holds something back.", next = "BACK", reply = "Spoken like a true advisor, small one. Keep a little back, and you will always have something to trade.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Keep your secrets. A wise advisor always holds something back.", next = "BACK", reply = "You learn quickly, small one. Keep a little back, and you will always have something to trade.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Share everything with your allies. Secrets rot alliances.", next = "BACK", reply = "A noble idea, and an expensive one. I share most things, and keep a little, and the alliance holds.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind, Draz'Zilb.", next = "BACK" },
       },
@@ -1236,7 +1236,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Draz'Zilb hears you, small one. Ask your next question and be clever about it." }, { id = "h_again2", text = "I shall answer if I can." } },
       choices = {
-        { text = "Why did shamans make the Stonemaul trust the orcs?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
+        { text = "How did the shamans win the Stonemaul's trust?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "What do the Stonemaul need most, Draz'Zilb?", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
         { text = "The swamp must still feel the black dragons, Draz'Zilb.", next = "druid_q", when = { class = "DRUID" } },
         { text = "Tell me about Brackenwall.", next = "b1_1" },

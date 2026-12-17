@@ -44,7 +44,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "You'll want to talk to Fanorran or Eleyna, depending on which, and I'll walk you over myself if you like. Most people don't know what they want until someone asks them." },
+        { id = "x5_ask2_default", text = "Fanorran or Eleyna is who you want, depending on which, and I'll walk you over myself if you like. Most people don't know what they want until someone asks them." },
       },
       choices = {
         { text = "Thank you, Sylassa. That helps.", next = "BACK" },
@@ -127,7 +127,7 @@ P:NPC {
         { id = "kt_default", text = "Harsh, perhaps, but a craft done well takes a lifetime even for us, and we have long lifetimes. Better two crafts mastered than six half-learned, I think." },
       },
       choices = {
-        { text = "Mastery takes focus. You're right.", next = "BACK", reply = "It does, and I am glad you see it, for most of the young ones do not. Choose well, and give your two crafts your whole heart.", fx = { align = { order = 1 } } },
+        { text = "Mastery takes focus. You're right.", next = "BACK", reply = "I am glad you see it, for most of the young ones do not. Choose well, and give your two crafts your whole heart.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn a little of everything.", next = "BACK", reply = "A little of everything, and mastery of nothing; many humans make that choice. I would rather you mastered something.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
         { id = "h_visitor", when = { race = { "Human", "Dwarf", "Gnome" } }, text = "You're not from Teldrassil, are you? Then everything here is new to you, and I envy you that, because I remember when it was all new to me too." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I could talk about plants all night, and often do." },
+        { id = "h_again", text = "I could talk about plants all night, and often do." },
         { id = "h_again2", text = "Is there another leaf you want to know the name of? I have learned most of them now." },
         { id = "h_again3", text = "Another question? The silverleaf won't mind waiting." },
       },
@@ -280,7 +280,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll pick only what I need.", next = "BACK", reply = "Every grove on Teldrassil will welcome you for that, and the plants will grow back stronger. Come, and I will show you how.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Plants grow back. I'll take what I find.", next = "BACK", reply = "They do, if you leave the roots, and they do not if you do not. Teldrassil is still young, and every plant counts.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Plants grow back. I'll take what I find.", next = "BACK", reply = "If you leave the roots, and not if you do not. Teldrassil is still young, and every plant counts.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "What do you mean, still learning how to grow?", next = "harm_young" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -326,7 +326,7 @@ P:NPC {
     },
     fond = {
       lines = {
-        { id = "fo_default", text = "They are, a little! I've watched these patches since the first seeds took, and I know which silverleaf sulks in the rain and which peacebloom always flowers first. You'd be fond of them too, if you'd sat with them as long as I have." },
+        { id = "fo_default", text = "A little, I confess! I've watched these patches since the first seeds took, and I know which silverleaf sulks in the rain and which peacebloom always flowers first. You'd be fond of them too, if you'd sat with them as long as I have." },
       },
       choices = {
         { text = "They're just plants, Eleyna.", next = "fond_just" },
@@ -404,7 +404,7 @@ P:NPC {
         { text = "Train me.", next = "BUSINESS" },
         { text = "I'd like to buy from you.", next = "BUSINESS" },
         { text = "Is there any ore on Teldrassil?", next = "ore" },
-        { text = "Why would a kaldorei take up mining?", next = "why" },
+        { text = "A kaldorei miner? I didn't think your people dug.", next = "why" },
         { text = "What does a new miner need?", next = "kit" },
         { text = "You don't seem very happy here.", next = "gloomy" },
         { text = "A dwarf could teach you a thing or two.", next = "dwarf", when = { race = "Dwarf" } },
@@ -446,7 +446,7 @@ P:NPC {
         { id = "wy_default", text = "A Sentinel's glaive is made of metal, and someone has to find the metal. Many of my people think digging into the earth is a wound. I understand them, but I think a careful wound can be a kind of respect." },
       },
       choices = {
-        { text = "The earth's gifts are there to be used.", next = "BACK", reply = "They are, and I am glad someone says it without blushing. A Sentinel cannot fight with a bare hand.", fx = { align = { light = -1 } } },
+        { text = "The earth's gifts are there to be used.", next = "BACK", reply = "Finally, someone who says it without blushing. A Sentinel cannot fight with a bare hand.", fx = { align = { light = -1 } } },
         { text = "Then we should take as little as we can.", next = "BACK", reply = "We should, and I try to, though the Sentinels always want more. Take only what you need, and fill the hole behind you.", fx = { align = { light = 1 } } },
         { text = "Do the others think less of you for it?", next = "why_others" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -640,7 +640,7 @@ P:NPC {
         { id = "bs_default", text = "Of a sort, tough and leathery under the hair, though I'd not wear it next to my skin. The webwood in the Shadowthread Cave have grown fat and bold this year, and Ilthalaine wants them thinned, so you'll have plenty of practice." },
       },
       choices = {
-        { text = "Why have they grown so bold?", next = "beasts_why" },
+        { text = "They've grown bold. What changed?", next = "beasts_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

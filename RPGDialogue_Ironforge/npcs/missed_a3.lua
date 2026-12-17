@@ -57,7 +57,7 @@ P:NPC {
       },
     },
     gw_gi_tin = {
-      lines = { { id = "gw_gi_tin_l", narr = "He sighs into his beard.", text = "They do, for a week, until the paint chips and the spring snaps. Then the tin goes in the fire-bucket, and the wee wooden ram comes out from under the bed again. I've learned tae be patient, {g:lad|lass}, for pine outlasts tin." } },
+      lines = { { id = "gw_gi_tin_l", narr = "He sighs into his beard.", text = "For a week, aye, until the paint chips and the spring snaps. Then the tin goes in the fire-bucket, and the wee wooden ram comes out from under the bed again. I've learned tae be patient, {g:lad|lass}, for pine outlasts tin." } },
       choices = {
         { text = "Pine outlasts tin. I'll remember that.", next = "BACK", reply = "See that ye do, and tell yer own bairns someday." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "d0wh_default", text = "In the homes, mostly, round a family hearth wi' the doors left open tae the neighbours. The clans used tae dress the great tree in the Commons together, and now the goblins have hung their own beside it, wi' price tags on the boughs." } },
       choices = {
         { text = "Who still keeps it properly?", next = "d0_where_who" },
-        { text = "A tree with price tags is still a tree.", next = "BACK", reply = "Spoken like a goblin's best customer. Ye'll see it differently when ye've kept a few feasts yerself." },
+        { text = "A tree with price tags is still a tree.", next = "BACK", reply = "Ha! Ye sound like a goblin's best customer. Ye'll see it differently when ye've kept a few feasts yerself." },
       },
     },
     d0_where_who = {
@@ -247,7 +247,7 @@ P:NPC {
       },
     },
     d0_noise = {
-      lines = { { id = "d0no_default", text = "It is, but you stop hearing it after a month, and the heat cures a hide in half the time it takes anywhere else. The only real trouble is the soot, which gets into the wax, so I keep my thread in a tin with a lid." } },
+      lines = { { id = "d0no_default", text = "You stop hearing it after a month, and the heat cures a hide in half the time it takes anywhere else. The only real trouble is the soot, which gets into the wax, so I keep my thread in a tin with a lid." } },
       choices = {
         { text = "Do you remember the workshops in Gnomeregan?", next = "d0_noise_home" },
         { text = "Our workshops at home were never this loud.", next = "d0_noise_home", when = { race = "Gnome" } },
@@ -512,7 +512,7 @@ P:NPC {
         { id = "q4_kin2_l", text = "Full tae the rafters, wi' gnome families who've nowhere else since Gnomeregan, an' adventurers who snore in more languages than I knew existed. The innkeeper never turns a gnome away, coin or nae coin, an' I've stopped arguin' wi' her about it, because she's right." },
       },
       choices = {
-        { text = "That's a generous house.", next = "BACK", reply = "It is, an' it's the Firebrew way. Mind, the generosity stops at the taps, so drink up an' pay up." },
+        { text = "That's a generous house.", next = "BACK", reply = "That's the Firebrew way. Mind, the generosity stops at the taps, so drink up an' pay up." },
         { text = "Charity doesn't pay for barrels.", next = "BACK", reply = "Nae, but the adventurers do, an' they pay twice for the privilege of snorin'." },
       },
     },
@@ -762,7 +762,7 @@ P:NPC {
         { id = "xho_default", text = "Aye, three times. The last one was a fire wand some mage brought back for trade, and it took the hair off my left arm. It grew back. I sell that same mage's wands to this day." },
       },
       choices = {
-        { text = "Why would you keep trading with him?", next = "xh_off2" },
+        { text = "You still trade with him, after that?", next = "xh_off2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -891,7 +891,7 @@ P:NPC {
       choices = {
         { text = "A blade sold in the dark should still be sold honestly.", next = "BACK", reply = "It should, and down here it's the one thing that keeps a shop open longer than a season.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Down here nobody asks questions, so nobody needs the truth.", next = "BACK", reply = "Nobody asks, aye, but everybody remembers, and the Circle remembers longest of all.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why keep shop in the Forlorn Cavern?", next = "cavern" },
+        { text = "What made you set up shop in the Forlorn Cavern?", next = "cavern" },
         { text = "Your blades are very plain.", next = "plain" },
         { text = "How do you bear Binny's improvements?", next = "binny" },
         { text = "Who taught you to forge?", next = "xj_taught" },

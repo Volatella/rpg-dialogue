@@ -126,8 +126,8 @@ P:NPC {
         { id = "xmage_default", text = "We do not, because the wind answers us as a friend and not as a tool, and I would rather not say more of our ways than that. The Horde's mages have been kind to us, though, and I would only ask that you be careful with fire on these plains, which we owe to the tauren." },
       },
       choices = {
-        { text = "I'll be careful, Elder. Mulgore is the tauren's gift to you.", next = "BACK", reply = "It is, and I am grateful you see it so. The tauren have been patient with us, and I would not have them regret it.", fx = { align = { order = 1 } } },
-        { text = "My magic is my own affair, Elder.", next = "BACK", reply = "It is, and I would never ask you to change it. I only ask about the fire, because the grass here is not ours to burn.", fx = { align = { order = -1 } } },
+        { text = "I'll be careful, Elder. Mulgore is the tauren's gift to you.", next = "BACK", reply = "I am grateful you see it so. The tauren have been patient with us, and I would not have them regret it.", fx = { align = { order = 1 } } },
+        { text = "My magic is my own affair, Elder.", next = "BACK", reply = "Your own, and I would never ask you to change it. I only ask about the fire, because the grass here is not ours to burn.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
@@ -156,7 +156,7 @@ P:NPC {
         { id = "h_windshaper", when = { origin = "skyborne_windshaper" }, text = "You passed the trials and took the sapta before we left the isle, and you came down with us anyway. The winds that sheltered us are gone, but Gev'rek is full of people who swore to them, and you're one of the few who still says the oath aloud." },
       },
       choices = {
-        { text = "Why did your people leave their home?", next = "skywall" },
+        { text = "Tell me how your people came to leave their home.", next = "skywall" },
         { text = "What do the Windshapers believe?", next = "believe" },
         { text = "Did all your people come to the Horde?", next = "order" },
         { text = "I've begun the trials, Elder. The elements answer me.", next = "shaman", when = { race = "Skyborne", class = "SHAMAN" } },
@@ -213,7 +213,7 @@ P:NPC {
     },
     druid = {
       lines = {
-        { id = "dr_default", text = "It does, a little, and I won't hide it. The elements raised you, but something in you answers the green as well, and the tauren druids here will understand that part better than I can." },
+        { id = "dr_default", text = "A little, and I won't hide it. The elements raised you, but something in you answers the green as well, and the tauren druids here will understand that part better than I can." },
         { id = "dr_nightclaw", when = { origin = "skyborne_nightclaw" },
           text = "Nightclaw, from Shadowgale. They kept to themselves on the isle, and you'll be tempted to do the same here, so don't. The Horde trusts what it can see." },
       },
@@ -310,7 +310,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think the winds carry you well, {name}, and they do not carry everyone so kindly. The spirits around Gev'rek have grown easy in your presence." },
+      { id = "rg_1", text = "The winds carry you well, {name}, and they do not carry everyone so kindly. The spirits around Gev'rek have grown easy in your presence." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have helped my people find their footing on the ground below the sky, and we owe you more than words. I will not forget it." },
       { id = "rg_3", when = { fondness = "tone" }, text = "You speak to me with courtesy, and that means much to a people who are still strangers here. Thank you for it." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You keep faith with your oaths, and the elements respect such constancy. So do I, for my people live by our debt to the wind." },
@@ -340,7 +340,7 @@ P:NPC {
       { id = "fv_2", text = "If you see grey robes anywhere in Mulgore, tell me at once. I would rather be warned of nothing than surprised by something." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}. You were among the first on the ground to welcome us, and the winds remember who held out a hand." },
+      { id = "fr_1", text = "Gladly, {name}. You were among the first on the ground to welcome us, and the winds remember who held out a hand." },
       { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You have given my people your help and your trust, and among the Windshapers that is how friendship is made. Winds be with you, friend." },
     },
     never_told = {
@@ -528,7 +528,7 @@ P:NPC {
       },
       choices = {
         { text = "The dead deserve their rest. I'll see it done.", next = "BACK",
-          reply = "Spoken like one who honors the ancestors, whoever your own may be. Go with the Earth Mother's strength, and come back to the fire when it is done.",
+          reply = "The ancestors hear that, whoever your own may be. Go with the Earth Mother's strength, and come back to the fire when it is done.",
           fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Bones are bones, elder. I'll do it for the living.", next = "BACK",
           reply = "Then do it for the living, and the dead will thank you whether you listen or not. The reason is yours; I only ask that the work be done well.",
@@ -579,7 +579,7 @@ P:NPC {
     -- Observation about the camp
     mu_camp = {
       lines = {
-        { id = "mu_ca_default", text = "It is, and you are not the first to say so. The Windshapers listen to the wind and the Ring listens to the earth, but the elements are one family, and so are those who hear them. Ayessa and I understand each other well enough." },
+        { id = "mu_ca_default", text = "An odd herd, and you are not the first to say so. The Windshapers listen to the wind and the Ring listens to the earth, but the elements are one family, and so are those who hear them. Ayessa and I understand each other well enough." },
       },
       choices = {
         { text = "What does Ayessa make of Mulgore?", next = "mu_ayessa" },

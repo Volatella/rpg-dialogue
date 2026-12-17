@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "You saw Stormwind burn. How was it rebuilt?", next = "os_rebuilt" },
         { text = "Lewis at Sentinel Hill sent me with this.", next = "lewis", when = { questActive = Q_IN } },
-        { text = "Why call the shop Limited Immunity?", next = "shop" },
+        { text = "Limited Immunity? What sort of name is that for a shop?", next = "shop" },
         { text = "You fought in the wars?", next = "war" },
         { text = "What did you do after the war?", next = "camps" },
         { text = "What do you make of the orcs today?", next = "horde" },
@@ -281,7 +281,7 @@ P:NPC {
         { id = "cc_default", text = "King Terenas taxed every kingdom in the Alliance to keep them fed and fenced, and Stormwind paid its share while its own walls were still rubble. Gilneas wouldn't pay and walked out, and I've never decided whether Greymane was a miser or the only one with sense." },
       },
       choices = {
-        { text = "The Alliance kept its word. That cost is worth paying.", next = "BACK", reply = "Spoken like someone who never paid it. I'd say the same, mind, if I hadn't watched Stormwind's masons go unpaid so the camps could be fed.", fx = { align = { order = 1 } } },
+        { text = "The Alliance kept its word. That cost is worth paying.", next = "BACK", reply = "Easy to say when you never paid it. I'd say the same, mind, if I hadn't watched Stormwind's masons go unpaid so the camps could be fed.", fx = { align = { order = 1 } } },
         { text = "Terenas bled the kingdoms white for a prison.", next = "BACK", reply = "White and bloodless, aye, and Gilneas said as much before they shut their gate on the rest of us. There's a reason the Alliance is half the size it was.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
 
     xrefugee = {
       lines = {
-        { id = "xr_default", text = "You'll have smelled the camps on the wind and heard the guards' horns at night. Your folk took us in when Stormwind burned, and we paid it back with soldiers and a fence. Tell me, what did your people make of the orcs behind that wire?" },
+        { id = "xr_default", text = "You must have smelled the camps on the wind and heard the guards' horns at night. Your folk took us in when Stormwind burned, and we paid it back with soldiers and a fence. Tell me, what did your people make of the orcs behind that wire?" },
       },
       choices = {
         { text = "We pitied them, behind the wire.", next = "BACK", reply = "Pity's cheap when there's wire between you and the thing you pity. Still, it's more than most of your neighbours spared them, I'd wager.", fx = { align = { light = 1 } } },
@@ -441,8 +441,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the sort who'd hold a line, and I don't say that of many. You look after your kit and you don't whine about the weight." },
-      { id = "rg_2", text = "I think you've got sense, which is rarer than courage, and you've got some of that too. The ones who come through my door with only courage, I fit for a coffin as much as a fight." },
+      { id = "rg_1", text = "You're the sort who'd hold a line, and I don't say that of many. You look after your kit and you don't whine about the weight." },
+      { id = "rg_2", text = "You've got sense, which is rarer than courage, and you've got some of that too. The ones who come through my door with only courage, I fit for a coffin as much as a fight." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done right by the Militia and right by me, and you never once asked for a discount for it. That's how I know you're honest." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep your post and follow your orders, even the daft ones, and that's what wins wars. Lothar's men were like that, and they're the reason any of us are standing." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You'd make a terrible soldier, {g:lad|lass}, for you'd never take an order you didn't like. But I've seen what you do with your freedom, and I can't fault it." },

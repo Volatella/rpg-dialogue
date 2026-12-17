@@ -64,7 +64,7 @@ P:NPC {
     prej_why = {
       lines = { { id = "prejwhy_default", text = "Alterac's nobles, or what's left of them, carrying Lord Perenolde's debts and a crowd of hired knives. They sold the Horde passage through their mountains in the war, and now they sell whatever they can steal out of Arathi." } },
       choices = {
-        { text = "Thieves or nobles, they answer to the law.", next = "BACK", reply = "They do, here, as long as Stromgarde has a captain left to swing it. Thank you for saying so.", fx = { align = { order = 1 } } },
+        { text = "Thieves or nobles, they answer to the law.", next = "BACK", reply = "Here they do, as long as Stromgarde has a captain left to swing it. Thank you for saying so.", fx = { align = { order = 1 } } },
         { text = "The law failed Alterac long before anyone there took up a knife.", next = "BACK", reply = "Perhaps it did, but my lookouts didn't fail anyone, and they're dead all the same. I'll judge the knife, not the reason.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
@@ -196,7 +196,7 @@ P:NPC {
           reply = "Then tell them so in Darnassus, kaldorei, and tell them Stromgarde paid for the lesson.",
           fx = { align = { honor = 1 } } },
         { text = "Stromgarde's ruin is its own affair, Captain.", next = "BACK",
-          reply = "It is, and Stromgarde once said the same of Lordaeron's troubles, which is how we came to be alone. Mind it doesn't come round to you.",
+          reply = "Stromgarde once said the same of Lordaeron's troubles, which is how we came to be alone. Mind it doesn't come round to you.",
           fx = { align = { honor = -1 } } },
         { text = "Then don't judge our pride more harshly than your own.", tag = "Persuade", next = "ni_xnelf_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { questDone = TODO_QUEST("Stromgarde Badges") } } } },
@@ -341,7 +341,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Keep it brief. Refuge Pointe doesn't run itself." }, { id = "h_again2", text = "The tent can wait, though the hills can't." } },
       choices = {
-        { text = "Why do the Witherbark know these hills so well, Captain?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "How do the Witherbark know these hills so well, Captain?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why not leave and regroup?", next = "leave" },
         { text = "The keep doesn't seem to be in Stromgarde's hands.", next = "keep" },
         { text = "Who are the Syndicate?", next = "syndicate" },
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take them back their way: knives in the dark.", next = "BACK", reply = "Their way, then, and I'll not ask about it in my report. Bring the badges home.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll get the badges, and I'll do it cleanly.", next = "BACK", reply = "Clean, then, and quiet, and I'll write it as a scouting patrol. Thank you.", fx = { affinity = 2, align = { honor = 1 }, standing = { refuge_pointe = 1 } } },
-        { text = "Why do the badges matter so much?", next = "syndicate_badges" },
+        { text = "What do they want with the badges?", next = "syndicate_badges" },
       },
     },
     xhunter = {
@@ -495,7 +495,7 @@ P:NPC {
           text = "A dwarf with a rifle and a beast, and Ironforge's eyes, I hope. My scouts went to Northfold last week and only one came back, so look sharp for Witherbark on the ridges." },
       },
       choices = {
-        { text = "Why the Horde's riders?", next = "hammerfall" },
+        { text = "And the Horde's riders?", next = "hammerfall" },
         { text = "I'll bring you a map.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -603,7 +603,7 @@ P:NPC {
       { id = "am_tone", when = { grudge = "tone" }, text = "Speak to me like a soldier, plainly and to the point, and we'll start again from there." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a passing sellsword who'll leave the highlands to the ogres the moment the pay runs dry. I've met a hundred like you." },
+      { id = "sp1", text = "A passing sellsword, that's all you are, and you'll leave the highlands to the ogres the moment the pay runs dry. I've met a hundred like you." },
       { id = "sp_prejud", when = { grudge = { worst = "prejudice" } }, text = "I think you're one bad night away from selling my patrol routes to the Syndicate, and I've told my sentries as much." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think Hammerfall sent you to count my swords. Go back and tell Drum Fel there are more of them than he hopes." },
     },
@@ -812,7 +812,7 @@ P:NPC {
         { id = "dfb_default", narr = "His jaw tightens, and he turns to look down the valley toward the old farms.", text = "War, the honest kind. The humans of Stromgarde sent their League of Arathor to take back the basin's mines and farms, and the Dark Lady's Defilers answered. Five places worth holding: the stables, the blacksmith, the farm, the mill and the mine. Whoever holds most, eats." },
       },
       choices = {
-        { text = "Why does the Horde care about farms?", next = "df_ba_why" },
+        { text = "What's the Horde's interest in farms?", next = "df_ba_why" },
         { text = "What are the Defilers like?", next = "df_ba_defilers" },
         { text = "Take it all. The humans had their chance.", next = "df_ba_take", fx = { align = { honor = -1 } } },
         { text = "Fight hard, but fight clean. It's still honor.", next = "df_ba_clean", fx = { align = { honor = 1 } } },
@@ -1039,7 +1039,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are a strong {class}, and you fight for the Horde without asking what it pays. Hammerfall needs more like you." },
+      { id = "rg_1", text = "You are a strong {class}, and you fight for the Horde without asking what it pays. Hammerfall needs more like you." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have bled against the Witherbark and the Boulderfist for Hammerfall, and my grunts speak your name with respect. That is worth more than any medal." },
       { id = "rg_orc", when = { race = "Orc" }, text = "You are of my blood, and you carry yourself like an orc who remembers the camps. Hammerfall is your home whenever you need it." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You fight with honor and you keep your word, as the Warchief taught us. Doomhammer would have been proud to have you in his ranks." },
@@ -1237,7 +1237,7 @@ P:NPC {
         { text = "I've met Nimboya, in Grom'gol.", next = "nimboya", when = { heardLine = "nimboya.h_default" } },
         { text = "I hear voices the loa don't send.", next = "xwarlock", when = { race = "Troll", class = "WARLOCK" } },
         { text = "I'd guess the Darkspear don't trust mages, Zengu.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why steal a human sword instead of forging your own?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
+        { text = "A human sword? Can't the trolls forge their own?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "I'd guess you'd trust a warrior to carry Trol'kalar, Zengu.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Should we use a troll-killing sword against trolls?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Does it amuse you that the Light now serves the Horde, Zengu?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -1260,7 +1260,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Darkspear trust whoever Vol'jin trust, and Vol'jin trust the Warchief, so here we be. Some of the young ones at Sen'jin learnin' fire now, and the old ones grumble, but the old ones always grumble." } },
       choices = {
         { text = "The old ways should make room for new ones.", next = "BACK", reply = "Ya, dat be what Vol'jin say too, and Zengu listen to Vol'jin. The old ones grumble, but they come round when they see it work.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "The old ones grumble for a reason. Listen to them.", next = "BACK", reply = "They do, mon, and Zengu listen to them too. But the world change faster than they do.", fx = { align = { order = 1 } } },
+        { text = "The old ones grumble for a reason. Listen to them.", next = "BACK", reply = "Zengu listen to them too, mon. But the world change faster than they do.", fx = { align = { order = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -1533,7 +1533,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The grunts notice less than they think, for a fort on the edge of the Highlands draws those who watch and those who are watched. I give them all the same bread and ask nothing, because a hearth that asks questions soon loses its guests." } },
       choices = {
-        { text = "Asking a guest nothing is the kind thing to do.", next = "BACK", reply = "I think so too, and the Earth Mother would agree. Whoever comes to my fire wet and tired gets a bowl first, and the questions can wait for morning.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Asking a guest nothing is the kind thing to do.", next = "BACK", reply = "The Earth Mother would agree. Whoever comes to my fire wet and tired gets a bowl first, and the questions can wait for morning.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some guests ought to be questioned, innkeeper.", next = "BACK", reply = "Perhaps, but not by me. I keep the hearth, and let the warriors keep the questions.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Adegwa.", next = "BACK" },
       },

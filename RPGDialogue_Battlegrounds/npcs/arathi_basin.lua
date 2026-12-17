@@ -53,7 +53,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening, though I'm watching the road while I do it." },
       },
       choices = {
-        { text = "Why is it called Trollbane Hall?", next = "hall" },
+        { text = "Who was Trollbane Hall named for?", next = "hall" },
         { text = "What are we fighting for out there?", next = "points" },
         { text = "You don't think much of the Defilers.", next = "defilers" },
         { text = "I was raised in Lordaeron, before the Plague.", next = "lordaeron", when = { race = "Human" } },
@@ -108,7 +108,7 @@ P:NPC {
     },
     points_st = {
       lines = {
-        { id = "ps_default", text = "Every fresh recruit says the same, and they're right, as far as it goes. The Stables are ours by morning most days, but a hall that only holds its doorstep loses the valley, so don't stop there." },
+        { id = "ps_default", text = "Right, as far as it goes. The Stables are ours by morning most days, but a hall that only holds its doorstep loses the valley, so don't stop there." },
       },
       choices = {
         { text = "Where next, then?", next = "points_def" },
@@ -270,7 +270,7 @@ P:NPC {
     },
     command_doubt = {
       lines = {
-        { id = "cd_default", text = "Spoken like someone who still has a heartbeat to lose. Keep your doubts away from the Den, {class}, for there are ears here that report to Undercity." },
+        { id = "cd_default", text = "You still have a heartbeat to lose, I see. Keep your doubts away from the Den, {class}, for there are ears here that report to Undercity." },
       },
       choices = { { text = "Noted. Something else.", next = "BACK" } },
     },
@@ -348,7 +348,7 @@ P:NPC {
 
     camps = {
       lines = {
-        { id = "ca_default", text = "They do, and Stromgarde's coin built half of them, which is why I'm glad of your company at the Den. Your people get their vengeance and mine get the graves, and the League gets nothing at all." },
+        { id = "ca_default", text = "And Stromgarde's coin built half of them, which is why I'm glad of your company at the Den. Your people get their vengeance and mine get the graves, and the League gets nothing at all." },
       },
       choices = { { text = "Lok'tar. Something else.", next = "BACK" } },
     },
@@ -419,7 +419,7 @@ P:NPC {
       },
       again = {
         { id = "xh_again2", text = "Back again? Then make it short; the ledger won't fill itself." },
-        { id = "h_again", text = "Anything else? Out with it; the ledger's three columns short and the riders keep coming." },
+        { id = "h_again", text = "Out with it; the ledger's three columns short and the riders keep coming." },
       },
       choices = {
         { text = "The League fights for Arathor's honour, not for plunder.", next = "BACK", reply = "That's the spirit of Stromgarde, and I'm glad someone still remembers it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -452,7 +452,7 @@ P:NPC {
     },
     mill = {
       lines = {
-        { id = "mi_default", text = "It is, because a good archer up there can see the Blacksmith and half the valley below it. Whoever holds the high ground has an easier day, so hold it, and don't jump off the edge unless you mean to." },
+        { id = "mi_default", text = "Vital, because a good archer up there can see the Blacksmith and half the valley below it. Whoever holds the high ground has an easier day, so hold it, and don't jump off the edge unless you mean to." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
@@ -465,7 +465,7 @@ P:NPC {
       lines = { { id = "xde_default", text = "Dead Lordaeronians digging up Arathor's barrows for their apothecaries, and calling it a war. Some of them might have been my neighbours once, and that's the part I try not to think about." } },
       choices = {
         { text = "Then give them no mercy. They chose the Dark Lady.", next = "BACK", reply = "Aye, that's what I tell the new lads, and it helps them sleep.", fx = { align = { light = -1 } } },
-        { text = "Pity them, even as you fight them.", next = "BACK", reply = "I do, quietly, and I'd thank you not to tell the men.", fx = { align = { light = 1 } } },
+        { text = "Pity them, even as you fight them.", next = "BACK", reply = "Quietly, and I'd thank you not to tell the men.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -677,11 +677,11 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I keep the basin's forge burning for the League, and every blade and horseshoe that goes out to the fight comes off this anvil. Hold the Blacksmith and we hold the steel, it's that simple." } },
       again = {
-        { id = "h_again", text = "Anything else? Be quick about it; the iron's cooling and I've three more horses waiting on shoes." },
+        { id = "h_again", text = "Be quick about it; the iron's cooling and I've three more horses waiting on shoes." },
         { id = "xh_again2", text = "Still here? Then pump the bellows while you talk, and earn your keep." },
       },
       choices = {
-        { text = "Why does the forge matter so much?", next = "forge" },
+        { text = "Does the forge matter more than the mine?", next = "forge" },
         { text = "The Defilers keep taking it from you.", next = "defilers" },
         { text = "Where did you learn your trade?", next = "xlearn" },
         { text = "What do you think of the League?", next = "xleague" },
@@ -716,7 +716,7 @@ P:NPC {
     xstrom = {
       lines = { { id = "xst_default", text = "If the League can hold this basin and keep the iron flowing, aye, I believe it. Galen Trollbane's line still holds part of the keep, and the rest of us mean to give them back the whole of it." } },
       choices = {
-        { text = "Stromgarde's line deserves its throne back.", next = "BACK", reply = "Spoken like a friend of Arathor. I'll mark your blade with the old crest.", fx = { align = { order = 1 } } },
+        { text = "Stromgarde's line deserves its throne back.", next = "BACK", reply = "A friend of Arathor, then. I'll mark your blade with the old crest.", fx = { align = { order = 1 } } },
         { text = "Old kingdoms die. Build something new instead.", next = "BACK", reply = "Something new, on Thoradin's land? You're not from round here, are you?", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -793,7 +793,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I look after the horses here at the Stables, and the League rides them out to every corner of the basin. It's not glorious work, but a knight without a horse is just a man in very heavy boots." } },
       again = {
-        { id = "h_again", text = "Anything else? The bay mare's stamping for her feed, and she sulks if I'm late with it." },
+        { id = "h_again", text = "The bay mare's stamping for her feed, and she sulks if I'm late with it." },
         { id = "xh_again2", text = "Oh, you're back. Mind the grey, she bites, though only people she likes." },
       },
       choices = {
@@ -926,7 +926,7 @@ P:NPC {
       },
       choices = {
         { text = "You remember your old life?", next = "past" },
-        { text = "Why do the Defilers want the basin?", next = "basin" },
+        { text = "What do the Defilers want with the basin?", next = "basin" },
         { text = "What do you make for the Defilers?", next = "xmake" },
         { text = "What do you think of the League's smith?", next = "xrival" },
         { text = "Do the orcs at Hammerfall trust your work?", next = "xorcs" },
@@ -1025,7 +1025,7 @@ P:NPC {
       lines = { { id = "q7_noise2_l", text = "Then I'd have a choice to make, and I'd rather you made it for me. Do I keep it breathing in a stall beside the dead, or hand it to the apothecaries so it can join the others?" } },
       choices = {
         { text = "Keep it breathing. Let something here stay alive.", next = "BACK", reply = "Then I'll find it hay, wherever hay comes from. I'd forgotten that sort of errand.", fx = { align = { light = 1 } } },
-        { text = "Give it to the apothecaries. A dead horse serves better.", next = "BACK", reply = "It does, and it won't grieve for anyone. I'll send word to the Society.", fx = { align = { light = -1 } } },
+        { text = "Give it to the apothecaries. A dead horse serves better.", next = "BACK", reply = "Dead horses don't grieve for anyone, true. I'll send word to the Society.", fx = { align = { light = -1 } } },
         { text = "That's yours to decide, not mine.", next = "BACK" },
       },
     },
@@ -1057,7 +1057,7 @@ P:NPC {
     },
     y_apple = {
       lines = {
-        { id = "y_y_apple", text = "I do, though he can't eat them anymore. He just holds them in his teeth until they rot. I think it makes him happy, or as close to happy as a dead horse gets." },
+        { id = "y_y_apple", text = "Every morning, though he can't eat them anymore. He just holds them in his teeth until they rot. I think it makes him happy, or as close to happy as a dead horse gets." },
         { id = "y_y_apple_v0", when = { class = "HUNTER" }, text = "I do, though he can't eat them. You're a hunter; you know beasts keep their habits. He holds them in his teeth until they rot." },
       },
       choices = {

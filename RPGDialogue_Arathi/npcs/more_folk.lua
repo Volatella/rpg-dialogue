@@ -83,7 +83,7 @@ P:NPC {
         { text = "What happened to your ships?", next = "ships" },
         { text = "You're a long way from Booty Bay.", next = "raiders" },
         { text = "What does a lookout see from here?", next = "lookout" },
-        { text = "Why do you speak of yourself like that?", next = "thirdperson" },
+        { text = "Do you always speak of yourself like that?", next = "thirdperson" },
         { text = "Someone sent me looking for the captain.", next = "captain", when = { questBefore = TODO_QUEST("Land Ho!") } },
         { text = "A good lookout would make a good hunter, Lolo.", next = "x_hunter", when = { class = "HUNTER" } },
         { text = "You call me tiny, Lolo. Look again.", next = "x_big", when = { race = { "Tauren", "Orc", "Troll" } } },
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about these goggles of yours.", next = "goggles" },
-        { text = "Why not go down for the gems yourself?", next = "swim", when = { ["not"] = { questDone = TODO_QUEST("Sunken Treasure") } } },
+        { text = "You won't go down for the gems yourself?", next = "swim", when = { ["not"] = { questDone = TODO_QUEST("Sunken Treasure") } } },
         { text = "How does a gnome end up with pirates?", next = "pirates" },
         { text = "What's in the cave up the hill?", next = "cave" },
         { text = "What happened to Gnomeregan, from your side?", next = "gnomeregan", when = { race = "Gnome" } },
@@ -491,7 +491,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening, soldier. Report." },
       },
       choices = {
-        { text = "Why does the Basin matter so much?", next = "basin" },
+        { text = "What's in the Basin that's worth all this?", next = "basin" },
         { text = "What do you need from me?", next = "work" },
         { text = "Tell me about the League of Arathor.", next = "league" },
         { text = "Wars are won by fighting, not by counting crates.", next = "crates" },
@@ -698,7 +698,7 @@ P:NPC {
         { id = "h_again2", text = "The dead are seldom interrupted, and I find I have grown used to it." },
       },
       choices = {
-        { text = "Why do the Forsaken care about Arathi?", next = "why" },
+        { text = "What does Arathi matter to the Forsaken?", next = "why" },
         { text = "What do you want from the Basin?", next = "work" },
         { text = "You work with Hammerfall's orcs?", next = "orcs" },
         { text = "Starving soldiers. Not a very honourable war.", next = "honour" },
@@ -734,7 +734,7 @@ P:NPC {
         { id = "wg_default", text = "There's history between the dead and everyone, stranger. The difference is that we remember all of it, and we have nothing better to do with our evenings than settle accounts." },
       },
       choices = {
-        { text = "Old debts are worth settling. Take the Basin.", next = "BACK", reply = "Spoken like one of us. I'll see the account closed, field by field.", fx = { align = { light = -1 } } },
+        { text = "Old debts are worth settling. Take the Basin.", next = "BACK", reply = "The Forsaken thank you. I'll see the account closed, field by field.", fx = { align = { light = -1 } } },
         { text = "Let the old grudges rest. Fight for what's ahead.", next = "BACK", reply = "Rest is for the living, and they waste it. Still, I'll grant there is more to win than revenge.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -834,7 +834,7 @@ P:NPC {
     hs_fa_record = {
       lines = { { id = "hs_fa_record_l", text = "Every piece. There's a column in my book for the first owner and a column for the next, and some helms have four names against them now. A Stromgarde lad named Corwin Bray carried the shield at the end of that rack, and he held the stables alone for a quarter of an hour." } },
       choices = {
-        { text = "Then his name is worth remembering.", next = "BACK", reply = "It is, and I say it aloud to whoever takes that shield next.", fx = { affinity = 1 } },
+        { text = "Then his name is worth remembering.", next = "BACK", reply = "I say it aloud to whoever takes that shield next.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -911,7 +911,7 @@ P:NPC {
     },
     basin_defilers = {
       lines = {
-        { id = "bd_default", text = "They do, and they've a supply officer of their own at Hammerfall, a dead clerk named Twing who counts as carefully as I do. I'm told he's good at it, and I take no comfort in that." },
+        { id = "bd_default", text = "Just as badly, and they've a supply officer of their own at Hammerfall, a dead clerk named Twing who counts as carefully as I do. I'm told he's good at it, and I take no comfort in that." },
       },
       choices = {
         { text = "An honest count is worth respecting, even over there.", next = "BACK" },
@@ -920,7 +920,7 @@ P:NPC {
     },
     ironforge = {
       lines = {
-        { id = "if_default", text = "It does, and good steel too, though it comes the long way over the Thandol Span and half of it arrives late. I've asked for a dwarf smith to be posted here, and Jannos tells me I should be grateful I've got one already." },
+        { id = "if_default", text = "Good steel too, though it comes the long way over the Thandol Span and half of it arrives late. I've asked for a dwarf smith to be posted here, and Jannos tells me I should be grateful I've got one already." },
       },
       choices = {
         { text = "One good dwarf smith is worth three wagons.", next = "BACK", fx = { affinity = 1 } },
@@ -1305,7 +1305,7 @@ P:NPC {
         { id = "w2_feast_l", text = "Boar, roasted whole over a pit, with the fat basted back on every hour until the skin cracks. We did it once, when the first wind rider landed here, and Drum Fel ate until he had to sit down." },
       },
       choices = {
-        { text = "Why not do it more often?", next = "w2_feast2" },
+        { text = "Couldn't you do it more often?", next = "w2_feast2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1399,7 +1399,7 @@ P:NPC {
         { text = "Do you have an apprentice, Slagg?", next = "sg_apprentice" },
         { text = "Teach me what you know.", next = "BUSINESS" },
         { text = "Buzzard? People eat buzzard?", next = "buzzard" },
-        { text = "Why should a warrior learn to cook?", next = "warrior" },
+        { text = "Does a warrior really need to cook?", next = "warrior" },
         { text = "Who eats at your fire?", next = "eaters" },
         { text = "Hammerfall has a heavy name for a small fort.", next = "hammerfall" },
         { text = "Were you in the internment camps, Slagg?", next = "camps", when = { race = "Orc" } },
@@ -1482,7 +1482,7 @@ P:NPC {
         { id = "w2_cut_l", text = "Boar shoulder. It is tough, so the warriors think it is cheap meat, and they leave it to me. Slow it over a low fire and it falls off the bone, but do not tell Slagg I said so." },
       },
       choices = {
-        { text = "Why keep it from Slagg?", next = "w2_cut2" },
+        { text = "You're keeping it from Slagg?", next = "w2_cut2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1670,7 +1670,7 @@ P:NPC {
         { id = "h_again3", text = "Something more? Fine, but if it costs money, the answer's no." },
       },
       choices = {
-        { text = "Why do the charts matter so much?", next = "charts" },
+        { text = "What's in those charts that matters so much?", next = "charts" },
         { text = "A temple in the reef. That's no accident.", next = "temple" },
         { text = "What does a first mate do with no ship moving?", next = "mate" },
         { text = "What has this cost the Raiders so far?", next = "cost" },
@@ -1711,7 +1711,7 @@ P:NPC {
     },
     temple = {
       lines = {
-        { id = "tm_default", text = "I said the same! I was at the rail when we struck, and I saw carved stone under the hulls, like a roof, with the weed grown over it. Then the naga came boiling up out of it, and I stopped taking notes." },
+        { id = "tm_default", text = "Didn't I tell everyone? I was at the rail when we struck, and I saw carved stone under the hulls, like a roof, with the weed grown over it. Then the naga came boiling up out of it, and I stopped taking notes." },
       },
       choices = {
         { text = "Lolo says he saw them first.", next = "temple_lolo", when = { heardLine = "ar_lolo.sn_default" } },
@@ -1876,7 +1876,7 @@ P:NPC {
       },
     },
     hk_mu_sell = {
-      lines = { { id = "hk_mu_sell_l", text = "Spoken like someone who's never been carried out of an ambush by one. I'm a tradesman, friend, not a knacker, and there are some things a superior sort of man doesn't put a price on." } },
+      lines = { { id = "hk_mu_sell_l", text = "You've never been carried out of an ambush by one, I take it. I'm a tradesman, friend, not a knacker, and there are some things a superior sort of man doesn't put a price on." } },
       choices = {
         { text = "Perhaps I spoke too quickly.", next = "BACK", reply = "Perhaps you did. Bramble forgives faster than I do, mind.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -2013,7 +2013,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "It does, through me, and I've no complaints of Ironforge goods except the price of carrying them. Half my coal is from your mountain, and Jannos says he can tell the difference with his eyes shut." },
+        { id = "xd_default", text = "Through me, and I've no complaints of Ironforge goods except the price of carrying them. Half my coal is from your mountain, and Jannos says he can tell the difference with his eyes shut." },
       },
       choices = {
         { text = "Any dwarf could. It's good coal.", next = "BACK", fx = { affinity = 1 } },
@@ -2063,7 +2063,7 @@ P:NPC {
         { id = "fr_home_l", narr = "He wipes his hands slowly on his apron before he answers.", text = "My wife, Merren, in Southshore, with our two girls and a roof that leaks over the kitchen. She writes every fortnight by Cedrik's gryphons, and every letter asks when I'm coming home. I came here for the hides and the League's coin, and I tell myself I'm staying for the same reasons." },
       },
       choices = {
-        { text = "Why not bring them here to the Pointe?", next = "fr_ho_bring" },
+        { text = "Couldn't you bring them here to the Pointe?", next = "fr_ho_bring" },
         { text = "What does she write to you about?", next = "fr_ho_letters" },
         { text = "Stay. The camp needs your hands more than Southshore does.", next = "fr_ho_stay", fx = { align = { order = 1 } } },
         { text = "Go home to them. No camp is worth missing your girls.", next = "fr_ho_go", fx = { align = { order = -1 } } },
@@ -2209,7 +2209,7 @@ P:NPC {
     },
     camp_who = {
       lines = {
-        { id = "cw_default", text = "They do, and so does every soldier who can hold an awl. Hammon Karwn sells me salt by the sack, Jannos makes my needles, and I sell on to the rest. In a camp this small, every copper goes round three times before it leaves." },
+        { id = "cw_default", text = "So does every soldier who can hold an awl. Hammon Karwn sells me salt by the sack, Jannos makes my needles, and I sell on to the rest. In a camp this small, every copper goes round three times before it leaves." },
       },
       choices = {
         { text = "Then let mine go round as well.", next = "BUSINESS" },
@@ -2642,7 +2642,7 @@ P:NPC {
     },
     supply = {
       lines = {
-        { id = "sp_default", text = "It is, because Drum Fel sees to it. The wind riders bring what is small and the caravans from Tarren Mill bring what is heavy, and Keena and I divide it. She takes the trade goods, and I take what a soldier eats and carries." },
+        { id = "sp_default", text = "Better than most, because Drum Fel sees to it. The wind riders bring what is small and the caravans from Tarren Mill bring what is heavy, and Keena and I divide it. She takes the trade goods, and I take what a soldier eats and carries." },
       },
       choices = {
         { text = "Who else trades inside the walls?", next = "supply_who" },
@@ -3058,7 +3058,7 @@ P:NPC {
     },
     jh_silk = {
       lines = {
-        { id = "jh_silk_1", text = "They do, if I promise to mend their tabards first. The spiders nest in the gorges toward the Drywhisker kobolds' tunnels, and the grunts like the hunting more than they like admitting it." },
+        { id = "jh_silk_1", text = "Do, then, though the grunts fetch it for me if I promise to mend their tabards first. The spiders nest in the gorges toward the Drywhisker kobolds' tunnels, and the grunts like the hunting more than they like admitting it." },
       },
       choices = {
         { text = "A good arrangement for everyone.", next = "BACK" },

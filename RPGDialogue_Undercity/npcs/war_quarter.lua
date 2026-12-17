@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they tell you?", next = "w3_tell" },
-        { text = "That must be a heavy thing to carry.", next = "BACK", reply = "It is, and I carry it gladly, since the alternative is that they carry it alone into the next fight." },
+        { text = "That must be a heavy thing to carry.", next = "BACK", reply = "Heavy, and I carry it gladly, since the alternative is that they carry it alone into the next fight." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -76,7 +76,7 @@ P:NPC {
         { id = "h_again3", when = { class = "PRIEST" }, text = "Go on, priest. We've time, and little else." },
       },
       choices = {
-        { text = "Why would the Light answer the dead?", next = "light" },
+        { text = "How can the Light answer the dead?", next = "light" },
         { text = "I'd guess you teach shadow as well.", next = "shadow" },
         { text = "What do you make of the Scarlet Crusade?", next = "scarlets" },
         { text = "I served in a chapel, before.", next = "chapel", when = { origin = "forsaken_chapel_priest" } },
@@ -93,9 +93,9 @@ P:NPC {
         { id = "xsh_default", text = "Many of my students say the same, and they say it as though it were a victory. The shadow answers, yes, and it never asks what you deserve, which is exactly why you must ask yourself. Do you still call on the Light at all?" },
       },
       choices = {
-        { text = "No. It left us, and I won't beg it to return.", next = "BACK", reply = "You'll make a hard priest, and perhaps a strong one, but anger runs out sooner than you'd think. Come back when it does.", fx = { align = { light = -1 } } },
+        { text = "No. It left us, and I won't beg it to return.", next = "BACK", reply = "That will make you a hard priest, and perhaps a strong one, but anger runs out sooner than you'd think. Come back when it does.", fx = { align = { light = -1 } } },
         { text = "Sometimes, when I'm too tired to be angry with it.", next = "BACK", reply = "That's the most honest answer I've heard this year. Keep calling, tired or not, and see what answers.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Why do you teach both, Aelthalyste?", next = "shadow" },
+        { text = "You teach both, Aelthalyste?", next = "shadow" },
       },
     },
 
@@ -407,7 +407,7 @@ P:NPC {
     },
     lk_sc_answer = {
       lines = {
-        { id = "lksa_default", text = "It does, and that troubled me for a long time, until I understood that the Light was never a prize for the righteous. It answers those who ask, and it leaves the judging to us, which is the cruellest gift it gives." },
+        { id = "lksa_default", text = "Always, and that troubled me for a long time, until I understood that the Light was never a prize for the righteous. It answers those who ask, and it leaves the judging to us, which is the cruellest gift it gives." },
       },
       choices = {
         { text = "That's a hard faith, Father.", next = "BACK", reply = "There is no other kind worth keeping.", fx = { affinity = 1 } },
@@ -654,7 +654,7 @@ P:NPC {
         { text = "What do you think of the Deathguard, Angela?", next = "ac_guard" },
         { text = "So you held a gate here, in life.", next = "gate" },
         { text = "What makes a good warrior?", next = "good" },
-        { text = "Why do you look at shields before faces?", next = "shield" },
+        { text = "You look at shields before faces. What do they tell you?", next = "shield" },
         { text = "What do you make of Baltus Fowler?", next = "fowler" },
         { text = "I don't carry a shield, Angela.", next = "noshield", when = { class = { "ROGUE", "HUNTER", "MAGE", "WARLOCK", "PRIEST", "DRUID" } } },
         { text = "Train me, Angela.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -848,7 +848,7 @@ P:NPC {
         { text = "Did you ever guard the orc internment camps?", next = "cw_camps" },
         { text = "So you fought the orcs.", next = "orcs" },
         { text = "What's the first thing you teach?", next = "first" },
-        { text = "Why keep a pike on the wall, if you teach the sword?", next = "pike" },
+        { text = "A pike on the wall, when you teach the sword?", next = "pike" },
         { text = "What do you make of Baltus Fowler?", next = "fowler" },
         { text = "I marched in Lordaeron's army too.", next = "soldier", when = { origin = "forsaken_lordaeron_soldier" } },
         { text = "Your old enemies were trolls too, weren't they?", next = "troll", when = { race = "Troll" } },
@@ -906,7 +906,7 @@ P:NPC {
       lines = { { id = "fo_default", text = "Baltus is a good fighter and a terrible soldier, and he laughs at both. He takes hits he ought to step out of, and one day he'll take one he can't laugh off, and I'll be the one who has to say I told him so." } },
       choices = {
         { text = "Let him laugh. The dead need some joy.", next = "BACK", reply = "Joy, is it? He'll find it in a ditch one day. Still, I'll admit he cheers the recruits.", fx = { align = { order = -1 } } },
-        { text = "You're right. Discipline keeps soldiers standing.", next = "BACK", reply = "It does, and I'll keep telling him so until one of us drops. Probably him, the fool.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right. Discipline keeps soldiers standing.", next = "BACK", reply = "I'll keep telling him so until one of us drops. Probably him, the fool.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -933,7 +933,7 @@ P:NPC {
       },
     },
     soldier = {
-      lines = { { id = "so_default", text = "You'll remember the drill-yards outside the capital, and the sergeants, and the porridge, which was worse than anything the plague did. Whatever regiment you were, you're in mine now, and I'll expect you to stand like it." } },
+      lines = { { id = "so_default", text = "Then the drill-yards outside the capital will be in your bones too, and the sergeants, and the porridge, which was worse than anything the plague did. Whatever regiment you were, you're in mine now, and I'll expect you to stand like it." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     troll = {
@@ -1003,7 +1003,7 @@ P:NPC {
         { id = "bffp_default", text = "Not a bit, but there was ale and pies and a whole village shouting my name, and what more does a man need? I can't eat the pies now, mind, which is the one real tragedy of being dead." },
       },
       choices = {
-        { text = "It sounds like a good life.", next = "BACK", reply = "It was, mate, and so's this one, mostly." },
+        { text = "It sounds like a good life.", next = "BACK", reply = "Good as any, mate, and so's this one, mostly." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1041,11 +1041,11 @@ P:NPC {
       },
       choices = {
         { text = "A fair fight is the only kind worth winning.", next = "BACK", reply = "Ha! Aye, and every dent in this shield was earned fairly.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Kick a man when he's down. That's how you stay standing.", next = "BACK", reply = "You'll stand, I'm sure, but nobody will stand beside you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Kick a man when he's down. That's how you stay standing.", next = "BACK", reply = "Stand, then, but nobody will stand beside you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What did you do before the plague, Baltus?", next = "bf_fairs" },
         { text = "You look like you've taken some hard hits.", next = "worst" },
         { text = "You're the cheeriest corpse in the city, Baltus.", next = "cheer" },
-        { text = "Why does every dent in your shield have a name?", next = "dents" },
+        { text = "Every dent in your shield has a name?", next = "dents" },
         { text = "What does Christoph Walker think of you?", next = "walker" },
         { text = "I'd rather not get hit at all, Baltus.", next = "dodge", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "Train me, Baltus.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -1062,7 +1062,7 @@ P:NPC {
     cheer = {
       lines = { { id = "ch_default", text = "Can you blame me, mate? I was dead, properly dead, and now I'm not, and I can still swing a sword! Everybody down here's so gloomy about it, and I can't see why." } },
       choices = {
-        { text = "You're right. Every day is a gift.", next = "BACK", reply = "It is, mate, and nobody down here sees it! Come and swing a sword with me, and you'll see what I mean.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right. Every day is a gift.", next = "BACK", reply = "A gift, mate, and nobody down here sees it! Come and swing a sword with me, and you'll see what I mean.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some of us remember what we lost, Baltus.", next = "BACK", reply = "I do too, mate, I just remember it differently. Grief can sit in the corner while I train.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

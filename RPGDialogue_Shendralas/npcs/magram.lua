@@ -346,7 +346,7 @@ P:NPC {
         { id = "xl_default", text = "Yours costs more, because your demons want something back and my dead want nothing at all. When your servant turns on you, outsider, remember that mine never could." },
       },
       choices = {
-        { text = "My demons obey because they fear what I would do to them.", next = "BACK", reply = "Every master says so, and every master is right until the night he is not, but at least your demon will have the decency to tell you why.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My demons obey because they fear what I would do to them.", next = "BACK", reply = "Fear holds until the night it does not, but at least your demon will have the decency to tell you why.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every servant turns eventually, Orgrul. Yours will too, given time.", next = "BACK", reply = "Perhaps, outsider, but bones have no ambitions and no grudges, and I would rather wait for a servant with nothing to want than one like yours.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -595,7 +595,7 @@ P:NPC {
       choices = {
         { text = "I killed Orgrul's outcasts. They were Magram once.", next = "dd_outcasts", when = { questDone = TODO_QUEST("Outcast Necromancers") } },
         { text = "You and the Bristleback seem to be at war.", next = "fight" },
-        { text = "Why are your warriors starving?", next = "hunger" },
+        { text = "What's left your warriors starving?", next = "hunger" },
         { text = "What do you make of Orgrul?", next = "orgrul" },
         { text = "The quilboar have troubled my people too.", next = "xtauren", when = { race = "Tauren" } },
         { text = "I can tend your wounded, Hagiak.", next = "xhealer", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
@@ -609,7 +609,7 @@ P:NPC {
         { id = "fi_default", text = "Ground, and what grows on it, and what runs across it. The pigs would take every hill between their retreat and the valley if we let them, and we have no intention of letting them." },
       },
       choices = {
-        { text = "Why did the quilboar come here?", next = "fight_why" },
+        { text = "What brought the quilboar here?", next = "fight_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -665,7 +665,7 @@ P:NPC {
     -- Opinion pass: Hagiak asks the player to settle the argument.
     or_ask = {
       big = true,
-      lines = { { id = "oa_default", text = "I think a warrior should ask an outsider, since no Magram will answer me straight. You have seen Orgrul's bones march. Is a dead warrior worth a living one?" } },
+      lines = { { id = "oa_default", text = "A warrior should ask an outsider, since no Magram will answer me straight. You have seen Orgrul's bones march. Is a dead warrior worth a living one?" } },
       choices = {
         { text = "No. A clan should put its trust in the living.", next = "or_ask_living", fx = { opinion = { necromancy = "wrong", shd_orgrul = "distrust" }, align = { honor = 1 }, affinity = 1 } },
         { text = "The dead don't eat. In a hungry camp, that matters.", next = "or_ask_dead", fx = { opinion = { necromancy = "useful" }, align = { honor = -1 } } },

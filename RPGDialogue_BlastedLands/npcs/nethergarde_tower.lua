@@ -60,7 +60,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Keep {pet} away from the red flowers by the road, though. I don't think firebloom would kill a beast, but I'd wager it would make it very sorry for a day." },
       },
       choices = {
-        { text = "The land still grows things. That's worth something.", next = "BACK", reply = "It is, and it's the only hopeful thing I see out this window most days. The beasts know where to find it, and so do I.", fx = { align = { light = 1 } } },
+        { text = "The land still grows things. That's worth something.", next = "BACK", reply = "The only hopeful thing I see out this window most days. The beasts know where to find it, and so do I.", fx = { align = { light = 1 } } },
         { text = "Nothing out here is worth saving. Let it burn.", next = "BACK", reply = "Let it burn and you'll lose the firebloom too, and then my soldiers lose their fire ward. Something out there is still worth saving.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The captain would have me down those stairs faster than I could carry the vials. Antidotes I'll sell to anyone, though. A single scorpid out there could kill a soldier before he made it back to the gate." } },
       choices = {
-        { text = "Antidotes save lives. That's the better trade.", next = "BACK", reply = "It is, and it lets me sleep at night. Poisons are for people who don't mind the captain's temper.", fx = { align = { light = 1 } } },
+        { text = "Antidotes save lives. That's the better trade.", next = "BACK", reply = "Better for my conscience too. Poisons are for people who don't mind the captain's temper.", fx = { align = { light = 1 } } },
         { text = "Poison wins fights. Antidotes only lose them slower.", next = "BACK", reply = "Maybe, but a soldier who loses slower lives to fight again. I'll stick with antidotes, thank you.", fx = { align = { light = -1 } } },
         { text = "Another question, then.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "It stays downstairs, Nina. Rules are rules.", next = "BACK", reply = "Thank you, the Watchers will be grateful, and so will my stomach. The stairs are narrow enough without that thing on them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "What's mine stays with me, Watchers or no Watchers.", next = "BACK", reply = "You'll have to drink your potions on the stairs, I'm afraid. The Watchers have rules, and so do I.", fx = { align = { order = -1 } } },
+        { text = "What's mine stays with me, Watchers or no Watchers.", next = "BACK", reply = "The stairs are where you'll drink your potions, then. The Watchers have rules, and so do I.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -156,13 +156,13 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, in the mages' tower! Mind the stairs, and if the earth tells you anything about the herbs out in the wastes, I'd love to hear it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a flask of something cooling on the sill, and it mustn't boil over." },
+        { id = "h_again", text = "I've a flask of something cooling on the sill, and it mustn't boil over." },
         { id = "h_again2", text = "I'm not going anywhere. Those stairs are terrible, and I've climbed them nine times today already." },
       },
       choices = {
         { text = "You disapprove of the bloodmages?", next = "dd_bloodmages", when = { questDone = TODO_QUEST("The Basilisk's Bite") } },
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why sell potions at the top of a tower?", next = "tower" },
+        { text = "Potions at the top of a tower? Who climbs up?", next = "tower" },
         { text = "I can't see much growing out in the Blasted Lands.", next = "plants" },
         { text = "What's it like living beside the Dark Portal?", next = "portal" },
         { text = "What do the Watchers buy from you most?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -184,7 +184,7 @@ P:NPC {
     plants = {
       lines = { { id = "p_default", text = "Not much, but what does grow is tough and strange, like firebloom and gromsblood in the canyons. The soldiers bring me samples sometimes, and I've learned to wear gloves." } },
       choices = {
-        { text = "Why the gloves?", next = "plants_gloves" },
+        { text = "What are the gloves for?", next = "plants_gloves" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "b_default", text = "We guarded the elf's people into the ruins, on Belgrom Rockmaul's orders, and when she found what she wanted she turned on us. I was at the back with the packs, which is the only reason I'm here to tell you about it." } },
       choices = {
         { text = "I'm sorry, Haggrum.", next = "betrayal_sorry" },
-        { text = "Why did Belgrom trust her?", next = "betrayal_belgrom" },
+        { text = "How did Belgrom come to trust her?", next = "betrayal_belgrom" },
       },
     },
     betrayal_sorry = {

@@ -156,7 +156,7 @@ P:NPC {
         { id = "h_again2", text = "The iron's not getting any hotter while you think." },
       },
       choices = {
-        { text = "Why do the wolves come so close to town?", next = "druid_talk", when = { class = "DRUID" } },
+        { text = "The wolves come right up to town?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "Let's see what you've got.", next = "BUSINESS" },
         { text = "How do you know Argus?", next = "argus" },
         { text = "How are the town's horses faring?", next = "gnolls" },

@@ -43,7 +43,7 @@ P:NPC {
         { id = "h_again2", text = "The dead are good listeners and better talkers." },
       },
       choices = {
-        { text = "Why did you come back?", next = "why" },
+        { text = "What brought you back?", next = "why" },
         { text = "Something terrible happened to Southwind, I think.", next = "southwind" },
         { text = "What do you work with now?", next = "chitin" },
         { text = "Will you teach me your craft?", next = "teach", when = { profession = "Leatherworking" } },
@@ -56,7 +56,7 @@ P:NPC {
     },
 
     w9_beetle = {
-      lines = { { id = "w9_beetle_d", text = "It is, and they have been my only company for most of the years since Southwind fell. They eat the old leather in the corners, which I resented at first, and now I find I rather like hearing them work while I do." } },
+      lines = { { id = "w9_beetle_d", text = "They have been my only company for most of the years since Southwind fell. They eat the old leather in the corners, which I resented at first, and now I find I rather like hearing them work while I do." } },
       choices = {
         { text = "Don't they damage your work?", next = "w9_beetle2" },
         { text = "You could ask the druids to clear them out.", next = "w9_beetle2" },
@@ -126,7 +126,7 @@ P:NPC {
       choices = { { text = "That's a good arrangement. Something else.", next = "BACK" } },
     },
     hold = {
-      lines = { { id = "hd_default", text = "It is, and it is not. When I lived, there was no Hold, only the sands and our watchtowers. Now the druids have built walls where the Sentinels once stood, and I find I am glad of them. They watch the Scarab Wall as we did, and with less hope of being left in peace." } },
+      lines = { { id = "hd_default", text = "Far, and not far at all. When I lived, there was no Hold, only the sands and our watchtowers. Now the druids have built walls where the Sentinels once stood, and I find I am glad of them. They watch the Scarab Wall as we did, and with less hope of being left in peace." } },
       choices = {
         { text = "What lies behind the Scarab Wall?", next = "hold2" },
         { text = "The Circle seems determined to stay.", next = "hold2" },

@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "dr_cure", text = "Earthroot from the hills and lunar fungus from the moonkin caves, ground fine and mixed with clean water, and the clean water is the hard part, because the water here isn't. You druids want to draw poison out with a word, and I don't blame you, but a word won't help if you don't know what you're drawing." } },
       choices = {
         { text = "Teach me the salve properly, then.", next = "BACK", reply = "Good! Bring me earthroot and fungus, and we'll make a cook of you yet.", fx = { affinity = 1 } },
-        { text = "Why lunar fungus? Does the moon matter?", next = "d_cure2" },
+        { text = "Lunar fungus? Does the moon really matter?", next = "d_cure2" },
       },
     },
     d_cure2 = {
@@ -90,7 +90,7 @@ P:NPC {
       lines = { { id = "dr_power", text = "With a word! I spent a month learning it with a pestle and a great deal of swearing, and you do it with a word. I'm glad for the deer, truly, but you'll forgive a cook for being a little jealous." } },
       choices = {
         { text = "Your salve came first. I'll remember who taught it.", next = "BACK", reply = "Oh, now you'll make me cry into the stew, and it's salty enough already. Thank you, {name}.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "A word is quicker than a salve. Times change.", next = "BACK", reply = "They do, and the deer don't care how they're cured. I'll keep my pestle all the same, for the days your word runs out.", fx = { align = { honor = -1 } } },
+        { text = "A word is quicker than a salve. Times change.", next = "BACK", reply = "Perhaps, and the deer don't care how they're cured. I'll keep my pestle all the same, for the days your word runs out.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Alanndarian.", next = "BACK" },
       },
     },

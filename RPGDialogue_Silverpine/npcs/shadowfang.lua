@@ -109,7 +109,7 @@ P:NPC {
         { id = "cc_scourge", when = { race = "Scourge" }, text = "Every night, through the floor. He called them up to fight the Scourge, and you and I were the Scourge once, so I suppose we're the reason those beasts exist at all, which is a thought I could do without in a cell." },
       },
       choices = {
-        { text = "Whatever they were, they have to be put down.", next = "BACK", reply = "They do, and I'll do it. Whatever he was reading to them, it wasn't a bedtime story.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Whatever they were, they have to be put down.", next = "BACK", reply = "I'll do it. Whatever he was reading to them, it wasn't a bedtime story.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "He's to blame, not the beasts he made.", next = "BACK", reply = "He is, but his beasts still bite. I'll blame him and kill them, both.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = "worgen" } },
       },
@@ -192,7 +192,7 @@ P:NPC {
     blade = {
       big = true,
       lines = {
-        { id = "bl_default", text = "I do, and I know exactly which wall it's on, and I've been thinking about the walk there for a month. You know how it is, deathstalker or not: a blade you've carried a while gets to know your hand." },
+        { id = "bl_default", text = "I know exactly which wall it's on, and I've been thinking about the walk there for a month. You know how it is, deathstalker or not: a blade you've carried a while gets to know your hand." },
       },
       choices = {
         { text = "Then go and fetch it. I'll guard the door.", next = "BACK", reply = "Then I'll be quick, and you'll hold the door, and we'll both get out of here alive.", fx = { affinity = 1, align = { order = -1 } } },

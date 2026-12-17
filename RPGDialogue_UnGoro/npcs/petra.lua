@@ -89,11 +89,11 @@ P:NPC {
         { id = "h_dd_bones", tags = { "news" }, when = { questDone = TODO_QUEST("Roll the Bones") }, text = "Spark has been in a better mood since you dug those bones out for him, which means he's only complained about Dadanga twice today. I'll take it, and so will she." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Dadanga's in no hurry, and neither am I; an orc learns patience at the end of a lead rope." },
+        { id = "h_again", text = "Dadanga's in no hurry, and neither am I; an orc learns patience at the end of a lead rope." },
         { id = "h_again2", text = "She likes the sound of talking, as long as nobody shouts." },
       },
       choices = {
-        { text = "Why does Dadanga dislike smoke?", next = "smoke" },
+        { text = "Dadanga doesn't care for smoke, then?", next = "smoke" },
         { text = "How did an orc end up with Marshal Expeditions?", next = "orc" },
         { text = "A pack kodo seems out of place down here.", next = "work" },
         { text = "Spark says Dadanga needs a bath.", next = "spark", when = { heardLine = "spark_nilminer.d_default" } },

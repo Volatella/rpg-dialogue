@@ -74,7 +74,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "I'm listening, just a bit nervous, and the Earth Mother knows I've reason to be." }, { id = "h_again2", text = "It helps to talk, so put anything to me." } },
       choices = {
-        { text = "Why didn't you want to study with the druids?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "You didn't want to study with the druids?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "You seem to have wandered a long way from home.", next = "b1_1" },
         { text = "Who's your family?", next = "b2_1" },
         { text = "Why are the centaurs dangerous?", next = "b3_1" },
@@ -110,12 +110,12 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "You'll know the way better than me! Please, take me back, and I'll tell everyone a cousin from Mulgore found me." } },
+      lines = { { id = "x_1_l", text = "You must know the way better than me! Please, take me back, and I'll tell everyone a cousin from Mulgore found me." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "My father would say I should have, and maybe he'd be right, but I wanted to see the canyons for myself." } },
-      choices = { { text = "Adventure is worth a little danger.", next = "BACK", reply = "I think so too, and I'll remember it, though next time I'll bring more food and fewer hawks.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Listen to your father. The world is dangerous.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I would rather hear about something else.", next = "BACK" } },
+      choices = { { text = "Adventure is worth a little danger.", next = "BACK", reply = "It is! I'll remember that, though next time I'll bring more food and fewer hawks.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Listen to your father. The world is dangerous.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xhcast = {
       big = true,
@@ -276,7 +276,7 @@ P:NPC {
         { text = "Should the Grimtotem be forgiven?", next = "s_1" },
         { text = "Should I scout the Grimtotem for you, Kanati?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "I didn't think the winds could fear anything.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why would the Galak send killers after you, Kanati?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "The Galak send killers after you, Kanati?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Which of the Galak's trails should I follow, Kanati?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Why do the Galak strike at travellers, Kanati?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do the centaur fear magic, Kanati?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
@@ -305,7 +305,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "They are, shaman. The Grimtotem disturb the land, and the spirits don't forget, even when we wish they would." } },
+      lines = { { id = "x_1_l", text = "Restless and angry, shaman. The Grimtotem disturb the land, and the spirits don't forget, even when we wish they would." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     s_1 = {
@@ -387,7 +387,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I would have you strike them however they fall fastest, for they have stopped fighting with honor. I'd rather a clean fight in the open, but I'll not mourn a Grimtotem who never saw the blade." } },
       choices = {
-        { text = "Even the Grimtotem deserve an honest fight.", next = "BACK", reply = "They do, perhaps, but they have stopped giving one, and I will not ask you to fight with one hand tied.", fx = { align = { honor = 1 } } },
+        { text = "Even the Grimtotem deserve an honest fight.", next = "BACK", reply = "Perhaps, but they have stopped giving one, and I will not ask you to fight with one hand tied.", fx = { align = { honor = 1 } } },
         { text = "Honour's wasted on traitors. I'll strike unseen.", next = "BACK", reply = "I cannot argue, though it grieves me to agree, and I hope my father would forgive me for saying so.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -415,7 +415,7 @@ P:NPC {
       choices = {
         { text = "What does Magatha want from the Needles?", next = "druid_q", when = { class = "DRUID" } },
         { text = "The Grimtotem seem to be up to something.", next = "b1_1" },
-        { text = "Why not go back to Mulgore?", next = "b2_1" },
+        { text = "Have you thought of going back to Mulgore?", next = "b2_1" },
         { text = "What of the goblins in the Flats?", next = "b3_1" },
         { text = "I'll take the fight to them.", next = "x_1", when = { class = "WARRIOR" } },
         { text = "What would you have a shaman do against the Grimtotem, Motega?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -430,7 +430,7 @@ P:NPC {
     },
     b1_1 = {
       lines = { { id = "b1_1_l", text = "They have taken the high mesas to the north and claim them for Magatha. They shoot at our riders and send warnings that we should leave." } },
-      choices = { { text = "Why not fight them?", next = "b1_2" }, { text = "I have another question for you.", next = "BACK" } },
+      choices = { { text = "Can't you fight them?", next = "b1_2" }, { text = "I have another question for you.", next = "BACK" } },
     },
     b1_2 = {
       lines = { { id = "b1_2_l", text = "We do, when they come at us, and we will not leave, because Freewind is ours as much as anyone's. But we cannot fight them on every mesa at once." } },
@@ -742,7 +742,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Enough that I keep a count of it on the back of my time sheets, and the count's not small. Pozzik says it's part of the sport, but I've seen a driver pulled from a fire, and I didn't think it looked much like sport." } },
       choices = {
         { text = "Then I'll stay close, and help when it happens.", next = "BACK", reply = "Bless you, hon, and I'll keep a bucket of water near the line for when you need it.", fx = { align = { light = 1 } } },
-        { text = "They know the danger when they climb in.", next = "BACK", reply = "They do, hon, but that doesn't make it any easier to watch them pulled out of the wreck.", fx = { align = { light = -1 } } },
+        { text = "They know the danger when they climb in.", next = "BACK", reply = "Sure they do, hon, but that doesn't make it any easier to watch them pulled out of the wreck.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -974,8 +974,8 @@ P:NPC {
         { text = "Could racing armor plate work for a warrior, Wizzle?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Could a machine ever replace a hunter's beast, Wizzle?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Has Pozzik really been stealing your parts, Wizzle?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why do you want to beat the goblins so badly, Wizzle?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
-        { text = "Why do you want to beat the goblins so badly, Wizzle?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "You really want to beat the goblins, don't you, Wizzle?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
+        { text = "You really want to beat the goblins, don't you, Wizzle?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Farewell.", next = "END" },
       },
     },

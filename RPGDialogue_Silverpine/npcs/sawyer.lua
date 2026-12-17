@@ -47,7 +47,7 @@ P:NPC {
         { id = "apte_first", text = "To split a stave along the grain and not across it, which takes most people a month and a dozen good billets of yew. My father made me watch for a whole winter before he let me hold the froe, and I thought him cruel. I've never ruined a stave since." },
       },
       choices = {
-        { text = "A winter of watching seems a long apprenticeship.", next = "BACK", reply = "It was, and it was worth every cold morning. I've told Corwin so, and he only laughed at me.", fx = { affinity = 1 } },
+        { text = "A winter of watching seems a long apprenticeship.", next = "BACK", reply = "Long, and worth every cold morning. I've told Corwin so, and he only laughed at me.", fx = { affinity = 1 } },
         { text = "I'd like to turn to something else.", next = "BACK" },
       },
     },
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you know when the wood says so?", next = "w3_wood" },
-        { text = "Midsummer's a long wait.", next = "BACK", reply = "It is, and it's worth it. A bow made in a hurry fails in a hurry, usually when a worgen is halfway up the bank." },
+        { text = "Midsummer's a long wait.", next = "BACK", reply = "Long, and worth it. A bow made in a hurry fails in a hurry, usually when a worgen is halfway up the bank." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -154,7 +154,7 @@ P:NPC {
           text = "A tauren, and with arms like that, I'd have to make you a bow from a whole tree. I'm not complaining, mind, because it's a challenge, and I miss those." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask while the glue dries." },
+        { id = "h_again", text = "Talk while the glue dries." },
         { id = "h_again2", text = "I can talk and string a bow at once." },
       },
       choices = {
@@ -165,7 +165,7 @@ P:NPC {
         { text = "Can the dead still draw a bow?", next = "draw" },
         { text = "What should I use against the worgen?", next = "worgen", when = { class = "HUNTER" } },
         { text = "Show me what you've got.", next = "BUSINESS" },
-        { text = "Why bows, when the goblins sell guns?", next = "d2_guns" },
+        { text = "You'd choose a bow over a goblin gun?", next = "d2_guns" },
         { text = "Who do you sell to, besides deathstalkers?", next = "d2_buyers" },
         { text = "My arms are too big for your bows, aren't they?", next = "d2_tauren", when = { race = "Tauren" } },
         { text = "What's curing on the drying rack?", next = "w3_rack" },
@@ -221,7 +221,7 @@ P:NPC {
         { id = "wg_pet", when = { pet = { type = "Beast" } }, text = "Something heavy, with broad heads, because a worgen will shrug off a narrow arrow and keep coming. Put two in it before it closes, and then let {pet} have it, which I suspect {pet} would enjoy." },
       },
       choices = {
-        { text = "A clean kill from range is the right way.", next = "BACK", reply = "It is, and the only one I'd trust against a worgen. Get close and you'll learn why.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A clean kill from range is the right way.", next = "BACK", reply = "The only way I'd trust against a worgen. Get close and you'll learn why.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever brings it down. I'll poison the heads too.", next = "BACK", reply = "Poison and broadheads together, yes, Patrice will be delighted. Just don't nick your own fingers.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

@@ -63,7 +63,7 @@ P:NPC {
     },
     w7_boat = {
       lines = {
-        { id = "w7_boat_l1", text = "I do, mon, de little one with de blue paint on her nose, and I bail her out every mornin' though I never take her past de breakers. Lui'Mala keeps tellin' me to sell her, and I keep pretendin' I didn't hear." },
+        { id = "w7_boat_l1", text = "Yah, mon, de little one with de blue paint on her nose, and I bail her out every mornin' though I never take her past de breakers. Lui'Mala keeps tellin' me to sell her, and I keep pretendin' I didn't hear." },
         { id = "w7_boat_l2", when = { race = "Troll" }, text = "Ya, she be mine, and you know as well as me dat a Darkspear without a boat be only half a troll. I bail her every mornin' and I never take her out, and de whole dock pretends not to notice." },
       },
       choices = {
@@ -337,9 +337,9 @@ P:NPC {
       },
     },
     restless = {
-      lines = { { id = "restless_d", text = "They do, though most of them don't know the name for it. The trolls make offerings at the water's edge every night, and the travellers from the Kodo Graveyard come in with a look as if something walked beside them the whole way down." } },
+      lines = { { id = "restless_d", text = "Most of them, though few know the name for it. The trolls make offerings at the water's edge every night, and the travellers from the Kodo Graveyard come in with a look as if something walked beside them the whole way down." } },
       choices = {
-        { text = "Desolace has too many unquiet dead.", next = "BACK", reply = "It does, and nobody's sung for most of them. Maybe you could, {class}." },
+        { text = "Desolace has too many unquiet dead.", next = "BACK", reply = "And nobody's sung for most of them. Maybe you could, {class}." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -359,7 +359,7 @@ P:NPC {
         { id = "ta_default", text = "Mostly. The trolls think we're slow, and we think they're reckless, and both of us are a little right. But when the naga came up the beach last spring, nobody asked who was tauren and who was troll." },
       },
       choices = {
-        { text = "That's what the Horde should be.", next = "BACK", reply = "I think so too, and I wish more of the Horde would come to Shadowprey and see it for themselves.", fx = { align = { order = 1 } } },
+        { text = "That's what the Horde should be.", next = "BACK", reply = "So it should, and I wish more of the Horde would come to Shadowprey and see it for themselves.", fx = { align = { order = 1 } } },
         { text = "Every people should keep to its own.", next = "BACK", reply = "Perhaps, but the naga did not keep to their own, and I would rather have a troll beside me than no one.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -449,7 +449,7 @@ P:NPC {
       choices = {
         { text = "The Burning Blade must be driven out of Desolace.", next = "BACK", reply = "Yes. My riders say the fires burn lower. Good.", fx = { align = { order = 1 } } },
         { text = "The Burning Blade aren't my problem. I'm just passing through.", next = "BACK", reply = "Then pass through quickly, and do not stop near Thunder Axe.", fx = { align = { order = -1 } } },
-        { text = "Why keep the riders out on the dock?", next = "dock" },
+        { text = "The riders roost out on the dock? Isn't that exposed?", next = "dock" },
         { text = "What do you see from up there?", next = "see" },
         { text = "I need a flight.", next = "BUSINESS" },
         { text = "Who do you fly for, mostly?", next = "passengers" },
@@ -515,7 +515,7 @@ P:NPC {
         { id = "se_default", text = "Grey land, grey sea, and the green smear of Feralas to the south, like a promise. The kodo graveyard shines white in the middle of it all, and the riders always bank wide around it." },
       },
       choices = {
-        { text = "Why do they avoid it?", next = "see_why" },
+        { text = "Do the kodo always avoid it?", next = "see_why" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
     },
     watch = {
       lines = {
-        { id = "watch_d", text = "They do, though they have their own Shadowprey Guardians on the sand. From the end of the dock I see the sails and the fins before anyone, and I have a horn for the things that have neither." },
+        { id = "watch_d", text = "So I am told, though they have their own Shadowprey Guardians on the sand. From the end of the dock I see the sails and the fins before anyone, and I have a horn for the things that have neither." },
       },
       choices = {
         { text = "Would you sound it for one naga?", next = "watch_horn" },

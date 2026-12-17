@@ -53,7 +53,7 @@ P:NPC {
         { id = "x3_one_1", text = "First aid, I think, because binding a wound is the one thing I can do that makes someone's day better straight away. Now you must answer the same, {name}, or it isn't fair: if you could only keep one trade, which would you choose?" },
       },
       choices = {
-        { text = "Alchemy. The Apothecarium always needs more.", next = "BACK", reply = "Spoken like a true citizen of the Undercity! Mind your eyebrows, though, if you still have any.", fx = { trait = { practical = 1 } } },
+        { text = "Alchemy. The Apothecarium always needs more.", next = "BACK", reply = "A true citizen of the Undercity, then! Mind your eyebrows, though, if you still have any.", fx = { trait = { practical = 1 } } },
         { text = "Blacksmithing. Something solid, made by hand.", next = "BACK", reply = "A fine choice! Walter Mason would be thrilled, since a smith needs a miner, and he's never short of opinions about either.", fx = { trait = { proud = 1 } } },
         { text = "I couldn't choose. Is that a bad sign?", next = "x3_one2" },
       },
@@ -102,7 +102,7 @@ P:NPC {
         { text = "What are professions, exactly?", next = "what" },
         { text = "What kinds of trades are there?", next = "kinds" },
         { text = "Where are the trainers in Deathknell?", next = "trainers" },
-        { text = "Why does a dead man care about trades?", next = "why" },
+        { text = "What does a dead man care about trades?", next = "why" },
         { text = "I've already taken up a trade.", next = "already", when = { any = { { profession = "Herbalism" }, { profession = "Mining" }, { profession = "Skinning" }, { profession = "Alchemy" }, { profession = "Blacksmithing" }, { profession = "Leatherworking" }, { profession = "Tailoring" }, { profession = "Engineering" }, { profession = "Enchanting" } } } },
         { text = "Which trades did you take up, Clarence?", next = "w3_mine" },
         { text = "Is fishing worth learning, out here?", next = "x3_fish" },
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Duesten secretly like them?", next = "w3_duesten" },
-        { text = "A chapel ought to smell of something green.", next = "BACK", reply = "I think so too, and I'm glad someone agrees. The shadow priests can keep the altar; I'll keep the door." },
+        { text = "A chapel ought to smell of something green.", next = "BACK", reply = "It ought to, and it used to, before the shadow priests moved in. They can keep the altar; I'll keep the door." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -258,7 +258,7 @@ P:NPC {
         { id = "jr2_default", text = "The first steps are the ones that matter. By the time a picker reaches Faruza, the habits are set, and if I've taught them to cut clean and leave the root, they'll do it for the rest of their days without thinking." },
       },
       choices = {
-        { text = "Then yours is the lesson that lasts.", next = "BACK", reply = "It is, and I'd thank you not to say so in front of Faruza. She thinks it's hers.", fx = { affinity = 1 } },
+        { text = "Then yours is the lesson that lasts.", next = "BACK", reply = "I'd thank you not to say so in front of Faruza. She thinks it's hers.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -313,7 +313,7 @@ P:NPC {
         { text = "What grows in Tirisfal?", next = "grows" },
         { text = "Who buys what you pick?", next = "buyers" },
         { text = "Nightshade? Like the plant you sell?", next = "name" },
-        { text = "Why does it matter so much how it's picked?", next = "careful" },
+        { text = "Surely it doesn't matter how it's picked?", next = "careful" },
         { text = "What makes you a junior trainer?", next = "junior" },
         { text = "Where should a beginner pick, near Deathknell?", next = "where" },
         { text = "Your patch is the only tidy thing in this village.", next = "patch" },
@@ -416,7 +416,7 @@ P:NPC {
       },
       choices = {
         { text = "A skinner should use every part of the beast he can.", next = "BACK", reply = "Yes, that's right. Wasting a hide is the worst thing a skinner can do, worse than a bad cut.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Take the best of the hide and leave the rest to rot.", next = "BACK", reply = "You'll never be much of a skinner, and the beast died for nothing. Do better.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Take the best of the hide and leave the rest to rot.", next = "BACK", reply = "That's how a beast dies for nothing, and how a skinner stays poor. Do better.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "What's worth skinning around here?", next = "beasts" },
         { text = "What's the salt for?", next = "salt" },
@@ -444,7 +444,7 @@ P:NPC {
         { id = "tr_default", text = "Not the skinning, no. What troubles me is waste, a beast killed for sport and left for the crows with its hide spoiling, and I've seen plenty of that from the newly risen. If you take a life, the least you can do is use all of it." },
       },
       choices = {
-        { text = "Agreed. Using all of it is a kind of respect.", next = "BACK", reply = "It is, and I'm glad someone finally said it back to me. Take the hide, the sinew and the fat, and the beast won't have died for nothing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Agreed. Using all of it is a kind of respect.", next = "BACK", reply = "Finally, someone says it back to me. Take the hide, the sinew and the fat, and the beast won't have died for nothing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast is a resource, Margaret. Nothing more.", next = "BACK", reply = "Call it what you like, but a resource spoiled in the sun is still a waste, and waste is what offends me. Skin it properly or don't kill it at all.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -454,7 +454,7 @@ P:NPC {
         { id = "hd_default", text = "Leatherworkers, mostly, in Brill and the Undercity, for armor and packs and the like. The Deathguard wear through boots at a ridiculous rate, for people who don't feel the blisters." },
       },
       choices = {
-        { text = "Why do the Deathguard wear out their boots?", next = "hides2" },
+        { text = "How do the Deathguard wear out their boots?", next = "hides2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -466,7 +466,7 @@ P:NPC {
       },
     },
     hides3 = {
-      lines = { { id = "h3_default", text = "It does, and the apothecaries can't grow it back, which is why I'd like every skinner I train to bring in two good hides a week. Every pair of boots is a Deathguard who'll still be standing on the wall next winter." } },
+      lines = { { id = "h3_default", text = "Faster than you'd like, and the apothecaries can't grow it back, which is why I'd like every skinner I train to bring in two good hides a week. Every pair of boots is a Deathguard who'll still be standing on the wall next winter." } },
       choices = {
         { text = "Two hides a week. I'll do my share.", next = "BACK", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -569,7 +569,7 @@ P:NPC {
         { text = "Where's the ore around here?", next = "ore" },
         { text = "What do I do with ore?", next = "smelt" },
         { text = "Who buys the copper?", next = "buyers" },
-        { text = "Why sell a blacksmith's hammer?", next = "hammer" },
+        { text = "A blacksmith's hammer, at a miner's stall?", next = "hammer" },
         { text = "Were you a miner before you died?", next = "life" },
         { text = "Mason's a stonemason's name, surely?", next = "grand" },
         { text = "This copper's thin stuff next to Dun Morogh's.", next = "xdwarf", when = { race = "Dwarf" } },
@@ -867,7 +867,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I've held Deathknell's gate since the Dark Lady took it back from the Scourge, and I've watched a great many fresh corpses walk out of it. The mindless wander the fields, and the Scarlet Crusade comes over the hills when they feel bold, so mind both." },
         { id = "yh_warrior", when = { class = "WARRIOR" }, text = "A warrior. Keep your shield up past the gate, and don't charge the first Scarlet you see. There are always two more behind him." },
       },
-      again = { { id = "h_again", text = "Anything else? I'll be here, and so will the gate." } },
+      again = { { id = "h_again", text = "I'll be here, and so will the gate." } },
       choices = {
         { text = "What's out there, past the gate?", next = "out" },
         { text = "Are the Scarlets really that close?", next = "scarlet" },
@@ -911,7 +911,7 @@ P:NPC {
       big = true,
       lines = { { id = "lw_default", text = "The Dark Lady gave me my will back, and I've decided to spend it standing here. Some call that duty and some call it a rut, so which do you call it?" } },
       choices = {
-        { text = "Duty. Someone has to hold the gate.", next = "BACK", reply = "Spoken like a future Deathguard. Mind you don't end up holding a gate yourself.", fx = { align = { order = 1 } } },
+        { text = "Duty. Someone has to hold the gate.", next = "BACK", reply = "There's a Deathguard in you yet. Mind you don't end up holding a gate yourself.", fx = { align = { order = 1 } } },
         { text = "A rut. You were freed to do more than this.", next = "BACK", reply = "Maybe so, but a free man can choose a rut, and I've chosen mine.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

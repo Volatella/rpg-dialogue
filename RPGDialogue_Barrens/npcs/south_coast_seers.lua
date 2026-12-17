@@ -205,7 +205,7 @@ P:NPC {
     ms_sh_tribe = {
       lines = { { id = "msshtribe_default", text = "Jorn would clap you on the back for saying it. I have not forgotten my tribe, and I send meat and hides to Camp Taurajo every season, but a hunter who stays only where she is told is just a herder with a spear." } },
       choices = {
-        { text = "Even so, they must miss you.", next = "BACK", reply = "They do, and I miss them, and the sea does not care about either. That is the bargain I made." },
+        { text = "Even so, they must miss you.", next = "BACK", reply = "Every day, and I miss them, and the sea does not care about either. That is the bargain I made." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -229,7 +229,7 @@ P:NPC {
         { id = "h_again2", text = "The tide is patient, {class}, and so am I." },
       },
       choices = {
-        { text = "Why does a tauren hunt the sea instead of the plains?", next = "ms_shore" },
+        { text = "A tauren hunting the sea? I'd have thought the plains called you.", next = "ms_shore" },
         { text = "Who is Isha Awak?", next = "isha" },
         { text = "Tell me about your brother.", next = "jorn" },
         { text = "How does anyone hunt in the sea?", next = "sea" },
@@ -251,7 +251,7 @@ P:NPC {
     w5_murloc2 = {
       lines = { { id = "w5_murloc2_l", text = "My brother Jorn would say they should be culled, as any pest. I see them as part of the tide. When there are too many, the sharks feed well, and when the sharks have fed, there are fewer. The sea keeps its own balance, if we let it." } },
       choices = {
-        { text = "Let the sea keep its balance. We take only what we need.", next = "BACK", reply = "Spoken like a true hunter of the shore. Jorn would argue, but he is far inland.", fx = { align = { light = 1 } } },
+        { text = "Let the sea keep its balance. We take only what we need.", next = "BACK", reply = "The shore teaches that, if you listen. Jorn would argue, but he is far inland.", fx = { align = { light = 1 } } },
         { text = "Cull them. They prey on fishers, and that's enough.", next = "BACK", reply = "You sound like my brother. Come back when one has nearly drowned you, and we will speak again.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

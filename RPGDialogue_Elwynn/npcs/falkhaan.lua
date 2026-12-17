@@ -52,7 +52,7 @@ P:NPC {
       },
     },
     op_refugees_1 = {
-      lines = { { id = "op_refugees_r1", text = "Farley says the same, and he's got the empty pantry to prove it. I'll keep pointing them his way, then, and tell them a stranger spoke up for them." } },
+      lines = { { id = "op_refugees_r1", text = "Farley's got the empty pantry to prove you right. I'll keep pointing them his way, then, and tell them a stranger spoke up for them." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_refugees_2 = {
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They come every day, from every corner of the Alliance. A shaman is a new one, I'll grant you, but the inn's welcome is the same for all." } },
       choices = {
-        { text = "A fair welcome for everyone is good order, Falkhaan.", next = "BACK", reply = "It is, and it's the only order I care about. You'll find the beds soft and the ale cold.", fx = { align = { order = 1 } } },
+        { text = "A fair welcome for everyone is good order, Falkhaan.", next = "BACK", reply = "The only order I care about, that. You'll find the beds soft and the ale cold.", fx = { align = { order = 1 } } },
         { text = "Welcome is cheap. Let them earn their beds.", next = "BACK", reply = "They earn them by walking here, friend. Farley's not running a barracks.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Crystal Lake at dusk, when the fishermen have gone home and the deer come down to drink, and I've stood there longer than I'd admit. Keep clear of the murlocs on the far shore, though, because they don't care much for quiet." } },
       choices = {
         { text = "I'll go quietly and leave the deer in peace.", next = "BACK", reply = "That's the way to see it, and the deer will thank you. Mind the murlocs.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Deer that drink at dusk make for easy hunting.", next = "BACK", reply = "They do, aye, and I'd rather you didn't. Leave them that one quiet hour.", fx = { align = { honor = -1 } } },
+        { text = "Deer that drink at dusk make for easy hunting.", next = "BACK", reply = "Easy hunting, aye, and I'd rather you didn't. Leave them that one quiet hour.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Nobody's told them a wolf can be walked around, that's why. They fight everything between Northshire and Goldshire, the wolves, the kobolds and each other. Rest well, and pick your fights tomorrow." } },
       choices = {
         { text = "I'll rest tonight and choose my fights more carefully.", next = "BACK", reply = "That's the wisest thing a warrior's said to me this week. Farley will have a bed ready.", fx = { align = { order = 1 } } },
-        { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "You'll be fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
+        { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "That'll have you fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -200,7 +200,7 @@ P:NPC {
         { text = "My people sleep beneath the stars, not under roofs.", next = "kaldorei", when = { race = "NightElf" } },
         { text = "Why should a rogue pay for a bed in town?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "A little lost sleep never hurt a mage.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why do warriors always look so tired on this road?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Warriors always look so tired on this road. What happens to them?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "I'd guess you see plenty of hunters on this road.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "You must try to stop the tired from going on, Falkhaan.", next = "xapala", when = { class = "PALADIN" } },
         { text = "Is there anywhere quiet in Elwynn, away from the road?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -249,7 +249,7 @@ P:NPC {
 
     road = {
       lines = {
-        { id = "r_default", text = "I do, because recruits come down from the Abbey with kobold wax in their hair and no idea where to sleep. Somebody ought to tell them." },
+        { id = "r_default", text = "Sunup to sundown, because recruits come down from the Abbey with kobold wax in their hair and no idea where to sleep. Somebody ought to tell them." },
       },
       choices = {
         { text = "Who comes down this road?", next = "road_who" },

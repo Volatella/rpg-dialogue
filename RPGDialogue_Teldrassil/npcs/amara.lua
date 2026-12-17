@@ -36,10 +36,10 @@ P:NPC {
   nodes = {
     dd_ursal = {
       lines = {
-        { id = "ddu_default", text = "They do, and Nhemai saw it first. Without Ursal feeding them his fel moss they are frightened more than fierce, and frightened things are easier to turn back than to kill." },
+        { id = "ddu_default", text = "Nhemai saw it first. Without Ursal feeding them his fel moss they are frightened more than fierce, and frightened things are easier to turn back than to kill." },
       },
       choices = {
-        { text = "Then turn them back. They were the Sentinels' friends once.", next = "BACK", reply = "Spoken like one who listens to Athridas. I will try, though the road comes first, and so do the carts upon it.", fx = { align = { light = 1 } } },
+        { text = "Then turn them back. They were the Sentinels' friends once.", next = "BACK", reply = "You have been listening to Athridas. I will try, though the road comes first, and so do the carts upon it.", fx = { align = { light = 1 } } },
         { text = "Frightened or not, they attack travellers. They should die.", next = "BACK", reply = "You speak like a Sentinel on her third night without sleep. I do not say you are wrong, only that I hope you are.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Priestess.", next = "BACK" },
       },
@@ -85,7 +85,7 @@ P:NPC {
         { id = "ro_default", text = "A road nobody guards becomes a road nobody uses. This one is how Dolanaar eats, how the Temple hears from the rest of the island, and how our young walk to the city for their first lessons." },
       },
       choices = {
-        { text = "Why have the Gnarlpine turned to ambush?", next = "road_why" },
+        { text = "What's turned the Gnarlpine to ambush?", next = "road_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -126,7 +126,7 @@ P:NPC {
       },
       choices = {
         { text = "Faith should be lived where the danger is.", next = "BACK", reply = "That is what I have always believed, and I am glad to hear it from someone who walks this road too. Elune's light shines best in the dark.", fx = { align = { order = -1 } } },
-        { text = "The Temple's ways exist for good reasons.", next = "BACK", reply = "They do, and I honour them, even from out here. I only think the Temple is wherever someone needs it.", fx = { align = { order = 1 } } },
+        { text = "The Temple's ways exist for good reasons.", next = "BACK", reply = "I honour them, even from out here. I only think the Temple is wherever someone needs it.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "sisterhood_of_elune" } } },
       },
     },

@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "y_jory_d", text = "The law out here is a rope on Sentinel Hill. My spear would be quicker. Should a protector bring him in, or settle it herself?" } },
       choices = {
         { text = "Bring him in. That's what you swore.", next = "BACK", reply = "Aye. I'll try to remember that if I see his face.", fx = { align = { order = 1 } } },
-        { text = "Settle it. It's your father's blood.", next = "BACK", reply = "I tell myself so at night.", fx = { align = { order = -1 } } },
+        { text = "Settle it. It's your father's blood.", next = "BACK", reply = "Most nights I lie awake planning exactly that.", fx = { align = { order = -1 } } },
       },
     },
     y_road = {
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should fetch it for him.", next = "BACK" },
-        { text = "A watch is a small thing to lose.", next = "BACK", reply = "It is, until it's the last thing you had of your father." },
+        { text = "A watch is a small thing to lose.", next = "BACK", reply = "Small, until it's the last thing you had of your father." },
       },
     },
     q7_save = {
@@ -226,14 +226,14 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Protector Korelor, People's Militia. I walk the road out to the Molsen farm and back, and every day I hope I'll find somebody there who belongs." } },
       again = {
-        { id = "h_again", text = "Anything else? Ask, then I've got to keep moving." },
+        { id = "h_again", text = "Quickly, then; I've got to keep moving." },
         { id = "h_again2", text = "Road's not going anywhere." },
       },
       choices = {
         { text = "A protector stands by his oath, even far from Stormwind's eyes.", next = "BACK", reply = "Aye, though some days I wonder who's watching. It doesn't matter; I'm here.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Out here, an oath is only worth what someone enforces.", next = "BACK", reply = "Nobody enforces mine but me, friend. That's rather the point of it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What happened to the Molsens?", next = "molsens" },
-        { text = "Why walk to an empty farm?", next = "why" },
+        { text = "What's the use of walking to an empty farm?", next = "why" },
         { text = "Did you know the Molsens well?", next = "xknew" },
         { text = "Have you ever found anyone at the farm?", next = "xfound" },
         { text = "What do you see on your walks?", next = "xsee" },
@@ -427,7 +427,7 @@ P:NPC {
         { id = "xxcaught_0", text = "Stoutmantle sent them to Stormwind for trial. Some of the militia wanted them hanged on the spot. I'm not sure who was right. What do you think?" },
       },
       choices = {
-        { text = "Trial is right. We're not bandits ourselves.", next = "BACK", reply = "Stoutmantle said the same, and I trust him.", fx = { align = { order = 1 } } },
+        { text = "Trial is right. We're not bandits ourselves.", next = "BACK", reply = "A trial it is, then. We're better than the men we hunt, or we ought to be.", fx = { align = { order = 1 } } },
         { text = "Hang them. Stormwind won't punish them properly.", next = "BACK", reply = "Some days I agree with you. Some days I don't.", fx = { align = { order = -1 } } },
       },
     },
@@ -503,7 +503,7 @@ P:NPC {
       lines = { { id = "d6_build_a", text = "A cradle, if you want the truth, for my sister's baby, who was born on this hill and sleeps in a crate. After that, a roof for the inn that doesn't leak, and after that I'd sleep for a week." } },
       choices = {
         { text = "A gnome could build you a lumber alarm.", next = "d6_build2", when = { race = "Gnome" } },
-        { text = "Why not build the cradle now?", next = "d6_build2" },
+        { text = "Couldn't you build the cradle now?", next = "d6_build2" },
         { text = "A cradle's a good first thing.", next = "d6_build2" },
       },
     },
@@ -697,7 +697,7 @@ P:NPC {
         { id = "h_again2", text = "Something else stirs in your heart, I think." },
       },
       choices = {
-        { text = "Why does a tauren elder rest in human lands?", next = "sk_human" },
+        { text = "How does a tauren elder come to rest in human lands?", next = "sk_human" },
         { text = "A tauren spirit in human lands is strange.", next = "strange" },
         { text = "What do you see from up here?", next = "fields" },
         { text = "Tell me of the Lunar Festival.", next = "festival" },
@@ -749,7 +749,7 @@ P:NPC {
     },
     sk_hu_human = {
       lines = {
-        { id = "skhhu_default", text = "It is, and they have earned it with their sweat. I do not claim it. I only visit, once a year, to remember. Even a guest may love the house she stays in." },
+        { id = "skhhu_default", text = "They have earned it with their sweat. I do not claim it. I only visit, once a year, to remember. Even a guest may love the house she stays in." },
       },
       choices = {
         { text = "That's fair.", next = "BACK" },
@@ -881,7 +881,7 @@ P:NPC {
       },
       choices = {
         { text = "Join the militia. Westfall needs you.", next = "BACK", reply = "Aye. Maybe I'll swap the axe for a spear one day.", fx = { align = { order = 1 } } },
-        { text = "Look after your family first.", next = "BACK", reply = "My wife says the same, and she's usually right.", fx = { align = { order = -1 } } },
+        { text = "Look after your family first.", next = "BACK", reply = "Then they come first. Everything else can wait.", fx = { align = { order = -1 } } },
       },
     },
     xbefore = {

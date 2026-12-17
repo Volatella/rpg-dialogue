@@ -47,7 +47,7 @@ P:NPC {
         { id = "h_again2", text = "I've time for the young, always." },
       },
       choices = {
-        { text = "Why the Windfury harpies?", next = "harpies" },
+        { text = "What's the trouble with the Windfury harpies?", next = "harpies" },
         { text = "What makes someone ready to leave Mulgore?", next = "ready" },
         { text = "Tell me about your brother.", next = "eyahn" },
         { text = "Teach me something, as one warrior to another.", next = "warrior", when = { class = "WARRIOR" } },
@@ -96,7 +96,7 @@ P:NPC {
       },
     },
     threats_dwarves = {
-      lines = { { id = "threats_dwarves_d", text = "They are, and they mean to keep digging until someone stops them. The Bael'dun dwarves fire upon our braves when they come near, and the elders debate whether to drive them out by force, which tells you how much patience they have left." } },
+      lines = { { id = "threats_dwarves_d", text = "Digging still, and they mean to keep digging until someone stops them. The Bael'dun dwarves fire upon our braves when they come near, and the elders debate whether to drive them out by force, which tells you how much patience they have left." } },
       choices = {
         { text = "Then the elders should stop debating.", next = "BACK", reply = "You speak like a young warrior, and you may be right. But let the elders do their work first." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -142,7 +142,7 @@ P:NPC {
       big = true,
       lines = { { id = "f_default", text = "Then they come back and try again, and nobody in Bloodhoof says a word about it, because I'll not let them. The only way to fail my trial is to die in it, so don't." } },
       choices = {
-        { text = "Patience with the young makes good warriors.", next = "BACK", reply = "It does, and I've seen the proof come back up this road a hundred times. A young brave who isn't laughed at tries again, and the one who tries again lives.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Patience with the young makes good warriors.", next = "BACK", reply = "I've seen the proof come back up this road a hundred times. A young brave who isn't laughed at tries again, and the one who tries again lives.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Failure should sting. That's how you learn.", next = "BACK", reply = "It stings well enough on its own, believe me, without my adding to it. I'd rather they learn from the sting than from my scorn.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

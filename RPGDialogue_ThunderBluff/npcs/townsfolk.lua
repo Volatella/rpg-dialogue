@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "The old way, yes. When the tauren wandered, a family was rich if it had healthy herds and friends who would come when called, and a healer who came was worth more than both. The coins in these vaults are useful, but I have never seen one close a wound." } },
       choices = {
         { text = "Then I'll be the friend who comes when called.", next = "BACK", reply = "By the old count, that makes you the richest kind of healer. The herd would have welcomed you at any fire on the plains.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Coin pays for my work, Chesmu, the same as anyone's.", next = "BACK", reply = "It does, and there is no shame in a fair wage. I only meant that some things are worth more than they cost.", fx = { align = { honor = -1 } } },
+        { text = "Coin pays for my work, Chesmu, the same as anyone's.", next = "BACK", reply = "There is no shame in a fair wage. I only meant that some things are worth more than they cost.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -54,7 +54,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Old shields, mostly, and armour from fights they'd rather not forget. I keep it all in the rock beneath the mesa, and some of the braves come back years later just to look at the shield that saved them." } },
       choices = {
-        { text = "I'll keep the gear that saved me. It deserves respect.", next = "BACK", reply = "It does, and I'm glad you see it so. Bring it to me when you're done with it, and I'll keep it in the rock with the others.", fx = { align = { order = 1 } } },
+        { text = "I'll keep the gear that saved me. It deserves respect.", next = "BACK", reply = "Good. Bring it to me when you're done with it, and I'll keep it in the rock with the others.", fx = { align = { order = 1 } } },
         { text = "Old gear is clutter. I'll sell it.", next = "BACK", reply = "Sell it if you must, and I'll not judge you for it. Still, I've seen old braves weep over a dented shield, so you may change your mind one day.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. I'll keep my strange things properly sealed.", next = "BACK", reply = "Thank you, truly, the other bankers will sleep easier for it. The book still moves, mind you, but at least it's stopped humming.", fx = { align = { order = 1 } } },
-        { text = "What I keep is my own business, banker.", next = "BACK", reply = "It is, and I'll keep it that way, at the far end of the vault. Just don't be offended if I keep my distance while I do it.", fx = { align = { order = -1 } } },
+        { text = "What I keep is my own business, banker.", next = "BACK", reply = "Your own, and I'll keep it that way, at the far end of the vault. Just don't be offended if I keep my distance while I do it.", fx = { align = { order = -1 } } },
         { text = "What do tauren keep in their vaults?", next = "keep" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I trust anyone the Horde trusts, and I count wealth in herds and friends besides, though I doubt your {pet} counts as either. Make friends on the bluff, then, and while you do, the vault will be glad if you keep that thing from breathing on the strongboxes." },
       },
       choices = {
-        { text = "I'll make friends here, Chesmu.", next = "BACK", reply = "You'll find the tauren generous with their friendship, if slow to give it. Come back and tell me who you've met, and I'll count you rich.", fx = { align = { light = 1 } } },
+        { text = "I'll make friends here, Chesmu.", next = "BACK", reply = "The tauren are generous with their friendship, if slow to give it. Come back and tell me who you've met, and I'll count you rich.", fx = { align = { light = 1 } } },
         { text = "Friends are a poor kind of wealth. They never stay bought.", next = "BACK", reply = "That's a lonely way to count, and a short one. I hope the bluff changes your mind before you need a friend more than a coin.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -155,8 +155,8 @@ P:NPC {
       big = true,
       lines = { { id = "hm_default", text = "Sometimes, on a clear evening, I miss the sound of the herd at night. But my children sleep without fear of the Kolkar now, and I'd trade every song of the old plains for that." } },
       choices = {
-        { text = "Safety is worth the change.", next = "BACK", reply = "It is, for me and for my children. Still, I keep a song or two for the evenings, and that's no harm to anyone.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some freedom is lost when walls go up.", next = "BACK", reply = "It is, and I won't pretend otherwise. But the walls here are of stone and sky, and the plains are still right there below us when we want them.", fx = { align = { order = -1 } } },
+        { text = "Safety is worth the change.", next = "BACK", reply = "For me and for my children, certainly. Still, I keep a song or two for the evenings, and that's no harm to anyone.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some freedom is lost when walls go up.", next = "BACK", reply = "I won't pretend otherwise. But the walls here are of stone and sky, and the plains are still right there below us when we want them.", fx = { align = { order = -1 } } },
       },
     },
     keep = {
@@ -251,7 +251,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} doesn't care for the wind riders, I see. They're not fond of it either, but they've never once quarrelled with a hunter's beast." },
       },
       choices = {
-        { text = "Respect is the only way to earn a beast's trust.", next = "BACK", reply = "It is, and the riders know it better than anyone. A beast that trusts you will carry you through any storm.", fx = { align = { honor = 1 } } },
+        { text = "Respect is the only way to earn a beast's trust.", next = "BACK", reply = "The riders know it better than anyone. A beast that trusts you will carry you through any storm.", fx = { align = { honor = 1 } } },
         { text = "A strong hand earns trust faster than respect.", next = "BACK", reply = "Try that with a wind rider, and you'll be walking back from the Crossroads. They'd sooner drop you than be ruled by force.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -344,7 +344,7 @@ P:NPC {
     fly = {
       lines = { { id = "f_default", text = "Like standing on the highest rise with the wind in your face, only the rise is moving. The first time I flew over Mulgore, I saw how small our troubles were from up there, and how large the Earth Mother's world is." } },
       choices = {
-        { text = "The sky puts everything in its place.", next = "BACK", reply = "It does, and the Earth Mother is very large indeed. Fly once, and you'll come home with smaller troubles and a wider heart.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The sky puts everything in its place.", next = "BACK", reply = "The Earth Mother is very large indeed, and you very small. Fly once, and you'll come home with smaller troubles and a wider heart.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "From up there, I'd only see targets.", next = "BACK", reply = "You've missed the best part of flying, and I'm sorry for it. The sky is wide enough for both of us, but it's wasted on that kind of eye.", fx = { align = { light = -1 } } },
       },
     },
@@ -367,7 +367,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They feel everything about the wind, and they turn skittish when a storm is brewing over the Barrens long before I see a cloud. I've wondered whether they hear the same spirits you do, and I suspect they're better at listening." } },
       choices = {
-        { text = "The beasts listen more humbly than we do, so we could learn from them.", next = "BACK", reply = "I think so too, and I try to listen as they do. A wind rider has never once flown me into a storm it could have warned me of.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The beasts listen more humbly than we do, so we could learn from them.", next = "BACK", reply = "I try to listen the way they do, and it has served me. A wind rider has never once flown me into a storm it could have warned me of.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Beasts sense weather. The spirits speak only to the trained.", next = "BACK", reply = "Perhaps, and you'd know better than I would. Still, I wouldn't bet against a wind rider's ears, trained or not.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -455,12 +455,12 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "They do, in their way, which is the way of the hand that slips between the herd and the wolf. A dagger in the dark has saved more than one camp, it's true, though I still prefer the wolf to see us coming and choose to leave." },
+        { id = "xrogue_default", text = "Someone always does, in their way, which is the way of the hand that slips between the herd and the wolf. A dagger in the dark has saved more than one camp, it's true, though I still prefer the wolf to see us coming and choose to leave." },
       },
       choices = {
         { text = "Better the wolf sees us and runs. Agreed.", next = "BACK", reply = "Good, that's the tauren way, and I'm glad to hear it from a rogue. There's more honour in a wolf that leaves than in one that dies.", fx = { align = { honor = 1 } } },
         { text = "The wolf who never sees us never comes back.", next = "BACK", reply = "True enough, and I'll not argue it. But a wolf that never comes back teaches the pack nothing, and the pack keeps coming.", fx = { align = { honor = -1 } } },
-        { text = "Why protect the herd and not conquer?", next = "herd" },
+        { text = "The tauren never fight to conquer?", next = "herd" },
       },
     },
     xmage = {
@@ -503,7 +503,7 @@ P:NPC {
         { text = "Which weapons should a shaman learn, Ansekhwa?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Teach me a weapon.", next = "BUSINESS" },
         { text = "Which weapon do you prefer?", next = "prefer" },
-        { text = "Why protect the herd and not conquer?", next = "herd" },
+        { text = "Protect the herd, but never conquer?", next = "herd" },
         { text = "Do daggers protect the herd too, in their way?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "A mage only needs a staff, Ansekhwa.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Which weapon should a warrior master first, Ansekhwa?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
@@ -544,7 +544,7 @@ P:NPC {
       big = true,
       lines = { { id = "h2_default", text = "Conquest? We have seen what it did to the orcs and the humans both. The tauren fought only to survive the centaur, and the High Chieftain says we will fight only to keep what we have built. I believe him." } },
       choices = {
-        { text = "That's a wise way to fight.", next = "BACK", reply = "It is, and the High Chieftain has seen more war than most. A herd that fights only to protect lives longer than one that fights to conquer.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's a wise way to fight.", next = "BACK", reply = "The High Chieftain has seen more war than most. A herd that fights only to protect lives longer than one that fights to conquer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sometimes the best defence is striking first.", next = "BACK", reply = "Sometimes, I'll grant, and I've seen it done well. But the centaur struck first for a hundred years, and look how many friends they have now.", fx = { align = { honor = -1 } } },
       },
     },
@@ -595,7 +595,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Why not? The humans' paladins fought close, the orcs say, but the Thunderhorns have always believed in knowing more than one way to protect the herd. A bow for a paladin would be a strange thing, but a good one." } },
       choices = {
         { text = "Many ways to protect the herd. I'll learn.", next = "BACK", reply = "Good, then come back and I'll fit you a bow. The Thunderhorns would be proud to see a paladin carry one.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A paladin fights close, Kuna. No bows.", next = "BACK", reply = "You'll be waiting for the enemy to come to you, and the harpies never will. I'll keep a bow in the back for when you change your mind.", fx = { align = { honor = -1 } } },
+        { text = "A paladin fights close, Kuna. No bows.", next = "BACK", reply = "The harpies won't come down to meet your hammer. I'll keep a bow in the back for when you change your mind.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -636,7 +636,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair words. I'll keep my aim honest.", next = "BACK", reply = "Good, that's all I ask. A Thunderhorn arrow has never found a tauren's back, and I'd like to keep it that way.", fx = { align = { honor = 1 } } },
-        { text = "Where an arrow lands is the archer's business.", next = "BACK", reply = "It is, and the archer will answer for it, before the Earth Mother if not before the guards. Mind where yours land, rogue.", fx = { align = { honor = -1 } } },
+        { text = "Where an arrow lands is the archer's business.", next = "BACK", reply = "Then the archer will answer for it, before the Earth Mother if not before the guards. Mind where yours land, rogue.", fx = { align = { honor = -1 } } },
         { text = "What makes a good bow?", next = "bow" },
       },
     },
@@ -684,14 +684,14 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid! You won't need my bows once you're running with claws, but come and feel the wood anyway, because every stave on this rack came from a tree that fell on its own." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Looking at bows? I'll sell you one, though I doubt you'll ever draw it. Your kind tends to let other things do its fighting." },
       },
-      again = { { id = "h_again", text = "Anything else? Take your time choosing; a bow is a long friendship." } },
+      again = { { id = "h_again", text = "Take your time choosing; a bow is a long friendship." } },
       choices = {
         { text = "Do hunters here ever pray before a hunt, Kuna?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "I'd guess few shamans take up the bow.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "What makes a good bow?", next = "bow" },
         { text = "Is the hunter trainer on this rise your kin?", next = "holt" },
-        { text = "Why sell guns, if you make bows?", next = "guns" },
+        { text = "You make bows, yet you sell guns?", next = "guns" },
         { text = "Rogues must buy your bows too, Kuna.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Bows are clumsy. A wand fires just as true.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Should a warrior carry a bow, Kuna?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
@@ -720,7 +720,7 @@ P:NPC {
     guns = {
       lines = { { id = "g_default", text = "Better a good gun from me than a bad one from a goblin. Some hunters want them, so I trade for them and check every one. I don't make them myself." } },
       choices = {
-        { text = "A bow is more honourable.", next = "BACK", reply = "It is, to my mind, and to most of the Thunderhorns. But I'd rather a hunter carry a good gun than a bad bow, and that's honest.", fx = { align = { order = 1 } } },
+        { text = "A bow is more honourable.", next = "BACK", reply = "To my mind, and to most of the Thunderhorns. But I'd rather a hunter carry a good gun than a bad bow, and that's honest.", fx = { align = { order = 1 } } },
         { text = "Whatever works is the right weapon.", next = "BACK", reply = "The hunters who buy them say so, and I can't argue it. Still, I'll keep the bows on the front rack, where they belong.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -728,7 +728,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not often, because the elements want you up close, and lightning flies straighter than any arrow I've made. Still, the old shaman who blessed my first bow said the wood remembers the tree, and I've carved every bow since as if that were true." } },
       choices = {
-        { text = "It is true. Everything made from the land keeps a spirit.", next = "BACK", reply = "I think so too, and so did the old shaman. My bows have always felt alive in my hands, and I carve them that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It is true. Everything made from the land keeps a spirit.", next = "BACK", reply = "My bows have always felt alive in my hands. I carve them that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wood is wood. Good craft comes from your own hands.", next = "BACK", reply = "Your hands, yes, and I'll not take that from you. Still, the wood was a tree first, and I think it remembers.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -874,7 +874,7 @@ P:NPC {
       choices = {
         { text = "Do you ever pray for fish, Kah?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "The fish seem to bite better after rain, Kah.", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why would a warrior need to fish, Kah?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "What use is fishing to a warrior, Kah?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Fishing can't be much like hunting, Kah.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Is it fair to fish as a seal, Kah?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Teach me to fish.", next = "BUSINESS" },
@@ -882,7 +882,7 @@ P:NPC {
         { text = "Why do tauren fish?", next = "why" },
         { text = "Do you have family in Thunder Bluff, Kah?", next = "aska" },
         { text = "Can a rogue make a good angler, Kah?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Why fish when a mage can conjure food, Kah?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Couldn't a mage just conjure food, Kah?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Could I learn to fish, Kah, with something always whispering at my shoulder?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do the dead make good fishermen, Kah?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Farewell, Kah.", next = "END" },
@@ -903,7 +903,7 @@ P:NPC {
       big = true,
       lines = { { id = "y_default", text = "The Earth Mother provides in the water as well as on the plains, and it would be rude to refuse her. And a tauren who only hunts the kodo will one day find the kodo gone. So we take a little from many places, not a lot from one." } },
       choices = {
-        { text = "Taking only what's needed honours her.", next = "BACK", reply = "It does, and the Earth Mother smiles on it. A little from many places keeps the land full for our children.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Taking only what's needed honours her.", next = "BACK", reply = "The Earth Mother smiles on it. A little from many places keeps the land full for our children.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The world gives freely. Take what you can.", next = "BACK", reply = "It gives freely, yes, but not endlessly. Take what you can, and one day you'll find there's nothing left to take.", fx = { align = { light = -1 } } },
       },
     },
@@ -915,7 +915,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "My best guess is that the water spirits stir them up, and the fish get hungry and careless. Your guess would be better than mine, but a fisherman learns not to ask too many questions while the line is pulling." } },
       choices = {
-        { text = "The water spirits deserve thanks for every catch.", next = "BACK", reply = "I think so too, and I thank them under my breath every time. The fish seem to bite better for it, or so I tell myself.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The water spirits deserve thanks for every catch.", next = "BACK", reply = "Under my breath, every time. The fish seem to bite better for it, or so I tell myself.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A catch is skill and patience, so leave the spirits out of it.", next = "BACK", reply = "There's truth in that, and Aska would agree with you. Still, I'll keep thanking them, because it costs me nothing.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1050,7 +1050,7 @@ P:NPC {
       choices = {
         { text = "Fair point. I'll take your advice.", next = "BACK", reply = "Good, a warm belly never gave anyone away yet. A pinch of salt and a slow fire, and you'll be gone before the smoke.", fx = { align = { order = 1 } } },
         { text = "I'll keep my cold camps, thank you.", next = "BACK", reply = "Then I'll hope your shadows keep you warm, because a cold camp won't. Come back hungry, and I'll have the pot on.", fx = { align = { order = -1 } } },
-        { text = "Why does cooking matter so much?", next = "why" },
+        { text = "Does cooking really matter so much?", next = "why" },
       },
     },
     xdruid = {
@@ -1058,7 +1058,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Plainstrider, if you can catch one, and you'll catch more as a cat than any hunter will, but thank the bird before you roast it. The young druids live on roots and berries for days at a time, and then they come to me looking like hungry kodo." } },
       choices = {
         { text = "I'll thank every beast I take, as the old ways ask.", next = "BACK", reply = "Then the birds will taste sweeter for it, I promise. Come home looking less like a hungry kodo, and I'll feed you anyway.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Food is food. I'll eat when I'm hungry and move on.", next = "BACK", reply = "You'll come to me looking like a hungry kodo, just like Turak's lot. The pot will be ready, dear, it always is.", fx = { align = { order = -1 } } },
+        { text = "Food is food. I'll eat when I'm hungry and move on.", next = "BACK", reply = "Hungry kodo talk like that, dear, right up until they smell the stew. The pot will be ready when you are; it always is.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1096,11 +1096,11 @@ P:NPC {
         { text = "Why does cooking matter so much?", next = "why" },
         { text = "I can conjure food, Aska. Why learn to cook?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "A rogue eats cold on the road, Aska.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Why should a warrior learn to cook, Aska?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "Does a warrior really need to cook, Aska?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What's the best game to cook in Mulgore, Aska?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "What should a druid cook out on the plains, Aska?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "I rarely eat, Aska. My studies feed on other things.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why would a paladin need friends, Aska?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "What would a paladin need friends for, Aska?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Do you fuss over every traveller like this, Aska?", next = "fl", when = { flirt = true, ["not"] = { npcFlagBefore = "aska_fl_rebuff" } } },
         { text = "Farewell, Aska.", next = "END" },
       },
@@ -1123,7 +1123,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "Ask my brother Kah and he'll say fishing calms the mind just as well, but he has never had to feed a war band. A full belly makes a calm mind, and a calm mind makes good choices." } },
       choices = {
-        { text = "Sharing food builds trust.", next = "BACK", reply = "It does, and I've seen enemies become friends over a pot of stew. Two Grimtotem and a Bloodhoof once shared my last bowl, and nobody drew a knife.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Sharing food builds trust.", next = "BACK", reply = "I've seen enemies become friends over a pot of stew. Two Grimtotem and a Bloodhoof once shared my last bowl, and nobody drew a knife.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A good meal is just fuel.", next = "BACK", reply = "Fuel, {g:he|she} says, as if the stew in my pot were firewood. Eat it slowly next time, dear, and see if you still think so.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1131,7 +1131,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Shamans thank the fire before they start cooking, and I've never seen one burn a stew, so there might be something to it. Most of you forget to eat after a long trial, though, so I keep a pot ready." } },
       choices = {
-        { text = "Thanking the fire is good manners, and the old way besides.", next = "BACK", reply = "It is, and the fire seems to like it. I've never had a stew burn with a shaman watching, and I'm not about to stop asking.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Thanking the fire is good manners, and the old way besides.", next = "BACK", reply = "Good manners, and the fire seems to like them. I've never had a stew burn with a shaman watching, and I'm not about to stop asking.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A fire is a tool. It doesn't need thanking.", next = "BACK", reply = "Maybe it doesn't, but I've burned more stews than any shaman ever has. I'll keep thanking it, just in case.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1206,7 +1206,7 @@ P:NPC {
     },
     op_forsaken_r3 = {
       lines = {
-        { id = "op_forsaken_r3", text = "Apothecary Zamah says so too, and it's what frightens me. Knowledge goes where it's carried, and I'd like to see who's carrying it." },
+        { id = "op_forsaken_r3", text = "That's exactly what frightens me. Knowledge goes where it's carried, and I'd like to see who's carrying it." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1233,8 +1233,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "They ought to, if both are used for mending. A potion carries a healer's skill to places the healer can't go, and a priest can mend what no potion reaches. What I won't abide is either one turned to poison, and I've watched the apothecaries on Spirit Rise come very close to that line." } },
       choices = {
-        { text = "Mending is the only proper use for either.", next = "BACK", reply = "It is, to my mind, and the Earth Mother agrees. Come by when the fevers start, and we'll mend together.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Poison has its uses too, Bena.", next = "BACK", reply = "It has, and I've heard that argument from the Forsaken more than once. I'll not teach it, though, and I'll not pretend I like it.", fx = { align = { light = -1 } } },
+        { text = "Mending is the only proper use for either.", next = "BACK", reply = "The Earth Mother agrees with you. Come by when the fevers start, and we'll mend together.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Poison has its uses too, Bena.", next = "BACK", reply = "I've heard that argument from the Forsaken more than once. I'll not teach it, though, and I'll not pretend I like it.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1294,11 +1294,11 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "I think a good mage, like a good alchemist, mends more than they break, though plenty don't bother. The apothecaries on Spirit Rise make poisons and call it science, so I'd ask you to use your gifts the other way." },
+        { id = "xmage_default", text = "A good mage, like a good alchemist, mends more than they break, though plenty don't bother. The apothecaries on Spirit Rise make poisons and call it science, so I'd ask you to use your gifts the other way." },
       },
       choices = {
         { text = "I'll use mine to mend, Bena.", next = "BACK", reply = "A good mage, and a welcome one at my bench. The Earth Mother has enough breaking in the world without us adding to it.", fx = { align = { light = 1 } } },
-        { text = "A poison's a tool like any other.", next = "BACK", reply = "Spoken like an apothecary, and that's not praise from me. I'll not argue with you, mage, but I'll not help you either.", fx = { align = { light = -1 } } },
+        { text = "A poison's a tool like any other.", next = "BACK", reply = "That's how the apothecaries talk, and it's not praise from me. I'll not argue with you, mage, but I'll not help you either.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1336,7 +1336,7 @@ P:NPC {
       big = true,
       lines = { { id = "f_default", text = "They're brilliant, I won't deny it, and Apothecary Zamah knows more about herbs than I do. But the Forsaken want to know what an herb can kill before what it can heal, and that frightens me more than any centaur." } },
       choices = {
-        { text = "Knowledge is knowledge, whatever its use.", next = "BACK", reply = "It is, until someone uses it to poison a well. The Earth Mother gave us the herbs to heal, and I'll not forget that.", fx = { align = { light = -1 } } },
+        { text = "Knowledge is knowledge, whatever its use.", next = "BACK", reply = "Until someone uses it to poison a well. The Earth Mother gave us the herbs to heal, and I'll not forget that.", fx = { align = { light = -1 } } },
         { text = "You're right to be wary of them.", next = "BACK", reply = "I'm glad someone sees it, because the elders keep telling me to be patient. Patience is for herbs, not for apothecaries.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm surprised they're allowed to stay on Spirit Rise.", next = "forsaken_why" },
       },
@@ -1354,7 +1354,7 @@ P:NPC {
     },
     well = {
       lines = {
-        { id = "w_default", text = "It is, though it's the land that matters, not the name. Something has been fouling the wells of Mulgore, and the druids are trying to cleanse them." },
+        { id = "w_default", text = "Named for us, though it's the land that matters, not the name. Something has been fouling the wells of Mulgore, and the druids are trying to cleanse them." },
         { id = "w_done", when = { questDone = TODO_QUEST("Winterhoof Cleansing") },
           text = "It is, and I'm told you're the one who carried the cleansing totem to it. My clan owes you thanks, so take mine, for what an alchemist's thanks are worth." },
       },
@@ -1364,7 +1364,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I worry enough for the whole bluff, and the elders tell me Cairne has his reasons for letting them stay. The dead brewing poisons beside the Pools of Vision is not what the Earth Mother intended, and I'd like a shaman to tell me the spirits agree." } },
       choices = {
-        { text = "Healing is what herbs are for, and the spirits know it.", next = "BACK", reply = "They do, and I'm glad to hear it from a shaman. That gives me a little more courage the next time I climb Spirit Rise.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Healing is what herbs are for, and the spirits know it.", next = "BACK", reply = "I'm glad to hear it from a shaman. That gives me a little more courage the next time I climb Spirit Rise.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A poison has its uses too, against the right enemy.", next = "BACK", reply = "Maybe it does, against the Scourge or the centaur. But poison brewed beside the Pools of Vision is a step too close to home.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1424,7 +1424,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Every one, if you pick it with thanks and leave enough for the next season. Peacebloom and silverleaf grow all over Mulgore, and I've seen them ease a fever when a healer was too tired to pray. I don't think the Earth Mother minds who does the mending, so long as it's done." } },
       choices = {
         { text = "Then I'll pick with thanks, as you do.", next = "BACK", reply = "Good, then the plants will grow back for you every season. The Earth Mother rewards those who leave enough behind.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A plant is a plant, Nida. It owes no one anything.", next = "BACK", reply = "You'll pick it all and find nothing next year. Plants owe us nothing, which is why we must thank them.", fx = { align = { light = -1 } } },
+        { text = "A plant is a plant, Nida. It owes no one anything.", next = "BACK", reply = "Pick it all and you'll find nothing next year. Plants owe us nothing, which is why we must thank them.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1468,7 +1468,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll learn where my reagents come from.", next = "BACK", reply = "Good, a mage who knows where things grow is a rare and welcome thing. Come out to the plains with me, and I'll show you.", fx = { align = { order = 1 } } },
         { text = "I don't need to dig in dirt to cast a spell.", next = "BACK", reply = "No, but you'll cast better knowing where your reagents grow. A little dirt never hurt anyone's spells.", fx = { align = { order = -1 } } },
-        { text = "Why thank the Earth Mother for weeds?", next = "thanks" },
+        { text = "You thank the Earth Mother even for weeds?", next = "thanks" },
       },
     },
     xwarlock = {
@@ -1479,7 +1479,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll thank each one, Nida.", next = "BACK", reply = "Then perhaps the earth will forgive you, and so will I. Pick gently, and keep whatever follows you away from my peacebloom.", fx = { align = { light = 1 } } },
-        { text = "Herbs are herbs. I'll pick what I need.", next = "BACK", reply = "They are, but the earth notices who picks them. Pick what you need, and leave the roots to grow.", fx = { align = { light = -1 } } },
+        { text = "Herbs are herbs. I'll pick what I need.", next = "BACK", reply = "Herbs, yes, but the earth notices who picks them. Pick what you need, and leave the roots to grow.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1584,7 +1584,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Not trouble, but it makes me think. The beast gives its hide, and we honour it by wasting nothing. You've been given a second life with the Light in it, and I'd say the same rule applies: waste none of it." } },
       choices = {
-        { text = "I'll waste none of it, Una.", next = "BACK", reply = "You'll honour the gift, and the Light will be glad of it. Waste nothing, and you'll find it goes a long way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll waste none of it, Una.", next = "BACK", reply = "That honours the gift, and the Light will be glad of it. Waste nothing, and it goes a long way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll spend it as I please.", next = "BACK", reply = "It's yours to spend, I suppose, but a hide wasted is a beast dishonoured. I'd think twice before I spent a gift like that carelessly.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1645,7 +1645,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Some of the young ones do, until they spend a winter in the high country and come back asking for a hide cloak. The old druids understand that the plains give and take, and so long as I waste nothing, Hamuul has never said a word against me." } },
       choices = {
-        { text = "The old balance of giving and taking is the right one.", next = "BACK", reply = "It is, and it has served the tauren well for longer than any of us can remember. I'm glad to see a young druid keep it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The old balance of giving and taking is the right one.", next = "BACK", reply = "It has served the tauren well for longer than any of us can remember. I'm glad to see a young druid keep it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Each druid should judge that alone, not by the elders' say.", next = "BACK", reply = "Judge it alone, then, but judge it honestly. The old ones have seen more winters than you have, and they've earned some trust.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

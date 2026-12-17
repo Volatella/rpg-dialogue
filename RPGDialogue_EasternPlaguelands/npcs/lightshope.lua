@@ -107,14 +107,14 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Hold it, first, for there is nothing to heal while the dead still march out of Stratholme and the Plaguewood. When they stop rising, I'll hand you every acre of this ground gladly and pray you know what to do with it." } },
       choices = {
-        { text = "Hold the line first. Healing follows victory.", next = "BACK", reply = "It does, and I'm glad you see it. Hold with us, and the healing will have a place to stand.", fx = { align = { order = 1 } } },
+        { text = "Hold the line first. Healing follows victory.", next = "BACK", reply = "Then hold with us, and the healing will have a place to stand.", fx = { align = { order = 1 } } },
         { text = "The land can't wait for your war to end.", next = "BACK", reply = "It may not, and I'll grieve for every acre we lose. But it can't heal under the dead's feet.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "It is, and there are knights here who still find that hard, and I don't scold them for it, only for letting it slow their hand. The chapel stands on ground that refused the Scourge when everything around it fell, and I've never been sure whether that was the Light's doing, or the land's, or both." } },
+      lines = { { id = "xhsham_default", text = "Gladly, and there are knights here who still find that hard, and I don't scold them for it, only for letting it slow their hand. The chapel stands on ground that refused the Scourge when everything around it fell, and I've never been sure whether that was the Light's doing, or the land's, or both." } },
       choices = {
         { text = "Both, I think. The Light and the land stand together.", next = "BACK", reply = "I believe so too, and this ground seems to agree. The shaman who came through last spring said the earth here felt like it was holding its breath, and the priests said much the same about the Light.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The land did it alone. Your Light just took the credit.", next = "BACK", reply = "Perhaps it did. If so, the Light won't mind sharing the credit, and neither will I.", fx = { align = { order = -1 } } },
@@ -209,7 +209,7 @@ P:NPC {
       again = { { id = "h_again", text = "The chapel keeps no secrets from its own, so say what you will." } },
       choices = {
         { text = "What is that dark citadel in the sky?", next = "ty_naxx" },
-        { text = "Why does the Dawn owe Darrowshire a debt?", next = "dd_darrow", when = { questDone = TODO_QUEST("The Battle of Darrowshire") } },
+        { text = "The Dawn owes Darrowshire a debt?", next = "dd_darrow", when = { questDone = TODO_QUEST("The Battle of Darrowshire") } },
         { text = "Does the Dawn mean to heal the land, or only hold it?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You must have left the Silver Hand for a reason.", next = "left" },
         { text = "You don't seem a man who sought to lead the Dawn.", next = "lead" },
@@ -220,7 +220,7 @@ P:NPC {
         { text = "What does the Dawn need from a healer?", next = "priest_dawn", when = { class = "PRIEST" } },
         { text = "Will the Dawn take help it would rather not name, my lord?", next = "x_warlock", when = { class = "WARLOCK" } },
         { text = "Ironforge sends you little, my lord. I came anyway.", next = "x_dwarf", when = { race = "Dwarf" } },
-        { text = "Why would Kirin Tor mages join the Dawn and not Dalaran?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Kirin Tor mages joined the Dawn, not Dalaran?", next = "xmage", when = { class = "MAGE" } },
         { text = "I'd guess the Argent Dawn has little use for rogues.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Can a warrior serve the Dawn without the Light?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What strangeness have your scouts seen in the beasts?", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -264,7 +264,7 @@ P:NPC {
     },
     ty_na_now = {
       lines = {
-        { id = "tynn_default", text = "My heart says the same, every night. But I have buried too many brave fools who charged before they were ready. When we go, we will go once, and we will not come back without his phylactery." },
+        { id = "tynn_default", text = "I want it as badly as you. But I have buried too many brave fools who charged before they were ready. When we go, we will go once, and we will not come back without his phylactery." },
       },
       choices = {
         { text = "Then let's be ready.", next = "BACK", fx = { affinity = 1 } },
@@ -311,7 +311,7 @@ P:NPC {
     },
     crusade = {
       lines = {
-        { id = "c_default", text = "It does, with fire and fear, at whatever cost. I won't call them enemies, and I won't call them friends; out here, that distinction matters less every year." },
+        { id = "c_default", text = "With fire and fear, at whatever cost. I won't call them enemies, and I won't call them friends; out here, that distinction matters less every year." },
       },
       choices = { { text = "I understand.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } } },
     },
@@ -445,7 +445,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're someone who stands when it counts, and that's all the Dawn has ever asked of anyone. You've earned a place at this chapel." },
+      { id = "rg_1", text = "When it counts, you stand, and that's all the Dawn has ever asked of anyone. You've earned a place at this chapel." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've brought more scourgestones to this chapel than most of my own paladins, and you've never once asked what you'd get for it. That's the Dawn's way, and I'm glad to see it." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak with courtesy, which is rare out here and rarer still from those who've seen the Plaguelands. It reminds me of the Hand, before it forgot itself." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, and you don't wear it like a Scarlet banner. That's what the Silver Hand was meant to be, before it turned." },
@@ -519,7 +519,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Fight the dead in the open where my paladins can see you do it. I can be persuaded by deeds, not by words." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're here for the rewards, and the dead can smell that. Don't expect me to mourn you." },
+      { id = "sp_1", text = "The dead can smell it on you: you're here for the rewards. Don't expect me to mourn you." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think your craft is how all this began, and I'll thank you to keep it away from my chapel." },
     },
   },
@@ -596,7 +596,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_priest_default", text = "The ground itself remembers, {class}. So many died here holding this chapel, and died in faith, that the dead cannot rise where the Light has been paid for so dearly. I tell the young priests that this chapel is a prayer that never ended." } },
       choices = {
-        { text = "Then faith is the strongest weapon we have against them.", next = "BACK", reply = "It is, and the dead fear it more than any blade. I have felt that fear myself, on my first morning in the chapel, and I was glad of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then faith is the strongest weapon we have against them.", next = "BACK", reply = "The dead fear it more than any blade. I have felt that fear myself, on my first morning in the chapel, and I was glad of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith didn't save those who died here. Better steel might have.", next = "BACK", reply = "Perhaps it might have, and I won't dismiss the thought. But faith kept the ground clean after they fell.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -690,7 +690,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Yes? I have time; it's one of the few things the dead have plenty of." } },
       choices = {
-        { text = "Why does the pit matter so much to you?", next = "dd_zael", when = { questDone = TODO_QUEST("Zaeldarr the Outcast") } },
+        { text = "What is the pit to you, Revered?", next = "dd_zael", when = { questDone = TODO_QUEST("Zaeldarr the Outcast") } },
         { text = "Do you feel the blight in the land, Leonid?", next = "druid_q", when = { class = "DRUID" } },
         { text = "I'd not have thought the Light would answer you.", next = "light" },
         { text = "I'd have expected you to serve the Banshee Queen.", next = "why" },
@@ -703,7 +703,7 @@ P:NPC {
         { text = "I doubt beasts can tell you aren't Scourge, Leonid.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Why didn't you join the Deathstalkers, Revered?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "How do the spirits see you, Revered?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why has the Scourge never taken this chapel?", next = "xpt_priest", when = { party = { class = "PRIEST" } } },
+        { text = "Has the Scourge truly never taken this chapel?", next = "xpt_priest", when = { party = { class = "PRIEST" } } },
         { text = "I'd like to help the Dawn, if you'll have me.", next = "END", reply = "The Dawn will have you gladly, {class}. Tell the quartermaster I sent you, and walk in the Light.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'll work with the dead when I must, but I won't trust them.", next = "END", reply = "That is fair, and I will not ask more of you. Go in the Light, whatever you think of me.", fx = { align = { light = -1 } } },
       },
@@ -758,7 +758,7 @@ P:NPC {
       lines = { { id = "f_default", text = "In what we are, yes; in what we choose, we'll see. Choose well, and you'll find the living here are kinder than you expect, some of them." } },
       choices = {
         { text = "I'll choose well, Revered.", next = "BACK", reply = "Good. I'll be glad to see it, and I'll be watching for it.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "I'll choose what keeps me standing, and kindness rarely does.", next = "BACK", reply = "It does, sometimes, more than you'd think. I'll hope you find that out.", fx = { align = { light = -1 } } },
+        { text = "I'll choose what keeps me standing, and kindness rarely does.", next = "BACK", reply = "More often than you'd think. I'll hope you find that out.", fx = { align = { light = -1 } } },
       },
     },
     x_paladin = {

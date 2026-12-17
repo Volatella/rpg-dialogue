@@ -218,7 +218,7 @@ P:NPC {
         { id = "x5_melea2_default", text = "Both, depending on the night. A Sentinel holding the bridge at Astranaar needs Melea's mail, and the scout who warned her the orcs were coming needed mine." },
       },
       choices = {
-        { text = "Strength holds the line. Silence just warns it.", next = "BACK", reply = "Spoken like a soldier, and I won't argue with a soldier's choice.", fx = { align = { honor = -1 } } },
+        { text = "Strength holds the line. Silence just warns it.", next = "BACK", reply = "A soldier's choice, and I won't argue with it.", fx = { align = { honor = -1 } } },
         { text = "The unseen scout saves more lives.", next = "BACK", reply = "I like to think so, though I'd never say it in front of Melea.", fx = { align = { honor = 1 } } },
         { text = "Fair. Let me ask something else.", next = "BACK" },
       },
@@ -286,7 +286,7 @@ P:NPC {
         { id = "xt1", text = "Nobody taught me, exactly. I hunted in Ashenvale as a youth, and the forest corrects a clumsy hunter by sending the deer away. After a century of that, one learns where to put one's feet." },
       },
       choices = {
-        { text = "Why give up the hunt for a shop?", next = "x_tq2" },
+        { text = "You gave up the hunt for a shop?", next = "x_tq2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
     },
     x_tq3 = {
       lines = {
-        { id = "xt3", text = "They do, when they come back. One told me the orcs at Astranaar passed within a spear's length of her and never turned their heads, and I have kept that story longer than any coin." },
+        { id = "xt3", text = "The ones who come back do. One told me the orcs at Astranaar passed within a spear's length of her and never turned their heads, and I have kept that story longer than any coin." },
       },
       choices = {
         { text = "A fine thing to keep. Something else.", next = "BACK" },
@@ -327,7 +327,7 @@ P:NPC {
     },
     x_dr = {
       lines = {
-        { id = "xd1", text = "They do, and I am glad of it. A druid who goes into bear's shape needs leather that stretches and forgives, so I cut theirs a little loose, and they always thank me for it later." },
+        { id = "xd1", text = "I am glad of it. A druid who goes into bear's shape needs leather that stretches and forgives, so I cut theirs a little loose, and they always thank me for it later." },
       },
       choices = {
         { text = "I'll remember that when I change. Something else.", next = "BACK" },

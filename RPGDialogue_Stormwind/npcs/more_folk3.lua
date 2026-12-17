@@ -109,7 +109,7 @@ P:NPC {
     leave = {
       big = true,
       lines = {
-        { id = "leave_1", text = "There's an elf in the Park says the same, and she says it kindly. But every plough and every nail in this city came out of the ground first. The stone's been giving since before there were dwarves to ask. Ye take with care, and ye prop what ye open." },
+        { id = "leave_1", text = "That's elf talk, and kindly meant, I'll grant. But every plough and every nail in this city came out of the ground first. The stone's been giving since before there were dwarves to ask. Ye take with care, and ye prop what ye open." },
       },
       choices = {
         { text = "Take what's needed, and shore up what you leave.", next = "BACK", reply = "That's a miner's creed, that is. Ye'd do well under the mountain.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -245,7 +245,7 @@ P:NPC {
         { text = "What's the hardest thing you've forged?", next = "hardest", when = { profession = "Blacksmithing" } },
         { text = "Is it true the Dark Irons forge better?", next = "darkiron", when = { race = "Dwarf" } },
         { text = "Where does your steel come from?", next = "e3_ore" },
-        { text = "Why forge in Stormwind and not Ironforge?", next = "q7_why" },
+        { text = "What brought a dwarven smith down to Stormwind?", next = "q7_why" },
         { text = "You keep looking at my weapon.", next = "q7_look" },
         { text = "Good day, Borgus.", next = "END" },
       },
@@ -426,7 +426,7 @@ P:NPC {
         { text = "Teach me blacksmithing.", next = "BUSINESS" },
         { text = "What's it like, learning from dwarves?", next = "dwarves" },
         { text = "What do you teach a beginner?", next = "teach" },
-        { text = "Why did a human choose a dwarven forge?", next = "why" },
+        { text = "How does a human end up at a dwarven forge?", next = "why" },
         { text = "Humans should learn from humans.", next = "humans" },
         { text = "Tell me about the other smiths.", next = "smiths" },
         { text = "What did you get wrong at first?", next = "wrong", when = { profession = "Blacksmithing" } },
@@ -548,7 +548,7 @@ P:NPC {
       choices = {
         { text = "I'm a smith myself, still learning.", next = "q7_soot2", when = { profession = "Blacksmithing" }, reply = "A fellow smith! You'll know the soot never comes off, then, and you've some on you as well, if I'm honest." },
         { text = "I only buy, I'm afraid.", next = "q7_soot2", reply = "Somebody has to, or the rest of us would starve." },
-        { text = "I'd sooner swing the sword than make it.", next = "q7_soot2", fx = { trait = { brave = 1 } }, reply = "Spoken like half of Old Town, and they all come back here when they break one." },
+        { text = "I'd sooner swing the sword than make it.", next = "q7_soot2", fx = { trait = { brave = 1 } }, reply = "So says half of Old Town, and they all come back here when they break one." },
       },
     },
     q7_soot2 = {
@@ -742,7 +742,7 @@ P:NPC {
       },
       choices = {
         { text = "Hand it here. I'll hold it.", next = "q7_tick2", fx = { trait = { brave = 1 } }, reply = "Splendid, lovely, hold very still and don't look directly at the bell." },
-        { text = "Not a chance, Sprite.", next = "q7_tick2", fx = { trait = { cautious = 1 } }, reply = "Very sensible, I'd have said the same, I'll wedge it in the vise instead." },
+        { text = "Not a chance, Sprite.", next = "q7_tick2", fx = { trait = { cautious = 1 } }, reply = "Very sensible of you. I'll wedge it in the vise instead." },
         { text = "Let me check your spring housing first.", next = "q7_tick2", when = { profession = "Engineering" }, fx = { trait = { curious = 1 } }, reply = "A peer review! Oh, nobody ever offers, go on, and tell me if the second coil looks nervous." },
       },
     },
@@ -826,7 +826,7 @@ P:NPC {
       },
       again = { { id = "hp_again", text = "The quarry's patient, hunter, and so am I." } },
       choices = {
-        { text = "Why mark a target before shooting?", next = "hp_mark" },
+        { text = "What's the use of marking a target before shooting?", next = "hp_mark" },
         { text = "How do I hide from what's tracking me?", next = "hp_feign", when = { minLevel = 20 } },
         { text = "Where does the trail end, for the best of us?", next = "hp_end", when = { minLevel = 50 } },
         { text = "I had something else on my mind, Einris.", next = "hello" },
@@ -1047,7 +1047,7 @@ P:NPC {
       },
     },
     hp_dwarf = {
-      lines = { { id = "hpd_default", text = "It is, an' don't let Einris tell ye different! Our grandfathers made the first ones in Ironforge's forges, an' there's nae sound in the world like a Bronzebeard rifle echoin' off the mountains above Kharanos." } },
+      lines = { { id = "hpd_default", text = "Aye, an' don't let Einris tell ye different! Our grandfathers made the first ones in Ironforge's forges, an' there's nae sound in the world like a Bronzebeard rifle echoin' off the mountains above Kharanos." } },
       choices = {
         { text = "Then I'll make the mountains ring.", next = "BACK", reply = "That's the spirit! Mind ye don't start an avalanche, though.", fx = { trait = { brave = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1433,7 +1433,7 @@ P:NPC {
       choices = { { text = "That gives me some hope. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     trees = {
-      lines = { { id = "trees_1", text = "They are, and you have good eyes to see it. Their roots lie in soil laid over cut stone and they drink from a canal, but they grow all the same, and I count that a lesson worth more than most of mine." } },
+      lines = { { id = "trees_1", text = "You have good eyes. Their roots lie in soil laid over cut stone and they drink from a canal, but they grow all the same, and I count that a lesson worth more than most of mine." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     pupil = {
@@ -1857,7 +1857,7 @@ P:NPC {
       },
       choices = {
         { text = "Yet you work side by side, it seems.", next = "q7_jen2" },
-        { text = "Warm and loud has its uses.", next = "BACK", reply = "It does, for some, and I send those to her without shame." },
+        { text = "Warm and loud has its uses.", next = "BACK", reply = "For some, and I send those to her without shame." },
       },
     },
     q7_jen2 = {
@@ -2118,7 +2118,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "A florist should sell his flowers fresh, the same day they're cut.", next = "BACK", reply = "Felicia always says so, and she's never once been wrong about flowers.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A florist should sell his flowers fresh, the same day they're cut.", next = "BACK", reply = "Same day or not at all. A cut flower starts dying the moment it leaves the stem.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell yesterday's roses to the soldiers; they won't notice.", next = "BACK", reply = "Their sweethearts will, though, and then we never see the soldiers again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the flowers.", next = "BUSINESS" },
         { text = "Can you guess what a bouquet is for?", next = "guess" },
@@ -2173,7 +2173,7 @@ P:NPC {
         { id = "waste_1", text = "I've had that said to me by a sergeant, who came back the next day for a wreath. People need to mark things, friend. A flower says what can't be got out in words, and there's more of that about in a war." },
       },
       choices = {
-        { text = "Beauty is a need, most of all in hard times.", next = "BACK", reply = "Thank you. I do tell myself so, when the news is bad and I'm arranging lilies.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Beauty is a need, most of all in hard times.", next = "BACK", reply = "Thank you. It's what keeps me going when the news is bad and I'm arranging lilies.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Coin spent on petals is coin not spent on bread.", next = "BACK", reply = "That's so, and I'll not argue. I do give the day's leavings to the orphanage, for what it's worth.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2213,7 +2213,7 @@ P:NPC {
     },
     e3_wreath2 = {
       lines = {
-        { id = "e3_wreath2_l0", text = "It is, and I don't say so to the customers, because they've enough of their own. Felicia says I take it home with me, and she's right, so I water the roses at night and talk to them, and then I can sleep." },
+        { id = "e3_wreath2_l0", text = "I don't say so to the customers, because they've enough of their own. Felicia says I take it home with me, and she's right, so I water the roses at night and talk to them, and then I can sleep." },
       },
       choices = {
         { text = "Look after yourself, Bernard. Something else.", next = "BACK" },
@@ -2756,7 +2756,7 @@ P:NPC {
     },
     household = {
       lines = {
-        { id = "household_1", text = "You'll know there's nobody to tell you that you may stop. You wake and lay out a day's work for people who aren't there. I'm sorry for yours, whoever they were." },
+        { id = "household_1", text = "Then you know there's nobody to tell you that you may stop. You wake and lay out a day's work for people who aren't there. I'm sorry for yours, whoever they were." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2994,7 +2994,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "The Light forgives all who truly seek it.", next = "BACK", reply = "It does, and I pray we're all given the chance to seek.", fx = { align = { light = 1 } } }, -- dp_stance
+        { text = "The Light forgives all who truly seek it.", next = "BACK", reply = "Then I pray we're all given the chance to seek it.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "Some deeds are beyond the Light's forgiveness.", next = "BACK", reply = "Careful, friend. That's a judgment best left to the Light itself.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "What's happening in the Stockade?", next = "stockade" },
         { text = "You treat the prisoners as well?", next = "prisoners" },
@@ -3014,7 +3014,7 @@ P:NPC {
         { id = "stockade_1", text = "The Defias prisoners took the cell blocks, and they've held them for weeks. They've a leader in there, a man called Thredd, and he keeps them in better order than the turnkeys ever did. It ought to have been over in a day, and somebody doesn't want it over." },
       },
       choices = {
-        { text = "Why do you say that?", next = "why" },
+        { text = "What makes you say that?", next = "why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -3101,7 +3101,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they treat you better for it?", next = "q7_learn2" },
-        { text = "That must be a bitter thing to see.", next = "BACK", reply = "It is, and I've stopped saying so to the guards, because they don't like hearing it." },
+        { text = "That must be a bitter thing to see.", next = "BACK", reply = "Bitter enough that I've stopped saying so to the guards, because they don't like hearing it." },
       },
     },
     q7_learn2 = {
@@ -3310,7 +3310,7 @@ P:NPC {
       },
       choices = {
         { text = "At the Gilded Rose, in the Trade District.", next = "q7_lodge2", reply = "Oh, la-di-da, with the feather pillows and the dear little soaps! You'll be wanting a proper meal, then." },
-        { text = "Wherever I fall down, honestly.", next = "q7_lodge2", fx = { trait = { witty = 1 } }, reply = "Spoken like a soldier, and like half our regulars." },
+        { text = "Wherever I fall down, honestly.", next = "q7_lodge2", fx = { trait = { witty = 1 } }, reply = "You and half our regulars, then. Soldiers, the lot of you." },
         { text = "Out at the Lion's Pride in Goldshire.", next = "q7_lodge2", reply = "That's a fair walk every morning, love, though I'll grant their stew." },
       },
     },
@@ -3370,7 +3370,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you teach, exactly?", next = "teach" },
-        { text = "Why \"Fingers\"?", next = "fingers" },
+        { text = "How did you come by the name \"Fingers\"?", next = "fingers" },
         { text = "What do you see, standing here all day?", next = "see" },
         { text = "You know the building with no sign.", next = "si7" },
         { text = "A thief is a thief, retired or not.", next = "thief" },
@@ -3587,7 +3587,7 @@ P:NPC {
     },
     place = {
       lines = {
-        { id = "place_1", text = "I think it is brave and badly served. Your soldiers are scattered, and your regent is honest. Your nobles speak of taxes while the south goes dark. I say it with some sympathy, for my own people's lords did the same before the end." },
+        { id = "place_1", text = "Brave, and badly served. Your soldiers are scattered, and your regent is honest. Your nobles speak of taxes while the south goes dark. I say it with some sympathy, for my own people's lords did the same before the end." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -3688,7 +3688,7 @@ P:NPC {
         { id = "hello_1", text = "Officer Jaxon, city guard. The Trade District's my round. I walk it from the gate to the canals and back, a dozen times a day. Captain Malagan has the square, and I've got everything round the edges of it." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? Ask away, citizen, but walk with me, because the fountain won't watch itself." },
+        { id = "hello_again1", text = "Walk with me, citizen, because the fountain won't watch itself." },
         { id = "hello_again2", text = "I can walk and listen, citizen. Say it." },
         { id = "hello_again3", text = "Yes?" },
       },
@@ -3984,7 +3984,7 @@ P:NPC {
         { id = "q7_spell_l0", text = "Sand first, then a runner to the Wizard's Sanctum, and nobody touches anything that glows. I keep a bucket of sand at every corner of the Quarter now, and the apprentices think it's very funny right up until they need one." },
       },
       choices = {
-        { text = "Why sand, and not water?", next = "q7_spell2" },
+        { text = "You'd use sand over water on a fire?", next = "q7_spell2" },
         { text = "A bucket on every corner. Sensible.", next = "BACK" },
       },
     },
@@ -4005,7 +4005,7 @@ P:NPC {
         { text = "Only my lunch, Officer.", next = "q7_pack2", fx = { trait = { witty = 1 } }, reply = "If your lunch hums, I'd still like to know about it." },
         { text = "A few blasting charges, nothing to fear.", next = "q7_pack2", when = { profession = "Engineering" }, reply = "Nothing to fear, he says, in the Mage Quarter, with a straight face." },
         { text = "Nothing you'd want to see, Officer.", next = "q7_pack2", when = { class = "WARLOCK" }, reply = "Then I'll not ask to see it, and you'll not show it to anybody else." },
-        { text = "That's my own business.", next = "q7_pack2", fx = { trait = { stern = 1 } }, reply = "It is, until it goes off on my round." },
+        { text = "That's my own business.", next = "q7_pack2", fx = { trait = { stern = 1 } }, reply = "Your business, aye, until it goes off on my round." },
       },
     },
     q7_pack2 = {
@@ -4065,7 +4065,7 @@ P:NPC {
       choices = {
         { text = "The law should apply the same to every citizen.", next = "BACK", reply = "Aye, it should, and I'll see it does.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A few coins to the right guard should solve any problem.", next = "BACK", reply = "Not this guard, and I'd remember your face if you tried.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why does the Captain send you where it's quiet?", next = "quiet" },
+        { text = "The Captain sends you where it's quiet, not where it's loud?", next = "quiet" },
         { text = "You don't say much.", next = "words" },
         { text = "What have you noticed lately?", next = "noticed" },
         { text = "Tell me about the other officers.", next = "officers" },
@@ -4195,7 +4195,7 @@ P:NPC {
     },
     q7_night = {
       lines = {
-        { id = "q7_night_l0", text = "I do, because the city tells the truth after the last bell, when there's nobody about to put a face on for. The lamplighters know more than half the guard, and I buy them their supper." },
+        { id = "q7_night_l0", text = "Much, because the city tells the truth after the last bell, when there's nobody about to put a face on for. The lamplighters know more than half the guard, and I buy them their supper." },
       },
       choices = {
         { text = "What do the lamplighters tell you?", next = "q7_night2" },

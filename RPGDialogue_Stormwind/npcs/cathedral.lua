@@ -61,7 +61,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_strat_default", text = "I pray that's so. Rivendare was a lord of Lordaeron before he gave himself to the Scourge, and a man who chooses that has made a darker bargain than any poor soul the plague took unawares. Archbishop Faol taught that the Light is offered even to such men, though I confess I find it hard to say over this one." } },
       choices = {
-        { text = "The Light is offered to all, Archbishop, even to him.", next = "BACK", reply = "It is, and that's the hardest truth of our faith. I pray for him, though I'll not pretend it's easy.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light is offered to all, Archbishop, even to him.", next = "BACK", reply = "That's the hardest truth of our faith. I pray for him, though I'll not pretend it's easy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some men are past saving. Rivendare chose his side.", next = "BACK", reply = "He did, and the Light will judge him for it. I'll pray anyway, because that's my part.", fx = { align = { light = -1 } } },
         { text = "Did you know anyone in Stratholme, Archbishop?", next = "xcl_strat2" },
       },
@@ -106,7 +106,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I believe it does, though the Church has been slow to say so. Your {pet} has been very patient with the incense, I notice. Bring it to the steps whenever you like; the children would be glad of it." },
       },
       choices = {
-        { text = "The wild has its own holiness, Archbishop.", next = "BACK", reply = "It does, and I'll say so in the next sermon, though I'll expect some letters about it.", fx = { align = { light = 1 } } },
+        { text = "The wild has its own holiness, Archbishop.", next = "BACK", reply = "I'll say so in the next sermon, though I'll expect some letters about it.", fx = { align = { light = 1 } } },
         { text = "The forest is just meat and timber. The Light is for people.", next = "BACK", reply = "Then I'll pray for the forest too, child, since you won't. It's no trouble.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -336,8 +336,8 @@ P:NPC {
       big = true,
       lines = { { id = "p_default", text = "Heal the people who annoy you, bless the ones who don't thank you, and sit with the dying even when you can do nothing. The spells come with practice; that comes with choosing, every day." } },
       choices = {
-        { text = "That's harder than any spell.", next = "BACK", reply = "It is, child, and that's why most priests never learn it. You might.", fx = { affinity = 2, align = { light = 2 }, trait = { pious = 1 } } },
-        { text = "Healing people who never thank me isn't a habit I'll keep.", next = "BACK", reply = "You'll learn it the hard way, or not at all. I'll pray for the first.", fx = { align = { light = -1 } } },
+        { text = "That's harder than any spell.", next = "BACK", reply = "Much harder, child, and that's why most priests never learn it. You might.", fx = { affinity = 2, align = { light = 2 }, trait = { pious = 1 } } },
+        { text = "Healing people who never thank me isn't a habit I'll keep.", next = "BACK", reply = "Some learn that habit the hard way, and some never do. I'll pray you're the first sort.", fx = { align = { light = -1 } } },
         { text = "And when I fail?", next = "priest_fail" },
       },
     },
@@ -405,7 +405,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my doubts close.", next = "paladin_doubt2" },
         { text = "Doubt gets people killed. I'll leave it to priests.", next = "BACK", reply = "A soldier with a hammer, child, and nothing more. I'll pray for you.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Doubt keeps the hammer honest.", next = "BACK", reply = "It does, and you've understood it better than many. The Light go with you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Doubt keeps the hammer honest.", next = "BACK", reply = "You've understood it better than many. The Light go with you.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     paladin_doubt2 = {
@@ -506,8 +506,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you have a good heart, child, and a restless one, which is not a fault. The Light has always had a fondness for those who cannot sit still while others suffer." },
-      { id = "rg_2", text = "I think of you when I pray at first light, and I'm glad of it. There are faces I bring before the Light out of duty, and yours is not one of them." },
+      { id = "rg_1", text = "You have a good heart, child, and a restless one, which is not a fault. The Light has always had a fondness for those who cannot sit still while others suffer." },
+      { id = "rg_2", text = "Yours is a face I bring before the Light at first light, and gladly. There are others I bring only out of duty." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've helped this city's poor when no one was watching, and they told me before you ever did. That is the kind of goodness I trust most." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "When you walk into this house, the candles seem to burn a little steadier. I know that's an old man's fancy, but I've stood here long enough to trust my fancies about the Light." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I am fond of you, child, and that is why I worry, for there is a shadow you keep near you. The Light has not let go of you, whatever you may think." },
@@ -542,7 +542,7 @@ P:NPC {
       { id = "fv_2", text = "If you pass through Westfall, find the families the Militia shelters and see what they lack. Bring me word, and the Cathedral will do what it can, quietly." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, child, and gladly. An archbishop is father to many and friend to very few, so you'll forgive me if I treasure it." },
+      { id = "fr_1", text = "Gladly, child. An archbishop is father to many and friend to very few, so you'll forgive me if I treasure it." },
       { id = "fr_2", text = "With all my heart. The Light gives us friends so that we can see a little of itself in another face, and I have seen it in yours." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a fellow servant of the Light, which is the dearest kind. When I am gone, I would like to think you'll keep a candle lit for this old man." },
     },
@@ -751,7 +751,7 @@ P:NPC {
         { id = "p_default", text = "We'd heard the Defias were in Elwynn. Out on Heroes' Vigil we caught a pair o' them goin' over papers, so we went for the papers. Their wizards went for us." },
       },
       choices = {
-        { text = "Why you two?", next = "proof_why" },
+        { text = "How did the pair of you get into this?", next = "proof_why" },
         { text = "Then the papers matter.", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
@@ -961,7 +961,7 @@ P:NPC {
         { id = "c_default", text = "Too many, and not enough beds. The wars made orphans faster than anyone could build homes for them." },
       },
       choices = {
-        { text = "That's a hard thing.", next = "BACK", reply = "It is, love, and harder still on them, though they're braver about it than most grown folk. Visit them if you've a moment, because a friendly face does them more good than you'd think.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
+        { text = "That's a hard thing.", next = "BACK", reply = "Harder still on them, love, though they're braver about it than most grown folk. Visit them if you've a moment, because a friendly face does them more good than you'd think.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
         { text = "Orphans are the price of war, and they'd better learn it early.", next = "BACK", reply = "They've learned it already, love. That's why they're here.", fx = { align = { light = -1 } } },
         { text = "Someone should do something.", next = "someone" },
       },
@@ -1263,7 +1263,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_whitemane_default", text = "Then the Light answered her even at the end, or she believed it did, and I can't say which troubles me more. A priest's power isn't proof of a priest's righteousness, and that's the hardest thing I teach, because most students want the one to mean the other." } },
       choices = {
-        { text = "Faith needs humility, Priestess, or it ends on Whitemane's road.", next = "BACK", reply = "It does, and I pray every morning that I remember it. Her road began with the same prayers as mine.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Faith needs humility, Priestess, or it ends on Whitemane's road.", next = "BACK", reply = "I pray every morning that I remember it. Her road began with the same prayers as mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith needs steel. Whitemane only forgot where to point it.", next = "BACK", reply = "The Crusade tells itself the same, and it frightens me how easily it sounds right.", fx = { align = { light = -1 } } },
         { text = "Someone ought to have reined the Crusade in.", next = "xcl_whitemane2" },
       },
@@ -1276,7 +1276,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think the Light is not jealous, though some of my brothers would argue. But I have seen what spirits did for the orcs, and I am slow to trust them." } },
+      lines = { { id = "xdsham_default", text = "The Light is not jealous, whatever some of my brothers argue. But I have seen what spirits did for the orcs, and I am slow to trust them." } },
       choices = {
         { text = "The Light and the spirits both shelter the living. I believe that.", next = "BACK", reply = "I'm not so sure, but I'll grant you've seen more of it than I have. Prove it to me in time.", fx = { align = { light = 1 } } },
         { text = "The Light alone is enough. I'll not pretend otherwise here.", next = "BACK", reply = "Good. Then you'll find the Cathedral a comfortable home.", fx = { align = { light = -1 } } },
@@ -1407,7 +1407,7 @@ P:NPC {
     duty = {
       lines = { { id = "d_default", text = "I teach, mostly, and bless the services when His Grace is at the Keep, and sit up with the city's sick when they come to the doors at night. They always come at night." } },
       choices = {
-        { text = "Why at night?", next = "duty_night" },
+        { text = "They come at night? Not by day?", next = "duty_night" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1454,7 +1454,7 @@ P:NPC {
       choices = {
         { text = "I'm asking for someone else.", next = "warlock2" },
         { text = "I don't want mending. I want to know my options.", next = "BACK", reply = "Options you shall have, and the Light will be one of them. Come back when you want it.", fx = { align = { light = -1 } } },
-        { text = "A good sign, I hope.", next = "BACK", reply = "It is, and the best one I've seen in a long while. Come back at night, if you'd rather.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A good sign, I hope.", next = "BACK", reply = "The best one I've seen in a long while. Come back at night, if you'd rather.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     warlock2 = {
@@ -1816,7 +1816,7 @@ P:NPC {
       },
     },
     xrefugee = {
-      lines = { { id = "xr_default", text = "You'll have prayed where the Light was hardest to hear, and you're still praying, or you'd not have come to this altar. Sit a while, if you like; nobody here will ask you what you saw." },
+      lines = { { id = "xr_default", text = "You have prayed where the Light was hardest to hear, I'd guess, and you're still praying, or you'd not have come to this altar. Sit a while, if you like; nobody here will ask you what you saw." },
       },
       choices = {
         { text = "Thank you, Brother. I'll sit.", next = "BACK", fx = { affinity = 1 } },
@@ -2185,7 +2185,7 @@ P:NPC {
       choices = {
         { text = "What is the Scarlet Crusade?", next = "crusade" },
         { text = "I've heard they burn villages.", next = "burn" },
-        { text = "Why recruit in the Cathedral?", next = "why" },
+        { text = "Isn't the Cathedral an odd place to recruit?", next = "why" },
         { text = "Tyrosus of the Argent Dawn told me why he left.", next = "tyrosus", when = { heardLine = "tyrosus.l_default" } },
         { text = "Raleigh told me what the Monastery does.", next = "raleigh", when = { thread = { id = "scarlet_path", beat = "b3_raleigh" } } },
         { text = "I doubt the Crusade has much use for a rogue.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

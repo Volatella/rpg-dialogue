@@ -137,7 +137,7 @@ P:NPC {
         { text = "I worked the timber here once.", next = "woodsman", when = { origin = "human_eastvale_woodsman" } },
         { text = "Would a rogue have any use for one of your bows?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "How does the wood tell you what it wants to be?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why would a warrior bother with a bow?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "What good is a bow to a warrior?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "The loggers must have needed a healer this season, Rallic.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you ever wish you'd taken up the sword, Rallic?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you ever feel guilty about the trees the mill cuts?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -156,7 +156,7 @@ P:NPC {
     wood_fight = {
       lines = { { id = "wf_default", text = "Not with fists. Supervisor Raelen counts every log that goes to Stormwind, and a good stave looks like a good beam to her, so I have to beg the crew to set the best ones aside before she sees them." } },
       choices = {
-        { text = "Stormwind's rebuilding should come first.", next = "BACK", reply = "It does, and I'll not argue that, but the city can spare me a stave or two. Bows keep the bears off the beams.", fx = { align = { order = 1 } } },
+        { text = "Stormwind's rebuilding should come first.", next = "BACK", reply = "First, maybe, and I'll not argue that, but the city can spare me a stave or two. Bows keep the bears off the beams.", fx = { align = { order = 1 } } },
         { text = "A good bowyer matters more than one more beam.", next = "BACK", reply = "I like to think so, and so do the hunters who come by. Don't tell Raelen I agreed with you.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -234,9 +234,9 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It runs short of everything eventually: thread, rope, nails and patience. Your spirits won't sell me any of that, so I'll stick to coin." } },
       choices = {
-        { text = "The camp's short of everything, so fair prices hold it together.", next = "BACK", reply = "They do, much as it pains my ledger. The loggers would string me up otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The camp's short of everything, so fair prices hold it together.", next = "BACK", reply = "Much as it pains my ledger. The loggers would string me up otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "When the camp runs short, a smart man doubles his prices.", next = "BACK", reply = "A smart man, maybe, and a lonely one by winter. I've thought about it, I'll admit.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Good stock keeps a camp running. That's worth paying for.", next = "BACK", reply = "It is, and I'll not apologise for my prices. You'll find them fair.", fx = { align = { order = 1 } } },
+        { text = "Good stock keeps a camp running. That's worth paying for.", next = "BACK", reply = "Worth every copper, and I'll not apologise for my prices. You'll find them fair.", fx = { align = { order = 1 } } },
         { text = "I'll find what I need elsewhere for less.", next = "BACK", reply = "You might, but you'll be walking a long way for it. I'll be here when you're back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -246,7 +246,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Honey, mostly, out of the hollow oaks they fell, and they squabble over who gets to break the comb. I pay them fair for it and sell it fair, though the bees, poor things, never see a copper." } },
       choices = {
         { text = "Then leave the bees a tree or two. They've earned it.", next = "BACK", reply = "The loggers would argue with you, but I'll tell them a druid said so. I'll even believe it myself.", fx = { align = { honor = 1 } } },
-        { text = "The bees will rebuild. Honey sells either way.", next = "BACK", reply = "They do, and so do I, but I'd still rather they kept a hollow or two. Honey's honey.", fx = { align = { honor = -1 } } },
+        { text = "The bees will rebuild. Honey sells either way.", next = "BACK", reply = "Honey's honey, and they'll rebuild, but I'd still rather they kept a hollow or two.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -255,7 +255,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Food and linen, every time. They buy a sharpening stone and think that's them ready, and then they're out by the bears with an empty pack and a sharp sword they can't eat." } },
       choices = {
         { text = "I'll buy the linen and the bread, then.", next = "BACK", reply = "That's the most sense a warrior's spoken in my shop all spring. Take a loaf extra.", fx = { align = { order = 1 } } },
-        { text = "I'll buy the stone and take my chances.", next = "BACK", reply = "You'll come back hungry, and I'll sell you bread at the same price. I always do.", fx = { align = { order = -1 } } },
+        { text = "I'll buy the stone and take my chances.", next = "BACK", reply = "Come back hungry and I'll sell you bread at the same price. I always do.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -296,7 +296,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I give, quietly, because if the loggers heard I'd given a family a sack of flour, I'd have a queue at the door by morning. There's a widow at the mill whose husband went under a falling oak in spring, and somehow her shelves never empty, though I'll swear I've no idea how." } },
       choices = {
-        { text = "Quiet charity is the best kind. Bless you, Drake.", next = "BACK", reply = "You'll not say a word to the widow, will you? I'd never hear the end of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Quiet charity is the best kind. Bless you, Drake.", next = "BACK", reply = "Not a word to the widow, mind. I'd never hear the end of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Charity makes beggars. You'd do better to let them work.", next = "BACK", reply = "She works every day she can, friend, and still the shelves go bare. I'll keep doing as I do.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Drake.", next = "BACK" },
       },
@@ -327,7 +327,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Totems need carrying, and I've packs for that. Buy something and we'll get along famously." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a cart to unload before dark." },
+        { id = "h_again", text = "Walk with me; this cart wants unloading before dark." },
         { id = "h_again2", text = "Talk costs nothing, which makes it the one thing in here I can't sell." },
       },
       choices = {
@@ -335,7 +335,7 @@ P:NPC {
         { text = "Loggers must go through a lot of rope.", next = "loggers" },
         { text = "How do the carts fare on the road?", next = "road" },
         { text = "Who else should I know in Eastvale?", next = "camp" },
-        { text = "Why would you send customers to the tower?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "You'd really send customers to the tower?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Would you sell it to me, if you did carry it?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What do warriors forget to buy before they leave Eastvale?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do you sell anything for a hunter's beast?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -376,7 +376,7 @@ P:NPC {
     camp = {
       lines = { { id = "c_default", text = "Supervisor Raelen runs the camp and its quotas, Rallic Finn next door makes the bows, and the Hunters keep horses at the stables if you've the coin for one. Old Marshal Haggard lives in the manor to the south-east, though he doesn't come in much." } },
       choices = {
-        { text = "Why doesn't the marshal come in?", next = "camp_haggard" },
+        { text = "Doesn't the marshal ever come in?", next = "camp_haggard" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -442,7 +442,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Too often to count, because Stormwind's always building something and Raelen's always promising it beams by Tuesday. Last spring I counted the rings on one old oak and stopped at two hundred, and I didn't feel much like joking for the rest of the day." } },
       choices = {
         { text = "Plant an acorn for every oak you fell, Terry.", next = "BACK", reply = "I might, at that, and I think my ma would like it. I'll start this spring.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "The city needs beams. Old oaks can't stand forever anyway.", next = "BACK", reply = "Raelen says so too, and I can't argue with the beams. Still, two hundred rings.", fx = { align = { honor = -1 } } },
+        { text = "The city needs beams. Old oaks can't stand forever anyway.", next = "BACK", reply = "Two hundred rings, though. I can't argue with the beams, but still.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Around these loggers, yes, because they've been jumpy since the Defias started cutting our timber at night and selling it in Westfall. A man with an axe and a fright is the most dangerous thing in this camp." } },
       choices = {
         { text = "Then I'll announce myself next time. Your safety matters.", next = "BACK", reply = "Thank you, and the lads will thank you too. Just whistle, or something.", fx = { align = { order = 1 } } },
-        { text = "I'll go where I like as quietly as I like.", next = "BACK", reply = "You'll get an axe in your back one dark night, and I'll be sorry to hear it. Mind yourself.", fx = { align = { order = -1 } } },
+        { text = "I'll go where I like as quietly as I like.", next = "BACK", reply = "One dark night that'll earn you an axe in the back, and I'll be sorry to hear it. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -493,7 +493,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "My old ma used to, every spring, and she'd plant an acorn for every oak my father felled. I don't do it myself, but I leave the youngest trees standing, and if that's a prayer then I've been saying it for twenty years." } },
       choices = {
         { text = "That's a prayer, Terry, and a good one.", next = "BACK", reply = "Thank you, I never thought of it that way. My ma would be pleased.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Trees are for cutting. Stormwind needs beams, not acorns.", next = "BACK", reply = "They are, aye, and that's my trade. But I'll leave the young ones all the same.", fx = { align = { light = -1 } } },
+        { text = "Trees are for cutting. Stormwind needs beams, not acorns.", next = "BACK", reply = "Aye, that's my trade. But I'll leave the young ones all the same.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Terry.", next = "BACK" },
       },
     },
@@ -502,7 +502,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Real enough that the lads won't go back for the bundles, and I can't say I blame them, because I saw one open a man's arm to the bone last week. Raelen says it's the wolves pushing them down, and something's pushing the wolves, and nobody at the camp wants to find out what." } },
       choices = {
         { text = "I'll go north myself, so your lads needn't.", next = "BACK", reply = "Would you? The lads would be grateful, and so would I. Watch for what's behind the wolves.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The lads take wages for danger. Let them earn them.", next = "BACK", reply = "They do, and they earn them, every day. But wages don't stitch an arm back on.", fx = { align = { light = -1 } } },
+        { text = "The lads take wages for danger. Let them earn them.", next = "BACK", reply = "Earn them every day, they do. But wages don't stitch an arm back on.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -530,7 +530,7 @@ P:NPC {
       choices = {
         { text = "What's Supervisor Raelen like?", next = "raelen" },
         { text = "All this wood must be bound for Stormwind.", next = "wood" },
-        { text = "Why did the crews leave wood in the forest?", next = "bundles" },
+        { text = "How did the crews come to leave wood in the forest?", next = "bundles" },
         { text = "I know this work. I was a woodsman here.", next = "woodsman", when = { origin = "human_eastvale_woodsman" } },
         { text = "Should a rogue really make noise around loggers?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Why keep me away from the mill? Afraid of what might happen?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -554,7 +554,7 @@ P:NPC {
     raelen_ease = {
       lines = { { id = "re_default", text = "Once a year, at harvest, she lets us finish an hour early. The rest of the time she says the city's waiting on us, and the trouble is, she's right." } },
       choices = {
-        { text = "A firm hand keeps the camp fed.", next = "BACK", reply = "It does, and I'll grant that, though my back doesn't. The city's waiting, as Raelen says.", fx = { align = { order = 1 } } },
+        { text = "A firm hand keeps the camp fed.", next = "BACK", reply = "Fair enough, though my back doesn't agree. The city's waiting, as Raelen says.", fx = { align = { order = 1 } } },
         { text = "Nobody should be worked that hard.", next = "BACK", reply = "I keep telling myself so, but the beams don't cut themselves. Still, it's nice to hear.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -570,8 +570,8 @@ P:NPC {
       big = true,
       lines = { { id = "wm_default", fx = { learn = { "stonemasons" } }, text = "The crown pays Raelen, and Raelen pays us. The stonemasons weren't so lucky, from what I hear; they rebuilt Stormwind and the nobles wouldn't pay them for it, and some of them went off to Westfall angry." } },
       choices = {
-        { text = "The nobles cheated honest workers. That's a crime.", next = "BACK", reply = "It is, and I've thought so since I heard it. Somebody should answer for it.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Angry or not, turning outlaw was their choice.", next = "BACK", reply = "It was, I suppose, and I'll not defend it. But I can see why they were angry.", fx = { align = { honor = -1 } } },
+        { text = "The nobles cheated honest workers. That's a crime.", next = "BACK", reply = "A crime, and I've thought so since I heard it. Somebody should answer for it.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Angry or not, turning outlaw was their choice.", next = "BACK", reply = "Their choice, I suppose, and I'll not defend it. But I can see why they were angry.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

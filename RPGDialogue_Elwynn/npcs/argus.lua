@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Bears don't wear plate, so no, unless you want a collar, and I'd charge you for the fitting. Claws dull like any blade, mind, but mine at least can be sharpened." } },
       choices = {
         { text = "Every tool has its place, and your steel keeps Goldshire safe.", next = "BACK", reply = "Kind of you to say, and I'll not argue it. Come back if you ever need that collar.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I'd sooner trust claws than anything hammered out in a shed.", next = "BACK", reply = "You'll be back when the claws dull, and I'll not be sharpening those. My shed suits me fine.", fx = { align = { honor = -1 } } },
+        { text = "I'd sooner trust claws than anything hammered out in a shed.", next = "BACK", reply = "Come back when the claws dull, and don't expect me to sharpen them. My shed suits me fine.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

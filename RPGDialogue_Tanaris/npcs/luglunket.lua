@@ -102,7 +102,7 @@ P:NPC {
       choices = { { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } } },
     },
     package = {
-      lines = { { id = "p_default", text = "It does, with the Gadgetzan Water Company Care Package, Model 103-XB, and I'm not allowed to tell you what's inside before you've earned one. Company policy, friend, but I can tell you it's very well wrapped." } },
+      lines = { { id = "p_default", text = "Handsomely, with the Gadgetzan Water Company Care Package, Model 103-XB, and I'm not allowed to tell you what's inside before you've earned one. Company policy, friend, but I can tell you it's very well wrapped." } },
       choices = {
         { text = "What happened to Models 1 through 102?", next = "package_old" },
         { text = "Let me take this in another direction.", next = "BACK" },

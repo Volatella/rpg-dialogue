@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "I read the tablets at Ameth'Aran. It's a grim story.", next = "dd_ameth", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } },
         { text = "What were your crew digging for in Darkshore?", next = "crew" },
-        { text = "Why does the League care so much about ruins?", next = "warning" },
+        { text = "What makes old ruins so important to the League?", next = "warning" },
         { text = "I didn't expect to find a dwarf in Darnassus.", next = "city" },
         { text = "Tell me about Prospector Remtravel.", next = "remtravel" },
         { text = "I'm of Ironforge. Did you lecture there?", next = "ironforge", when = { race = { "Dwarf", "Gnome" } } },

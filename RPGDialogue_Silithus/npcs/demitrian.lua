@@ -85,7 +85,7 @@ P:NPC {
     thunderaan = {
       lines = { { id = "th_default", text = "A prince of the air, who faced Titan and god alike in the age before history. Ragnaros the Firelord defeated him and tore his essence in two, and the halves were bound and given to the Firelord's servants as trophies, deep in the burning mountain." } },
       choices = {
-        { text = "Why did Ragnaros fight him?", next = "thunderaan_war" },
+        { text = "Who started the fight, Ragnaros or him?", next = "thunderaan_war" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "A cultist is a cultist. I don't trust you.", next = "camp_judge", fx = { align = { light = 1 } } },
         { text = "Your past is yours. I care about results.", next = "camp_judge", fx = { align = { light = -1 } } },
-        { text = "Why tell me this?", next = "camp_judge" },
+        { text = "What do you gain by telling me this?", next = "camp_judge" },
       },
     },
     camp_judge = {

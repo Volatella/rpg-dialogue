@@ -436,7 +436,7 @@ P:NPC {
     },
     x_tailor = {
       lines = {
-        { id = "x_tailor_l0", text = "It is, and she'll be glad to hear a fellow needle says so. Ask her about linings if you're ever in the shop, because she can talk about them for an hour." },
+        { id = "x_tailor_l0", text = "The finest in the district, and she'll be glad to hear it from a fellow needle. Ask her about linings if you're ever in the shop, because she can talk about them for an hour." },
       },
       choices = {
         { text = "I may well. Something else.", next = "BACK" },
@@ -500,7 +500,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I married a tailor and I've carried her parcels ever since, and I've never regretted a step of it. We've had the shop by the bridge since the canals were dug anew." } },
-    rumors = { { id = "tp_rumors_x", text = "Folk say the Defias have friends in the city, and Rema says so does everybody, if you pay them." } },
+    rumors = { { id = "tp_rumors_x", text = "Folk say the Defias have friends in the city. So does everybody, if they pay." } },
     _none = { { id = "tp_none", text = "I'm not sure, friend. Rema hears more than I do, since half the Trade District's wives sit in her fitting room." } },
   },
 }
@@ -606,7 +606,7 @@ P:NPC {
     },
     x_mage = {
       lines = {
-        { id = "x_mage_l0", text = "They do, and they leave the strangest tips, a frost-glazed copper, a candle that won't go out. Steven keeps them all in a jar behind the bar." },
+        { id = "x_mage_l0", text = "Plenty, and they leave the strangest tips, a frost-glazed copper, a candle that won't go out. Steven keeps them all in a jar behind the bar." },
       },
       choices = {
         { text = "I'll add something to the jar. Something else.", next = "BACK" },
@@ -656,7 +656,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Pomeroy write about you?", next = "q7_lawn2" },
-        { text = "Apprentices walking into fountains sounds worth watching.", next = "BACK", reply = "It is, friend, and on a good day I sell the watchers a drink afterwards." },
+        { text = "Apprentices walking into fountains sounds worth watching.", next = "BACK", reply = "Best show in the Quarter, friend, and on a good day I sell the watchers a drink afterwards." },
       },
     },
     q7_lawn2 = {

@@ -51,7 +51,7 @@ P:NPC {
         { id = "h_again2", text = "More talk? Talk is good, but killing Gelkis is better." },
       },
       choices = {
-        { text = "Why do the Magram hate the Gelkis?", next = "gelkis", when = { reputation = { faction = "Magram Clan Centaur", min = "neutral" } } },
+        { text = "What's the quarrel between the Magram and the Gelkis?", next = "gelkis", when = { reputation = { faction = "Magram Clan Centaur", min = "neutral" } } },
         { text = "The centaur must have come from somewhere.", next = "origin", when = { reputation = { faction = "Magram Clan Centaur", min = "friendly" } } },
         { text = "What makes Warug laugh?", next = "gizmo", when = { reputation = { faction = "Magram Clan Centaur", min = "friendly" } } },
         { text = "The tauren remember your raids, Warug.", next = "tauren_w", when = { race = "Tauren", reputation = { faction = "Magram Clan Centaur", min = "friendly" } } },

@@ -118,7 +118,7 @@ P:NPC {
     },
     x_priest = {
       lines = {
-        { id = "x_priest_l0", text = "You'll know the Cathedral keeps its own library, then, and a better-guarded one than ours. Their archivist and Master Mazen trade copies by the cartload, and argue about the bindings." },
+        { id = "x_priest_l0", text = "The Cathedral keeps its own library, as you'll know, and a better-guarded one than ours. Their archivist and Master Mazen trade copies by the cartload, and argue about the bindings." },
       },
       choices = {
         { text = "I'll ask after your copies there. Something else.", next = "BACK" },
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "Have you ever caught anything?", next = "crab" },
         { text = "Billy says you can't fish.", next = "billy" },
-        { text = "Why fish here, if there's nothing to catch?", next = "why" },
+        { text = "Wouldn't the harbour have better fishing?", next = "why" },
         { text = "Billy says he's going to catch a crocolisk.", next = "x_croc" },
         { text = "Fibbing is all right if it's a good story.", next = "x_stance" },
         { text = "I'm a hunter. I could teach you to read the water.", next = "x_hunt", when = { class = "HUNTER" } },
@@ -271,7 +271,7 @@ P:NPC {
         { id = "e3_count_l0", text = "One crab, two boots, a broken cup, and forty-three ducks, but the ducks might be the same ones going round again. I write them on the wall with chalk so Billy can't say I made them up." },
       },
       choices = {
-        { text = "Why count the ducks at all?", next = "e3_count2" },
+        { text = "What's the point of counting the ducks?", next = "e3_count2" },
         { text = "That's a fine tally, Adam.", next = "BACK" },
       },
     },
@@ -865,7 +865,7 @@ P:NPC {
         { id = "h_again2", text = "Yeah?" },
       },
       choices = {
-        { text = "Why the Stockade?", next = "stockade" },
+        { text = "The Stockade? You want to see the Stockade?", next = "stockade" },
         { text = "What do you want to be when you're grown?", next = "grown" },
         { text = "A stick isn't much of a sword.", next = "stick" },
         { text = "Show me how you'd fight an orc.", next = "x_fight" },
@@ -992,7 +992,7 @@ P:NPC {
         { id = "yjimmypupil4", text = "Lots. Gran says the Defias are making the farms hard. Some people at the market say the farmers should fight the Defias, and some say they should give them what they want so they stop." },
       },
       choices = {
-        { text = "The farmers should stand up to them.", next = "BACK", reply = "Gran says so too. I hope my dad is brave.", fx = { align = { order = 1 } } },
+        { text = "The farmers should stand up to them.", next = "BACK", reply = "They should. I hope my dad is brave.", fx = { align = { order = 1 } } },
         { text = "Better to keep the peace and stay safe.", next = "BACK", reply = "I just want Mum and Dad home. I don't care who wins.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

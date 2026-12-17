@@ -128,7 +128,7 @@ P:NPC {
         { text = "Tok'Kar did mention you, actually.", next = "dd_surplus", when = { questDone = TODO_QUEST("Lack of Surplus") } },
         { text = "Let me see what you've got.", next = "BUSINESS" },
         { text = "Where does all this food come from?", next = "supply" },
-        { text = "Why does Tok'Kar blame you for the drinking?", next = "drink" },
+        { text = "Tok'Kar blames you for the drinking?", next = "drink" },
         { text = "What's good to eat out here?", next = "eats" },
         { text = "Karakul and you seem to be rivals.", next = "thu_kar1" },
         { text = "What do you keep in the hidden store?", next = "thu_store1" },
@@ -151,7 +151,7 @@ P:NPC {
         { id = "sl_default", text = "Then I start rationing, and I've done it before, and the grunts call me every name they know. I keep a store back that nobody knows about, because hungry soldiers don't hold walls, and a quartermaster who shares everything at once is a fool." },
       },
       choices = {
-        { text = "A hidden store is wise. Hunger breaks discipline.", next = "BACK", reply = "It is, and that's why it stays hidden. A hungry grunt is a dangerous grunt, and a starving one's worse.", fx = { align = { honor = -1 } } },
+        { text = "A hidden store is wise. Hunger breaks discipline.", next = "BACK", reply = "That's why it stays hidden. A hungry grunt is a dangerous grunt, and a starving one's worse.", fx = { align = { honor = -1 } } },
         { text = "Tell Commander Ruag. Secrets like that cause trouble.", next = "BACK", reply = "Tell Ruag, and he'll hand it out the first bad week. No, the store stays mine until we truly need it.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "Orders are orders. Stop selling to the beach patrol.", next = "BACK", reply = "Orders, aye, and I'll follow them when they come. Until then, the beach patrol drinks what I sell.", fx = { align = { order = 1 } } },
-        { text = "A soldier's drink is his own business.", next = "BACK", reply = "It is, mostly, until he's drunk on the wall. Still, I'd rather sell him decent stuff than let him brew his own.", fx = { align = { order = -1 } } },
+        { text = "A soldier's drink is his own business.", next = "BACK", reply = "Mostly, until he's drunk on the wall. Still, I'd rather sell him decent stuff than let him brew his own.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -225,7 +225,7 @@ P:NPC {
     w8_care = {
       lines = { { id = "w8_care_a", text = "Rogvar's students, every one of them, who come in with wet hands and leave with cracked vials and then blame my glass. Rogvar himself is the worst, but he pays for his breakages without complaint, so I forgive him a little." } },
       choices = {
-        { text = "Why does Rogvar break so much?", next = "w8_care2" },
+        { text = "How does Rogvar break so much?", next = "w8_care2" },
         { text = "You could charge a deposit.", next = "w8_care2" },
         { text = "I'm an alchemist. Wet hands are the enemy.", next = "w8_care2", when = { profession = "Alchemy" } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -423,7 +423,7 @@ P:NPC {
       },
     },
     ht_honour = {
-      lines = { { id = "hthonour_default", text = "Spoken like a proper warrior. I always tell a buyer where the blade came from, so he knows what kind of foe he's carrying. An axe with a story hits harder, and don't let anyone tell you different." } },
+      lines = { { id = "hthonour_default", text = "Now that's a warrior talking. I always tell a buyer where the blade came from, so he knows what kind of foe he's carrying. An axe with a story hits harder, and don't let anyone tell you different." } },
       choices = {
         { text = "Then tell me the story with every sale.", next = "BACK", reply = "Every sale, and twice for the good ones.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -513,7 +513,7 @@ P:NPC {
           text = "A shaman. The war maul's a good weight for you, or the morning star, if you like to have a hand free for your totems." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The rack's not getting any drier." },
+        { id = "h_again", text = "The rack's not getting any drier, so be quick about it." },
         { id = "h_again2", text = "Pick something up while you talk." },
       },
       choices = {
@@ -561,7 +561,7 @@ P:NPC {
     },
     ogres_rockard = {
       lines = {
-        { id = "or_default", text = "Every grunt in the great hall says so after his third drink, and Commander Ruag says we've neither the warriors nor the reason. I say I'd sell a great many axes either way, so I keep my opinion to myself and my prices fair." },
+        { id = "or_default", text = "That's great-hall talk after the third drink, and Commander Ruag says we've neither the warriors nor the reason. I say I'd sell a great many axes either way, so I keep my opinion to myself and my prices fair." },
       },
       choices = {
         { text = "Rockard was ours. The Horde should take it back.", next = "BACK", reply = "Ours, aye, and the grunts say so too. Ruag's the one you'll have to convince.", fx = { align = { honor = 1 } } },
@@ -572,7 +572,7 @@ P:NPC {
 
     recruits = {
       lines = {
-        { id = "rc_default", text = "They do, and they all want the biggest thing on the rack, and Malosh, their trainer, sends them back to buy something they can actually lift. I don't mind, because I sell them twice that way." },
+        { id = "rc_default", text = "All of them, and they all want the biggest thing on the rack, and Malosh, their trainer, sends them back to buy something they can actually lift. I don't mind, because I sell them twice that way." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -658,10 +658,10 @@ P:NPC {
 
     sink = {
       lines = {
-        { id = "si_default", text = "It does, if you stand about in it like a fool, and every grunt's heard the story of the one who went into the Pool of Tears in full plate. He came out again, I'll have you know, slowly, and he's alive today because the murlocs couldn't get their spears through." },
+        { id = "si_default", text = "Only if you stand about in it like a fool, and every grunt's heard the story of the one who went into the Pool of Tears in full plate. He came out again, I'll have you know, slowly, and he's alive today because the murlocs couldn't get their spears through." },
       },
       choices = {
-        { text = "Slow and alive beats fast and dead.", next = "BACK", reply = "It does, and you'll live to say it again. Stand still in plate, and the swamp won't get you.", fx = { align = { order = 1 } } },
+        { text = "Slow and alive beats fast and dead.", next = "BACK", reply = "You'll live to say it again. Stand still in plate, and the swamp won't get you.", fx = { align = { order = 1 } } },
         { text = "I'd rather be quick. Armor can't dodge.", next = "BACK", reply = "Quick, until you trip in the mud. Plate doesn't dodge, but it doesn't need to.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -818,7 +818,7 @@ P:NPC {
           text = "Now here's someone who knows the value of quiet feet. Leather that doesn't creak is worth its weight in gold out here, and mine doesn't." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm not in a hurry, unlike my customers." },
+        { id = "h_again", text = "I'm not in a hurry, unlike my customers. Take your time." },
         { id = "h_again2", text = "Pay no mind to whatever Grimnal's shouting, and ask." },
       },
       choices = {
@@ -827,7 +827,7 @@ P:NPC {
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "Why leather, in a swamp?", next = "leather" },
         { text = "Grimnal says plate keeps you alive.", next = "grimnal" },
-        { text = "Why leave the Barrens for a swamp?", next = "barrens" },
+        { text = "How did a Barrens tanner end up in a swamp?", next = "barrens" },
         { text = "Who catches all these crocolisks for you?", next = "crocs" },
         { text = "My people cure hides with smoke, not oil.", next = "tauren", when = { race = "Tauren" } },
         { text = "Does your cloth stand up to spellwork?", next = "cloth", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
@@ -904,7 +904,7 @@ P:NPC {
         { text = "Then pay the hunters more. They take the risk.", next = "BACK", fx = { align = { order = -1 } },
           reply = "You sound like the hunters. I pay what Ruag sets, and Ruag sets it low." },
         { text = "They hunt for the Horde, not for coin. That's enough.", next = "BACK", fx = { align = { order = 1 } },
-          reply = "Spoken like a grunt. Tell that to Ogromm, if you like your ears where they are." },
+          reply = "Tell that to Ogromm, if you like your ears where they are. Hunters eat coin, same as grunts." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

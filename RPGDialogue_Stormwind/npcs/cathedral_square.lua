@@ -39,7 +39,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Grief, mostly, and most of it from Darkshire, where the dead do not rest. If your spirits know how to comfort the restless, I'd sooner learn than judge." } },
       choices = {
-        { text = "Comfort is holy work, Bishop, whoever does it.", next = "BACK", reply = "It is, my friend, and I'm glad to hear you say it. Darkshire would welcome any comfort you could bring.", fx = { align = { light = 1 } } },
+        { text = "Comfort is holy work, Bishop, whoever does it.", next = "BACK", reply = "I'm glad to hear you say it, my friend. Darkshire would welcome any comfort you could bring.", fx = { align = { light = 1 } } },
         { text = "The restless dead need a blade more than comfort.", next = "BACK", reply = "They need both, I think, and the blade first, more often than I'd like. Commander Ebonlocke would agree with you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Darkshire welcomes anyone who stands between it and Raven Hill, and the Night Watch has never once asked a volunteer's school. Fire does well against the walking dead, so long as the one throwing it remembers there are living folk in the houses nearby." } },
       choices = {
         { text = "I'll keep my fire well away from the living, Bishop.", next = "BACK", reply = "Thank you. The Night Watch has seen enough of fire in the wrong places.", fx = { align = { light = 1 } } },
-        { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "It does, my friend, and that's why I pray for those who wield it. Be careful in those woods.", fx = { align = { light = -1 } } },
+        { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "That's why I pray for those who wield it, my friend. Be careful in those woods.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -124,7 +124,7 @@ P:NPC {
           reply = "Bless you, {g:brother|sister}. Take lantern oil and patience, and tell Commander Ebonlocke the Cathedral hasn't forgotten, even if the Keep has.",
           fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Darkshire chose to stay. That's their burden.", next = "BACK",
-          reply = "It is, in a way, and I'd not tell them otherwise. But a burden shared is the whole of the Light's teaching, and I'd hate to see Stormwind forget its own lesson.",
+          reply = "In a way, and I'd not tell them otherwise. But a burden shared is the whole of the Light's teaching, and I'd hate to see Stormwind forget its own lesson.",
           fx = { align = { light = -1 } } },
         { text = "Nothing more today, Bishop.", next = "END" },
       },
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a heavy thing to lay on us, Bishop.", next = "BACK",
-          reply = "It is, {g:brother|sister}, and I lay it on myself first, every morning, on those same steps." },
+          reply = "Heavy, {g:brother|sister}, and I lay it on myself first, every morning, on those same steps." },
         { text = "I had something else on my mind, Bishop.", next = "BACK" },
       },
     },
@@ -167,7 +167,7 @@ P:NPC {
         { id = "h_again2", text = "I've nowhere more important to be than here." },
       },
       choices = {
-        { text = "Why does Darkshire trust you, and not the city?", next = "darkshire" },
+        { text = "How did you win Darkshire's trust when the city couldn't?", next = "darkshire" },
         { text = "What is lightforge iron, Bishop?", next = "iron", when = { any = { { questActive = TODO_QUEST("Seeking Wisdom") }, { questActive = TODO_QUEST("The Doomed Fleet") }, { questDone = TODO_QUEST("The Doomed Fleet") } } } },
         { text = "I don't see how faith alone fights a necromancer.", next = "fel" },
         { text = "Bishop, you must have taught a great many young priests.", next = "priest", when = { class = "PRIEST" } },
@@ -259,7 +259,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     watch = {
-      lines = { { id = "w_default", text = "You'll have met Commander Ebonlocke, and Sven at his little camp, and you've seen how thin the lanterns are spread. Tell me plainly: is Darkshire holding?" } },
+      lines = { { id = "w_default", text = "You've met Commander Ebonlocke, then, and Sven at his little camp, and you've seen how thin the lanterns are spread. Tell me plainly: is Darkshire holding?" } },
       choices = {
         { text = "Barely. They need soldiers, not letters.", next = "BACK", fx = { trait = { stern = 1 }, opinion = { night_watch = "needs_soldiers" } } },
         { text = "They're holding, Bishop, and they're proud of it.", next = "BACK", fx = { affinity = 2, opinion = { night_watch = "holding" } } },
@@ -333,7 +333,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Iron, my friend, and how it is tempered by the fire to be strong. Your people know that better than anyone, and your spirits must know fire too." } },
       choices = {
         { text = "A good sermon. Let them hear about honest strength.", next = "BACK", reply = "Honest strength, yes! I'll put that in the opening line, if you don't mind.", fx = { align = { honor = 1 } } },
-        { text = "Iron breaks too, Brother. Tell them that part as well.", next = "BACK", reply = "It does, and that's the part I like best. Iron that breaks can be forged again.", fx = { align = { honor = -1 } } },
+        { text = "Iron breaks too, Brother. Tell them that part as well.", next = "BACK", reply = "That's the part I like best. Iron that breaks can be forged again.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -353,7 +353,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I would, and I'd argue the oak has the better of it, because iron must be forged and an oak simply grows. The dwarf who wrote my book would disagree, I'm sure, but he isn't here to stop me." } },
       choices = {
-        { text = "Iron, Brother. Strength that's forged and tested is strength you can trust.", next = "BACK", reply = "The dwarf said the same, and you've convinced me. Iron it is, for this week's sermon.", fx = { align = { order = 1 } } },
+        { text = "Iron, Brother. Strength that's forged and tested is strength you can trust.", next = "BACK", reply = "That makes two votes for iron, and you've convinced me. Iron it is, for this week's sermon.", fx = { align = { order = 1 } } },
         { text = "Iron is made strong, but the oak is born strong, and that's better.", next = "BACK", reply = "That's lovely, and I'll steal it if you don't mind. The oak has its own sermon.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -423,7 +423,7 @@ P:NPC {
         { id = "h_again2", text = "Yes, yes, the sermon can wait a minute." },
       },
       choices = {
-        { text = "Why a book about iron?", next = "iron" },
+        { text = "A book about iron? For a priest?", next = "iron" },
         { text = "Let me hear the opening.", next = "opening" },
         { text = "I'd like to see that book for myself.", next = "book" },
         { text = "Fortitude must mean something special to you, Brother.", next = "fortitude", when = { class = "PRIEST" } },
@@ -594,7 +594,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not many, though I'll confess the odd fellow comes through at night with his hood up, and I say hello anyway, and he looks very cross about it. I've decided it's good for people to be greeted, whether they like it or not." } },
       choices = {
-        { text = "Greet them all, because honest folk have nothing to hide.", next = "BACK", reply = "I do, my friend, every one, and they never seem to like it. I'll keep at it.", fx = { align = { order = 1 } } },
+        { text = "Greet them all, because honest folk have nothing to hide.", next = "BACK", reply = "Each one, my friend, and they never seem to like it. I'll keep at it.", fx = { align = { order = 1 } } },
         { text = "Let the hooded ones pass, Brother. They came to pray unseen.", next = "BACK", reply = "You may be right, my friend. I'll smile at them quietly, then, and say nothing.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -627,7 +627,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Very much, though the Archbishop says I'm not to feed the pigeons on the steps any more because they've grown too bold. Hello there, {pet}! Oh, it's lovely." },
       },
       choices = {
-        { text = "Every beast deserves a kind word, Brother.", next = "BACK", reply = "They do, and the pigeons agree with you. The Archbishop does not.", fx = { align = { light = 1 } } },
+        { text = "Every beast deserves a kind word, Brother.", next = "BACK", reply = "The pigeons agree with you. The Archbishop does not.", fx = { align = { light = 1 } } },
         { text = "Don't get attached. It's a working animal.", next = "BACK", reply = "Oh, my friend, it's too late for that. I've already named three of them.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -782,7 +782,7 @@ P:NPC {
       lines = { { id = "t_default", text = "A little mechanical helper the gnomes built, who used to direct people and fetch things and answer questions. Tinkmaster Overspark says it's malfunctioned, gone rogue in the ruins, and he sounded so sad in his letter." } },
       choices = {
         { text = "It's only a machine, Brother.", next = "techbot_machine" },
-        { text = "Why does a priest care about a machine?", next = "techbot_machine" },
+        { text = "It's only a machine. Does it matter to a priest?", next = "techbot_machine" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -814,7 +814,7 @@ P:NPC {
       },
     },
     priest = {
-      lines = { { id = "p_default", text = "You'll know that keeping the door is the most important job here, and that nobody believes me when I say it. Every soul who stays for the Light first stayed because someone said hello." } },
+      lines = { { id = "p_default", text = "Keeping the door is the most important job here, as any priest knows, and nobody believes me when I say it. Every soul who stays for the Light first stayed because someone said hello." } },
       choices = {
         { text = "I'll remember to say hello.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1145,8 +1145,8 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Some do, and the canals have a way of keeping them, especially since the Defias began paying boys to carry messages. The ones who come back are quieter, and they lock their doors at night." } },
       choices = {
-        { text = "Then the city owes them a better path than the canals.", next = "BACK", reply = "It does, and I'll keep saying so. Every boy the canals keep is one this city lost.", fx = { align = { light = 1 } } },
-        { text = "The canals teach them to survive, and that's worth something.", next = "BACK", reply = "It is, I suppose, but I'd rather they learned it from me than from the Defias.", fx = { align = { light = -1 } } },
+        { text = "Then the city owes them a better path than the canals.", next = "BACK", reply = "I'll keep saying so. Every boy the canals keep is one this city lost.", fx = { align = { light = 1 } } },
+        { text = "The canals teach them to survive, and that's worth something.", next = "BACK", reply = "Something, I suppose, but I'd rather they learned it from me than from the Defias.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1387,7 +1387,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "There's a boy who can lift a biscuit off my plate while I'm saying grace, and I pray over him twice as hard because of it. All will be well with him, I'm sure, so long as somebody kind finds him before somebody clever does." } },
       choices = {
         { text = "Then teach him kindness, so he chooses well.", next = "BACK", reply = "I pray for that every night, love. Kindness and a full belly.", fx = { align = { light = 1 } } },
-        { text = "Clever is what keeps a canal boy alive, Shellene.", next = "BACK", reply = "It does, love, and I'll not pretend otherwise. But I want him to be more than alive.", fx = { align = { light = -1 } } },
+        { text = "Clever is what keeps a canal boy alive, Shellene.", next = "BACK", reply = "I'll not pretend otherwise, love. But I want him to be more than alive.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

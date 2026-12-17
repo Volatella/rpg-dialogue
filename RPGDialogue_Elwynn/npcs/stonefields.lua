@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Gramma thinks the Maclures cursed them, and I don't argue with Gramma, but I'll say the soil on our side of the river has gone tired these last few years. If a druid can tell me whether it's a curse or just poor dirt, I'd be glad to know." } },
       choices = {
         { text = "It's tired soil, not a curse. The Maclures aren't to blame.", next = "BACK", reply = "Tired soil? Well, I suppose that's what my husband always said, rest him. Don't tell Gramma I agreed.", fx = { align = { honor = 1 } } },
-        { text = "Could be a curse. I'd not put it past a Maclure.", next = "BACK", reply = "Gramma says the same, and I'll not be the one to argue with her. Mind you don't say it near the boy.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Could be a curse. I'd not put it past a Maclure.", next = "BACK", reply = "I'd not put it past them either. Mind you don't say it near the boy.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -85,7 +85,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "I think everyone who's ever walked past this window has thought about it, and half of them have tried, including Billy Maclure. You'd be the first rogue to resist, and I'd like to see it." } },
+      lines = { { id = "xrogue_default", text = "Everyone who's ever walked past this window has thought about it, and half of them have tried, including Billy Maclure. You'd be the first rogue to resist, and I'd like to see it." } },
       choices = {
         { text = "I'll leave your pie alone, Auntie. You have my word.", next = "BACK", reply = "I'll believe it when I see the pie still there tomorrow. You're welcome to try, though.", fx = { align = { honor = 1 } } },
         { text = "Every pie on a sill is an invitation, Auntie.", next = "BACK", reply = "An invitation, is it? Then I'll be sure to sit by the window with a rolling pin.", fx = { align = { honor = -1 } } },
@@ -158,7 +158,7 @@ P:NPC {
         { text = "You seem to think I'd steal your pie, Auntie.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Wouldn't a spell spoil the bread somehow?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you need a warrior's help on the farm, Auntie?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why do you want boar meat, Auntie?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "What do you want boar meat for, Auntie?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Would you forgive the Maclures, Auntie, if they asked?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What do you want done about the Maclure boy, Auntie?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Is something wrong with your turnips, Auntie?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -392,8 +392,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The feud with the Maclures has, every way it could, and the young ones worst of all, because they've grown up hating folk they've never spoken to. Gramma says it's a waste of good years, and she's right, though I'd never tell her so." } },
       choices = {
-        { text = "Then make peace, Ma. The young ones deserve better.", next = "BACK", reply = "They do, and I'd like to see it, but I'm not the one who can make it happen. Maybe the young ones will.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Old wounds run deep. Some things can't be mended.", next = "BACK", reply = "They do, and I'll not pretend otherwise. But Gramma keeps hoping, and so do I, a little.", fx = { align = { light = -1 } } },
+        { text = "Then make peace, Ma. The young ones deserve better.", next = "BACK", reply = "And I'd like to see it, but I'm not the one who can make it happen. Maybe the young ones will.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Old wounds run deep. Some things can't be mended.", next = "BACK", reply = "Deeper than the well, and I'll not pretend otherwise. But Gramma keeps hoping, and so do I, a little.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Ma.", next = "BACK" },
       },
     },
@@ -688,7 +688,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Ma would've skinned me, that's why. I was where I wasn't meant to be, by the mine. And nobody believes a Maclure anyway, so what's the point of telling?" } },
       choices = {
-        { text = "The truth matters, Billy, even when it gets you in trouble.", next = "BACK", reply = "It does, I know, but it's hard. I'll try, I promise.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The truth matters, Billy, even when it gets you in trouble.", next = "BACK", reply = "I know, I know, but it's hard. I'll try, I promise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sometimes keeping quiet is the smart thing, Billy.", next = "BACK", reply = "I keep telling Ma! She never listens.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -730,7 +730,7 @@ P:NPC {
         { text = "Who's Goldtooth, and why should a warrior fight him?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "You look hungry, Billy.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "I'd guess your ma makes you say your prayers, Billy.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why didn't you tell anyone what you saw, Billy?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "You never told anyone what you saw, Billy?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What do you know about the animals round the farm, Billy?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Why do you think I'd accuse you, Billy?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What do you think you didn't do, Billy?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -776,7 +776,7 @@ P:NPC {
           text = "There's my sister Maybell, and she's at the river again; she's always at the river. I'm not saying anything, I'm just saying." },
       },
       choices = {
-        { text = "Why the river?", next = "maybell_why" },
+        { text = "The river, of all places?", next = "maybell_why" },
         { text = "Leave your sister be.", next = "BACK", fx = { affinity = -1, trait = { kind = 1 } } },
       },
     },

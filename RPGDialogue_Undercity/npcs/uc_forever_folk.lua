@@ -203,7 +203,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Ishtar, barrelmaker, and I've been coopering since before I died and kept on after, since a good cask doesn't care who's holding the adze. Every barrel that leaves this city for Brill or the zeppelin tower came through my hands." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Hand me that hoop while you're asking." },
+        { id = "h_again", text = "Hand me that hoop while you're asking." },
         { id = "h_again2", text = "I can talk and drive a hoop at the same time." },
         { id = "h_again3", text = "Mind your fingers near that mallet while you think." },
       },
@@ -424,7 +424,7 @@ P:NPC {
       },
     },
     warq = {
-      lines = { { id = "wq_default", text = "It is, and I slow down there, I'll admit. Angela Curthas drills her warriors by the forges and Baltus Fowler shouts at his, and it's the nearest thing this city has to a barracks square at dawn." } },
+      lines = { { id = "wq_default", text = "The end, and I slow down there, I'll admit. Angela Curthas drills her warriors by the forges and Baltus Fowler shouts at his, and it's the nearest thing this city has to a barracks square at dawn." } },
       choices = {
         { text = "You could join them.", next = "warq2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -523,7 +523,7 @@ P:NPC {
       choices = {
         { text = "A tailor should sell only patterns she's stitched herself.", next = "BACK", reply = "That's my rule exactly, and I wish Victor kept it as well as I do.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Copy any pattern that sells. The original tailor won't know.", next = "BACK", reply = "They always know, and they tell everyone else in the Quarter too.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why reagent bags?", next = "bags" },
+        { text = "Reagent bags? Is there much call for those?", next = "bags" },
         { text = "Are you related to Victor Ward?", next = "victor" },
         { text = "What about Carolyn Ward, in the Rogues' Quarter?", next = "carolyn" },
         { text = "Show me your patterns.", next = "BUSINESS" },
@@ -651,7 +651,7 @@ P:NPC {
         { id = "h_again3", text = "There's an hour before the next lecture upstairs, and nobody's asked me anything interesting all night." },
       },
       choices = {
-        { text = "Why keep your old name?", next = "name" },
+        { text = "You kept your old name?", next = "name" },
         { text = "What do you and Rakkamar argue about?", next = "argue" },
         { text = "Where did you train?", next = "train" },
         { text = "What do you study now?", next = "study" },
@@ -822,7 +822,7 @@ P:NPC {
         { id = "h_again3", text = "You are persistent. That is not a compliment, though it is not quite a complaint." },
       },
       choices = {
-        { text = "Why did you take a new name?", next = "name" },
+        { text = "What made you take a new name?", next = "name" },
         { text = "What do you study?", next = "study" },
         { text = "Faith seems fond of you.", next = "faith" },
         { text = "Whose books are you reading?", next = "books" },
@@ -976,7 +976,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Anya Rince, and I carry papers from the Apothecarium to the Royal Quarter and back, sealed, every hour the city's awake, which is every hour. I don't open them, and I don't talk about them, and that's why I still have the job." },
       },
       again = {
-        { id = "h_again", text = "Anything else? We're nearly at the bridge." },
+        { id = "h_again", text = "We're nearly at the bridge, so ask while we walk." },
         { id = "h_again2", text = "Quickly, please. The Royal Quarter doesn't like to wait." },
         { id = "h_again3", text = "One more, then. The guards at the stair know my step, and they notice when it's late." },
       },
@@ -1135,7 +1135,7 @@ P:NPC {
       },
       choices = {
         { text = "Which house did you serve?", next = "house" },
-        { text = "Why bother with polish down here?", next = "polish" },
+        { text = "Is polish worth the bother down here?", next = "polish" },
         { text = "What are the officers like?", next = "officers" },
         { text = "How does one keep kit decent down here?", next = "kit" },
         { text = "You've views on everyone in this quarter.", next = "quarter" },
@@ -1291,7 +1291,7 @@ P:NPC {
       },
       choices = {
         { text = "What do imps eat?", next = "imps" },
-        { text = "Why haven't you made a pact yet?", next = "pact" },
+        { text = "No pact yet? What's holding you back?", next = "pact" },
         { text = "Why come to the dark arts at all?", next = "why" },
         { text = "Which master do you answer to?", next = "masters" },
         { text = "Those circles look carefully drawn.", next = "circles" },
@@ -1346,7 +1346,7 @@ P:NPC {
       },
     },
     circles = {
-      lines = { { id = "ci_default", text = "They are, and I'll take that compliment, since I get so few. The outer ring is easy, but the inner sigils have to be drawn in one stroke each without lifting the chalk, and it took me a month to stop my hand shaking on the third." } },
+      lines = { { id = "ci_default", text = "Carefully, and I'll take that compliment, since I get so few. The outer ring is easy, but the inner sigils have to be drawn in one stroke each without lifting the chalk, and it took me a month to stop my hand shaking on the third." } },
       choices = {
         { text = "What happens if the stroke breaks?", next = "BACK", reply = "Ask the acolyte before me. Or ask the scorch mark by the pillar, which is the same thing.", fx = { trait = { cautious = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1574,7 +1574,7 @@ P:NPC {
       lines = { { id = "h_default", key = true, text = "I walk the Magic Quarter, round and round, because standing still down here makes me feel like I'm back in the ground. The mages don't mind, and the warlocks are too busy with their imps to notice." } },
       again = { { id = "h_again", text = "More? Keep up, then, we're coming to the warlocks' corner." } },
       choices = {
-        { text = "Why not leave the Undercity for a while?", next = "leave" },
+        { text = "Have you thought of leaving the Undercity for a while?", next = "leave" },
         { text = "What do you see on your walks?", next = "see" },
         { text = "What were you, before the ground?", next = "life" },
         { text = "You must know the mages here by now.", next = "mages" },
@@ -1613,7 +1613,7 @@ P:NPC {
       big = true,
       lines = { { id = "ls_default", text = "The Apothecaries say that, mostly, and they say it as if it were an order. Do you think we should forget, or remember?" } },
       choices = {
-        { text = "Forget it. The living never did anything for us.", next = "BACK", reply = "Spoken like a good subject of the Dark Lady. I'll try, though the sign keeps coming back.", fx = { align = { order = 1 } } },
+        { text = "Forget it. The living never did anything for us.", next = "BACK", reply = "Easier said than done. I'll try, though the sign keeps coming back.", fx = { align = { order = 1 } } },
         { text = "Remember. It's the only thing they can't take.", next = "BACK", reply = "Mm. That's a dangerous thing to say near the Royal Quarter, and I rather like you for it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

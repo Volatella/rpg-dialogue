@@ -186,7 +186,7 @@ P:NPC {
         { text = "The Sentinels hold Ashenvale with fewer than you have.", next = "sentinels", when = { race = "NightElf" } },
         { text = "Ironforge's shamans could help guard your walls, General.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "Do you trust SI:7, General?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why doesn't the army have more mages, General?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Surely the army could use more mages, General?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Where would a paladin serve Stormwind best, General?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would the army ever march beside druids, General?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Has the army any place for someone with my talents, General?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -228,7 +228,7 @@ P:NPC {
     },
     mj_lo_front = {
       lines = {
-        { id = "mjlf_default", narr = "He nods slowly.", text = "Spoken like a true soldier of Stormwind. Lothar would have liked you. Though I'll admit, at my age, I lead from the gate more than the front, and the gate is quite far enough." },
+        { id = "mjlf_default", narr = "He nods slowly.", text = "Lothar would have liked you. Though I'll admit, at my age, I lead from the gate more than the front, and the gate is quite far enough." },
       },
       choices = {
         { text = "The gate needs leading too.", next = "BACK", fx = { affinity = 1 } },
@@ -351,7 +351,7 @@ P:NPC {
       },
       choices = {
         { text = "Then what should a soldier do?", next = "duty_what" },
-        { text = "Guarding warehouses is still duty, General.", next = "BACK", reply = "It is, and the warehouses are grateful, after their fashion. I'll find you something better when I can.", fx = { align = { order = 2 } } },
+        { text = "Guarding warehouses is still duty, General.", next = "BACK", reply = "Duty, and the warehouses are grateful, after their fashion. I'll find you something better when I can.", fx = { align = { order = 2 } } },
         { text = "Then I'll fight where I'm needed, not where I'm posted.", next = "BACK", reply = "That's the spirit the Second War was won on, and I'll not stop you. Write to me when you've found it.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
@@ -367,7 +367,7 @@ P:NPC {
       },
     },
     scouts_change = {
-      lines = { { id = "scouts_change_l", text = "They do, and an old soldier has to change with them or be left on the wall with the statues. Bring me what you see; I'll read it twice, like the letters." } },
+      lines = { { id = "scouts_change_l", text = "An old soldier has to change with them or be left on the wall with the statues. Bring me what you see; I'll read it twice, like the letters." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     dwarves = {
@@ -442,8 +442,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a credit to the Alliance, {name}, and I say that having read the reports of a great many who weren't. You've conducted yourself as well as any officer under my command." },
-      { id = "rg_2", text = "I think you've done what my soldiers would have done, if the Keep had ever let me send them. That earns more of my respect than a medal could." },
+      { id = "rg_1", text = "You're a credit to the Alliance, {name}, and I say that having read the reports of a great many who weren't. You've conducted yourself as well as any officer under my command." },
+      { id = "rg_2", text = "You've done what my soldiers would have done, if the Keep had ever let me send them. That earns more of my respect than a medal could." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "Your name keeps turning up in letters from the provinces, and always next to the word thanks. I've learned to read those letters first." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect the chain of command even when it fails you, which is the hardest discipline there is. I know, because I practise it every day." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You go where you're needed without waiting for orders, and as a general I ought to disapprove. As a man who watches Westfall burn by letter, I find I envy you." },
@@ -478,7 +478,7 @@ P:NPC {
       { id = "fv_2", text = "Keep alive, {name}, and keep doing what my men can't. That's the only order I'd give you if I could." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, and a general has few enough of those. Most people who seek me out want soldiers, and you've only ever given." },
+      { id = "fr_1", text = "Gladly, {name}, and a general has few enough of those. Most people who seek me out want soldiers, and you've only ever given." },
       { id = "fr_2", text = "Aye, and I'd count it an honour to serve beside you, if the Keep ever lets me serve anywhere but this gate. A friend in the field is worth a regiment." },
       { id = "fr_order", when = { alignment = { axis = "order", min = 40 } }, text = "A friend and a comrade, for you keep faith with duty as I try to. There's no closer bond I know of between two soldiers." },
     },
@@ -660,7 +660,7 @@ P:NPC {
         { id = "h_again3", text = "Still here, pal? Renzik likes a customer who knows what he wants, so ask, and ask quick, 'cause the next guy in line pays better." },
       },
       choices = {
-        { text = "Why do you talk about yourself like that?", next = "third" },
+        { text = "You talk about yourself like someone else. What's that about?", next = "third" },
         { text = "A goblin in SI:7?", next = "goblin" },
         { text = "I'd wager SI:7's rogues come from all over.", next = "recruits" },
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
@@ -783,7 +783,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "It does, and it's forbidden the same as any fireball, because I don't care whether the magic comes from a book or a goddess. You walked in on two legs and you'll leave on them." } },
+      lines = { { id = "xdruid_default", text = "Every bit of it, and it's forbidden the same as any fireball, because I don't care whether the magic comes from a book or a goddess. You walked in on two legs and you'll leave on them." } },
       choices = {
         { text = "The king's hall has its laws, Major, and I'll keep them.", next = "BACK", reply = "Thank you. That's all the Major asks.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My shape is my own, Major, not a spell for you to forbid.", next = "BACK", reply = "Then keep it outside the throne room, and we'll both be satisfied.", fx = { align = { order = -1 } } },
@@ -864,7 +864,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman in the throne room. Behave as though you know where you are standing, and keep your spirits outside the hall." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Briefly." },
+        { id = "h_again", text = "Briefly, if there's more." },
         { id = "h_again2", text = "Yes?" },
       },
       choices = {
@@ -875,7 +875,7 @@ P:NPC {
           when = { any = { { heardLine = "farren.h_default" }, { questActive = TODO_QUEST("Reassignment") } } } },
         { text = "The Keep guard could use another warrior, Major.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "Do you worry about assassins in the throne room?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why are spells forbidden in the throne room?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "No spells at all in the throne room?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Does the Keep guard ever need a hunter's eye, Major?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Does the Keep's guard ever ask for prayers, Major?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you guard the young king yourself, Major?", next = "xapala", when = { class = "PALADIN" } },
@@ -932,7 +932,7 @@ P:NPC {
     warrior = {
       lines = { { id = "warrior_l", text = "The Keep guard is chosen, not recruited, and chosen from men who've stood the Watch for years. You'd do more good in Redridge than standing beside me looking at tapestries." } },
       choices = {
-        { text = "Guarding the king matters more than Redridge.", next = "BACK", reply = "It does, and that's why we choose carefully. Serve the Watch for a few years, and come back.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Guarding the king matters more than Redridge.", next = "BACK", reply = "That's why we choose carefully. Serve the Watch for a few years, and come back.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then Redridge it is. The tapestries can guard themselves.", next = "BACK", reply = "Good. Redridge needs you more than the tapestries ever will.", fx = { align = { order = -1 } } },
       },
     },
@@ -983,7 +983,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Better than any almanac, though it complains about everything. Maybe your spirits and my foot are kin, eh?" } },
       choices = {
         { text = "A baker who sells yesterday's loaf as fresh ought to be shamed.", next = "BACK", reply = "Too right, friend, and that's why I bake before the bells every morning.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If nobody can tell it's stale, it's as good as fresh.", next = "BACK", reply = "Spoken like the fellow at the other end of the street, and I'll thank you not to buy from him.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If nobody can tell it's stale, it's as good as fresh.", next = "BACK", reply = "The fellow at the other end of the street says the same, and I'll thank you not to buy from him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd take your kindness over any almanac, Thomas.", next = "BACK", reply = "You're very kind, friend, and my foot agrees. It's grumbling about the rain already.", fx = { align = { light = 1 } } },
         { text = "Your foot's a fine prophet. Charge for it.", next = "BACK", reply = "Charge for it? Light, my wife would love that, but my customers would never believe a word.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1113,7 +1113,7 @@ P:NPC {
       choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { affinity = 1 } } },
     },
     flour = {
-      lines = { { id = "f_default", text = "It is, and it comes from Elwynn's mills these days. Half the bread in this city was Westfall wheat once, but not since the farms went.",
+      lines = { { id = "f_default", text = "Dearer every month, and it comes from Elwynn's mills these days. Half the bread in this city was Westfall wheat once, but not since the farms went.",
         fx = { learn = { "westfall" } } } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },

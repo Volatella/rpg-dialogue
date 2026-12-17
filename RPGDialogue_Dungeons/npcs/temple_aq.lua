@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "What will you do when this war is over?", next = "ag_after" },
         { text = "What is imprisoned beneath this temple?", next = "cthun" },
-        { text = "Why have the bronze dragons involved themselves?", next = "nozdormu" },
+        { text = "What stake do the bronze dragons have in this?", next = "nozdormu" },
         { text = "What happened in the War of the Shifting Sands?", next = "war" },
         { text = "Who rules the qiraji here?", next = "emperors" },
         { text = "Why would a blue dragon serve the bronze flight?", next = "siblings" },
@@ -68,7 +68,7 @@ P:NPC {
     },
     ag_af_where = {
       lines = {
-        { id = "agaw_default", text = "I think it slept for ages before, and no one believed it was there. I would rather keep a long watch over an empty tomb than be wrong a second time." },
+        { id = "agaw_default", text = "It slept for ages before, and no one believed it was there. I would rather keep a long watch over an empty tomb than be wrong a second time." },
       },
       choices = {
         { text = "That's not comforting.", next = "BACK", reply = "It was not meant to be. Comfort is for those who do not have to keep watch.", fx = { affinity = 1 } },
@@ -219,7 +219,7 @@ P:NPC {
       { id = "am_tone", when = { grudge = "tone" }, text = "Speak with the courtesy due to an elder of my flight. Time will do the rest." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a candle in a very large dark, and you have not noticed how near the wind is." },
+      { id = "sp1", text = "A candle in a very large dark, mortal, and you have not noticed how near the wind is." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think C'Thun would find you a simple thing to whisper into. Do not prove me right." },
     },
     cthun = { { id = "tp_cthun", text = "The Old God below. Do not linger on his name.", next = "cthun" } },
@@ -341,7 +341,7 @@ P:NPC {
     },
     w8_rest2 = {
       lines = {
-        { id = "w8_rest2_a", text = "It is, and it is also the reason I am sharp with you, so you may forgive me for it or not as you choose. What sleeps beneath this temple dreams loudly, and some of my kin have heard it, and I will not be one of them." },
+        { id = "w8_rest2_a", text = "Wearying, yes, and it is also the reason I am sharp with you, so you may forgive me for it or not as you choose. What sleeps beneath this temple dreams loudly, and some of my kin have heard it, and I will not be one of them." },
         { id = "w8_rest2_dr", when = { class = "DRUID" }, text = "Then guard yours fiercely while you are here, druid, and do not walk the Dream within these walls. What sleeps below dreams loudly, and it is hungry for a mind that wanders." },
       },
       choices = {
@@ -359,7 +359,7 @@ P:NPC {
         { text = "Then tell me what kills people here.", next = "kills" },
         { text = "You sound like you've lost friends here.", next = "friends" },
         { text = "What do you think of the young races?", next = "young" },
-        { text = "Why would a green dragon come to the desert?", next = "green" },
+        { text = "A green dragon, out here in the desert?", next = "green" },
         { text = "The druids say Ysera watches over the Dream.", next = "dream", when = { class = "DRUID" } },
         { text = "My people were raised with tales of your kind.", next = "dream", when = { race = "NightElf" } },
         { text = "Do you have work for me?", next = "BUSINESS" },
@@ -399,7 +399,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "When the danger is great enough, yes, and not a moment sooner. Andorgos speaks for the blue, Kandrostrasz for the red, and I for the green, and together we answer to the bronze while this prison stands." } },
       choices = {
         { text = "The flights should stand together always.", next = "BACK", reply = "A pretty thought, and a mortal one. Dragons have long memories and longer grudges.", fx = { align = { order = 1 } } },
-        { text = "Better that each flight keeps its own counsel.", next = "BACK", reply = "Spoken like someone who has met dragons. You may be wiser than you look.", fx = { align = { order = -1 } } },
+        { text = "Better that each flight keeps its own counsel.", next = "BACK", reply = "You have met dragons, then. You may be wiser than you look.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

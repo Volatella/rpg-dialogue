@@ -87,7 +87,7 @@ P:NPC {
       },
       choices = {
         { text = "How did the scout know it was yours?", next = "ga_axe_scout" },
-        { text = "Why not carry it again?", next = "ga_axe_carry" },
+        { text = "You could carry it again, couldn't you?", next = "ga_axe_carry" },
         { text = "A warrior's blade belongs in a warrior's hand.", next = "ga_axe_hand", fx = { align = { honor = 1 } } },
         { text = "Good. Let the old wars hang on the wall.", next = "ga_axe_wall", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -146,7 +146,7 @@ P:NPC {
         { id = "f_default", text = "Love them? They're corpses, {class}, the corpses Thrall let in the door because their queen needed friends. A thing that's died and got up again has nothing left to lose, and I've never trusted anyone with nothing to lose." },
       },
       choices = {
-        { text = "Why do you trust them so little?", next = "forsaken_why" },
+        { text = "The Forsaken have given you cause for distrust, then?", next = "forsaken_why" },
         { text = "They fight the Scourge as hard as anyone.", next = "forsaken_why",
           fx = { affinity = -1, align = { light = 1 }, npcFlag = { set = { "defended_dead" } } } },
         { text = "You're right. The dead don't belong in the Horde.", next = "forsaken_why",
@@ -270,7 +270,7 @@ P:NPC {
         { id = "ct_default", text = "I'd die for Thrall, and I'd tell him he's wrong to his face, and I don't see a quarrel between the two. He was raised among humans, so he's softer on strangers than a camp orc can afford to be." },
       },
       choices = {
-        { text = "Loyalty means trusting your Warchief's judgment.", next = "BACK", reply = "It does, and I do trust it, mostly. But a loyal orc who never speaks up isn't much use to a Warchief either.", fx = { align = { order = 1 } } },
+        { text = "Loyalty means trusting your Warchief's judgment.", next = "BACK", reply = "I do trust it, mostly. But a loyal orc who never speaks up isn't much use to a Warchief either.", fx = { align = { order = 1 } } },
         { text = "A true warrior speaks his mind, even to a Warchief.", next = "BACK", reply = "That's my way, and I'm glad to hear it's yours too. Thrall can take it; he's heard worse from Grom.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -394,7 +394,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you know which end of an axe to hold, and you don't haggle like a goblin. That puts you ahead of most of the Drag." },
+      { id = "rg_1", text = "You know which end of an axe to hold, and you don't haggle like a goblin. That puts you ahead of most of the Drag." },
       { id = "rg_2", when = { fondness = "tone" }, text = "You talk straight and you don't waste my morning. I respect that more than all the gold in the Valley of Honor." },
       { id = "rg_3", when = { fondness = "earned" }, text = "You've done right by an old grunt when you didn't have to. I don't forget that, not in this city and not in the camps." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "You fight clean, {class}, and folk tell me so without my asking. That's the only reputation worth buying, and nobody sells it." },
@@ -442,7 +442,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "You can't change what you are, so don't try. Just keep your hexes and your stink outside my stall and we'll get along well enough." },
     },
     spite = {
-      { id = "sp1", text = "I think you'd drop the first blade I sold you the moment something bit back. I'd not trust you to hold a shield in a line." },
+      { id = "sp1", text = "Sell you a blade? You'd drop it the moment something bit back. I'd not trust you to hold a shield in a line." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think the Warchief is too generous with who he calls Horde, and you're the proof of it. Now get away from my axes." },
     },
     _gated = {

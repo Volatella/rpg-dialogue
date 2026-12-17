@@ -103,7 +103,7 @@ P:NPC {
     mg_tabetha = {
       lines = { { id = "mgt_default", text = "She's the finest maker of wands alive outside Dalaran, and she lives in a swamp so that nobody can ask her to sit on a committee. Go west of Theramore, past the Stonemaul ruins, and when she tells you to be quiet, be quiet, because she'll be in the middle of something that matters." } },
       choices = {
-        { text = "Why does a mage need a wand at all?", next = "mg_wand" },
+        { text = "What good is a wand to a mage who can cast?", next = "mg_wand" },
         { text = "I'll go when I'm ready.", next = "BACK" },
       },
     },
@@ -191,7 +191,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I'd call them powerful beyond anything Dalaran ever dreamed, and power without restraint burns the world as well as the student. Your ancestors learned that lesson at a cost we can only read about, and I'd sooner learn it from books." } },
       choices = {
         { text = "Then keep your chains on the books, Master Dumas.", next = "BACK", reply = "They'll stay on, and gladly. Your ancestors taught us that lesson, though we were slow to learn it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Fear of power is its own trap. Knowledge should be free.", next = "BACK", reply = "Your ancestors said the same, and the sea swallowed their city. I'll keep the chains.", fx = { align = { order = -1 } } },
+        { text = "Fear of power is its own trap. Knowledge should be free.", next = "BACK", reply = "Your ancestors tried that, and the sea swallowed their city. I'll keep the chains.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -288,7 +288,7 @@ P:NPC {
         { text = "The Kirin Tor sent the High Order to Stormwind's mages.", next = "skyborne", when = { race = "Skyborne" } },
         { text = "Gnomeregan's mages need a new home, Master Dumas.", next = "gnome", when = { race = "Gnome", class = "MAGE" } },
         { text = "Does the Sanctum know what goes on under the Lamb?", next = "lamb", when = { class = "WARLOCK" } },
-        { text = "Why chain the books, Master Dumas?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Chains on the books, Master Dumas? Are they that dangerous?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Should a warrior fear magic, Master Dumas?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Is there magic in the wild, Master Dumas?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Is faith a discipline like your magic, Master Dumas?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -503,7 +503,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not as you are, no. We had our magisters and our Sunwell, and we lost much of both, so I would not dismiss any path that might heal." } },
       choices = {
-        { text = "Every path that heals deserves respect, Elsharin.", next = "BACK", reply = "They do, and I'm glad to hear a {class} say it. Quel'Thalas could use more healing.", fx = { align = { light = 1 } } },
+        { text = "Every path that heals deserves respect, Elsharin.", next = "BACK", reply = "Good to hear a {class} say it. Quel'Thalas could use more healing.", fx = { align = { light = 1 } } },
         { text = "Some paths lead nowhere. Choose with care.", next = "BACK", reply = "I've walked a few of those myself, to my cost. I'll be careful.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -522,7 +522,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every spring, and every spring I let them, because a student who learns the city's alleys learns caution faster than any lesson of mine. They come back with cut purses and humbled pride, and then they listen." } },
       choices = {
         { text = "You should keep them in. The alleys aren't a classroom.", next = "BACK", reply = "Perhaps, but they'd find the alleys anyway. Better they learn while I'm still watching.", fx = { align = { order = 1 } } },
-        { text = "Let them roam. The streets teach what books can't.", next = "BACK", reply = "They do, and some of my best students learned more in a week of alleys than a year of books.", fx = { align = { order = -1 } } },
+        { text = "Let them roam. The streets teach what books can't.", next = "BACK", reply = "Some of my best students learned more in a week of alleys than a year of books.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -610,7 +610,7 @@ P:NPC {
         { text = "Your apprentices look like a handful.", next = "apprentices" },
         { text = "I'd welcome your advice on my practice, Elsharin.", next = "practise", when = { class = "MAGE" } },
         { text = "My people came from the Highborne too, long ago.", next = "skyborne", when = { race = "Skyborne" } },
-        { text = "Why do high elves tread so carefully around the kaldorei, Elsharin?", next = "kaldorei", when = { race = "NightElf" } },
+        { text = "Is there old trouble between your people and the kaldorei, Elsharin?", next = "kaldorei", when = { race = "NightElf" } },
         { text = "Do you teach gnomes differently?", next = "gnome", when = { race = "Gnome", class = "MAGE" } },
         { text = "The other teachers here seem a clever lot.", next = "others" },
         { text = "I'd wager your apprentices try to sneak out sometimes.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -694,7 +694,7 @@ P:NPC {
       big = true,
       lines = { { id = "kaldorei_l", text = "Ten thousand years is a long time to nurse a quarrel. Your people exiled mine, once, for loving magic too much, and mine have never quite forgiven it, nor quite admitted we deserved some of it. I'd rather be careful than repeat that argument in a human city." } },
       choices = {
-        { text = "The exile was just. Magic nearly ended the world.", next = "BACK", reply = "It was, and I'll say so in front of my own people. We nearly did.", fx = { align = { order = 1 } } },
+        { text = "The exile was just. Magic nearly ended the world.", next = "BACK", reply = "Just, and I'll say so in front of my own people. We nearly did.", fx = { align = { order = 1 } } },
         { text = "It was long ago. We can let it go.", next = "BACK", reply = "That's generous, and I'll try. It's easier for those who don't live as long as we do.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Do you still love magic too much?", next = "kaldorei_love" },
       },
@@ -920,7 +920,7 @@ P:NPC {
       choices = {
         { text = "Teach me.", next = "BUSINESS", when = { class = "MAGE", minLevel = 40 } },
         { text = "A portal must be a difficult thing to hold open.", next = "how" },
-        { text = "Why so sure I couldn't learn it?", next = "acuity" },
+        { text = "You don't think I could learn it?", next = "acuity" },
         { text = "Could a thief ever make use of your portals?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Have you ever sent warriors through a portal, Larimaine?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "A portal must frighten an animal, Larimaine.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -1007,7 +1007,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They did, my friend, because power seeks power, and the spirits are slow and fussy while demons are quick. I merely note what history shows." } },
       choices = {
         { text = "I'll keep to slow and honest power, thank you.", next = "BACK", reply = "You'll live longer and achieve less, and I'll not say which I'd choose.", fx = { align = { order = 1 } } },
-        { text = "History favours the bold. I'll remember that.", next = "BACK", reply = "It does, and the bold also fill most of the footnotes about explosions. Remember that part too, my friend.", fx = { align = { order = -1 } } },
+        { text = "History favours the bold. I'll remember that.", next = "BACK", reply = "History also fills most of its footnotes about explosions with the bold. Remember that part too, my friend.", fx = { align = { order = -1 } } },
         { text = "Let's leave history alone.", next = "BACK" },
       },
     },
@@ -1109,7 +1109,7 @@ P:NPC {
         { text = "You do the cellar's dirty work, don't you?", next = "dirty", when = { class = "WARLOCK" } },
         { text = "The Defias stole books from this cellar. Did you get them back?", next = "tomes", when = { class = "WARLOCK", minLevel = 15 } },
         { text = "Does SI:7 watch the Lamb's cellar?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why does Master Dumas tolerate you down here?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "How does Master Dumas put up with you down here?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What would the Black Claw want with a warrior?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "My pet smells something down here, Zardeth.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What keeps me from turning this cellar out, Zardeth?", next = "xapala", when = { class = "PALADIN" } },
@@ -1316,7 +1316,7 @@ P:NPC {
       lines = { { id = "urm_default", text = "It differs in one place only, and it's the place that matters: when you lose your grip, your fire goes out, and when I lose mine, something steps through and doesn't go home. Dumas teaches his students to fear power, and I teach mine to fear themselves, and I know which lesson lasts longer." } },
       choices = {
         { text = "A warlock earns mastery over demons through discipline and study.", next = "BACK", reply = "Correct, and the ones who forget it are the ones the demons eat first.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Bargain away a little more of yourself and the power comes faster.", next = "BACK", reply = "It does, until there's nothing left of you to bargain with, and then it's the demon's turn.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Bargain away a little more of yourself and the power comes faster.", next = "BACK", reply = "Faster, until there's nothing left of you to bargain with, and then it's the demon's turn.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll keep my fire, and your doors can stay shut.", next = "BACK", reply = "A sensible arrangement, and one the Sanctum has kept with me for years. Go back up the stairs with my blessing, such as it is.", fx = { align = { light = 1 } } },
         { text = "Perhaps the Sanctum ought to teach your sort of fear.", next = "BACK", reply = "Perhaps it should, but Dumas would sooner eat his book than admit a cellar taught him anything.", fx = { align = { light = -1 } } },
         { text = "Have you ever taught a mage who came downstairs?", next = "ur_mg2" },
@@ -1337,7 +1337,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think anything that relies on another's goodwill is fragile. The elements may refuse you, but my power answers when I call, and I'd ask you to think about which of us sleeps better." } },
+      lines = { { id = "xdsham_default", text = "Anything that relies on another's goodwill is fragile. The elements may refuse you, but my power answers when I call, and I'd ask you to think about which of us sleeps better." } },
       choices = {
         { text = "Goodwill freely given is stronger than anything forced.", next = "BACK", reply = "Goodwill can be withdrawn at any moment, and force can't, and that's the whole of the difference between us.", fx = { align = { order = 1 } } },
         { text = "You're right. Power that answers is worth having.", next = "BACK", reply = "At last, someone with sense. Come back when you want to learn how it's done.", fx = { align = { order = -1 } } },
@@ -1375,7 +1375,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Listen closely and you might hear it. The things beyond this world are drawn to steel that has tasted blood, and they like to whisper to it. Most warriors are deaf to it, which makes them restful company down here." } },
       choices = {
-        { text = "Nothing whispers to my blade. My will is my own.", next = "BACK", reply = "Every warrior says so before they hear it, and I hope you're the exception.", fx = { align = { light = 1 } } },
+        { text = "Nothing whispers to my blade. My will is my own.", next = "BACK", reply = "Until the first night it does. I hope you're the exception.", fx = { align = { light = 1 } } },
         { text = "If a blade sings of power, I'd listen.", next = "BACK", reply = "Listen, then, and learn, and perhaps you'll survive it, though few do.", fx = { align = { light = -1 } } },
         { text = "I'll keep my sword quiet. What else?", next = "BACK" },
       },
@@ -1396,7 +1396,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Fear is for those who don't study their footing, and I study mine every night. Your faith asks you to trust what you can't see, while I insist on seeing everything, and I'd ask which of us is the braver." } },
       choices = {
-        { text = "Trusting what you can't see is the hardest courage there is.", next = "BACK", reply = "It is, and I don't mock it. I simply prefer to see the floor before I walk on it.", fx = { align = { light = 1 } } },
+        { text = "Trusting what you can't see is the hardest courage there is.", next = "BACK", reply = "I don't mock it. I simply prefer to see the floor before I walk on it.", fx = { align = { light = 1 } } },
         { text = "Perhaps you are. Blind faith is no virtue.", next = "BACK", reply = "It isn't, and I'm glad a priest can admit it, because most can't.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll leave that for my prayers.", next = "BACK" },
       },
@@ -1405,7 +1405,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Close this cellar, and see what happens. Those who want this power will find it in the woods, alone and badly taught. I teach discipline to people who would otherwise learn without it, and that's the worse danger by far." } },
       choices = {
-        { text = "Dark power taught well is still dark power, Ursula.", next = "BACK", reply = "It is, and I've never pretended otherwise, but taught badly it's a plague.", fx = { align = { light = 1 } } },
+        { text = "Dark power taught well is still dark power, Ursula.", next = "BACK", reply = "I've never pretended otherwise, but taught badly it's a plague.", fx = { align = { light = 1 } } },
         { text = "Perhaps you're right. Better taught here than wild in the woods.", next = "BACK", reply = "Shut this cellar and you'll have warlocks in every barn in Elwynn, and the Cathedral knows it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "We'll come back to that.", next = "BACK" },
       },
@@ -1447,12 +1447,12 @@ P:NPC {
         { text = "I came down here to stop being afraid.", next = "afraid", when = { class = "WARLOCK", race = "Human" } },
         { text = "Gnomeregan's warlocks were stronger than you think.", next = "gnome", when = { race = "Gnome", class = "WARLOCK" } },
         { text = "You don't seem fond of Gakin.", next = "gakin" },
-        { text = "Why would SI:7 care what you teach?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Doesn't it bother you that SI:7 watches what you teach?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Stricter than the Sanctum's? How so?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Why would my sword sing down here, Ursula?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do warlocks envy a hunter's bond, Ursula?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you ever fear where your path leads, Ursula?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why should a paladin leave you in peace, Ursula?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What would happen if a paladin closed this cellar, Ursula?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you think a druid could ever be corrupted, Ursula?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do you think shamanism makes a person weak, Ursula?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "A mage's discipline can't be so different from yours, Ursula.", next = "ur_mg1", when = { class = "MAGE" } },
@@ -1544,7 +1544,7 @@ P:NPC {
         { id = "ban_enslave", when = { minLevel = 30 }, text = "Banish, yes, and Enslave Demon after it, which is the same lesson turned inside out. Banish puts a demon out of the world, while Enslave takes one that belongs to someone else and makes it yours, until it remembers it isn't." },
       },
       choices = {
-        { text = "Why does banishing teach control?", next = "banish_why" },
+        { text = "How does banishing teach control?", next = "banish_why" },
         { text = "What happens when an enslaved demon breaks free?", next = "banish_free", when = { minLevel = 30 } },
         { text = "Back to the other lessons.", next = "BACK" },
       },
@@ -1809,7 +1809,7 @@ P:NPC {
       lines = { { id = "gr_default", text = "It's a book of instructions, really, that a warlock reads aloud to their demon, and the demon learns a new spell, grudgingly. Imps learn fire, voidwalkers learn to suffer for you, and succubi learn things I won't describe in company." } },
       choices = {
         { text = "Binding demons is an abomination.", next = "BACK", reply = "Some say so, and I understand why, but I just think the books are fascinating.", fx = { align = { light = 1 } } },
-        { text = "A tool's a tool, whatever it's made of.", next = "BACK", reply = "It is, though some tools bite, and the trick is knowing which.", fx = { align = { light = -1 } } },
+        { text = "A tool's a tool, whatever it's made of.", next = "BACK", reply = "Some tools bite, though, and the trick is knowing which.", fx = { align = { light = -1 } } },
         { text = "Who writes them?", next = "grimoire_who" },
       },
     },
@@ -1843,7 +1843,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the clever ones need the tightest leash.", next = "BACK", reply = "Ursula says so, and she's very rarely wrong, which is terribly annoying of her.", fx = { align = { order = 1 } } },
-        { text = "Clever servants are worth a little risk.", next = "BACK", reply = "I think so too, though I'd never say it in front of Ursula, and I'd keep it from your succubus.", fx = { align = { order = -1 } } },
+        { text = "Clever servants are worth a little risk.", next = "BACK", reply = "Quite right, though I'd never say it in front of Ursula, and I'd keep it from your succubus.", fx = { align = { order = -1 } } },
         { text = "How did you measure that?", next = "catalog" },
       },
     },

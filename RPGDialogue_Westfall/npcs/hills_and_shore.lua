@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "I'll pay for my drink, honest as stone.", next = "BACK", reply = "An honest drinker, as rare as a dry day in Westfall, and I'll pour with a smile for the coin when ye call!", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll take one the next time you look away.", next = "BACK", reply = "Then I'll count my barrels with both of my eyes, and ye'll find the old dwarf is more watchful than wise!", fx = { align = { honor = -1 } } },
-        { text = "Why brew all the way out here?", next = "why" },
+        { text = "What brought a brewer all the way out here?", next = "why" },
       },
     },
     xmage = {
@@ -291,7 +291,7 @@ P:NPC {
       choices = {
         { text = "Fire settles murlocs, Kriggon. Let it work.", next = "BACK", reply = "It'd settle my nets too, and my boat, I reckon. I'll stick with my oar.", fx = { align = { light = -1 } } },
         { text = "I'll keep my companion well away from your nets.", next = "BACK", reply = "I'd thank you for that, and so would my nets. They've been mended enough this year.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Why do you stay on this shore?", next = "stay" },
+        { text = "What keeps you on this shore?", next = "stay" },
       },
     },
     xapriest = {
@@ -299,7 +299,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "When something washes up, I bury it above the tideline and say what my father used to say, which isn't much. The sea's taken plenty off this coast, so I'd be glad of someone who knew the proper words." } },
       choices = {
         { text = "I'll say proper words for them all, Kriggon.", next = "BACK", reply = "That's more than my father ever had, and I'd be grateful. The ones up on the bluff have waited long enough.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The sea keeps what it takes. Leave it be.", next = "BACK", reply = "It does, and I'll keep burying what it gives back. Somebody has to.", fx = { align = { light = -1 } } },
+        { text = "The sea keeps what it takes. Leave it be.", next = "BACK", reply = "I'll keep burying what it gives back. Somebody has to.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -60,7 +60,7 @@ P:NPC {
           text = "They're saying the Mill's couriers carried something nasty out to Arathi, and someone stopped them. I'd have stopped them a good deal further back, at the river, with a hook." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Tide's turning, and I want my lines out before it does." },
+        { id = "h_again", text = "Tide's turning, and I want my lines out before it does." },
         { id = "h_again2", text = "I'm listening. Fish won't mind." },
         { id = "h_again_warlock", when = { class = "WARLOCK" }, text = "Something else? Quickly, if you please, and keep your hands where I can see them." },
       },
@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "Some of them fight the Scourge harder than we do.", next = "forsaken_defend", fx = { align = { light = 1 }, npcFlag = { set = { "hm_millfriend" } } } },
         { text = "You're right. Burn the Mill and everything in it.", next = "forsaken_burn", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Why are you so sure they'll come?", next = "road" },
+        { text = "What makes you so sure they'll come?", next = "road" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
         { id = "h_again_orc", when = { race = "Orc" }, text = "More questions, orc? Very well, but I'll answer them standing behind the counter." },
       },
       choices = {
-        { text = "Why the cold eye for orcs?", next = "orcs" },
+        { text = "There's a coldness when you look at orcs. Is there a story?", next = "orcs" },
         { text = "You were from Southshore?", next = "home" },
         { text = "How do you find Tarren Mill?", next = "town" },
         { text = "Say it to my face, then. What did my people do?", next = "xorc", when = { race = "Orc" } },

@@ -99,7 +99,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about Daewyn.", next = "daewyn" },
-        { text = "Why does a dwarf keep a forge in Redridge?", next = "redridge" },
+        { text = "A dwarven forge, all the way out in Redridge?", next = "redridge" },
         { text = "The guards here seem better armoured than most.", next = "guards" },
         { text = "I found your brother. I'm so sorry.", next = "grief", when = { questDone = TODO_QUEST("Fallen in the Fen") } },
         { text = "I need my armour seen to.", next = "BUSINESS" },
@@ -161,7 +161,7 @@ P:NPC {
         { id = "e3_girdles_l0", text = "Sword belts an' armour girdles for the guard, every one cracked at the buckle where the leather met the iron an' the rain got in. Clyde Ranthal sends me the leather, an' I put the iron on, an' between us the guard keeps its trousers up." },
       },
       choices = {
-        { text = "Why does the buckle always crack?", next = "e3_girdles2" },
+        { text = "What keeps cracking the buckle?", next = "e3_girdles2" },
         { text = "A guard needs his belt, aye.", next = "BACK" },
       },
     },

@@ -58,7 +58,7 @@ P:NPC {
         { id = "h_again3", text = "Dun Baldar's no' goin' anywhere, lad, an' neither am I." },
       },
       choices = {
-        { text = "Why is Ironforge fighting for this valley?", next = "claim" },
+        { text = "I'd have thought Ironforge had troubles enough at home.", next = "claim" },
         { text = "Tell me about the Frostwolves and Drek'Thar.", next = "enemy" },
         { text = "How is the line held, General?", next = "defense" },
         { text = "This hall must have stood a long time.", next = "hall" },
@@ -96,7 +96,7 @@ P:NPC {
         { id = "cp_default", text = "Any price? I've written too many letters tae widows in Dun Morogh tae say that lightly. It's worth a great deal, an' we're payin' it, an' I'd have ye think about what yer own share might be." },
       },
       choices = {
-        { text = "The King commands it. We hold the valley, whatever it costs.", next = "BACK", reply = "Spoken like a Stormpike, an' I'll hold ye tae it when the wolves come over the ridge.", fx = { align = { order = 1 } } },
+        { text = "The King commands it. We hold the valley, whatever it costs.", next = "BACK", reply = "That's a Stormpike talkin', an' I'll hold ye tae it when the wolves come over the ridge.", fx = { align = { order = 1 } } },
         { text = "No relic is worth a dwarf's life. Fight for the soldiers instead.", next = "BACK", reply = "Hmph. Ye'd make a poor courtier an' a decent sergeant, an' I'll take a sergeant any day.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, General.", next = "BACK" },
       },
@@ -242,7 +242,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "Ye cannae, no' while ye wear the Horde's colours. Come up the valley again an' I'll settle it the other way." },
     },
     spite = {
-      { id = "sp1", text = "I think ye're a sellsword who'd change sides for an extra pouch o' silver, an' the Frostwolves are welcome tae ye." },
+      { id = "sp1", text = "Ye're a sellsword who'd change sides for an extra pouch o' silver, an' the Frostwolves are welcome tae ye." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think ye're one o' Drek'Thar's dogs, an' I'll see yer head on the bridge before the snow melts." },
     },
     knows = { { id = "tp_knows", text = "I know this valley, its mines an' its enemies better than any dwarf alive. Ask." } },
@@ -420,7 +420,7 @@ P:NPC {
 
     dying = {
       lines = {
-        { id = "dy_default", text = "It is, and you'll get back up at the graveyard and do it again, which is more than most soldiers in history could say. That's no excuse for carelessness, mind." },
+        { id = "dy_default", text = "A great deal of dying, and you'll get back up at the graveyard and do it again, which is more than most soldiers in history could say. That's no excuse for carelessness, mind." },
       },
       choices = {
         { text = "I have another question for you, Commander.", next = "BACK" },
@@ -430,7 +430,7 @@ P:NPC {
     },
     graveyards_horde = {
       lines = {
-        { id = "gh_default", text = "They do, and that's why a graveyard is worth fighting over twice: once to take it, and once to keep their dead from rising on it. Snowfall's changed hands more often than I can count, so don't trust a flag there for long." },
+        { id = "gh_default", text = "Same as ours, and that's why a graveyard is worth fighting over twice: once to take it, and once to keep their dead from rising on it. Snowfall's changed hands more often than I can count, so don't trust a flag there for long." },
       },
       choices = {
         { text = "How do you keep one, then?", next = "graveyards_hold" },
@@ -514,7 +514,7 @@ P:NPC {
     },
     sqm_best3 = {
       lines = {
-        { id = "sqm_best3_1", text = "They do, though ye'll no' hear the General say it in a speech. Mind, Murgot swears his plate's what keeps the lads alive, an' I let him think so, since he's a terrible temper when he's crossed." },
+        { id = "sqm_best3_1", text = "Two pairs it is, an' wool socks win more o' this war than ye'll hear the General say in a speech. Mind, Murgot swears his plate's what keeps the lads alive, an' I let him think so, since he's a terrible temper when he's crossed." },
       },
       choices = {
         { text = "Your secret's safe. Something else.", next = "BACK" },
@@ -1104,7 +1104,7 @@ P:NPC {
       choices = {
         { text = "Who is Ivus the Forest Lord?", next = "ivus" },
         { text = "What are the storm crystals?", next = "crystals" },
-        { text = "Why does a druid fight for dwarves?", next = "why" },
+        { text = "A druid fighting for dwarves?", next = "why" },
         { text = "I walk the Dream's path too, Arch Druid.", next = "druid", when = { class = "DRUID" } },
         { text = "The dwarves don't seem to understand you.", next = "ren_dw1" },
         { text = "What does this valley look like in peace?", next = "ren_pea1" },
@@ -1134,7 +1134,7 @@ P:NPC {
     ivus_danger = {
       big = true,
       lines = {
-        { id = "id_default", text = "It is, and I do not do it gladly, for an ancient is not a weapon. But the Frostwolves have already woken the Ice Lord, and I will not let the cold walk unopposed." },
+        { id = "id_default", text = "Very, and I do not do it gladly, for an ancient is not a weapon. But the Frostwolves have already woken the Ice Lord, and I will not let the cold walk unopposed." },
       },
       choices = {
         { text = "The forest should not be bent to war at all.", next = "BACK", reply = "Malfurion would agree with you, and perhaps one day so will I.", fx = { align = { light = 1 } } },
@@ -1318,7 +1318,7 @@ P:NPC {
     },
     du_ta_break = {
       lines = {
-        { id = "dutb_default", narr = "He shakes his head slowly.", text = "Spoken like me da. It works, aye, mostly. But a ram that obeys out o' fear will run the first time somethin' scarier comes along, an' there's plenty scarier than me in this valley." },
+        { id = "dutb_default", narr = "He shakes his head slowly.", text = "Ye sound like me da. It works, mostly. But a ram that obeys out o' fear will run the first time somethin' scarier comes along, an' there's plenty scarier than me in this valley." },
       },
       choices = {
         { text = "Fair point.", next = "BACK" },
@@ -1453,7 +1453,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, soldier, while my boots are on the ground an' the bird's no' restless." },
       },
       choices = {
-        { text = "Why do you want the Frostwolf commanders' medals?", next = "ic_medals" },
+        { text = "Medals from the Frostwolf commanders? Proof of what?", next = "ic_medals" },
         { text = "How did you end up a prisoner?", next = "prisoner" },
         { text = "Why commanders' medals?", next = "medals" },
         { text = "What's it like, flying a gryphon?", next = "flying" },
@@ -1617,7 +1617,7 @@ P:NPC {
   start = "hello",
   nodes = {
     q7_gryph = {
-      lines = { { id = "q7_gryph_l", text = "It is, an' they never let us forget it. The Guard bought hatchlings off Aerie Peak at a price that'd make a goblin blush, an' every Wildhammer who's seen me ride says I sit a gryphon like a sack o' ore." } },
+      lines = { { id = "q7_gryph_l", text = "Wildhammer business, an' they never let us forget it. The Guard bought hatchlings off Aerie Peak at a price that'd make a goblin blush, an' every Wildhammer who's seen me ride says I sit a gryphon like a sack o' ore." } },
       choices = {
         { text = "Are they right about that?", next = "q7_gryph2" },
         { text = "Never mind the Wildhammer. Something else.", next = "BACK" },
@@ -1640,7 +1640,7 @@ P:NPC {
     q7_wind2 = {
       lines = { { id = "q7_wind2_l", text = "Then I'd have a hard choice, an' I've made it both ways before. So tell me, soldier, since ye might be ridin' wi' me one day: would ye go up?" } },
       choices = {
-        { text = "Orders are orders. I'd fly and trust the General.", next = "BACK", reply = "Spoken like a Guardsman. I'll make sure ye've a warm cloak, then.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders. I'd fly and trust the General.", next = "BACK", reply = "Good lad. I'll make sure ye've a warm cloak, then.", fx = { align = { order = 1 } } },
         { text = "I'd ground the flight and argue about it after.", next = "BACK", reply = "Ha! An' Vanndar would shout at ye till spring, but ye'd be alive tae hear it.", fx = { align = { order = -1 } } },
         { text = "I'd rather not find out.", next = "BACK" },
       },
@@ -1675,7 +1675,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you end up in a Frostwolf cell?", next = "capture" },
-        { text = "Why lieutenants' medals?", next = "medals" },
+        { text = "Lieutenants? Not commanders?", next = "medals" },
         { text = "What do you think of the other commanders?", next = "others" },
         { text = "I'll hold you to that flight, Wing Commander.", next = "gnome_flight", when = { race = "Gnome" } },
         { text = "What will you do once the war's over?", next = "w2_after" },
@@ -1696,7 +1696,7 @@ P:NPC {
     },
     capture_reckless = {
       lines = {
-        { id = "cr_default", text = "It was, an' the General said so at some length. But that wolf rider's no' ridin' anymore, so I'd call it a draw." },
+        { id = "cr_default", text = "The General said so at some length. But that wolf rider's no' ridin' anymore, so I'd call it a draw." },
       },
       choices = {
         { text = "Was one rider worth your capture?", next = "capture_worth" },
@@ -1843,7 +1843,7 @@ P:NPC {
         { id = "h_again2", text = "Say what you came to say, and make it brief." },
       },
       choices = {
-        { text = "Why target common soldiers instead of their officers?", next = "vi_common" },
+        { text = "Common soldiers, rather than their officers?", next = "vi_common" },
         { text = "What's your plan, Wing Commander?", next = "plan" },
         { text = "Why soldiers' medals?", next = "medals" },
         { text = "The Wildhammer and the Stormpike fight together?", next = "wildhammer" },
@@ -1918,7 +1918,7 @@ P:NPC {
       },
       choices = {
         { text = "Winning matters. Strike however you can.", next = "BACK", reply = "Exactly, and you would make a fine strategist.", fx = { align = { honor = -1 } } },
-        { text = "Even in war, we should face our enemy.", next = "BACK", reply = "Spoken like a true knight. I'll keep that in mind, though I'll keep flying, too.", fx = { align = { honor = 1 } } },
+        { text = "Even in war, we should face our enemy.", next = "BACK", reply = "Very noble. I'll keep that in mind, though I'll keep flying, too.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
@@ -1944,7 +1944,7 @@ P:NPC {
     },
     medals_coin = {
       lines = {
-        { id = "mc_default", text = "I do, and I'd sooner be called cold than careless. A merchant who loses count goes broke, and a wing commander who loses count sends his riders into arrows that weren't supposed to be there." },
+        { id = "mc_default", text = "Like a miser, and I'd sooner be called cold than careless. A merchant who loses count goes broke, and a wing commander who loses count sends his riders into arrows that weren't supposed to be there." },
       },
       choices = {
         { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
@@ -1969,7 +1969,7 @@ P:NPC {
     },
     rogue = {
       lines = {
-        { id = "ro_default", text = "You'll understand why I like having you on the ground, {class}. The Frostwolves watch the sky now that they know about us, and while they're watching it, they aren't watching the shadows behind their towers." },
+        { id = "ro_default", text = "That's why I like having you on the ground, {class}. The Frostwolves watch the sky now that they know about us, and while they're watching it, they aren't watching the shadows behind their towers." },
       },
       choices = {
         { text = "Point me at a tower, then.", next = "BACK", reply = "Tower Point. Light the flag while they're looking up, and I'll do the rest." },
@@ -2043,7 +2043,7 @@ P:NPC {
       choices = {
         { text = "Tell me of the Frostwolf Clan.", next = "clan" },
         { text = "You knew Thrall when he was young?", next = "thrall" },
-        { text = "Why do the Stormpike want this valley?", next = "stormpike" },
+        { text = "Is it the valley's iron the Stormpike want?", next = "stormpike" },
         { text = "How do you see, Elder?", next = "blind" },
         { text = "What must be done to hold the valley?", next = "orders" },
         { text = "Teach me of the spirits, Elder.", next = "shaman", when = { class = "SHAMAN" } },
@@ -2359,7 +2359,7 @@ P:NPC {
       lines = { { id = "xdr_default", text = "That is the plan, and it has been the plan for many winters. Some warriors say we should take Dun Baldar and leave nothing standing, and the elders say we should only take back what is ours." } },
       choices = {
         { text = "Burn Dun Baldar. Leave them nothing.", next = "BACK", reply = "The warriors would cheer you. Drek'Thar would frown.", fx = { align = { honor = -1 } } },
-        { text = "Take back the valley, no more.", next = "BACK", reply = "Spoken like an elder. The clan needs both kinds of voice, I suppose.", fx = { align = { honor = 1 } } },
+        { text = "Take back the valley, no more.", next = "BACK", reply = "Elders always say so. The clan needs both kinds of voice, I suppose.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2871,7 +2871,7 @@ P:NPC {
     lok_danger = {
       big = true,
       lines = {
-        { id = "ld_default", text = "It is, and I do not do it lightly. But the Stormpike have their druid and her ancient, and the clan will not face the forest without the winter at its side." },
+        { id = "ld_default", text = "I know, and I do not do it lightly. But the Stormpike have their druid and her ancient, and the clan will not face the forest without the winter at its side." },
       },
       choices = {
         { text = "The spirits should be left to rest.", next = "BACK", reply = "Perhaps they should, and they will rest again when the dwarves leave.", fx = { align = { light = 1 } } },
@@ -2973,7 +2973,7 @@ P:NPC {
     },
     jot_pup3 = {
       lines = {
-        { id = "jot_pup3_1", text = "They do, and I leave meat outside the gate when I see them, though the other handlers laugh at me. A wolf that was once clan is always clan, whether it carries a rider or not." },
+        { id = "jot_pup3_1", text = "Always, and I leave meat outside the gate when I see them, though the other handlers laugh at me. A wolf that was once clan is always clan, whether it carries a rider or not." },
       },
       choices = {
         { text = "That's a good rule. Something else.", next = "BACK" },
@@ -2981,7 +2981,7 @@ P:NPC {
     },
     jot_har1 = {
       lines = {
-        { id = "jot_har1_1", text = "They are, for every strap must be cut and stitched and oiled by hand, and a bad stitch means a rider on the ground. I make each harness to fit one wolf only, and I know every wolf in the keep by the size of its chest." },
+        { id = "jot_har1_1", text = "Every strap must be cut and stitched and oiled by hand, and a bad stitch means a rider on the ground. I make each harness to fit one wolf only, and I know every wolf in the keep by the size of its chest." },
       },
       choices = {
         { text = "Do you ride yourself?", next = "jot_har2" },
@@ -3009,7 +3009,7 @@ P:NPC {
         { id = "h_again2", text = "One more question, and then go and hunt while there is light." },
       },
       choices = {
-        { text = "Why ram hides?", next = "hides" },
+        { text = "Ram hides, for a wolf's harness?", next = "hides" },
         { text = "Tell me about the Wolf Riders.", next = "riders" },
         { text = "The Stormpike ride those rams.", next = "rams" },
         { text = "I can hunt rams easily.", next = "hunter", when = { class = "HUNTER" } },
@@ -3048,7 +3048,7 @@ P:NPC {
     riders_killed = {
       big = true,
       lines = {
-        { id = "rk_default", text = "They do, and I remember each one. But we kill their rams, so we are even in that, at least." },
+        { id = "rk_default", text = "And I remember each one. But we kill their rams, so we are even in that, at least." },
       },
       choices = {
         { text = "The beasts are innocent. Spare them when you can.", next = "BACK", reply = "Fair words, but war is not fair, and the rams will not thank you for them.", fx = { align = { honor = 1 } } },
@@ -3059,7 +3059,7 @@ P:NPC {
 
     rams = {
       lines = {
-        { id = "ra_default", text = "They do, and that is why we take the hides. Every ram we skin is one fewer for the Stormpike Ram Riders." },
+        { id = "ra_default", text = "That is why we take the hides. Every ram we skin is one fewer for the Stormpike Ram Riders." },
       },
       choices = { { text = "Let me ask you about something else, Jotek.", next = "BACK" } },
     },
@@ -3111,7 +3111,7 @@ P:NPC {
     },
     w2_cell2 = {
       lines = {
-        { id = "w2_cell2_l", text = "They do, and it makes them very angry. An angry dwarf aims badly. That is the one thing the cell taught me that I can use, and I am grateful to the Stormpike for the lesson." },
+        { id = "w2_cell2_l", text = "Every note, and it makes them very angry. An angry dwarf aims badly. That is the one thing the cell taught me that I can use, and I am grateful to the Stormpike for the lesson." },
       },
       choices = {
         { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
@@ -3148,7 +3148,7 @@ P:NPC {
         { id = "h_again2", text = "Keep it short, and then go to the field. I have spent enough of my life sitting still." },
       },
       choices = {
-        { text = "Why feed your wind riders the flesh of dead dwarves?", next = "gu_flesh" },
+        { text = "You feed your wind riders on dead dwarves?", next = "gu_flesh" },
         { text = "How were you captured?", next = "captured" },
         { text = "Why soldiers' flesh?", next = "flesh" },
         { text = "What are the war riders?", next = "riders" },
@@ -3191,7 +3191,7 @@ P:NPC {
     },
     gu_fl_war = {
       lines = {
-        { id = "gufw_default", narr = "He grins, showing his tusks.", text = "Spoken like a grunt of the old Horde. Drek'Thar would scold you for it, but my riders would cheer. Bring me the flesh, and we'll see who cheers louder." },
+        { id = "gufw_default", narr = "He grins, showing his tusks.", text = "You talk like a grunt of the old Horde. Drek'Thar would scold you for it, but my riders would cheer. Bring me the flesh, and we'll see who cheers louder." },
       },
       choices = {
         { text = "I'll bring it.", next = "BACK", fx = { affinity = 1 } },
@@ -3258,7 +3258,7 @@ P:NPC {
     },
     flesh_grim = {
       lines = {
-        { id = "fg_default", text = "It is, and I do not ask you to enjoy it. But the dwarves fed my riders to their guns, so I feel no shame in feeding the dwarves to my riders." },
+        { id = "fg_default", text = "Grim, and I do not ask you to enjoy it. But the dwarves fed my riders to their guns, so I feel no shame in feeding the dwarves to my riders." },
       },
       choices = {
         { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
@@ -3278,7 +3278,7 @@ P:NPC {
         { id = "os_default", text = "Fly or die, {class}; the dwarves taught us that. Their gryphons hunted our wolf riders on every open field, and a wolf cannot bite what it cannot reach." },
       },
       choices = {
-        { text = "The wolves are still the clan's heart.", next = "BACK", reply = "They are, and I would never say otherwise in front of Drek'Thar." },
+        { text = "The wolves are still the clan's heart.", next = "BACK", reply = "I would never say otherwise in front of Drek'Thar." },
         { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
@@ -3315,7 +3315,7 @@ P:NPC {
     q7_wyv = {
       lines = { { id = "q7_wyv_l", text = "She came over the sea from Durotar as a hatchling, and she has hated the snow every day since. A wyvern is a creature of hot wind and red rock, so I wrap her wings in hides at night and she bites me for it in the morning." } },
       choices = {
-        { text = "Why bring a desert beast to the mountains?", next = "q7_wyv2" },
+        { text = "A desert beast, up in these mountains?", next = "q7_wyv2" },
         { text = "I'll leave her be. Something else.", next = "BACK" },
       },
     },
@@ -3550,7 +3550,7 @@ P:NPC {
         { id = "h_again2", text = "Ha! More questions?" },
       },
       choices = {
-        { text = "Why commanders' flesh?", next = "commanders" },
+        { text = "What makes commanders' flesh worth more?", next = "commanders" },
         { text = "The dwarves held you in Dun Baldar?", next = "baldar" },
         { text = "You seem to enjoy this war.", next = "enjoy" },
         { text = "I'll shout louder than you when we charge.", next = "warrior", when = { class = "WARRIOR" } },
@@ -3722,7 +3722,7 @@ P:NPC {
         { id = "h_again2", text = "Quietly, if you would; my ears are tuned to the treeline, not to conversation." },
       },
       choices = {
-        { text = "Why would Darnassus pay for troll trophies?", next = "b1" },
+        { text = "What does Darnassus want with troll trophies?", next = "b1" },
         { text = "Why is a night elf fighting with dwarves?", next = "b2" },
         { text = "Where do the best hunts lie?", next = "b3" },
         { text = "I am Kaldorei too, sister. Elune guide your arrows.", next = "b4", when = { race = "NightElf" } },
@@ -3873,13 +3873,13 @@ P:NPC {
         { id = "h_default", key = true, text = "Dirk Swindle, bounty hunter, reliable trader, and loyal son of Gnomeregan! I pay for proof that the Horde has lost a few soldiers, and the tauren make for very large proof indeed." },
       },
       again = {
-        { id = "h_again1", text = "Anything else? Time is money, you know." },
+        { id = "h_again1", text = "Time is money, you know, so spend it wisely." },
         { id = "h_again2", text = "Yes, yes, what is it now? Speak up; I've three ledgers open and none of them agrees with the others." },
       },
       choices = {
         { text = "You buy tauren hooves?", next = "b1" },
         { text = "Your name is Swindle. Should I trust you?", next = "b2" },
-        { text = "Why are you so far from Gnomeregan?", next = "b3" },
+        { text = "You're a long way from Gnomeregan, aren't you?", next = "b3" },
         { text = "A fellow gnome! How's business, cousin?", next = "b4", when = { race = "Gnome" } },
         { text = "Who actually buys the trophies from you?", next = "w2_buyers" },
         { text = "What do you make of Athramanis?", next = "q7_ath" },
@@ -4044,7 +4044,7 @@ P:NPC {
     b1 = {
       lines = { { id = "b1_d", text = "The Frostwolf wing commanders ride their great wyverns an' rain fire on our soldiers. Bring down Guse, Jeztor, or Mulverick, an' bring me their medals as proof." } },
       choices = {
-        { text = "Why do their medals matter?", next = "b1_1" },
+        { text = "What do their medals prove?", next = "b1_1" },
         { text = "They're soldiers too. Let's take them alive if we can.", next = "BACK", reply = "Alive? Ye're a softer sort than I thought, but I'll no' argue wi' a captured commander.", fx = { align = { honor = 1 } } },
         { text = "Bring them down hard and leave nothing standing.", next = "BACK", reply = "Aye, that's the spirit I like tae hear!", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -4155,7 +4155,7 @@ P:NPC {
     q7_war2 = {
       lines = { { id = "q7_war2_l", text = "I believed so, then, with all the conviction of the living. Now Terenas is dead by his son's hand and his kingdom is ours, so I ask you instead, since you still have a pulse to be certain with." } },
       choices = {
-        { text = "A traitor kingdom had to be broken. Terenas kept the peace.", next = "BACK", reply = "Spoken like a loyal subject of a king who no longer exists. I envy your certainty.", fx = { align = { order = 1 } } },
+        { text = "A traitor kingdom had to be broken. Terenas kept the peace.", next = "BACK", reply = "A loyal subject of a king who no longer exists. I envy your certainty.", fx = { align = { order = 1 } } },
         { text = "Terenas broke Alterac to take its land. Kings are all the same.", next = "BACK", reply = "Cynical, and probably correct. The Dark Lady would like you.", fx = { align = { order = -1 } } },
         { text = "It was before my time.", next = "BACK" },
       },
@@ -4187,7 +4187,7 @@ P:NPC {
       },
       choices = {
         { text = "You have a brother among the Alliance?", next = "b1" },
-        { text = "Why do you need human bones?", next = "b2" },
+        { text = "Human bones? What are they for?", next = "b2" },
         { text = "What is Tower Point like?", next = "b3" },
         { text = "A fellow Forsaken. How fares the Dark Lady's war?", next = "b4", when = { race = "Scourge" } },
         { text = "What was your life in Lordaeron like?", next = "w2_life" },
@@ -4345,7 +4345,7 @@ P:NPC {
         { text = "What's it like serving in Dun Baldar?", next = "b3" },
         { text = "A fellow dwarf! How goes the clan?", next = "b4", when = { race = "Dwarf" } },
         { text = "Have you killed many orcs yourself?", next = "w2_count" },
-        { text = "Why do the Stormpike keep apart from Ironforge?", next = "q7_clan" },
+        { text = "Do the Stormpike keep apart from Ironforge?", next = "q7_clan" },
         { text = "You never did get that axe back, did you?", next = "q7_axe" },
         { text = "That's all for now.", next = "END" },
       },
@@ -4498,7 +4498,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the plan of attack?", next = "b1" },
-        { text = "Why does Stormwind fight here?", next = "b2" },
+        { text = "Stormwind is a long way from this valley, isn't it?", next = "b2" },
         { text = "How long have you been a soldier?", next = "b3" },
         { text = "I'm a paladin, Field Marshal. The Light is with us.", next = "b4", when = { class = "PALADIN" } },
         { text = "What's the hardest order you've given?", next = "w2_order" },
@@ -4612,7 +4612,7 @@ P:NPC {
       },
     },
     q7_pups = {
-      lines = { { id = "q7_pups_l", text = "They are, and they are not ready, though they think they are. In the spring they will meet their riders, and each one will pick a warrior or pick no one at all." } },
+      lines = { { id = "q7_pups_l", text = "Half grown and not ready, though they think they are. In the spring they will meet their riders, and each one will pick a warrior or pick no one at all." } },
       choices = {
         { text = "Could a pup choose an outsider?", next = "q7_pups2", when = { faction = "Horde" } },
         { text = "I'll let them sleep. Something else.", next = "BACK" },
@@ -4665,7 +4665,7 @@ P:NPC {
       lines = { { id = "b1_d", text = "With patience, and with a collar the wolf can respect. A frost wolf is not a dog; it chooses its rider, and it chooses only once." } },
       choices = {
         { text = "What happens if a wolf refuses?", next = "b1_1" },
-        { text = "The wolves are tools of war. Break them if you must.", next = "BACK", reply = "Spoken like a fool. A broken wolf is worthless.", fx = { align = { light = -1 } } },
+        { text = "The wolves are tools of war. Break them if you must.", next = "BACK", reply = "Only a fool says that. A broken wolf is worthless.", fx = { align = { light = -1 } } },
         { text = "The wolves are our kin. Treat them with respect.", next = "BACK", reply = "Yes. That is the Frostwolf way.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -4754,7 +4754,7 @@ P:NPC {
     q7_harn = {
       lines = { { id = "q7_harn_l", text = "The old women of the village, who were riders themselves before their knees gave out. They cut ram hide into straps, soak them in snow-melt and rub them with wolf fat, and a harness they make will outlast the rider who wears it." } },
       choices = {
-        { text = "Why not use the wolf's own hide?", next = "q7_harn2" },
+        { text = "Wouldn't the wolf's own hide serve?", next = "q7_harn2" },
         { text = "I'll bring more hides. Something else.", next = "BACK" },
       },
     },
@@ -5268,7 +5268,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the Darkspear want?", next = "b1" },
-        { text = "Why is a troll fighting in the snow?", next = "b2" },
+        { text = "A troll, fighting in the snow?", next = "b2" },
         { text = "How do you hunt here?", next = "b3" },
         { text = "I'm Darkspear too, mon. Da loa be with us.", next = "b4", when = { race = "Troll" } },
         { text = "What does Najak do with da heads, mon?", next = "w2_heads" },
@@ -5280,7 +5280,7 @@ P:NPC {
     b1 = {
       lines = { { id = "b1_d", text = "Da Darkspear want da night elves to know dey not welcome in dis valley. Bring Najak proof of da kaldorei you kill, an' Sen'jin's people reward you." } },
       choices = {
-        { text = "Why the night elves?", next = "b1_1" },
+        { text = "The night elves especially?", next = "b1_1" },
         { text = "They earned it. Count every one.", next = "BACK", reply = "Ha! Dat da spirit, mon!", fx = { align = { light = -1 } } },
         { text = "I'll fight them, but I'll leave the dead in peace.", next = "BACK", reply = "Soft heart, mon. Da loa might like dat, though.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -5425,7 +5425,7 @@ P:NPC {
       choices = {
         { text = "What does Magatha want to learn?", next = "b1" },
         { text = "What bounty do you offer?", next = "b2" },
-        { text = "Why do the Grimtotem fight for the Horde?", next = "b3" },
+        { text = "The Grimtotem fight for the Horde now?", next = "b3" },
         { text = "I'm a tauren. Cairne leads our people.", next = "b4", when = { race = "Tauren" } },
         { text = "What have you learned of the dwarves so far?", next = "w2_dwarves" },
         { text = "What have you learned of the Frostwolves?", next = "q7_orcs" },
@@ -5577,7 +5577,7 @@ P:NPC {
         { id = "h_again2", text = "Aye? Speak up over the bleatin'." },
       },
       choices = {
-        { text = "Why wolf hides?", next = "b1" },
+        { text = "What do you need wolf hides for?", next = "b1" },
         { text = "How do you ride a ram?", next = "b2" },
         { text = "What do the riders do in battle?", next = "b3" },
         { text = "I'm a dwarf. I was born on a ram.", next = "b4", when = { race = "Dwarf" } },
@@ -5887,7 +5887,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the plan of attack?", next = "b1" },
-        { text = "Why does the Horde fight here?", next = "b2" },
+        { text = "Tell me what the Horde wants in this valley.", next = "b2" },
         { text = "How long have you been a warrior?", next = "b3" },
         { text = "I'm a warrior too, Warmaster. Point me at them.", next = "b4", when = { class = "WARRIOR" } },
         { text = "What do the horns sound like when the attack starts?", next = "w2_horns" },
@@ -5994,7 +5994,7 @@ P:NPC {
       },
     },
     q7_name2 = {
-      lines = { { id = "q7_name2_l", text = "I do, because every orc in the village knows I did not fall that day. A name you earn is better than a name you are given, and my mother's name for me was too soft to carry into battle." } },
+      lines = { { id = "q7_name2_l", text = "Every orc in the village knows I did not fall that day. A name you earn is better than a name you are given, and my mother's name for me was too soft to carry into battle." } },
       choices = {
         { text = "What was it?", next = "BACK", reply = "Ask me again when you have killed a hundred dwarves, and perhaps I will tell you." },
         { text = "Fair enough. Let's talk of something else.", next = "BACK" },
@@ -6003,7 +6003,7 @@ P:NPC {
     q7_axe = {
       lines = { { id = "q7_axe_l", text = "Every night, by the fire in the village. Smith Regzar says I will grind it down to a knife before the war is over, and I tell him to make me a new one from dwarven iron when it happens." } },
       choices = {
-        { text = "Why keep an old axe at all?", next = "q7_axe2" },
+        { text = "There must be a reason you keep that old axe.", next = "q7_axe2" },
         { text = "Sharp axe, sharp sergeant. Something else.", next = "BACK" },
       },
     },
@@ -6040,7 +6040,7 @@ P:NPC {
         { id = "h_again2", text = "Hurry it up. There are beards waiting for my axe." },
       },
       choices = {
-        { text = "Why do you hate the dwarves so much?", next = "b1" },
+        { text = "Where does all that hatred for the dwarves come from?", next = "b1" },
         { text = "How do you fight dwarves?", next = "b2" },
         { text = "What do you think of Drek'Thar?", next = "b3" },
         { text = "I'm an orc, sister. Lok'tar ogar!", next = "b4", when = { race = "Orc" } },
@@ -6145,7 +6145,7 @@ P:NPC {
     q7_beams = {
       lines = { { id = "q7_beams_l", text = "No, an' ye've a good eye for spottin' it. The kobolds dug Coldtooth long before any o' us came, an' they shore a tunnel the way a drunk stacks mugs, so every week I'm replacin' another beam wi' timber hauled down from Dun Baldar." } },
       choices = {
-        { text = "Why not dig your own shafts instead?", next = "q7_beams2" },
+        { text = "Wouldn't your own shafts be safer?", next = "q7_beams2" },
         { text = "I'll mind my head. Something else.", next = "BACK" },
       },
     },
@@ -6403,7 +6403,7 @@ P:NPC {
         { id = "y_y_drink", text = "Some say a soldier ought tae drink before battle, for the courage. Others say it's what gets them killed. I sell the ale, so I'll nae pretend I'm neutral. What's yer view?" },
       },
       choices = {
-        { text = "A sober soldier lives longer. Ration it.", next = "BACK", reply = "Spoken like Vanndar himself. Fine, fine, I'll ration it.", fx = { align = { order = 1 } } },
+        { text = "A sober soldier lives longer. Ration it.", next = "BACK", reply = "Ye sound like Vanndar himself. Fine, fine, I'll ration it.", fx = { align = { order = 1 } } },
         { text = "Let them drink. A man should face death merry.", next = "BACK", reply = "Ha! That's the spirit, an' the spirits! Another round for this one.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -6494,7 +6494,7 @@ P:NPC {
     q7_bridge = {
       lines = { { id = "q7_bridge_l", text = "Aye, for it's the only road in that doesnae mean climbin' a cliff. Every Frostwolf push ends on that bridge, an' I've seen the snow on it go red more times than I'd care tae count." } },
       choices = {
-        { text = "Why not bring it down?", next = "q7_bridge2" },
+        { text = "Couldn't the bridge be brought down?", next = "q7_bridge2" },
         { text = "I'll stand on it when they come. Something else.", next = "BACK" },
       },
     },
@@ -6765,7 +6765,7 @@ P:NPC {
         { id = "h_again2", text = "The grove can spare a little more time." },
       },
       choices = {
-        { text = "Why do druids fight here?", next = "b1" },
+        { text = "Druids, fighting in this valley?", next = "b1" },
         { text = "What is Renferal like?", next = "b2" },
         { text = "Why did you come to Alterac?", next = "y_who" },
         { text = "You're far from home.", next = "y_far" },
@@ -6939,7 +6939,7 @@ P:NPC {
         { id = "h_again2", text = "I've one eye on the door, but the other's yours." },
       },
       choices = {
-        { text = "Why do the marshals matter?", next = "b1" },
+        { text = "Do the four marshals really matter so much?", next = "b1" },
         { text = "Do you fight with the General often?", next = "b2" },
         { text = "Tell me about the north bunker.", next = "y_bunker" },
         { text = "What's General Vanndar like?", next = "y_vanndar" },
@@ -7099,7 +7099,7 @@ P:NPC {
         { id = "y_y_right", text = "The wolves say the valley's theirs because they were exiled here. We say it's ours because our grandsires dug it first. I've heard both sides shout it, an' I stand at the door either way. What's yer mind?" },
       },
       choices = {
-        { text = "The Stormpike claim is older. The valley is ours by right.", next = "BACK", reply = "Spoken like a true Stormpike! The hills remember who dug them first.", fx = { align = { order = 1 } } },
+        { text = "The Stormpike claim is older. The valley is ours by right.", next = "BACK", reply = "A true Stormpike! The hills remember who dug them first.", fx = { align = { order = 1 } } },
         { text = "Both claims are just. We should talk before we fight.", next = "BACK", reply = "Talk? Wi' wolves? Ye've a kind heart, soldier, an' it'll get ye a spear in it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -7291,7 +7291,7 @@ P:NPC {
         { text = "What supplies do you keep?", next = "b2" },
         { text = "Where are you from, Gaelden?", next = "y_aerie" },
         { text = "What's in all these crates?", next = "y_crates" },
-        { text = "Why don't Wildhammer serve Ironforge?", next = "y_rift" },
+        { text = "Is it true the Wildhammer won't serve Ironforge?", next = "y_rift" },
         { text = "Should the clans forget their old feud?", next = "y_feud" },
         { text = "I'm a dwarf of Ironforge.", next = "BACK", when = { race = "Dwarf" }, reply = "Ach, a Bronzebeard. Well, I'll forgive ye, seein' as ye came all this way." },
         { text = "How do you keep gryphon riders fed?", next = "w2_feed" },
@@ -7383,7 +7383,7 @@ P:NPC {
       },
     },
     q7_wolfgoods2 = {
-      lines = { { id = "q7_wolfgoods2_l", text = "I do, an' I copied it, an' now every pack I sell is stitched the orc way. Dinnae tell Svalbrad, for he'd tell the whole bunker an' I'd never hear the end o' it." } },
+      lines = { { id = "q7_wolfgoods2_l", text = "Admire it? I copied it, an' now every pack I sell is stitched the orc way. Dinnae tell Svalbrad, for he'd tell the whole bunker an' I'd never hear the end o' it." } },
       choices = {
         { text = "Good work is good work, whoever does it.", next = "BACK", reply = "Aye, I tell myself the same when I'm threadin' the needle." },
         { text = "Let's talk of something else.", next = "BACK" },
@@ -7585,7 +7585,7 @@ P:NPC {
         { id = "y_y_hist", text = "My cousin Jonivera an' I came up together. Our family's traded in Ironforge for generations, an' when the Guard called for merchants, we drew lots. I lost, so here I am." },
       },
       choices = {
-        { text = "Good cloth and leather deserve an honest weight and price.", next = "BACK", reply = "They do, an' I weigh mine on Jonivera's scales, which are honest tae the ounce.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Good cloth and leather deserve an honest weight and price.", next = "BACK", reply = "An' I weigh mine on Jonivera's scales, which are honest tae the ounce.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the moth-eaten bolts to the green recruits.", next = "BACK", reply = "An' then they freeze in the pass wi' holes in their cloaks. No' on my conscience.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you ever go home?", next = "y_home" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -7712,7 +7712,7 @@ P:NPC {
     q7_mages = {
       lines = { { id = "q7_mages_l", text = "Arcane powder by the sackful, an' runes o' teleportation, for a mage who's caught out on the Field o' Strife wants a quick way home. Captain Stonehearth buys a dozen runes a month an' I've never once seen her use one." } },
       choices = {
-        { text = "Why buy them if she never uses them?", next = "q7_mages2" },
+        { text = "She buys runes she never uses?", next = "q7_mages2" },
         { text = "Mages and their habits. Something else.", next = "BACK" },
       },
     },
@@ -8146,7 +8146,7 @@ P:NPC {
         { id = "y_y_terms", text = "I've heard the shamans of the Frostwolves speak of peace, once, under a flag of truce. Vanndar wouldn't hear of it. What would you do, soldier, if you had the choice?" },
       },
       choices = {
-        { text = "Hold the line. The Horde would never honour terms.", next = "BACK", reply = "Vanndar said the same, and maybe he's right. Hold it is.", fx = { align = { order = 1 } } },
+        { text = "Hold the line. The Horde would never honour terms.", next = "BACK", reply = "Maybe you're right. Hold it is, then, and I'll stop wondering.", fx = { align = { order = 1 } } },
         { text = "Seek terms. Enough soldiers have died in this snow.", next = "BACK", reply = "I'd like to believe that would work. Keep that thought; we may need it someday.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -8258,7 +8258,7 @@ P:NPC {
     q7_dead2 = {
       lines = { { id = "q7_dead2_l", text = "I've thought about it more than I should. He was a good officer and a decent man, and now he's something else wearing his face. Tell me honestly, soldier, what you think I ought to do." } },
       choices = {
-        { text = "Put him to rest. The man you knew would want that.", next = "BACK", reply = "I tell myself so. I hope my hand believes it when the time comes.", fx = { align = { light = 1 } } },
+        { text = "Put him to rest. The man you knew would want that.", next = "BACK", reply = "I know it. I hope my hand believes it when the time comes.", fx = { align = { light = 1 } } },
         { text = "He's an enemy now. Kill him like any other.", next = "BACK", reply = "Cold advice, and probably the kind that keeps a soldier alive.", fx = { align = { light = -1 } } },
         { text = "I can't answer that for you.", next = "BACK" },
       },
@@ -8338,7 +8338,7 @@ P:NPC {
         { text = "Why is a human serving here?", next = "b1" },
         { text = "What should I watch for near your post?", next = "b2" },
         { text = "How did you end up in the Stormpike Guard?", next = "y_hist" },
-        { text = "Why does Stonehearth Outpost matter?", next = "y_post" },
+        { text = "What happens if Stonehearth Outpost falls?", next = "y_post" },
         { text = "What worries you most?", next = "y_worry" },
         { text = "Should we fight on, or seek terms?", next = "y_terms" },
         { text = "Someone of your kind, in a dwarf army?", next = "BACK", when = { race = "Human" }, reply = "I served Lordaeron once, and I miss her every day. Alterac is the closest I come to home." },
@@ -8512,7 +8512,7 @@ P:NPC {
         { text = "Why is a night elf so far north?", next = "b1" },
         { text = "What should I watch for near your post?", next = "b2" },
         { text = "How did you end up in the Stormpike Guard?", next = "y_hist" },
-        { text = "Why does Icewing Bunker matter?", next = "y_post" },
+        { text = "How much does Icewing Bunker matter?", next = "y_post" },
         { text = "What worries you most?", next = "y_worry" },
         { text = "Should we fight on, or seek terms?", next = "y_terms" },
         { text = "Someone of your kind, in a dwarf army?", next = "BACK", when = { race = "NightElf" }, reply = "I am far from the forests of Ashenvale, but the Horde are the same Horde wherever I find them." },
@@ -8687,7 +8687,7 @@ P:NPC {
         { text = "Where are you from?", next = "b1" },
         { text = "What should I watch for near your post?", next = "b2" },
         { text = "How did you end up in the Stormpike Guard?", next = "y_hist" },
-        { text = "Why does Stonehearth Bunker matter?", next = "y_post" },
+        { text = "What does Stonehearth Bunker guard?", next = "y_post" },
         { text = "What worries you most?", next = "y_worry" },
         { text = "Should we fight on, or seek terms?", next = "y_terms" },
         { text = "Someone of your kind, in a dwarf army?", next = "BACK", when = { race = "Human" }, reply = "Stromgarde gave me my sword, and the Stormpike gave me a reason to keep using it." },
@@ -8867,7 +8867,7 @@ P:NPC {
         { text = "I fight from the shadows too.", next = "BACK", when = { class = "ROGUE" }, reply = "Then ye'll do fine wi' us. Bring yer own knives, we're short." },
         { text = "What did they teach you in the Ironforge barracks?", next = "w2_drill" },
         { text = "Those boots of yours look brand new.", next = "q7_boots" },
-        { text = "Why the commandos, and not the wall?", next = "q7_why" },
+        { text = "How did you end up a commando, not on the wall?", next = "q7_why" },
         { text = "That's all for now.", next = "END" },
       },
     },
@@ -9557,7 +9557,7 @@ P:NPC {
       },
       choices = {
         { text = "What news is there?", next = "b1" },
-        { text = "Why does the Guard need a herald?", next = "b2" },
+        { text = "Does the Guard really need a herald?", next = "b2" },
         { text = "How did you become a herald?", next = "y_who" },
         { text = "What's the worst news you've shouted?", next = "y_bad" },
         { text = "Do you ever soften the news?", next = "y_lie" },
@@ -9732,7 +9732,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the troggs.", next = "b1" },
-        { text = "Why does Irondeep matter?", next = "b2" },
+        { text = "Is Irondeep worth all the blood?", next = "b2" },
         { text = "How did you come to Irondeep?", next = "y_who" },
         { text = "Who holds Irondeep when you don't?", next = "y_keetar" },
         { text = "What's under the mine?", next = "y_deep" },
@@ -9820,7 +9820,7 @@ P:NPC {
       },
     },
     q7_snow = {
-      lines = { { id = "q7_snow_l", text = "It does, and I feel none of its cold, though I remember what cold was. I stand a little to one side of the world, where the valley looks very different than it does to you." } },
+      lines = { { id = "q7_snow_l", text = "I feel none of its cold, though I remember what cold was. I stand a little to one side of the world, where the valley looks very different than it does to you." } },
       choices = {
         { text = "What does it look like from there?", next = "q7_snow2" },
         { text = "I'd rather not know. Something else.", next = "BACK" },
@@ -9902,7 +9902,7 @@ P:NPC {
         { id = "h_again2", text = "The Light holds you here a little longer." },
       },
       choices = {
-        { text = "Why do you send us back?", next = "b1" },
+        { text = "What do you send us back for?", next = "b1" },
         { text = "What is it like, beyond?", next = "b2" },
         { text = "Who were you, before this?", next = "y_who" },
         { text = "Do you ever grow tired?", next = "y_tired" },
@@ -9991,7 +9991,7 @@ P:NPC {
       },
     },
     q7_dead = {
-      lines = { { id = "q7_dead_l", text = "They do, and the clan is still deciding what it thinks of them. The dead commander at Tower Point holds his walls better than most orcs would, but he does not eat, and warriors do not trust a man who does not eat." } },
+      lines = { { id = "q7_dead_l", text = "A dead man, yes, and the clan is still deciding what it thinks of him. The dead commander at Tower Point holds his walls better than most orcs would, but he does not eat, and warriors do not trust a man who does not eat." } },
       choices = {
         { text = "Do you trust him?", next = "q7_dead2" },
         { text = "I trust the Dark Lady's people.", next = "q7_dead2", when = { race = "Scourge" } },
@@ -10077,7 +10077,7 @@ P:NPC {
         { id = "h_again2", text = "The graveyard is quiet for now. Tell me what you need." },
       },
       choices = {
-        { text = "Why does the graveyard matter?", next = "b1" },
+        { text = "Tell me about this graveyard.", next = "b1" },
         { text = "You look like you have seen many battles.", next = "b2" },
         { text = "How did you come to the Frostwolves?", next = "y_who" },
         { text = "What's it like, watching the dead return?", next = "y_dead" },
@@ -10251,7 +10251,7 @@ P:NPC {
         { id = "h_again2", text = "Drek'Thar's tower stands. I can spare you a moment." },
       },
       choices = {
-        { text = "Why do the warmasters matter?", next = "b1" },
+        { text = "What if a warmaster falls?", next = "b1" },
         { text = "What do you think of Drek'Thar?", next = "b2" },
         { text = "Tell me about your tower.", next = "y_tower" },
         { text = "What does an oath to Drek'Thar mean?", next = "y_oath" },
@@ -10340,7 +10340,7 @@ P:NPC {
       },
     },
     q7_wind = {
-      lines = { { id = "q7_wind_l", text = "It does, and it is my best sentry. It carries the sound of the cliff up to the tower, so I hear iron spikes biting stone long before I see who is hammering them." } },
+      lines = { { id = "q7_wind_l", text = "Anything but a gryphon, and it is my best sentry. It carries the sound of the cliff up to the tower, so I hear iron spikes biting stone long before I see who is hammering them." } },
       choices = {
         { text = "You can hear them over the wind?", next = "q7_wind2" },
         { text = "I'll listen for it. Something else.", next = "BACK" },
@@ -10599,7 +10599,7 @@ P:NPC {
         { id = "h_again2", text = "Iceblood is cold, so be brief." },
       },
       choices = {
-        { text = "Why do the warmasters matter?", next = "b1" },
+        { text = "Do the warmasters matter so much?", next = "b1" },
         { text = "What do you think of Drek'Thar?", next = "b2" },
         { text = "Tell me about your tower.", next = "y_tower" },
         { text = "What does an oath to Drek'Thar mean?", next = "y_oath" },
@@ -10780,7 +10780,7 @@ P:NPC {
         { text = "What happens if the tower falls?", next = "y_fall" },
         { text = "Should a warmaster ever retreat?", next = "y_retreat" },
         { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "The clan's own blood. Hold Tower Point, {g:brother|sister}, and let none of our dead be shot as they rise." },
-        { text = "Why does the road to the graveyard matter so much?", next = "w2_road" },
+        { text = "Is the road to the graveyard really worth all this?", next = "w2_road" },
         { text = "What do you think of Commander Philips, the Forsaken?", next = "q7_philips" },
         { text = "These stair steps are worn deep already.", next = "q7_stair" },
         { text = "That's all for now.", next = "END" },
@@ -10864,7 +10864,7 @@ P:NPC {
     q7_axe = {
       lines = { { id = "q7_axe_l", text = "It is the first axe Regzar ever made, in the exile, from iron we pulled out of a dwarven cart in the snow. It is ugly and it is heavy, and it killed eleven Stormpike before my hands grew too slow." } },
       choices = {
-        { text = "Why did he give it to you?", next = "q7_axe2" },
+        { text = "What made him give it to you?", next = "q7_axe2" },
         { text = "An axe with a history. Something else.", next = "BACK" },
       },
     },
@@ -11457,7 +11457,7 @@ P:NPC {
         { id = "y_y_stance", text = "The shamans say poison is a coward's weapon. The warriors say a dead dwarf is a dead dwarf. Which is right?" },
       },
       choices = {
-        { text = "Poison has no honour. Fight face to face.", next = "BACK", reply = "Spoken like a shaman's student. I respect that, though I disagree.", fx = { align = { honor = 1 } } },
+        { text = "Poison has no honour. Fight face to face.", next = "BACK", reply = "Your shaman taught you that, I'd wager. I respect it, though I disagree.", fx = { align = { honor = 1 } } },
         { text = "Victory matters more than how it's won.", next = "BACK", reply = "Yes. The dwarves do not care how they kill us, either.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -11820,7 +11820,7 @@ P:NPC {
         { id = "h_again2", text = "Irondeep can spare me a moment. What do you want?" },
       },
       choices = {
-        { text = "Why take the dwarves' mine?", next = "b1" },
+        { text = "Is the dwarves' mine worth taking?", next = "b1" },
         { text = "Is it hard to hold the mine?", next = "b2" },
         { text = "Where did you learn to mine?", next = "y_who" },
         { text = "Who holds Irondeep when you don't?", next = "y_umi" },
@@ -11998,7 +11998,7 @@ P:NPC {
         { text = "How did you earn the name Swiftcut?", next = "b2" },
         { text = "Where did you learn your blades?", next = "y_who" },
         { text = "Who holds Coldtooth when you don't?", next = "y_aggi" },
-        { text = "Why does Coldtooth matter?", next = "y_close" },
+        { text = "Is Coldtooth worth holding, with such poor ore?", next = "y_close" },
         { text = "Have you ever spared a foe?", next = "y_spare" },
         { text = "I'm quick with a blade too.", next = "BACK", when = { class = "ROGUE" }, reply = "Then prove it. Cut ten candle-heads before I do, and I will buy you a drink." },
         { text = "What happened the time you spared Aggi?", next = "w2_aggi" },
@@ -12344,7 +12344,7 @@ P:NPC {
         { id = "h_again2", text = "If you have more, give it to me now; the cold shortens my patience." },
       },
       choices = {
-        { text = "Why serve the Horde?", next = "b1" },
+        { text = "How did you come to serve the Horde?", next = "b1" },
         { text = "What was your old regiment?", next = "b2" },
         { text = "What was your old regiment?", next = "y_reg" },
         { text = "Why do the Forsaken fight here?", next = "y_why" },
@@ -12352,7 +12352,7 @@ P:NPC {
         { text = "Do you hate the living?", next = "y_hate" },
         { text = "I was once Lordaeron's too.", next = "BACK", when = { race = "Scourge" }, reply = "You know what it is to wear an old uniform over new bones. We are the Dark Lady's now." },
         { text = "How do you look after Grummus?", next = "w2_grummus" },
-        { text = "Why are you posted outside the garrison, not in it?", next = "q7_outside" },
+        { text = "You're posted outside the garrison, not in it?", next = "q7_outside" },
         { text = "Grummus hums a Lordaeron marching song.", next = "q7_song" },
         { text = "That's all for now.", next = "END" },
       },
@@ -12433,7 +12433,7 @@ P:NPC {
       },
     },
     q7_cmdo = {
-      lines = { { id = "q7_cmdo_l", text = "They do, and their champion is the best raider in this valley who is not a Frostwolf. He hit the Relief Hut in a blizzard, and I was there, and I have been hunting him since." } },
+      lines = { { id = "q7_cmdo_l", text = "Close enough, and their champion is the best raider in this valley who is not a Frostwolf. He hit the Relief Hut in a blizzard, and I was there, and I have been hunting him since." } },
       choices = {
         { text = "Have you ever caught him?", next = "q7_cmdo2" },
         { text = "A worthy foe. Something else.", next = "BACK" },
@@ -12659,7 +12659,7 @@ P:NPC {
         { id = "y_y_worth", text = "Some nights I wonder. Then I think o' the wolves holdin' it, an' sellin' the ore tae their own smiths, an' I stop wonderin'. What do ye think, soldier? Should we hold it at any cost?" },
       },
       choices = {
-        { text = "Hold it. Ground given up is never won back.", next = "BACK", reply = "Spoken like a Stormpike! Ye'll fit right in down here.", fx = { align = { order = 1 } } },
+        { text = "Hold it. Ground given up is never won back.", next = "BACK", reply = "Ye'll fit right in down here!", fx = { align = { order = 1 } } },
         { text = "No mine is worth a whole company of lives.", next = "BACK", reply = "Aye, well. Say that tae the Commander, nae me. But I'll nae say ye're wrong.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -12674,7 +12674,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you take Coldtooth Mine?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "Who decided the mines were worth all this?", next = "b2" },
         { text = "How long have you fought for this mine?", next = "y_long" },
         { text = "What's actually in the mine worth dying for?", next = "y_ore" },
         { text = "What are the kobolds like down there?", next = "y_foe" },
@@ -12909,7 +12909,7 @@ P:NPC {
     },
     w2_champ2 = {
       lines = {
-        { id = "w2_champ2_l", text = "They do, an' it's heavier than the badge. Every raid I lead, the young ones watch what I do an' do the same. If I hesitate, they hesitate. So I dinnae, an' I make my peace wi' it after, in the dark, where they cannae see." },
+        { id = "w2_champ2_l", text = "Heavier than the badge, they do. Every raid I lead, the young ones watch what I do an' do the same. If I hesitate, they hesitate. So I dinnae, an' I make my peace wi' it after, in the dark, where they cannae see." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -12980,7 +12980,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you take Coldtooth Mine?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "How much hangs on the mines?", next = "b2" },
         { text = "How long have you fought for this mine?", next = "y_long" },
         { text = "What's actually in the mine worth dying for?", next = "y_ore" },
         { text = "What are the kobolds like down there?", next = "y_foe" },
@@ -13135,7 +13135,7 @@ P:NPC {
         { text = "What does a surveyor do?", next = "b1" },
         { text = "Why do the mines matter?", next = "b2" },
         { text = "How long have you fought in the mines?", next = "y_long" },
-        { text = "Why does the clan need this ore?", next = "y_ore" },
+        { text = "What does the clan do with this ore?", next = "y_ore" },
         { text = "What lives in the deep shafts?", next = "y_foe" },
         { text = "Is the mine worth the blood?", next = "y_worth" },
         { text = "Lok'tar. I have fought in tunnels before.", next = "BACK", when = { race = "Orc" }, reply = "Lok'tar. Strike first and talk after, and stay at my left." },
@@ -13286,7 +13286,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a surveyor do?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "There must be a reason the mines matter so much.", next = "b2" },
         { text = "How long have you fought in the mines?", next = "y_long" },
         { text = "Why does the clan need this ore?", next = "y_ore" },
         { text = "What lives in the deep shafts?", next = "y_foe" },
@@ -13441,7 +13441,7 @@ P:NPC {
         { text = "What does a surveyor do?", next = "b1" },
         { text = "Why do the mines matter?", next = "b2" },
         { text = "How long have you fought in the mines?", next = "y_long" },
-        { text = "Why does the clan need this ore?", next = "y_ore" },
+        { text = "Is the ore that badly needed?", next = "y_ore" },
         { text = "What lives in the deep shafts?", next = "y_foe" },
         { text = "Is the mine worth the blood?", next = "y_worth" },
         { text = "Lok'tar. I have fought in tunnels before.", next = "BACK", when = { race = "Orc" }, reply = "The rule is the same down there: strike first, talk after. Stay at my left, and do as I do." },
@@ -13577,7 +13577,7 @@ P:NPC {
         { id = "y_y_worth", text = "The elders say a clan that loses its hills will soon lose its village. I have dragged many brothers out of Irondeep, and some of them were still breathing. Tell me your mind, warrior." },
       },
       choices = {
-        { text = "Every stone of Alterac belongs to the Frostwolves. Hold it.", next = "BACK", reply = "Yes. The clan says so, and so do I.", fx = { align = { order = 1 } } },
+        { text = "Every stone of Alterac belongs to the Frostwolves. Hold it.", next = "BACK", reply = "Every stone, and every vein under it. We hold.", fx = { align = { order = 1 } } },
         { text = "Let the mine go. Brothers matter more than ore.", next = "BACK", reply = "Perhaps. Keep it from the Warmasters' ears, but I have thought it too.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -13592,7 +13592,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you take Irondeep Mine?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "How much do the mines decide?", next = "b2" },
         { text = "How long have you fought in the mines?", next = "y_long" },
         { text = "Why does the clan need this ore?", next = "y_ore" },
         { text = "What lives in the deep shafts?", next = "y_foe" },
@@ -13747,7 +13747,7 @@ P:NPC {
         { text = "How do you take Irondeep Mine?", next = "b1" },
         { text = "Why do the mines matter?", next = "b2" },
         { text = "How long have you fought in the mines?", next = "y_long" },
-        { text = "Why does the clan need this ore?", next = "y_ore" },
+        { text = "What does the clan need the ore for?", next = "y_ore" },
         { text = "What lives in the deep shafts?", next = "y_foe" },
         { text = "Is the mine worth the blood?", next = "y_worth" },
         { text = "Lok'tar. I have fought in tunnels before.", next = "BACK", when = { race = "Orc" }, reply = "Then strike first, and stay at my left; my right eye is not what it was." },
@@ -13898,7 +13898,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you take Irondeep Mine?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "What hangs on holding the mines?", next = "b2" },
         { text = "How long have you fought in the mines?", next = "y_long" },
         { text = "Why does the clan need this ore?", next = "y_ore" },
         { text = "What lives in the deep shafts?", next = "y_foe" },
@@ -14204,7 +14204,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a surveyor do?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "Is the mine really worth so much to the Guard?", next = "b2" },
         { text = "How long have you fought for this mine?", next = "y_long" },
         { text = "What's actually in the mine worth dying for?", next = "y_ore" },
         { text = "What are the troggs like down there?", next = "y_foe" },
@@ -14357,7 +14357,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a surveyor do?", next = "b1" },
-        { text = "Why do the mines matter?", next = "b2" },
+        { text = "How much rides on the mines?", next = "b2" },
         { text = "How long have you fought for this mine?", next = "y_long" },
         { text = "What's actually in the mine worth dying for?", next = "y_ore" },
         { text = "What are the troggs like down there?", next = "y_foe" },

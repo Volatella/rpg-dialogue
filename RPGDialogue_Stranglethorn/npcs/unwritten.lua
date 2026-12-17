@@ -93,7 +93,7 @@ P:NPC {
         { text = "What does the All-Seeing fear?", next = "yfear" },
         { text = "A Darkspear seeks your counsel, elder.", next = "BACK", when = { race = "Troll" }, reply = "Den sit, cousin. De Darkspear be small, but de Zandalar remember dat your tribe never bowed to Hakkar." },
         { text = "How do the bones speak to you, seer?", next = "w8_bone" },
-        { text = "Why did the Zandalar choose Yojamba Isle?", next = "x7_isle" },
+        { text = "What drew the Zandalar to Yojamba Isle?", next = "x7_isle" },
         { text = "Who else of the Zandalar is here with you?", next = "x7_kin" },
         { text = "I'll go to Zul'Gurub.", next = "END" },
       },
@@ -200,7 +200,7 @@ P:NPC {
     x7_seer2 = {
       lines = { { id = "x7_seer2_l", text = "Like a stone left in de sun, but dey have been in de dark for a thousand years. A Hakkari coin should be cold as a grave, and de ones you bring me now are warm as a hand, and dat is all de vision I need." } },
       choices = {
-        { text = "Then the danger is real.", next = "BACK", reply = "It is, friend. Bring me what you find, and I will tell you how close it is." },
+        { text = "Then the danger is real.", next = "BACK", reply = "Real enough, friend. Bring me what you find, and I will tell you how close it is." },
         { text = "Let's speak of something else, Falthir.", next = "BACK" },
       },
     },
@@ -222,7 +222,7 @@ P:NPC {
     w8_buy = {
       lines = { { id = "w8_buy_a", text = "Not with coin, friend, because de Gurubashi do not trade with de Zandalar any more. Dey send a spy across de water now and den to steal a bijou back, and de Enforcer sends dem home with fewer fingers." } },
       choices = {
-        { text = "Why would they risk so much for one bijou?", next = "w8_buy2" },
+        { text = "All that risk, for one bijou?", next = "w8_buy2" },
         { text = "You sound almost sorry for them.", next = "w8_buy2" },
         { text = "Some of those relics were Darkspear once.", next = "w8_buy2", when = { race = "Troll" } },
         { text = "Let's speak of something else, Falthir.", next = "BACK" },
@@ -297,7 +297,7 @@ P:NPC {
         { id = "xxdestroy_0", text = "Some of my brothers say every Hakkari relic should be thrown into de sea. I say dey should be kept and studied, so we know de enemy's hand when we see it again. Which way do you lean?" },
       },
       choices = {
-        { text = "Keep them. Knowledge is a weapon too.", next = "BACK", reply = "Spoken like a relic-keeper, mon. Maybe you will be one, someday.", fx = { align = { light = -1 } } },
+        { text = "Keep them. Knowledge is a weapon too.", next = "BACK", reply = "Wise words, mon. Maybe you will be a relic-keeper yourself, someday.", fx = { align = { light = -1 } } },
         { text = "Destroy them. Some things are too foul to keep.", next = "BACK", reply = "Hm. Dere is wisdom in fear, sometimes. I will think on it.", fx = { align = { light = 1 } } },
       },
     },
@@ -419,7 +419,7 @@ P:NPC {
         { text = "So it's a bribe to fight your war.", next = "bribe" },
         { text = "How do the Zandalar judge an outsider?", next = "xjudge" },
         { text = "What is Yojamba Isle to you?", next = "xisle" },
-        { text = "Why do the Zandalar need outsiders at all?", next = "xneed" },
+        { text = "Surely the Zandalar don't need outsiders?", next = "xneed" },
         { text = "I am a troll. Do I earn favour faster?", next = "BACK", when = { race = "Troll" }, reply = "Ha! You earn it de same as anybody, by blood and work. But I will admit, it is good to see a troll on dis side of de fight." },
         { text = "You weighed me up the moment I landed.", next = "d6_eye" },
         { text = "Do the Booty Bay goblins trade with Yojamba?", next = "d6_gob" },
@@ -566,7 +566,7 @@ P:NPC {
         { text = "Rules don't win wars; fighters do, however they please.", next = "BACK", reply = "Fighters who please demselves die alone in de jungle, stranger. Here, we fight together, or we do not fight at all.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do Gurubashi spies really come here?", next = "spies" },
         { text = "You look like you've fought in the city.", next = "city" },
-        { text = "Why should outsiders trust the Zandalar?", next = "trust" },
+        { text = "How can outsiders trust the Zandalar?", next = "trust" },
         { text = "How long have you served on Yojamba?", next = "xlong" },
         { text = "What do you do with a caught spy?", next = "xcaught" },
         { text = "Are the Zandalar friendly to strangers?", next = "xstrangers" },
@@ -718,7 +718,7 @@ P:NPC {
       choices = {
         { text = "Old magic needs discipline, or it eats the one who uses it.", next = "BACK", reply = "Heh, now dere's a head with sense in it. Every witch doctor of Hakkar's who forgot dat is hangin' on my belt.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Magic should run wild and free, not be bound by priests.", next = "BACK", reply = "Wild and free, says de fresh head. Dat is what Hakkar's priests said too, right before dey gave him de whole tribe.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why shrink heads at all?", next = "why" },
+        { text = "What good is a shrunken head?", next = "why" },
         { text = "What do you know of the Hakkari priests?", next = "priests" },
         { text = "That's a barbaric practice.", next = "barbaric" },
         { text = "How do you shrink a head?", next = "xhow" },
@@ -867,7 +867,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Short John Mithril, at your service, purveyor of fine treasure to the brave and the foolish! Every few hours I drop a chest into the Gurubashi Arena, and whoever's left standing gets to keep what's inside." } },
       again = { { id = "h_again", text = "The next drop won't wait forever, chum, so make it quick." } },
       choices = {
-        { text = "Why give away treasure at all?", next = "why" },
+        { text = "Where's the catch in giving treasure away?", next = "why" },
         { text = "What's in the chest?", next = "chest" },
         { text = "Pitting people against each other is cruel.", next = "cruel" },
         { text = "Where does the treasure come from?", next = "xsource" },
@@ -1043,7 +1043,7 @@ P:NPC {
     mean = {
       lines = { { id = "m_default", text = "Mean? He made the bet, matey, I only hold him to it. In Booty Bay a man's word is the only coin that never runs out, and when he breaks it, he pays the price." } },
       choices = {
-        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Spoken like a true Booty Bay {g:man|woman}! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Ha! A true Booty Bay {g:man|woman}! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Scaring a nervous man is just cruelty.", next = "BACK", reply = "Cruelty, business, ye say potato. He'll live, matey.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1053,7 +1053,7 @@ P:NPC {
         { id = "xxsea_0", text = "I sailed with the merchant fleets and later with men who didn't care much for flags. Twenty years on deck will put salt in your blood and a scowl on your face for good." },
       },
       choices = {
-        { text = "Why did you come ashore?", next = "xashore" },
+        { text = "What brought you ashore?", next = "xashore" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1321,7 +1321,7 @@ P:NPC {
         { id = "h_again2", text = "Spirits have patience in plenty, young one, and so do I." },
       },
       choices = {
-        { text = "Why keep your vigil at the gates of Zul'Gurub?", next = "sg_gates" },
+        { text = "What keeps you at the gates of Zul'Gurub?", next = "sg_gates" },
         { text = "Why does your spirit stand here, of all places?", next = "place" },
         { text = "Tell me about the Lunar Festival.", next = "festival" },
         { text = "You must have seen the trolls at their height.", next = "trolls" },
@@ -1517,7 +1517,7 @@ P:NPC {
       },
       choices = {
         { text = "How did a tauren elder end up on a goblin roof?", next = "wh_roof" },
-        { text = "Why a goblin rooftop, Elder?", next = "roof" },
+        { text = "Of all places, a goblin rooftop, Elder?", next = "roof" },
         { text = "What does the Lunar Festival mean to the tauren?", next = "festival" },
         { text = "You lived through the centaur wars, then?", next = "wander" },
         { text = "The Winterhoof still dwell in Mulgore, Elder.", next = "tribe", when = { race = "Tauren" } },
@@ -1700,7 +1700,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes tribal leather different?", next = "craft" },
-        { text = "Why work out here, so far from Grom'gol?", next = "camp" },
+        { text = "Doesn't it get lonely out here, so far from Grom'gol?", next = "camp" },
         { text = "These jungles look dangerous for a lone craftsman.", next = "jungle" },
         { text = "I work leather. Teach me the tribal way.", next = "teach", when = { profession = "Leatherworking" } },
         { text = "What do you hunt for your hides?", next = "ytigers" },
@@ -1806,7 +1806,7 @@ P:NPC {
       lines = { { id = "x7_fire_l", text = "Some gnome the Baron hires every year, pal, and every year he loses a different eyebrow. Last year one went sideways into the inn and set the bar on fire, and Skindle charged the gnome for the drinks that burned." } },
       choices = {
         { text = "That sounds dangerous.", next = "x7_fire2" },
-        { text = "Why hire him again?", next = "x7_fire2" },
+        { text = "You'd hire him again, after all that?", next = "x7_fire2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1987,7 +1987,7 @@ P:NPC {
         { text = "So you were a smuggler.", next = "smuggle" },
         { text = "How does a wizard end up a ghost?", next = "death" },
         { text = "What were you smuggling, exactly?", next = "xcargo" },
-        { text = "Why haven't you moved on?", next = "xstay" },
+        { text = "What keeps you from moving on?", next = "xstay" },
         { text = "Can I help you rest?", next = "xrest" },
         { text = "A mage should know better than to cast underwater.", next = "BACK", when = { class = "MAGE" }, reply = "Oh, you're a wizard too? Then you know the first rule: never trust a scroll from a pirate. I learned that one late." },
         { text = "What would you do with the gold, anyway?", next = "ygold" },
@@ -2289,7 +2289,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "We keep watch day and night here, because the Kurzen trolls and the jungle beasts both like a stray soldier for supper." } },
-      again = { { id = "h_again", text = "Anything else? Quick, I'm meant to be watching the tree line." } },
+      again = { { id = "h_again", text = "Quick, I'm meant to be watching the tree line." } },
       choices = {
         { text = "Lieutenant Doren's discipline is all that keeps this camp alive.", next = "BACK", reply = "Aye, and some of the lads grumble, but they're alive to grumble. Kurzen's men ran wild once he lost his grip, and look at them now.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "You'd do better as free men, without a lieutenant's orders.", next = "BACK", reply = "Free men in this jungle are dead men, stranger. We left Kurzen's orders, not orders altogether.", fx = { align = { order = -1 } } }, -- dp_stance
@@ -2435,7 +2435,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "Ziggle Sparks, holiday fireworks, the finest in Booty Bay. When there's a festival, there's a sky to fill, and I fill it!" } },
-      again = { { id = "h_again", text = "Anything else? I've got a fuse burning somewhere, I'm sure of it." } },
+      again = { { id = "h_again", text = "I've got a fuse burning somewhere, I'm sure of it." } },
       choices = {
         { text = "Sell safe fireworks, even if the big ones make more money.", next = "BACK", reply = "Safe-ish, pal, I sell safe-ish! But you're right, a customer with no hands can't light the next one.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Who cares if one goes off early? It's part of the show.", next = "BACK", reply = "Ha! That's the spirit, pal, a little surprise keeps the crowd on its toes. Just not my toes, please.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -2585,7 +2585,7 @@ P:NPC {
         { text = "Every blade against Hakkar should answer to the Hand.", next = "BACK", reply = "Yes. Scattered tribes fell to de Soulflayer once already, so dis time we stand under one command.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Let each tribe fight Hakkar in its own way.", next = "BACK", reply = "Each tribe its own way is how de Gurubashi fell, stranger. Molthor will not let it happen again.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What is the Soulflayer?", next = "hakkar" },
-        { text = "Why do the Zandalar fight other trolls?", next = "gurubashi" },
+        { text = "I'd have thought the Zandalar would side with other trolls.", next = "gurubashi" },
         { text = "Who is Molthor?", next = "xmolthor" },
         { text = "What happens if Hakkar wins?", next = "xwins" },
         { text = "A Darkspear stands with you, brother.", next = "BACK", when = { race = "Troll" }, reply = "Den stand tall, Darkspear. De Zandalar remember every tribe dat answers when de blood god calls." },

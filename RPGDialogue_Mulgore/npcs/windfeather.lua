@@ -80,7 +80,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 25 } }, text = "The Bristleback on the mesa are thinning out, and I can walk this road without a spear in both hands. I know who to thank for it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Keep walking while you ask; the plains reward the ones who keep moving." },
+        { id = "h_again", text = "Keep walking while you ask; the plains reward the ones who keep moving." },
         { id = "h_again2", text = "I'm listening, but I'm watching the brush too." },
       },
       choices = {

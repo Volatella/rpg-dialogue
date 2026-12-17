@@ -72,7 +72,7 @@ P:NPC {
     },
     d2_azshara = {
       lines = {
-        { id = "d2_azshara_1", text = "It is, and that's what makes Thersa so valuable! Whatever's in those tide pools by the Ruins of Eldarath has travelled half the world inside her, and it's still active, which tells us something about how hardy it is." },
+        { id = "d2_azshara_1", text = "A very long way, and that's what makes Thersa so valuable! Whatever's in those tide pools by the Ruins of Eldarath has travelled half the world inside her, and it's still active, which tells us something about how hardy it is." },
       },
       choices = {
         { text = "Could it spread?", next = "d2_azshara2" },
@@ -107,12 +107,12 @@ P:NPC {
           text = "Thersa drank the elixir and she's still standing, which I count as a success, though I've written it down as a partial one. Thank you for your help with her." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I have notes to write, but I can write and talk at once, and Thersa's dozing." },
+        { id = "h_again", text = "I have notes to write, but I can write and talk at once, and Thersa's dozing." },
         { id = "h_again2", text = "Yes? Ask away, I love a question." },
       },
       choices = {
         { text = "What's wrong with Thersa?", next = "thersa" },
-        { text = "Why does the Society care about a tauren?", next = "why" },
+        { text = "What's a tauren to the Society?", next = "why" },
         { text = "Tell me about your brother.", next = "brother" },
         { text = "She's one of my people. Is she in danger?", next = "kin", when = { race = "Tauren" } },
         { text = "Who reads your notes on Thersa?", next = "d2_notes" },
@@ -140,7 +140,7 @@ P:NPC {
       big = true,
       lines = { { id = "pa_default", text = "She came to us, friend, after the priests and the shaman both failed her, and I'm the only one still trying. If she's also teaching the Society something useful while I try, I don't see the harm in it." } },
       choices = {
-        { text = "Knowledge gained from her pain is still knowledge.", next = "BACK", reply = "It is, friend, and she'd say the same if she could still speak clearly. I'll write her name at the top of the findings.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Knowledge gained from her pain is still knowledge.", next = "BACK", reply = "Knowledge, friend, and she'd say the same if she could still speak clearly. I'll write her name at the top of the findings.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "She's a person, not a sample. Remember that.", next = "BACK", reply = "I remember it every morning when I change her dressings, friend, which is more than the priests did. Don't lecture me in my own ward.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
         { id = "h_again3", text = "Yes, yes, ask. I'm only waiting for this one to finish digesting." },
       },
       choices = {
-        { text = "Why study slimes?", next = "slimes" },
+        { text = "What is it about slimes that interests you?", next = "slimes" },
         { text = "What do you want from Felwood?", next = "felwood" },
         { text = "Why are you so devoted to Sylvanas?", next = "devotion" },
         { text = "What does the Dark Lady want with all this?", next = "purpose", when = { race = "Scourge" } },
@@ -455,7 +455,7 @@ P:NPC {
       choices = {
         { text = "What became of Lordaeron's royal library?", next = "pfl_library" },
         { text = "What is the Test of Lore?", next = "test" },
-        { text = "Why is knowledge worth more than strength?", next = "knowledge" },
+        { text = "Is knowledge really worth more than strength?", next = "knowledge" },
         { text = "Where would I find this book?", next = "monastery" },
         { text = "You were a historian in life?", next = "life" },
         { text = "Do you miss your books from before?", next = "books", when = { race = "Scourge" } },
@@ -488,7 +488,7 @@ P:NPC {
     monastery = {
       lines = { { id = "mo_default", text = "In the Scarlet Monastery, north in Tirisfal Glades, there's a library, and in it a book called Beginnings of the Undead Threat. The paladins there use it to train their recruits to hate us, so you'll find it well guarded and very well thumbed." } },
       choices = {
-        { text = "Why that book in particular?", next = "monastery2" },
+        { text = "What's special about that book?", next = "monastery2" },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },

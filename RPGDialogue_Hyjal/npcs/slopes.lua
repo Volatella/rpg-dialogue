@@ -86,7 +86,7 @@ P:NPC {
         { id = "c_done", when = { questDone = TODO_QUEST("Celastrus the Bitter") }, text = "It was a thornbush the size of a house, and now it's a heap of kindling, thanks to you. I've kept its frond on my shelf, which is petty of me, but I've earned a little pettiness." },
       },
       choices = {
-        { text = "Why does it eat the dead?", next = "celastrus_dead" },
+        { text = "It eats the dead? How did it learn that?", next = "celastrus_dead" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -453,7 +453,7 @@ P:NPC {
       lines = { { id = "xcommand_default", text = "Ah, the oldest quarrel between shaman and mage. The shaman asks; the mage takes. I confess I have done both. Where do you stand?" } },
       choices = {
         { text = "Listen. They are not ours to command.", next = "BACK", reply = "A shaman's answer, and a humble one. I respect it.", fx = { align = { order = -1 } } },
-        { text = "Command them, wisely. Power must be directed.", next = "BACK", reply = "Spoken like a magister. I am not sure I disagree.", fx = { align = { order = 1 } } },
+        { text = "Command them, wisely. Power must be directed.", next = "BACK", reply = "A magister would say so. I am not sure I disagree.", fx = { align = { order = 1 } } },
       },
     },
     xkrixix = {

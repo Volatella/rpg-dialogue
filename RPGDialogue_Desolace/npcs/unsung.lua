@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Only as much as everything else in Desolace. If your spirits find something living down there, let me know, because I've stopped believing in it." } },
       choices = {
         { text = "There's life down there yet. Don't give up on it.", next = "BACK", reply = "I'd like to believe you, I really would, and if you find any, bring me a sprig, so I can put it in the window.", fx = { align = { light = 1 } } },
-        { text = "Desolace is dead. Sell what you can, and leave.", next = "BACK", reply = "Half the Point says the same, and the other half buys rope for the trip, so I'll keep selling to both.", fx = { align = { light = -1 } } },
+        { text = "Desolace is dead. Sell what you can, and leave.", next = "BACK", reply = "Half the Point agrees with you, and the other half buys rope for the trip, so I'll keep selling to both.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Water, every time, because they think a strong arm makes up for a dry throat, and Desolace teaches them otherwise by noon. The ones who come back buy twice as much the second trip, which is good for business and better for them." } },
       choices = {
         { text = "Preparation wins more fights than strength. I'll stock up.", next = "BACK", reply = "Now there's a customer after my own heart, and I'll throw in a word of advice for free: twice the water you think.", fx = { align = { order = 1 } } },
-        { text = "I'll travel light and take what the land gives.", next = "BACK", reply = "You'll be back tomorrow buying twice as much, like all the rest, and I'll be glad to see you.", fx = { align = { order = -1 } } },
+        { text = "I'll travel light and take what the land gives.", next = "BACK", reply = "Tomorrow you'll be back buying twice as much, like all the rest, and I'll be glad to see you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Most of them come back thinner and quieter, and a few don't come back at all, so I've stopped asking where people are headed. It's easier to sell someone a water skin when you don't know they're walking toward the centaur." } },
       choices = {
         { text = "Ask them anyway. Someone should remember who goes down there.", next = "BACK", reply = "You may be right, and maybe I'll start writing their names down, just in case nobody else does.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Wise. Out here you can't carry everyone's worries.", next = "BACK", reply = "I tell myself so, and it helps most days, though not on the days they don't come back.", fx = { align = { light = -1 } } },
+        { text = "Wise. Out here you can't carry everyone's worries.", next = "BACK", reply = "It helps most days, though not on the days they don't come back.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Water, bandages and patience, in that order, and I can only sell them the first two. The caravan's late more often than it's on time, so I keep a little back for the soldiers when supplies run thin, and I don't put that on anyone's tab." } },
       choices = {
         { text = "That's a kindness the Point won't forget.", next = "BACK", reply = "I hope not, because I'd hate to think it's the only kindness the Point has to remember.", fx = { align = { light = 1 } } },
-        { text = "You should charge them. They're paid soldiers.", next = "BACK", reply = "They are, but the Captain pays late and the caravan's later, and a thirsty soldier is a poor guard.", fx = { align = { light = -1 } } },
+        { text = "You should charge them. They're paid soldiers.", next = "BACK", reply = "Paid late, and the caravan's later, and a thirsty soldier is a poor guard.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -142,7 +142,7 @@ P:NPC {
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "What do I need for Desolace?", next = "need" },
         { text = "Keeping shelves stocked out here can't be easy.", next = "stock" },
-        { text = "Why would anyone live at Nijel's Point?", next = "why" },
+        { text = "Who'd choose to live at Nijel's Point?", next = "why" },
         { text = "Do you lose much stock to thieves out here, Christi?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Do you stock anything for mages, Christi?", next = "xmage", when = { class = "MAGE" } },
         { text = "People must come back up from Desolace changed.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -184,7 +184,7 @@ P:NPC {
         { id = "w_default", text = "Good wages, mostly, I'll admit it. Somebody has to keep an eye on the centaur and the demon-worshippers out at Thunder Axe, and the Alliance needs a foothold in this part of Kalimdor, but the coin did help me decide." },
       },
       choices = {
-        { text = "Duty and wages. Both good reasons.", next = "BACK", reply = "It is, and I'll admit the wages were most of it, but the duty part has grown on me since.", fx = { align = { order = 1 } } },
+        { text = "Duty and wages. Both good reasons.", next = "BACK", reply = "I'll admit the wages were most of it, but the duty part has grown on me since.", fx = { align = { order = 1 } } },
         { text = "Wages, mostly, I'd wager.", next = "BACK", reply = "Mostly, but don't tell the Captain, because he thinks we're all here for king and country.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
         { text = "Demon-worshippers?", next = "why_demons" },
       },
@@ -263,7 +263,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bring {pet} round to the back door, if you like, because there are always scraps, and I never could stand to see a beast go hungry." },
       },
       choices = {
-        { text = "Leave the deer be. The Point should keep what it has.", next = "BACK", reply = "I think so too, dear, and I've asked the hunters to leave them alone, though not all of them listen.", fx = { align = { light = 1 } } },
+        { text = "Leave the deer be. The Point should keep what it has.", next = "BACK", reply = "Agreed, dear, and I've asked the hunters to leave them alone, though not all of them listen.", fx = { align = { light = 1 } } },
         { text = "The soldiers come first. A few deer won't be missed.", next = "BACK", reply = "Maybe not, dear, but I'll miss them, and so will anyone who likes a bit of fresh meat now and then.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "That's kind of you.", next = "BACK", reply = "It's only bread and a listening ear, dear, but it's what I've got, and they seem to need it.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Soldiers grumble. That's their job.", next = "BACK", reply = "They do, dear, and they're very good at it, but I'd still rather they grumbled at me than at the centaur.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Soldiers grumble. That's their job.", next = "BACK", reply = "Very good at it, dear, but I'd still rather they grumbled at me than at the centaur.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Do the centaur raid often?", next = "soldiers_centaur" },
       },
     },

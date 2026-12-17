@@ -75,13 +75,13 @@ P:NPC {
       },
       choices = {
         { text = "Binding elementals sounds dangerous.", next = "plan_danger" },
-        { text = "Why start with rock?", next = "plan_rock" },
+        { text = "He's starting with rock?", next = "plan_rock" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     plan_danger = {
       lines = {
-        { id = "pd_default", text = "It is, and I've told him, and he wrote it down in his notes as 'Lucien expresses concern.' There are eleven entries like that now, and he reads them aloud to me as a sort of joke." },
+        { id = "pd_default", text = "Deadly, and I've told him, and he wrote it down in his notes as 'Lucien expresses concern.' There are eleven entries like that now, and he reads them aloud to me as a sort of joke." },
       },
       choices = {
         { text = "Knowledge always carries risk. He's right to press on.", next = "BACK", reply = "That's exactly what he says, and I'm sure he'll be delighted to have someone agree with him. I'll be the one sweeping up afterward, as usual.", fx = { align = { order = -1 } } },
@@ -116,7 +116,7 @@ P:NPC {
           text = "If you can find or make patterned bronze bracers, I've an idea about stone-treated armour I'd like to try. Lotwil calls it a 'side project', in the voice he uses for things he hasn't thought of himself." },
       },
       choices = {
-        { text = "Why an invisibility potion?", next = "work_invis" },
+        { text = "An invisibility potion? What for?", next = "work_invis" },
         { text = "I'll get you what you need.", next = "END", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -155,7 +155,7 @@ P:NPC {
         { id = "an_default", text = "Lotwil chose it, and I suggested something shorter, and he said the length was the point. People remember a long name, he said, and they certainly remember it when it's printed on a crater." },
       },
       choices = {
-        { text = "A grand name gives people something to aim for.", next = "BACK", reply = "It does, I suppose, if what they're aiming for is a very long sign. I've given up arguing; Lotwil always wins on length.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A grand name gives people something to aim for.", next = "BACK", reply = "I suppose so, if what they're aiming for is a very long sign. I've given up arguing; Lotwil always wins on length.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Let your work speak. Names are just noise.", next = "BACK", reply = "I couldn't agree more, though you'll never convince Lotwil of it. He thinks a name is half the invention.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -184,7 +184,7 @@ P:NPC {
 
     xalch = {
       lines = {
-        { id = "xa_default", text = "You'll appreciate the stoneshield draught: it's crushed elemental earth suspended in something that doesn't make you sick. Mostly doesn't, I should say, and I'd value a second opinion on the dosage." },
+        { id = "xa_default", text = "The stoneshield draught should interest you: it's crushed elemental earth suspended in something that doesn't make you sick. Mostly doesn't, I should say, and I'd value a second opinion on the dosage." },
       },
       choices = {
         { text = "Test it slowly. Never rush a new brew.", next = "BACK", reply = "Slowly, yes, a drop at a time, and with a bucket nearby. You're a careful alchemist, and I like that very much.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
@@ -255,7 +255,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "You'll know the Sign at once: black iron, heavy runes, and not one line more than it needs. I mean no insult to your kin when I say their exiled cousins were fine smiths, whatever else they became." },
+        { id = "xd_default", text = "One look and you'll know the Sign: black iron, heavy runes, and not one line more than it needs. I mean no insult to your kin when I say their exiled cousins were fine smiths, whatever else they became." },
       },
       choices = {
         { text = "None taken. A good forge is a good forge.", next = "BACK", fx = { affinity = 1 } },
@@ -373,7 +373,7 @@ P:NPC {
       },
       choices = {
         { text = "Dark Irons made it? Odd allies for you.", next = "sign_dwarves" },
-        { text = "Why would ogres want it?", next = "sign_ogres" },
+        { text = "What would ogres want with it?", next = "sign_ogres" },
         { text = "I'll find it.", next = "END", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -403,7 +403,7 @@ P:NPC {
       },
       choices = {
         { text = "A promise kept is worth respecting.", next = "BACK", reply = "Thank you, that means more than you know. My word is one of the few things I have left that's entirely mine.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Secrets like that get people killed.", next = "BACK", reply = "They do, and I've seen it happen. I'm sorry I can't say more, and I'll understand if you think less of me for it.", fx = { align = { honor = -1 } } },
+        { text = "Secrets like that get people killed.", next = "BACK", reply = "I've seen it happen. I'm sorry I can't say more, and I'll understand if you think less of me for it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

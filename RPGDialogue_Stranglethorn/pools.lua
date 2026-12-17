@@ -36,13 +36,13 @@ P:Pool {
       },
       again = {
         { id = "a_clock", text = "Clock's ticking, friend, and I get paid by the hour, so talk." },
-        { id = "a_ship", text = "Anything else? Make it quick, pal, because there's a ship coming in and ships mean fights and fights mean overtime." },
+        { id = "a_ship", text = "Make it quick, pal, because there's a ship coming in and ships mean fights and fights mean overtime." },
       },
       choices = {
         { text = "What are the rules in this town?", next = "rules" },
         { text = "Somebody must run Booty Bay.", next = "boss" },
         { text = "Any trouble lately?", next = "trouble" },
-        { text = "Why work for the Cartel?", next = "pay" },
+        { text = "What keeps you working for the Cartel?", next = "pay" },
         { text = "Doesn't staying neutral ever bother you?", next = "neutral" },
         { text = "What's this arena I keep hearing about?", next = "arena" },
         { text = "Do the Alliance give you trouble here?", next = "sides", when = { faction = "Horde" } },

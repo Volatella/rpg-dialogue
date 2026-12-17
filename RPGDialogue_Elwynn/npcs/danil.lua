@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "Your charity does you credit, Brother. I'm grateful for it.", next = "BACK", reply = "You're welcome, and the Light's welcome too, if you ever want it. Go well.", fx = { align = { light = 1 } } },
-        { text = "Save your prayers. I'll pay for bread, not pity.", next = "BACK", reply = "You'll have both, whether you like it or not. That's how charity works.", fx = { align = { light = -1 } } },
+        { text = "Save your prayers. I'll pay for bread, not pity.", next = "BACK", reply = "Both, whether you like it or not. That's how charity works.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -129,7 +129,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and I'll wager a full purse with you. The Abbey's roof still leaks, you know. Perhaps your rain spirits could ask it to stop." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The wagon's open till the bread runs out." },
+        { id = "h_again", text = "The wagon's open till the bread runs out." },
         { id = "h_again2", text = "Questions are the one thing I don't charge for." },
       },
       choices = {

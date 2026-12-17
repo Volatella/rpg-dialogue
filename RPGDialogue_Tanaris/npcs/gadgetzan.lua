@@ -138,7 +138,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "That's because you're thinking like a rogue! A poison does one thing and does it badly, but my elixir does several things and does them interestingly, and only one or two of them involve becoming a skeleton for a while." } },
       choices = {
         { text = "You should test it properly before you sell it.", next = "BACK", reply = "Properly? Friend, every bottle I sell is a test, and every customer is a very well-paid volunteer, so I'd say it's tested constantly.", fx = { align = { order = 1 } } },
-        { text = "Sell it now. Let the buyers take the risk.", next = "BACK", reply = "Spoken like a true merchant, pal, and if you ever want a job selling elixirs at the dock, I've a stall that needs a friendly face.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Sell it now. Let the buyers take the risk.", next = "BACK", reply = "Now that's merchant talk, pal, and if you ever want a job selling elixirs at the dock, I've a stall that needs a friendly face.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -548,7 +548,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a good investment, pal, the kind I'd put money on and expect it back with interest. That's high praise from a goblin, so don't spend it all in one place." },
+      { id = "rg_1", text = "You're a good investment, pal, the kind I'd put money on and expect it back with interest. That's high praise from a goblin, so don't spend it all in one place." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've brought me dew glands and run my errands across half this desert without once asking for a cut you didn't earn. On my mother's ledger, pal, you're the best customer I've ever had who wasn't paying me." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You know how to bend a deal just right, and I've watched you do it to the Bruisers and walk away smiling. If you were a goblin, pal, I'd make you a partner tomorrow." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word like it's worth something, which it is, pal, because in Gadgetzan an honest face is rare enough to sell. I'd put you behind my counter and watch the sales double." },
@@ -1250,7 +1250,7 @@ P:NPC {
       },
       choices = {
         { text = "Share the water with the beasts. They found it first.", next = "BACK", reply = "I've thought about it, friend, and the hyenas would agree with you, but the hyenas don't sign my survey reports.", fx = { align = { light = 1 } } },
-        { text = "The town needs that water more than any hyena does.", next = "BACK", reply = "It does, pal, but you go and tell that to the hyena standing on it, and I'll wait right here with my clipboard.", fx = { align = { light = -1 } } },
+        { text = "The town needs that water more than any hyena does.", next = "BACK", reply = "Sure, pal, but you go and tell that to the hyena standing on it, and I'll wait right here with my clipboard.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1356,7 +1356,7 @@ P:NPC {
         { text = "The earth would tell me where water runs.", next = "x_shaman", when = { class = "SHAMAN" } },
         { text = "Could magic really find water faster?", next = "xmage", when = { class = "MAGE" } },
         { text = "I could get your gear back quietly.", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why would bandits steal water rather than gold?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Bandits stealing water instead of gold?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would a prayer make your surveys go better, Fizzledowser?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "How many guards does a survey party really need, Fizzledowser?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What do the tracks around your water sources tell you?", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -1547,7 +1547,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Scorpid venom, mostly, and a few extracts from the plants down by Lost Rigger Cove that'll make a man see things. I sell to rogues and hunters both, pal, cash up front, and I don't ask whom it's for, but I'd rather not hear about it afterwards." } },
       choices = {
         { text = "You won't hear of it. I use it only on enemies.", next = "BACK", reply = "I'll take your word for it, friend, and I'll take your coin too, and we'll call that an understanding.", fx = { align = { order = 1 } } },
-        { text = "What I do with it is my business, alchemist.", next = "BACK", reply = "It is, pal, and so's my rat's nose, and she's going to keep sniffing you until you've paid and walked out.", fx = { align = { order = -1 } } },
+        { text = "What I do with it is my business, alchemist.", next = "BACK", reply = "Your business, pal, and so's my rat's nose, and she's going to keep sniffing you until you've paid and walked out.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1795,7 +1795,7 @@ P:NPC {
       },
       choices = {
         { text = "The Cartel's rules aren't my concern.", next = "BACK", reply = "Maybe not yours, friend, but I still live in this town, so take your soul business somewhere far from my tent.", fx = { align = { order = -1 } } },
-        { text = "Wise. Some trade isn't worth the coin.", next = "BACK", reply = "I think so too, pal, and a goblin who lives a long time picks his trades carefully.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Wise. Some trade isn't worth the coin.", next = "BACK", reply = "Smart thinking, pal. A goblin who lives a long time picks his trades carefully.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
@@ -1881,7 +1881,7 @@ P:NPC {
         { text = "What do you pay for what warriors bring out of the desert?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Who buys the things hunters bring back from Tanaris?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Very nearly legal, Tran'rek?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why do you think the fetishes are enchanted, Tran'rek?", next = "xmage", when = { class = "MAGE" } },
+        { text = "What makes you think the fetishes are enchanted, Tran'rek?", next = "xmage", when = { class = "MAGE" } },
         { text = "Is it really charity, Tran'rek?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Zul'Farrak's chief is dead. That must hurt your scarab trade.", next = "xcl_zf", when = { cleared = "Zul'Farrak" } },
         { text = "The Dunemaul are paying for your margins, Tran'rek.", next = "dd_dunemaul", when = { killed = { name = "Dunemaul", min = 30 } } },
@@ -2202,7 +2202,7 @@ P:NPC {
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You look like you've been dead and back a few times this week, friend, and the desert does that to a body. Pull up a stool out of the sun, because a room's cheaper than another walk from the spirit healer." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Have a drink while you think, pal; thinking's thirsty work and I'm the one who sells the cure." },
+        { id = "h_again", text = "Have a drink while you think, pal; thinking's thirsty work and I'm the one who sells the cure." },
         { id = "h_again2", text = "The stool's paid for and the gossip's free, friend." },
       },
       choices = {
@@ -2435,7 +2435,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Is this about my soul? Because I've been meaning to work on that, I really have, right after I settle a few small accounts." },
         { id = "h_dd_southsea", when = { killed = { name = "Southsea", min = 30 } }, text = "You've been cutting down Southsea pirates by the boatload, I hear, and some of those boats owe money to people I owe money to. I can't decide whether to thank you or hide from you, so I'll do a little of both." },
       },
-      again = { { id = "h_again", text = "Anything else? Say it quietly, because ships have ears." } },
+      again = { { id = "h_again", text = "Say it quietly, because ships have ears." } },
       choices = {
         { text = "Why not just pay what you owe in Booty Bay?", next = "xdruid", when = { class = "DRUID" } },
         { text = "The sea out there is restless. What's the port seen lately?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -2447,12 +2447,12 @@ P:NPC {
         { text = "Nobody sent me, Stoley.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "I could turn you into a sheep, Stoley.", next = "xmage", when = { class = "MAGE" } },
         { text = "Would confession really ease your mind, Stoley?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would MacKinley send someone like me, Stoley?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Would MacKinley really send someone like me, Stoley?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What's weighing on you, Stoley?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "You should pay your debts.", next = "END", reply = "I should, friend, and I will, someday, but for now I'm going to go hide behind those crates, so walk away slowly.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Debts in Booty Bay are for fools who get caught.", next = "END", reply = "You're my kind of customer, pal, and if you ever hear who's coming for me, you'll find me down by the pier.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "You look like you think I've come to collect a debt, Stoley.", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why would anyone set a hunter on your trail, Stoley?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "Who do you think sent me, Stoley?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Why would anyone send a hunter after you, Stoley?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Afraid I'll come for you next, Stoley?", next = "dd_southsea", when = { killed = { name = "Southsea", min = 30 } } },
         { text = "Good luck.", next = "END", fx = { affinity = 1 } },
       },
@@ -2616,7 +2616,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The desert's been scarred since long before me, friend, and a few holes in the hills won't make it worse. Still, I buy most of my ore off the boats from Booty Bay, at a terrible markup, so if you're looking for someone to blame, it isn't Krinkle." } },
       choices = {
         { text = "The desert's dead already. Dig all you like.", next = "BACK", reply = "That's the spirit, pal, though I'll still buy my ore off the boats, because the hills are full of ogres.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Every hole matters. Mine with care.", next = "BACK", reply = "I do, friend, mostly, and when I don't, I buy it off a boat so somebody else's hole is the one that matters.", fx = { align = { light = 1 } } },
+        { text = "Every hole matters. Mine with care.", next = "BACK", reply = "Mostly, friend, and when I don't, I buy it off a boat so somebody else's hole is the one that matters.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2636,7 +2636,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Plenty, more than you've got, I expect, pal, because thorium's dear and the Cartel takes its share. But I'll tell you this: a holy symbol's no different from a sword in the forge, and the metal doesn't care what it's for, so long as the coin's good." } },
       choices = {
-        { text = "The metal may not care, but you should.", next = "BACK", reply = "I do, friend, a little, and that's why I pray over my anvil some nights when nobody's looking.", fx = { align = { light = 1 } } },
+        { text = "The metal may not care, but you should.", next = "BACK", reply = "A little, friend, and that's why I pray over my anvil some nights when nobody's looking.", fx = { align = { light = 1 } } },
         { text = "Then you're right to charge what it's worth.", next = "BACK", reply = "Glad you see it my way, pal, and I'll pour your symbol with the same care I'd give any blade.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

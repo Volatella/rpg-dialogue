@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "What's the hardest lesson?", next = "hard" },
-        { text = "Why do the Ragetotem train warriors?", next = "tribe" },
+        { text = "How did the Ragetotem come to train the warriors?", next = "tribe" },
         { text = "Have you fought the centaur?", next = "centaur" },
         { text = "How do I hold my ground against a charge?", next = "charge", when = { class = "WARRIOR" } },
         { text = "Teach me to use my rage, Sark.", next = "w_rage", when = { class = "WARRIOR" } },
@@ -227,7 +227,7 @@ P:NPC {
     cousins = {
       lines = { { id = "co_default", text = "Torm's my cousin, and so is Taim, the one sending braves off to Alterac to fight beside the Frostwolves! Ker's an older relation who trained me herself, and she still says I drop my shoulder, and she's still right!" } },
       choices = {
-        { text = "Why send tauren to fight in Alterac?", next = "alterac" },
+        { text = "Tauren fighting in Alterac, so far from Mulgore?", next = "alterac" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
     },
     centaur_respect = {
       big = true,
-      lines = { { id = "cr_default", text = "I do, and I hate saying it! They ride hard and they never quit a fight, but they burned our camps when we were wandering the plains, and I'll never forgive them that." } },
+      lines = { { id = "cr_default", text = "Against my will, yes! They ride hard and they never quit a fight, but they burned our camps when we were wandering the plains, and I'll never forgive them that." } },
       choices = {
         { text = "They're foes, but worthy ones. Respect them.", next = "BACK", fx = { align = { honor = 1 } } },
         { text = "Raiders who burn camps deserve no respect.", next = "BACK", fx = { affinity = 1, align = { honor = -1 } } },
@@ -380,7 +380,7 @@ P:NPC {
       big = true,
       lines = { { id = "ws2_default", text = "Exactly, and few warriors ever hear it, because they think a shield is a wall. A wall breaks eventually, and a shield that turns blows lasts until the fight is over, so which would you rather be for the ones behind you?" } },
       choices = {
-        { text = "Something that bends and lasts, like the grass.", next = "BACK", reply = "Spoken like someone who has watched the plains longer than most braves born on them.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Something that bends and lasts, like the grass.", next = "BACK", reply = "The grass bends under every storm and is still there in spring. You have been listening to the plains.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A wall. Nothing gets past me.", next = "BACK", reply = "Walls fall all at once, and those behind them with it. Think on it, at least.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -391,7 +391,7 @@ P:NPC {
         { id = "wi_done", when = { questDone = TODO_QUEST("The Affray") }, text = "You've been, so you know what he is. If he sent you north to the troll at Chillwind Point, go, because the whirlwind weapons are worth the cold, but keep your feet when you face the wind lord." },
       },
       choices = {
-        { text = "Why do you dislike the berserker's stance?", next = "w_islander2" },
+        { text = "You don't seem fond of the berserker's stance.", next = "w_islander2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -433,7 +433,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     troll_low = {
-      lines = { { id = "tr_default", text = "They do, and I've watched the Darkspear braves at the Crossroads with some envy. A troll can duck under a swing that a tauren must take on the horns, so if you've a trick or two to share, I'll listen." } },
+      lines = { { id = "tr_default", text = "Low, fast, and laughing the whole time. I've watched the Darkspear braves at the Crossroads with some envy. A troll can duck under a swing that a tauren must take on the horns, so if you've a trick or two to share, I'll listen." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
@@ -503,7 +503,7 @@ P:NPC {
       big = true,
       lines = { { id = "le_default", text = "That a hunter who won't turn back is just a meal that hasn't happened yet. I let that lion go, and I've never been sorry, though I still think about his mane." } },
       choices = {
-        { text = "Knowing when to turn back is wisdom.", next = "BACK", reply = "It is, though it took me three days and a sore belly to learn it. Some lessons the plains only teach you the hard way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Knowing when to turn back is wisdom.", next = "BACK", reply = "Wisdom that cost me three days and a sore belly to learn. Some lessons the plains only teach you the hard way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd have followed him a fourth day.", next = "BACK", reply = "You'd be the lion's supper, and he'd have a fine mane and a full belly. Go on, laugh, but I've buried hunters who thought the same.", fx = { align = { honor = -1 } } },
       },
     },
@@ -562,7 +562,7 @@ P:NPC {
       big = true,
       lines = { { id = "uw2_default", text = "That he takes the weak from the herds quickly, before they suffer, and that he'll take a careless hunter just as quickly. Some say a beast like that should be left to do his work, and Sergra says her hunters have to eat. Which do you say?" } },
       choices = {
-        { text = "Leave him be. The plains need their mercy.", next = "u_tales", reply = "You'd have liked my grandmother, who said the same and never blew a horn in her life.", fx = { align = { order = -1 } } },
+        { text = "Leave him be. The plains need their mercy.", next = "u_tales", reply = "Mercy, is it? My grandmother never blew a horn in her life, and you'd have liked her.", fx = { align = { order = -1 } } },
         { text = "Sergra's hunters come first. He must be hunted.", next = "u_tales", reply = "That's the camp's answer, and a fair one. Thank him when he falls, at least.", fx = { align = { order = 1 } } },
         { text = "Back to the stories.", next = "u_tales" },
       },
@@ -643,7 +643,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Kary Thunderhorn, and I teach tracking, along with whatever else a hunter needs. Holt's the archer and Urek's the storyteller, so somebody has to be the one who actually knows where the beast went." },
         { id = "h_nothunt", when = { ["not"] = { class = "HUNTER" } }, text = "You're no hunter, but you walk like someone who's been followed recently. Watch your back on the plains." },
       },
-      again = { { id = "h_again", text = "Anything else? Be quick; An'she's going down and the tracks go with her." } },
+      again = { { id = "h_again", text = "The tracks won't wait for us. Be quick; An'she's going down and they go with her." } },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "What can tracks tell you?", next = "tracks" },
@@ -735,7 +735,7 @@ P:NPC {
       choices = { { text = "Back to the trail.", next = "k_trail" } },
     },
     k_sky = {
-      lines = { { id = "ksk_default", text = "You'll have to learn the ground here, because the wind on the plains lies about which way the herd went. I'd like to hear what the wind tells you, though, and whether it's ever told you something the ground didn't." } },
+      lines = { { id = "ksk_default", text = "The ground here takes learning, because the wind on the plains lies about which way the herd went. I'd like to hear what the wind tells you, though, and whether it's ever told you something the ground didn't." } },
       choices = {
         { text = "It tells me when a storm is coming.", next = "k_trail", reply = "So does my knee, but I'll grant the wind is prettier about it.", fx = { trait = { witty = 1 } } },
         { text = "Our spirits have been quiet. I hope they speak again.", next = "k_trail", reply = "Then I hope so too, and until they do, the ground will talk to you. It never stops.", fx = { affinity = 1 } },
@@ -1013,7 +1013,7 @@ P:NPC {
     },
     op_dwarves_r4 = {
       lines = {
-        { id = "op_dwarves_r4", text = "I've said the same thing a hundred times on the way home, and then I go back, every time. Don't ask me to explain it." },
+        { id = "op_dwarves_r4", text = "Tell me something I haven't muttered a hundred times on the way home. And then I go back, every time, so don't ask me to explain it." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1030,7 +1030,7 @@ P:NPC {
       again = { { id = "h_again_x", text = "The snow in Alterac will not melt while we talk, {class}. What more?" }, { id = "h_again", text = "More questions? The snow won't wait, and neither will the Frostwolf." } },
       choices = {
         { text = "Send me to Alterac.", next = "BUSINESS" },
-        { text = "Why should tauren fight for the Frostwolf?", next = "why" },
+        { text = "What do the tauren owe the Frostwolf?", next = "why" },
         { text = "What's it like in the valley?", next = "valley" },
         { text = "Why does a Ragetotem hate the snow?", next = "x_snow" },
         { text = "I'm an orc. The Frostwolves are my kin.", next = "x_orc", when = { race = "Orc" } },
@@ -1096,7 +1096,7 @@ P:NPC {
     },
     x_fs = {
       lines = {
-        { id = "xf1", text = "They do, and the dwarves fear them more than they fear us, which I find strange. Your people do not feel the cold, and that alone makes you worth three tauren in Alterac's snow." },
+        { id = "xf1", text = "In numbers, and the dwarves fear them more than they fear us, which I find strange. Your people do not feel the cold, and that alone makes you worth three tauren in Alterac's snow." },
       },
       choices = {
         { text = "A rare advantage. Something else.", next = "BACK" },
@@ -1167,7 +1167,7 @@ P:NPC {
       choices = {
         { text = "The Venture Company should be driven out by force.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Cairne will deal with them in his own time.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Why do the kodo walk farther?", next = "kodo" },
+        { text = "The kodo are walking farther these days?", next = "kodo" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1224,7 +1224,7 @@ P:NPC {
     string = {
       lines = { { id = "st_default", text = "It is kodo sinew, twisted by my mate the winter we were joined, and I have restrung it more times than I can count without ever changing the knot she tied. A bowstring remembers who made it, the old hunters say." } },
       choices = {
-        { text = "That's a fine thing to carry with you.", next = "BACK", reply = "It is, and it has never once broken in a hunt. She would say that was the knot, and I would say it was her.", fx = { affinity = 1 } },
+        { text = "That's a fine thing to carry with you.", next = "BACK", reply = "Fine and stubborn both; it has never once broken in a hunt. She would say that was the knot, and I would say it was her.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1324,7 +1324,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm still learning the bow from the trainers here, though I confess I spend more time watching the grass grow than watching for game. My mother says I was named well, and she doesn't always mean it kindly." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm in no rush, which is part of my trouble." },
+        { id = "h_again", text = "I'm in no rush, which is part of my trouble. Stay and talk if you like." },
         { id = "h_again2", text = "Patience, Sky says, is a hunter's first gift, and it's the only one I've got so far." },
       },
       choices = {

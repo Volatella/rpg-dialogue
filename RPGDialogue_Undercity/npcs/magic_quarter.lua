@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you have me do?", next = "BUSINESS" },
-        { text = "Why did you send for me?", next = "summons", when = { class = "WARLOCK", maxLevel = 19 } },
+        { text = "What did you need me for?", next = "summons", when = { class = "WARLOCK", maxLevel = 19 } },
         { text = "Who was Egalin?", next = "egalin", when = { class = "WARLOCK" } },
         { text = "I'm ready for the binding, Halgar.", next = "binding", when = { class = "WARLOCK", minLevel = 10 } },
         { text = "Tell me about the succubus.", next = "succ", when = { class = "WARLOCK", minLevel = 20 } },
@@ -87,7 +87,7 @@ P:NPC {
     grimoire = {
       lines = { { id = "gr_default", text = "Egalin's, written in his grimoire, which an agent of the Scarlet Crusade named Perrine stole from us and carried off to a tower to the west. I doubt the fool knows what he has, and I want it back before he finds out." } },
       choices = {
-        { text = "Why does the Crusade want a warlock's book?", next = "grimoire2" },
+        { text = "What would the Crusade want with a warlock's book?", next = "grimoire2" },
         { text = "I'll bring it back.", next = "BACK", reply = "Do, and don't read it on the road. It isn't written for you yet." },
       },
     },
@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "eg2_default", text = "It knew before I did that I wasn't watching, and it nearly had my arm off at the shoulder before Egalin put it down. Don't trifle with the powers you wield, because they can consume even the vigilant, and I was not even that." } },
       choices = {
         { text = "So that's why you're hard on your students.", next = "BACK", reply = "I'm hard on them because the void is harder. If you'd prefer a gentler teacher, Kerwin is down the hall, and he loses fewer than me only because he sends the difficult ones here.", fx = { affinity = 1 } },
-        { text = "I won't make your mistake.", next = "BACK", reply = "You'll make a different one, and I'll be watching for it." },
+        { text = "I won't make your mistake.", next = "BACK", reply = "No, you'll make a different one, and I'll be watching for it." },
       },
     },
 
@@ -275,7 +275,7 @@ P:NPC {
         { text = "My imp keeps arguing with its own contract.", next = "imp_trouble", when = { class = "WARLOCK", pet = { family = "Imp" } } },
         { text = "My curses don't take hold the way they should.", next = "curses", when = { class = "WARLOCK" } },
         { text = "What's the infernal ritual everyone whispers about?", next = "infernal", when = { class = "WARLOCK", minLevel = 48 } },
-        { text = "Why does careful matter so much?", next = "careful" },
+        { text = "Does careful really matter so much?", next = "careful" },
         { text = "You have the manner of a teacher.", next = "before" },
         { text = "Train me. I'm hungry for more.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "What do you teach a new warlock first?", next = "imp" },
@@ -289,7 +289,7 @@ P:NPC {
     careful = {
       lines = { { id = "ca_default", text = "I once saw a warlock lose his voice for a year over a single misplaced syllable. Every spell we cast is a contract, you see, and the other party reads the small print far more closely than we do." } },
       choices = {
-        { text = "Then the rules are worth keeping exactly.", next = "BACK", reply = "They are, and I'll make a warlock of you yet. Read every syllable twice.", fx = { align = { order = 1 } } },
+        { text = "Then the rules are worth keeping exactly.", next = "BACK", reply = "Exactly, and I'll make a warlock of you yet. Read every syllable twice.", fx = { align = { order = 1 } } },
         { text = "Rules are for those without the will to bend them.", next = "BACK", reply = "Then I'll remember your name when you lose your voice, and I'll write it on my list of cautionary tales.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -308,7 +308,7 @@ P:NPC {
     curses2 = {
       lines = { { id = "cu2_default", text = "Agony, because it's simple and it's honest, and a student can watch it work and understand why. After that weakness and recklessness, and much later the ones that rot a man's tongue or his courage, which I teach slowly and with the door shut." } },
       choices = {
-        { text = "Why with the door shut?", next = "curses3" },
+        { text = "With the door shut? Is that necessary?", next = "curses3" },
         { text = "I'll start with agony, then.", next = "BACK", reply = "Calmly, please. Agony is the one that most tempts students to enjoy themselves." },
       },
     },
@@ -317,7 +317,7 @@ P:NPC {
       lines = { { id = "cu3_default", text = "Have you never listened at a door yourself? Students do, and a curse half-learned through a keyhole is worse than none at all. Some of my colleagues think the doors should be open and the students braver. What do you think?" } },
       choices = {
         { text = "Keep the door shut. Some things must be earned.", next = "BACK", reply = "Thank you. I'll tell Pickman a student agreed with me, and he'll be unbearable about it.", fx = { align = { order = 1 } } },
-        { text = "Open it. Let the brave ones listen.", next = "BACK", reply = "Spoken like Kaal. I hope you've his luck as well.", fx = { align = { order = -1 } } },
+        { text = "Open it. Let the brave ones listen.", next = "BACK", reply = "Kaal said the same thing once. I hope you've his luck as well.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
     },
@@ -332,7 +332,7 @@ P:NPC {
     infernal2 = {
       lines = { { id = "in2_default", text = "Unless the ritual is perfect, and none of them are. I've never cast it myself and I hope never to, but I'll teach you the words when you're ready, because I'd sooner you learned them in this room than from a stranger in the Plaguelands." } },
       choices = {
-        { text = "I'll be careful with them.", next = "BACK", reply = "You'll be careful, or you'll be someone else's fee. I'd prefer careful." },
+        { text = "I'll be careful with them.", next = "BACK", reply = "Be careful, or you'll be someone else's fee. I'd prefer careful." },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -503,7 +503,7 @@ P:NPC {
       lines = { { id = "np_default", text = "I chain their servants and spend them against their enemies, and every imp I burn on a Scourge ghoul is one less weapon in their hands. Some say I'm only doing what Gul'dan did with prettier reasons, and I'd like to hear which side you'd take." } },
       choices = {
         { text = "Vengeance is a good enough reason. Burn them all.", next = "BACK", reply = "Lok'tar. Then we understand each other, and I'll teach you to burn them faster.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Gul'dan had reasons too. Watch yourself.", next = "BACK", reply = "I do, every night, and I'd think less of you if you hadn't said it.", fx = { align = { honor = 1 } } },
+        { text = "Gul'dan had reasons too. Watch yourself.", next = "BACK", reply = "Every night, and I'd think less of you if you hadn't said it.", fx = { align = { honor = 1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
     },
@@ -656,7 +656,7 @@ P:NPC {
         { id = "h_again2", text = "I have a moment yet." },
       },
       choices = {
-        { text = "Why Hatebringer?", next = "hate" },
+        { text = "Hatebringer? What does the name mean?", next = "hate" },
         { text = "What's the first thing you teach?", next = "first" },
         { text = "Teach me.", next = "BUSINESS", when = { class = "MAGE" } },
         { text = "What do you make of Bethor Iceshard?", next = "bethor" },
@@ -953,7 +953,7 @@ P:NPC {
     m_portal = {
       lines = { { id = "mpo_default", text = "You must, because someone has to, and otherwise the orcs walk from Orgrimmar to the Undercity, which takes weeks and ruins their tempers. Lexington teaches the doors, and he'll be strict with you, which is quite right." } },
       choices = {
-        { text = "Carrying others is an honor, Pierce.", next = "m_road", reply = "It is, and I'm so glad you see it that way. Most of my pupils only saw the coin in it.", fx = { align = { light = 1 } } },
+        { text = "Carrying others is an honor, Pierce.", next = "m_road", reply = "An honor, and I'm so glad you see it that way. Most of my pupils only saw the coin in it.", fx = { align = { light = 1 } } },
         { text = "I'll carry those who can pay me.", next = "m_road", reply = "Well, a mage must eat, or must buy runes, at least. Do carry the poor ones now and then.", fx = { align = { light = -1 } } },
         { text = "Back to the slate.", next = "m_road" },
       },
@@ -1003,7 +1003,7 @@ P:NPC {
       big = true,
       lines = { { id = "ss_default", text = "That's kind of you, though I'm not sure the dead are owed sorrow. I keep the school key on a string around my neck, and some evenings I can't decide whether that's devotion or just a bad habit." } },
       choices = {
-        { text = "Keep the key. Some things should be kept.", next = "BACK", reply = "I think I shall, and I'm glad to have someone else say it. Devotion or habit, it's mine.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep the key. Some things should be kept.", next = "BACK", reply = "I shall, and gladly, now someone else has said it. Devotion or habit, it's mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Throw it in the canal and teach here instead.", next = "BACK", reply = "I do teach here, and I'll teach better for keeping it. The canal can have something else.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1138,10 +1138,10 @@ P:NPC {
     },
     jg_ru_leave = {
       lines = {
-        { id = "jgrl_default", text = "I tell myself so every time I open my notebook to the page where I copied them. An artisan who can't resist a beautiful thing is no artisan at all, only a magpie with a rod." },
+        { id = "jgrl_default", text = "Easily said, and harder to believe each time I open my notebook to the page where I copied them. An artisan who can't resist a beautiful thing is no artisan at all, only a magpie with a rod." },
       },
       choices = {
-        { text = "Then close the notebook.", next = "BACK", reply = "I do, every time. The trouble is that I keep opening it.", fx = { affinity = 1 } },
+        { text = "Then close the notebook.", next = "BACK", reply = "Each time. The trouble is that I keep opening it.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1198,7 +1198,7 @@ P:NPC {
     artisan = {
       lines = { { id = "ar_default", text = "Patience, mostly, and an eye for which dust is worth keeping. Anyone can break a sword into powder, but it takes years to learn which swords deserve it." } },
       choices = {
-        { text = "Every craft needs a master's standards.", next = "BACK", reply = "It does, and I'm pleased to hear it said. Come to my bench when you're ready to learn which swords deserve it.", fx = { align = { order = 1 } } },
+        { text = "Every craft needs a master's standards.", next = "BACK", reply = "I'm pleased to hear it said. Come to my bench when you're ready to learn which swords deserve it.", fx = { align = { order = 1 } } },
         { text = "Results matter more than standards, Gregorian.", next = "BACK", reply = "Results, {g:he|she} says, as though a fine sword ground to dust were a result. Go and break things elsewhere.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1239,7 +1239,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     see_price = {
-      lines = { { id = "sp_default", text = "Spoken like a goblin, and I'll thank you to keep that soul on your side of the table. Some things are worth more than they fetch, though I don't expect you to believe me." } },
+      lines = { { id = "sp_default", text = "That's a goblin's answer, and I'll thank you to keep that soul on your side of the table. Some things are worth more than they fetch, though I don't expect you to believe me." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -1359,7 +1359,7 @@ P:NPC {
         { text = "A heavy thumb on the scale never hurt anyone.", next = "BACK", reply = "It hurts the one who does it, sooner or later. That's how luck works.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd guess the warlocks are your best customers.", next = "customers" },
         { text = "Where do you get it all?", next = "source" },
-        { text = "Why is there a horseshoe over your table?", next = "horseshoe" },
+        { text = "Is that a horseshoe over your table?", next = "horseshoe" },
         { text = "Do you sell soul shards, or must I harvest my own?", next = "shards", when = { class = "WARLOCK" } },
         { text = "I'll need an ankh or two, Hannah.", next = "ankh", when = { class = "SHAMAN" } },
         { text = "Show me your wares.", next = "BUSINESS" },
@@ -1372,7 +1372,7 @@ P:NPC {
     customers = {
       lines = { { id = "cu_default", text = "The warlocks buy the most, because they spend souls like the living spend pennies. The mages complain the most, and the priests say thank you, which I've come to value more than either." } },
       choices = {
-        { text = "Manners still matter, even here.", next = "BACK", reply = "They do, and they're rarer than anything I sell. Thank you for remembering.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Manners still matter, even here.", next = "BACK", reply = "Rarer than anything I sell, down here. Thank you for remembering.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Coin talks louder than thank you, Hannah.", next = "BACK", reply = "Louder, perhaps, but it's the thank you I remember at night. Spend your coin, dear, and mind your manners.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

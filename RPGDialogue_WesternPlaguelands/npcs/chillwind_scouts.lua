@@ -63,7 +63,7 @@ P:NPC {
           text = "A Forsaken in an Alliance camp. Either you're very brave or very lost, and either way I'll be watching your hands." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Talk while I watch the road." },
+        { id = "h_again", text = "Talk while I watch the road." },
         { id = "h_again2", text = "Quietly, though. SI:7 didn't keep me alive this long by talking loud in camps." },
       },
       choices = {
@@ -104,7 +104,7 @@ P:NPC {
       big = true,
       lines = { { id = "ad_default", text = "In this place, after this long, yes. What I want now is their insignias, so their families get something more than silence, and so the Blightcaller knows we came looking." } },
       choices = {
-        { text = "Their families deserve the truth, whatever it is.", next = "BACK", reply = "They do, and I'll give it to them plainly, however it reads. Bring me those insignias and I'll write the letters myself.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Their families deserve the truth, whatever it is.", next = "BACK", reply = "I'll give it to them plainly, however it reads. Bring me those insignias and I'll write the letters myself.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell the families they died heroes, whatever happened.", next = "BACK", reply = "That's kind, and it's what most commanders do. But I've read too many of those letters to send another lie.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -121,7 +121,7 @@ P:NPC {
       big = true,
       lines = { { id = "sd_default", text = "Stormwind trusts nobody who sits down with the Forsaken, and the Dawn does, at the Bulwark, every day. Personally, I think they're the only sensible people in these lands, but I'm not paid for my opinions." } },
       choices = {
-        { text = "Working with the Forsaken against the Scourge is wise.", next = "BACK", reply = "It is, and I'll thank you not to repeat that in Stormwind. Bolvar has enough people telling him what he wants to hear.", fx = { align = { order = -1 } } },
+        { text = "Working with the Forsaken against the Scourge is wise.", next = "BACK", reply = "Wise, and I'll thank you not to repeat that in Stormwind. Bolvar has enough people telling him what he wants to hear.", fx = { align = { order = -1 } } },
         { text = "Stormwind's right. The Dawn should pick a side.", next = "BACK", reply = "Stormwind would agree with you, and the Scourge would thank you both. The Dawn's the only thing holding this country together.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
@@ -266,7 +266,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anythin' else? I've a long walk ahead." } },
       choices = {
         { text = "I've cut a path through the Scarlets near Hearthglen.", next = "dd_scarlet", when = { killed = { name = "Scarlet", min = 25 } } },
-        { text = "Why would the Crusade kill their own mage?", next = "why" },
+        { text = "The Crusade killed their own mage?", next = "why" },
         { text = "What do you want with the weapons?", next = "want" },
         { text = "Hearthglen is crawling with Scarlets.", next = "hearthglen" },
         { text = "What do you make of Chillwind Camp?", next = "camp" },

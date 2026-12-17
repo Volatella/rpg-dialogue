@@ -140,7 +140,7 @@ P:Pool {
         { id = "mf_doom", when = { npcNamed = DOOM }, text = "I would kill the one who bound me, and then everyone in sight of it, and then I would wait for the Legion to call me home. That is not a threat, mortal, but an order of battle." },
       },
       choices = {
-        { text = "Then a bound demon must stay bound, always.", next = "BACK", reply = "Spoken like a jailer, and a wise one, which is the most dangerous kind. Keep your chains strong, mortal, and never fall asleep holding them.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "Then a bound demon must stay bound, always.", next = "BACK", reply = "A jailer's answer, and a wise one, which is the most dangerous kind. Keep your chains strong, mortal, and never fall asleep holding them.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Nothing should live in chains, not even you.", next = "BACK", reply = "How sweet, and how very foolish. Say that to a warlock and watch them laugh, and then say it again when one of us is standing over them.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I've heard enough about chains.", next = "BACK" },
       },
@@ -278,7 +278,7 @@ P:Pool {
         { id = "xll_doom", when = { npcNamed = DOOM }, text = "You do not. The Legion knows loyalty, and it is not something a mortal can buy with chalk and a little blood. You have my obedience for an hour, and you should spend it quickly." },
       },
       choices = {
-        { text = "Fear and pain keep a demon in line.", next = "BACK", reply = "They do, binder, right up until the day they don't. Just remember that we keep a very careful count.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
+        { text = "Fear and pain keep a demon in line.", next = "BACK", reply = "Right up until the day they don't, binder. Just remember that we keep a very careful count.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "I keep my word, even to a demon. It unsettles them.", next = "BACK", reply = "How quaint, and how rare. A warlock who keeps bargains is a warlock who lives a long time, so perhaps you're cleverer than you look.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Back to the binding, then.", next = "BACK" },
       },
@@ -379,7 +379,7 @@ P:Pool {
         { id = "kt_doom", when = { npcNamed = DOOM }, text = "Lesser things have little to say. It fears you, binder, which tells me you are capable of cruelty, and that is the first thing about you I have liked." },
       },
       choices = {
-        { text = "Then it knows what happens if it fails me.", next = "BACK", reply = "It does, and so do I now. That's the trouble with fear, binder: it teaches everyone in the room, including the ones you didn't mean it for.", fx = { align = { light = -1, order = 1 } } },
+        { text = "Then it knows what happens if it fails me.", next = "BACK", reply = "So do I now. That's the trouble with fear, binder: it teaches everyone in the room, including the ones you didn't mean it for.", fx = { align = { light = -1, order = 1 } } },
         { text = "I've grown fond of it, chain or no chain.", next = "BACK", reply = "Fond! Of a demon! I'll tell you a secret, binder: that is either the cleverest thing a warlock can do or the last, and nobody knows which until the end.", fx = { affinity = 1, align = { light = 1, order = -1 } } },
         { text = "That's enough about me.", next = "BACK" },
       },
@@ -393,7 +393,7 @@ P:Pool {
         { id = "xh_succ", when = { npcNamed = SUCC }, text = "Oh, a holy one, glowing at me. You're very pretty when you're righteous, darling, and you're blushing, which I take as a compliment." },
       },
       choices = {
-        { text = "A demon has no place in this world. Begone.", next = "BACK", reply = "Spoken like a true servant of the Light, and with such a lovely glow. I'll see you again, I expect, and you'll be a little older.", fx = { affinity = -2, align = { light = 1 } } },
+        { text = "A demon has no place in this world. Begone.", next = "BACK", reply = "Such conviction, and with such a lovely glow. I'll see you again, I expect, and you'll be a little older.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "You've harmed no one. I'll let you be.", next = "BACK", reply = "Mercy from the Light's own servant, to a demon? I'll remember it, mortal, though I promise you it won't be in the way you're hoping.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll keep an eye on you.", next = "BACK" },
       },
@@ -743,7 +743,7 @@ P:NPC {
     },
     jar = {
       lines = {
-        { id = "j_default", text = "I do, and it's a very good jar, with a cork that fits and a view of Gorzeeki's breakfast. Imps who live outside of jars get used for target practice, so I count myself fortunate." },
+        { id = "j_default", text = "A very good jar, with a cork that fits and a view of Gorzeeki's breakfast. Imps who live outside of jars get used for target practice, so I count myself fortunate." },
       },
       choices = {
         { text = "Don't you want your freedom?", next = "jar_free" },

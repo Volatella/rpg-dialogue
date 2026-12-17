@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "hm_default", text = "Every soul I free might be her, or might be somebody else's mother, and either way it's worth doing. The hate gets me out of bed, but it's the other thing that sends me down the road." } },
       choices = {
         { text = "Hold on to the other thing. It's what matters.", next = "BACK", reply = "I'll try, {g:lad|lass}. Some days it's the only thing that keeps the hate honest.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Hate's served you well. Keep it sharp.", next = "BACK", reply = "It has, and it will, but I'd not want it to be all that's left of me. Keep it sharp, aye, but keep the other thing too.", fx = { align = { light = -1 } } },
+        { text = "Hate's served you well. Keep it sharp.", next = "BACK", reply = "And it will, but I'd not want it to be all that's left of me. Keep it sharp, aye, but keep the other thing too.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

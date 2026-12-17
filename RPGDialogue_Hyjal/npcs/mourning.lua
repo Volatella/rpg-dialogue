@@ -78,7 +78,7 @@ P:NPC {
       },
       choices = {
         { text = "What is it like, tending to the dead?", next = "mr_tend" },
-        { text = "Why wouldn't you eat the demon?", next = "dd_xarkul", when = { questDone = TODO_QUEST("Yashiro's Windwalk") } },
+        { text = "You wouldn't eat a demon, then?", next = "dd_xarkul", when = { questDone = TODO_QUEST("Yashiro's Windwalk") } },
         { text = "These dead were soldiers once, by the look of them.", next = "dead" },
         { text = "The dead here should not be walking.", next = "why" },
         { text = "What does a Wild God want with carrion?", next = "cycle" },
@@ -313,7 +313,7 @@ P:NPC {
       { id = "am_val", when = { grudge = "values" }, text = "Bring me the walking dead in pieces small enough to be useful. That is how one makes amends to a vulture." },
     },
     spite = {
-      { id = "sp_1", text = "I think you will make a very ordinary meal, little meat, and I will not hurry to it." },
+      { id = "sp_1", text = "Such a very ordinary meal you will make, little meat, and I will not hurry to it." },
       { id = "sp_scourge", when = { grudge = { worst = "prejudice" } }, text = "I think you are a meal that argues, and I have never liked those. Lie down, and we will both be happier." },
     },
     regard = {

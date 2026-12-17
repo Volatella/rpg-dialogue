@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "w5_inside2_l", text = "That's the trouble, isn't it? Sputtervalve pays me, so Sputtervalve gets the report. But Grezzik taught me to pick a lock when I was six. If I see trouble coming his way, I don't know which hand I'll write the warning with." } },
       choices = {
         { text = "Family comes before any contract. Warn him.", next = "BACK", reply = "My mother would say the same. My mother never had to work for Sputtervalve.", fx = { align = { honor = 1 } } },
-        { text = "Business is business. Keep the job.", next = "BACK", reply = "Spoken like a true goblin. I hate that you're probably right.", fx = { align = { honor = -1 } } },
+        { text = "Business is business. Keep the job.", next = "BACK", reply = "Ugh. I hate that you're probably right.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -165,9 +165,9 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Hecht Copperpinch, at your service, selling the finest Smokywood goods this side of anywhere. The soldiers at the rampart eat my sausages, and nobody has died of them yet." } },
-      again = { { id = "h_again", text = "Anything else? I have a tin for every mood." } },
+      again = { { id = "h_again", text = "What's your mood now? I have a tin for every one." } },
       choices = {
-        { text = "Smokywood treats bring joy to the road.", next = "BACK", reply = "They do, friend! You get it.", fx = { align = { light = 1 } } },
+        { text = "Smokywood treats bring joy to the road.", next = "BACK", reply = "See, friend? You get it!", fx = { align = { light = 1 } } },
         { text = "Holiday treats are just a goblin scheme.", next = "BACK", reply = "Hey, that's business.", fx = { align = { light = -1 } } },
         { text = "What is Smokywood Pastures?", next = "smoky" },
         { text = "Who buys from you out here?", next = "buyers" },
@@ -803,7 +803,7 @@ P:NPC {
       choices = {
         { text = "Style matters, even on the road.", next = "BACK", reply = "Exactly! The dust is no excuse. You, darling, have an eye.", fx = { align = { honor = 1 } } },
         { text = "Style is pointless in the Barrens.", next = "BACK", reply = "Then look terrible.", fx = { align = { honor = -1 } } },
-        { text = "Why sell robes in the middle of the Barrens?", next = "why" },
+        { text = "Robes, in the middle of the Barrens?", next = "why" },
         { text = "Your neighbour sells leather.", next = "pizz" },
         { text = "Who are your best customers?", next = "xcust" },
         { text = "Where do you get your cloth?", next = "xcloth" },
@@ -1077,13 +1077,13 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Pooka, and that loud little warrior is my son Mogg. His father is away fighting for the Horde, so Mogg has decided to guard the hut against every harpy in the Barrens." } },
-      again = { { id = "h_again", text = "Anything else? Mind the washing." } },
+      again = { { id = "h_again", text = "Mind the washing, if you stay." } },
       choices = {
         { text = "A warrior's family is his strength.", next = "BACK", reply = "It is. My husband fights for us.", fx = { align = { honor = 1 } } },
         { text = "A warrior should fight, not tend family.", next = "BACK", reply = "My husband fights. I tend family.", fx = { align = { honor = -1 } } },
         { text = "Where is his father fighting?", next = "father" },
         { text = "Mogg will make a fine warrior.", next = "mogg" },
-        { text = "Why live out here alone?", next = "alone" },
+        { text = "Isn't it lonely, living out here?", next = "alone" },
         { text = "How do you manage alone?", next = "xmanage" },
         { text = "What was life like before the Barrens?", next = "xbefore" },
         { text = "Do you worry about Mogg?", next = "xworry" },
@@ -1313,7 +1313,7 @@ P:NPC {
       },
       choices = {
         { text = "Then hold it, and strike hard when you must.", next = "BACK", reply = "That's the answer of a soldier. Good.", fx = { align = { honor = -1 } } },
-        { text = "A truce with the elves would save more lives.", next = "BACK", reply = "Thrall has said the same. The Sentinels haven't, and they're the ones with arrows.", fx = { align = { honor = 1 } } },
+        { text = "A truce with the elves would save more lives.", next = "BACK", reply = "The Warchief wants one too. The Sentinels don't, and they're the ones with arrows.", fx = { align = { honor = 1 } } },
       },
     },
     yelf = {
@@ -1359,7 +1359,7 @@ P:NPC {
         { text = "Water gives life to the Barrens.", next = "BACK", reply = "It does. The deep remembers.", fx = { align = { light = 1 } } },
         { text = "Water is just water.", next = "BACK", reply = "The deep does not forgive.", fx = { align = { light = -1 } } },
         { text = "What sickness is in the water?", next = "sick" },
-        { text = "Why answer Islen at all?", next = "islen" },
+        { text = "Is Islen different from the others who call on you?", next = "islen" },
         { text = "What is the sea like, where you come from?", next = "xsea" },
         { text = "Do you feel the other elements?", next = "xelements" },
         { text = "I have walked the path of water myself.", next = "xshaman", when = { class = "SHAMAN" } },
@@ -1505,7 +1505,7 @@ P:NPC {
       choices = {
         { text = "Do you mend Horde and Alliance alike?", next = "mp_both" },
         { text = "Who comes to you for mending?", next = "patients" },
-        { text = "Why not set up inside Ratchet?", next = "outside" },
+        { text = "You'd rather work out here than inside Ratchet?", next = "outside" },
         { text = "Do you ever mend people for free?", next = "free" },
         { text = "I heal too. Need a hand?", next = "healer", when = { class = { "PRIEST", "DRUID", "SHAMAN", "PALADIN" } } },
         { text = "How did you learn to mend wounds?", next = "xlearn" },
@@ -1609,7 +1609,7 @@ P:NPC {
         { id = "x_xlearn", text = "On a pirate ship off the Stranglethorn coast, sweetheart, where the surgeon drank more than he stitched. When he fell overboard, somebody had to hold the needle, and the captain pointed at me." },
       },
       choices = {
-        { text = "Why did you leave the ship?", next = "xleave" },
+        { text = "What made you leave the ship?", next = "xleave" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1675,7 +1675,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Jaxxil Sparks, purveyor of explosive celebration. When the festivals roll around, I'm the reason the sky over Ratchet turns every colour it has." } },
-      again = { { id = "h_again", text = "Anything else? Don't stand too close to the crate." } },
+      again = { { id = "h_again", text = "Don't stand too close to the crate while you think." } },
       choices = {
         { text = "Fireworks bring joy to everyone.", next = "BACK", reply = "They do! You get it, friend.", fx = { align = { light = 1 } } },
         { text = "Fireworks are dangerous and wasteful.", next = "BACK", reply = "Then don't light 'em, pal. More sparks for me.", fx = { align = { light = -1 } } },
@@ -2104,12 +2104,12 @@ P:NPC {
         { id = "h_again2", text = "The moon is patient, and so am I. Speak." },
       },
       choices = {
-        { text = "Why does a kaldorei elder rest in a Horde town?", next = "mw_horde" },
+        { text = "How does a kaldorei elder come to rest in a Horde town?", next = "mw_horde" },
         { text = "Why do you watch the moon?", next = "moon" },
         { text = "What does an elder do at the festival?", next = "duty" },
         { text = "You seem very at peace out here.", next = "peace" },
         { text = "The tauren call the moon Mu'sha. Is she Elune?", next = "elune", when = { class = "DRUID" } },
-        { text = "Why does a night elf honour the festival here?", next = "yhere" },
+        { text = "A night elf honouring the festival here? I think I can guess why.", next = "yhere" },
         { text = "Do you grieve for anyone?", next = "ygrief" },
         { text = "Are the night elves and tauren friends?", next = "yfriends" },
         { text = "What did your grandmother sing?", next = "ysong" },
@@ -2293,7 +2293,7 @@ P:NPC {
         { text = "What does the wind say about the war?", next = "ywar" },
         { text = "Is it hard, being old?", next = "yold" },
         { text = "Shall we honour the ancestors together?", next = "ytauren", when = { race = "Tauren" } },
-        { text = "Why stand here by the Ratchet road, Elder?", next = "w5_road" },
+        { text = "What keeps you standing by the Ratchet road, Elder?", next = "w5_road" },
         { text = "Farewell, Elder.", next = "END" },
       },
     },
@@ -2456,11 +2456,11 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Smythe, cannoneer of Northwatch, by order of Lady Proudmoore. We keep the guns trained on the coast road, and the Horde knows it, which is why they keep sending people to kill us." } },
-      again = { { id = "h_again", text = "Anything else? I've a gun to clean." } },
+      again = { { id = "h_again", text = "I've a gun to clean, but I can talk while I do it." } },
       choices = {
         { text = "Northwatch must be held.", next = "BACK", reply = "It must. By order.", fx = { align = { order = 1 } } },
         { text = "Northwatch is a waste of good soldiers.", next = "BACK", reply = "Mind the kegs.", fx = { align = { order = -1 } } },
-        { text = "Why is Northwatch here at all?", next = "why" },
+        { text = "What is Northwatch doing here at all?", next = "why" },
         { text = "The Horde wants you dead?", next = "dead" },
         { text = "How long have you served at Northwatch?", next = "xserve" },
         { text = "What do you think of the orcs?", next = "xorcs" },
@@ -2468,7 +2468,7 @@ P:NPC {
         { text = "How do you get powder out here?", next = "ypowder" },
         { text = "What do you think of Whessan?", next = "ywhess" },
         { text = "Ever seen a dwarf cannon? We'd teach you a thing or two.", next = "ydwarf", when = { race = "Dwarf" } },
-        { text = "Where were you born, cannoneer?", next = "ylord" },
+        { text = "Are you from Lordaeron too, cannoneer?", next = "ylord" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -2670,7 +2670,7 @@ P:NPC {
     },
     xsoon = {
       lines = {
-        { id = "x_xsoon", text = "I said the same, and Smythe said a gunner who shoots at tortoises will have no powder left when the orcs come. We argued till dawn about it." },
+        { id = "x_xsoon", text = "I argued that very thing, and Smythe said a gunner who shoots at tortoises will have no powder left when the orcs come. We argued till dawn about it." },
       },
       choices = {
         { text = "Better too soon. Hesitation gets soldiers killed.", next = "BACK", reply = "Ha! I'll tell Smythe a stranger agrees with me.", fx = { align = { order = -1 } } },
@@ -2881,7 +2881,7 @@ P:NPC {
         { id = "x_xrelic", text = "Aye, or a troll's, or somethin' older than both. I'm a digger, not a scholar, so I'll leave the guessin' to the Explorers' League and keep my head down." },
       },
       choices = {
-        { text = "Whatever you find belongs to Ironforge. Keep digging.", next = "BACK", reply = "Spoken like the foreman's own conscience. Aye, I'll keep at it.", fx = { align = { order = 1 } } },
+        { text = "Whatever you find belongs to Ironforge. Keep digging.", next = "BACK", reply = "You sound like the foreman's own conscience. Aye, I'll keep at it.", fx = { align = { order = 1 } } },
         { text = "Whatever you find belongs to this land.", next = "BACK", reply = "The tauren would thank ye for that. I'm nae sure I can afford to.", fx = { align = { order = -1 } } },
       },
     },
@@ -3231,7 +3231,7 @@ P:NPC {
         { text = "Watching grass all day is pointless.", next = "BACK", reply = "Then ye'd never see the tauren coming.", fx = { align = { order = -1 } } },
         { text = "Seen much trouble?", next = "trouble" },
         { text = "That's a fine rifle.", next = "rifle" },
-        { text = "Why do you call your rifle Bessie?", next = "xbessie" },
+        { text = "Your rifle has a name? Bessie?", next = "xbessie" },
         { text = "Do you ever shoot the tauren?", next = "xtauren" },
         { text = "Teach me something about shooting.", next = "xteach", when = { class = "HUNTER" } },
         { text = "How long is your watch?", next = "ywatch" },
@@ -3742,7 +3742,7 @@ P:NPC {
         { id = "yylost_d", text = "Once, in a storm out of the south, the little cutter Gazlowe's Folly. Every crate drowned and the crew swam ashore cursing my name. I still pay for it every month, out of my own pocket." },
       },
       choices = {
-        { text = "Why pay for it yourself?", next = "ywhy" },
+        { text = "You're paying for it yourself?", next = "ywhy" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

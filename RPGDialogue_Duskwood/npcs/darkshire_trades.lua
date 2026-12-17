@@ -21,7 +21,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, and so do I, most nights. Your wind spirits might steady them in flight." } },
+      lines = { { id = "xdsham_default", text = "So do I, most nights. Your wind spirits might steady them in flight." } },
       choices = {
         { text = "Then keep them steady, Felicia. They need you.", next = "BACK", reply = "I'll do my best, though some nights it's me who needs steadying more than them. Thank you for the kind word.", fx = { align = { order = 1 } } },
         { text = "Gryphons should be brave. Train them harder.", next = "BACK", reply = "You can't train the fear out of a bird that sees wolves under its roost every night. Kindness works better, though it's slower.", fx = { align = { order = -1 } } },
@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Now and then, wrapped and strapped, to families in Stormwind who'd rather bury their own. The birds go quiet on those flights, even the noisy ones, and I've never had to tell them why." } },
       choices = {
-        { text = "That's a kindness, Felicia. The dead deserve to go home.", next = "BACK", reply = "It is, and the families write back sometimes, which is more than Stormwind does. Thank you for understanding.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's a kindness, Felicia. The dead deserve to go home.", next = "BACK", reply = "The families write back sometimes, which is more than Stormwind does. Thank you for understanding.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bury them here. The living need those birds more.", next = "BACK", reply = "That's practical, I suppose, and a few families would agree with you. But I'll not refuse a mother her son.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Felicia.", next = "BACK" },
       },
@@ -128,7 +128,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. My gryphons hate Duskwood's dark nearly as much as the townsfolk do. Do your wind spirits calm them?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? The birds want their supper." },
+        { id = "h_again", text = "The birds want their supper, so don't keep me." },
         { id = "h_again2", text = "It's quiet in here for once, so ask away." },
       },
       choices = {
@@ -136,13 +136,13 @@ P:NPC {
         { text = "Why do the gryphons hate the wood?", next = "a" },
         { text = "Who flies out of Darkshire?", next = "b" },
         { text = "Do your gryphons ever carry warriors to the fight, Felicia?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why do the wolves frighten the gryphons, Felicia?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "The wolves frighten the gryphons, Felicia?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your gryphons ever carry the dead home, Felicia?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Your gryphons could carry word to Stormwind faster than letters.", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why do your gryphons hate Duskwood's dark so much?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "Your gryphons really hate Duskwood's dark, don't they?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "I'd guess some fly out of Darkshire who'd rather not be seen.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Your gryphons don't look keen on mages.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why won't your gryphons carry what travels with me, Felicia?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Your gryphons won't carry what travels with me, Felicia?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Your gryphons seem to fear the dark, Felicia.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Thank you, Felicia.", next = "END" },
       },
@@ -239,7 +239,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll face it and go for the knee.", next = "BACK", reply = "Face first, knee first, and you'll come back, which is more than the last one did.", fx = { align = { honor = 1 } } },
-        { text = "The back has always served me, Gavin.", next = "BACK", reply = "It has, I'm sure, against men. Worgen are another matter, and I'll say a word at your grave.", fx = { align = { honor = -1 } } },
+        { text = "The back has always served me, Gavin.", next = "BACK", reply = "Against men, I'm sure. Worgen are another matter, and I'll say a word at your grave.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Gavin.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       lines = { { id = "a2_default", text = "Something blunt, because bones don't bleed. Some say the Light does better than any mace, but I've never sold a prayer and I won't start now." } },
       choices = {
         { text = "Faith is the better weapon. Steel only finishes the job.", next = "BACK", reply = "Maybe it is, and I'll not argue with a priest. But I'll still sell the steel to finish the job.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Steel is what keeps this town alive, not prayers.", next = "BACK", reply = "It is, and it always has been, though the priests won't say so. I'll keep the forge hot.", fx = { align = { light = -1 } } },
+        { text = "Steel is what keeps this town alive, not prayers.", next = "BACK", reply = "Always has been, though the priests won't say so. I'll keep the forge hot.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

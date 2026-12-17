@@ -77,7 +77,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I'm Annora, and I teach the higher arts of enchanting to those who are clever and brave enough to find me. These ruins are quiet, the scorpids keep the curious away, and the titans' stone hums with old magic." } },
       again = {
-        { id = "h_again", text = "Anything else? I was in the middle of something." },
+        { id = "h_again", text = "Make it quick; I was in the middle of something." },
         { id = "xh_again2", text = "You're still here, which means you either want training or you've lost your way back to the gate." },
         { id = "xh_again3", when = { profession = { "Enchanting" } }, text = "Well, enchanter? Ask your question before the dust settles on it." },
       },

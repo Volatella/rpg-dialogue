@@ -36,7 +36,7 @@ P:NPC {
     w2keep = {
       lines = { { id = "w2kp_default", text = "A tin disc with a number stamped on it, the one the guards hung round my neck in the internment camp. Karus threw his in the sea the day we crossed, and Koma uses his as a counter at knucklebones, but mine stays in the vault." } },
       choices = {
-        { text = "Why keep something from that place?", next = "w2keep2" },
+        { text = "You kept something from the camps?", next = "w2keep2" },
         { text = "I'd have thrown mine in the sea too.", next = "w2keep2" },
         { text = "I'd like to talk about something else, Soran.", next = "BACK" },
       },
@@ -72,7 +72,7 @@ P:NPC {
       },
     },
     so_armory2 = {
-      lines = { { id = "so_armory2_l", text = "They are, and that's why it works. Sana won't move a copper on a price and Morgum won't stop haggling, so every customer finds one of them to their liking, and the shop never goes quiet." } },
+      lines = { { id = "so_armory2_l", text = "Night and day, and that's why it works. Sana won't move a copper on a price and Morgum won't stop haggling, so every customer finds one of them to their liking, and the shop never goes quiet." } },
       choices = {
         { text = "A good balance.", next = "BACK" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -159,7 +159,7 @@ P:NPC {
     },
     coin = {
       lines = {
-        { id = "coin_default", text = "I think it's a strange thing for orcs to have. We'd no coin on Draenor that I remember, only what a clan held together, and in the camps we had nothing. Now a peon can save a silver and call it his own. I can't decide if that makes us freer or only more alone." },
+        { id = "coin_default", text = "Coin is a strange thing for orcs to have. We'd no coin on Draenor that I remember, only what a clan held together, and in the camps we had nothing. Now a peon can save a silver and call it his own. I can't decide if that makes us freer or only more alone." },
       },
       choices = {
         { text = "Freer. What's yours can't be taken by a chief's whim.", next = "BACK", reply = "That's the best of it, I agree. I only notice that nobody shares a vault.", fx = { align = { order = -1 } } },
@@ -426,7 +426,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me the listings.", next = "BUSINESS" },
-        { text = "Why does the house need a ledger at all?", next = "ledger" },
+        { text = "Surely a handshake would do instead of a ledger?", next = "ledger" },
         { text = "Has anyone tried to cheat the house?", next = "cheat" },
         { text = "How do you work beside Wabang?", next = "wabang" },
         { text = "What does the ledger say about the city?", next = "city" },
@@ -556,7 +556,7 @@ P:NPC {
       lines = { { id = "vh_need_l", text = "Wool, mon, for de winter nights on de coast, which be colder dan de orcs believe. De young ones sleep on de sand in de raptor pens to keep de beasts calm, and dey need blankets more dan anything." } },
       choices = {
         { text = "Then I'll bring wool when I find it.", next = "vh_need2" },
-        { text = "Why sleep with the raptors at all?", next = "vh_need2" },
+        { text = "You actually sleep with the raptors?", next = "vh_need2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -596,7 +596,7 @@ P:NPC {
       },
       choices = {
         { text = "I've cloth to give, Vehena.", next = "BUSINESS" },
-        { text = "Why does the tribe need so much cloth?", next = "why" },
+        { text = "How did the tribe come to need so much cloth?", next = "why" },
         { text = "Where does it all go?", next = "goes" },
         { text = "Rashona gathers cloth for the orcs. Do you compete?", next = "rashona" },
         { text = "How did the Darkspear come to leave the isles?", next = "isles" },
@@ -1460,7 +1460,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Is there something further? Ask it plainly, and I will give you the answer once." },
         { id = "h_again2", text = "Be brief, if you would." },
-        { id = "h_again3", text = "You'll get a straight answer from me." },
+        { id = "h_again3", text = "Ask, and I'll answer straight." },
       },
       choices = {
         { text = "Show me your mail, Sana.", next = "BUSINESS" },
@@ -1486,7 +1486,7 @@ P:NPC {
     },
     price2 = {
       lines = {
-        { id = "price2_default", text = "It is, and I have lost sales by it. There was a young hunter, newly come from the Valley of Trials, who was four silver short of a hauberk. She did not beg, and I respected her for that. She only looked at it for a long while and then put it back on the hook." },
+        { id = "price2_default", text = "I have lost sales by it. There was a young hunter, newly come from the Valley of Trials, who was four silver short of a hauberk. She did not beg, and I respected her for that. She only looked at it for a long while and then put it back on the hook." },
       },
       choices = {
         { text = "Did you let her have it?", next = "price3" },
@@ -1645,7 +1645,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your blades, Kareth.", next = "BUSINESS" },
-        { text = "Why call it the Slow Blade?", next = "name" },
+        { text = "What's the meaning behind the Slow Blade?", next = "name" },
         { text = "You never ask what a knife is for.", next = "ask" },
         { text = "What do you make of your neighbors in the Cleft?", next = "cleft" },
         { text = "You know the Shattered Hand's trainers.", next = "hand" },
@@ -1944,7 +1944,7 @@ P:NPC {
       choices = { { text = "Your secret's safe.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ol_block = {
-      lines = { { id = "ol_block_l", text = "It is, and I'll keep it so. A dirty block makes for sick grunts, and sick grunts make for an angry Warchief, and I've no wish to explain myself to him." } },
+      lines = { { id = "ol_block_l", text = "Spotless, and I'll keep it so. A dirty block makes for sick grunts, and sick grunts make for an angry Warchief, and I've no wish to explain myself to him." } },
       choices = {
         { text = "How often do you scrub it?", next = "ol_block2" },
         { text = "Has anyone ever fallen ill from your meat?", next = "ol_block2" },
@@ -2100,7 +2100,7 @@ P:NPC {
     w2pack = {
       lines = { { id = "w2pk_default", text = "This one, under the counter. I've been stitching it for myself for six years, a little at a time, with a pocket for every place in my book. It's never had anything in it, and it's the best pack I've ever made." } },
       choices = {
-        { text = "Why not fill it and go?", next = "w2pack2" },
+        { text = "What's stopping you from filling it and going?", next = "w2pack2" },
         { text = "Six years is a long time to wait.", next = "w2pack2" },
         { text = "Can we turn to something else, Gotri?", next = "BACK" },
       },
@@ -2165,7 +2165,7 @@ P:NPC {
     },
     ask = {
       lines = {
-        { id = "ask_default", text = "I do, and I write the answers down. I've a book under the counter with every place a customer has named to me, and what they said of it. There are four hundred and some now. A grunt told me about snow last year, and I made him say it three times." },
+        { id = "ask_default", text = "Every time, and I write the answers down. I've a book under the counter with every place a customer has named to me, and what they said of it. There are four hundred and some now. A grunt told me about snow last year, and I made him say it three times." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -2192,7 +2192,7 @@ P:NPC {
     never3 = {
       big = true,
       lines = {
-        { id = "never3_default", text = "I think I am. A hunter told me Thunder Bluff is the most beautiful place in the world, and I've built it in my head a hundred times. If I went and it was only some tents on a hill, I'd have lost it. So I sell bags to those who are braver than I am." },
+        { id = "never3_default", text = "Perhaps I am. A hunter told me Thunder Bluff is the most beautiful place in the world, and I've built it in my head a hundred times. If I went and it was only some tents on a hill, I'd have lost it. So I sell bags to those who are braver than I am." },
       },
       choices = {
         { text = "Go. A real hill is worth more than a perfect dream.", next = "BACK", reply = "They all tell me that, with their boots still dusty. One spring I'll shut the door and do it. I've said so for six springs.", fx = { affinity = 1, align = { order = -1 } } },
@@ -2279,9 +2279,9 @@ P:NPC {
       choices = { { text = "Sound business.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     ho_scales = {
-      lines = { { id = "ho_scales_l", text = "They are, and they cost me a season's profit, from a goblin in Ratchet who swore they'd never be off by a grain. They haven't been, which is more than I can say for any goblin I've ever bought anything else from." } },
+      lines = { { id = "ho_scales_l", text = "To the grain, and they cost me a season's profit, from a goblin in Ratchet who swore they'd never be off. They haven't been, which is more than I can say for any goblin I've ever bought anything else from." } },
       choices = {
-        { text = "Why does a grain matter so much?", next = "ho_scales2" },
+        { text = "Can a single grain really matter that much?", next = "ho_scales2" },
         { text = "So one goblin kept his word.", next = "ho_scales2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2323,7 +2323,7 @@ P:NPC {
       choices = {
         { text = "Show me your reagents, Horthus.", next = "BUSINESS" },
         { text = "A reagent seller with no magic of his own.", next = "nomagic" },
-        { text = "Why do spells need reagents at all?", next = "why" },
+        { text = "Do you know what reagents actually do for a spell?", next = "why" },
         { text = "Who buys the most from you?", next = "buyers" },
         { text = "Shan'ti sells fruit near your stall.", next = "shanti" },
         { text = "What should a shaman never run short of?", next = "shaman", when = { class = "SHAMAN" } },
@@ -2638,7 +2638,7 @@ P:NPC {
     tg_vets = {
       lines = { { id = "tg_vets_l", text = "The same things the young ones do, only they buy them without being told. A veteran asks for flint, rope and a waterskin before he asks for anything else, and he always buys one more torch than he needs." } },
       choices = {
-        { text = "Why the extra torch?", next = "tg_vets2" },
+        { text = "An extra torch? Who taught them that?", next = "tg_vets2" },
         { text = "So experience makes a careful shopper.", next = "tg_vets2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2795,7 +2795,7 @@ P:NPC {
       },
     },
     ga_stitch2 = {
-      lines = { { id = "ga_stitch2_l", text = "It does, and it is, and the guilds wait for it without complaint once I tell them why. A tabard that frays at the edge is a banner that falls in battle, and I'll not have one of mine fall." } },
+      lines = { { id = "ga_stitch2_l", text = "Weeks, and the guilds wait for it without complaint once I tell them why. A tabard that frays at the edge is a banner that falls in battle, and I'll not have one of mine fall." } },
       choices = {
         { text = "Then your tabards are worth the wait.", next = "BACK" },
         { text = "I had something else on my mind, Garyl.", next = "BACK" },
@@ -2829,7 +2829,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your tabards, Garyl.", next = "BUSINESS" },
-        { text = "Why does a tabard matter so much?", next = "matter" },
+        { text = "Does a tabard truly mean so much to an orc?", next = "matter" },
         { text = "What makes a good emblem?", next = "emblem" },
         { text = "You work beside Urtrun Clanbringer.", next = "urtrun" },
         { text = "Which colors do the guilds of the Horde favor?", next = "colors" },

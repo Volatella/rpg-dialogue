@@ -155,7 +155,7 @@ P:NPC {
         { id = "yexpedi_yright_d", text = "The expedition leader says nae, that he broke the rule an' paid for it. I say he did what a priest should do, an' the rule was wrong. We've argued about it every night since. Neither of us is winnin'." },
       },
       choices = {
-        { text = "The rule keeps priests alive. He broke it.", next = "BACK", reply = "Aye. The leader says the same. Maybe I'm only grievin'.", fx = { align = { order = 1 } } },
+        { text = "The rule keeps priests alive. He broke it.", next = "BACK", reply = "Aye, the rule's the rule. Maybe I'm only grievin'.", fx = { align = { order = 1 } } },
         { text = "He did right. A priest goes where he's needed.", next = "BACK", reply = "Thank ye. I'll tell his mother that, when I write.", fx = { align = { order = -1 } } },
       },
     },
@@ -293,7 +293,7 @@ P:NPC {
     festival = {
       lines = { { id = "f_default", text = "It is the turning of the year under the full moon, when every people honours its elders. The living give us their respect, and we give them a little luck and the coin of our line." } },
       choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "What draws the elders to Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

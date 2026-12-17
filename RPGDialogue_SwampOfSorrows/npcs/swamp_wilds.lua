@@ -104,7 +104,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Worth? My eternal gratitude, and whatever's left of my strongbox, if the murlocs haven't eaten it. Just get me out, friend, because they come back to stare at me at dusk, and I've started to think they're deciding something." } },
       choices = {
-        { text = "Your gratitude is enough. Let's get you out.", next = "BACK", reply = "It is, friend, and you're a rare one for saying so. Let's go, before they come back.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your gratitude is enough. Let's get you out.", next = "BACK", reply = "More than enough, friend, and you're a rare one for saying so. Let's go, before they come back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Gratitude doesn't spend. That strongbox had better be full.", next = "BACK", reply = "Full? I'll make it full, friend, if I have to sell my boots. Just get me out.", fx = { align = { honor = -1 } } },
         { text = "On to other things.", next = "BACK" },
       },
@@ -161,7 +161,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter! You wouldn't have a sharp eye for things that glitter, would you, because my strongbox is out there somewhere in a murloc's nest." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask quickly, please, before they come back." },
+        { id = "h_again", text = "Quickly, please, before they come back." },
         { id = "h_again2", text = "I'm not going anywhere, worse luck." },
       },
       choices = {
@@ -175,8 +175,8 @@ P:NPC {
         { text = "I could pick this lock, Galen. What's it worth?", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Galen's Escape") }, class = "ROGUE" } },
         { text = "Shall I turn your guards into sheep, Galen?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Galen's Escape") }, class = "MAGE" } },
         { text = "I'd guess you prayed every night in that cage.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why would murlocs run from a paladin, Galen?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why didn't you fight off the murlocs, Galen?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Would murlocs really run from a paladin, Galen?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Couldn't you fight off the murlocs, Galen?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Where might the murlocs have taken your strongbox, Galen?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "I'll be back.", next = "END" },
       },
@@ -186,7 +186,7 @@ P:NPC {
         { id = "ca_default", text = "I was taking a shortcut through the swamp, which was my first mistake. The road to Stonard is long, and I thought I could cut through the sanctuary, but the murlocs had other ideas, and here I am." },
       },
       choices = {
-        { text = "Why travel the swamp alone?", next = "caught_alone" },
+        { text = "You travel the swamp alone?", next = "caught_alone" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -296,7 +296,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They were the best I ever knew, and the most loyal, which is why they held their ground and waited for orders that never came. I trained them to obey, and their obedience killed them, and I have had a long time to wonder whether I trained them wrong." } },
       choices = {
-        { text = "Obedience is a soldier's duty, even when it costs everything.", next = "BACK", reply = "It is, and they did it well. But it cost them their lives, and I taught them to pay it.", fx = { align = { order = 1 } } },
+        { text = "Obedience is a soldier's duty, even when it costs everything.", next = "BACK", reply = "They did it well. But it cost them their lives, and I taught them to pay it.", fx = { align = { order = 1 } } },
         { text = "A good soldier knows when to break from orders.", next = "BACK", reply = "A good soldier, yes, and a good captain should teach that. I did not, and they died for it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

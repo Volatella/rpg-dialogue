@@ -133,7 +133,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin, in Stonard. Well, that's one more piece of history for these stones, and I didn't think they had room for any more." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've got the time, which is the one thing Stonard has more of than mud and honor." },
+        { id = "h_again", text = "I've got the time, which is the one thing Stonard has more of than mud and honor." },
         { id = "h_again2", text = "The mud isn't going anywhere, and neither am I." },
       },
       choices = {
@@ -146,7 +146,7 @@ P:NPC {
         { text = "The swamp feels like home to me, Dar.", next = "k_troll", when = { race = "Troll" } },
         { text = "There must be something worth stealing round here, Dar.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "What do you know of Stonard's old warlocks?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why does Stonard need warriors on its walls, Dar?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "What does Stonard need warriors on its walls for, Dar?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What's worth hunting around Stonard, Dar?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "What lives in the swamp that keeps you up at night, Dar?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "What would these old stones make of a Forsaken paladin, Dar?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "Any sawtooth will do?", next = "tokkar_young" },
-        { text = "Why can't his own soldiers hunt?", next = "tokkar_beach" },
+        { text = "Can't his own soldiers hunt?", next = "tokkar_beach" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -171,7 +171,7 @@ P:NPC {
         { id = "ty_default", text = "No, and mind this part: leave the young ones be. Kill every small sawtooth now and there won't be a big one left to eat next season, and then Tok'Kar will complain to me about that as well." },
       },
       choices = {
-        { text = "Leave the young. That's good hunting.", next = "BACK", reply = "It is, and Tok'Kar will thank you for it. Next season's sawtooths are this season's young.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Leave the young. That's good hunting.", next = "BACK", reply = "Tok'Kar will thank you for it. Next season's sawtooths are this season's young.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Meat is meat. I'll take what I find.", next = "BACK", reply = "Then there'll be no meat next season, and Tok'Kar will have your hide. Leave the little ones.", fx = { align = { order = -1 } } },
       },
     },
@@ -203,7 +203,7 @@ P:NPC {
         { id = "ho_default", text = "Not a bit of it. Home was dry, and you could see the sky, and nothing in the water wanted to eat you. But a Horde outpost doesn't run itself, and somebody has to send the meat to the beach." },
       },
       choices = {
-        { text = "Duty's enough reason to stay.", next = "BACK", reply = "It is, most days. Somebody has to keep the stones from sinking.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Duty's enough reason to stay.", next = "BACK", reply = "Most days. Somebody has to keep the stones from sinking.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd have left long ago.", next = "BACK", reply = "So would I, if I'm honest, and I've thought it. But somebody has to stay, and it's me.", fx = { align = { honor = -1 } } },
         { text = "Where was home, Dar?", next = "home_where" },
       },
@@ -305,7 +305,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "They are, because a rider in plate on a wet beast is a rider who goes down in the swamp. I dry their wings every morning before they fly, and I'd ask a warrior to wait for it rather than complain." } },
+      lines = { { id = "xwarcl_default", text = "Very, because a rider in plate on a wet beast is a rider who goes down in the swamp. I dry their wings every morning before they fly, and I'd ask a warrior to wait for it rather than complain." } },
       choices = {
         { text = "I'll wait. Patience is part of any soldier's work.", next = "BACK", reply = "Good. A wet wind rider flies like a drunk ogre, and lands like one too.", fx = { align = { order = 1 } } },
         { text = "I'd fly now and take the risk. Waiting wastes daylight.", next = "BACK", reply = "Waste daylight, or waste a wind rider in the swamp. I'll keep my riders on the ground till they're dry.", fx = { align = { order = -1 } } },
@@ -319,7 +319,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Dry them every day, check their feet for rot and keep the leeches off, because a swamp leech will drain a beast weaker than any wound. A hunter who skips it ends up with a sick animal and no idea why. Check {pet}'s paws tonight, because the mud gets between the pads and festers if you leave it." },
       },
       choices = {
-        { text = "Daily care is a hunter's first duty to the beast.", next = "BACK", reply = "It is, and you'll make a fine handler for knowing it. Dull work keeps beasts alive.", fx = { align = { order = 1 } } },
+        { text = "Daily care is a hunter's first duty to the beast.", next = "BACK", reply = "You'll make a fine handler for knowing it. Dull work keeps beasts alive.", fx = { align = { order = 1 } } },
         { text = "Beasts are tough. They'll manage without the fuss.", next = "BACK", reply = "Tough, aye, but leeches are tougher. Fuss over them, or lose them.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -337,7 +337,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Mostly crates for Greshka that rattle when nobody's touching them, and the riders hate every one. I fly them anyway, wrapped in oilcloth against the wet, though I sometimes wonder whether it's the wet I'm keeping out or whatever's in there." } },
       choices = {
-        { text = "Rules are rules. Fly them and don't ask.", next = "BACK", reply = "I do, mostly, and I sleep fine. The crates are Greshka's business.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Rules are rules. Fly them and don't ask.", next = "BACK", reply = "Mostly, and I sleep fine. The crates are Greshka's business.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd open one and look, rules or no rules.", next = "BACK", reply = "Open one? Then you'll answer to Greshka, and I'd not wish that on anyone. Leave them shut.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -390,7 +390,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken in plate, and glowing besides. My riders are already miserable in this wet, and now they've got something new to sulk about." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've got harness to scrape, and riders who'd bite a peon for less." },
+        { id = "h_again", text = "I've got harness to scrape, and riders who'd bite a peon for less." },
         { id = "h_again2", text = "Quick, before the mist rolls in." },
       },
       choices = {
@@ -571,7 +571,7 @@ P:NPC {
         { id = "h_again2", text = "You're still here, so ask your question." },
       },
       choices = {
-        { text = "Why does Stonard still keep a warlock's shop, after all that?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Stonard still keeps a warlock's shop, after all that?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Is the temple's magic anything like your trade, Greshka?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "What's in your grimoires?", next = "grimoires" },
         { text = "Why sell to warlocks here, of all places?", next = "why" },
@@ -581,7 +581,7 @@ P:NPC {
         { text = "Your grimoires look like they might bite.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "You don't seem to like warriors much, Greshka.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Are demons really better than beasts, Greshka?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why would the Earth Mother weep at your grimoires, Greshka?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "Would the Earth Mother weep at your grimoires, Greshka?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "What does a warlock's bookseller think of a Forsaken paladin?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll leave you be.", next = "END" },
       },
@@ -674,7 +674,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "When I can, aye, because a warrior who's only fought warriors freezes the first time a swamp jaguar leaps out of the reeds. A hunter's beast makes a fine sparring partner, if it's patient and the hunter keeps a hand on the lead. Your {pet} looks like it would give my recruits a good fright, which they need." },
       },
       choices = {
-        { text = "Disciplined sparring saves lives in the field. It's worth doing.", next = "BACK", reply = "It is, and I'm glad you see it. Come to the yard and spar with the recruits.", fx = { align = { order = 1 } } },
+        { text = "Disciplined sparring saves lives in the field. It's worth doing.", next = "BACK", reply = "Come to the yard and spar with the recruits, then, and show them.", fx = { align = { order = 1 } } },
         { text = "Real fights teach more than any yard ever will.", next = "BACK", reply = "Real fights, aye, and real graves too. The yard first, then the swamp.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -776,7 +776,7 @@ P:NPC {
         { text = "You've fought the Alliance yourself, then?", next = "dd_honor", when = { faction = "Horde", honorKills = { min = 100 } } },
         { text = "Do your warriors respect shamans fighting beside them?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do your warriors trust spellcasters at their backs, Malosh?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
-        { text = "Why train in the mud?", next = "mud" },
+        { text = "Training in the mud? Is there no dry ground?", next = "mud" },
         { text = "What makes a good warrior?", next = "good" },
         { text = "Train me, Malosh.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "How do I fight the ogres from the Blasted Lands?", next = "w_ogres", when = { class = "WARRIOR" } },
@@ -828,7 +828,7 @@ P:NPC {
         { id = "mh_default", text = "My training's harsh because the swamp is harsher. I've dug graves in this mud for soft-trained grunts, and the mud doesn't stay dug." },
       },
       choices = {
-        { text = "The harsh way is the only way.", next = "BACK", reply = "It is, and the mud agrees with you. Welcome to my yard.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The harsh way is the only way.", next = "BACK", reply = "The mud agrees with you. Welcome to my yard.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Some warriors need a gentler hand.", next = "BACK", reply = "Gentler? The mud won't be gentle with them. I'll be harsh, so the swamp doesn't have to be.", fx = { align = { order = -1 } } },
       },
     },

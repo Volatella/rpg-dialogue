@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair. What I keep answers to me, and to the Hold's peace.", next = "BACK", reply = "Fair is all I ask. You will be treated as any other at the Hold, and I hope the day never comes when I must remind you of it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The cult were weak. I am not.", next = "BACK", reply = "Many said the same before they knelt to the Hammer, so forgive me if I watch you a little more closely than the others.", fx = { align = { light = -1 } } },
+        { text = "The cult were weak. I am not.", next = "BACK", reply = "Many boasted that before they knelt to the Hammer, so forgive me if I watch you a little more closely than the others.", fx = { align = { light = -1 } } },
         { text = "I understand, Commander.", next = "BACK" },
       },
     },
@@ -421,7 +421,7 @@ P:NPC {
       lines = { { id = "dr_default", text = "Then the Circle sent me the right sort. This land has been sick for a thousand years, and the hives are the fever; I don't expect to cure it in one lifetime, even a kaldorei's, but I mean to stop it spreading." } },
       choices = {
         { text = "Burn the hives, and the wild will heal itself.", next = "BACK", reply = "You may be right, and it would be a mercy to see it, though the land has been sick so long I am not sure it remembers health.", fx = { align = { order = -1 } } },
-        { text = "The land needs keepers, Commander, and soldiers too.", next = "BACK", reply = "It does, and it needs both, which is why I wear a commander's armour and sleep under a druid's roof.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The land needs keepers, Commander, and soldiers too.", next = "BACK", reply = "Both, which is why I wear a commander's armour and sleep under a druid's roof.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -565,7 +565,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "I'm afraid that's outside my reports. Larksbane or the Wildmanes might know, Elune willing." } },
     regard = {
-      { id = "rg_1", text = "I think you are one of the few who come back from the desert still themselves, {name}, and I have learned to value that above any sword." },
+      { id = "rg_1", text = "You are one of the few who come back from the desert still themselves, {name}, and I have learned to value that above any sword." },
       { id = "rg_2", text = "You listen when I speak of the hives, and you do not look away when I speak of my wife. Few in the Hold can manage both, and I am grateful for it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have gone where I could not send my own Sentinels and come back with the truth, however hard it was. I do not forget a debt like that, and I do not intend to." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is something of Elune's light about you, and in this desert I notice it the way a thirsty man notices water. Natalia would have seen it in you at once." },
@@ -596,7 +596,7 @@ P:NPC {
       { id = "fv_2", text = "Sit with Vish Kozus a while, when he comes down from the tower. He carries more of this Hold than he admits, and he will not hear it from me." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, and I had thought this desert had taken the last of my friendships with it. Elune is kinder than I gave her credit for." },
+      { id = "fr_1", text = "With all my heart, {name}, and I had thought this desert had taken the last of my friendships with it. Elune is kinder than I gave her credit for." },
       { id = "fr_2", text = "You are a friend to me and to this Hold, and to Natalia too, though she never had the chance to meet you." },
       { id = "fr_al", when = { fondness = "alignment", alignment = { axis = "order", min = 30 } }, text = "We are alike, you and I, keeping to our duty when it would be easier to break. That is a firmer bond than most, and I am glad of it." },
     },
@@ -685,7 +685,7 @@ P:NPC {
     },
     op_magni_r4 = {
       lines = {
-        { id = "op_magni_r4", text = "Spoken like a true Bronzebeard! I'll raise my next mug to him, and to ye." },
+        { id = "op_magni_r4", text = "Now that's a Bronzebeard talkin'! I'll raise my next mug to him, and to ye." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -742,7 +742,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think they're connected tae somethin' big an' old an' angry, an' I'd sooner not find out what. Whatever it is, it's no' from the same place as whatever follows ye, mind, but it's no' friendly either, so keep that thing well away from it." },
+        { id = "xlock_default", text = "They're connected tae somethin' big an' old an' angry, an' I'd sooner not find out what. Whatever it is, it's no' from the same place as whatever follows ye, mind, but it's no' friendly either, so keep that thing well away from it." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think they're connected tae somethin' big an' old an' angry, an' I'd sooner not find out what, though yer demon's starin' at that cluster like it does know. Whatever's in them is no' demonic, mind, but it's no' friendly either, so call it off before it gets curious." },
       },
       choices = {
@@ -850,7 +850,7 @@ P:NPC {
     work = {
       lines = { { id = "w_default", text = "The druids know trees and beasts better than anyone living, but this trouble's in the stone, and they had the sense to ask someone who knows stone. Between the crystals, the red ones out by the cult's camps and the ore down in the tunnels, I've never been so busy or so worried." } },
       choices = {
-        { text = "Why would druids trust a dwarf with this?", next = "work_why" },
+        { text = "The druids trust a dwarf with this?", next = "work_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1031,7 +1031,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "If it isn't a rock, I'm the wrong dwarf to ask, and that's the long and short of it." } },
     regard = {
-      { id = "rg_1", text = "I think ye're a rare one, friend, for ye ask about the stones an' then actually wait for the answer. Most folk are already lookin' at the door." },
+      { id = "rg_1", text = "Ye're a rare one, friend, for ye ask about the stones an' then actually wait for the answer. Most folk are already lookin' at the door." },
       { id = "rg_2", text = "Ye've a steady head on ye, an' out here that's worth more than a fine axe. I'd put my name to ye in front of the whole Hold." },
       { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a proper child o' the mountain, an' it does me good to hear a dwarven voice that isnae my own. This desert's no' kind to our kind, so we'd best stick together." },
       { id = "rg_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "Ye tell the truth even when it costs ye, an' I've seen it cost ye. A geologist values that above gold, because the rock never lies an' neither should we." },
@@ -1153,7 +1153,7 @@ P:NPC {
     },
     op_circle_r4 = {
       lines = {
-        { id = "op_circle_r4", text = "You'll understand why I count grain carts as carefully as any worm. The Circle is only as strong as its supply." },
+        { id = "op_circle_r4", text = "Now you see why I count grain carts as carefully as any worm. The Circle is only as strong as its supply." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1181,7 +1181,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Patience, chiefly, assuming you can stand in the heat and watch an empty road for hours without wandering off after a scorpid. The worms take a cart from beneath, so a guard who keeps his eyes on the sand is worth ten who charge the dunes." } },
       choices = {
-        { text = "Holding the road matters more than chasing glory.", next = "BACK", reply = "Spoken like one who understands supply, and I would rather have a single patient guard than ten glorious ones.", fx = { align = { order = 1 } } },
+        { text = "Holding the road matters more than chasing glory.", next = "BACK", reply = "You understand supply, then, and I would rather have a single patient guard than ten glorious ones.", fx = { align = { order = 1 } } },
         { text = "Better to kill the worms in their nests than wait.", next = "BACK", reply = "You may be right, provided you can find the nests, which no one has yet, so I will wait for your report.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1283,7 +1283,7 @@ P:NPC {
         { text = "This desert must be hard on a child of the plains.", next = "tauren", when = { race = "Tauren" } },
         { text = "I've never quite known what a windcaller does.", next = "druid", when = { class = "DRUID" } },
         { text = "I could scout the supply roads for you.", next = "x_hunter", when = { class = "HUNTER" } },
-        { text = "Why are the worms such a threat to the supplies?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Are the worms really such a threat to the supplies?", next = "xmage", when = { class = "MAGE" } },
         { text = "Few would trust someone like me to guard their supplies.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Can the Hold really win against the silithid, Windcaller?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "How do you keep the soldiers fed and whole, Windcaller?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -1334,7 +1334,7 @@ P:NPC {
       choices = { { text = "I'm glad to be here.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "It is, and it isn't. The Earth Mother is here too, under all this sand, though she's hurt and she's tired, and I think she's glad of us." } },
+      lines = { { id = "ta_default", text = "Hard, and not so hard. The Earth Mother is here too, under all this sand, though she's hurt and she's tired, and I think she's glad of us." } },
       choices = { { text = "Then we'll help her heal.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     druid = {
@@ -1459,7 +1459,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I trust the Commander, and I trust my guards, and that is the list. Everyone else I watch, and now I have two of you to watch, because the Twilight's Hammer has eyes in places you wouldn't think, and I don't know whose eyes that creature of yours is using." },
       },
       choices = {
-        { text = "Good. Watching everyone keeps the Hold safe.", next = "BACK", reply = "It does, and it keeps me alive, which is the second most important thing on my list.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good. Watching everyone keeps the Hold safe.", next = "BACK", reply = "And it keeps me alive, which is the second most important thing on my list.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your suspicion will drive away allies.", next = "BACK", reply = "Suspicion drives away cultists too, and I'd rather lose a few allies than lose the Hold to one of them.", fx = { align = { order = -1 } } },
         { text = "Watch all you like.", next = "BACK" },
       },
@@ -1515,7 +1515,7 @@ P:NPC {
         { id = "h_dd_supply", tags = { "news" }, when = { questDone = TODO_QUEST("Securing the Supply Lines") }, text = "Windcaller Proudhorn says you cleared the dredge strikers off the northern road, and my guards have stopped flinching every time the sand moves. A road you can trust is worth a dozen spears on the wall." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The view won't watch itself, and I've been watching it longer than your grandfather's grandfather lived." },
+        { id = "h_again", text = "The view won't watch itself, and I've been watching it longer than your grandfather's grandfather lived." },
         { id = "h_again2", text = "Speak, and be quick about it." },
       },
       choices = {
@@ -1544,7 +1544,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we strike the hives until there's nothing left.", next = "BACK", reply = "That's the Commander's plan too, more or less. I just hope there are enough of us left to see the end of it.", fx = { align = { order = -1 } } },
-        { text = "Guard the roads first. The hives will keep.", next = "BACK", reply = "Spoken like a quartermaster, and I mean that as praise. An army that can't eat can't fight, whatever the generals say.", fx = { align = { order = 1 } } },
+        { text = "Guard the roads first. The hives will keep.", next = "BACK", reply = "A quartermaster's answer, and I mean that as praise. An army that can't eat can't fight, whatever the generals say.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
@@ -1728,7 +1728,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Barely, and only because the druids tend it. The sand creeps in a little every week and the silithid dig underneath, so there are mornings the water tastes of the hive, and I boil it twice before I let anyone drink." } },
       choices = {
-        { text = "Water like this is precious. Guard it closely.", next = "BACK", reply = "I do, dear, every night, and the druids help, but the sand is patient and I'm only an innkeeper.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Water like this is precious. Guard it closely.", next = "BACK", reply = "Every night, dear, and the druids help, but the sand is patient and I'm only an innkeeper.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If the desert wants the oasis, it'll take it. Water moves on.", next = "BACK", reply = "You may be right, dear, but I'll keep boiling it twice and praying it stays, because there's nowhere else to go.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1765,7 +1765,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The oasis gives it, and I take only what the guests drink, which is a habit I learned in Ashenvale long before I ever saw sand. The druids say this spring once fed a great forest, and some nights I almost believe I can smell it." } },
       choices = {
         { text = "Take only what you need. The oasis will repay you.", next = "BACK", reply = "It already has, dear, and I think the old forest would be glad to know someone still listens.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The Hold needs water more than the oasis does. Take it.", next = "BACK", reply = "It does, dear, and I'll give the Hold all it needs, but I'll not drain the spring dry to do it.", fx = { align = { light = -1 } } },
+        { text = "The Hold needs water more than the oasis does. Take it.", next = "BACK", reply = "I'll give the Hold all it needs, dear, but I'll not drain the spring dry to do it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1841,7 +1841,7 @@ P:NPC {
     auberdine = {
       lines = { { id = "a_default", text = "Auberdine, on the Darkshore coast, where the trees come down to the water and the birds wake you every morning. Here the only things that wake you are the bugs, and they don't sing." } },
       choices = {
-        { text = "Why did you come here?", next = "auberdine_why" },
+        { text = "How did you end up keeping an inn here?", next = "auberdine_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2074,7 +2074,7 @@ P:NPC {
       },
       choices = {
         { text = "Can druid craft cure Noggle where alchemy can't?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why is the venom in Silithus so much worse than elsewhere?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What makes the venom here so much worse than elsewhere?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "How is Noggle doing?", next = "noggle" },
         { text = "You must brew by the barrel for the Hold.", next = "work" },
         { text = "I know a little alchemy myself.", next = "alchemist", when = { profession = { "Alchemy" } } },

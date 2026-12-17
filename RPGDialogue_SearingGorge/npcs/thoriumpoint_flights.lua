@@ -82,7 +82,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The Brotherhood swear they don't, and Oilfist would skin anyone who did, but I seal every letter twice all the same. A Bronzebeard living among Dark Irons learns to trust slowly, and to keep a knife in her boot." } },
       choices = {
-        { text = "Trust them, Lanie. They broke with the mountain.", next = "BACK", reply = "I do, mostly, but the knife stays in my boot. My grandmother would rise from her cairn if I took it out.", fx = { align = { light = 1 } } },
+        { text = "Trust them, Lanie. They broke with the mountain.", next = "BACK", reply = "Mostly, but the knife stays in my boot. My grandmother would rise from her cairn if I took it out.", fx = { align = { light = 1 } } },
         { text = "Keep the knife. Old enemies stay enemies.", next = "BACK", reply = "Aye, they might, and they might not. I'll keep watching and keep the knife where it is.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Lanie?", next = "BACK" },
       },
@@ -262,7 +262,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Better than the gryphons, but only because they're too stubborn to complain. The ash gets in their wings and the heat makes them cross, and I spend my evenings picking cinders out of their manes." } },
       choices = {
-        { text = "They serve the Horde. A little ash won't stop them.", next = "BACK", reply = "They do, and they'll serve until the ash chokes them. I'll keep picking the cinders out.", fx = { align = { order = 1 } } },
+        { text = "They serve the Horde. A little ash won't stop them.", next = "BACK", reply = "Until the ash chokes them. I'll keep picking the cinders out.", fx = { align = { order = 1 } } },
         { text = "Beasts shouldn't be kept somewhere this foul.", next = "BACK", reply = "Maybe not, but the Horde needs the route, and I go where I'm sent. So do they.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -292,7 +292,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "As closely as I watch them, which is very closely, because each of them swears he left the mountain behind and none of us can prove it. They trade fair and keep their word, so far, but I sleep with my axe by the bed and I'd advise you to do the same." } },
       choices = {
-        { text = "They've kept their word. That should count, Grisha.", next = "BACK", reply = "It does, and I'll not forget it. But my axe stays by the bed.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They've kept their word. That should count, Grisha.", next = "BACK", reply = "I'll not forget it. But my axe stays by the bed.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then I'll watch them too, and trust none of them.", next = "BACK", reply = "Good. Two pairs of eyes are better than one, and mine get tired by nightfall.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -311,7 +311,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Heat off the Cauldron, ash off Blackrock and the fire spirits the Dark Irons keep stirring up, all of it churning together until a wind rider can't find a straight line through. I've lost no riders yet, but I've lost plenty of sleep, and I'd give a week's pay for one calm crossing." } },
       choices = {
         { text = "Keep flying the routes, Grisha. The Horde relies on them.", next = "BACK", reply = "I will, as long as I've a rider left to fly them. Lok'tar, friend.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Ground the riders on bad days, Grisha. They come first.", next = "BACK", reply = "I do, more often than the Horde knows. Thank you for saying it aloud.", fx = { align = { order = -1 } } },
+        { text = "Ground the riders on bad days, Grisha. They come first.", next = "BACK", reply = "More often than the Horde knows. Thank you for saying it aloud.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -340,7 +340,7 @@ P:NPC {
         { text = "How do you feel about the dwarves here?", next = "dwarves" },
         { text = "Do you get along with the gryphon master?", next = "lanie" },
         { text = "Do your riders mind carrying a mage?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why do your riders glare at me like that?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "Your riders keep glaring at me. Have I done something?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do you trust the Dark Irons here, Grisha?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Your wind riders must hate this place.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Do the Dark Irons keep a close eye on the Horde?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
@@ -360,7 +360,7 @@ P:NPC {
     dwarves_past = {
       lines = { { id = "dp_default", text = "The Blackrock clan, up in the Spire, while the Dark Irons hold the Depths below them, and neither side cares who gets caught in between. They're no friends of Thrall's, but they're orcs, and the Dark Irons won't ask which clan you belong to. The Brotherhood isn't them, but they came from the same place, and I remember that." } },
       choices = {
-        { text = "Careful's the right way to be up here.", next = "BACK", reply = "It is, and it's kept me breathing here. Mind the Spire.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Careful's the right way to be up here.", next = "BACK", reply = "It's kept me breathing here. Mind the Spire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You should give them a chance.", next = "BACK", reply = "I have, and they've earned some of it. But I'll keep my axe close.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

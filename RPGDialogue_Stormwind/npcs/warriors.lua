@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Nothing, until the day you must stand, and on that day your feet will not know how. Every rogue I have watched die died running, because he had never learned the stance that would have saved him." } },
       choices = {
         { text = "Then I'll learn to stand when it matters.", next = "BACK", reply = "Good. That day will come for you, as it comes for everyone, and I would like your feet to know what to do.", fx = { align = { honor = 1 } } },
-        { text = "Running has saved me more often than standing.", next = "BACK", reply = "It has, until it hasn't, and every rogue I buried said the same thing to me once. I hope you are luckier than they were.", fx = { align = { honor = -1 } } },
+        { text = "Running has saved me more often than standing.", next = "BACK", reply = "Until it hasn't. I have buried rogues who trusted their feet. I hope you are luckier than they were.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -149,7 +149,7 @@ P:NPC {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "I should be practising something, I suppose.", next = "practise", when = { class = "WARRIOR" } },
         { text = "I'm not sure what a warrior is for, Master Shen.", next = "purpose" },
-        { text = "Why is the army so thin?", next = "army" },
+        { text = "Where have all the soldiers gone?", next = "army" },
         { text = "Dwarves fight differently from men, I've noticed.", next = "dwarf", when = { race = "Dwarf", class = "WARRIOR" } },
         { text = "The kaldorei trained me to fight.", next = "kaldorei", when = { race = "NightElf", class = "WARRIOR" } },
         { text = "I trained with the Empyrean Blades.", next = "empyrean", when = { race = "Skyborne", class = "WARRIOR" } },
@@ -162,7 +162,7 @@ P:NPC {
         { text = "People keep telling me gnomes are too small for the line.", next = "ws_gnome", when = { race = "Gnome", class = "WARRIOR" } },
         { text = "The other trainers here seem a mixed lot.", next = "others" },
         { text = "What's wrong with being ready to run?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why should a mage care how they stand?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Must a mage mind their footing as well?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What can a hunter learn from a warrior's training, Wu Shen?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Should a priest learn to stand like a warrior, Wu Shen?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should a paladin trust the Light or their training?", next = "xapala", when = { class = "PALADIN" } },
@@ -511,7 +511,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll aim it, and never let it rule me.", next = "BACK", reply = "Good, because if it does rule you, it won't be your anger anymore, it'll be the thing at your heel. Aim well.", fx = { align = { light = 1 } } },
-        { text = "My anger and I get along well enough.", next = "BACK", reply = "Everyone says so, right up until it starts talking back. Keep an eye on each other, then.", fx = { align = { light = -1 } } },
+        { text = "My anger and I get along well enough.", next = "BACK", reply = "Until the day it starts talking back, that is. Keep an eye on each other, then.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -636,7 +636,7 @@ P:NPC {
       big = true,
       lines = { { id = "b_default", text = "The blade, obviously, though Ander will tell you otherwise and he's not entirely a fool. A shield keeps you alive, and a greatsword makes sure the other fellow isn't, so you tell me which sounds like more fun." } },
       choices = {
-        { text = "The shield. Someone has to hold the line.", next = "BACK", reply = "Spoken like one of Ander's lot, and I'll tell him you said so, though I'll tease him about it after.", fx = { align = { honor = 1 } } },
+        { text = "The shield. Someone has to hold the line.", next = "BACK", reply = "Ander will love hearing that, and I'll tell him you said so, though I'll tease him about it after.", fx = { align = { honor = 1 } } },
         { text = "The blade. End it fast.", next = "BACK", reply = "Now that's a recruit after my own heart! End it fast, and nobody has to hold anything.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I could carry both, one at a time.", next = "blade_both" },
       },
@@ -707,13 +707,13 @@ P:NPC {
     ic_berserk_reins = {
       lines = { { id = "icbr_default", text = "It is letting go, and that's what frightens the careful ones, because there's no shield in it and no step back. You take more hurt and you give back twice as much, and the trick is knowing which fights are worth the bargain." } },
       choices = {
-        { text = "Every fight is worth it if I'm angry enough.", next = "BACK", reply = "Spoken like me at twenty, and I've the scars to prove what that's worth. Still, I like you.", fx = { align = { order = -1 } } },
+        { text = "Every fight is worth it if I'm angry enough.", next = "BACK", reply = "I said that at twenty, and I've the scars to prove what it's worth. Still, I like you.", fx = { align = { order = -1 } } },
         { text = "I'll choose my fights before I let go.", next = "BACK", reply = "Wu's been at you, I can tell, and he's right again, curse him twice. Choose well.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     ic_whirl = {
-      lines = { { id = "icw_default", text = "It is, and you're not to use it in a crowded room, because I've seen a recruit take the doorframe off the barracks with one. Spin when they've surrounded you, and only then, and laugh when they fall over, because that's the best part." } },
+      lines = { { id = "icw_default", text = "Best and most dangerous. You're not to use it in a crowded room, because I've seen a recruit take the doorframe off the barracks with one. Spin when they've surrounded you, and only then, and laugh when they fall over, because that's the best part." } },
       choices = { { text = "I'll laugh, then. Something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
 
@@ -809,7 +809,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The line is thin in Westfall, thinner in Redridge, and thinnest of all in Duskwood. A shaman's spirits would be welcome." } },
       choices = {
-        { text = "Hold the line, Ander. The kingdom needs it.", next = "BACK", reply = "It does, and I'll hold my piece of it. Bring that conviction to the yard, and we'll make you part of it.", fx = { align = { order = 1 } } },
+        { text = "Hold the line, Ander. The kingdom needs it.", next = "BACK", reply = "I'll hold my piece of it. Bring that conviction to the yard, and we'll make you part of it.", fx = { align = { order = 1 } } },
         { text = "The provinces can hold themselves.", next = "BACK", reply = "Tell that to Stoutmantle's farmers, and see how long they listen. The provinces are Stormwind, whatever the nobles think.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -932,7 +932,7 @@ P:NPC {
           text = "Holding more than one. When three come at you, you can't win, so you make them all want you instead of the priest behind you; that's the craft, and it takes years." },
       },
       choices = {
-        { text = "Why should they want me?", next = "practise_why" },
+        { text = "What's the good of them wanting me?", next = "practise_why" },
         { text = "I'll practise until my arm aches.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
       },
     },
@@ -974,7 +974,7 @@ P:NPC {
       },
     },
     list_heavy = {
-      lines = { { id = "lh2_default", text = "It is, and it should be. The day it stops being heavy is the day I should stop teaching." } },
+      lines = { { id = "lh2_default", text = "Heavy, and it should be. The day it stops being heavy is the day I should stop teaching." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
 
@@ -984,7 +984,7 @@ P:NPC {
         { id = "agd_bartleby", when = { questDone = TODO_QUEST("Beat Bartleby") }, text = "Burlguard told me you beat Bartleby, and he said you did it without breaking a single table, which is rarer than you'd think. Now learn to hold that stance when there are three Bartlebys and they're all gnolls." },
       },
       choices = {
-        { text = "Why Sunder, when I could just hit them?", next = "ag_sunder" },
+        { text = "Wouldn't it be simpler just to hit them?", next = "ag_sunder" },
         { text = "What if two of them go for the healer?", next = "ag_two" },
         { text = "I'll hold. Something else, Ander.", next = "BACK" },
       },

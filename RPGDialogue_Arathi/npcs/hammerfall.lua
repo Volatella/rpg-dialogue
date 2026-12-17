@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help hold these walls for the Horde.", next = "BACK", reply = "Good. Hammerfall needs arms, and mine shake now when I hold the axe up too long.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Walls are cages. Better to strike before they come.", next = "BACK", reply = "Spoken like Doomhammer, and he died for it. Strike, then, but strike well.", fx = { align = { order = -1 } } },
+        { text = "Walls are cages. Better to strike before they come.", next = "BACK", reply = "Doomhammer thought so, and he died for it. Strike, then, but strike well.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -155,7 +155,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Ask, then, but they will find nothing in me worth answering. The Warchief says the spirits forgave our people for the demon blood, but I have not forgiven myself for standing in chains while a hero died, and I doubt the spirits can do what I cannot." } },
       choices = {
-        { text = "Honor him by living, Gor'mul. The spirits would tell you the same.", next = "BACK", reply = "Tor'gan says the same, every day. Maybe one day I will hear it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Honor him by living, Gor'mul. The spirits would tell you the same.", next = "BACK", reply = "The spirits are quiet with me. Maybe one day I will hear them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then keep your grief. I won't trouble the spirits over it.", next = "BACK", reply = "Thank you. The spirits have enough to listen to without an old orc whining at them.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -414,7 +414,7 @@ P:NPC {
         { id = "h_again2", text = "The spirits got patience, and so do I." },
       },
       choices = {
-        { text = "Why are the spirits here so tired, Tor'gan?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "The spirits here seem tired, Tor'gan?", next = "druid_q", when = { class = "DRUID" } },
         { text = "The Highlands are wide. What should a hunter track first?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "Why help Gor'mul?", next = "gormul" },
         { text = "Have the spirits felt anything foul nearby, Tor'gan?", next = "northfold" },
@@ -610,14 +610,14 @@ P:NPC {
           text = "The bones speak of a great many Syndicate deaths, and they speak your name beside them. Whatever those humans were calling up at Northfold, they have fewer hands to call with now." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Softly, please. Drum has ears like a wolf when his name is spoken." },
+        { id = "h_again", text = "Softly, please. Drum has ears like a wolf when his name is spoken." },
         { id = "h_again2", text = "Be quick about it, because the drum's already on the wall." },
       },
       choices = {
         { text = "What else have the bones told you, Korin?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Forsaken and orcs fighting side by side must sit poorly with some.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "Who is Or'Kalar?", next = "orkalar" },
-        { text = "Why hide it from your husband?", next = "secret" },
+        { text = "You're hiding it from your husband?", next = "secret" },
         { text = "Reading auguries seems an uncertain art.", next = "auguries" },
         { text = "I read the bones as well.", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "What do your bones say about the things I bargain with, Korin?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
@@ -763,7 +763,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I think they smell the Light on you, the way they smell clean air before a storm, and they like it better than the smell of the grave. The Highlands' winds respect nothing, but my beasts respect you, and that counts for something here." } },
+      lines = { { id = "xfpala_default", text = "They smell the Light on you, the way they smell clean air before a storm, and they like it better than the smell of the grave. The Highlands' winds respect nothing, but my beasts respect you, and that counts for something here." } },
       choices = {
         { text = "Then I'll try to be worthy of their trust, Urda.", next = "BACK", reply = "They'll trust you already, so you'll only need to keep it. That's the easy part.", fx = { align = { honor = 1 } } },
         { text = "Beasts trust anything that feeds them. I won't read into it.", next = "BACK", reply = "Maybe so, but they don't trust everyone who feeds them. They trust you.", fx = { align = { honor = -1 } } },
@@ -802,7 +802,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "You can try, and I won't stop you, but I've listened to these winds for years and never once heard them say yes. They come off the Thandol Span and the old Stromgarde walls in gusts that knock a rider sideways, so maybe they'll be kinder to someone who asks politely." } },
       choices = {
         { text = "The winds deserve respect. I'll ask, and heed their answer.", next = "BACK", reply = "Wiser than most who ask, that. The winds may even answer you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The winds can grumble all they like. Your riders fly regardless.", next = "BACK", reply = "They do, and they curse me for it every day. But the messages get through.", fx = { align = { honor = -1 } } },
+        { text = "The winds can grumble all they like. Your riders fly regardless.", next = "BACK", reply = "And they curse me for it every day. But the messages get through.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -829,7 +829,7 @@ P:NPC {
           text = "You fell from somewhere high, {class}, and you've the bruised look of it. The Highland cliffs are cruel to anyone without wings, so next time let my wind riders carry you down." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quickly, the wind's turning." },
+        { id = "h_again", text = "Quickly, the wind's turning." },
       },
       choices = {
         { text = "Do wind riders mind sharing the sky with my beast?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
@@ -842,7 +842,7 @@ P:NPC {
         { text = "Could I fly out without the guards knowing?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "I'd wager a wind rider has thrown a warrior or two, Urda.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Should the wind riders be ridden into battle?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Why would the wind riders trust a paladin over other Forsaken?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Do the wind riders trust a paladin over other Forsaken?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "How do you train a wind rider to carry strangers?", next = "w2_train" },
         { text = "Not today.", next = "END" },
       },
@@ -868,7 +868,7 @@ P:NPC {
     winds = {
       lines = { { id = "w_default", text = "Rough over the northern hills and rougher over Stromgarde's ruins, where the ogres light their fires. The beasts hate the smoke, so I take them wide." } },
       choices = {
-        { text = "Why not fly straight?", next = "winds_straight" },
+        { text = "Wouldn't it be quicker to fly straight?", next = "winds_straight" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "What power do you draw from the creatures?", next = "muisek" },
         { text = "What was in the sack you sent Neeru?", next = "head", when = { questDone = TODO_QUEST("A Strange Request") } },
-        { text = "Why does the Horde need that power?", next = "why" },
+        { text = "Does the Horde truly need that power?", next = "why" },
         { text = "How do you get on with the tauren here?", next = "tauren" },
         { text = "Binding spirits in jars is cruel, Uzer'i.", next = "shaman", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Is my companion's spirit safe from you?", next = "hunter", when = { class = "HUNTER" } },

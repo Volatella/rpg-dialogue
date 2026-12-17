@@ -739,7 +739,7 @@ P:NPC {
         { text = "Is it really ultrasafe?", next = "safe" },
         { text = "Technology from Gnomeregan?", next = "gnomeregan" },
         { text = "How does the transporter actually work?", next = "works" },
-        { text = "Why build it in a goblin town?", next = "why_here" },
+        { text = "A gnomish transporter, in a goblin town?", next = "why_here" },
         { text = "I left Gnomeregan with nothing.", next = "gnome_nothing", when = { race = "Gnome" } },
         { text = "Would Ironforge want a transporter like this?", next = "dwarf", when = { race = "Dwarf" } },
         { text = "Mages teleport without any machines.", next = "mage", when = { class = "MAGE" } },
@@ -797,14 +797,14 @@ P:NPC {
     works = {
       lines = { { id = "wk_default", text = "It breaks you down into a very orderly cloud of tiny parts, sends the cloud along a beam to the beacon, and puts you back together in the right order. Mostly the right order! I keep a checklist." } },
       choices = {
-        { text = "Why do you need a beacon?", next = "works_beacon" },
+        { text = "What's the beacon for?", next = "works_beacon" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     works_beacon = {
       lines = { { id = "wb_default", text = "Without one the beam doesn't know where to stop, and you could come out anywhere: in the sea, in the sky, in the middle of a dune! The beacon here in Gadgetzan is the anchor, and only a gnomish engineer has the training to build one." } },
       choices = {
-        { text = "Why only gnomish engineers?", next = "works_gnomish" },
+        { text = "Only gnomish engineers may use it?", next = "works_gnomish" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -828,7 +828,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     mage = {
-      lines = { { id = "mg_default", text = "They do, and it's ever so impressive, but they studied for decades and they can't teach a warrior to do it in an afternoon! My transporter works for anyone with an engineer and a beacon, and that's the difference between magic and progress." } },
+      lines = { { id = "mg_default", text = "Very impressive, but they studied for decades and they can't teach a warrior to do it in an afternoon! My transporter works for anyone with an engineer and a beacon, and that's the difference between magic and progress." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1509,7 +1509,7 @@ P:NPC {
       choices = {
         { text = "What did Ribbly do, exactly?", next = "ribbly" },
         { text = "Your family sounds complicated.", next = "family" },
-        { text = "Why wait here at Steamwheedle Port?", next = "port" },
+        { text = "What keeps you waiting here at the port?", next = "port" },
         { text = "What would a goblin want in Blackrock?", next = "blackrock", when = { race = "Dwarf" } },
         { text = "Some debts get collected the hard way.", next = "hardway", when = { class = { "ROGUE", "WARLOCK" } } },
         { when = { ["not"] = { questDone = TODO_QUEST("Yuka Screwspigot") } }, text = "I'll look for your sister.", next = "BUSINESS" },
@@ -1532,7 +1532,7 @@ P:NPC {
     w9_cred2 = {
       lines = { { id = "w9_cred2_d", text = "I tell 'em the truth, which is that Ribbly's gone east and the family's handling it, and then I lie about the rest. I'm not paying his debts, friend, because once you pay one, word gets round, and suddenly every goblin from here to Undermine remembers Ribbly owed him something." } },
       choices = {
-        { text = "Family should cover family's debts.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Spoken like somebody who never met Ribbly, pal. Still, maybe you're right, and that's what bothers me." },
+        { text = "Family should cover family's debts.", next = "BACK", fx = { align = { honor = 1 } }, reply = "You never met Ribbly, pal. Still, maybe you're right, and that's what bothers me." },
         { text = "Keep your coin. His debts aren't yours.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Finally, somebody talking sense! Write that down, pal, so I can show my uncle." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -89,7 +89,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "I know, and I'll not lecture you, because Jonathan does enough of that for the whole house. But I keep lists of the fed and the missing, and if your walking keeps one name off the second list, I'll be glad of you." } },
       choices = {
         { text = "My path serves the living too.", next = "BACK", reply = "Then I'll be glad of you, and I'll not ask what it costs you. The second list is long enough.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My path is my own, not the town's.", next = "BACK", reply = "It is, and I'll not pretend otherwise. But the town is walking the same path, whether you like it or not.", fx = { align = { light = -1 } } },
+        { text = "My path is my own, not the town's.", next = "BACK", reply = "I'll not pretend otherwise. But the town is walking the same path, whether you like it or not.", fx = { align = { light = -1 } } },
         { text = "Tell me about your family.", next = "family" },
       },
     },
@@ -154,7 +154,7 @@ P:NPC {
           text = "A man named Jitters, hiding among the graves and terrified of everything. I'm glad you were the one who went, and not Calor with a crossbow." },
       },
       choices = {
-        { text = "Why not send the Night Watch?", next = "raven_watch" },
+        { text = "Couldn't the Night Watch go?", next = "raven_watch" },
         { text = "I'll find out what's there.", next = "BACK", when = { questBefore = TODO_QUEST("Raven Hill") }, fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -165,8 +165,8 @@ P:NPC {
         { id = "rw_default", text = "The Watch can barely hold the lamps in town, and Commander Ebonlocke won't spare a patrol for a light in a window. That's not cowardice, it's arithmetic, but somebody still has to go and look." },
       },
       choices = {
-        { text = "The Commander's right. The town comes first.", next = "BACK", reply = "It does, and I know it, and I hate it all the same. I'll go myself if nobody else will.", fx = { align = { order = 1 } } },
-        { text = "Arithmetic is how Raven Hill was left to rot.", next = "BACK", reply = "It is, and I've said so to the Commander, more politely. Somebody has to go and look.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The Commander's right. The town comes first.", next = "BACK", reply = "I know it, and I hate it all the same. I'll go myself if nobody else will.", fx = { align = { order = 1 } } },
+        { text = "Arithmetic is how Raven Hill was left to rot.", next = "BACK", reply = "I've said so to the Commander, more politely. Somebody has to go and look.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -179,7 +179,7 @@ P:NPC {
           text = "You've met him, then, so you know he's not one for company. He watches something out there that he won't name in a letter, and we keep him fed while he does it." },
       },
       choices = {
-        { text = "Why does your family supply him?", next = "sven_why" },
+        { text = "Your family supplies a man like him?", next = "sven_why" },
         { text = "I'll carry his supplies.", next = "BACK", when = { questBefore = TODO_QUEST("Deliveries to Sven") }, fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -241,7 +241,7 @@ P:NPC {
     light = {
       big = true,
       lines = {
-        { id = "l_default", text = "I think the Light stays with those who carry it out the door, and leaves the rest to their prayers. Kneeling isn't walking, {class}; walking is carrying a crate to Sven's camp when the woods are full of wolves." },
+        { id = "l_default", text = "The Light stays with those who carry it out the door, and leaves the rest to their prayers. Kneeling isn't walking, {class}; walking is carrying a crate to Sven's camp when the woods are full of wolves." },
       },
       choices = {
         { text = "The Light forsakes no one, Elaine.", next = "light_none", fx = { align = { light = 1 } } },
@@ -353,7 +353,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help keep it that way.", next = "BACK", reply = "Good, and I'll sleep easier knowing someone understands. Keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power that strong deserves study, not just a wall.", next = "BACK", reply = "Study it from a long way off, if you must. Nethergarde's mages would have something to say about that.", fx = { align = { light = -1 } } },
-        { text = "Why does the keep matter so much?", next = "why" },
+        { text = "What's so important about the keep?", next = "why" },
       },
     },
     xapriest = {
@@ -411,7 +411,7 @@ P:NPC {
       choices = {
         { text = "What's so urgent about this crate?", next = "crate" },
         { text = "What's the road to Nethergarde like?", next = "road" },
-        { text = "Why does Darkshire supply Nethergarde?", next = "why" },
+        { text = "How did Darkshire end up supplying Nethergarde?", next = "why" },
         { text = "I'd guessed you answered to the Night Watch.", next = "watch" },
         { text = "I've walked the road to Nethergarde, Sorigal. It's worse than anyone says.", next = "veteran", when = { questDone = TODO_QUEST("Supplies for Nethergarde") } },
         { text = "Nethergarde's mages. What do they need so badly?", next = "mage", when = { class = "MAGE" } },
@@ -480,7 +480,7 @@ P:NPC {
         { id = "w_default", text = "From here on it's my caravans or nothing. Darkshire's the last friendly town before the road goes bad, and Stormwind sends the goods only this far, even with Duskwood starving for soldiers of its own." },
       },
       choices = {
-        { text = "Nethergarde watches the Portal. It has to come first.", next = "BACK", reply = "It does, and it always will while I'm watchmaster. Thank you for understanding.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Nethergarde watches the Portal. It has to come first.", next = "BACK", reply = "Always will, while I'm watchmaster. Thank you for understanding.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Darkshire's own people should come before a distant keep.", next = "BACK", reply = "They should, and they will, once Nethergarde's fed. I'll not apologise for it.", fx = { align = { order = -1 } } },
         { text = "I'd guess the town resents it.", next = "why_town" },
       },
@@ -607,7 +607,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "Hush! Smugglers is a word the Night Watch can hear through walls, friend. Keep it between us, and if you want a bottle, you'll buy it like everyone else, with silver and a wink." } },
       choices = {
         { text = "Silver and a wink, then. Fair dealing.", next = "BACK", reply = "That's the way of it, and I'll pour with pleasure. Not a word to the Watch.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Smugglers pay better than winks, Hann.", next = "BACK", reply = "They do, friend, but I'm a barkeep, not a smuggler. Silver and a wink, as I said.", fx = { align = { honor = -1 } } },
+        { text = "Smugglers pay better than winks, Hann.", next = "BACK", reply = "Better, friend, but I'm a barkeep, not a smuggler. Silver and a wink, as I said.", fx = { align = { honor = -1 } } },
         { text = "Where does the moonshine come from?", next = "moonshine_where" },
       },
     },
@@ -979,7 +979,7 @@ P:NPC {
       choices = {
         { text = "Powder should be weighed honestly, every grain of it.", next = "BACK", reply = "Every grain, quite right, because a short measure of blasting powder isn't cheating, it's a crater. I've seen a few of those.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix a little sand in the powder; it stretches the stock.", next = "BACK", reply = "Sand! Some poor engineer would light the fuse and get a fizzle and a very angry ogre. No, no, absolutely not in my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Courage and good order, Herble. They go together.", next = "BACK", reply = "They do, they do, and you've just described my workshop! Messy, but orderly.", fx = { align = { order = 1 } } },
+        { text = "Courage and good order, Herble. They go together.", next = "BACK", reply = "Yes, yes, and you've just described my workshop! Messy, but orderly.", fx = { align = { order = 1 } } },
         { text = "Messy is fine. Not everything needs gears.", next = "BACK", reply = "Oh, you sound like Finbus, and he's usually wrong. But I'll grant you a point.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1021,8 +1021,8 @@ P:NPC {
       lines = { { id = "xro_default", text = "Oh, I know they would, and I know which alley, because half my stock passed through it on the way here. But I'm a respectable exile now, and respectable exiles sell at the front door." } },
       choices = {
         { text = "Respectable it is, Herble. I'll use the front door.", next = "BACK", reply = "That's the spirit, and the front door's a lovely door. Welcome in.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Back alleys pay better, Herble.", next = "BACK", reply = "They do, but they also pay in knives. Front door, please.", fx = { align = { honor = -1 } } },
-        { text = "Why Darkshire, of all places?", next = "why" },
+        { text = "Back alleys pay better, Herble.", next = "BACK", reply = "They also pay in knives. Front door, please.", fx = { align = { honor = -1 } } },
+        { text = "How did you end up in Darkshire, of all places?", next = "why" },
       },
     },
     xmage = {
@@ -1058,7 +1058,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Only when Finbus forgets to bank the forge, and then it's mostly the shed that suffers. I'll admit Gnomeregan didn't do the hills around it any favours, though, so I understand why your people look at a smokestack the way they do." } },
       choices = {
-        { text = "Machines need rules. Build with care for the land.", next = "BACK", reply = "They do, and I'll try, though Finbus never banks the forge. Thank you for saying so.", fx = { align = { order = 1 } } },
+        { text = "Machines need rules. Build with care for the land.", next = "BACK", reply = "I'll try, though Finbus never banks the forge. Thank you for saying so.", fx = { align = { order = 1 } } },
         { text = "Invent freely. The land recovers, given time.", next = "BACK", reply = "I've always said so, and Gnomeregan proves it, mostly. Or disproves it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1145,7 +1145,7 @@ P:NPC {
     },
     gnomeregan_you = {
       lines = {
-        { id = "gy_default", text = "I think I'm a merchant in Darkshire who still keeps his old workshop key on a string. Make of that what you like; I try not to." },
+        { id = "gy_default", text = "Me? I'm a merchant in Darkshire who still keeps his old workshop key on a string. Make of that what you like; I try not to." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
@@ -1270,7 +1270,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Would it? The Watch keeps telling me lamps don't scare ghouls, and Stormwind keeps sending no guards at all. If you can do what they won't, then at least somebody in this town will have tried." } },
       choices = {
         { text = "You should petition the watch properly for an escort.", next = "BACK", reply = "I have, again and again, and the Watch has no men. I'll ask again.", fx = { align = { order = 1 } } },
-        { text = "Forget the guards, Farrin. Waiting is killing you.", next = "BACK", reply = "It is, and you're right, and I'm still afraid. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Forget the guards, Farrin. Waiting is killing you.", next = "BACK", reply = "You're right, and I'm still afraid. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Who should be guarding the graves?", next = "guards" },
       },
     },
@@ -1324,13 +1324,13 @@ P:NPC {
       choices = {
         { text = "I've been clearing the dead around Raven Hill.", next = "dd_farrin_s", when = { killed = { name = "Skeletal", min = 30 } } },
 
-        { text = "Why can't you go out?", next = "grave" },
+        { text = "What keeps you from going out?", next = "grave" },
         { text = "Why haven't Stormwind's guards come?", next = "guards" },
         { text = "Do you think something is coming to Darkshire?", next = "dark" },
         { text = "I could walk you to the cemetery.", next = "escort", when = { minLevel = 25 } },
         { text = "I could slip past the dead to your father's grave.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "A light spell would hold the dead back from the graves.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why can't you reach your father's grave, Farrin?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "What stands between you and your father's grave, Farrin?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What's out there besides the dead, Farrin?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Would you like me to pray at your father's grave, Farrin?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you walk out with me, if I kept the dead off you?", next = "xapala", when = { class = "PALADIN" } },
@@ -1435,7 +1435,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They fear what's in it, and I keep them calm with my voice. Your spirits might help them sleep." } },
       choices = {
         { text = "Then keep them calm and safe, Steven.", next = "BACK", reply = "I will, and they'll be glad of it. Good night.", fx = { align = { order = 1 } } },
-        { text = "Beasts fear what they should. Let them.", next = "BACK", reply = "They do, and I'll calm them anyway. It's what I'm for.", fx = { align = { order = -1 } } },
+        { text = "Beasts fear what they should. Let them.", next = "BACK", reply = "I'll calm them anyway. It's what I'm for.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1455,12 +1455,12 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They fare as well as their riders, which is to say badly. A horse can smell a worg before you can see it, and if you'd listen to your mount instead of spurring it on, you'd both live longer." } },
       choices = {
         { text = "I'll listen to my mount. It's earned that much.", next = "BACK", reply = "Good, and you'll both come home. That's the way of it.", fx = { align = { honor = 1 } } },
-        { text = "A horse goes where it's pointed. That's its job.", next = "BACK", reply = "It is, until it throws you in a ditch. Listen to it, friend.", fx = { align = { honor = -1 } } },
+        { text = "A horse goes where it's pointed. That's its job.", next = "BACK", reply = "Pointed, yes, right into a ditch if it disagrees. Listen to it, friend.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Steven.", next = "BACK" },
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "They do, and they leave the same way, full, because a stablemaster who steals soon has an empty stable. The beasts know who's honest, and they'd tell me if they could." } },
+      lines = { { id = "xro_default", text = "Through my hands and out the same way, full, because a stablemaster who steals soon has an empty stable. The beasts know who's honest, and they'd tell me if they could." } },
       choices = {
         { text = "Honest hands for honest beasts.", next = "BACK", reply = "That's it exactly, and the beasts will know you. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Beasts can't talk, Steven. Lucky for some.", next = "BACK", reply = "They can't, but they remember. Mind that.", fx = { align = { honor = -1 } } },
@@ -1471,7 +1471,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "No, they don't, and I'll ask you to stand by the gate, because the grey mare's already pulling at her rope. It isn't personal, friend; they smell the woods on you, and something worse under it." } },
       choices = {
         { text = "I'll stay by the gate. They've suffered enough.", next = "BACK", reply = "Thank you, and the grey mare thanks you. They'll calm in time.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fear's a good teacher, even for horses.", next = "BACK", reply = "It is, and they've learned enough already. By the gate, please.", fx = { align = { light = -1 } } },
+        { text = "Fear's a good teacher, even for horses.", next = "BACK", reply = "They've learned enough already. By the gate, please.", fx = { align = { light = -1 } } },
         { text = "What spooks them most?", next = "wolves" },
       },
     },
@@ -1498,7 +1498,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "They smell the worgen long before we hear them, and they go stiff at the dead in a way they never do for wolves. The worst nights are when they go stiff and nothing comes, because then I don't know what they smelled." } },
       choices = {
         { text = "Keep them drilled and calm. Fear spreads through a stable.", next = "BACK", reply = "I'll do my best, though fear spreads faster than calm. Thank you.", fx = { align = { order = 1 } } },
-        { text = "Trust their senses over your own. They know this wood.", next = "BACK", reply = "I do, and they've kept me alive. Thank you for understanding.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Trust their senses over your own. They know this wood.", next = "BACK", reply = "Always, and they've kept me alive. Thank you for understanding.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1513,7 +1513,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The beasts are calm around you; that's good. Keep them away from the treeline." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The feed won't fork itself." },
+        { id = "h_again", text = "The feed won't fork itself, so talk while I work." },
       },
       choices = {
         { text = "I need the stables.", next = "BUSINESS" },

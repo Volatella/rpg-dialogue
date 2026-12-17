@@ -52,7 +52,7 @@ P:NPC {
         { id = "x8_orik_1", text = "He is a good neighbour, and a strange one, and he watches everything I sell as if he were learning a trade. He brings me fish from the river and tells me stories of the islands in exchange for my mending his sandals, which he wears through very quickly." },
       },
       choices = {
-        { text = "Why does he wear through his sandals?", next = "x8_orik2" },
+        { text = "How does he wear through his sandals so fast?", next = "x8_orik2" },
         { text = "A troll and a tauren trading stories. That's a fine camp.", next = "x8_orik2" },
       },
     },
@@ -158,8 +158,8 @@ P:NPC {
         { id = "yywor_tents_d", text = "No, only armour, for the braves who go into the forest. Some of them want heavier pieces, more like the orcs wear, and Hahrana says we should give them what they ask. But a tauren is not an orc, and light armour moves with the forest." },
       },
       choices = {
-        { text = "Give them what they ask. They know their needs.", next = "BACK", reply = "Perhaps. Hahrana says so too. I will make a heavier piece, and see.", fx = { align = { order = 1 } } },
-        { text = "Keep the old way. Light armour suits tauren.", next = "BACK", reply = "Yes, I think so too. My mother would have said the same.", fx = { align = { order = -1 } } },
+        { text = "Give them what they ask. They know their needs.", next = "BACK", reply = "Perhaps they do. I will make a heavier piece, and see.", fx = { align = { order = 1 } } },
+        { text = "Keep the old way. Light armour suits tauren.", next = "BACK", reply = "Yes. The old way has kept tauren quick on their hooves for a hundred generations.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -588,7 +588,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "t_default", text = "They do, which I find difficult to forgive. I was a living man once and I recall being far less gracious to strangers than they are to a walking corpse, so perhaps the lesson is meant for me." } },
+      lines = { { id = "t_default", text = "Better than I deserve, which I find difficult to forgive. I was a living man once and I recall being far less gracious to strangers than they are to a walking corpse, so perhaps the lesson is meant for me." } },
       choices = { { text = "Perhaps it is. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     forest = {

@@ -43,7 +43,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not favour, exactly, but the Circle notices who comes to mend and who comes to take, and shamans usually come to mend. Your people have tauren among the Circle's druids, so you'll find friends in Moonglade, and my wares will be waiting when you've earned them." } },
       choices = {
-        { text = "I'll earn your wares fairly, like anyone else.", next = "BACK", reply = "That's the right way. Hamuul's students said the same when they first came up the road, and now half my ledger is tauren names.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll earn your wares fairly, like anyone else.", next = "BACK", reply = "That's the right way. Hamuul's students came up the road with the same promise, and now half my ledger is tauren names.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the Circle trusts my people, it should trust me now.", next = "BACK", reply = "The Circle trusts the tauren because they've worked beside us, not because of their name. Your own deeds will speak for you soon enough.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The Circle trusts deeds, and a rogue's deeds are usually done where no one can see them, which makes the trusting harder. Cleanse a songflower in Felwood, though, and the druids will remember who did it, quiet or not." } },
       choices = {
         { text = "Then I'll do my work where the druids can see.", next = "BACK", reply = "That would be a fine thing, and the druids would notice it quickly. A songflower cleansed in daylight speaks for itself.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Deeds done unseen are still deeds, Lorelae.", next = "BACK", reply = "They are, and the land feels them even when the druids don't. But trust grows slower in the dark, I'm afraid.", fx = { align = { honor = -1 } } },
+        { text = "Deeds done unseen are still deeds, Lorelae.", next = "BACK", reply = "The land feels them even when the druids don't. But trust grows slower in the dark, I'm afraid.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -121,14 +121,14 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "By serving where the land is hurting most, in Silithus or Felwood or wherever the Circle sends you. I don't care whether you came from Teldrassil or Thunder Bluff, only whether you've stood and done the work, and I keep careful track of who has." } },
       choices = {
-        { text = "Trust should be earned in the field. That's right.", next = "BACK", reply = "It is, and I'm glad to hear a druid say it. The day you've done that work, you'll find your name in my ledger, right beside the elders'.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Trust should be earned in the field. That's right.", next = "BACK", reply = "From a druid, that means something. The day you've done that work, you'll find your name in my ledger, right beside the elders'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Any druid should have what the Circle has. We're all its children.", next = "BACK", reply = "We are, and the Circle gives freely to its children, in time. But a child who never helps at home learns nothing, druid.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Lorelae?", next = "BACK" },
       },
     },
     dd_honored = {
       lines = {
-        { id = "ddh_default", text = "It does, and the Circle is slow to trust anyone who isn't a druid, so that means something. Keep doing the work wherever the land is sick, and the elders will remember your name long after you've forgotten theirs." },
+        { id = "ddh_default", text = "It seems so, and the Circle is slow to trust anyone who isn't a druid, so that means something. Keep doing the work wherever the land is sick, and the elders will remember your name long after you've forgotten theirs." },
       },
       choices = {
         { text = "I'd like to see what you keep for the Circle's friends.", next = "BUSINESS" },
@@ -167,7 +167,7 @@ P:NPC {
         { text = "It's good to be in the glade again.", next = "elf", when = { race = "NightElf" } },
         { text = "Does the Circle trust a priest of the Horde?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Does the Circle trust a rogue at all?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why does the Circle prefer goods without the arcane in them?", next = "xmage", when = { class = "MAGE" } },
+        { text = "The Circle prefers goods without the arcane in them?", next = "xmage", when = { class = "MAGE" } },
         { text = "I doubt someone like me could ever win the Circle's friendship.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "How does a warrior grow the Circle's friendship?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Does the Circle trust hunters more than others?", next = "xhuntcl", when = { class = "HUNTER" } },

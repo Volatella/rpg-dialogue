@@ -54,7 +54,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I keep vials, solvents and the odd herb that doesn't grow here. Half the guard buys healing draughts from the alchemists I supply, so I like to think I've saved a few of them." } },
-      again = { { id = "h_again", text = "Anything else? Shut the door behind you if you're staying; the damp's already got into the fadeleaf twice this week." } },
+      again = { { id = "h_again", text = "Shut the door behind you if you're staying; the damp's already got into the fadeleaf twice this week." } },
       choices = {
         { text = "What grows well in the marsh?", next = "marsh" },
         { text = "The damp must ruin your stock.", next = "damp" },
@@ -108,7 +108,7 @@ P:NPC {
       choices = { { text = "I'll keep north. Something else.", next = "BACK" } },
     },
     damp = {
-      lines = { { id = "da_default", text = "It does, unless you're stubborn about it, and I am. Everything goes in waxed jars, and I keep a brazier going even in summer, which the neighbours complain about." } },
+      lines = { { id = "da_default", text = "Unless you're stubborn about it, and I am. Everything goes in waxed jars, and I keep a brazier going even in summer, which the neighbours complain about." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xbuyers = {
@@ -345,9 +345,9 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I feed the off-watch, the dock hands and anyone who wanders in out of the rain. I also teach a bit of cooking, if you've patience and a strong stomach." } },
-      again = { { id = "h_again", text = "Anything else? Ask me while I stir, friend; this pot sticks if I leave it for the length of a sneeze." } },
+      again = { { id = "h_again", text = "Ask me while I stir, friend; this pot sticks if I leave it for the length of a sneeze." } },
       choices = {
-        { text = "A hot meal keeps the off-watch cheerful.", next = "BACK", reply = "It does, and a cheerful off-watch is a quiet one. Nothing settles a guardsman like a full bowl and a dry seat.", fx = { align = { light = 1 } } },
+        { text = "A hot meal keeps the off-watch cheerful.", next = "BACK", reply = "Cheerful and quiet, which is how I like a watch. Nothing settles a guardsman like a full bowl and a dry seat.", fx = { align = { light = 1 } } },
         { text = "The soldiers should cook for themselves.", next = "BACK", reply = "They'd burn the place down. Pay first.", fx = { align = { light = -1 } } },
         { text = "Who's wrong about salt?", next = "stern" },
         { text = "What do you cook in a swamp?", next = "swamp" },
@@ -381,7 +381,7 @@ P:NPC {
     },
     w7_morgan3 = {
       lines = {
-        { id = "w7_morgan3_l1", text = "It is, and I love it. A town this small needs something to argue about that isn't the Horde." },
+        { id = "w7_morgan3_l1", text = "Petty as they come, and I love it. A town this small needs something to argue about that isn't the Horde." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -483,7 +483,7 @@ P:NPC {
         { text = "What kind of trouble comes off the boat?", next = "trouble" },
         { text = "What do you sell the most of?", next = "xsell" },
         { text = "You must hear a lot of gossip here.", next = "xgossip" },
-        { text = "Why did you come to Theramore?", next = "xwhy" },
+        { text = "What brought you to Theramore?", next = "xwhy" },
         { text = "I'm a tailor. Is your thread any good?", next = "xtailor", when = { profession = "Tailoring" } },
         { text = "What's the funniest thing a newcomer has asked you?", next = "w7_funny" },
         { text = "Thank you, Helenia.", next = "END" },
@@ -554,7 +554,7 @@ P:NPC {
       },
     },
     xthink = {
-      lines = { { id = "xxthink_d", text = "I think a peace is a fragile thing and there are folk on both sides who'd like to see it break. Some say Theramore's too soft on the Horde, and some say it's the only sense left in the world." } },
+      lines = { { id = "xxthink_d", text = "That a peace is a fragile thing, and there are folk on both sides who'd like to see it break. Some say Theramore's too soft on the Horde, and some say it's the only sense left in the world." } },
       choices = {
         { text = "Jaina's right. Peace with Thrall is worth protecting.", next = "BACK", reply = "You and I would get along, I think, and the Lady too.", fx = { align = { light = 1 } } },
         { text = "Trusting orcs will cost Theramore dearly someday.", next = "BACK", reply = "Well, you're not alone in saying so. I hope you're wrong, that's all.", fx = { align = { light = -1 } } },
@@ -613,7 +613,7 @@ P:NPC {
         { id = "ybdwtimothyworthington2", when = { profession = "Tailoring" }, text = "You'll know already, then. Never cut silk on a damp day, and keep your shears oiled, or the marsh will eat them by the season's end." },
       },
       choices = {
-        { text = "Good tailoring takes careful hands.", next = "BACK", reply = "It does, and hands that rush leave puckers no iron will press out. I'm glad someone appreciates the patience of it.", fx = { align = { order = 1 } } },
+        { text = "Good tailoring takes careful hands.", next = "BACK", reply = "Hands that rush leave puckers no iron will press out. I'm glad someone appreciates the patience of it.", fx = { align = { order = 1 } } },
         { text = "Clothes are clothes. Just stitch them.", next = "BACK", reply = "Then stitch them yourself.", fx = { align = { order = -1 } } },
         { text = "Do you miss Dalaran?", next = "ydalaran" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -761,7 +761,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to him?", next = "hl_de_after" },
-        { text = "Why do soldiers desert out here?", next = "hl_de_why" },
+        { text = "Do many soldiers desert out here?", next = "hl_de_why" },
         { text = "You should have reported him. The law is the law.", next = "hl_de_law", fx = { align = { order = 1 } } },
         { text = "A healer owes the sick, not the stockade.", next = "hl_de_heal", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -797,11 +797,11 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I keep the garrison patched up and teach first aid to anyone who'll learn. In this marsh it's fever as often as swords, and fever doesn't care how brave you are." } },
-      again = { { id = "h_again", text = "Anything else? Quickly, please, I've a soldier with marsh rot on the cot and he will not stop picking at it." } },
+      again = { { id = "h_again", text = "Quickly, please, I've a soldier with marsh rot on the cot and he will not stop picking at it." } },
       choices = {
         { text = "Would you ever treat a deserter?", next = "hl_desert" },
         { text = "First aid saves more lives than swords.", next = "BACK", reply = "It does. Thank you for saying so.", fx = { align = { light = 1 } } },
-        { text = "First aid is for those who can't fight.", next = "BACK", reply = "You'll bleed when it matters. Sit.", fx = { align = { light = -1 } } },
+        { text = "First aid is for those who can't fight.", next = "BACK", reply = "Everyone bleeds when it matters. Sit.", fx = { align = { light = -1 } } },
         { text = "What's the worst you see here?", next = "worst" },
         { text = "Who taught you?", next = "teacher" },
         { text = "How did you become a medic?", next = "xhow" },
@@ -874,14 +874,14 @@ P:NPC {
     xrot = {
       lines = { { id = "xxrot_d", text = "It starts as a rash between the toes and climbs, and if you leave it, it eats the skin right off you. Dry socks, clean bandages and a salve of swiftthistle keep it off, if the soldiers would listen." } },
       choices = {
-        { text = "Why won't they listen?", next = "xlisten" },
+        { text = "They won't listen to you?", next = "xlisten" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlisten = {
       lines = { { id = "xxlisten_d", text = "Pride, mostly. A soldier would sooner die brave than change his socks, I sometimes think. Should I order them, or let them learn the hard way?" } },
       choices = {
-        { text = "Order them. Their lives are worth a little pride.", next = "BACK", reply = "I think I will, then. Captain Vimes owes me a favour or two.", fx = { align = { order = 1 } } },
+        { text = "Order them. Their lives are worth a little pride.", next = "BACK", reply = "I will, then. Captain Vimes owes me a favour or two.", fx = { align = { order = 1 } } },
         { text = "Let them learn. Grown soldiers choose for themselves.", next = "BACK", reply = "Fine, then. I'll leave the salve on the shelf and wait for them to come limping.", fx = { align = { order = -1 } } },
       },
     },
@@ -943,7 +943,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I keep the watch rotation and pass reports up to Captain Vimes. Between the deserters, the Horde scouts and the dragons, there's never a short report." } },
-      again = { { id = "h_again", text = "Anything else? Brief as you can, please; Captain Vimes wants this rotation sheet before the evening bell." } },
+      again = { { id = "h_again", text = "Brief as you can, please; Captain Vimes wants this rotation sheet before the evening bell." } },
       choices = {
         { text = "What's in the reports lately?", next = "reports" },
         { text = "Where do I find Captain Vimes?", next = "vimes" },
@@ -1010,7 +1010,7 @@ P:NPC {
       narr = "His jaw tightens, and he squares the stack of reports on the table without looking at them.",
       lines = { { id = "xxdesert_d", text = "They've a camp out in the marsh, and they call themselves free men while they rob our supply wagons. Some of them I trained myself, which makes it worse." } },
       choices = {
-        { text = "Why did they leave?", next = "xwhy" },
+        { text = "What drove them to leave?", next = "xwhy" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1088,7 +1088,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I stand watch and I count what comes out of the marsh. Raptors, deserters, now and then a black dragon high up, and fog, always fog." } },
-      again = { { id = "h_again", text = "Anything else? Quickly, please; the sergeant counts how many words I say on watch, and I'm over already." } },
+      again = { { id = "h_again", text = "Quickly, please; the sergeant counts how many words I say on watch, and I'm over already." } },
       choices = {
         { text = "Dragons fly this far north?", next = "dragons" },
         { text = "Deserters?", next = "deserters" },
@@ -1114,7 +1114,7 @@ P:NPC {
     },
     w7_light2 = {
       lines = {
-        { id = "w7_light2_l1", text = "I think it was looking for something. It moved slow, back and forth, like a man searching a field. And I hope it found it, whatever it was, because I don't want it coming any closer to my wall." },
+        { id = "w7_light2_l1", text = "It was looking for something, if you ask me. It moved slow, back and forth, like a man searching a field. And I hope it found it, whatever it was, because I don't want it coming any closer to my wall." },
         { id = "w7_light2_l2", when = { class = { "PRIEST", "PALADIN" } }, text = "I think it was a soul that hasn't found rest. You'd know better than I, Light keep you. If you're ever on the north wall at night and see it, would you say something over it? I don't know the words." },
       },
       choices = {
@@ -1144,7 +1144,7 @@ P:NPC {
     xstrange = {
       lines = { { id = "xxstrange_d", text = "A light moving out in the fog one night, blue and slow, like a lantern carried by nobody. It went toward the old ruins in the south and never came back, and the sergeant told me not to put it in my report." } },
       choices = {
-        { text = "Why not report it?", next = "xreport" },
+        { text = "He wouldn't let you report it?", next = "xreport" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1208,7 +1208,7 @@ P:NPC {
         { text = "Enforcer keeps Brackenwall safe.", next = "BACK", reply = "Yes! Enforcer does good work.", fx = { align = { order = 1 } } },
         { text = "Brackenwall doesn't need an enforcer.", next = "BACK", reply = "Enforcer does not like you. Be good.", fx = { align = { order = -1 } } },
         { text = "The dragons drove you out?", next = "dragons" },
-        { text = "Why do Stonemaul fight for the Horde?", next = "horde" },
+        { text = "How did the Stonemaul come to fight for the Horde?", next = "horde" },
         { text = "What does an Enforcer do all day?", next = "xjob" },
         { text = "You keep counting on your fingers.", next = "xfingers" },
         { text = "What do you think of the humans in Theramore?", next = "xhumans" },
@@ -1347,7 +1347,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_lair = {
-      lines = { { id = "x7_lair_l", text = "It is, and that is no accident, mortal. Whoever would come before my mistress must pass through the Wyrmbog first, and the Wyrmbog belongs to me, my whelps and my dragonspawn." } },
+      lines = { { id = "x7_lair_l", text = "No accident, mortal. Whoever would come before my mistress must pass through the Wyrmbog first, and the Wyrmbog belongs to me, my whelps and my dragonspawn." } },
       choices = {
         { text = "So you are her gatekeeper.", next = "x7_lair2" },
         { text = "And what lies beyond your den?", next = "x7_lair2" },
@@ -1373,7 +1373,7 @@ P:NPC {
       lines = { { id = "x7_rise2_l", text = "Patience, mostly, and my mistress's favour, which is given rarely and taken back quickly. A drake who reaches too far is eaten by his betters, so I test your kind, and I wait, and I am very, very good at waiting." } },
       choices = {
         { text = "Ambition should be earned, not seized.", next = "BACK", reply = "So my mistress says. She does not always say it to herself.", fx = { align = { order = 1 } } },
-        { text = "Seize what you can, while you can.", next = "BACK", reply = "Spoken like a mortal with too few years. I have time, and I will use all of it.", fx = { align = { order = -1 } } },
+        { text = "Seize what you can, while you can.", next = "BACK", reply = "How very mortal, to hurry so. I have time, and I will use all of it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1692,12 +1692,12 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I'm Tamberlyn, and I'm learning field medicine here at Theramore, though I'm still a neophyte, so mostly I roll bandages and fetch water. My teacher says every medic starts that way, and I hope he's right." } },
-      again = { { id = "h_again", text = "Anything else? I've a basket of linen to cut, but I can talk while I do it." } },
+      again = { { id = "h_again", text = "I've a basket of linen to cut, but I can talk while I do it." } },
       choices = {
         { text = "You keep glancing at the harbour. Is something on your mind?", next = "tb_ship" },
         { text = "Practice makes a good medic.", next = "BACK", reply = "It does! I practice every day.", fx = { align = { order = 1 } } },
         { text = "A medic is born, not made.", next = "BACK", reply = "Oh. I hope that's not true.", fx = { align = { order = -1 } } },
-        { text = "Why become a medic?", next = "why" },
+        { text = "What drew you to being a medic?", next = "why" },
         { text = "What's the hardest part of the work?", next = "hard" },
         { text = "Who's your teacher?", next = "xteacher" },
         { text = "Have you ever treated a real wound?", next = "xreal" },
@@ -1881,7 +1881,7 @@ P:NPC {
     against = {
       lines = { { id = "a_default", text = "Men who lost families in the Second War, mostly, and some who served under the Lady's father, Admiral Proudmoore, before the orcs killed him. I understand the anger, but I swore to serve her, and I'll keep her peace." } },
       choices = {
-        { text = "Jaina is right. The peace is worth keeping.", next = "BACK", reply = "Glad to hear it from a traveller. Not everyone says so.", fx = { align = { order = 1 } } },
+        { text = "Jaina is right. The peace is worth keeping.", next = "BACK", reply = "Glad to hear it from a traveller. Some of the sailors grumble otherwise.", fx = { align = { order = 1 } } },
         { text = "The orcs haven't earned forgiveness yet.", next = "BACK", reply = "Plenty here would agree, but keep it quiet near the citadel.", fx = { align = { order = -1 } } },
       },
     },

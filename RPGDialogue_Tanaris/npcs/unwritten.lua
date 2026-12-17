@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "f_default", text = "He lost his son Valstann to the qiraji, and in his grief he shattered the scepter that sealed the wall. A father's sorrow is a terrible thing, and the cost of it may yet fall on all of you." } },
       choices = {
         { text = "He had every right to grieve.", next = "BACK", reply = "To grieve, yes. To break the key to the world's prison, perhaps not.", fx = { align = { order = -1 } } },
-        { text = "His duty should have come first.", next = "BACK", reply = "Spoken like one who has not yet buried a child. I hope you never learn otherwise.", fx = { align = { order = 1 } } },
+        { text = "His duty should have come first.", next = "BACK", reply = "You have not yet buried a child. I hope you never learn otherwise.", fx = { align = { order = 1 } } },
       },
     },
     nozdormu = {
@@ -206,16 +206,16 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "The Dunemaul ogres hold a compound south of here, and they raid every caravan that passes close enough to smell. I've lost cargo, friends and nearly my eyebrows to them." } },
-      again = { { id = "h_again", text = "Anything else? My tally's waiting." } },
+      again = { { id = "h_again", text = "My tally's waiting, so be brief." } },
       choices = {
         { text = "Why not go home and help retake Gnomeregan?", next = "al_home" },
         { text = "What do you want done?", next = "job" },
         { text = "Show me your tally.", next = "tally" },
-        { text = "Why not leave it to the Bruisers?", next = "bruisers" },
+        { text = "Isn't this a job for the Bruisers?", next = "bruisers" },
         { text = "How do you find Gadgetzan?", next = "gadgetzan" },
         { text = "Gnomeregan taught us plenty about brutes too.", next = "gnomeregan", when = { race = "Gnome" } },
         { text = "How did you end up in Gadgetzan?", next = "y_hist" },
-        { text = "Why are these ogres so bold?", next = "y_ogres" },
+        { text = "The ogres seem bolder here than anywhere else.", next = "y_ogres" },
         { text = "What will you do with whoever sold you out?", next = "y_traitor" },
         { text = "I'm a warrior. Ogres don't scare me.", next = "BACK", when = { class = "WARRIOR" }, reply = "Good! They scare me plenty, so between us we've got the right amount of fear." },
         { text = "Good luck with the ogres.", next = "END" },
@@ -638,7 +638,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Zalashji. I left the others of my kind and found this den, and I watch the water every day, though I no longer know what I am waiting for." } },
       again = { { id = "h_again", text = "You are still here. Speak, if you wish." } },
       choices = {
-        { text = "Why did you leave the others?", next = "leave" },
+        { text = "How did you come to leave the others?", next = "leave" },
         { text = "What do you watch for?", next = "watch" },
         { text = "What is it like to be naga?", next = "xnaga" },
         { text = "Do you miss the sea?", next = "xsea" },
@@ -665,7 +665,7 @@ P:NPC {
     w9_pir2 = {
       lines = { { id = "w9_pir2_d", text = "I give them back to the sand, land-dweller, above the tide line, so the crabs do not have them. My kin would take their gold and leave their bones, and I would rather be the kind of creature that buries strangers." } },
       choices = {
-        { text = "Even pirates deserve that much.", next = "BACK", fx = { align = { light = 1 } }, reply = "I think so. The sea does not ask what a man was, only that he is gone." },
+        { text = "Even pirates deserve that much.", next = "BACK", fx = { align = { light = 1 } }, reply = "They do. The sea does not ask what a man was, only that he is gone." },
         { text = "Let the sea keep them. They earned it.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps. But I am the one who must look at the water afterwards." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -932,7 +932,7 @@ P:NPC {
         { text = "Who were the titans?", next = "titans" },
         { text = "What is behind these gates?", next = "gates" },
         { text = "Who was Norgannon?", next = "xnorg" },
-        { text = "Why was this record left?", next = "xwhy" },
+        { text = "Who left this record, and for what purpose?", next = "xwhy" },
         { text = "Are you alive?", next = "xalive" },
         { text = "I'm a mage. What do the Keepers say of magic?", next = "xmage", when = { class = "MAGE" } },
         { text = "Uldaman holds a record like you.", next = "w9_uld" },
@@ -1121,7 +1121,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Ragetotem, an elder of my people, and for the Lunar Festival I stand in this desert as the ancestors ask. Those who seek the elders carry honour from one to the next." } },
       again = { { id = "h_again", text = "There is no hurry in the desert, child, only heat." } },
       choices = {
-        { text = "Why would the ancestors send you to the desert?", next = "desert" },
+        { text = "What do the ancestors want from you in the desert?", next = "desert" },
         { text = "I've come to honour you, elder.", next = "honour", when = { questActive = TODO_QUEST("Ragetotem the Elder") } },
         { text = "Your name sounds fierce for an elder.", next = "name" },
         { text = "Tell me of your tribe.", next = "y_hist" },
@@ -1298,7 +1298,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anythin' more? I've nothin' but time an' sand." }, { id = "h_again2", text = "It's grand to hear a voice that isn't mine!" } },
       choices = {
         { text = "What lies behind the gates?", next = "gates" },
-        { text = "Why does the League care about this place?", next = "league" },
+        { text = "What's the League's interest in this place?", next = "league" },
         { text = "Do you know Magni's interest in the titans?", next = "magni", when = { race = "Dwarf" } },
         { text = "You've been alone out here a long while.", next = "lonely" },
         { text = "How did you join the League?", next = "y_hist" },
@@ -1429,7 +1429,7 @@ P:NPC {
       again = { { id = "h_again", text = "Time is money, buddy, and you're spendin' mine." }, { id = "h_again2", text = "Talk to me, pal. I'm listening, and I'm billing." } },
       choices = {
         { text = "How do I get back in the Cartel's good books?", next = "how" },
-        { text = "Why do you need mageweave and flux?", next = "materials" },
+        { text = "What's the mageweave and flux for?", next = "materials" },
         { text = "What happens if I stay on their bad side?", next = "bad" },
         { text = "I'm on the war at sea, as you asked.", next = "war", when = { questActive = TODO_QUEST("War at Sea") } },
         { text = "How did you get this job?", next = "y_hist" },
@@ -1606,14 +1606,14 @@ P:NPC {
     xover = {
       lines = { { id = "xxover_d", text = "Everyone, honey, but some more than others. The water seller near the inn charges a silver a skin, and there's a well a mile south that's free if you don't mind the scorpids." } },
       choices = {
-        { text = "Why does nobody complain?", next = "xcomplain" },
+        { text = "Does nobody ever complain?", next = "xcomplain" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcomplain = {
       lines = { { id = "xxcomplain_d", text = "Complaining to the Cartel is like complaining to the sun, and who else would they complain to? The Cartel takes a cut of everything. Some say that's fair trade, and some say it's robbery in a nice hat." } },
       choices = {
-        { text = "A market's a market. They earned their prices.", next = "BACK", reply = "Spoken like a goblin. Noggenfogger would buy you a drink, if he bought anyone drinks.", fx = { align = { order = 1 } } },
+        { text = "A market's a market. They earned their prices.", next = "BACK", reply = "Noggenfogger would buy you a drink for that, if he bought anyone drinks.", fx = { align = { order = 1 } } },
         { text = "It's robbery. Someone should stand up to them.", next = "BACK", reply = "Careful saying that too loud. The bruisers have very good hearing.", fx = { align = { order = -1 } } },
       },
     },

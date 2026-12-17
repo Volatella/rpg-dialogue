@@ -64,7 +64,7 @@ P:NPC {
 
     xpt_mcbride = {
       big = true,
-      lines = { { id = "xpt_mcbride_default", text = "They do, and they'll tell you so at length, though they'll also want you to stay for vespers. My own concern is simpler: so long as there are kobolds in Echo Ridge and Defias in the vineyards, I'll welcome anyone who can hold a blade." } },
+      lines = { { id = "xpt_mcbride_default", text = "At length, and they'll also want you to stay for vespers. My own concern is simpler: so long as there are kobolds in Echo Ridge and Defias in the vineyards, I'll welcome anyone who can hold a blade." } },
       choices = {
         { text = "The monks' prayers do as much good as any blade.", next = "BACK", reply = "Maybe so, and I'd never say otherwise in their hearing. But prayer doesn't stand watch on the vineyard wall at night, recruit, and my guards do.", fx = { align = { light = 1 } } },
         { text = "Blades keep the abbey safe, Marshal. Prayer comes after.", next = "BACK", reply = "That's my view, though I'll thank you not to say it near Brother Sammuel. Keep your blade sharp and your mouth shut at vespers.", fx = { affinity = 1, align = { light = -1 } } },
@@ -325,7 +325,7 @@ P:NPC {
         { text = { normal = "The monks of Northshire seem to welcome travellers like us.",
                  polite = "The monks of Northshire have been very kind to travellers like us, sir.",
                  blunt = "The Northshire monks welcome travellers like us." }, next = "xpt_mcbride", when = { party = true } },
-        { text = "Why does Stormwind start its recruits in Northshire, Marshal?", next = "hu_valley", when = { race = "Human" } },
+        { text = "How did Northshire come to train Stormwind's recruits, Marshal?", next = "hu_valley", when = { race = "Human" } },
         { text = "You expect more of humans than the others, Marshal.", next = "hu_expect", when = { race = "Human" } },
         { text = "What are humans like, Marshal, from the inside?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = { normal = "That's all, Marshal.",
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep coming back.", next = "BACK", narr = "He gives you one short nod and goes back to marking the mine on his map.", reply = "Good, because I'll need you. The kingdom's soldiers are spread thin, and I'll take every pair of hands that keeps coming.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "That sounds exhausting.", next = "BACK", reply = "It is, and I've been doing it for years. Don't complain to me about tired legs, recruit.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
+        { text = "That sounds exhausting.", next = "BACK", reply = "Exhausting is the job, and I've been doing it for years. Don't complain to me about tired legs, recruit.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
       },
     },
 
@@ -694,8 +694,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a good recruit, and I've had a great many of the other kind. You listen, you come back, and you report, which is the whole of the job." },
-      { id = "rg_2", text = "I think you'll do, recruit, which is high praise from me. Ask Deputy Willem; he's been waiting three years to hear me say it." },
+      { id = "rg_1", text = "You're a good recruit, and I've had a great many of the other kind. You listen, you come back, and you report, which is the whole of the job." },
+      { id = "rg_2", text = "Mark this, recruit: you'll do, which is high praise from me. Ask Deputy Willem; he's been waiting three years to hear me say it." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done more for this valley than the last two drafts from Stormwind put together. I don't say that to flatter you; I say it because it's in my reports." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders without needing them shouted, and you think about them first. That's the best kind of soldier there is." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You've your own way of doing things, recruit, and I'd not have it in my ranks. But you've not lost a fight in this valley yet, so I'll keep my mouth shut." },
@@ -730,7 +730,7 @@ P:NPC {
       { id = "fv_2", text = "If you're in Stormwind and anybody in the Keep asks how Northshire's holding, tell them the truth. I've run out of ways to say it politely." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, recruit, though I'll still call you recruit, because I call everyone that. With you, it's meant kindly." },
+      { id = "fr_1", text = "That I do, recruit, though I'll still call you recruit, because I call everyone that. With you, it's meant kindly." },
       { id = "fr_2", text = "Aye, a friend, and I've few enough. Most of mine are on the Army's rolls, and too many of them on its memorial stones." },
       { id = "fr_order", when = { alignment = { axis = "order", min = 40 } }, text = "A friend, and a soldier I'd trust with my flank. In my trade, there's no closer word than that." },
     },

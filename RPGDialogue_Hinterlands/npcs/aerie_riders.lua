@@ -127,7 +127,7 @@ P:NPC {
         { id = "h_again3", text = "I'll no' promise a long answer, mind." },
       },
       choices = {
-        { text = "Why do you hate the trolls so much?", next = "hate" },
+        { text = "You hate the trolls that much?", next = "hate" },
         { text = "What's it like riding a gryphon into a fight?", next = "flight" },
         { text = "Which tribe is worst?", next = "worst" },
         { text = "Where do you patrol?", next = "patrol" },
@@ -373,7 +373,7 @@ P:NPC {
       big = true,
       lines = { { id = "st_default", text = "Their priests, makin' bargains wi' things they shouldnae. Fraggar, our shaman, says the land's sick around their temples, an' I believe him, but the Thane wants proof before he sends riders." } },
       choices = {
-        { text = "Don't wait for proof. Strike now.", next = "BACK", reply = "My heart says the same, an' my hammer's ready. But the Thane wants proof, an' he's the Thane.", fx = { align = { order = -1 } } },
+        { text = "Don't wait for proof. Strike now.", next = "BACK", reply = "My hammer's itchin' for it, an' that's the truth. But the Thane wants proof, an' he's the Thane.", fx = { align = { order = -1 } } },
         { text = "The Thane's right. Proof first, then riders.", next = "BACK", reply = "Aye, he is, an' I'll fetch it for him. Then the riders can fly, an' I'll be in front.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -534,14 +534,14 @@ P:NPC {
       },
     },
     ck_fl_home = {
-      lines = { { id = "ck_fl_home_l", text = "Aye, there's sense in that, an' my mother said the same tae me every time I flew off. Somebody has tae mind the nests an' feed the riders an' remember the old songs. I did my wanderin', then I came home an' did my mindin', an' I'm glad o' both." } },
+      lines = { { id = "ck_fl_home_l", text = "Aye, there's sense in that; my mother sang it at me every time I flew off. Somebody has tae mind the nests an' feed the riders an' remember the old songs. I did my wanderin', then I came home an' did my mindin', an' I'm glad o' both." } },
       choices = {
         { text = "There's room in a life for both.", next = "BACK", reply = "There is, dear, if ye live long enough.", fx = { affinity = 1 } },
         { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     ck_fl_far = {
-      lines = { { id = "ck_fl_far_l", text = "I'd have said the same at yer age, an' I did say it, loudly. See every hill an' every sea, dear, an' then come home an' tell the old folk all about it. The Peak will still be here; it always is." } },
+      lines = { { id = "ck_fl_far_l", text = "At yer age I shouted that very thing from the top o' the Peak. See every hill an' every sea, dear, an' then come home an' tell the old folk all about it. The Peak will still be here; it always is." } },
       choices = {
         { text = "I'll come back and tell you, then.", next = "BACK", reply = "Ye'd better, dear. I'll have the kettle on.", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "bs_default", text = "Oh, would ye? No, no, he'd only grumble at me more. Mind, a gryphon master has enough on his plate, so maybe I should let him be." } },
       choices = {
         { text = "Let him be. He's got the aviary to run.", next = "BACK", reply = "Aye, ye're right, he's got a hundred birds an' a hundred riders tae fret over. I'll leave him be, for now.", fx = { align = { honor = -1 } } },
-        { text = "A hello costs nothing. He owes you one.", next = "BACK", reply = "It does, doesn't it? Maybe I'll say it first, an' see if he answers. Ye've given me courage.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A hello costs nothing. He owes you one.", next = "BACK", reply = "Doesn't it? Maybe I'll say it first, an' see if he answers. Ye've given me courage.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

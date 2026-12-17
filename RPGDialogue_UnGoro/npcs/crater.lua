@@ -30,7 +30,7 @@ P:NPC {
       },
       choices = {
         { text = "Good advice. My demon will be a shield, not a show.", next = "BACK", reply = "That's the way of it. Let the beasts chew on your demon while you put a ridge between you and them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon can handle anything this crater throws at it.", next = "BACK", reply = "I said the same about my rifle once, so I did, and the crater taught me otherwise. Keep your demon close and your feet closer.", fx = { align = { order = -1 } } },
+        { text = "My demon can handle anything this crater throws at it.", next = "BACK", reply = "I trusted my rifle that much once, so I did, and the crater taught me otherwise. Keep your demon close and your feet closer.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -41,7 +41,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Devilsaur, the worst of them, and it hunts by feel through the ground. Keep {pet} close and quiet when the ground starts to shake, because a devilsaur will take a beast before it takes a hunter." },
       },
       choices = {
-        { text = "A beast that fearsome deserves respect, not a trophy hunt.", next = "BACK", reply = "Spoken like a hunter who's lived long enough to learn something. Respect it, and you'll keep your boots.", fx = { align = { honor = 1 } } },
+        { text = "A beast that fearsome deserves respect, not a trophy hunt.", next = "BACK", reply = "Wisdom from a hunter, and a rare thing. Respect it, and you'll keep your boots.", fx = { align = { honor = 1 } } },
         { text = "Every beast can fall. I'd have taken the shot.", next = "BACK", reply = "Plenty of hunters would have, and plenty of them are bones in the ferns now. Take the shot if you must, but take it from far away.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -136,7 +136,7 @@ P:NPC {
         { text = "The raptors here look dangerous.", next = "druid_q", when = { class = "DRUID" } },
         { text = "What's it like hunting in the crater?", next = "b1_1" },
         { text = "Tell me about Williden.", next = "b2_1" },
-        { text = "Why did the camps fall?", next = "b3_1" },
+        { text = "What happened to the camps?", next = "b3_1" },
         { text = "I'll fight anything down there.", next = "x_1", when = { class = "WARRIOR" } },
         { text = "Should the expedition pull out?", next = "s_1" },
         { text = "Would quiet feet really help your patrols down there?", next = "xrogue", when = { class = "ROGUE" } },
@@ -175,7 +175,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Williden won't give up, and part of me admires him for it. The other part wonders how many more we'll lose." } },
-      choices = { { text = "Keep going. Discovery is worth the risk.", next = "BACK", reply = "Williden says so, and you two would get along. I'll keep going, but I'll keep counting too.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Pull out before you lose anyone else.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
+      choices = { { text = "Keep going. Discovery is worth the risk.", next = "BACK", reply = "You and Williden would get along famously. I'll keep going, but I'll keep counting too.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Pull out before you lose anyone else.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -221,7 +221,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Many moons I have watched Lar'korwi, the great raptor, learning where he drinks and where he sleeps, and he has killed every hunter who came at him in haste. When I am ready, I will face him, but I will not rush, and neither should you." } },
       choices = {
         { text = "Patience wins the hunt. I'll learn from you.", next = "BACK", reply = "Already wiser than the ones who came before you. Sit with me at the water, and watch how he moves.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Waiting gives the beast time to kill again.", next = "BACK", reply = "It does, and every day I wait, I carry that weight. But a hasty hunter feeds Lar'korwi, and that helps no one.", fx = { align = { order = -1 } } },
+        { text = "Waiting gives the beast time to kill again.", next = "BACK", reply = "Every day I wait, I carry that weight. But a hasty hunter feeds Lar'korwi, and that helps no one.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -317,9 +317,9 @@ P:NPC {
       again = { { id = "h_again", text = "I'll answer while I watch the treeline for raptors." }, { id = "h_again2", text = "Say it, hunter." } },
       choices = {
         { text = "Does the Earth Mother speak differently in this crater?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why hunt your own teacher, Torwa?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "You'd hunt your own teacher, Torwa?", next = "druid_q", when = { class = "DRUID" } },
         { text = "I've heard the name Lar'korwi.", next = "b1_1" },
-        { text = "Why come to Un'Goro?", next = "b2_1" },
+        { text = "What brought you to Un'Goro?", next = "b2_1" },
         { text = "It looks dangerous out here.", next = "b3_1" },
         { text = "The Earth Mother guide you, Torwa.", next = "x_1", when = { race = "Tauren" } },
         { text = "Perhaps Lar'korwi should be left alone.", next = "s_1" },
@@ -330,7 +330,7 @@ P:NPC {
         { text = "What has Lar'korwi taught you?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Hunter to hunter, Torwa. Teach me this crater.", next = "t_hunt", when = { class = "HUNTER" } },
         { text = "Why would beasts fear patience?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why do you hunt Lar'korwi, Torwa?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Tell me about Lar'korwi, Torwa.", next = "xmage", when = { class = "MAGE" } },
         { text = "I've hunted the devilsaurs, Torwa. Many of them.", next = "dd_devilsaur", when = { killed = { name = "Devilsaur", min = 20 } } },
         { text = "Farewell.", next = "END" },
       },
@@ -540,7 +540,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They do, just a little, the way they lean from a cold draught! I don't know what that means, and I'm not sure I want to, but if you'd stand still by that pot for a moment, I'd be ever so grateful for the data." },
+        { id = "xlock_default", text = "Just a little, the way they lean from a cold draught! I don't know what that means, and I'm not sure I want to, but if you'd stand still by that pot for a moment, I'd be ever so grateful for the data." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, just a little, the way they lean from a cold draught, and look, they lean even more from that creature of yours! I don't know what that means, and I'm not sure I want to, but if you'd both stand still by that pot for a moment, I'd be ever so grateful for the data." },
       },
       choices = {
@@ -579,9 +579,9 @@ P:NPC {
         { text = "Would you really have me cast at your bloodpetals?", next = "xmage", when = { class = "MAGE" } },
         { text = "The plants lean away from me? How flattering.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Would a blessing really help your plants grow?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would they only lash at people who flinch?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "They only lash at people who flinch?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Plants that hunt animals? You can't be serious.", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why are your bloodpetals so hungry?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What do your bloodpetals eat?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What sort of poison do they make, exactly?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Farewell.", next = "END" },
       },
@@ -708,7 +708,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The springs, buddy, plain and simple: I wanted to see the steam vents near the volcano up close, and then the ground got hotter and the paths kept changing. I'd swear the crater moved its trails about behind me, just to be unkind." } },
       choices = {
-        { text = "The crater was warning you. You should have turned back.", next = "BACK", reply = "It was, buddy, and I should've listened. Next time, I'll run the other way.", fx = { align = { order = 1 } } },
+        { text = "The crater was warning you. You should have turned back.", next = "BACK", reply = "Loud and clear, buddy, and I should've listened. Next time, I'll run the other way.", fx = { align = { order = 1 } } },
         { text = "You followed your curiosity. That's no crime.", next = "BACK", reply = "Thanks, buddy, that's the nicest thing anyone's said to me since I got lost. Curiosity's got me in trouble, though.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -743,7 +743,7 @@ P:NPC {
         { text = "You must have seen some beasts out here while you were lost.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "How did you get so lost, Ringo?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Have the ferns answered you yet?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why would I want your soul, of all things? It's hardly worth much.", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Your soul? What would I do with that? It's hardly worth much.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -932,7 +932,7 @@ P:NPC {
         { text = "You seem ready to sell blessings, Krakle.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Who on earth buys holy bathwater?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Hot water won't fix a warrior's wounds.", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why do the beasts keep clear of the springs?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "Do the beasts ever come near the springs?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "You'd really sell holy bathwater?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Had any trouble with demons round the springs, Krakle?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Farewell.", next = "END" },

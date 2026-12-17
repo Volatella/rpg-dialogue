@@ -64,7 +64,7 @@ P:NPC {
       },
     },
     old = {
-      lines = { { id = "o_default", text = "I do, and I am not ashamed to say so. There was always a war then, and a smith knew what his work was for, because he saw it march out in the morning and come back dented at night." } },
+      lines = { { id = "o_default", text = "Some mornings more than others, and I am not ashamed to say so. There was always a war then, and a smith knew what his work was for, because he saw it march out in the morning and come back dented at night." } },
       choices = {
         { text = "And the Warchief's peace between the clans?", next = "peace" },
         { text = "Those old days ended in the camps.", next = "camps" },
@@ -190,7 +190,7 @@ P:NPC {
     kb_same2 = {
       lines = { { id = "kb_same2_l", text = "One pattern, aye, which I keep on a board beside the forge, cut from the haft of an axe that served a grunt for ten years. Borgosh makes champions' weapons, and I make soldiers' weapons, and the Horde needs far more soldiers." } },
       choices = {
-        { text = "A plain axe in many hands wins more wars.", next = "BACK", reply = "It does, and I'll say so to Borgosh's face. Don't tell him I said it so plainly, though.", fx = { align = { order = 1 } } },
+        { text = "A plain axe in many hands wins more wars.", next = "BACK", reply = "I'll say so to Borgosh's face. Don't tell him I said it so plainly, though.", fx = { align = { order = 1 } } },
         { text = "One great weapon can turn a battle.", next = "BACK", reply = "Sometimes it can, if the right orc carries it. But the right orc dies too, and then you've a hundred grunts with nothing.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -247,7 +247,7 @@ P:NPC {
       choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     borgosh = {
-      lines = { { id = "b_default", text = "I think he will do it, though not soon, and I would not say so where he can hear. An orc who wants to make one perfect thing is good to have at the next fire, because his failures are still better than most smiths' best." } },
+      lines = { { id = "b_default", text = "He will do it, though not soon, and I would not say so where he can hear. An orc who wants to make one perfect thing is good to have at the next fire, because his failures are still better than most smiths' best." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xcount = {
@@ -375,7 +375,7 @@ P:NPC {
         { id = "h_default", text = "I am Gorina, and I sell what a miner needs to bring ore out of the ground. Makaru teaches the digging next to me, and every forge in this valley eats what the two of us send out into the hills." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The picks will not sell themselves." },
+        { id = "h_again", text = "If that's all, I'll get back to the stall. The picks will not sell themselves." },
         { id = "h_again2", text = "Something more, {class}?" },
       },
       choices = {
@@ -548,7 +548,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
-        { text = "Why a mace over an axe?", next = "mace" },
+        { text = "You'd take a mace over an axe?", next = "mace" },
         { text = "You don't sound sure about the staves.", next = "staves" },
         { text = "Who buys the most from you?", next = "xbuyers" },
         { text = "Do you fight yourself?", next = "xfight" },
@@ -571,7 +571,7 @@ P:NPC {
       },
     },
     smiths = {
-      lines = { { id = "s_default", text = "They do, because orcs love an axe as a wolf loves meat. Kelgruk laughs at my maces, and then he sends me every customer who has dulled three of his blades on a dwarf's breastplate." } },
+      lines = { { id = "s_default", text = "Orcs love an axe as a wolf loves meat. Kelgruk laughs at my maces, and then he sends me every customer who has dulled three of his blades on a dwarf's breastplate." } },
       choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     staves = {
@@ -721,7 +721,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your harnesses.", next = "BUSINESS" },
-        { text = "Why wear a harness and not armor?", next = "why" },
+        { text = "A harness and not armor? Isn't that a risk?", next = "why" },
         { text = "The smiths outside must disagree with you.", next = "smiths" },
         { text = "How long does a harness take to make?", next = "xlong" },
         { text = "Do you make harnesses for wolves too?", next = "xwolves" },

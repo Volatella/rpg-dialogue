@@ -83,7 +83,7 @@ P:NPC {
       },
       choices = {
         { text = "Could the tribes ever make peace?", next = "tt_vi_peace" },
-        { text = "Why did the Revantusk refuse?", next = "tt_vi_refuse" },
+        { text = "The Revantusk refused? Over what?", next = "tt_vi_refuse" },
         { text = "Pay them back for every Revantusk they killed.", next = "tt_vi_pay", fx = { align = { honor = -1 } } },
         { text = "End the feud. Your children deserve better than old blood.", next = "tt_vi_end", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },

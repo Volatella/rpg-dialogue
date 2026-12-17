@@ -68,7 +68,7 @@ P:NPC {
         { id = "w7_iron_l1", text = "Bad iron comes up from the old mine where the spiders live, and good iron comes on the wind riders from Orgrimmar, and Do'gol pays too much for it. Sometimes the orcs bring broken Theramore swords, and Do'gol melts them, and Do'gol does not ask how they broke." },
       },
       choices = {
-        { text = "Why not mine the old shaft yourself?", next = "w7_iron2" },
+        { text = "What keeps you from mining the old shaft yourself?", next = "w7_iron2" },
         { text = "Melting enemy swords seems fitting.", next = "w7_iron3" },
         { text = "I'd like to talk about something else, Do'gol.", next = "BACK" },
       },

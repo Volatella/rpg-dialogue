@@ -38,7 +38,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They never say, and I never ask. But they always leave a little quieter than they came, and I'd like to think the grove does that for everyone." } },
       choices = {
         { text = "The grove's peace is worth carrying home.", next = "BACK", reply = "Then carry it gently, and it'll keep longer than you'd think. I've had customers write from Stormwind to say they still dream of the lake.", fx = { align = { light = 1 } } },
-        { text = "Peace is for groves. The world needs fighters.", next = "BACK", reply = "It does, and I'm glad there are fighters in it, truly. But even fighters must rest somewhere, and the grove doesn't mind who.", fx = { align = { light = -1 } } },
+        { text = "Peace is for groves. The world needs fighters.", next = "BACK", reply = "Fighters it has, and I'm grateful for them, truly. But even fighters must rest somewhere, and the grove doesn't mind who.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A few, and fewer every season, since the road through the Timbermaw tunnels is long. I like the strangers; druids talk about the Dream and the balance all day long, and a traveler will tell me what bread costs in Stormwind or Orgrimmar, which is a nice change." } },
       choices = {
         { text = "Moonglade should stay hidden. The fewer strangers, the safer.", next = "BACK", reply = "There's sense in that, and the Keeper keeps it hidden for good reason. Still, I like a new face now and then.", fx = { align = { order = 1 } } },
-        { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "I think so too, and I'm glad to hear a druid say it. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "I'm glad to hear a druid say it. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind, Daeolyn.", next = "BACK" },
       },
     },
@@ -171,7 +171,7 @@ P:NPC {
     },
     both = {
       lines = {
-        { id = "bo_default", text = "They do, and nobody draws a blade, because the Keeper won't allow it and the Circle would be ashamed of it. A tauren druid and a night elf druid will stand at this counter side by side, and some days they even talk to each other." },
+        { id = "bo_default", text = "Side by side, and nobody draws a blade, because the Keeper won't allow it and the Circle would be ashamed of it. A tauren druid and a night elf druid will stand at this counter together, and some days they even talk to each other." },
       },
       choices = {
         { text = "Do you think that peace could spread?", next = "both2" },
@@ -249,7 +249,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I think so, though I've no proof but a feeling. The silverleaf droops when the guards march past and lifts again when the druids walk by, and I've always wondered what a plant would make of the Light, which is a different sort of brightness than the moon's." } },
+      lines = { { id = "xapala_default", text = "Plants notice, I'd say, though I've no proof but a feeling. The silverleaf droops when the guards march past and lifts again when the druids walk by, and I've always wondered what a plant would make of the Light, which is a different sort of brightness than the moon's." } },
       choices = {
         { text = "I'll walk lightly among them, then, and not disturb them.", next = "BACK", reply = "Thank you. Watch the silverleaf as you pass and see if it doesn't lift a little behind you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Plants don't notice anything. They're just plants.", next = "BACK", reply = "Perhaps, but you'd be surprised what a plant can notice, if you watch it long enough. I've spent years watching.", fx = { align = { light = -1 } } },
@@ -273,7 +273,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the beasts should be left to their grazing. I'll respect that.", next = "BACK", reply = "Thank you, that's a kind thought. The old doe by the lake would bow to you if she knew, though she bows to no one.", fx = { align = { light = 1 } } },
-        { text = "If the beasts can eat them, so can I. Herbs are herbs.", next = "BACK", reply = "They are, and you're welcome to some, but pick the way the deer do, just one leaf. Take a whole plant, and I'll be standing behind you looking sorrowful.", fx = { align = { light = -1 } } },
+        { text = "If the beasts can eat them, so can I. Herbs are herbs.", next = "BACK", reply = "You're welcome to some, but pick the way the deer do, just one leaf. Take a whole plant, and I'll be standing behind you looking sorrowful.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -307,7 +307,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They do, as surely as a hand pulls back from a flame. The plants of Felwood didn't have the choice, and look at them now, all twisted and glowing, which I think is why these ones remember to flinch." },
+        { id = "xlock_default", text = "As surely as a hand pulls back from a flame. The plants of Felwood didn't have the choice, and look at them now, all twisted and glowing, which I think is why these ones remember to flinch." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, as surely as a hand pulls back from a flame, and you can watch them curl away from your demon this very moment. The plants of Felwood didn't have the choice, and look at them now, all twisted and glowing, which I think is why these ones remember to flinch." },
       },
       choices = {
@@ -462,7 +462,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Moonglade's wood, which doesn't warp in the cold, and {pet} deserves a hunter who doesn't miss, so take your time choosing. A good bow is a kindness to your beast as much as to you." },
       },
       choices = {
-        { text = "A bow from fallen wood is the only honest kind.", next = "BACK", reply = "It is, and it shoots straighter too, I think, out of gratitude. Don't tell the druids I said that; they'll want to bless it.", fx = { align = { light = 1 } } },
+        { text = "A bow from fallen wood is the only honest kind.", next = "BACK", reply = "Honest, and it shoots straighter too, I think, out of gratitude. Don't tell the druids I said that; they'll want to bless it.", fx = { align = { light = 1 } } },
         { text = "Living wood makes a better bow. I'd cut it myself.", next = "BACK", reply = "Not in Moonglade, you won't. Nobody cuts a living tree here, and the Keeper would have something to say about it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -553,8 +553,8 @@ P:NPC {
         { text = "Why would a warrior need a bow?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What makes your bows better than a city bowyer's?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do the Circle's druids ever take up the bow?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why sell bows in the most peaceful place in Kalimdor?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would the spirits refuse me in Felwood?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Bows, in the most peaceful place in Kalimdor?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "The spirits would refuse me in Felwood?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What arrows would you take to Winterspring?", next = "hnt_arrows", when = { class = "HUNTER" } },
         { text = "Do the Sentinels still string bows the old way?", next = "kal_bows", when = { race = "NightElf" } },
         { text = "Farewell, Narianna.", next = "END" },
@@ -682,8 +682,8 @@ P:NPC {
     kal_bows = {
       lines = { { id = "kbo_d", text = "Some do, the old ones who learned before the Sundering, with sinew and moonwell-soaked yew, and they look down their noses at anything else. The younger Sentinels buy whatever shoots straight, and I don't blame them, because a war on two borders doesn't leave time for a hundred-year apprenticeship." } },
       choices = {
-        { text = "The old ways are worth keeping.", next = "BACK", reply = "They are, and I keep a few old bows in the back for anyone who asks properly.", fx = { align = { order = 1 } } },
-        { text = "A bow that shoots straight is all a soldier needs.", next = "BACK", reply = "Spoken like a Sentinel on the Warsong border, and I'll sell you one gladly.", fx = { align = { order = -1 } } },
+        { text = "The old ways are worth keeping.", next = "BACK", reply = "I keep a few old bows in the back for anyone who asks properly.", fx = { align = { order = 1 } } },
+        { text = "A bow that shoots straight is all a soldier needs.", next = "BACK", reply = "A Sentinel on the Warsong border would say the same, and I'll sell you one gladly.", fx = { align = { order = -1 } } },
       },
     },
   },

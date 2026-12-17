@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "What happened in Dalaran?", next = "outbreak" },
         { text = "You're only an image. Where are you, really?", next = "image" },
-        { text = "Why keep this a secret?", next = "council" },
+        { text = "Who decided to keep this a secret?", next = "council" },
         { text = "Why would you ask the Horde for help?", next = "horde", when = { faction = "Horde" } },
         { text = "What are these creatures loose in the city?", next = "remnants" },
         { text = "I've come from the Sky Enclave's people, Archmage.", next = "skyborne", when = { race = "Skyborne", faction = "Alliance" } },
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "What caused the crash?", next = "cause" },
-        { text = "Why not just open the gates?", next = "wards" },
+        { text = "Couldn't you simply open the gates?", next = "wards" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

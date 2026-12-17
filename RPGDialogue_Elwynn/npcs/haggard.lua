@@ -120,7 +120,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "In the Second War, aye, and a mage from Dalaran saved my company in the Hillsbrad foothills by setting a whole hillside on fire. She set half my tents on fire as well, mind, and we never let her forget it." } },
       choices = {
-        { text = "She saved your company. The tents were a fair price.", next = "BACK", reply = "It was, and I'd say so to her face if I could find her. We still laugh about it.", fx = { align = { honor = 1 } } },
+        { text = "She saved your company. The tents were a fair price.", next = "BACK", reply = "Cheap at twice the price, and I'd say so to her face if I could find her. We still laugh about it.", fx = { align = { honor = 1 } } },
         { text = "She should have been more careful. Mistakes cost lives.", next = "BACK", reply = "She was, after, and I'll not argue it. But she saved more than she cost.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -138,7 +138,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Knowing when to look away and when not to, and most of the young ones get those backward. I let a lot of small things go in my day, but never a man who preyed on the weak, and I'd tell you the same, whatever oath you've sworn." } },
       choices = {
-        { text = "The law must be kept in small things too.", next = "BACK", reply = "Spoken like a young one with a new oath. Wait till you've held a badge for forty years.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The law must be kept in small things too.", next = "BACK", reply = "You've a new oath on you, I can tell. Wait till you've held a badge for forty years.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some small sins aren't worth the chain. Mercy keeps the peace.", next = "BACK", reply = "That's the lesson, and you've learned it faster than most. You'd have made a good marshal.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Marshal.", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll get it back.", next = "BUSINESS", when = { class = "WARRIOR" }, fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Then it's a danger to everyone.", next = "BACK", reply = "It is, and that's why I want it back. Find Jack, friend, and the badge with him.", fx = { align = { order = 1 }, learn = { "defias" } } },
+        { text = "Then it's a danger to everyone.", next = "BACK", reply = "To everyone, and that's why I want it back. Find Jack, friend, and the badge with him.", fx = { align = { order = 1 }, learn = { "defias" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "It pleases me. Hold still.", next = "BACK", reply = "Holding still, and go gently with an old soldier. The ache's eased already.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "If the Light can't clear the fog, I won't waste it.", next = "BACK", reply = "Fair enough, and I'll not hold it against you. The Brothers said the same thing, kinder.", fx = { align = { light = -1 } } },
+        { text = "If the Light can't clear the fog, I won't waste it.", next = "BACK", reply = "Fair enough, and I'll not hold it against you. The Brothers gave up on it too, more politely.", fx = { align = { light = -1 } } },
         { text = "Then I'll pray for patience instead.", next = "BACK", fx = { trait = { pious = 1 } } },
       },
     },
@@ -344,7 +344,7 @@ P:NPC {
     },
     blades = {
       lines = {
-        { id = "bl_default", text = "I do, a cellar full of them, from forty years of confiscations and dead men's kit, and Burlguard's the only one who knows it. I give one to each of his warriors who does me a service, and lately the service I need is my badge back from that Defias in the hole." },
+        { id = "bl_default", text = "A cellar full of them, from forty years of confiscations and dead men's kit, and Burlguard's the only one who knows it. I give one to each of his warriors who does me a service, and lately the service I need is my badge back from that Defias in the hole." },
         { id = "bl_done", when = { questDone = TODO_QUEST("Dead-Tooth Jack") }, text = "And you've one of them now, so treat it well, because it was carried by a better soldier than either of us before it came to my cellar. Axe, hammer, dagger or sword, they all served the Guard." },
       },
       choices = {
@@ -356,8 +356,8 @@ P:NPC {
       big = true,
       lines = { { id = "blw_default", text = "Guardsmen who didn't come home, mostly, and their families didn't want the reminder. I tell myself it's better a young warrior carries them than they rust down there, but some nights I wonder if I'm giving away what isn't mine." } },
       choices = {
-        { text = "The dead would want their blades used.", next = "BACK", reply = "Burlguard says the same. I'll try to believe it.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A blade's a blade. Don't trouble yourself.", next = "BACK", reply = "Spoken like a young soldier. You'll trouble yourself too, one day.", fx = { align = { light = -1 } } },
+        { text = "The dead would want their blades used.", next = "BACK", reply = "Maybe they would. I'll try to believe it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "A blade's a blade. Don't trouble yourself.", next = "BACK", reply = "You will one day, soldier. Everyone does.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },

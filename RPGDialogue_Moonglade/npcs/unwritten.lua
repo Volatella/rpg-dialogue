@@ -210,7 +210,7 @@ P:NPC {
         { id = "x8_barrow_1", text = "Sleepers, {class}. Druids who have gone into the Emerald Dream and left their bodies in the dens to wait for them, and the wardens keep watch so that nothing disturbs them before they choose to wake. The Arch Druid himself is said to lie in the deepest of them." },
       },
       choices = {
-        { text = "Why must they be guarded?", next = "x8_barrow2" },
+        { text = "Do they really need guarding?", next = "x8_barrow2" },
         { text = "Sleeping that long sounds like a kind of death.", next = "x8_barrow2" },
       },
     },
@@ -385,7 +385,7 @@ P:NPC {
     lost = {
       lines = { { id = "lost_default", text = "In times of unrest, seeds fall where they should not and take root in bitter earth. The ancients born of them wander, never knowing why the ground feels wrong beneath them, and the Eastern Kingdoms are full of such ground now." } },
       choices = {
-        { text = "Why do so many fall in the east?", next = "lost2" },
+        { text = "What makes so many fall in the east?", next = "lost2" },
         { text = "Can nothing be done for them?", next = "lost2" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -394,7 +394,7 @@ P:NPC {
       lines = { { id = "lost2_default", text = "War, and plague, and the long shadow of the Burning Legion's servants. Where the land is sick the young drink sickness, and the water of Elune'ara is one of the few gifts gentle enough to wash it from a sapling before it sets." } },
       choices = {
         { text = "I would carry that water for you.", next = "lost3", when = { class = "DRUID" } },
-        { text = "Why not send the Circle to save them all?", next = "lost3" },
+        { text = "Surely the Circle could save them all?", next = "lost3" },
       },
     },
     lost3 = {

@@ -175,7 +175,7 @@ P:NPC {
         { text = "Darrowshire seems to weigh on you.", next = "battle" },
         { text = "Tell me about Joseph.", next = "joseph" },
         { text = "You must have other family somewhere.", next = "family" },
-        { text = "Why did you join the Argent Dawn, Carlin?", next = "xmage", when = { class = "MAGE" } },
+        { text = "How did you come to join the Argent Dawn, Carlin?", next = "xmage", when = { class = "MAGE" } },
         { text = "What would you have done with more warning?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Were Darrowshire's priests ever laid to rest, Carlin?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Did Joseph stay loyal to the Silver Hand until the end?", next = "xapala", when = { class = "PALADIN" } },
@@ -527,7 +527,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every day, an' twice on a bad one, but I've no time tae wonder long. The Dawn's soldiers need somethin' tae keep the plague off their boots, an' if I have tae boil a ghoul's toes tae make it, then I'll boil 'em an' say sorry tae the toes after." } },
       choices = {
-        { text = "Necessity forgives much, Smokey. Keep brewing.", next = "BACK", reply = "It does, an' the soldiers' feet forgive it too. Back tae the pot.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Necessity forgives much, Smokey. Keep brewing.", next = "BACK", reply = "Aye, an' the soldiers' feet forgive it too. Back tae the pot.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "There must be a cleaner way, Smokey. Find it.", next = "BACK", reply = "I've tried, believe me, an' I'm still lookin'. Until then, it's the toes, an' I'm sorry for it.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Smokey.", next = "BACK" },
       },
@@ -604,7 +604,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Ye don't want me tae answer that wi' yer dinner still in ye. Let's say the Dawn's salves need certain parts the Scourge no longer use, an' a nimble pair o' hands gets 'em clean, which saves me boilin' twice." } },
       choices = {
         { text = "The dead don't need them. Fair harvest.", next = "BACK", reply = "Aye, they don't, an' the soldiers do. Ye've got the right idea.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "It's grim work. I'd rather leave the dead whole.", next = "BACK", reply = "It is, an' I'll no' argue. But grim work keeps the soldiers walkin', an' a soldier wi' no feet is no soldier at all.", fx = { align = { light = 1 } } },
+        { text = "It's grim work. I'd rather leave the dead whole.", next = "BACK", reply = "Grim, an' I'll no' argue. But grim work keeps the soldiers walkin', an' a soldier wi' no feet is no soldier at all.", fx = { align = { light = 1 } } },
         { text = "Let's talk of something less grim.", next = "BACK" },
       },
     },
@@ -615,7 +615,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Never, an' I'll thank ye no tae suggest it wi' yer demon standin' there sniffin' at my kettles. Scourge bits are foul enough, but they're honest foul, an' whatever that thing's breathin' over my brew is the kind o' foul wi' a price ye cannae see on the label." },
       },
       choices = {
-        { text = "Wise. Some things always cost more than they look.", next = "BACK", reply = "It does, every time. I'll stick tae honest rot, thank ye.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Wise. Some things always cost more than they look.", next = "BACK", reply = "Always. I'll stick tae honest rot, thank ye.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A darker ingredient would make your brews twice as strong.", next = "BACK", reply = "Twice as strong an' ten times as dangerous. No, thank ye, an' keep yer voice down.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Smokey?", next = "BACK" },
       },
@@ -790,7 +790,7 @@ P:NPC {
         { text = "There are darker fuels than steam, Betina.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What's your device for, Betina?", next = "xmage", when = { class = "MAGE" } },
         { text = "Does a blessing work through gnomish machinery, Betina?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why fight the Scholomance with devices instead of knights, Betina?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Devices instead of knights against the Scholomance, Betina?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What would a warrior do with your devices, Betina?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Your mechanical hound seems to have gone wrong, Betina.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What would you need from a quiet sort, Betina?", next = "xrogue", when = { class = "ROGUE" } },
@@ -817,7 +817,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It could, and that's exactly why I'd never let it, and why I'd like your demon to stop staring at my steam boiler like that. A machine that runs on demons will want what demons want sooner or later, and at least steam and sparks don't whisper." },
       },
       choices = {
-        { text = "A wise rule. Some power corrupts everything it touches.", next = "BACK", reply = "It does, and nobody's ever convinced me otherwise. Nothing hungry in my machines.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A wise rule. Some power corrupts everything it touches.", next = "BACK", reply = "Nobody's ever convinced me otherwise. Nothing hungry in my machines.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is only power. You're being superstitious.", next = "BACK", reply = "Superstitious, maybe, but I've still got all my fingers. I'll stick with steam.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },

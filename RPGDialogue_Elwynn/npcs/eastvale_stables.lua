@@ -53,9 +53,9 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I do, because a horse that leaves its oats or stands with its head low is telling you as plainly as any man could. Randal, who teaches the riding, says I talk to them more than I talk to him, and he isn't wrong." } },
+      lines = { { id = "xdruid_default", text = "Before they know it themselves, because a horse that leaves its oats or stands with its head low is telling you as plainly as any man could. Randal, who teaches the riding, says I talk to them more than I talk to him, and he isn't wrong." } },
       choices = {
-        { text = "A beast cared for daily repays it. That's the right way.", next = "BACK", reply = "It does, and I'm glad you see it. Randal will tell you I spoil them, but look at their coats.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A beast cared for daily repays it. That's the right way.", next = "BACK", reply = "Randal will tell you I spoil them, but look at their coats.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Horses are stock, Katie. Grieve less and sell more, I'd say.", next = "BACK", reply = "I'll sell, but I'll not grieve less, and you'll not change my mind on it. Off with you.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Your mare comes first. I'll leave my companion at the gate.", next = "BACK", reply = "Thank you, that's more than most of your sort would do. In time, we'll see about a riding horse.", fx = { align = { light = 1 } } },
-        { text = "A horse that can't stand my company isn't worth riding.", next = "BACK", reply = "You'll not be riding mine, and that's an end of it. They're worth more than that.", fx = { align = { light = -1 } } },
+        { text = "A horse that can't stand my company isn't worth riding.", next = "BACK", reply = "Not on mine, you won't, and that's an end of it. They're worth more than that.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -139,11 +139,11 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. You'll be wanting a horse that doesn't bolt at a flash of fire, and I've a few of those, if you've the coin." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman by my gate. Mind it's latched behind you. The horses are watching you more closely than I am, and they don't trust strangers either." },
       },
-      again = { { id = "h_again", text = "Anything else? They'll want feeding soon." } },
+      again = { { id = "h_again", text = "They'll want feeding soon, so talk while I fill the buckets." } },
       choices = {
         { text = "Show me the horses.", next = "BUSINESS", when = { any = { { race = "Human" }, { reputation = { faction = "Stormwind", min = "exalted" } } }, minLevel = 40 } },
         { text = "How do I choose?", next = "choose" },
-        { text = "Why only for Stormwind's people?", next = "only" },
+        { text = "Only for Stormwind's people?", next = "only" },
         { text = "I'd wager you name every one of them.", next = "names" },
         { text = "Someone must have tried to steal your horses before.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Would your horses fear what follows me about?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -232,7 +232,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I can teach you to ride well, which is quieter than riding badly, but a horse is a horse and it'll whinny when it pleases. If you need to slip away from someone, get off, tie it somewhere dry and walk, and come back for it after." } },
       choices = {
-        { text = "Sound advice. The horse comes first.", next = "BACK", reply = "It does, and you'll get on fine with my horses. Come for your first lesson when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Sound advice. The horse comes first.", next = "BACK", reply = "Always, and you'll get on fine with my horses. Come for your first lesson when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Or I'll leave it behind if I'm being chased.", next = "BACK", reply = "And walk home, I suppose, and I'll be the one who has to fetch it. Tie it up, at least.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Randal?", next = "BACK" },
       },
@@ -272,7 +272,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Every mage I've taught tries to think in the saddle, and a horse won't sit still while you think. Learn to ride first and work your spells second, and you'll get further than the ones who try it backwards." } },
       choices = {
         { text = "First things first. I'll learn to ride properly.", next = "BACK", reply = "First things first, and you'll get there quicker. Come for a lesson when you're ready.", fx = { align = { order = 1 } } },
-        { text = "I'll ride however I like and think while I'm doing it.", next = "BACK", reply = "You'll think yourself right off the horse. I'll be here to help you back on.", fx = { align = { order = -1 } } },
+        { text = "I'll ride however I like and think while I'm doing it.", next = "BACK", reply = "Think yourself right off the horse, more like. I'll be here to help you back on.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -320,7 +320,7 @@ P:NPC {
         { text = "The riding must be the hardest part.", next = "hardest" },
         { text = "You make people wait a long while before they ride.", next = "wait" },
         { text = "Can a priest ride like a knight?", next = "priest", when = { class = "PRIEST" } },
-        { text = "Why do mages give up on riding?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Do mages really give up on riding?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "I doubt you'd put someone like me on one of your horses.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Can a warrior fight from the saddle, Randal?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Will a horse ride beside a hunter's beast?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },

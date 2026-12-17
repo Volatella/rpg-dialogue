@@ -352,7 +352,7 @@ P:NPC {
       { id = "am_pers", when = { grudge = "persuade" }, text = "Stop trying to haggle me down and pay full price for once. You'd be amazed how friendly I get." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a bad investment, pal, and I never make bad investments twice. Off my dock before I charge you for the standing." },
+      { id = "sp1", text = "Bad investment, pal, and I never make bad investments twice. Off my dock before I charge you for the standing." },
       { id = "sp_wronged", when = { grudge = { worst = "wronged" } }, text = "I think you're the kind of customer who breaks the merchandise and blames the shop. I've got a sign about your kind, and it's not friendly." },
     },
     knows = {
@@ -375,7 +375,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Is it for sale? If it isn't, kid, I haven't got an opinion, and if it is, it's probably mine." } },
     regard = {
       { id = "rg_1", text = "You, pal? You're a good customer, and you know what that makes you in my book? Practically family, and family's the one thing I don't put a price on, mostly." },
-      { id = "rg_2", text = "I think you're the best investment that's walked down my dock all year, kid, and I've seen some ships come in. You keep payin' off, and I keep noticin'." },
+      { id = "rg_2", text = "You're the best investment that's walked down my dock all year, kid, and I've seen some ships come in. You keep payin' off, and I keep noticin'." },
       { id = "rg_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You know when to bend a rule and when to snap it clean in half, and I respect that, pal. Honest folk are lovely, but they're murder on the margins." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done right by the port, kid, and I've got it all written down in the good ledger, the one with the leather cover. That's where I keep my friends." },
     },
@@ -480,7 +480,7 @@ P:NPC {
         { text = "The one at the bar looks grumpy.", next = "gray" },
         { text = "Who owns this port, anyway?", next = "melbin" },
         { text = "What do the fighters talk about at the bar?", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why don't the knights come down to the port?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "The knights never come down to the port?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What do the trappers say about the wilds?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What's the quietest rumor you've heard lately?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Who here needs a kind word most?", next = "xpriest", when = { class = "PRIEST" } },
@@ -622,7 +622,7 @@ P:NPC {
     origin_sea = {
       lines = { { id = "orb_default", text = "Miss it? I can smell it from every room, honey! But I do miss the stars from a deck at night, and some evenings I sit at the end of the dock and pretend the whole port is rocking." } },
       choices = {
-        { text = "A home that stays put is worth a lot.", next = "BACK", reply = "It is, honey, it really is. Stars or no stars, I like waking up where I went to sleep.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A home that stays put is worth a lot.", next = "BACK", reply = "Worth the world, honey. Stars or no stars, I like waking up where I went to sleep.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have stayed on the boat and kept moving.", next = "BACK", reply = "Moving's fun till the hull leaks, sweetie. I'll take my leaky well over a leaky boat.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -720,7 +720,7 @@ P:NPC {
       again = { { id = "h_again", text = "Still here? Fine, then, talk." }, { id = "h_again2", text = "Well? I'm not going anywhere until this mug's empty." } },
       choices = {
         { text = "I was with Marshal Ryan when he died.", next = "dd_ryan", when = { questDone = TODO_QUEST("Dying Wish") } },
-        { text = "Why aren't you up at the keep?", next = "keep" },
+        { text = "You'd rather drink here than up at the keep?", next = "keep" },
         { text = "Tell me about the Brotherhood.", next = "brotherhood" },
         { text = "Who's Tessa?", next = "tessa", when = { heardLine = "gray.h_tessa" } },
         { text = "Fern Crimsonleaf. Did you know her?", next = "fern", when = { topicKnown = "fern_crimsonleaf" } },
@@ -782,7 +782,7 @@ P:NPC {
           fx = { learn = { "brotherhood_horse" } } },
       },
       choices = {
-        { text = "Why stay with it?", next = "brotherhood_why" },
+        { text = "After all that, you stay with it?", next = "brotherhood_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -808,7 +808,7 @@ P:NPC {
       },
     },
     fern_alive = {
-      lines = { { id = "fa_default", text = "I think she's somewhere. Ravenholdt taught her to vanish, and maybe she just never stopped." } },
+      lines = { { id = "fa_default", text = "She's somewhere, I'd wager. Ravenholdt taught her to vanish, and maybe she just never stopped." } },
       choices = {
         { text = "I hope you're right.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "That's a long time to stay vanished.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -861,7 +861,7 @@ P:NPC {
       },
       choices = {
         { text = "He died well, and you saw it. Someone should.", next = "BACK", reply = "Somebody should, and I did, and I can't stop seeing it. Thank you, though.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Dying well is still dying, Gray.", next = "BACK", reply = "It is, and that's what nobody says at the memorial. You're the first.", fx = { align = { honor = -1 } } },
+        { text = "Dying well is still dying, Gray.", next = "BACK", reply = "That's what nobody says at the memorial. You're the first.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -883,7 +883,7 @@ P:NPC {
       },
       choices = {
         { text = "Some people are hard to kill. Maybe she is.", next = "BACK", reply = "Maybe she is, and maybe she's out there somewhere, watching me drink. I'd like to think so.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Everyone dies, Gray. Even the good ones.", next = "BACK", reply = "They do, I know they do. I just keep forgetting, and then I remember.", fx = { align = { light = -1 } } },
+        { text = "Everyone dies, Gray. Even the good ones.", next = "BACK", reply = "I know they do. I just keep forgetting, and then I remember.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -894,7 +894,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pray for you, and for the names.", next = "BACK", reply = "Thank you. The names will like it, and maybe I will, eventually.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then drink. Grief has to go somewhere.", next = "BACK", reply = "It does, and mine goes here, every night. Zizplink keeps the tab.", fx = { align = { light = -1 } } },
+        { text = "Then drink. Grief has to go somewhere.", next = "BACK", reply = "Mine goes here, every night. Zizplink keeps the tab.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -904,7 +904,7 @@ P:NPC {
         { id = "xmg_default", text = "Alden Amberhall, Ashe's father, the only one of the charge who rode back through that gate. He threw fire like he was angry at it, and the Horde camp was burning before Howard's lances reached it." },
       },
       choices = {
-        { text = "He rode back. That's its own kind of courage.", next = "BACK", reply = "It is, and Alden knew it, even if he never said so. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "He rode back. That's its own kind of courage.", next = "BACK", reply = "Alden knew it, even if he never said so. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fire wins wars. Courage only fills the memorials.", next = "BACK", reply = "Maybe it does, but I'd still rather have courage in the ground than fire in my mug. Leave me be.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -993,7 +993,7 @@ P:NPC {
         { text = "Isn't selling tickets to a fight a bit grim?", next = "grim" },
         { text = "Would a tauren draw a crowd?", next = "xtauren", when = { race = "Tauren" } },
         { text = "Would my pet fight on the card too?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why would an arena need a healer?", next = "xpriest", when = { class = "PRIEST" } },
+        { text = "An arena needs a healer?", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Is a fight for coin worthy of the elements?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "A mage would make quite a show in your arena.", next = "xmage", when = { class = "MAGE" } },
         { text = "Would you really put a demon in the ring?", next = "xlock", when = { class = "WARLOCK" } },
@@ -1162,7 +1162,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "The pot's on, buddy, so I can talk, and talkin' is cheaper than eating." } },
       choices = {
-        { text = "Why not cook something else?", next = "menu" },
+        { text = "Have you tried cooking something else?", next = "menu" },
         { text = "Murloc eyes? Really?", next = "eyes" },
         { text = "You must get all sorts eating here.", next = "customers" },
         { text = "Trade recipes?", next = "recipes", when = { profession = "Cooking" } },
@@ -1375,10 +1375,10 @@ P:NPC {
         { text = "I fish these waters too.", next = "fish", when = { profession = "Fishing" } },
         { text = "The sea spirits around here aren't happy, Argo.", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "A harpoon ought to kill your monster.", next = "xwarcl", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") }, class = "WARRIOR" } },
-        { text = "Why does your boat need a blessing?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Your boat needs a blessing?", next = "xapala", when = { class = "PALADIN" } },
         { text = "How do you hunt a sea monster?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Someone must have tried to steal your boat.", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why is your soul pickled, Argo?", next = "xpriest", when = { class = "PRIEST" } },
+        { text = "Pickled soul, Argo? How did that happen?", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Why would you want the sea frozen?", next = "xmage", when = { class = "MAGE" } },
         { text = "What job would you give my demon, Argo?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Where would I find your monster?", next = "xdruid", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") }, class = "DRUID" } },
@@ -1465,7 +1465,7 @@ P:NPC {
         { id = "xpr_default", text = "Brined, matey, like a good herring. *hic* Boats have gone down out there, and I'm the only one who keeps sailing, so I drink to the lads who didn't come back, because somebody has to, and the rum's on my tab." },
       },
       choices = {
-        { text = "Drink to them, then, and pray for them too.", next = "BACK", reply = "I do, matey, every night, and I'll pray too, if you show me how. *hic* Couldn't hurt.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Drink to them, then, and pray for them too.", next = "BACK", reply = "Already do, matey, and I'll pray too, if you show me how. *hic* Couldn't hurt.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead don't need your rum, Argo.", next = "BACK", reply = "Maybe not, matey, but I do. *hic* Somebody's got to drink for 'em.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1574,7 +1574,7 @@ P:NPC {
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "Where's the best fishing?", next = "fishing" },
         { text = "I can't think who would buy chum.", next = "chum" },
-        { text = "Why would a warrior need patience?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "What use is patience to a warrior?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Does glowing really scare fish?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What bites hardest in these rivers?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "You can't be the only one fishing these coves.", next = "xrogue", when = { class = "ROGUE" } },
@@ -1582,7 +1582,7 @@ P:NPC {
         { text = "Why won't the water listen to you?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "A mage seems to have given you trouble before.", next = "xmage", when = { class = "MAGE" } },
         { text = "Do fish really sense demons, Gritta?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Why do you need someone to talk to fish?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "You need someone who can talk to fish?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What's the biggest fish you've ever caught?", next = "biggest" },
         { text = "Goodbye.", next = "END" },
       },

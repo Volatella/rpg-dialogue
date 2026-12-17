@@ -59,7 +59,7 @@ P:NPC {
         { text = "What's wrong with Niby?", next = "niby" },
         { text = "Why do you want a pet?", next = "pet" },
         { text = "What exactly are you building?", next = "build" },
-        { text = "Why are you out here in Felwood?", next = "felwood" },
+        { text = "Felwood seems a miserable place for an imp.", next = "felwood" },
         { text = "What will you pay me with?", next = "pay", when = { class = "WARLOCK" } },
         { text = "My imp never complains like you do.", next = "myimp", when = { class = "WARLOCK", pet = { family = "Imp" } } },
         { text = "What do imps really think of warlocks?", next = "imps", when = { class = "WARLOCK" } },
@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "How did Niby learn to summon?", next = "niby_how" },
-        { text = "Why not just leave him?", next = "niby_leave" },
+        { text = "Couldn't you just leave him?", next = "niby_leave" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
         { id = "p_default", text = "Look at me, I AM one! Niby has a pet, and it's ME. Everybody gets something that follows them around and does what it's told, everybody except Impsy. Just once I'd like to say 'heel' to something." },
       },
       choices = {
-        { text = "Why not catch a real animal?", next = "pet_real" },
+        { text = "Wouldn't a real animal be easier?", next = "pet_real" },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
         { id = "b_done", when = { questDone = TODO_QUEST("Trolls of a Feather") }, text = "It's finished, thanks to you, and it's beautiful. It doesn't do anything, but it sits where I put it, and nobody else around here ever does." },
       },
       choices = {
-        { text = "Why does a pet need to smell like a demon?", next = "build_smell" },
+        { text = "A pet has to smell like a demon?", next = "build_smell" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },

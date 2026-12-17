@@ -102,7 +102,7 @@ P:Views { topic = "the_collector", views = {
 
 P:Views { topic = "gold_dust", views = {
   { id = "profit", text = "Gold is gold, dust or otherwise. I'd buy it cheap and sell it dear.", fx = { align = { honor = -1 }, opinion = { gold_dust = "profit" }, trait = { greedy = 1 } }, replies = {
-    { id = "a", text = "Spoken like Remy himself. Mind where the dust came from, though, because the Watch does." },
+    { id = "a", text = "Remy himself couldn't have put it better. Mind where the dust came from, though, because the Watch does." },
     { id = "b", text = "So would everyone else in Goldshire, and the only one who gets rich off it is the man in the middle." },
   } },
   { id = "suspect", text = "Too much loose gold in Elwynn. Somebody's laundering something.", fx = { align = { honor = 1 }, opinion = { gold_dust = "distrust" }, trait = { skeptical = 1 } }, replies = {
@@ -383,7 +383,7 @@ P:Views { topic = "riverpaw", views = {
   } },
   { id = "careful", text = "They hit hard for gnolls. I've seen their brutes up close.", fx = { opinion = { riverpaw = "respect" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "Lucky you. Their taskmasters are worse, and they never come alone." },
-    { id = "b", text = "They do, so go in pairs and keep an eye on the ridgelines, because that's where the archers like to sit." },
+    { id = "b", text = "Hard and often, so go in pairs and keep an eye on the ridgelines, because that's where the archers like to sit." },
   } },
 } }
 
@@ -475,7 +475,7 @@ P:Views { topic = "windstones", views = {
   } },
   { id = "trade", text = "I'd take windstones over gold, if I could find a buyer.", fx = { opinion = { windstones = "profit" }, trait = { greedy = 1 } }, replies = {
     { id = "a", text = "Buyers are easy. Honest buyers are the trick, and men have killed Peacekeepers for less." },
-    { id = "b", text = "You'll find one, but keep them out of sight on the road. Shiny things draw knives." },
+    { id = "b", text = "Finding one is easy enough. Just keep them out of sight on the road, because shiny things draw knives." },
   } },
   { id = "sacred", text = "Feels wrong to spend something tied to the wind spirits like copper.", fx = { align = { light = 1 }, opinion = { windstones = "respect" }, trait = { pious = 1 } }, replies = {
     { id = "a", text = "A thoughtful way to see it, and the Windshapers would thank you for it.", fx = { affinity = 1 } },

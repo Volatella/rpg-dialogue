@@ -48,7 +48,7 @@ P:NPC {
         { id = "x4_shen2_1", text = "Watches them, mostly, and sends his students to follow them when they go down into Ragefire. Twice he's found something, and twice the city never heard about it. I think that's how the Warchief prefers it." },
       },
       choices = {
-        { text = "A quiet war is still a war.", next = "BACK", reply = "It is, and it's the kind I can stomach. Nobody gets a song, but nobody gets a grave either." },
+        { text = "A quiet war is still a war.", next = "BACK", reply = "The kind I can stomach. Nobody gets a song, but nobody gets a grave either." },
         { text = "The city should know what's below it.", next = "BACK", reply = "Maybe, but the city would panic, and panic is the Burning Blade's best friend." },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Why do you pace like that?", next = "pacing" },
         { text = "Who is Keldran, and what does he want?", next = "keldran" },
-        { text = "Why do they call you Craven?", next = "name" },
+        { text = "How did you come by the name Craven?", next = "name" },
         { text = "What goes on down here in the Cleft?", next = "cleft" },
         { text = "Do you miss the old Horde, Drok?", next = "oldhorde", when = { race = "Orc" } },
         { text = "Who are you watching for on this ramp?", next = "w2watch" },
@@ -128,7 +128,7 @@ P:NPC {
         { id = "ke_done", when = { questDone = TODO_QUEST("Alliance Relations") }, text = "You've met him, so you know he's not one for idle talk. He has people in Desolace now, hunting the Burning Blade, and I'd guess he sent you there too." },
       },
       choices = {
-        { text = "Why should we care what the Alliance thinks?", next = "peace" },
+        { text = "Does the Alliance's opinion really matter to us?", next = "peace" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -164,7 +164,7 @@ P:NPC {
       lines = { { id = "oh_default", text = "I miss the feeling of it, the drums and ten thousand voices, and I'd be lying if I said otherwise. I don't miss what fed it, though, because I remember the green in our blood and what we did with it." } },
       choices = {
         { text = "We were strong then. We should be strong again.", next = "BACK", reply = "We were strong, and we were slaves to it. Strength again, aye, but not that way.", fx = { align = { order = -1 } } },
-        { text = "Thrall's Horde is better, even if it's quieter.", next = "BACK", reply = "It is, and I'm glad to hear it from a young one. Quieter, aye, but it's ours, and no demon holds the leash.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Thrall's Horde is better, even if it's quieter.", next = "BACK", reply = "I'm glad to hear it from a young one. Quieter, aye, but it's ours, and no demon holds the leash.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -209,7 +209,7 @@ P:NPC {
         { id = "x4_deso_1", text = "Thunder Axe Fortress, in the north of that dead country, where the Burning Blade have made themselves a home among the ruins. The satyrs come and go there freely, and the centaur clans fight each other close enough to hear the screams." },
       },
       choices = {
-        { text = "Why would the Blade choose such a place?", next = "x4_deso2" },
+        { text = "Is it true the Blade gathers in Desolace?", next = "x4_deso2" },
         { text = "Takata will need more than one warrior.", next = "x4_deso2" },
         { text = "I'll leave Desolace to Takata.", next = "BACK" },
       },
@@ -402,7 +402,7 @@ P:NPC {
     tz_pirates = {
       lines = { { id = "tz_pirates_l", text = "They don't worry me, they disgust me. The Southsea Freebooters sell whatever they steal to whoever pays, and they've bought more Horde secrets from traitors like Tazan than I care to count." } },
       choices = {
-        { text = "Why not clear them out of the coast?", next = "tz_pirates2" },
+        { text = "Who's stopping the Horde from clearing the coast?", next = "tz_pirates2" },
         { text = "Pirates are only another kind of merchant.", next = "tz_pirates2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -411,7 +411,7 @@ P:NPC {
       lines = { { id = "tz_pirates2_l", text = "Ratchet. The goblins there trade with them, and the Warchief wants the goblins happy, so the Horde looks the other way. The Hand doesn't look away. It only waits until no one is watching." } },
       choices = {
         { text = "The Horde should root out every traitor, whatever it costs.", next = "BACK", reply = "Now you sound like one of us. Keep that fire, and the Hand will find a use for it.", fx = { align = { order = -1 } } },
-        { text = "The Warchief's peace with Ratchet matters more.", next = "BACK", reply = "Spoken like a diplomat. The Warchief would approve, and I'll pretend I didn't hear it.", fx = { align = { order = 1 } } },
+        { text = "The Warchief's peace with Ratchet matters more.", next = "BACK", reply = "The Warchief would approve. I'll pretend I didn't hear it.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "ratchet" } } },
       },
     },
@@ -464,14 +464,14 @@ P:NPC {
       },
     },
     satchel = {
-      lines = { { id = "sa_default", text = "You'll find out how to open it, because that's the second test, and the one that matters. Anyone can kill a fat troll on a beach, but the Hand wants people who can get into what's been shut." } },
+      lines = { { id = "sa_default", text = "Finding out how to open it is the second test, and the one that matters. Anyone can kill a fat troll on a beach, but the Hand wants people who can get into what's been shut." } },
       choices = { { text = "Can we turn to something else, Therzok?", next = "BACK" } },
     },
     thrall = {
       big = true,
       lines = { { id = "th_default", text = "I serve the Horde, and the Warchief leads it, so I do as I'm told. But he is too subtle, too slow to unleash what we are, and somebody has to keep the old edge sharp for the day he needs it." } },
       choices = {
-        { text = "The Warchief's word is law. Remember that.", next = "BACK", reply = "It is, and I obey it. But a sharp edge is still a sharp edge, and I'll keep mine ready.", fx = { align = { order = 1 } } },
+        { text = "The Warchief's word is law. Remember that.", next = "BACK", reply = "I obey it. But a sharp edge is still a sharp edge, and I'll keep mine ready.", fx = { align = { order = 1 } } },
         { text = "Someone should keep the edge sharp. You're right.", next = "BACK", reply = "I knew you had it in you, recruit. We'll keep it sharp together, and the Warchief can thank us later.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

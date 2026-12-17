@@ -217,7 +217,7 @@ P:NPC {
         { id = "o_default", text = "It's all spoken for, and the orders come in faster than my lads can swing. Miss a deadline and the next order goes to someone else." },
       },
       choices = {
-        { text = "Why not hire more lads?", next = "order_hire" },
+        { text = "Couldn't you hire more lads?", next = "order_hire" },
         { text = "I could swing an axe.", next = "order_axe", when = { class = "WARRIOR" } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

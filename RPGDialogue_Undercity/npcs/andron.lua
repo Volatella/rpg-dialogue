@@ -55,7 +55,7 @@ P:NPC {
       },
     },
     op_alterac_r1 = {
-      lines = { { id = "opal_r1", text = "Spoken like a soldier, and soldiers are terrible customers. I'll keep my friends' names to myself, then." } },
+      lines = { { id = "opal_r1", text = "Soldiers make terrible customers, and you sound like one. I'll keep my friends' names to myself, then." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_alterac_r2 = {

@@ -128,7 +128,7 @@ P:NPC {
         { text = "Do the zeppelins ever fly through storms on the way?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What happens if the zeppelin goes down over the jungle?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Are these zeppelins safe?", next = "safe" },
-        { text = "Why do you like it here?", next = "sun" },
+        { text = "You seem fond of this place. What's the appeal?", next = "sun" },
         { text = "You must see the whole coast from up here.", next = "view" },
         { text = "Is the zeppelin really perfectly safe, Nez'raz?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Plenty of mages must skip the zeppelin, Nez'raz.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
@@ -228,7 +228,7 @@ P:NPC {
       },
     },
     w8_wet2 = {
-      lines = { { id = "w8_wet2_a", text = "I do, old songs from the Valley of Spirits, and they settle when I sing them, which is more than the grunts do. Tell Durik that a raptor might learn some manners if he sang to his, and watch his face when you say it." } },
+      lines = { { id = "w8_wet2_a", text = "I sing to them, old songs from the Valley of Spirits, and they settle when I do, which is more than the grunts do. Tell Durik that a raptor might learn some manners if he sang to his, and watch his face when you say it." } },
       choices = {
         { text = "I'll tell him.", next = "BACK" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -276,7 +276,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "They do, and I think it's because you listen to the wind instead of shouting at it. Most riders shout, and the beasts carry them anyway, but they carry a shaman as if they were glad to." } },
+      lines = { { id = "xhsham_default", text = "More than to most, and I think it's because you listen to the wind instead of shouting at it. Most riders shout, and the beasts carry them anyway, but they carry a shaman as if they were glad to." } },
       choices = {
         { text = "Listening is the better way, with beasts and with spirits.", next = "BACK", reply = "You understand them, then. The beasts know who listens and who only pulls the reins, and they carry the listeners gently.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast is a tool. It should carry whoever pays.", next = "BACK", reply = "A tool carries a burden, but a wind rider carries a life. Treat one like a cart and it will remember, usually over the deepest part of the jungle.", fx = { align = { honor = -1 } } },
@@ -370,8 +370,8 @@ P:NPC {
         { id = "tr_default", text = "Bloodscalp, mostly, sometimes Skullsplitter. They watch us and we watch them, and so far nobody's been fool enough to start anything at this end of the camp." },
       },
       choices = {
-        { text = "They should be driven off.", next = "BACK", reply = "The Commander says the same, and maybe he is right. But they have watched this coast longer than any orc has lived, and they will not leave quietly.", fx = { align = { light = -1 } } },
-        { text = "Let them watch. It's their jungle, after all.", next = "BACK", reply = "Spoken like a guest, and maybe that is the wiser way to live here. But they watch with spears in their hands, so I keep watching back.", fx = { align = { light = 1 } } },
+        { text = "They should be driven off.", next = "BACK", reply = "Maybe so. But they have watched this coast longer than any orc has lived, and they will not leave quietly.", fx = { align = { light = -1 } } },
+        { text = "Let them watch. It's their jungle, after all.", next = "BACK", reply = "A guest's way of thinking, and maybe that is the wiser way to live here. But they watch with spears in their hands, so I keep watching back.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "yenniku" } } },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
     w8_cust = {
       lines = { { id = "w8_cust_a", text = "The scouts who go out to the Mosh'Ogg mound, because they buy bags, rope and drink, and they pay quickly because they want to leave quickly. The worst are the peons, who want everything on credit and have never once repaid it." } },
       choices = {
-        { text = "Why give peons credit at all?", next = "w8_cust2" },
+        { text = "Peons get credit here? That seems generous of you.", next = "w8_cust2" },
         { text = "A camp needs its peons.", next = "w8_cust2" },
         { text = "Let's speak of something else, Uthok.", next = "BACK" },
       },
@@ -535,7 +535,7 @@ P:NPC {
         { text = "Somebody must have stolen from you at Grom'gol, Uthok.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Does conjured food hurt your trade, Uthok?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "What should a warrior carry in this jungle, Uthok?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "Why are arrows so dear at Grom'gol, Uthok?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
+        { text = "Arrows cost a fortune at Grom'gol, Uthok. What's the trouble?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Why don't you stock herbs, Uthok, with the jungle right outside?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "What does a Forsaken paladin need from your stock, Uthok?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Who are your best customers in camp?", next = "w8_cust" },
@@ -553,7 +553,7 @@ P:NPC {
     },
     stock_zep = {
       lines = {
-        { id = "sz_default", text = "It does, and the goblins charge the Horde for every crate as if it were gold. I complain to the Commander, and he complains to Orgrimmar, and nothing changes." },
+        { id = "sz_default", text = "It could, and the goblins charge the Horde for every crate as if it were gold. I complain to the Commander, and he complains to Orgrimmar, and nothing changes." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

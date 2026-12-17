@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "xcl_st_default", text = "A scout never rests, but at least now he'll come home with all his blood. Stonard has watched that temple since the day we raised our walls, and I've written more names in the dispatch book for it than for the Alliance." } },
       choices = {
         { text = "Honor their names somewhere better than a dispatch book.", next = "BACK", reply = "Somewhere better, yes. I'll have them carved on the hall stones, where the grunts can see them every day.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Scouts die, Commander. That's what scouts are for.", next = "BACK", reply = "They are, and I've sent enough of them to know it. But a commander who forgets their names soon has none left to send.", fx = { align = { honor = -1 } } },
+        { text = "Scouts die, Commander. That's what scouts are for.", next = "BACK", reply = "I've sent enough of them to know it. But a commander who forgets their names soon has none left to send.", fx = { align = { honor = -1 } } },
         { text = "Who else watches the temple besides Stonard?", next = "xcl_st2" },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "dt_default", text = "Some say the Sunken Temple, where the trolls once worshipped a blood god. Others say it was always a sorrowful place. Whatever it is, the water is foul and the beasts grow strange. Find the cause, and Stonard will owe you." } },
       choices = {
         { text = "I'll seek the source and cleanse it.", next = "BACK", reply = "Cleanse it? If you can, the whole swamp will thank you. Few have tried and come back.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A foul swamp keeps the Alliance away. Leave it.", next = "BACK", reply = "It does, and I'll not pretend that's no comfort. But the grunts drink this water too.", fx = { align = { light = -1 } } },
+        { text = "A foul swamp keeps the Alliance away. Leave it.", next = "BACK", reply = "I'll not pretend that's no comfort. But the grunts drink this water too.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -165,7 +165,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "It has, since the Horde first marched on Stormwind and burned it, and the old grunts here still talk about the smoke. We were the invaders then, and the humans have never forgotten it, so I don't expect them to forgive Stonard for standing." },
+        { id = "hum_s_default", text = "Since the Horde first marched on Stormwind and burned it, and the old grunts here still talk about the smoke. We were the invaders then, and the humans have never forgotten it, so I don't expect them to forgive Stonard for standing." },
       },
       choices = {
         { text = "We came as invaders. Their hatred is earned.", next = "BACK", reply = "Earned, aye, and so is ours, after the camps. Neither side is running out of reasons, so keep your reports honest and your blade close.", fx = { align = { honor = 1 }, opinion = { humans = "mixed" } } },
@@ -322,7 +322,7 @@ P:NPC {
 
     caravans = {
       lines = {
-        { id = "c_default", text = "They do, and I count every one twice, once when it's promised and once when it's unloaded. Grom'gol keeps us fed, and we keep the Horde informed, and neither of us gets thanked for it." },
+        { id = "c_default", text = "Mostly, and I count every one twice, once when it's promised and once when it's unloaded. Grom'gol keeps us fed, and we keep the Horde informed, and neither of us gets thanked for it." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { standing = { stonard = 1 } } } },
     },
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "Will the peace with the humans hold, Commander?", next = "op_peace" },
-        { text = "That's a good answer.", next = "BACK", reply = "I think so too. Maps and caravans are a better legacy than war.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "That's a good answer.", next = "BACK", reply = "It is. Maps and caravans are a better legacy than war.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Stonard was built for war, and it should stay ready for one.", next = "BACK", reply = "Ready, yes, and it is. But ready isn't the same as wanting it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -371,7 +371,7 @@ P:NPC {
       choices = {
         { text = "I'll map it and come back.", next = "BACK", reply = "Good, and I'll pin it on the wall beside the others. Come back safe.", fx = { align = { order = 1 }, affinity = 2, standing = { stonard = 1 } } },
         { text = "I'll go where the hunting takes me, Commander.", next = "BACK", reply = "Where the hunting takes you, then, and bring the map back with you. That's all I ask.", fx = { align = { order = -1 } } },
-        { text = "Why scout a swamp at all?", next = "scout" },
+        { text = "What's worth scouting in a swamp?", next = "scout" },
       },
     },
     k_troll = {
@@ -450,7 +450,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're reliable, {class}. Every order I've given you came back done and on time, and in my line of work there's no higher praise." },
+      { id = "rg_1", text = "You're reliable, {class}. Every order I've given you came back done and on time, and in my line of work there's no higher praise." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You went back to Thrall's Grasp for me when no one else would. I've written that in the log, in my own hand, and I don't do that for many." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders, you report back and you don't invent excuses. If I had a hundred like you, there'd be no need for a dispatch commander." },
       { id = "rg_orc", when = { race = "Orc" }, text = "You fight like an orc who remembers the camps and doesn't want to go back. That's the kind of soldier Stonard needs, and the kind the Warchief built the new Horde for." },
@@ -480,7 +480,7 @@ P:NPC {
       { id = "fv_2", text = "If you're ever in Orgrimmar and someone mentions Thrall's Grasp, tell them Stonard hasn't forgotten. That's all, and it matters more than it sounds." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {class}. I don't have many, because a dispatch commander sends people to die and it's hard to call them friends after, but you keep coming back." },
+      { id = "fr_1", text = "You are, {class}. I don't have many, because a dispatch commander sends people to die and it's hard to call them friends after, but you keep coming back." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You've carried my orders and brought back my dead, and you never once complained. Yes, you're a friend, and I'd write your name in the log beside the Warchief's." },
       { id = "fr_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "When you say a thing is done, it's done, and I don't have to check. In my work that's the closest thing to friendship there is, and I count you a friend." },
     },
@@ -500,7 +500,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Do this fort some good. When the reports from my own people turn, so will mine." },
     },
     spite = {
-      { id = "sp1", text = "I think you're the kind of soldier who loses the orders and blames the swamp. I've buried enough of those, and I'd not miss one more." },
+      { id = "sp1", text = "Lose the orders and blame the swamp, that's your sort. I've buried enough of those, and I'd not miss one more." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think you're an Alliance scout who walked in the front gate because nobody thought you'd dare. Next time, the gate won't open." },
     },
     knows = {
@@ -665,7 +665,7 @@ P:NPC {
         { text = "Do the swamp beasts make good companions, Fel'zerul?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "What's stirring?", next = "stirring" },
         { text = "Who were the trolls who built the temple?", next = "atalai" },
-        { text = "Why did the Warchief send you here?", next = "warlock" },
+        { text = "What made the Warchief send you here?", next = "warlock" },
         { text = "The exile spoke of a prophecy.", next = "prophecy", when = { any = { { questActive = TODO_QUEST("Return to Fel'Zerul") }, { questDone = TODO_QUEST("Return to Fel'Zerul") } } } },
         { text = "How do you keep yours from turning on you?", next = "kin", when = { class = "WARLOCK" } },
         { text = "The Atal'ai reached for power too. Am I their heir?", next = "troll_warlock", when = { race = "Troll", class = "WARLOCK" } },
@@ -702,7 +702,7 @@ P:NPC {
         { id = "a_default", text = "A tribe of troll priests and dark casters, known for forbidden magic even among their own kind. They built that temple to serve a god, and from the look of it the god served them back badly." },
       },
       choices = {
-        { text = "Why study their magic at all?", next = "atalai_use" },
+        { text = "Isn't their magic better left alone?", next = "atalai_use" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -910,7 +910,7 @@ P:NPC {
         { id = "hum_s_default", text = "Once, near the Redridge border, and they put a bolt through my pack instead of me. The sergeant let me run, which I've never understood, and I don't know whether I owe him a drink or an axe." },
       },
       choices = {
-        { text = "A drink. He spared you when he didn't have to.", next = "BACK", reply = "Maybe so, and Neeka says the same. I'll buy it for him if I ever see him again without a crossbow.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
+        { text = "A drink. He spared you when he didn't have to.", next = "BACK", reply = "Maybe so. I'll buy it for him if I ever see him again without a crossbow.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "An axe. He'd have shot you the next time.", next = "BACK", reply = "Probably, and I'd never see it coming, which is the worst part. All right, an axe, but I'm still faster than his bolts.", fx = { align = { light = -1 }, opinion = { humans = "distrust" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1267,7 +1267,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "By the time they raised Stonard the shamans were long gone, and the warlocks ran everything. I'm told this inn stands on the stones of the old one, so I'd like to think it keeps better company now." } },
       choices = {
-        { text = "The shamans are back, and the warlocks must never rule again.", next = "BACK", reply = "They are, and I'm glad of it. The warlocks ruled long enough.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The shamans are back, and the warlocks must never rule again.", next = "BACK", reply = "I'm glad of it. The warlocks ruled long enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The warlocks built this town. Give them their due.", next = "BACK", reply = "They did, aye, and they built it well. I give them that much and nothing more.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1439,7 +1439,7 @@ P:NPC {
     xhhunt = {
       big = true,
       lines = {
-        { id = "xhhunt_default", text = "It does, and I never have enough of it, because the scouts eat faster than the hunters can bring it in. Bring me boar or jaguar from the dry ground, and leave the crocolisks to the crocolisks." },
+        { id = "xhhunt_default", text = "From hunters, and I never have enough of it, because the scouts eat faster than the hunters can bring it in. Bring me boar or jaguar from the dry ground, and leave the crocolisks to the crocolisks." },
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "It does, and by the look of {pet}, your friend has been eating some of it on the way back. Bring me boar or jaguar from the dry ground, and it can lie by the hearth while you eat." },
       },
       choices = {

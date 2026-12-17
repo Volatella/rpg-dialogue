@@ -140,7 +140,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "A great deal, I'd guess. Ye listen tae the forest an' we listen tae the mountain, an' the both of us know the world's older than any crown sittin' on it, mine included." } },
       choices = {
-        { text = "The land comes before any crown, Your Majesty.", next = "BACK", reply = "Spoken like a druid, an' I'll no' quarrel, because I've felt the mountain's moods, an' I know it was here long before a Bronzebeard sat down.", fx = { align = { order = -1 } } },
+        { text = "The land comes before any crown, Your Majesty.", next = "BACK", reply = "The mountain would agree wi' ye, an' I'll no' quarrel, because I've felt its moods, an' I know it was here long before a Bronzebeard sat down.", fx = { align = { order = -1 } } },
         { text = "A strong crown is what keeps the land safe.", next = "BACK", reply = "Aye, an' that's the burden o' it, keepin' the land safe while the land itself doesnae care who wears the crown, but somebody must.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -240,7 +240,7 @@ P:NPC {
         { text = "What troubles Ironforge?", next = "troubles" },
         { text = "What has the Explorers' League found in Uldaman?", next = "uld_finds" },
         { text = "Tell me about your family.", next = "family" },
-        { text = "Why did a king take up digging for the past?", next = "league" },
+        { text = "What drew a king to digging up the past?", next = "league" },
         { text = "You gave the gnomes part of your city.", next = "gnomes" },
         { text = "How did the Light come to Ironforge?", next = "light", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "I hear you've been going around the Senate, Your Majesty.", next = "senate",
@@ -347,7 +347,7 @@ P:NPC {
         { id = "dk_default", text = "They were our kin, once. Now they're at the great dam in Loch Modan, in Uldaman an' out in the Badlands, diggin' an' burnin' where they've no right tae be." },
       },
       choices = {
-        { text = "Why do they hate you so?", next = "dark_why" },
+        { text = "How did the Dark Irons come to hate you so?", next = "dark_why" },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "dark_iron", "uldaman" } } },
       },
     },
@@ -661,7 +661,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things should stay buried, Your Majesty.", next = "BACK", reply = "Maybe some should, an' I've lost a few dwarves tae things they woke, but the League will dig carefully, an' Magellas will ask twice.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Better to know what's down there, Your Majesty.", next = "BACK", reply = "Aye, that's the Explorers' League creed, an' my own heart says the same, but I'll hear yer kin's fears before we dig any deeper.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Better to know what's down there, Your Majesty.", next = "BACK", reply = "Aye, that's the Explorers' League creed, an' I've lived by it, but I'll hear yer kin's fears before we dig any deeper.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
       },
     },
     dw_hold = {
@@ -840,7 +840,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I think ye're a fine friend tae Ironforge, {name}, an' I dinnae say that tae just anyone who climbs these steps. Ye've done what was needed an' never once asked for a statue." },
-      { id = "rg_2", text = "I think ye've the heart o' a dwarf, whatever yer blood, an' that's the best I can say o' anybody. Ye stand yer ground, an' ye drink like ye mean it." },
+      { id = "rg_2", text = "Ye've the heart o' a dwarf, whatever yer blood, an' that's the best I can say o' anybody. Ye stand yer ground, an' ye drink like ye mean it." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "Ye've done the mountain good turns that never reached the Senate's ledgers, an' I heard o' every one. A king remembers, {name}, even when his Senators dinnae." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's the Light about ye, like a forge glow on a cold night, an' I've seen enough priests tae know it. Muradin had a bit o' that, though he'd have laughed tae hear me say so." },
       { id = "rg_honor", when = { alignment = { axis = "honor", max = -30 } }, text = "Ye've a twisty way about ye, I'll no' lie, an' I'm a plain dwarf who likes plain dealin'. Still, ye've never twisted against Ironforge, an' that's what counts at my table." },
@@ -876,7 +876,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "Aye, an' more than a friend; ye're near enough kin tae the Bronzebeards now. I'd share my last keg wi' ye, an' that's no' a thing I say lightly." },
-      { id = "fr_2", text = "I do, {name}, an' I'll say it in front o' the whole Senate if ye like. A king's friend is a rare thing, an' I mean tae keep this one." },
+      { id = "fr_2", text = "With all my heart, {name}, an' I'll say it in front o' the whole Senate if ye like. A king's friend is a rare thing, an' I mean tae keep this one." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, an' a shield-brother in the Light, as the old priests would say. Muradin would have liked ye, an' that's the best I can give." },
     },
     never_told = {
@@ -925,7 +925,7 @@ P:NPC {
       { id = "am_wr", when = { grudge = "wronged" }, text = "Address the High Seat as it ought tae be addressed. Do that, an' I'll consider the matter closed." },
     },
     spite = {
-      { id = "sp_1", text = "I think ye're a disappointment, an' I've had my fill o' those in this hall. Off wi' ye." },
+      { id = "sp_1", text = "Ye're a disappointment, an' I've had my fill o' those in this hall. Off wi' ye." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think ye'd have sided wi' Thaurissan in the War o' the Three Hammers. I've no use for that sort in my city." },
     },
   },

@@ -33,7 +33,7 @@ P:NPC {
       choices = {
         { text = "The militia should get fair prices, even while the hill's at war.", next = "BACK", reply = "Especially while it's at war. These folk are mending their own shirts between fights.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "War's good for trade; I'd double every price on the hill.", next = "BACK", reply = "And then the hill would run me off it, quite rightly. Gryan's lot have long memories.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Mending is a kindness. Keep the thread flowing, Christopher.", next = "BACK", reply = "It is, and it keeps me in business, which is a kindness of another sort. I'll keep the spools coming as long as the wagons do.", fx = { align = { light = 1 } } },
+        { text = "Mending is a kindness. Keep the thread flowing, Christopher.", next = "BACK", reply = "It keeps me in business too, which is a kindness of another sort. I'll keep the spools coming as long as the wagons do.", fx = { align = { light = 1 } } },
         { text = "Mending is weakness. Make something new.", next = "BACK", reply = "New cloth costs coin nobody on this hill has, friend. I've patched Gryan's own cloak four times, and he's never once complained of the wind.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Mage robes, is it? You'll want the dyed linen, then, since the Stormwind tailors swear the colour holds an enchantment better, though I've never seen a scrap of proof. I'll sell it to you either way, and gladly." } },
       choices = {
         { text = "Proof matters. I'll test it before I believe it.", next = "BACK", reply = "A careful customer, and a rare one. Test away, and let me know if the tailors were lying.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If it feels right, it works. That's half of magic.", next = "BACK", reply = "You'll like the blue, which feels very magical, I'm told. I'll wrap it for you.", fx = { align = { order = -1 } } },
+        { text = "If it feels right, it works. That's half of magic.", next = "BACK", reply = "Then take the blue, which feels very magical, I'm told. I'll wrap it for you.", fx = { align = { order = -1 } } },
         { text = "How's trade on the hill?", next = "thread" },
       },
     },
@@ -131,7 +131,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The hill's mending more than making these days. If your spirits mend too, you'll be busy." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a crate to unpack, if it hasn't been robbed." },
+        { id = "h_again", text = "I've a crate to unpack, if it hasn't been robbed. Talk while I check." },
         { id = "h_again2", text = "I'm counting spools, but I can count and listen." },
       },
       choices = {
@@ -225,7 +225,7 @@ P:NPC {
       choices = {
         { text = "A trader should charge the same, whether the buyer's rich or poor.", next = "BACK", reply = "That's the MacGregor way. Everyone pays what the road cost, and no more.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell them the road's dangerous, and charge for the danger twice.", next = "BACK", reply = "The road is dangerous, friend, but I've the decency to charge for it once.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A fair price for a dangerous road is honest, Gina.", next = "BACK", reply = "It is, and I'll not apologise for it. The road doesn't care how kind Christopher is.", fx = { align = { honor = 1 } } },
+        { text = "A fair price for a dangerous road is honest, Gina.", next = "BACK", reply = "I'll not apologise for it. The road doesn't care how kind Christopher is.", fx = { align = { honor = 1 } } },
         { text = "Undercut him and take his customers.", next = "BACK", reply = "He's doing that himself, friend. I'd rather he stayed in business so I've someone to complain about.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Silver it is, then. I'll count it twice.", next = "BACK", reply = "Count it as many times as you like; the price won't change. Good doing business.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Pity. Conjured coin would've fooled you.", next = "BACK", reply = "It might have, but I'd have found out by morning and found you by noon. Silver, please.", fx = { align = { honor = -1 } } },
-        { text = "Why are your prices so high?", next = "price" },
+        { text = "Your prices seem high. Is there a reason?", next = "price" },
       },
     },
     xapriest = {
@@ -293,7 +293,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Only when the seller can tell me exactly where they picked them, because I've been sold Westfall weeds as Elwynn peacebloom before. You I'd trust a little more, since you'd know a weed from a flower at twenty paces." } },
       choices = {
-        { text = "Good. Honest trade starts with honest goods.", next = "BACK", reply = "It does, and I'm glad you understand. Bring me something real, and I'll pay what it's worth.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Good. Honest trade starts with honest goods.", next = "BACK", reply = "Bring me something real, and I'll pay what it's worth.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Weeds or flowers, if it sells, it sells.", next = "BACK", reply = "It sells once, and then never again. I'll not deal in weeds.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -316,12 +316,12 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. My prices are fair, considering every spool came down a road full of thieves. Your spirits won't haggle, I hope." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Haggling's thirsty work, and I've had no water since dawn." },
+        { id = "h_again", text = "Haggling's thirsty work, and I've had no water since dawn." },
         { id = "h_again2", text = "I'm listening, though not to offers below cost." },
       },
       choices = {
         { text = "Show me your goods.", next = "BUSINESS" },
-        { text = "Why charge more than the other stall?", next = "price" },
+        { text = "You charge more than the other stall?", next = "price" },
         { text = "You must be kin to William, the bowyer.", next = "william" },
         { text = "Surely you could knock a few coppers off.", next = "haggle", when = { any = { { race = "Dwarf" }, { race = "Gnome" }, { class = "ROGUE" } } } },
         { text = "Would you take conjured water in trade, Gina?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = { { id = "p_default", text = "Every other wagon never arrives, and someone has to pay for it. Christopher eats his losses and calls it kindness. I'd rather still be selling next year." } },
       choices = {
-        { text = "Hard roads cost coin. Your price is fair.", next = "BACK", reply = "It is, and I'm glad someone says so. Christopher will learn eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Hard roads cost coin. Your price is fair.", next = "BACK", reply = "Thank you for seeing it. Christopher will learn eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Then I'll buy from Christopher and let him eat the loss.", next = "BACK", reply = "Then he'll go broke, and you'll be back here. Your choice.", fx = { align = { honor = -1 }, affinity = -1, trait = { greedy = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -398,7 +398,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They sense everything, and they're calmer around you. Your spirits must speak in the same low voice I use." } },
       choices = {
-        { text = "Then keep the beasts calm, Kirk. They deserve it.", next = "BACK", reply = "They do, and I'll keep at it. You've a gentle way about you, too.", fx = { align = { order = 1 } } },
+        { text = "Then keep the beasts calm, Kirk. They deserve it.", next = "BACK", reply = "I'll keep at it. You've a gentle way about you, too.", fx = { align = { order = 1 } } },
         { text = "Beasts are beasts. They don't need calming.", next = "BACK", reply = "Maybe not to you, but they think otherwise. A calm horse lives longer.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -482,7 +482,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The animals like you; I can hear it. They're the only sensible folk in Westfall, you know." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Gently, though; they're listening." },
+        { id = "h_again", text = "Gently, though; they're listening." },
         { id = "h_again2", text = "Talk while I brush; the horse doesn't mind." },
       },
       choices = {
@@ -564,7 +564,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It troubles me every day, because Westfall fed the kingdom once and now Elwynn feeds Westfall. If your earth spirits can wake these fields, I'd bake with their wheat again." } },
       choices = {
-        { text = "Day-old bread should be sold as day-old, not as fresh.", next = "BACK", reply = "It is, and I say so. Folk out here are grateful for any bread, but they deserve the truth.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Day-old bread should be sold as day-old, not as fresh.", next = "BACK", reply = "I say so, every time. Folk out here are grateful for any bread, but they deserve the truth.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Call yesterday's loaf fresh; who on this hill would know?", next = "BACK", reply = "Everyone would, friend, by the second bite. And then they'd buy from the gulls instead.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then let's help Westfall grow again, Mike.", next = "BACK", reply = "Let's, and I'll bake the first loaf from it myself. That'd be a day to remember.", fx = { align = { light = 1 } } },
         { text = "The fields are dead. Accept it.", next = "BACK", reply = "Maybe, and I'll keep baking with Elwynn flour. But I'll not stop hoping.", fx = { align = { light = -1 } } },
@@ -606,7 +606,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "So I've heard, and so the soldiers tell me every time they buy a loaf, as if I'd not heard it the first hundred times. Conjured bread has no crust worth the name, and there's no man in Westfall who'll call it a proper loaf." } },
       choices = {
-        { text = "A proper loaf deserves a proper oven.", next = "BACK", reply = "It does, and mine's the only proper one on the hill. Come and smell the crust.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A proper loaf deserves a proper oven.", next = "BACK", reply = "Mine's the only proper one on the hill. Come and smell the crust.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Bread's bread, Mike. Hunger doesn't care.", next = "BACK", reply = "It doesn't, but a man can tell the difference. Buy a real loaf; you'll see.", fx = { align = { order = -1 } } },
         { text = "Where does your flour come from?", next = "flour" },
       },
@@ -615,16 +615,16 @@ P:NPC {
       lines = { { id = "xlo_default", text = "One just like it ate a sweet roll off my counter last week, and I'll thank you not to tell me it was a different one. Keep it on your shoulder and off my shelves." } },
       choices = {
         { text = "I'll pay for anything it takes.", next = "BACK", reply = "Good, then we'll get along. I'll keep the sweet rolls out of reach anyway.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It was hungry, and your shelves were open.", next = "BACK", reply = "It was, and it was rude. Keep it on your shoulder, please.", fx = { align = { honor = -1 } } },
+        { text = "It was hungry, and your shelves were open.", next = "BACK", reply = "Hungry or not, it was rude. Keep it on your shoulder, please.", fx = { align = { honor = -1 } } },
         { text = "Who buys your bread?", next = "eaters" },
       },
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "They do, and I send them down to Salma's, because she gives it away and I'd go under in a week if I did. I keep the burnt loaves aside for them, though, and nobody's ever complained about the burnt bits." } },
+      lines = { { id = "xapriest_default", text = "The poor do, and I send them down to Salma's, because she gives it away and I'd go under in a week if I did. I keep the burnt loaves aside for them, though, and nobody's ever complained about the burnt bits." } },
       choices = {
         { text = "Then bake a few unburnt ones for them too, Mike.", next = "BACK", reply = "I might, if business picks up. I'll think on it, priest.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Burnt loaves are kindness enough. Business is business.", next = "BACK", reply = "It is, for now. I'm a baker, not a saint.", fx = { align = { light = -1 } } },
+        { text = "Burnt loaves are kindness enough. Business is business.", next = "BACK", reply = "For now. I'm a baker, not a saint.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Mike.", next = "BACK" },
       },
     },
@@ -664,7 +664,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Bread from Elwynn flour, in the breadbasket of the kingdom. Ironic, isn't it? Your spirits might laugh." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The next batch won't knead itself." },
+        { id = "h_again", text = "The next batch won't knead itself, so keep me company." },
         { id = "h_again2", text = "Have a crust while you think." },
       },
       choices = {
@@ -674,7 +674,7 @@ P:NPC {
         { text = "Blessed bread feeds the soul as well. May I bless today's batch?", next = "bless", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "I can conjure bread, you know.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Don't worry, the little thing at my heel won't touch your bread.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why don't you bake with Westfall wheat anymore?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "What happened to baking with Westfall wheat?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What do the militia eat, apart from your bread?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "The hungry must come to you when they can't pay, Mike.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What would bring the wheat back to Westfall, Mike?", next = "xapala", when = { class = "PALADIN" } },
@@ -756,7 +756,7 @@ P:NPC {
         { id = "hello_3", when = { questDone = TODO_QUEST("Klaven's Tower") }, text = "Agent Kearnen. You got Mortwake's journal out of his own chest, under his own nose. I told Shaw as much in my report, in one line, which is as much praise as he reads." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? Say it in fewer words, and stay below the grass line." },
+        { id = "hello_again1", text = "Say it in fewer words, and stay below the grass line." },
         { id = "hello_again2", text = "Keep it low, and tell me the rest." },
         { id = "hello_again3", text = "Something more?" },
       },
@@ -949,7 +949,7 @@ P:NPC {
       choices = {
         { text = "A prisoner should be kept safe until he's tried fairly.", next = "BACK", reply = "That's my duty, and I'll do it, though half the hill would hang him tonight.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hand the traitor to the farmers and save us the bread.", next = "BACK", reply = "Then we'd be no better than the Defias. He stays under my guard.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why did he turn on the Defias?", next = "turned" },
+        { text = "What turned him against the Defias?", next = "turned" },
         { text = "What was your life before the militia?", next = "before" },
         { text = "A traitor once is a traitor always.", next = "traitor" },
         { text = "Any advice for escorting him?", next = "escort", when = { questActive = TODO_QUEST("The Defias Brotherhood") } },
@@ -1071,7 +1071,7 @@ P:NPC {
         { id = "q7_word_l0", text = "You tell me, then, since you've looked at him. Will he lead us true, or into a ditch full of his old friends?" },
       },
       choices = {
-        { text = "True. He fears them more than us.", next = "q7_word2", fx = { trait = { kind = 1 } }, reply = "Stoutmantle said the same, near enough." },
+        { text = "True. He fears them more than us.", next = "q7_word2", fx = { trait = { kind = 1 } }, reply = "Good. I needed to hear that from someone who's looked him in the eye." },
         { text = "Watch him at every turn.", next = "q7_word2", fx = { trait = { cautious = 1 } }, reply = "Now you sound like me, and I'm glad of the company." },
         { text = "I'd trust him as far as I trust myself.", next = "q7_word2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "And how far's that, I wonder?" },
       },
@@ -1144,7 +1144,7 @@ P:NPC {
         { text = "What have you seen lately that worries you?", next = "worries" },
         { text = "Which farms are still worked?", next = "farms" },
         { text = "Do you ever see ships past the lighthouse?", next = "e3_lighthouse" },
-        { text = "Why has Westfall gone so dry?", next = "q7_dry" },
+        { text = "What's dried Westfall out so badly?", next = "q7_dry" },
         { text = "You know every farm by its roof, I hear.", next = "q7_roof" },
         { text = "Keep a sharp eye, Protector.", next = "END" },
       },
@@ -1180,7 +1180,7 @@ P:NPC {
         { id = "watching_1", text = "No, it won't. But Stoutmantle can't be everywhere with sixty militia, and I can tell him where to be. Twice this month a patrol's reached a farm before the Defias did, because I saw their dust." },
       },
       choices = {
-        { text = "Knowing where to strike is half the battle.", next = "BACK", reply = "Stoutmantle says so too. I'm glad it sounds true from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Knowing where to strike is half the battle.", next = "BACK", reply = "Twice this month it's been the whole battle.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "You're hiding on a tower while others fight.", next = "BACK", reply = "I've said that to myself, on quiet days. Then I see dust, and I've no time for it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1363,7 +1363,7 @@ P:NPC {
     charging = {
       big = true,
       lines = {
-        { id = "charging_1", text = "Gariel says so too. But if I wait at the wall, they reach the wall, and there are children in that inn. I'd sooner meet them a hundred paces out and be a bit reckless than be careful on my own doorstep." },
+        { id = "charging_1", text = "It might. But if I wait at the wall, they reach the wall, and there are children in that inn. I'd sooner meet them a hundred paces out and be a bit reckless than be careful on my own doorstep." },
       },
       choices = {
         { text = "That's courage. Somebody has to go out and meet them.", next = "BACK", reply = "Ha! That's it, and I'll tell Gariel you said so.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -1373,7 +1373,7 @@ P:NPC {
     },
     swing = {
       lines = {
-        { id = "swing_1", text = "There, like that. Too wide, is it? Captain Danuvin says the same. So I bring it in close, and step as I cut, and keep the shield up while I do. That's three things at once. I was better at one." },
+        { id = "swing_1", text = "There, like that. Too wide, is it? Captain Danuvin has been shouting that at me all week. So I bring it in close, and step as I cut, and keep the shield up while I do. That's three things at once. I was better at one." },
       },
       choices = {
         { text = "You'll get there. Something else.", next = "BACK" },
@@ -1414,7 +1414,7 @@ P:NPC {
     },
     e3_scythe2 = {
       lines = {
-        { id = "e3_scythe2_l0", text = "Captain Danuvin said the same, and there's a halberd in the armoury nobody's claimed. I've been practising with it after dark, and the gnolls don't seem to like it at all, which I'll count as a good sign." },
+        { id = "e3_scythe2_l0", text = "I have, and there's a halberd in the armoury nobody's claimed. I've been practising with it after dark, and the gnolls don't seem to like it at all, which I'll count as a good sign." },
       },
       choices = {
         { text = "Stick with the halberd. Something else.", next = "BACK" },
@@ -1503,7 +1503,7 @@ P:NPC {
         { id = "hello_3", when = { faction = "Horde" }, text = "Protector Gariel, People's Militia. You've no business on this hill, and I've sixty reasons within shouting distance why you should leave it." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? Speak up, friend; there's a farmer behind you with a grievance and muddy boots." },
+        { id = "hello_again1", text = "Out with it, friend; there's a farmer behind you with a grievance and muddy boots." },
         { id = "hello_again2", text = "Briefly, then. The Protector has a great deal to do." },
         { id = "hello_again3", text = "Yes?" },
       },
@@ -1766,7 +1766,7 @@ P:NPC {
       choices = {
         { text = "What makes you think it's poison and not drought?", next = "poison" },
         { text = "Who would poison farmland on purpose?", next = "who" },
-        { text = "Why does an elf care about Westfall's farms?", next = "why" },
+        { text = "What are Westfall's farms to an elf?", next = "why" },
         { text = "What happens if you're right?", next = "stakes" },
         { text = "Can I help?", next = "BUSINESS" },
         { text = "What did you find at the Jangolode Mine?", next = "d6_jango" },
@@ -1814,7 +1814,7 @@ P:NPC {
         { text = "The land comes first. Folk can always farm elsewhere.", next = "BACK",
           reply = "They could, if there were anywhere left to go. But you're right that the land will outlast them, if we let it heal.", fx = { align = { light = -1 } } },
         { text = "The people come first. They're starving now.", next = "BACK",
-          reply = "They are, and that's the reason to hurry. Mend the ground and you feed them for a generation, not a season.", fx = { align = { light = 1 } } },
+          reply = "All the more reason to hurry. Mend the ground and you feed them for a generation, not a season.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

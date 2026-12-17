@@ -47,7 +47,7 @@ P:NPC {
         { text = "Why did you go into the caverns at all?", next = "nx_why" },
         { text = "What did you see in the Dream?", next = "nightmare" },
         { text = "Your disciples became the Druids of the Fang.", next = "fang" },
-        { text = "Why did you come to the Barrens?", next = "barrens" },
+        { text = "Were the Barrens always so dry?", next = "barrens" },
         { text = "What happens now that you're awake?", next = "now" },
         { text = "Something huge burst out of the water as you woke.", next = "mutanus" },
         { text = "Your disciple waited at the entrance all this time.", next = "disciple" },
@@ -123,7 +123,7 @@ P:NPC {
       lines = { { id = "f_default", text = "They were my friends and my students, and they followed me in hoping to share my vision. The nightmare found them weaker than me and took them whole, and they turned what I meant as healing into a hunt." } },
       choices = {
         { text = "They chose their path. It isn't your fault.", next = "BACK", reply = "You're kind to say it, but I opened the door they walked through. I'll carry that, and I'll try to deserve the forgiveness you're offering.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "You led them here. You owe them.", next = "BACK", reply = "I do, and I won't argue. If any of them can still be saved, I'll spend the rest of my life trying.", fx = { align = { light = -1 } } },
+        { text = "You led them here. You owe them.", next = "BACK", reply = "I won't argue. If any of them can still be saved, I'll spend the rest of my life trying.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -145,7 +145,7 @@ P:NPC {
       lines = { { id = "ht_default", text = "Why not? The tauren have walked with Cenarius' teachings longer than many of my own people would admit, and the land doesn't care whose banner the planter carries. It's only our wars that care." } },
       choices = {
         { text = "The land should come before any war.", next = "BACK", reply = "A better druid than I was, friend. Hold to that when someone hands you a reason to forget it.", fx = { align = { order = -1 } } },
-        { text = "The Alliance and Horde have their reasons for war.", next = "BACK", reply = "They do, and I won't pretend those reasons are empty. I only wish the springs didn't have to pay for them.", fx = { align = { order = 1 } } },
+        { text = "The Alliance and Horde have their reasons for war.", next = "BACK", reply = "I won't pretend those reasons are empty. I only wish the springs didn't have to pay for them.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Learn what balance means before you swing at the next thing that frightens you." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a waking nightmare of your own, and you don't even need the Dream to be one." },
+      { id = "sp1", text = "Even outside the Dream, you are a waking nightmare of your own." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think the Nightmare would welcome you gladly, and you would never notice the difference." },
     },
     nightmare = { { id = "tp_nm", text = "The sickness in the Dream. I've no better name for it yet.", next = "nightmare" } },

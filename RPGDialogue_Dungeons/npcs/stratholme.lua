@@ -46,7 +46,7 @@ P:NPC {
     },
     w8_hand2 = {
       lines = {
-        { id = "w8_hand2_a", text = "It does, I am told, and I am glad of it, though I could not go back and stand among them. I have taken a smaller oath since, to see the Baron answer for this city, and I mean to keep it before I keep any other." },
+        { id = "w8_hand2_a", text = "So I am told, and I am glad of it, though I could not go back and stand among them. I have taken a smaller oath since, to see the Baron answer for this city, and I mean to keep it before I keep any other." },
         { id = "w8_hand2_pal", when = { class = "PALADIN" }, text = "Then you are my {g:brother|sister} in it, and I am not as alone in this city as I believed. Keep the oath, whatever Stratholme shows you, because I have seen what happens to those who let it go." },
       },
       choices = {
@@ -69,7 +69,7 @@ P:NPC {
         { text = "Who is Baron Rivendare?", next = "rivendare" },
         { text = "What is the Medallion of Faith?", next = "medallion" },
         { text = "What was Stratholme like before?", next = "before" },
-        { text = "Why come back alone?", next = "alone" },
+        { text = "You came back alone? Where's the Argent Dawn?", next = "alone" },
         { text = "I'm of the Light too. Ride with me against him.", next = "paladin", when = { class = { "PALADIN", "PRIEST" } } },
         { text = "I was one of this city's dead once.", next = "forsaken", when = { race = "Scourge" } },
         { text = "What do you need done?", next = "BUSINESS" },

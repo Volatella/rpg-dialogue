@@ -135,7 +135,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "I think power that answers to no spirit is a dangerous thing, wherever it comes from. Still, the Warchief accepts your kind, and the Galak raid whatever walks below us, so I will not turn away any weapon that faces the canyon." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think power that answers to no spirit is a dangerous thing, and that one at your heel is watching the canyon from my lookout like it owns the place. Still, the Warchief accepts your kind, and the Galak raid whatever walks below us, so let it watch the canyon and not my braves." } },
+      lines = { { id = "xlock_default", text = "Power that answers to no spirit is a dangerous thing, wherever it comes from. Still, the Warchief accepts your kind, and the Galak raid whatever walks below us, so I will not turn away any weapon that faces the canyon." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Power that answers to no spirit is a dangerous thing, and that one at your heel is watching the canyon from my lookout like it owns the place. Still, the Warchief accepts your kind, and the Galak raid whatever walks below us, so let it watch the canyon and not my braves." } },
       choices = {
         { text = "What I wield is a weapon. I aim it where it's needed.", next = "BACK", reply = "Aim it well, then, and aim it below, because the Galak have earned it and my people have not.", fx = { align = { light = -1 } } },
         { text = "I understand your caution. I'll earn your trust.", next = "BACK", reply = "Then earn it on the canyon floor. I can see most of it from this ledge, and I will be watching.", fx = { affinity = 1, align = { light = 1 } } },
@@ -231,7 +231,7 @@ P:NPC {
         { id = "lhf_default", narr = "He sighs heavily, and his ears flick back as a distant explosion echoes off the mesas.", text = "The Mirage Raceway. Goblins and gnomes, racing their smoking carts across the Shimmering Flats from dawn to dusk, and blowing themselves up roughly every third lap. The noise frightens the kodo for miles, and my scouts cannot hear a centaur coming over it." },
       },
       choices = {
-        { text = "Why do you let them stay?", next = "lh_fl_stay" },
+        { text = "You let them stay, then?", next = "lh_fl_stay" },
         { text = "Have you ever watched a race?", next = "lh_fl_watch" },
         { text = "They disturb the land. Drive them off.", next = "lh_fl_drive", fx = { align = { order = 1 } } },
         { text = "Let them have their fun. The flats are empty anyway.", next = "lh_fl_fun", fx = { align = { order = -1 } } },
@@ -267,7 +267,7 @@ P:NPC {
     },
     lh_fl_fun = {
       lines = {
-        { id = "lhffu_default", narr = "He chuckles, deep in his chest.", text = "Spoken like someone who does not have to sleep up here. But you are right. A land that has lost its water may as well have some laughter. Even the loud, smoking kind." },
+        { id = "lhffu_default", narr = "He chuckles, deep in his chest.", text = "Easy to say when you don't have to sleep up here. But you are right. A land that has lost its water may as well have some laughter. Even the loud, smoking kind." },
       },
       choices = {
         { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 1 } },
@@ -359,7 +359,7 @@ P:NPC {
       },
       choices = {
         { text = "Thalia's friend is free, too.", next = "BACK", when = { questDone = TODO_QUEST("Free at Last") }, fx = { affinity = 2, standing = { freewind = 1 } } },
-        { text = "Justice was owed, Cliffwatcher.", next = "BACK", reply = "It was, and Lakota's brother will rest easier now, and so will I, for the first time in many moons.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Justice was owed, Cliffwatcher.", next = "BACK", reply = "Owed and paid. Lakota's brother will rest easier now, and so will I, for the first time in many moons.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Justice had little to do with it. He was in my way.", next = "BACK", reply = "Then I will thank you for the deed and not ask about the reasons, because Freewind needed it done.", fx = { align = { honor = -1 } } },
       },
     },
@@ -390,7 +390,7 @@ P:NPC {
     },
     x_tauren = {
       lines = {
-        { id = "xt_default", text = "They do, and I carry that shame up these lifts every morning, because the centaur see horns and hooves and never ask which tribe. Arnak's people chose a road away from the Earth Mother's children, and I watch that road from this mesa day and night." },
+        { id = "xt_default", text = "Shame is the word, and I carry it up these lifts each morning, because the centaur see horns and hooves and never ask which tribe. Arnak's people chose a road away from the Earth Mother's children, and I watch that road from this mesa day and night." },
         { id = "xt_grim", when = { origin = "tauren_grimtotem_born" }, text = "You were born among them; I can see it in how you stiffen when their name is spoken. I will not hold your birth against you, but I will watch you as I watch them, until you give me reason to stop." },
       },
       choices = {
@@ -480,7 +480,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you keep watch even when nobody asks you to, {name}, and that is the best thing I can say of anyone. A cliffwatcher learns to see it." },
+      { id = "rg_1", text = "You keep watch even when nobody asks you to, {name}, and that is the best thing I can say of anyone. A cliffwatcher learns to see it." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have done much for Freewind and asked little in return. I keep a list of those who help the post, and your name is on it more than once." },
       { id = "rg_3", when = { fondness = "values" }, text = "You protect what needs protecting and do not boast of it. Freewind was built by tauren like that, and it still stands because of them." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You keep your post and your word, {class}, and that steadiness is rare in the Needles. The canyons breed restless folk." },
@@ -528,7 +528,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Put the fel away from you and leave it buried. Until you do, nothing you do will sit right with me." },
     },
     spite = {
-      { id = "sp1", text = "I think you bring trouble wherever you walk, and the canyon has enough of its own. I'll be glad to see your back on the bridges out of Freewind." },
+      { id = "sp1", text = "Trouble follows you wherever you walk, and the canyon has enough of its own. I'll be glad to see your back on the bridges out of Freewind." },
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think whatever you've bound to yourself will eat you in the end, the way the dark has eaten the Galak's hearts. I'll not mourn you, and I'll not light a fire for you." },
     },
     _gated = {
@@ -605,12 +605,12 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, and their carvings show it, with great hunts drawn round the walls in red ochre. What puzzles me is that the beasts in the oldest carvings are larger than anything in the Needles now, and I can't tell whether the centaur exaggerated or something has been lost." },
+        { id = "xhuntcl_default", text = "Their carvings show it, with great hunts drawn round the walls in red ochre. What puzzles me is that the beasts in the oldest carvings are larger than anything in the Needles now, and I can't tell whether the centaur exaggerated or something has been lost." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "{pet} would make a fine carving, you know. The centaur only ever drew beasts being hunted, and I'd like to see one drawn standing proudly beside its hunter." },
       },
       choices = {
         { text = "Trust the bones and the evidence, not painted boasts.", next = "BACK", reply = "That is good counsel, and I keep both close, though the bones have told me fewer stories than the carvings.", fx = { align = { order = 1 } } },
-        { text = "Trust the carvings. Old tales hold truths that bones don't.", next = "BACK", reply = "I think so too, and some nights I trust them more than the bones, though I would not say so to the elders.", fx = { align = { order = -1 } } },
+        { text = "Trust the carvings. Old tales hold truths that bones don't.", next = "BACK", reply = "Some nights I trust them more than the bones, though I would not say so to the elders.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -626,7 +626,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think I don't know, and that bothers me more than any answer would. You'd know the feel of a summoned thing better than I would, so if you ever walk near their hold, I'd value your opinion." },
+        { id = "xlock_default", text = "Honestly, I don't know, and that bothers me more than any answer would. You'd know the feel of a summoned thing better than I would, so if you ever walk near their hold, I'd value your opinion." },
       },
       choices = {
         { text = "I'll look. Knowledge serves us all.", next = "BACK", reply = "Thank you, and I will write down whatever you tell me, with your name beside it, if you like.", fx = { affinity = 1, align = { light = -1 } } },
@@ -645,7 +645,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "I think it is old, and that the centaur believe it holy, which may be the same thing to them. The night elves say their moonwells were blessed in a similar way, so I've begun to wonder whether every people finds a fire and decides it must be sacred." } },
+      lines = { { id = "xhpriest_default", text = "It is old, I'm sure of that, and the centaur believe it holy, which may be the same thing to them. The night elves say their moonwells were blessed in a similar way, so I've begun to wonder whether every people finds a fire and decides it must be sacred." } },
       choices = {
         { text = "Every faith deserves respect, even the centaur's.", next = "BACK", reply = "I have come to think so. They bring their dead to that fire, you know, and leave a stone for each one, and I have counted more stones than there are centaur alive in the canyon.", fx = { align = { light = 1 } } },
         { text = "The centaur are raiders. Their fire is no holier than a torch.", next = "BACK", reply = "Perhaps they are, but they have kept that fire burning for a very long time, and that is not nothing.", fx = { align = { light = -1 } } },
@@ -677,7 +677,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I've been staring at centaur carvings all morning, and now I have something even more puzzling to stare at." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'll warn you, I can talk about centaur until Mu'sha sets." },
+        { id = "h_again", text = "I'll warn you, I can talk about centaur until Mu'sha sets." },
         { id = "h_again2", text = "Questions are the only thing I never tire of." },
       },
       choices = {
@@ -731,8 +731,8 @@ P:NPC {
         { id = "p_default", text = "The phials come from the dryads near Raynewood, and they don't give them up willingly. I don't love that, but the Hoof won't wait for Ashenvale's blessing." },
       },
       choices = {
-        { text = "That's theft, plainly.", next = "BACK", reply = "It is, and I know it, and I will carry that weight, though I wish I had another road to the Hoof.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
-        { text = "Knowledge has a price, I suppose.", next = "BACK", reply = "It does, and I pay it gladly, though Ashenvale may not see it that way. The Hoof must be understood, and learning has never come cheaply to anyone.", fx = { trait = { curious = 1 }, align = { honor = -1 } } },
+        { text = "That's theft, plainly.", next = "BACK", reply = "I know it, and I will carry that weight, though I wish I had another road to the Hoof.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "Knowledge has a price, I suppose.", next = "BACK", reply = "A price I pay gladly, though Ashenvale may not see it that way. The Hoof must be understood, and learning has never come cheaply to anyone.", fx = { trait = { curious = 1 }, align = { honor = -1 } } },
       },
     },
     listen = {
@@ -858,7 +858,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "A fair question, and I asked it myself, briefly. But if something like that hatches out there with no one watching, it will be the Needles that pay, so it had better hatch where I can see it." } },
       choices = {
-        { text = "You're right to take it. It has to be watched.", next = "BACK", reply = "I think so too, and I will watch it as carefully as I would watch a newborn calf.", fx = { align = { order = 1 } } },
+        { text = "You're right to take it. It has to be watched.", next = "BACK", reply = "I agree, and I will watch it as carefully as I would watch a newborn calf.", fx = { align = { order = 1 } } },
         { text = "Leave it be. Some things are meant to sleep.", next = "BACK", reply = "That is a gentle thought, and I respect it, though I worry what will happen when it wakes on its own.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -913,11 +913,11 @@ P:NPC {
       choices = {
         { text = "Should that egg be disturbed at all, Hagar?", next = "druid_q", when = { class = "DRUID" } },
         { text = "That must be some egg.", next = "egg" },
-        { text = "Why come all this way for an egg?", next = "why" },
+        { text = "All this way for an egg?", next = "why" },
         { text = "What is Arikara?", next = "legend", when = { questDone = TODO_QUEST("Alien Egg") } },
         { text = "My companion? Born, not hatched, I'm afraid.", next = "pet", when = { pet = { type = "Beast" } } },
         { text = "My people raise raptors from the egg.", next = "x_troll", when = { race = "Troll" } },
-        { text = "Why would the air spirits know about your egg, Hagar?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Would the air spirits know about your egg, Hagar?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Could magic help you find this egg of yours?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "A strange egg might well hold magic, Hagar.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "You want me to steal an egg?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
@@ -1181,7 +1181,7 @@ P:NPC {
       },
       choices = {
         { text = "How did the Grimtotem stray so far from the Earth Mother?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "Why so bitter?", next = "bitter", when = { ["not"] = { questDone = TODO_QUEST("Free at Last") } } },
+        { text = "There's bitterness in that. Is it the Grimtotem?", next = "bitter", when = { ["not"] = { questDone = TODO_QUEST("Free at Last") } } },
         { text = "Something terrible must have happened to Lakota.", next = "lakota", when = { ["not"] = { questDone = TODO_QUEST("Free at Last") } } },
         { text = "Lakota spoke of her brother. I'm sorry.", next = "brother", when = { questDone = TODO_QUEST("Free at Last") } },
         { text = "Arnak is dead, Thalia. I killed him myself.", next = "arnak_dead", when = { questDone = TODO_QUEST("Wanted - Arnak Grimtotem") } },
@@ -1362,7 +1362,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Easier than anywhere, I think, because the Galak can't reach us up here and the Grimtotem keep to their own pinnacle. The warriors who sleep here say the wind sounds like drums at night, and some of them sleep better for it, and some of them don't sleep at all." } },
       choices = {
-        { text = "The drums are a comfort. Let the wind keep watch.", next = "BACK", reply = "They are, and I have slept to them for many years, so I hope you sleep as well tonight.", fx = { align = { light = 1 } } },
+        { text = "The drums are a comfort. Let the wind keep watch.", next = "BACK", reply = "I have slept to them for many years, so I hope you sleep as well tonight.", fx = { align = { light = 1 } } },
         { text = "Drums mean war. I'll keep my axe close tonight.", next = "BACK", reply = "Keep it close if you like, but you will find nothing up here but the wind and my cooking. The cooking has been called dangerous, I admit, but only by goblins.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1382,7 +1382,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "My grandmother said it carries the voices of those who fell from the mesas, and so I tell guests not to look down. Most nights I think it's only the wind, and some nights I'm not so sure." } },
       choices = {
-        { text = "Honour the old tales. They keep people careful.", next = "BACK", reply = "They do, and that is why I tell them, because a careful guest is a guest who lives to come back.", fx = { align = { order = 1 } } },
+        { text = "Honour the old tales. They keep people careful.", next = "BACK", reply = "That is why I tell them, because a careful guest is a guest who lives to come back.", fx = { align = { order = 1 } } },
         { text = "It's only wind. Old tales just make people afraid.", next = "BACK", reply = "Perhaps, but a little fear on a high ledge has saved more guests than I can count.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1446,14 +1446,14 @@ P:NPC {
         { text = "The lift's too slow and too open.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Warriors must rest easy up here on the mesa, Abeqwa.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Do the hawks of the mesa trouble your guests, Abeqwa?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why would the wind sing louder for me, Abeqwa?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Would the wind really sing louder for me, Abeqwa?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Just a bed, thank you.", next = "END" },
       },
     },
     news = {
       lines = { { id = "n_default", text = "Hagar talks of nothing but his egg, and Rau of nothing but his hoof. Thalia isn't talking at all, and that worries me most." } },
       choices = {
-        { text = "Why isn't Thalia talking?", next = "thalia" },
+        { text = "Thalia isn't talking. What's wrong?", next = "thalia" },
         { text = "I'll look in on her.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
       },
     },
@@ -1513,7 +1513,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I like to think it sings about the centaur getting lost in the canyons, but the shaman who stayed here last winter said it carries the songs of the tribes who wandered through long ago. Whichever it is, it puts my guests to sleep, and that's good enough for an innkeeper." } },
       choices = {
-        { text = "Then it sings for us, and we should keep listening.", next = "BACK", reply = "I think so too, and I will keep listening, because the songs are the only thing up here that never go hungry.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then it sings for us, and we should keep listening.", next = "BACK", reply = "We should, and I will keep listening, because the songs are the only thing up here that never go hungry.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wind is only wind, whatever the shamans read into it.", next = "BACK", reply = "Perhaps it is, but I like to think there is something more in it, and that thought keeps me warm.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

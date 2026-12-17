@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "How has the shore turned strange?", next = "strange" },
         { text = "You see many outlanders on the dock.", next = "outlanders" },
-        { text = "Why stay in so grey a town?", next = "stay" },
+        { text = "Doesn't so grey a town wear on you?", next = "stay" },
         { text = "What do you do all day?", next = "y_watch" },
         { text = "What of the murlocs?", next = "y_murloc" },
         { text = "Should the dock stay open to outlanders?", next = "y_stance" },
@@ -301,7 +301,7 @@ P:NPC {
       choices = { { text = "Then I will hear him out. Something else.", next = "BACK" } },
     },
     lonely = {
-      lines = { { id = "l_default", text = "It is, and I chose it for that. Auberdine frets about its beach, and Astranaar frets about the orcs, while the grove only stands as it has always stood and lets the fretting go by on the road." } },
+      lines = { { id = "l_default", text = "Quiet, and I chose it for that. Auberdine frets about its beach, and Astranaar frets about the orcs, while the grove only stands as it has always stood and lets the fretting go by on the road." } },
       choices = { { text = "I can see the appeal. Something else.", next = "BACK" } },
     },
     south = {
@@ -313,7 +313,7 @@ P:NPC {
         { id = "w_weave_default", text = "A long band, as wide as my hand, with a little picture of the grove for every season I have lived here. Onu in the spring, the furbolgs in the autumn before they changed, and now the cultists' fires in the south, in grey thread." },
       },
       choices = {
-        { text = "Why put the fires in it?", next = "w_weave2" },
+        { text = "You wove the fires in too?", next = "w_weave2" },
         { text = "It must be very long by now.", next = "w_weave2" },
       },
     },

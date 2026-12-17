@@ -61,9 +61,9 @@ P:NPC {
       },
       choices = {
         { text = "Why do the centaur hate us?", next = "hate" },
-        { text = "Why collect ears?", next = "ears" },
+        { text = "Do you collect the ears for a bounty?", next = "ears" },
         { text = "You must know the clans well by now.", next = "clans" },
-        { text = "Why do they call you Twocuts?", next = "name" },
+        { text = "Twocuts? There must be a story there.", next = "name" },
         { text = "The Earth Mother weeps for this killing.", next = "tauren_f", when = { race = "Tauren" } },
         { text = "Give me a target.", next = "BUSINESS" },
         { text = "I'll be quick, then. Farewell.", next = "END" },
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "Turn them on each other. Fewer of ours die.", next = "BACK", reply = "That's my thinking too, and Gurda's, and if it saves one grunt, I'll call it worth the snake.", fx = { align = { honor = -1 }, opinion = { centaur = "divide" } } },
-        { text = "I'd rather fight them face to face.", next = "BACK", reply = "You'll get your chance, because the centaur don't fight fair, and they'll come at you face to face sometimes.", fx = { align = { honor = 1 }, opinion = { centaur = "war" } } },
+        { text = "I'd rather fight them face to face.", next = "BACK", reply = "Your chance will come, because the centaur don't fight fair, and they'll come at you face to face sometimes.", fx = { align = { honor = 1 }, opinion = { centaur = "war" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

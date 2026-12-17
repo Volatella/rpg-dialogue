@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Not at first, because a soldier likes to see the man next to him, and your lot never stayed where I could see. But one of them cut a troll's throat before it reached my sergeant, and after that I stopped asking where they'd been." } },
       choices = {
         { text = "I'd rather fight where my allies can see me.", next = "BACK", reply = "That's a soldier's thinking, and I respect it. Your lot could use more of it.", fx = { align = { honor = 1 } } },
-        { text = "Results matter more than where anyone was standing.", next = "BACK", reply = "They do, in the end. I'll still raise a glass to the troll-cutter, wherever he went.", fx = { align = { honor = -1 } } },
+        { text = "Results matter more than where anyone was standing.", next = "BACK", reply = "In the end, maybe. I'll still raise a glass to the troll-cutter, wherever he went.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me to fight.", next = "teach", when = { class = "WARRIOR" } },
-        { text = "Why set your students on a drunk?", next = "bartleby" },
+        { text = "You set your students on a drunk? On purpose?", next = "bartleby" },
         { text = "There must be a first lesson you teach.", next = "lesson" },
         { text = "You must miss soldiering.", next = "soldiering" },
         { text = "I've heard the name Marshal Haggard.", next = "haggard",
@@ -228,7 +228,7 @@ P:NPC {
     bartleby_cruel = {
       lines = { { id = "bc_default", text = "He enjoys it more than they do, believe me. He gets his mug back every time, and a free round from me for his trouble, and he wouldn't miss it for the world." } },
       choices = {
-        { text = "A fair arrangement, then.", next = "BACK", reply = "It is, and he'd tell you so himself if you asked. Don't, though; he never stops.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "A fair arrangement, then.", next = "BACK", reply = "Fairer than most, and he'd tell you so himself if you asked. Don't, though; he never stops.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Using a drunk for practice still isn't right.", next = "BACK", reply = "Tell him yourself, and see how he takes it. He'll be the one throwing the first punch.", fx = { align = { light = 1 }, affinity = -1 } },
       },
     },
@@ -264,7 +264,7 @@ P:NPC {
     },
     bg_stance = {
       big = true,
-      lines = { { id = "bgs_default", text = "It does, and it's meant to, because the stance is there to make you slow and hard to shift. You hit softer and you get hit less, and the rage comes off every blow they land on you, so the mud's what's keeping you upright, not dragging you down." } },
+      lines = { { id = "bgs_default", text = "That's the point of it. The stance is there to make you slow and hard to shift. You hit softer and you get hit less, and the rage comes off every blow they land on you, so the mud's what's keeping you upright, not dragging you down." } },
       choices = {
         { text = "Then I'll stand in the mud and let them come.", next = "bg_stance_taunt", fx = { align = { order = 1 } } },
         { text = "I'll keep to battle stance and finish things quick.", next = "BACK", reply = "Quick's grand when it works, and when it doesn't, you'll wish you'd learned to stand. Ask Haggard about his patrol sometime.", fx = { align = { order = -1 } } },
@@ -478,7 +478,7 @@ P:NPC {
         { text = "You look like you've fought before, Bartleby.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "You hit harder than I expected, Bartleby.", next = "bb_bruise", when = { class = "WARRIOR", questDone = TODO_QUEST("Beat Bartleby") } },
         { text = "Do Harry's students ever come back to see you?", next = "bb_students", when = { class = "WARRIOR", minLevel = 20 } },
-        { text = "Why keep beasts away from your end, Bartleby?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "What have you got against beasts at your end, Bartleby?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Does my little companion bother you, Bartleby?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Shall I pray for you, Bartleby?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you really fight a paladin for that mug?", next = "xapala", when = { class = "PALADIN" } },
@@ -547,7 +547,7 @@ P:NPC {
     record_let = {
       lines = { { id = "rl_default", text = "I never! I fight 'em all proper. Only, if they fight well, I give them the mug, because a good fight deserves a reward, and Harry always fills it after." } },
       choices = {
-        { text = "That's decent of you, Bartleby.", next = "BACK", reply = "It is, isn't it? Harry says I'm a soft touch, but a good fight's a good fight.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "That's decent of you, Bartleby.", next = "BACK", reply = "Isn't it, though? Harry says I'm a soft touch, but a good fight's a good fight.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "So you lose for free ale. Clever.", next = "BACK", reply = "Clever? I'd never! Well, maybe a bit clever. Don't tell Harry.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
       },
     },
@@ -632,7 +632,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "That you can turn into a bear and drink like one, mostly, and that night elves are all very tall and very rude. I tell them I've never met a rude elf, though I've met plenty of rude soldiers." } },
       choices = {
         { text = "I'll buy them a round and prove them wrong.", next = "BACK", reply = "Now that's the way to shut them up, love. Buy a round and you'll be everyone's favourite elf.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let them think us rude. It keeps them at a distance.", next = "BACK", reply = "It does, love, but it keeps them talking about you too. Your choice.", fx = { align = { honor = -1 } } },
+        { text = "Let them think us rude. It keeps them at a distance.", next = "BACK", reply = "Keeps them talking about you too, love. Your choice.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -869,7 +869,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "You can, and it'll fill you up and taste of nothing at all, like eating a cloud. A meal cooked properly over a real fire does something for a soldier that no spell's ever managed, and I'll argue that with any archmage." } },
       choices = {
         { text = "Then I'll learn the long way, over a proper fire.", next = "BACK", reply = "Good. You'll find the fire does more than the bread ever did.", fx = { align = { order = 1 } } },
-        { text = "Conjured bread keeps me alive. That's all I need.", next = "BACK", reply = "You'll live, and you'll never taste anything. A sad way to go.", fx = { align = { order = -1 } } },
+        { text = "Conjured bread keeps me alive. That's all I need.", next = "BACK", reply = "Alive, and never tasting a thing. That's a sad way to go, friend.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -929,7 +929,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Sit down and eat. I'm just a cook, and you're just hungry, I'd guess." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Mind the smoke, because those ribs want me back at the grill." },
+        { id = "h_again", text = "Mind the smoke on your way, because those ribs want me back at the grill." },
         { id = "h_again2", text = "The stew needs a stir anyway, so keep talking while it simmers." },
       },
       choices = {
@@ -1039,7 +1039,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I think it remembers how it was treated, because leather from a beast killed badly never sits right, however well I cure it. My old master said that, and I thought he was mad until I'd tanned a thousand hides." } },
+      lines = { { id = "xdruid_default", text = "Leather remembers how it was treated, I'd swear to it, because hide from a beast killed badly never sits right, however well I cure it. My old master said that, and I thought he was mad until I'd tanned a thousand hides." } },
       choices = {
         { text = "Then honour every hide, Simon. The beast gave everything.", next = "BACK", reply = "I will. My master taught me that, and it's the best lesson I ever had.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Leather is leather, Simon. The beast is gone.", next = "BACK", reply = "Gone, aye, but it lives on in the hide, and I'll thank you to remember that while you're wearing it.", fx = { align = { honor = -1 } } },
@@ -1102,7 +1102,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The careful ones do, and they come back, and the ones who don't come in on their second visit with blisters and a much humbler manner. I'd rather fit you properly the first time." } },
       choices = {
         { text = "Then fit me well, Simon. Good preparation is part of duty.", next = "BACK", reply = "There's a knight with sense. Stand still and I'll measure you properly.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little chafing never hurt anyone. I'll manage as I am.", next = "BACK", reply = "You'll be back on your second visit with blisters, and I'll be right here, trying not to say I told you so.", fx = { align = { order = -1 } } },
+        { text = "A little chafing never hurt anyone. I'll manage as I am.", next = "BACK", reply = "Then I'll see you on your second visit, with blisters, and I'll be right here, trying not to say I told you so.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1123,14 +1123,14 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Students leave for adventure halfway through, and you look the adventuring sort. Still, I'll teach you if you'll listen." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a hide soaking." },
+        { id = "h_again", text = "I've a hide soaking, so make it something quick." },
         { id = "h_again2", text = "Leather's soaking, so I'm in no hurry. What's on your mind?" },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS" },
         { text = "Tell me about Randal.", next = "randal" },
         { text = "Do your students stay?", next = "students" },
-        { text = "Why does creaking leather matter so much?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Does a little creak in the leather really matter?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I doubt warriors really wear leather under their armour, Simon.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Choosing a good hide is an art, I'd guess, Simon.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "I'd not have thought the Lamb's crowd came to you often, Simon.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -1204,7 +1204,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If the wind can carry a word, then yes. I'd rather keep my secrets in my own head. You might do the same." } },
       choices = {
-        { text = "Secrets kept well keep everyone safe, Osborne.", next = "BACK", reply = "They do, and you've the makings of a quiet friend. Keep thinking that way.", fx = { align = { order = 1 } } },
+        { text = "Secrets kept well keep everyone safe, Osborne.", next = "BACK", reply = "Kept well, aye, and you've the makings of a quiet friend. Keep thinking that way.", fx = { align = { order = 1 } } },
         { text = "The wind carries truth. Let it blow.", next = "BACK", reply = "Then mind which way it's blowing, because the wind carries lies just as easily.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1256,7 +1256,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd never use my skills to hunt people.", next = "BACK", reply = "Good. Keep it that way, and we'll never have to meet in the dark.", fx = { align = { light = 1 } } },
-        { text = "A hunt's a hunt, beast or man.", next = "BACK", reply = "It is, and you'd be surprised how many hunters end up on my side of the door.", fx = { align = { light = -1 } } },
+        { text = "A hunt's a hunt, beast or man.", next = "BACK", reply = "You'd be surprised how many hunters end up on my side of the door.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1350,7 +1350,7 @@ P:NPC {
       lines = { { id = "d_default", text = "SI:7. The kingdom's eyes and ears, and its knife when it needs one. If you're not meant to be inside, you won't get further than me, and I'm much friendlier than what's past me.",
         fx = { learn = { "si7" } } } },
       choices = {
-        { text = "A kingdom needs its knives.", next = "BACK", reply = "It does, and you're looking at one of them. Good of you to understand.", fx = { align = { order = 1 } } },
+        { text = "A kingdom needs its knives.", next = "BACK", reply = "You're looking at one of them. Good of you to understand.", fx = { align = { order = 1 } } },
         { text = "Knives in the dark make for a frightened kingdom.", next = "BACK", reply = "Maybe so, but a kingdom without them is a kingdom that doesn't wake up. I'll keep mine sharp.", fx = { align = { order = -1 } } },
         { text = "Who runs it?", next = "door_shaw" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1401,11 +1401,11 @@ P:NPC {
     },
     defias_pay = {
       big = true,
-      lines = { { id = "defias_pay_l", text = "They do, at first, in coin they took off a farmer's corpse. VanCleef pays everyone well right up to the day he needs someone to hang for him, and that day always comes." } },
+      lines = { { id = "defias_pay_l", text = "At first, and in coin they took off a farmer's corpse. VanCleef pays everyone well right up to the day he needs someone to hang for him, and that day always comes." } },
       choices = {
-        { text = "Coin is coin, wherever it comes from.", next = "BACK", reply = "It is, until the noose finds you. VanCleef's coin is always heavy that way.", fx = { align = { honor = -2 }, affinity = -1 } },
+        { text = "Coin is coin, wherever it comes from.", next = "BACK", reply = "Right up until the noose finds you. VanCleef's coin is always heavy that way.", fx = { align = { honor = -2 }, affinity = -1 } },
         { text = "I'll not take a dead farmer's coin.", next = "BACK", reply = "Good. That's a better start than most of the lads who walk into Moonbrook.", fx = { affinity = 1, align = { honor = 2 } } },
-        { text = "Why did VanCleef turn?", next = "defias_why" },
+        { text = "What turned VanCleef against the crown?", next = "defias_why" },
       },
     },
     defias_why = {
@@ -1486,7 +1486,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Anyone with coin and a quiet voice. Your spirits needn't approve, but they might keep a secret better than most." } },
       choices = {
         { text = "Poisons have no honour, Jasper. I'll pass.", next = "BACK", reply = "Then pass, and keep your honour. I'll keep my customers.", fx = { align = { honor = 1 } } },
-        { text = "Coin and quiet. That's a fair arrangement.", next = "BACK", reply = "You'll find me very fair, friend. Quiet and coin, and nothing else changes hands.", fx = { align = { honor = -1 } } },
+        { text = "Coin and quiet. That's a fair arrangement.", next = "BACK", reply = "Fair is all I deal in, friend. Quiet and coin, and nothing else changes hands.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1513,7 +1513,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "A distraction that leaves no trace of the arcane behind, which pays handsomely in a city full of wizards. Every guard in the Mage Quarter can smell a spell, but none of them can smell powder once the smoke has cleared." } },
       choices = {
         { text = "I'd rather face my enemies with my own magic.", next = "BACK", reply = "Fair enough, though they'll know you're coming. Your choice, friend.", fx = { align = { honor = 1 } } },
-        { text = "A clean escape is worth any trick, Jasper.", next = "BACK", reply = "It is, and I've a few that'll leave no trace. Come back when you need one.", fx = { align = { honor = -1 } } },
+        { text = "A clean escape is worth any trick, Jasper.", next = "BACK", reply = "Then you'll like what I've got. A few of my tricks leave no trace at all. Come back when you need one.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1590,14 +1590,14 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I know your business already, more or less. Do you need anything for your blades, or are your spirits enough?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? Softly, please." },
+        { id = "h_again", text = "Still here? Keep your voice down, then; the walls in this alley have ears." },
         { id = "h_again2", text = "Yes? Lower your voice." },
       },
       choices = {
         { text = "Let me see your wares.", next = "BUSINESS" },
         { text = "You seem to know a lot about Moonbrook.", next = "moonbrook", when = { any = { { questActive = TODO_QUEST("Detonation at a Distance") }, { questDone = TODO_QUEST("Detonation at a Distance") } } } },
         { text = "I'd guess a shady dealer sells all sorts.", next = "wares" },
-        { text = "Why keep quiet from my elf friend?", next = "alba",
+        { text = "There must be a reason my elf friend can't know.", next = "alba",
           when = { any = { { questActive = TODO_QUEST("Detonation at a Distance") }, { questDone = TODO_QUEST("Detonation at a Distance") } } } },
         { text = "Want a gnome to look over that powder?", next = "gnome", when = { race = "Gnome" } },
         { text = "I doubt SI:7 knows where your stock comes from.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

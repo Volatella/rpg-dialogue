@@ -56,7 +56,7 @@ P:NPC {
         { id = "h_again2", text = "The thing downstairs is quiet for now, and I'd like to enjoy it." },
       },
       choices = {
-        { text = "Why teach from Ratchet, of all places?", next = "why_ratchet" },
+        { text = "Of all places, you teach from Ratchet?", next = "why_ratchet" },
         { text = "What do you teach, exactly?", next = "teach" },
         { text = "The goblins can't know what you are.", next = "goblins" },
         { text = "Gakin the Darkbinder sent me. He says you know things.", next = "gakin", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you survive it?", next = "felhunter2" },
-        { text = "Why bind something that eats magic?", next = "felhunter3" },
+        { text = "What good is a demon that eats magic?", next = "felhunter3" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -289,7 +289,7 @@ P:NPC {
         { id = "h_again", text = "Talk's free and the stew's two silver, pal, so pick wisely." },
       },
       choices = {
-        { text = "Ratchet's a good port for everyone.", next = "BACK", reply = "It is, friend! Neutral and proud.", fx = { align = { order = 1 } } },
+        { text = "Ratchet's a good port for everyone.", next = "BACK", reply = "Neutral and proud, friend! Gazlowe'd kiss you for that.", fx = { align = { order = 1 } } },
         { text = "Ratchet's just a goblin den of thieves.", next = "BACK", reply = "Then go elsewhere, pal.", fx = { align = { order = -1 } } },
         { text = "I drowned out there, Wiley. It wasn't pleasant.", next = "dd_drowned", when = { deathCause = "drowning" } },
         { text = "Who stays at your inn?", next = "guests" },
@@ -559,7 +559,7 @@ P:NPC {
         { id = "h_again", text = "Make it quick, pal, because the tide's bringing in a shipment." },
       },
       choices = {
-        { text = "Good armor keeps a traveler alive.", next = "BACK", reply = "It does, pal. You get it.", fx = { align = { order = 1 } } },
+        { text = "Good armor keeps a traveler alive.", next = "BACK", reply = "Alive and payin', pal. That's my favourite kind of customer.", fx = { align = { order = 1 } } },
         { text = "Armor's too heavy to bother with.", next = "BACK", reply = "Then die light.", fx = { align = { order = -1 } } },
         { text = "Where does your armor come from?", next = "source" },
         { text = "What sells best in Ratchet?", next = "sells" },
@@ -628,7 +628,7 @@ P:NPC {
     booty = {
       lines = { { id = "bo_default", fx = { learn = { "booty_bay" } }, text = "Booty Bay, pal, down in Stranglethorn, where the Bloodsail pirates and the Baron's men fight over the harbor and an armorer never runs out of customers. I hammered dents for six years under Baron Revilgaz's flag, and every one of 'em was in somebody I'd met." } },
       choices = {
-        { text = "Why leave a place with that much business?", next = "booty_leave" },
+        { text = "You'd leave a place with that much business?", next = "booty_leave" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -692,9 +692,9 @@ P:NPC {
         { id = "h_again", text = "Anything else, chum? I've got a whole crate of candles that need a good home." },
       },
       choices = {
-        { text = "Rope is always useful.", next = "BACK", reply = "It is, pal! You get it.", fx = { align = { order = 1 } } },
+        { text = "Rope is always useful.", next = "BACK", reply = "Always! Ya can't have too much rope, pal.", fx = { align = { order = 1 } } },
         { text = "Nobody needs that much rope.", next = "BACK", reply = "You'll see. Pay up.", fx = { align = { order = -1 } } },
-        { text = "Why so much rope?", next = "rope" },
+        { text = "Who buys this much rope?", next = "rope" },
         { text = "What do travellers forget most?", next = "forget" },
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "What really happens to rope in the Wailing Caverns?", next = "caverns" },
@@ -823,7 +823,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Kilxx, fish and fishing, fresh off the boat or fresh off my own line, and you can tell which by the price. So do you fish, pal, or are you just hungry?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? The fish ain't getting any fresher while we talk, pal." },
+        { id = "h_again", text = "The fish ain't getting any fresher while we talk, pal." },
       },
       choices = {
         { text = "Fresh fish is worth paying for.", next = "BACK", reply = "Fresh off the pier this morning, and no crocolisk got it first. That's worth a silver.", fx = { align = { honor = 1 } } },
@@ -970,7 +970,7 @@ P:NPC {
         { id = "h_again", text = "Mind your elbows on the way round, sweetheart, and tell me what you need." },
       },
       choices = {
-        { text = "Careful handling keeps everyone safe.", next = "BACK", reply = "It does, sweetheart. You get it.", fx = { align = { order = 1 } } },
+        { text = "Careful handling keeps everyone safe.", next = "BACK", reply = "Safe and in one piece, sweetheart. You get it.", fx = { align = { order = 1 } } },
         { text = "A little danger makes things exciting.", next = "BACK", reply = "Not in my shop.", fx = { align = { order = -1 } } },
         { text = "Your neighbours must hate the explosions.", next = "neighbours" },
         { text = "Who buys engineering supplies out here?", next = "buyers" },

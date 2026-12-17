@@ -139,7 +139,7 @@ P:NPC {
         { text = "What did the King say?", next = "king", when = { questDone = TODO_QUEST("Sara Balloo's Plea") } },
         { text = "Would you like me to pray with you?", next = "pray", when = { class = "PRIEST" } },
         { text = "I'm a soldier too, Sara.", next = "soldier", when = { class = { "WARRIOR", "PALADIN" } } },
-        { text = "Why would a rogue hear news of Dun Modr first?", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Sully Balloo's Letter") }, class = "ROGUE", faction = "Alliance" } },
+        { text = "What makes you think a rogue would hear news first?", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Sully Balloo's Letter") }, class = "ROGUE", faction = "Alliance" } },
         { text = "Can't the post carry your letter to Dun Modr?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Sully Balloo's Letter") }, class = "MAGE", faction = "Alliance" } },
         { text = "Is your Sully a warrior too, Sara?", next = "xwarcl", when = { ["not"] = { questDone = TODO_QUEST("Sully Balloo's Letter") }, class = "WARRIOR", faction = "Alliance" } },
         { text = "What news would you want me to bring from Dun Modr?", next = "xhuntcl", when = { ["not"] = { questDone = TODO_QUEST("Sully Balloo's Letter") }, class = "HUNTER", faction = "Alliance" } },
@@ -206,7 +206,7 @@ P:NPC {
     },
     days_wait = {
       lines = {
-        { id = "dw_default", text = "It is, an' everyone in the Military Ward knows it. Every other door on this street has someone waitin' behind it, an' we nod tae each other in the mornin' an' don't say a word." },
+        { id = "dw_default", text = "Everyone in the Military Ward knows it. Every other door on this street has someone waitin' behind it, an' we nod tae each other in the mornin' an' don't say a word." },
       },
       choices = {
         { text = "Families like yours carry this war too.", next = "BACK", reply = "Thank ye for seein' it, for most folk only see the soldiers, an' they forget about the ones countin' the days at home.", fx = { align = { order = -1 }, affinity = 2 } },
@@ -607,10 +607,10 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think any crutch makes a fighter lazy, whether it's a shield, a spell or a talking rock. That said, I've no data on shamans, and a gnome without data is a gnome with an opinion, which is a dangerous thing. Come and spar with me sometime and I'll collect some." } },
+      lines = { { id = "xdsham_default", text = "Any crutch makes a fighter lazy, whether it's a shield, a spell or a talking rock. That said, I've no data on shamans, and a gnome without data is a gnome with an opinion, which is a dangerous thing. Come and spar with me sometime and I'll collect some." } },
       choices = {
         { text = "Real skill comes from drills and repetition, not shortcuts.", next = "BACK", reply = "Correct, and drill seven-B exists precisely to remove shortcuts from a fighter's habits.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a gadget can do the fighting for you, use the gadget.", next = "BACK", reply = "You'll fight exactly as well as the gadget, which in Gnomeregan turned out to be not nearly well enough.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If a gadget can do the fighting for you, use the gadget.", next = "BACK", reply = "A fighter who does that fights exactly as well as the gadget, which in Gnomeregan turned out to be not nearly well enough.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll spar with you. Discipline should serve the gift.", next = "BACK", reply = "Splendid, I'll fetch my notebook and a spare helmet, and we'll find out together exactly where the gift ends and the crutch begins.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements aren't a crutch, Bilban. They're my strength.", next = "BACK", reply = "Then I'd very much like to measure that strength, so do stop by the yard, and I'll bring the calipers and a fire bucket.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -682,7 +682,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep training. Show me the footwork.", next = "BACK", reply = "Excellent! Come back between battles, and we'll correct the left foot first. It's always the left foot.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Winning is the lesson. The footwork takes care of itself.", next = "BACK", reply = "Spoken like a warrior who's been lucky. I'll be here when the luck runs out.", fx = { align = { order = -1 } } },
+        { text = "Winning is the lesson. The footwork takes care of itself.", next = "BACK", reply = "That's a lucky warrior talkin'. I'll be here when the luck runs out.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Bilban.", next = "BACK" },
       },
     },
@@ -723,7 +723,7 @@ P:NPC {
         { text = "Whirlwind looks like madness to me.", next = "bb_whirl", when = { class = "WARRIOR", minLevel = 30 } },
         { text = "Should gnome warriors be retaking Gnomeregan?", next = "bb_gnomeregan", when = { race = "Gnome", class = "WARRIOR" } },
         { text = "Kelstrum says your diagrams are rubbish.", next = "bb_kelstrum", when = { race = "Dwarf", class = "WARRIOR" } },
-        { text = "Why not engineering, like the rest of us?", next = "gnome", when = { race = "Gnome", ["not"] = { class = "WARRIOR" } } },
+        { text = "You chose the blade over engineering?", next = "gnome", when = { race = "Gnome", ["not"] = { class = "WARRIOR" } } },
         { text = "Why would a rogue climb your training dummies?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Has anything you couldn't explain ever wrecked your machines, Bilban?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "How would you calibrate a hunter, Bilban?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -887,7 +887,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, an' I've no explanation for it. A wolf'll lie down at a shaman's feet the way it does at a hunter's, an' the hunters dinnae like it one bit. I tell them the beasts know who respects the wild, an' that's no' always the one holdin' the leash." } },
+      lines = { { id = "xdsham_default", text = "Wolves seem tae think so, an' I've no explanation for it. A wolf'll lie down at a shaman's feet the way it does at a hunter's, an' the hunters dinnae like it one bit. I tell them the beasts know who respects the wild, an' that's no' always the one holdin' the leash." } },
       choices = {
         { text = "A hunter should kill clean and waste nothing of the beast.", next = "BACK", reply = "That's the hunter's whole creed, an' Grif Wildheart would tell ye the same in Kharanos.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A trophy's a trophy. Take the head and leave the rest.", next = "BACK", reply = "Then ye're no hunter, just a butcher wi' a bow, an' the wolves will know it before I do.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -919,7 +919,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Twice, an' the second time the wolf never quite forgave anyone. Ye've power enough tae change a creature's shape, an' I'd thank ye tae save it for the Frostmane." } },
       choices = {
         { text = "I'll save my spells for the enemy, Daera.", next = "BACK", reply = "Thank ye, for the wolves in my yard have long memories, an' they'll thank ye too, in their own way, by no' biting ye.", fx = { align = { honor = 1 } } },
-        { text = "A sheep's harmless enough. It wears off.", next = "BACK", reply = "It does, but the wolf doesnae forget, an' it'll bite the next mage it sees, so keep yer sheep tae yerself, if ye please.", fx = { align = { honor = -1 } } },
+        { text = "A sheep's harmless enough. It wears off.", next = "BACK", reply = "The wool wears off, but the wolf doesnae forget, an' it'll bite the next mage it sees, so keep yer sheep tae yerself, if ye please.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1052,7 +1052,7 @@ P:NPC {
         { id = "hpf_have", when = { minLevel = 30 }, text = "Ye'll have it by now, an' I hope ye've learned tae use it before the healer's down an' no' after. Drop, wait for the beast tae lose interest, an' then stand up an' lay a trap where it'll walk." },
       },
       choices = {
-        { text = "A good trick is worth more than pride.", next = "BACK", reply = "Spoken like a hunter. The warriors in the next hall would choke on that, but they're no' the ones still breathin' at the end.", fx = { align = { honor = -1 } } },
+        { text = "A good trick is worth more than pride.", next = "BACK", reply = "Every hunter knows that. The warriors in the next hall would choke on it, but they're no' the ones still breathin' at the end.", fx = { align = { honor = -1 } } },
         { text = "I'll stand and fight, whatever it costs.", next = "BACK", reply = "Then stand, an' I'll be sorry tae lose ye. There's nae shame in livin', whatever Kelv says next door.", fx = { align = { honor = 1 } } },
         { text = "Something else on the road.", next = "BACK" },
       },

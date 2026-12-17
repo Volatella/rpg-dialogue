@@ -34,7 +34,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The good ones do. A shaman with a greatsword would be a sight. Come back and I'll find you one." } },
       choices = {
-        { text = "A weapon merchant should tell the buyer if a blade's too heavy.", next = "BACK", reply = "I do, friend, though I'll still sell it to them if they insist.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A weapon merchant should tell the buyer if a blade's too heavy.", next = "BACK", reply = "Course I tell them, friend, though I'll still sell it to them if they insist.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the heaviest sword to the weakest recruit; it costs more.", next = "BACK", reply = "And then he drops it in the first fight, and some orc picks it up and uses it on him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A good weapon earns its place in battle. I'll look.", next = "BACK", reply = "That's the spirit! I've a two-hander in the back that'd look grand next to your totems.", fx = { align = { honor = 1 } } },
         { text = "Greatswords are slow. I'll stick with my axe.", next = "BACK", reply = "Slow, aye, but when it lands, nobody's getting up. Still, a good axe is a fine choice.", fx = { align = { honor = -1 } } },
@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Once, a Defias lad who got it as far as the door and then couldn't lift it over the step. The Watch found him sitting on it in the street, too proud to leave it and too tired to carry it." } },
       choices = {
         { text = "Poor lad. I hope the Watch went easy on him.", next = "BACK", reply = "They did, mostly, and I'll admit I laughed. He bought a dagger from me a month later.", fx = { align = { light = 1 } } },
-        { text = "The Stockade's full of fools like that, and rightly so.", next = "BACK", reply = "It is, and some of them are my customers. I'll not complain about the Stockade's business.", fx = { align = { light = -1 } } },
+        { text = "The Stockade's full of fools like that, and rightly so.", next = "BACK", reply = "Full and getting fuller, and some of them are my customers. I'll not complain about the Stockade's business.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Strength, mostly, and the sense to know when not to swing. I've sold greatswords to fools who cut down their own banners, so I look for buyers who think first." } },
       choices = {
         { text = "Strength without restraint is no strength at all.", next = "BACK", reply = "That's the wisest thing anyone's said in this shop all week. Pick something heavy.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "In battle there's no time to think. Swing hard and true.", next = "BACK", reply = "Spoken like a true greatsword fighter. Just mind your own banner.", fx = { align = { order = -1 } } },
+        { text = "In battle there's no time to think. Swing hard and true.", next = "BACK", reply = "Greatsword talk, that. Swing hard all you like, but mind your own banner.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -133,7 +133,7 @@ P:NPC {
         { text = "I sold my sword arm in Stromgarde for years.", next = "xsellsword", when = { origin = "human_stromgarde_sellsword" } },
         { text = "The heaviest thing I ever swung was a Westfall scythe.", next = "xfarmhand", when = { origin = "human_westfall_farmhand" } },
         { text = "Has anyone ever tried to steal a greatsword?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why choose a two-handed weapon, Gerik?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "What draws you to a two-handed weapon, Gerik?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "I doubt hunters have much use for polearms, Gerik.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Would a greatsword serve someone who lets others do the fighting?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Shall I bless your greatswords, Gerik?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -185,7 +185,7 @@ P:NPC {
     finest = {
       lines = { { id = "f_default", text = "That one, over the counter, the claymore with the blue steel. Dwarven work from Ironforge, heavier than anything else in the shop, and four strong men have tried it and put it down again with a polite cough." } },
       choices = {
-        { text = "Why keep a sword nobody can swing?", next = "finest_story" },
+        { text = "What's the use of a sword nobody can swing?", next = "finest_story" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -267,7 +267,7 @@ P:NPC {
       },
     },
     xguard = {
-      lines = { { id = "xg_default", text = "You'll have carried one of my halberds on the gate, I'd wager, because the barracks buys them from me by the dozen. Heavy on a long watch, aren't they? Every guard says so, and every guard comes back for another." } },
+      lines = { { id = "xg_default", text = "I'd wager you've carried one of my halberds on the gate, because the barracks buys them from me by the dozen. Heavy on a long watch, aren't they? Every guard says so, and every guard comes back for another." } },
       choices = {
         { text = "Heavy as sin. I'd not have traded it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -329,7 +329,7 @@ P:NPC {
       choices = {
         { text = "A skinner learns by working every hide, clean and proper.", next = "BACK", reply = "That's the only way, and I'll not teach any other, so don't ask.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hack the hide off any way you can; it sells the same.", next = "BACK", reply = "It sells for half, and the tanner curses you for it, and so do I.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Take only what you need, Maris. Respect the beast.", next = "BACK", reply = "I do, love. Nothing's wasted in my shop, and nothing's taken for sport.", fx = { align = { honor = 1 } } },
+        { text = "Take only what you need, Maris. Respect the beast.", next = "BACK", reply = "Always, love. Nothing's wasted in my shop, and nothing's taken for sport.", fx = { align = { honor = 1 } } },
         { text = "Leather's leather. The spirits can deal with it.", next = "BACK", reply = "I say the same, though I'd mind the spirits when you say it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -398,7 +398,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not the work, no, because the beast's already dead and wasting it would be worse. It's the hunters who kill for sport I can't abide, and I'll tell them so to their faces." } },
       choices = {
-        { text = "Every life deserves respect, even a beast's.", next = "BACK", reply = "It does, and I'll say it to anyone who'll listen. Waste nothing, kill nothing for sport.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every life deserves respect, even a beast's.", next = "BACK", reply = "I'll say that to anyone who'll listen. Waste nothing, kill nothing for sport.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast is meat and hide. There's no sin in sport.", next = "BACK", reply = "I'll not say a word, but you'll read it plain on my face. I'd rather not teach you, all the same.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -433,14 +433,14 @@ P:NPC {
       },
       choices = {
         { text = "Teach me skinning.", next = "BUSINESS" },
-        { text = "Why don't you get many skinners?", next = "why" },
+        { text = "You don't get many skinners, then?", next = "why" },
         { text = "I'd welcome some advice for a beginner.", next = "advice" },
         { text = "Skinning can't be so different from my trade.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Why can't I skin something I've burned?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "A warrior hardly needs to learn skinning, Maris.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Good skinning takes a knack, I'd guess, Maris.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Does skinning ever trouble you, Maris?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why should a paladin learn skinning, Maris?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Does a paladin need to learn skinning, Maris?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Would you skin a beast I'd asked you to leave whole, Maris?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Would skinning be any use to someone like me, Maris?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do shamans skin the animals they hunt, Maris?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -458,7 +458,7 @@ P:NPC {
       lines = { { id = "w2_default", text = "Then they shouldn't wear it so proudly. Someone has to do the dirty part of every trade, and I'd like a little respect for it." } },
       choices = {
         { text = "You're right, and honest work deserves respect.", next = "BACK", reply = "Thank you, love. That's more than most of my customers have said in a year.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "People pay so they don't have to see it.", next = "BACK", reply = "They do, and they never think twice about it. I'd still like a nod now and then.", fx = { align = { honor = -1 } } },
+        { text = "People pay so they don't have to see it.", next = "BACK", reply = "Never think twice about it, either. I'd still like a nod now and then.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -568,8 +568,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I do give, I just don't do it at the counter, because then every customer wants a sad story and a lower price. The Cathedral gets a share of my profits every month, and nobody needs to know about it." } },
       choices = {
-        { text = "Quiet charity is the truest kind, Jillian.", next = "BACK", reply = "It is, and it's the only kind I've ever practised. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Charity's only worth doing if people see it done.", next = "BACK", reply = "You'll see none from me, and you'll think me hard. I can live with that.", fx = { align = { light = -1 } } },
+        { text = "Quiet charity is the truest kind, Jillian.", next = "BACK", reply = "The only kind I've ever practised, truth be told. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Charity's only worth doing if people see it done.", next = "BACK", reply = "Mine goes unseen, so you'll think me hard. I can live with that.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -617,7 +617,7 @@ P:NPC {
         { text = "Warriors can't use much leather, Jillian.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "How much salt does a hunter need, Jillian?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the Lamb's cellar folk buy much from you, Jillian?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why won't you give charity at the counter, Jillian?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "You won't give charity at the counter, Jillian?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you think paladins are honest, Jillian?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does a mage need anything from a leather shop, Jillian?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you ever bend your prices, Jillian?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -857,7 +857,7 @@ P:NPC {
       },
       choices = {
         { text = "Always carry more than I need. I'll buy the big quiver.", next = "BACK", reply = "There's a smart hunter. Twice the arrows, half the trouble.", fx = { align = { order = 1 } } },
-        { text = "I travel light. I'll make do with less.", next = "BACK", reply = "You'll run out halfway through the wolves. I'll be here when you come back for more.", fx = { align = { order = -1 } } },
+        { text = "I travel light. I'll make do with less.", next = "BACK", reply = "Light packs run empty halfway through the wolves. I'll be here when you come back for more.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -865,7 +865,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Clean water, extra linen and their own supper, because they're always thinking of everyone else first. I've sold a hundred bags to priests, and I've never seen one packed with anything for themselves." } },
       choices = {
-        { text = "Caring for others first is part of the calling.", next = "BACK", reply = "It is, and I'm proud to sell to them. I just wish they'd eat their own suppers.", fx = { align = { light = 1 } } },
+        { text = "Caring for others first is part of the calling.", next = "BACK", reply = "Part of it, and I'm proud to sell to them. I just wish they'd eat their own suppers.", fx = { align = { light = 1 } } },
         { text = "You're right. A healer who starves heals no one.", next = "BACK", reply = "Exactly! That's what I keep telling them, and they keep giving theirs away.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -902,7 +902,7 @@ P:NPC {
         { text = "Show me your bags.", next = "BUSINESS" },
         { text = "People have left all sorts behind, I expect.", next = "left" },
         { text = "I'd guess there's a trick to a good bag.", next = "good" },
-        { text = "Why should a rogue worry about a rattling bag?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Is a rattling bag really such a danger to a rogue?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I could carry everything with a spell.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Warriors must forget to carry something, Alyssa.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "How big a quiver should a hunter carry, Alyssa?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -1035,7 +1035,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Goretusk liver, if you can stand the smell while it's cooking, and Elwynn boar for everything else. Your {pet} looks well fed, I'm glad to see. Some hunters give their beasts the scraps; you've given it the good cuts, I can tell." },
       },
       choices = {
-        { text = "My pet eats as well as I do. It's earned it.", next = "BACK", reply = "Spoken like a true hunter, my friend. I'll write you the goretusk recipe.", fx = { align = { light = 1 } } },
+        { text = "My pet eats as well as I do. It's earned it.", next = "BACK", reply = "Good! A fed pet's a loyal pet, my friend. I'll write you the goretusk recipe.", fx = { align = { light = 1 } } },
         { text = "Scraps are good enough for a beast.", next = "BACK", reply = "Scraps, my friend? The beast saves your life; give it a proper supper.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1085,7 +1085,7 @@ P:NPC {
         { text = "Some recipe must need a mage's flame.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "A warrior on the march needs simple food, Kendor.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Which game makes the best dish, Kendor?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why would you want to cook for my little companion, Kendor?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "You'd truly cook for my little companion, Kendor?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Is there really a secret Cathedral bread recipe, Kendor?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What did the Silver Hand eat in the old days, Kendor?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Why can't anyone in Stormwind make moonberry juice, Kendor?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },

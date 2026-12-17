@@ -183,7 +183,7 @@ P:NPC {
         { id = "bn_gnome", when = { race = "Gnome" }, text = "He bought me as salvage and sold me back to myself at a profit, and then he hired me. I expect a gnome finds that sort of thing appalling, but it kept me fed for three years, and that's more than Stormwind ever did." },
       },
       choices = {
-        { text = "A hard bargain, but he kept it. That deserves respect.", next = "BACK", reply = "It does, and I've come to give it, though it took me a few years to stop grinding my teeth. In this town a kept bargain is rarer than a straight pier.", fx = { align = { honor = 1 } } },
+        { text = "A hard bargain, but he kept it. That deserves respect.", next = "BACK", reply = "I've come to give it, though it took me a few years to stop grinding my teeth. In this town a kept bargain is rarer than a straight pier.", fx = { align = { honor = 1 } } },
         { text = "Clever. I'd have done the same in his place.", next = "BACK", reply = "I expect you would, and I expect he'd hire you too. Just remember I'm the one who witnesses your bargains, so be fair with me.", fx = { align = { honor = -1 } } },
         { text = "Does he ever need you as a witness?", next = "baron_ledger" },
       },
@@ -242,7 +242,7 @@ P:NPC {
       lines = { { id = "prr_default", text = "They want this cove back, and they've never forgiven the Baron for building a town where they meant to build a graveyard. Some of their crews are pressed men, though, taken off merchant ships the same as I was, only nobody paid their fee." } },
       choices = {
         { text = "Then the pressed men deserve mercy if they surrender.", next = "BACK", reply = "I'd stand witness to that surrender gladly, and I've seen a few. A pressed man on his knees is still a Stormwind boy who never wanted the sash.", fx = { align = { light = 1 }, learn = { "bloodsail" } } },
-        { text = "A red sash is a red sash. Sink them all.", next = "BACK", reply = "You'll find plenty in this town who'd drink to that. I've seen too many faces under those sashes to raise the cup with them, though.", fx = { align = { light = -1 }, learn = { "bloodsail" } } },
+        { text = "A red sash is a red sash. Sink them all.", next = "BACK", reply = "Plenty in this town would drink to that. I've seen too many faces under those sashes to raise the cup with them, though.", fx = { align = { light = -1 }, learn = { "bloodsail" } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
       },
     },
@@ -337,7 +337,7 @@ P:NPC {
       big = true,
       lines = { { id = "xw_default", text = "Every week, near enough, out at the end of the pier where the Bruisers can watch and nobody bleeds on the cargo. First blood or first one in the water, that's the rule, and I've seen a big man lose to a small one because the big one forgot to agree on which." } },
       choices = {
-        { text = "Rules make a duel worth winning.", next = "BACK", reply = "They do, because a win that's witnessed is a win that sticks. Half the men I've watched on that pier wanted the story more than the purse.", fx = { align = { order = 1 } } },
+        { text = "Rules make a duel worth winning.", next = "BACK", reply = "A win that's witnessed is a win that sticks. Half the men I've watched on that pier wanted the story more than the purse.", fx = { align = { order = 1 } } },
         { text = "Rules are for people who can't win without them.", next = "BACK", reply = "I'd wager you've never seen the Bruisers enforce them. Rules are for anyone who wants to walk off the pier instead of floating off it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

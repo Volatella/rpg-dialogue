@@ -339,7 +339,7 @@ P:NPC {
       },
     },
     gt_cast = {
-      lines = { { id = "gtc_default", text = "I've said the same, louder than I should have, and it's part of why I'm out here instead of on the bluff. You'll find others who agree with us, and a few who'd report you for saying it." } },
+      lines = { { id = "gtc_default", text = "I've said as much myself, louder than I should have, and it's part of why I'm out here instead of on the bluff. You'll find others who agree with us, and a few who'd report you for saying it." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gt_patient = {
@@ -425,7 +425,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you hold your ground when the ground is hard to hold, {name}. On Sun Rock that is the only praise that matters, and I give it to few." },
+      { id = "rg_1", text = "You hold your ground when the ground is hard to hold, {name}. On Sun Rock that is the only praise that matters, and I give it to few." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have bled for this rock beside my braves, and the stones remember blood that is freely given. So do I." },
       { id = "rg_3", when = { fondness = "values" }, text = "You are brave without being foolish and loyal without being blind. Cairne sent me here to find such tauren, and I found you instead." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word in a place where the Venture Company buys and sells it by the crate. Stonetalon needs more like you, {class}, and fewer of everyone else." },
@@ -663,7 +663,7 @@ P:NPC {
           reply = "That's how I'd want it done, if it were mine to do. The Charred Vale burned before its time, and I'm calling it back too, one shoot at a time.",
           fx = { affinity = 1, align = { order = 1 }, opinion = { druids = "balance" } } },
         { text = "If I can bring someone back, the cycle can wait.", next = "BACK",
-          reply = "Spoken like someone who's lost people, and I won't argue with that grief. Just remember the ashes in the Vale fed these shoots, and something has to feed the next ones.",
+          reply = "You've lost people, I think, and I won't argue with that grief. Just remember the ashes in the Vale fed these shoots, and something has to feed the next ones.",
           fx = { align = { order = -1 } } },
         { text = "Is that why you planted here, in the burned ground?", next = "d_cycle2" },
       },
@@ -677,7 +677,7 @@ P:NPC {
         { id = "ne_default", text = "Not with their hands, though I think some of them would like to. The Circle's elves on the Peak want the same living mountain I want, but their Sentinels watch the ridge, and when a Sun Rock brave walks too far up the path he comes home with an arrow in his shoulder and a warning in his ears." },
       },
       choices = {
-        { text = "Why do they shoot at tauren who mean no harm?", next = "ne_tammra_why" },
+        { text = "Do they really shoot at tauren who mean no harm?", next = "ne_tammra_why" },
         { text = "You'd plant beside them, if they let you?", next = "ne_tammra_plant" },
         { text = "Let me take this another way, Tammra.", next = "BACK" },
       },
@@ -749,7 +749,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     gb_wait = {
-      lines = { { id = "gbw_default", text = "I tell myself so every morning, and it helps to hear a druid say it back to me. Thank you, friend." } },
+      lines = { { id = "gbw_default", text = "Hearing a druid say it back to me helps more than you know. Thank you, friend." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     why = {
@@ -875,7 +875,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Stand between me and their claws while I work, and don't ask too many questions about what I'm working on. The druids hate anything arcane, so they'll come for me first, and you'll get your chance to swing." } },
       choices = {
-        { text = "I'll guard you, but I want to know what you're doing.", next = "BACK", reply = "You'll know what you need to know, and not one word more. Guard me well, and I'll make it worth your while.", fx = { align = { order = 1 } } },
+        { text = "I'll guard you, but I want to know what you're doing.", next = "BACK", reply = "What you need to know, you'll know, and not one word more. Guard me well, and I'll make it worth your while.", fx = { align = { order = 1 } } },
         { text = "I'll guard you. Your business is your own.", next = "BACK", reply = "Now that's the kind of help I like. Stand between me and the claws, and keep your eyes on the trees.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Braelyn.", next = "BACK" },
       },
@@ -925,7 +925,7 @@ P:NPC {
         { id = "h_again2", text = "Questions cost me nothing, though answers might cost you." },
       },
       choices = {
-        { text = "Why do you hate the druids?", next = "hate" },
+        { text = "What's your quarrel with the druids?", next = "hate" },
         { text = "What's wrong with the magic here?", next = "magic" },
         { text = "What brought you to these mountains?", next = "master" },
         { text = "I'm a mage. I feel it too.", next = "mage", when = { class = "MAGE" } },
@@ -1438,7 +1438,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Only what travellers carry up the mountain, and none of it is good, because the Venture Company burns faster than the tauren can plant. I sometimes wonder whether Orgrimmar even knows, or whether anyone there cares." } },
       choices = {
         { text = "The Warchief will act once Sun Rock asks him plainly.", next = "BACK", reply = "I hope you're right, and I hope someone asks him soon. The vale doesn't have many seasons left to wait.", fx = { align = { order = 1 } } },
-        { text = "Orgrimmar is far away. We'll defend the vale ourselves.", next = "BACK", reply = "Maggran says so, and the braves agree with him. Orgrimmar is very far from the smoke.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Orgrimmar is far away. We'll defend the vale ourselves.", next = "BACK", reply = "Far away, and very far from the smoke. The braves would sooner hold the vale themselves anyway.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1486,7 +1486,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, and I can see the forest on you, leaves and all. Boots off, sit down, and tell me what's been happening down in the Charred Vale." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The fire's warm and the stew's hot, so sit and tell me a story with some blood in it." },
+        { id = "h_again", text = "The fire's warm and the stew's hot, so sit and tell me a story with some blood in it." },
         { id = "h_again2", text = "Sit a while longer if you like. Nobody hurries on the rock, and a warrior who rests fights better." },
       },
       choices = {
@@ -1624,7 +1624,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, little one, and so do the goblins' saws. The earth's spirits were here before any banner, so tell them, if you can, that not all of us have forgotten them." } },
+      lines = { { id = "xdsham_default", text = "Them and the goblins' saws both, little one. The earth's spirits were here before any banner, so tell them, if you can, that not all of us have forgotten them." } },
       choices = {
         { text = "I'll tell it, Keeper, and help the forest heal.", next = "BACK", reply = "Then the earth will hear you, little one, and it will remember. Go to Tammra on Sun Rock; she has more seeds than hands.", fx = { align = { light = 1 } } },
         { text = "The goblins will pay for those fires, in full.", next = "BACK", reply = "They will, little one, though I hope the paying leaves less ash than the fires did. Let justice be swift and the vale be spared.", fx = { align = { light = -1 } } },
@@ -1699,7 +1699,7 @@ P:NPC {
       },
       choices = {
         { text = "The Circle should be one, whatever its races.", next = "BACK", reply = "That is my hope too, little one, and Malfurion's, I think. Hamuul's tauren have already proved it can be done.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "My people walk their own path, Keeper.", next = "BACK", reply = "They do, little one, and they walk it well. The Earth Mother and the forest are not so far apart.", fx = { align = { order = -1 } } },
+        { text = "My people walk their own path, Keeper.", next = "BACK", reply = "They walk it well, little one. The Earth Mother and the forest are not so far apart.", fx = { align = { order = -1 } } },
       },
     },
     sky_al = {
@@ -1855,7 +1855,7 @@ P:NPC {
       },
     },
     fo_drive = {
-      lines = { { id = "fod_default", text = "Spoken like a Sentinel, and the Sentinels will thank you. I only hope you have the patience to keep driving, for the orcs are as stubborn as the stone they build with." } },
+      lines = { { id = "fod_default", text = "The Sentinels will thank you for that. I only hope you have the patience to keep driving, for the orcs are as stubborn as the stone they build with." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     fo_need = {
@@ -1951,16 +1951,16 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not in words, but the wind changes when the fires burn below, and I've learned to read it like a letter. You'd read it better than I do, I'd guess." } },
       choices = {
-        { text = "Trust the wind, Faralia. It knows more than we do.", next = "BACK", reply = "It does, and I'll trust it as long as it keeps telling me true. Tonight it smells of rain, which is a mercy.", fx = { align = { order = -1 } } },
+        { text = "Trust the wind, Faralia. It knows more than we do.", next = "BACK", reply = "I'll trust it as long as it keeps telling me true. Tonight it smells of rain, which is a mercy.", fx = { align = { order = -1 } } },
         { text = "Trust the Sentinels' scouts, not the wind.", next = "BACK", reply = "I trust them too, but they can't be everywhere at once. The wind reaches places the scouts can't.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "They are, though they speak of it quietly, because the Venture Company's smoke rises up the valley and they can taste it in the morning mist. Some of them want to go down and fight, but the elders say the peak must be kept first." } },
+      lines = { { id = "xdruid_default", text = "Troubled, though they speak of it quietly, because the Venture Company's smoke rises up the valley and they can taste it in the morning mist. Some of them want to go down and fight, but the elders say the peak must be kept first." } },
       choices = {
-        { text = "The elders are right. The grove must be guarded first.", next = "BACK", reply = "They are, and I'll not argue with the elders. If the grove falls, there's nothing up here worth keeping an inn for.", fx = { align = { order = 1 } } },
+        { text = "The elders are right. The grove must be guarded first.", next = "BACK", reply = "I'll not argue with the elders. If the grove falls, there's nothing up here worth keeping an inn for.", fx = { align = { order = 1 } } },
         { text = "The forest below matters too. Someone must go down.", next = "BACK", reply = "Someone must, and some of the younger druids are already packing. Elune go with them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2006,7 +2006,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "It is, with the harpies in the cliffs and worse on the lower road, and I've lost guests to it before. If you're going down tonight, I'd ask you to walk with anyone else who's leaving." } },
+      lines = { { id = "xapala_default", text = "After dark, with the harpies in the cliffs and worse on the lower road, I've lost guests to it before. If you're going down tonight, I'd ask you to walk with anyone else who's leaving." } },
       choices = {
         { text = "I'll see the others down safely before myself.", next = "BACK", reply = "Thank you, and Elune will see it. Last spring a lone traveller missed the path in the fog, and we didn't find him until summer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They can walk down on their own.", next = "BACK", reply = "They can, but some of them won't make it, and I'll have to write to their families. Please walk with them.", fx = { align = { honor = -1 } } },
@@ -2044,7 +2044,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, up on the peak. The wind here is strong enough to carry a voice to the stars, so if the spirits ever answer you, tell them I've been counting." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm in no hurry, and neither is the peak; it has watched the moon rise for longer than my people can remember." },
+        { id = "h_again", text = "I'm in no hurry, and neither is the peak; it has watched the moon rise for longer than my people can remember." },
         { id = "h_again2", text = "While the kettle's on, I'm all yours." },
       },
       choices = {
@@ -2053,7 +2053,7 @@ P:NPC {
         { text = "Do you pray to Elune, Faralia? I pray to the Light.", next = "elune", when = { class = "PRIEST" } },
         { text = "Make this my home.", next = "BUSINESS" },
         { text = "Do rogues often climb this far up the peak?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why are mages so rare on the peak?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Don't many mages come up to the peak?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "The peak doesn't look safe for travellers, Faralia.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What beasts live up on the peak, Faralia?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Is the path down the peak dangerous after dark?", next = "xapala", when = { class = "PALADIN" } },
@@ -2068,7 +2068,7 @@ P:NPC {
         { id = "v_default", text = "Druids from the Talon Den, Sentinels on their rounds, and adventurers sent up by the Keeper, most of them with harpy scratches. Now and then a human or a dwarf, looking very surprised to find an inn at the top of a mountain." },
       },
       choices = {
-        { text = "Why does the Keeper need adventurers?", next = "keeper" },
+        { text = "What does the Keeper want with adventurers?", next = "keeper" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

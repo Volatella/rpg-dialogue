@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Then put me to it. I'd rather finish the job.", next = "dd_mcbride_2", fx = { align = { order = 1 } } },
         { text = "Seal the mines and let the kobolds rot inside.", next = "dd_mcbride_2", fx = { align = { order = -1, light = -1 } } },
-        { text = "Why are there so few soldiers to hold them back?", next = "dd_mcbride_2" },
+        { text = "Where have all the soldiers gone?", next = "dd_mcbride_2" },
       },
     },
     dd_mcbride_2 = {
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_stocks_default", text = "Some of them will, when their sentences run out, because a cell never cured a hungry man of stealing. I've a handful of guards for a whole county, and I'd sooner folk believed the Defias are a nuisance than a war, since a frightened town is harder to keep than an angry one." } },
       choices = {
-        { text = "People have a right to the truth, Marshal, frightened or not.", next = "BACK", reply = "They do, and if I had men enough to face it, I'd tell them. Until then I'll keep the town planting.", fx = { align = { honor = 1 } } },
+        { text = "People have a right to the truth, Marshal, frightened or not.", next = "BACK", reply = "If I had men enough to face it, I'd tell them. Until then I'll keep the town planting.", fx = { align = { honor = 1 } } },
         { text = "Keep them calm, Marshal. A little quiet is worth a little lying.", next = "BACK", reply = "It's not lying, friend, it's keeping the peace with what I've got. I'll thank you not to call it that in the street.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "What becomes of a thief after the Stockade, Marshal?", next = "xcl_stocks2" },
       },
@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Too many, and fewer than I feared, and all of them too young for it. The army's away and the gnolls know it, so I send farm boys to do soldiers' work, and then I write to their mothers." } },
       choices = {
         { text = "Let me help you write those letters, Marshal.", next = "BACK", reply = "That's kind of you, and I'll take you up on it. The words don't come easy any more.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Soldiers die, Marshal. That's what the uniform is for.", next = "BACK", reply = "Spoken like someone who's never had to write the letter. I'll thank you to keep that to yourself.", fx = { align = { light = -1 } } },
+        { text = "Soldiers die, Marshal. That's what the uniform is for.", next = "BACK", reply = "You've never had to write the letter, I can tell. I'll thank you to keep that to yourself.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
@@ -170,7 +170,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Westbrook, if you ask me, where Deputy Rainer's holding the border with what's left after the kingdom sent its soldiers abroad. Or Hogger's camp, if you're feeling bold, though bold is how most of the names on my notices got there." } },
       choices = {
-        { text = "I'll go where you send me, Marshal. That's the oath.", next = "BACK", reply = "Spoken like a soldier. Westbrook first, and mind Hogger's lot on the way.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll go where you send me, Marshal. That's the oath.", next = "BACK", reply = "Good. Westbrook first, and mind Hogger's lot on the way.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go where the Light leads me, not where you point.", next = "BACK", reply = "Then I hope the Light leads you to Westbrook, because that's where you're needed. Go well.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
@@ -787,7 +787,7 @@ P:NPC {
       big = true,
       lines = { { id = "rogue_l", text = "Trained thieves are still thieves, and that's what I tell Goldshire, because a town that thinks an army's coming stops planting. You'd know how a thief moves, I suppose, so I'll ask you to keep the rest to yourself." } },
       choices = {
-        { text = "Goldshire deserves the truth.", next = "BACK", reply = "It does, and one day it'll get it. But not today, and not from you, if you please.", fx = { affinity = -1, align = { honor = 2 } } },
+        { text = "Goldshire deserves the truth.", next = "BACK", reply = "One day it'll get it. But not today, and not from you, if you please.", fx = { affinity = -1, align = { honor = 2 } } },
         { text = "Keeping folk calm is wise. I'll keep quiet.", next = "BACK", reply = "Thank you, and I'll remember it. Goldshire sleeps better for not knowing.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "What do you really make of them?", next = "defias" },
       },
@@ -955,7 +955,7 @@ P:NPC {
         { id = "dxmi_default", text = "That's the very question that's been sitting on my desk a fortnight. Some of the farm families south of town want to arm their hands and ride the roads themselves, the way Stoutmantle does in Westfall, and I've to say yes or no by the month's end, so what would you tell me?" },
       },
       choices = {
-        { text = "Keep the law in the Guard's hands, Marshal.", next = "BACK", reply = "My gut says the same, though my gut's never had to hold a county with six men. I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep the law in the Guard's hands, Marshal.", next = "BACK", reply = "My gut agrees, though my gut's never had to hold a county with six men. I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them arm. Folk have a right to defend their own.", next = "BACK", reply = "That's the other half of my gut talking, and the louder half some nights. I'll weigh it before the month's out.", fx = { align = { order = -1 } } },
         { text = "What will you tell them?", next = "dg_militia2" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -994,7 +994,7 @@ P:NPC {
 
     dg_watch = {
       lines = {
-        { id = "dxw_default", text = "You'll know how it works, then: the Trade District gets the lanterns and the halberds, and the rest of the kingdom gets a letter. Tell me, did your sergeants ever mention Elwynn without sighing?" },
+        { id = "dxw_default", text = "Then you know how it works: the Trade District gets the lanterns and the halberds, and the rest of the kingdom gets a letter. Tell me, did your sergeants ever mention Elwynn without sighing?" },
       },
       choices = {
         { text = "Only to complain about the mud on the road.", next = "dg_watch2", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -1097,8 +1097,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're one of the few who come through Goldshire and leave it better than you found it. That goes in my report, and my reports are not generous." },
-      { id = "rg_2", text = "I think you do the work and don't make a song about it, which is all I ask of anyone. You'd be surprised how few manage both halves of that." },
+      { id = "rg_1", text = "You're one of the few who come through Goldshire and leave it better than you found it. That goes in my report, and my reports are not generous." },
+      { id = "rg_2", text = "You do the work and don't make a song about it, which is all I ask of anyone. You'd be surprised how few manage both halves of that." },
       { id = "rg_town", when = { fondness = "town" }, text = "Half of Goldshire has stopped by my desk to tell me you helped them, {name}. I'd complain about the interruptions, but it's the first good news I've had all season." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect the law and the chain of command, and you don't need a guard standing over you to do it. If I had six like you, I could sleep through the night." },
       { id = "rg_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You've a habit of settling things your own way and telling me after, and that's not how a marshal likes it done. Still, the things you settle stay settled, and I can't say that of my own guards." },
@@ -1133,7 +1133,7 @@ P:NPC {
       { id = "fv_2", text = "Keep the young ones out of Forest's Edge, {name}. They hear about Hogger's bounty and go chasing it, and I'm the one who writes to their mothers." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, and I'll say it once, because I'm not a man who says such things twice. You're a friend to me and to this town, and that's the same thing as far as I'm concerned." },
+      { id = "fr_1", text = "I'll say it once, because I'm not a man who says such things twice. You're a friend to me and to this town, and that's the same thing as far as I'm concerned." },
       { id = "fr_2", text = "You're a friend, {name}, and if anyone in Goldshire gives you trouble, they'll be giving it to me. Take a number, as I'd tell anyone else, but you go to the front." },
       { id = "fr_order", when = { alignment = { axis = "order", min = 40 } }, text = "A friend, and the closest thing to a reliable officer I've had in years. I'd give you a commission tomorrow if Stormwind would pay for it." },
     },

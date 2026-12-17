@@ -303,7 +303,7 @@ P:NPC {
       },
       choices = {
         { text = "Go to him and own it, Captain. Don't wait.", next = "BACK", reply = "You're right, and I know it. I'll go tonight, after a drink or two for courage.", fx = { align = { order = 1 } } },
-        { text = "Leave him be. Grief keeps its own hours.", next = "BACK", reply = "It does, and dwarves keep longer hours than most. I'll give him his season, then.", fx = { align = { order = -1 } } },
+        { text = "Leave him be. Grief keeps its own hours.", next = "BACK", reply = "Dwarves keep longer hours than most. I'll give him his season, then.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

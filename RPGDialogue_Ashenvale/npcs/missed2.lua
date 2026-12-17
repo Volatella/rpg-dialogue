@@ -101,7 +101,7 @@ P:NPC {
       choices = { { text = "I may visit the satyrs. Something else.", next = "BACK" } },
     },
     duty = {
-      lines = { { id = "d_default", text = "It is, and I do it, and I do not have to like it. Mastok counts every wagon that comes through the gate, and the day one goes missing on my watch I will wish I had been bored." } },
+      lines = { { id = "d_default", text = "Honest, and I do it, and I do not have to like it. Mastok counts every wagon that comes through the gate, and the day one goes missing on my watch I will wish I had been bored." } },
       choices = { { text = "Then stay bored a while. Something else.", next = "BACK" } },
     },
     yfah_ertog = {
@@ -387,7 +387,7 @@ P:NPC {
         { id = "x5_senani_default", text = "She does. She hunts the old bear and the old cat, as the tauren have always done, and she thanks them both. She says the forest is grieving, and I believe her." },
       },
       choices = {
-        { text = "Why stay, if it grieves?", next = "x5_senani2" },
+        { text = "How can you stay, if it grieves you?", next = "x5_senani2" },
       },
     },
     x5_senani2 = {
@@ -439,7 +439,7 @@ P:NPC {
       choices = { { text = "May you see that sky soon. Something else.", next = "BACK" } },
     },
     lumber = {
-      lines = { { id = "l_default", text = "It does, and I do not say otherwise. Orgrimmar's walls shelter my people as well as the orcs, and so I carry the trouble and the gratitude together, as one carries two full waterskins." } },
+      lines = { { id = "l_default", text = "I do not say otherwise. Orgrimmar's walls shelter my people as well as the orcs, and so I carry the trouble and the gratitude together, as one carries two full waterskins." } },
       choices = { { text = "That is a heavy load. Something else.", next = "BACK" } },
     },
     druid = {
@@ -549,7 +549,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "How refreshingly decided. Most of the living squirm when I ask, as if I were offering. I'm not, of course; the Dark Lady chooses, not I." },
       },
       choices = {
-        { text = "Unlife is still a kind of life.", next = "BACK", reply = "Spoken like someone who hasn't tried it.", fx = { align = { light = -1 } } },
+        { text = "Unlife is still a kind of life.", next = "BACK", reply = "Try it before you praise it.", fx = { align = { light = -1 } } },
         { text = "The dead should rest.", next = "BACK", reply = "Some of us would agree, if we could.", fx = { align = { light = 1 } } },
         { text = "Charming. Something else, then.", next = "BACK" },
       },
@@ -755,7 +755,7 @@ P:NPC {
       },
       choices = {
         { text = "Honoring the ancestors keeps us strong.", next = "BACK", reply = "It does. They watch over us still.", fx = { align = { honor = 1 } } },
-        { text = "The ancestors are dead. The living matter more.", next = "BACK", reply = "Spoken like one who has never heard them. Go quietly.", fx = { align = { honor = -1 } } },
+        { text = "The ancestors are dead. The living matter more.", next = "BACK", reply = "Then you have never heard them. Go quietly.", fx = { align = { honor = -1 } } },
         { text = "How did you come north with the Horde?", next = "yfer_north" },
         { text = "I'm a hunter. What do the birds tell you?", next = "yfer_hunter", when = { class = "HUNTER" } },
         { text = "What do you watch for out here?", next = "watch" },
@@ -783,7 +783,7 @@ P:NPC {
       choices = { { text = "Perhaps I can help her. Something else.", next = "BACK" } },
     },
     strange = {
-      lines = { { id = "st_default", text = "It is, and I have not made my peace with the thing. It eats a tree in the time it takes me to greet one, and I have asked to be posted where I can at least see which groves it is pointed at." } },
+      lines = { { id = "st_default", text = "Strange, and I have not made my peace with the thing. It eats a tree in the time it takes me to greet one, and I have asked to be posted where I can at least see which groves it is pointed at." } },
       choices = { { text = "Someone should watch it. Something else.", next = "BACK" } },
     },
     yfer_north = {
@@ -940,7 +940,7 @@ P:NPC {
     },
     fa_bu_leave = {
       lines = {
-        { id = "fabl_default", text = "Spoken like the living. You think fear is wisdom. Sometimes it is, I grant you. But the Scourge did not leave Lordaeron alone because we were afraid of it, and neither will whatever sleeps here." },
+        { id = "fabl_default", text = "How very alive of you. You think fear is wisdom. Sometimes it is, I grant you. But the Scourge did not leave Lordaeron alone because we were afraid of it, and neither will whatever sleeps here." },
       },
       choices = {
         { text = "Fair point.", next = "BACK" },
@@ -985,7 +985,7 @@ P:NPC {
       big = true,
       lines = { { id = "pl_default", text = "Someone already did, and we are the result. The only question worth asking is who holds the next one, and I would prefer it were the Dark Lady rather than the Lich King. If the living find that uncomfortable, they are welcome to be uncomfortable at a distance." } },
       choices = {
-        { text = "A plague is a horror, whoever brews it.", next = "BACK", reply = "Spoken like someone who has never been the victim of one. I shall note your squeamishness.", fx = { align = { light = 1 } } },
+        { text = "A plague is a horror, whoever brews it.", next = "BACK", reply = "Never been on the wrong end of one, I take it. I shall note your squeamishness.", fx = { align = { light = 1 } } },
         { text = "Arthas earned a plague of his own.", next = "BACK", reply = "Quite. At last, a visitor with a sense of proportion.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1021,7 +1021,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge has a price.", next = "BACK", fx = { align = { order = 1 } }, reply = "Everything has a price. I simply keep better records than most." },
-        { text = "Some things should stay unknown.", next = "BACK", fx = { align = { order = -1 } }, reply = "Spoken like someone who still has a pulse. It will pass." },
+        { text = "Some things should stay unknown.", next = "BACK", fx = { align = { order = -1 } }, reply = "That is the pulse talking. It will pass." },
         { text = "I have another question for you, Apothecary.", next = "BACK" },
       },
     },
@@ -1178,7 +1178,7 @@ P:NPC {
         { id = "w_forest_default", text = "It is too green and too loud and too full of things that want to kill the apothecaries. Lordaeron had forests too, once, before the plague, and I walked them as a guard. I do not miss them. I simply remember them, which is worse." },
       },
       choices = {
-        { text = "Why is remembering worse?", next = "w_forest2" },
+        { text = "How can remembering be worse?", next = "w_forest2" },
         { text = "This forest isn't Lordaeron.", next = "w_forest2" },
       },
     },

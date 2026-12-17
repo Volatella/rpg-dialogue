@@ -65,11 +65,11 @@ P:NPC {
       },
       choices = {
         { text = "How did a Darkspear come to join the Earthen Ring?", next = "je_ring" },
-        { text = "Why do the naga keep coming up the Zoram Strand?", next = "dd_naga", when = { questDone = TODO_QUEST("Naga at the Zoram Strand") } },
+        { text = "What keeps drawing the naga up the Zoram Strand?", next = "dd_naga", when = { questDone = TODO_QUEST("Naga at the Zoram Strand") } },
         { text = "What is the Earthen Ring?", next = "ring" },
         { text = "What's wrong in Blackfathom Deeps?", next = "deeps" },
         { text = "Who are the Twilight's Hammer?", next = "twilight" },
-        { text = "Why do the naga want those sapphires?", next = "sapphires" },
+        { text = "What do the naga want with those sapphires?", next = "sapphires" },
         { text = "Why should the Horde care about elf ruins?", next = "xwhy", when = { faction = "Horde" } },
         { text = "The elves pray to their moon. Does anything answer?", next = "moon" },
         { text = "How did you come to the Earthen Ring?", next = "w_ring" },
@@ -396,7 +396,7 @@ P:NPC {
         { id = "w_best_default", text = "Karang, but don't tell him I say so, mon, or he be unbearable for a week. He hold dis strip of beach wit' twenty grunts and a stubborn streak as wide as de sea, and he never once ask for help from Orgrimmar." },
       },
       choices = {
-        { text = "Why not ask for help?", next = "w_best2" },
+        { text = "Has he thought of asking for help?", next = "w_best2" },
         { text = "Twenty grunts against the naga?", next = "w_best2" },
       },
     },
@@ -532,7 +532,7 @@ P:NPC {
       choices = {
         { text = "Tell me about your kin.", next = "kin" },
         { text = "What are the troll charms?", next = "charms" },
-        { text = "Why did the furbolgs attack them?", next = "furbolgs" },
+        { text = "Who turned the furbolgs against them?", next = "furbolgs" },
         { text = "Do you want revenge?", next = "revenge" },
         { text = "You've hung something over the door already.", next = "door" },
         { text = "Your sister sang. Tell me what she sang.", next = "sister", when = { race = "Troll" } },
@@ -646,7 +646,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you know about the naga on this strand?", next = "mu_naga" },
-        { text = "Why do you hate this hydra so much?", next = "why" },
+        { text = "What did this hydra do to you?", next = "why" },
         { text = "How do you call up a hydra?", next = "brazier", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "Wouldn't it be smarter to leave her be?", next = "leave", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "What is Zoram'gar doing on this beach?", next = "outpost" },
@@ -1034,7 +1034,7 @@ P:NPC {
           text = "Alive again, and walking on your own legs. Good, because I'd have had words with the elves if you weren't." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The pot won't stir itself, and I have hungry grunts." },
+        { id = "h_again", text = "The pot won't stir itself, and I have hungry grunts." },
         { id = "h_again2", text = "Before the next patrol comes in starving, is there more I can do for you?" },
       },
       choices = {
@@ -1095,7 +1095,7 @@ P:NPC {
       lines = { { id = "ws_default", text = "Or the spirit of a stubborn orc who's too tired to move. The grunts here would fight anything, but they won't fight on an empty belly, so I do my part." } },
       choices = {
         { text = "Every grunt here owes you. I'll remember that.", next = "BACK", reply = "Kind of you, and I'll take it, though most of them just grunt. Eat up.", fx = { align = { honor = 1 } } },
-        { text = "Feed the fighters, forget the rest. That's war.", next = "BACK", reply = "Spoken like a grunt, and you're not wrong. But I'd feed the elves too, if they'd ever come to the door.", fx = { align = { honor = -1 } } },
+        { text = "Feed the fighters, forget the rest. That's war.", next = "BACK", reply = "A grunt would say that, and you're not wrong. But I'd feed the elves too, if they'd ever come to the door.", fx = { align = { honor = -1 } } },
       },
     },
     war_arrows = {
@@ -1212,7 +1212,7 @@ P:NPC {
         { id = "x5_kaylisk2_default", text = "It makes them loyal, which is better than tough. A bird that loves the post will fly back to it through anything, and that's what I need when I'm carrying the wounded." },
       },
       choices = {
-        { text = "Love makes a strong bond.", next = "BACK", reply = "It does, and don't tell Kaylisk I said so.", fx = { align = { light = 1 } } },
+        { text = "Love makes a strong bond.", next = "BACK", reply = "Strong as rope, and don't tell Kaylisk I said so.", fx = { align = { light = 1 } } },
         { text = "Discipline makes a better beast.", next = "BACK", reply = "Discipline makes a scared beast, and scared beasts drop riders.", fx = { align = { light = -1 } } },
         { text = "Back to the birds. Something else.", next = "BACK" },
       },
@@ -1298,7 +1298,7 @@ P:NPC {
     },
     w_names = {
       lines = {
-        { id = "w_names_default", text = "They do, and they're their own names, not mine. The old grey one is Thunder, because that's what he sounds like when he's angry, and he's angry most mornings. The young female I call Ashes, because she was born the night the Warsong camp burned." },
+        { id = "w_names_default", text = "Their own names, not mine. The old grey one is Thunder, because that's what he sounds like when he's angry, and he's angry most mornings. The young female I call Ashes, because she was born the night the Warsong camp burned." },
       },
       choices = {
         { text = "The camp burned?", next = "w_names2" },

@@ -76,7 +76,7 @@ P:NPC {
         { text = "Reagents should be gathered with care.", next = "BACK", reply = "They should. Elune watches.", fx = { align = { light = 1 } } },
         { text = "Reagents are just powders.", next = "BACK", reply = "Then use them carelessly, and see.", fx = { align = { light = -1 } } },
         { text = "Show me your reagents.", next = "BUSINESS" },
-        { text = "Why do you never stay in one place?", next = "walk" },
+        { text = "How did you come to be always walking?", next = "walk" },
         { text = "Tell me about the Temple Gardens.", next = "gardens" },
         { text = "Who buys from you most?", next = "x_buy" },
         { text = "Priestesses shouldn't have to sell anything.", next = "x_st" },
@@ -225,7 +225,7 @@ P:NPC {
     },
     x5_cats = {
       lines = {
-        { id = "x5_cats_default", text = "They do, every spring, as a game. One of the young druids takes cat form and crosses the Enclave by a route she chooses, and I must say by noon where she went in and where she came out." },
+        { id = "x5_cats_default", text = "Every spring, as a game. One of the young druids takes cat form and crosses the Enclave by a route she chooses, and I must say by noon where she went in and where she came out." },
       },
       choices = {
         { text = "And do you ever get it right?", next = "x5_cats2" },
@@ -384,10 +384,10 @@ P:NPC {
   nodes = {
     x5_tree = {
       lines = {
-        { id = "x5_tree_default", text = "I think so, though I am no druid to feel it in the roots. The leaves are green and the birds nest where they always have, and the only change I have seen is that the druids walk faster than they used to, and look at the bark more." },
+        { id = "x5_tree_default", text = "It seems so to me, though I am no druid to feel it in the roots. The leaves are green and the birds nest where they always have, and the only change I have seen is that the druids walk faster than they used to, and look at the bark more." },
       },
       choices = {
-        { text = "Why would the druids look at the bark?", next = "x5_tree2" },
+        { text = "What would the druids want with the bark?", next = "x5_tree2" },
         { text = "If the birds are content, so am I.", next = "BACK" },
       },
     },
@@ -512,7 +512,7 @@ P:NPC {
         { id = "w_others_default", text = "An old priestess who walks it in the other direction, every evening, and has done since the city was grown. We have never spoken, and we nod at the bridge, and I think it is the most dependable friendship I have." },
       },
       choices = {
-        { text = "Why not speak to her?", next = "w_others2" },
+        { text = "You've never thought to speak to her?", next = "w_others2" },
         { text = "That's an odd sort of friendship.", next = "w_others2" },
       },
     },
@@ -521,7 +521,7 @@ P:NPC {
         { id = "w_others2_default", text = "Why spoil it? I'd rather not find out that she walks for some sad reason. If she stopped coming, I should miss her terribly, and I would ask the Temple her name. Until then, the nod is enough for both of us." },
       },
       choices = {
-        { text = "Some things are better unspoken.", next = "BACK", fx = { align = { order = 1 } }, reply = "I think so, and I am old enough to know it. The young always want to know everything." },
+        { text = "Some things are better unspoken.", next = "BACK", fx = { align = { order = 1 } }, reply = "I am old enough to know it. The young always want to know everything." },
         { text = "You should talk to her tomorrow.", next = "BACK", fx = { align = { order = -1 } }, reply = "Perhaps I shall. Or perhaps I shall think about it for another century." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -754,7 +754,7 @@ P:NPC {
     },
     x5_cook = {
       lines = {
-        { id = "x5_cook_default", text = "I do, before the warriors wake, in the ovens under the terrace where the bark is thick enough that a fire does no harm. The druids inspected the ovens three times before they let me light them, and they still come down and sniff about once a season." },
+        { id = "x5_cook_default", text = "I cook it all myself, before the warriors wake, in the ovens under the terrace where the bark is thick enough that a fire does no harm. The druids inspected the ovens three times before they let me light them, and they still come down and sniff about once a season." },
       },
       choices = {
         { text = "Fire in Darnassus? They allow that?", next = "x5_cook2" },
@@ -777,7 +777,7 @@ P:NPC {
         { id = "h_again2", text = "Tell me while I ladle, if you like. My hands work best when somebody is talking." },
       },
       choices = {
-        { text = "A real meal keeps a warrior strong.", next = "BACK", reply = "It does, and no sword ever won a fight on an empty belly. Eat the bread, and then go and be brave.", fx = { align = { order = 1 } } },
+        { text = "A real meal keeps a warrior strong.", next = "BACK", reply = "No sword ever won a fight on an empty belly. Eat the bread, and then go and be brave.", fx = { align = { order = 1 } } },
         { text = "Road rations are enough for anyone.", next = "BACK", reply = "Then chew them elsewhere.", fx = { align = { order = -1 } } },
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Do the Sentinels forget to eat?", next = "forget" },
@@ -845,7 +845,7 @@ P:NPC {
     },
     x_wa = {
       lines = {
-        { id = "xw1", text = "I do, and I can tell you have trained hard by how you are eyeing my bread. Eat before you spar, not after, and drink twice as much water as you think you need." },
+        { id = "xw1", text = "Oh, I can tell you have trained hard by how you are eyeing my bread. Eat before you spar, not after, and drink twice as much water as you think you need." },
       },
       choices = {
         { text = "I'll take that advice. Something else.", next = "BACK" },
@@ -918,7 +918,7 @@ P:NPC {
       },
       choices = {
         { text = "The patrol keeps Darnassus safe.", next = "BACK", reply = "It does. We ride day and night.", fx = { align = { order = 1 } } },
-        { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "Spoken like someone who has never seen the furbolgs.", fx = { align = { order = -1 } } },
+        { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "You have never seen the furbolgs, then.", fx = { align = { order = -1 } } },
         { text = "What do you watch for, inside the city?", next = "watch" },
         { text = "Darnassus seems peaceful enough.", next = "peace" },
         { text = "Your saber trusts you completely. How?", next = "hunt_saber", when = { class = "HUNTER" } },
@@ -1102,7 +1102,7 @@ P:NPC {
         { id = "xf1", text = "She found me, truly. I was a novice in the Moonglade groves, and she followed me home three nights running until the druids said it would be rude to send her away." },
       },
       choices = {
-        { text = "Why do you think she chose you?", next = "x_find2" },
+        { text = "What made her choose you, do you think?", next = "x_find2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1154,13 +1154,13 @@ P:NPC {
         { id = "w_beyond_default", text = "Down to Rut'theran, now and then, when the boats bring word from Darkshore and the captains want a rider to carry it up quickly. My saber hates the portal; she goes stiff as a carved cat and sulks for an hour afterward." },
       },
       choices = {
-        { text = "Why does she hate the portal?", next = "w_beyond2" },
+        { text = "What has she got against the portal?", next = "w_beyond2" },
         { text = "Even sabers have their fears.", next = "w_beyond2" },
       },
     },
     w_beyond2 = {
       lines = {
-        { id = "w_beyond2_default", text = "I think she does not like arriving somewhere without having walked there. Neither do I, in truth, but the Sentinels do not ask whether I like it. On the docks she cheers up at once, because the fishermen give her the scraps, and she pretends it is a reward for bravery." },
+        { id = "w_beyond2_default", text = "My guess is that she does not like arriving somewhere without having walked there. Neither do I, in truth, but the Sentinels do not ask whether I like it. On the docks she cheers up at once, because the fishermen give her the scraps, and she pretends it is a reward for bravery." },
         { id = "w_beyond2_w1", when = { class = "HUNTER" }, text = "Your companion must have opinions about the portal too. Mine and yours could sulk together on the far side." },
       },
       choices = {
@@ -1245,8 +1245,8 @@ P:NPC {
       },
       choices = {
         { text = "Exploring the world is a fine calling.", next = "BACK", reply = "It is! I'd go myself, if I could.", fx = { align = { light = 1 } } },
-        { text = "Darnassus is all anyone needs.", next = "BACK", reply = "Spoken like someone who hasn't left it much.", fx = { align = { light = -1 } } },
-        { text = "Why not leave for the forest, then?", next = "leave" },
+        { text = "Darnassus is all anyone needs.", next = "BACK", reply = "Then you haven't left it much, have you?", fx = { align = { light = -1 } } },
+        { text = "Then what keeps you from leaving for the forest?", next = "leave" },
         { text = "Darnassus is in a tree. Isn't that enough?", next = "tree" },
         { text = "Who keeps you here?", next = "x_who" },
         { text = "The young should obey their elders.", next = "x_st" },
@@ -1403,7 +1403,7 @@ P:NPC {
         { id = "x5_night_default", text = "Come to the edge of the bridge after moonrise and look past the third bough, where the leaves part. You will see the White Lady, and below her, a little to the south, a band of faint stars my people called the Sentinels' Road." },
       },
       choices = {
-        { text = "Why call it the Sentinels' Road?", next = "x5_night2" },
+        { text = "How did it come to be called the Sentinels' Road?", next = "x5_night2" },
       },
     },
     x5_night2 = {
@@ -1423,9 +1423,9 @@ P:NPC {
         { id = "h_again2", text = "Please, continue. The stars are patient." },
       },
       choices = {
-        { text = "The stars are Elune's gift to us.", next = "BACK", reply = "They are, and she set every one of them where it would be needed. I have spent a long life learning why.", fx = { align = { light = 1 } } },
+        { text = "The stars are Elune's gift to us.", next = "BACK", reply = "She set every one of them where it would be needed. I have spent a long life learning why.", fx = { align = { light = 1 } } },
         { text = "Stars are just lights in the sky.", next = "BACK", reply = "Then they will not shine for you.", fx = { align = { light = -1 } } },
-        { text = "Why armor over a robe?", next = "armor" },
+        { text = "Armor over a robe? That's an odd pairing.", next = "armor" },
         { text = "What do the stars tell you?", next = "stars" },
         { text = "Who taught you to read the stars?", next = "x_who" },
         { text = "Omens are for the timid. A warrior makes his own fate.", next = "x_st" },
@@ -1466,7 +1466,7 @@ P:NPC {
     },
     x_who2 = {
       lines = {
-        { id = "xw2", text = "It was, and my family lived in it without being Highborne, which was a quiet distinction in those days and a great one afterwards. We watched the stars and not the Well, and that is why we are still here." },
+        { id = "xw2", text = "Highborne in its towers, but not in every house. My family lived in it without being Highborne, which was a quiet distinction in those days and a great one afterwards. We watched the stars and not the Well, and that is why we are still here." },
       },
       choices = {
         { text = "Do you ever regret what was lost?", next = "x_who3" },
@@ -1486,7 +1486,7 @@ P:NPC {
         { id = "xs1", text = "Many young ones say so, and many of them fell on the slopes of Hyjal. The stars do not command, but they do warn, and only a fool refuses to listen to a warning." },
       },
       choices = {
-        { text = "Heed the warnings. Wisdom is not timidity.", next = "BACK", reply = "Spoken like someone who has looked up at least once.", fx = { align = { order = 1 } } },
+        { text = "Heed the warnings. Wisdom is not timidity.", next = "BACK", reply = "Ah, you have looked up at least once. Good.", fx = { align = { order = 1 } } },
         { text = "I'd rather trust my own blade than any star.", next = "BACK", reply = "Then may your blade be sharper than your patience.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1501,7 +1501,7 @@ P:NPC {
     },
     x_mg = {
       lines = {
-        { id = "xm1", text = "They do, though they chart them for power and we chart them for warning. I do not judge a mage for that, but I watch them closely, as my family watched Suramar's towers long ago." },
+        { id = "xm1", text = "Now and then, though they chart them for power and we chart them for warning. I do not judge a mage for that, but I watch them closely, as my family watched Suramar's towers long ago." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
@@ -1518,7 +1518,7 @@ P:NPC {
     },
     w_star2 = {
       lines = {
-        { id = "w_star2_default", text = "Perhaps nothing, and I tell myself so every night. But my grandmother wrote down the old brightening, and I have her pages, and the two match closely enough that I sleep in my breastplate more often than I used to." },
+        { id = "w_star2_default", text = "Perhaps nothing, and that is my prayer every night. But my grandmother wrote down the old brightening, and I have her pages, and the two match closely enough that I sleep in my breastplate more often than I used to." },
         { id = "w_star2_w1", when = { class = "MAGE" }, text = "You chart the stars for power, as I said; perhaps your people have watched it too. If you ever hear of a mage in Stormwind who keeps such a record, I would very much like to compare it." },
       },
       choices = {
@@ -1684,7 +1684,7 @@ P:NPC {
         { id = "w_post2_w1", when = { class = "WARRIOR" }, text = "You fight in the line yourself, so I will say it plainly: know when your arm has gone, and do not wait for someone else to tell you." },
       },
       choices = {
-        { text = "Knowing your limits takes courage.", next = "BACK", fx = { align = { order = 1 } }, reply = "It does, and it takes more than I had at first. The High Priestess lent me some." },
+        { text = "Knowing your limits takes courage.", next = "BACK", fx = { align = { order = 1 } }, reply = "More than I had at first. The High Priestess lent me some." },
         { text = "I'd rather fall fighting.", next = "BACK", fx = { align = { order = -1 } }, reply = "So did I, once. The women I would have taken with me did not agree." },
         { text = "I have another question for you, Sentinel.", next = "BACK" },
       },

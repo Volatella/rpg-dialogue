@@ -51,7 +51,7 @@ P:Pool {
         { id = "bi_h_high", when = { minLevel = 50 }, narr = "The imp stands up a little straighter than usual, then catches himself and slouches again.", text = "Yes, master? You've got that look about you now, the one the big warlocks get, and the other demons have started whispering about you. Not that I care, of course." },
       },
       again = {
-        { id = "bi_a_1", text = "Anything else? I've got a lot of glaring to do, and it won't do itself." },
+        { id = "bi_a_1", text = "Fine, then. I've got a lot of glaring to do, and it won't do itself." },
         { id = "bi_a_2", text = "Still talking? Fine, I'm listening, mostly." },
         { id = "bi_a_3", text = "More? Out with it, then. I live to serve, apparently, though nobody ever asked me." },
       },
@@ -363,7 +363,7 @@ P:Pool {
         { id = "bi_pcb_orc", when = { race = "Orc" }, text = "I was holding a lamp at the back, master, and I saw your grandfathers drink. I'm not going to say it was a good day for orcs, because I'd like to keep my head, and you've got that look." },
       },
       choices = {
-        { text = "Power always has a price, and it was worth paying.", next = "BACK", reply = "Spoken like a proper warlock, master. I'll write that on your gravestone, very small, in the corner.", fx = { align = { light = -1 } } },
+        { text = "Power always has a price, and it was worth paying.", next = "BACK", reply = "How very warlock of you, master. I'll write that on your gravestone, very small, in the corner.", fx = { align = { light = -1 } } },
         { text = "It was a curse, and they were right to break it.", next = "BACK", reply = "Well, I'm not going to argue with you, but I'm a demon, so I'm hardly going to say you're right, either.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

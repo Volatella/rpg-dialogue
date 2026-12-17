@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "What's in Scalding Mornbrew?", next = "brew" },
-        { text = "Why do you worry so much about mugs?", next = "mugs" },
+        { text = "You keep a close eye on those mugs, don't you?", next = "mugs" },
         { text = "You must have a few regular customers.", next = "customers" },
         { text = "Couldn't a mage just warm the cup?", next = "mage", when = { class = "MAGE" } },
         { text = "I can run it for you.", next = "BUSINESS" },
@@ -150,7 +150,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Every one I lose is a cup I cannae sell, an' I've only a handful. The recruits wander off wi' them up the hills, an' the troggs don't return anythin'." },
       },
       choices = {
-        { text = "Why not use cheaper cups?", next = "mugs_cheap" },
+        { text = "Surely cheaper cups would do?", next = "mugs_cheap" },
         { text = "I'll bring back any I find.", next = "BACK", fx = { affinity = 1 } },
       },
     },

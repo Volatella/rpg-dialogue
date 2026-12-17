@@ -139,7 +139,7 @@ P:NPC {
         { id = "ha_default", text = "They're old ruins to the north, near the Darkshore border, named for Bathran, who lived there long ago. The plant grew among the stones and nobody has gathered it in years, because few go there willingly now." },
       },
       choices = {
-        { text = "Why does no one go there?", next = "haunt_why" },
+        { text = "What keeps everyone away from there?", next = "haunt_why" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

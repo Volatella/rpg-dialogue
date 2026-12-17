@@ -74,7 +74,7 @@ P:NPC {
         { text = "Tell me about the library.", next = "library" },
         { text = "What's this about Khadgar's essays?", next = "essays" },
         { text = "Who is Dellis?", next = "dellis" },
-        { text = "Why guard the books so closely?", next = "danger" },
+        { text = "Are the books really so dangerous?", next = "danger" },
         { text = "Have there been strange happenings in the city lately?", next = "happenings" },
         { text = "I've studied at Dalaran. What would you ask?", next = "xdalaran", when = { origin = "human_dalaran_stray" } },
         { text = "I trained here in the Quarter, as it happens.", next = "xquarter", when = { origin = "human_mage_quarter" } },
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "What are the essays about?", next = "essays_what" },
         { text = "Who is Watcher Mahar Ba?", next = "mahar" },
-        { text = "Why not keep a copy here?", next = "essays_copy" },
+        { text = "Is there no copy here?", next = "essays_copy" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -524,8 +524,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the first person in months who's asked me a question and stayed for the whole answer, which, as you've noticed, can be quite a long time. That alone puts you very high in my estimation." },
-      { id = "rg_2", text = "I think you're reliable, {name}, which in my experience is far rarer than brilliance. Brilliant people lose essays in swamps, and reliable people bring them back." },
+      { id = "rg_1", text = "You're the first person in months who's asked me a question and stayed for the whole answer, which, as you've noticed, can be quite a long time. That alone puts you very high in my estimation." },
+      { id = "rg_2", text = "Reliable, {name}, that's what you are, and in my experience it's far rarer than brilliance. Brilliant people lose essays in swamps, and reliable people bring them back." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "I think you've a proper respect for what's written down, which is more than I can say for half the Academy. Khadgar always said a mage who won't read is just a candle with ambitions." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a sort of calm about you that I don't often meet among people who carry swords. I find I stop fretting for nearly a whole minute when you're in the library." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I like you, honestly I do, but you've the look of someone who's read a few books I'd rather keep locked up. Please tell me you haven't, or at least tell me you were careful." },
@@ -560,7 +560,7 @@ P:NPC {
       { id = "fv_2", text = "If you find a book anywhere that seems to be watching you, don't open it; bring it to me wrapped in something thick. I'll take it from there, with gloves on." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, very much, and I'm a little embarrassed by how much. Most of my friends are bound in leather and haven't said a word to me in centuries." },
+      { id = "fr_1", text = "Very much, {name}, and I'm a little embarrassed by how much. Most of my friends are bound in leather and haven't said a word to me in centuries." },
       { id = "fr_2", text = "Of course! You're one of the very few people I'd let into the restricted stacks without a chaperone, which for a librarian is practically a declaration of love." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A dear friend, and one I'd trust with any book in this building, even the ones that bite. That's not a thing I'd say lightly, given what they bite." },
     },

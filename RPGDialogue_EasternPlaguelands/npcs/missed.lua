@@ -99,7 +99,7 @@ P:NPC {
         { id = "h_again2", text = "Do go on. Conversation is rare at this end of the road." },
       },
       choices = {
-        { text = "Why is the gate closed?", next = "gate" },
+        { text = "The gate's closed against you?", next = "gate" },
         { text = "What happened to Quel'Thalas?", next = "fall" },
         { text = "What do you carry in the trunk?", next = "trunk" },
         { text = "Where were you when the Scourge came?", next = "yabroad" },

@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "xpt_rall_default", text = "Pride tells you to stand in front of every blow, and the Light has no need of your pride. A company where one person insists on bearing everything loses that person first, and then everyone else after." } },
       choices = {
         { text = "We each bear our share, as a company should.", next = "BACK", reply = "Good. Remember that when you're bleeding and someone else steps forward, because letting them is its own kind of courage.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd take every blow myself, whatever anyone says.", next = "BACK", reply = "You'll die young, and some squire will carry your shield home. Think on that before you take your next blow alone.", fx = { align = { order = -1 } } },
+        { text = "I'd take every blow myself, whatever anyone says.", next = "BACK", reply = "Men who do that die young, and some squire carries their shield home. Think on that before you take your next blow alone.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -97,7 +97,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I think every gift asks a debt, and yours is heavier than many, because you're given the strength of the wild and must answer to the wild for how you use it. I'd not want to be tested by a forest, I'll tell you that." } },
+      lines = { { id = "xdruid_default", text = "Every gift asks a debt, and yours is heavier than many, because you're given the strength of the wild and must answer to the wild for how you use it. I'd not want to be tested by a forest, I'll tell you that." } },
       choices = {
         { text = "Every gift is a debt, and I mean to repay mine.", next = "BACK", reply = "A better answer than most paladins I've trained could give. Go and pay it in the open.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My gifts are mine. I owe nobody for them.", next = "BACK", reply = "Mine, you say? I've heard paladins say the same of the Light, and none of them kept it long.", fx = { align = { honor = -1 } } },
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Anyone can learn patience. Even a hothead like me.", next = "BACK", reply = "They can, though it's the hardest thing to teach a young knight. You'd make a fine example for my squires.", fx = { align = { honor = 1 } } },
-        { text = "Paladins should learn from their own mistakes.", next = "BACK", reply = "They do, and some of them don't live to learn from them. I'd spare them that if a hunter could.", fx = { align = { honor = -1 } } },
+        { text = "Paladins should learn from their own mistakes.", next = "BACK", reply = "Some of them don't live to learn from them. I'd spare them that if a hunter could.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -204,7 +204,7 @@ P:NPC {
         { text = "Does the Light ask a debt of druids too, Duthorian?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Would the Light ever test a mage, Rall?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What do your tests ask of paladins, Duthorian?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Why is letting them die for you the harder question?", next = "xpt_rall", when = { party = true } },
+        { text = "How is letting them die for you the harder thing?", next = "xpt_rall", when = { party = true } },
         { text = "I'll go, Rall.", next = "END" },
       },
     },
@@ -258,7 +258,7 @@ P:NPC {
     tome = {
       lines = { { id = "t_default", text = "Wilhelm puts the book in your hands; I set the tasks it asks for. Charity first, then a life held in your hands. The book only says what you should already know." } },
       choices = {
-        { text = "Why charity first?", next = "tome_charity" },
+        { text = "Charity comes before everything else?", next = "tome_charity" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll wait until there's something to strike.", next = "BACK", reply = "Wise, and patient, which is rarer in a warrior than you might think. I will call you when there is.", fx = { align = { order = 1 } } },
-        { text = "Waiting is how things get worse.", next = "BACK", reply = "It is, sometimes, and I lie awake fearing it. Still, I cannot strike what I cannot see.", fx = { align = { order = -1 } } },
+        { text = "Waiting is how things get worse.", next = "BACK", reply = "Sometimes, and I lie awake fearing it. Still, I cannot strike what I cannot see.", fx = { align = { order = -1 } } },
       },
     },
     xlock = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "Every day matters more now. That's a kind of gift.", next = "BACK",
-          reply = "Spoken like the young, or the short-lived, who never had the other thing. I would trade every precious day for the dull eternal ones back, and so would most of the elders, if they were honest.", fx = { align = { light = 1 } } },
+          reply = "Only the young, or the short-lived, can say that, for you never had the other thing. I would trade every precious day for the dull eternal ones back, and so would most of the elders, if they were honest.", fx = { align = { light = 1 } } },
         { text = "It was taken from you. You've every right to be bitter.", next = "BACK",
           reply = "Thank you for not telling me to be grateful, which is what the young do. Bitter is the word, and the wells taste of it some mornings.", fx = { align = { light = -1 } } },
         { text = "Are you afraid?", next = "mortal2" },
@@ -479,7 +479,7 @@ P:NPC {
     talon2 = {
       lines = { { id = "t2_default", text = "Their spirits walk the Dream while they sleep. Without the right relics, the waking can't be done, and they'd sleep forever without knowing it." } },
       choices = {
-        { text = "Then the relics matter.", next = "BACK", reply = "They do, and they are worth more than gold to the Circle. Find them, if you can.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the relics matter.", next = "BACK", reply = "More than gold, to the Circle. Find them, if you can.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they chose to sleep, then let them sleep.", next = "BACK", reply = "Some of them did, perhaps, but not like this. The Dream is no place to be trapped.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -917,7 +917,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It asks, and the Circle usually listens, because Darnassus and the Enclave need each other more than either will admit. A druid who heals the land and still answers a summons is worth three who only do one or the other." } },
       choices = {
         { text = "The Council should have my help whenever it asks.", next = "BACK", reply = "Then the Council will be glad of you, druid. Darnassus and the Enclave need each other.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A druid answers to the land, and not to any council.", next = "BACK", reply = "It does, and the Council knows it. But the land and the Council are not always at odds.", fx = { align = { order = -1 } } },
+        { text = "A druid answers to the land, and not to any council.", next = "BACK", reply = "The Council knows it. But the land and the Council are not always at odds.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -997,7 +997,7 @@ P:NPC {
       choices = {
         { text = "I helped him. I didn't know.", next = "zenn2", when = { questDone = TODO_QUEST("Zenn's Bidding") } },
         { text = "I'll stay away from him.", next = "BACK", reply = "Wise, and the Council will be glad of it. He is not worth the trouble.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whose favours I do is my own business.", next = "BACK", reply = "It is, and the Council will remember whose favours you do. That is their business.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Whose favours I do is my own business.", next = "BACK", reply = "Yours to choose, and the Council's to remember. That is their business.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
     zenn2 = {
@@ -1009,7 +1009,7 @@ P:NPC {
       },
     },
     herbs = {
-      lines = { { id = "h2_default", text = "You'll see what I mean about the soil: the plants are still deciding what to be. Show Denalan whatever looks wrong to you." } },
+      lines = { { id = "h2_default", text = "Look at the soil and you'll see what I mean: the plants are still deciding what to be. Show Denalan whatever looks wrong to you." } },
       choices = { { text = "I will.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } } },
     },
     ne_hold = {
@@ -1103,7 +1103,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some sleep here and some under the trees, and either is welcome. Your {pet} can curl up by the hearth if it likes; the last companion who did wouldn't leave for two days." },
       },
       choices = {
-        { text = "A warm bed tonight. A roof is a blessing.", next = "BACK", reply = "It is, and I am glad you think so. Sleep well, hunter.", fx = { align = { order = 1 } } },
+        { text = "A warm bed tonight. A roof is a blessing.", next = "BACK", reply = "A blessing, out here. Sleep well, hunter.", fx = { align = { order = 1 } } },
         { text = "I'll camp under the trees. Roofs make me restless.", next = "BACK", reply = "Then camp well, and come back for breakfast. Lyreena will be glad of the company.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1126,7 +1126,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave quietly at first light.", next = "BACK", reply = "Thank you, and I am sorry to ask it of you. Rest well, while you are here.", fx = { align = { light = 1 } } },
-        { text = "Hyjal was long ago. The power is still useful, and still mine.", next = "BACK", reply = "It was, but they remember it as though it were yesterday. Please be gentle with them.", fx = { align = { light = -1 } } },
+        { text = "Hyjal was long ago. The power is still useful, and still mine.", next = "BACK", reply = "Long ago to you, but they remember it as though it were yesterday. Please be gentle with them.", fx = { align = { light = -1 } } },
         { text = "What's on the road ahead?", next = "road" },
       },
     },
@@ -1285,8 +1285,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Under the canopy I hear the forest breathe. A roof shuts it out. Your spirits must know that feeling." } },
       choices = {
-        { text = "The forest's breath is worth hearing, Lyreena.", next = "BACK", reply = "It is, and it is worth more than any roof. Sleep under the trees with me some night.", fx = { align = { honor = 1 } } },
-        { text = "A roof keeps you safe. You should use one.", next = "BACK", reply = "It does, but it keeps out the forest too. I would rather have the forest.", fx = { align = { honor = -1 } } },
+        { text = "The forest's breath is worth hearing, Lyreena.", next = "BACK", reply = "Worth more than any roof. Sleep under the trees with me some night.", fx = { align = { honor = 1 } } },
+        { text = "A roof keeps you safe. You should use one.", next = "BACK", reply = "Safe, but it keeps out the forest too. I would rather have the forest.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1352,7 +1352,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not so very different, though I build a fire and you'd rather not, because the Circle says even a small flame makes the young tree flinch. I keep mine small and put it out properly, and I'd like to think Teldrassil forgives me." } },
       choices = {
-        { text = "The Circle is right, and a druid should sleep without fire.", next = "BACK", reply = "It is, and I do not disagree, though I build mine anyway. The Circle forgives me, mostly.", fx = { align = { order = 1 } } },
+        { text = "The Circle is right, and a druid should sleep without fire.", next = "BACK", reply = "I do not disagree, though I build mine anyway. The Circle forgives me, mostly.", fx = { align = { order = 1 } } },
         { text = "A small, careful fire does the forest no harm.", next = "BACK", reply = "It does not, and I am glad to hear a druid say it. The Circle is too strict, sometimes.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1385,11 +1385,11 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Sit by my fire, if you like. My people have slept under the stars since before there were roofs, and I'd guess your spirits like the open sky as well." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The fire's still going, so there's no hurry." },
+        { id = "h_again", text = "The fire's still going, so there's no hurry." },
       },
       choices = {
         { text = "Teach me.", next = "teach", fx = { affinity = 2, learn = { "camping" } } },
-        { text = "Why sleep outdoors?", next = "why" },
+        { text = "You sleep outdoors?", next = "why" },
         { text = "You look like you've camped in a good many places.", next = "where" },
         { text = "I'm a cook. What can I bring to a camp?", next = "cook", when = { profession = "Cooking" } },
         { text = "A hunter sleeps outdoors already.", next = "hunter_ly", when = { class = "HUNTER" } },
@@ -1415,7 +1415,7 @@ P:NPC {
       },
       choices = {
         { text = "The elders lost everything. Show them some patience.", next = "BACK",
-          reply = "I do, every time I pass his wells, and I bring him the first berries I find. Patience is easy; agreeing with him is the hard part.", fx = { align = { order = 1 } } },
+          reply = "Whenever I pass his wells, and I bring him the first berries I find. Patience is easy; agreeing with him is the hard part.", fx = { align = { order = 1 } } },
         { text = "Then go. The world's too big to waste on one tree.", next = "BACK",
           reply = "I keep telling the Sentinels at the gate the very same, and they look at me as though I'd suggested swimming to Stormwind.", fx = { align = { order = -1 } } },
         { text = "Where would you go first?", next = "young2" },

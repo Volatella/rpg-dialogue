@@ -265,7 +265,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, now. There's a war on." },
       },
       choices = {
-        { text = "Why do the mines matter?", next = "mines" },
+        { text = "What's in the mines worth fighting for?", next = "mines" },
         { text = "Tell me about the towers.", next = "towers" },
         { text = "Why fight over graveyards?", next = "graves" },
         { text = "Stormpike? Any relation to Vanndar?", next = "name" },
@@ -446,7 +446,7 @@ P:NPC {
       choices = {
         { text = "What makes the mines worth taking?", next = "mines" },
         { text = "Tell me about the towers.", next = "towers" },
-        { text = "Why do the graveyards matter?", next = "graves" },
+        { text = "Do the graveyards really matter that much?", next = "graves" },
         { text = "Who are the Frostwolves to you?", next = "clan" },
         { text = "The spirits of this valley are restless.", next = "spirits", when = { class = "SHAMAN" } },
         { text = "The Frostwolves know my deeds, Corporal.", next = "known", when = { reputation = { faction = "Frostwolf Clan", min = "honored" } } },
@@ -479,7 +479,7 @@ P:NPC {
         { id = "mp_default", text = "Peons dig wherever there is ore, and they complain wherever they dig. Some say the clan should not risk them in the valley at all, but a war without supplies is lost before it begins." },
       },
       choices = {
-        { text = "Then guard the peons well. They serve too.", next = "BACK", reply = "They do, and we will. A warrior who forgets the hands that feed him is a fool.", fx = { align = { light = 1 } } },
+        { text = "Then guard the peons well. They serve too.", next = "BACK", reply = "We will. A warrior who forgets the hands that feed him is a fool.", fx = { align = { light = 1 } } },
         { text = "Peons can be replaced. The mine cannot.", next = "BACK", reply = "Hard words, but war is hard. Do not say them where the peons can hear.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -645,7 +645,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "You have another question. Ask it; my ledgers will keep, and so will the cold." },
-        { id = "h_again", text = "Anything else? Ask before the ink in my ledger freezes again." },
+        { id = "h_again", text = "Be quick, before the ink in my ledger freezes again." },
         { id = "h_again2", text = "The snow and I are both patient." },
       },
       choices = {
@@ -678,7 +678,7 @@ P:NPC {
         { id = "em_default", text = "Every morning, when I wake to snow and dwarven singing. But Ashenvale has its own war with the Horde, and I would rather be useful in Alterac than idle in Darnassus." },
       },
       choices = {
-        { text = "Duty is worth the cold.", next = "BACK", reply = "It is, though I will tell you so with chattering teeth.", fx = { align = { order = 1 } } },
+        { text = "Duty is worth the cold.", next = "BACK", reply = "Worth it, though I will tell you so with chattering teeth.", fx = { align = { order = 1 } } },
         { text = "Go home. This isn't your war.", next = "BACK", reply = "Perhaps it is not. But a war against the Horde is everyone's war, the Sentinels say.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -981,7 +981,7 @@ P:NPC {
     machine = {
       lines = { { id = "m_default", text = "It turns you into a Little Helper for a while, red or green, our choice not yours. Then you wear off and go back to being whatever you were." } },
       choices = {
-        { text = "Why would anyone want that?", next = "why" },
+        { text = "Who would want that?", next = "why" },
         { text = "Sounds fun. Something else.", next = "BACK" },
       },
     },
@@ -1016,7 +1016,7 @@ P:NPC {
         { id = "yywon_job_d", text = "Answered a notice in Booty Bay, pal, Seasonal Help Wanted, No Experience Necessary, Eyebrows Optional. I figured the eyebrows bit was a joke, and I'm still waitin' for the left one to grow back, but the pay's good and the hot cider's free." },
       },
       choices = {
-        { text = "Why Dalaran, of all places?", next = "ywon_dalaran" },
+        { text = "Dalaran, of all places?", next = "ywon_dalaran" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

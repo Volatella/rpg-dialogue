@@ -63,7 +63,7 @@ P:NPC {
     southshore = {
       lines = { { id = "s_default", text = "So it is, and some of my old neighbours live there now, behind the walls with the Alliance. They'd shoot me on sight, and I can't decide whether that makes me sad or only tired." } },
       choices = {
-        { text = "They're your enemies now. Forget them.", next = "BACK", reply = "The Executor says the same, and she says it more kindly than you.", fx = { align = { honor = -1 } } },
+        { text = "They're your enemies now. Forget them.", next = "BACK", reply = "So I'm told, and usually more kindly than that.", fx = { align = { honor = -1 } } },
         { text = "Maybe one day there'll be peace between you.", next = "BACK", reply = "Maybe, {class}. I'll sit on these steps and wait for it.", fx = { align = { honor = 1 } } },
       },
     },
@@ -81,7 +81,7 @@ P:NPC {
         { id = "xh1", text = "They hate what I am, and I can't blame them for it. I'd have hated me too, before. They bring their soldiers up the hill and set fire to the houses we used to share Midsummer suppers in." },
       },
       choices = {
-        { text = "They're the enemy now. Let them burn.", next = "BACK", reply = "Spoken like a Deathguard. Some days I agree with you.", fx = { align = { light = -1 } } },
+        { text = "They're the enemy now. Let them burn.", next = "BACK", reply = "You sound like a Deathguard. Some days I agree with you.", fx = { align = { light = -1 } } },
         { text = "They're still your neighbours, whatever's happened.", next = "BACK", reply = "That's a soft thing to say, and I don't know whether to thank you for it.", fx = { align = { light = 1 } } },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
         { id = "xt1", text = "It ought to, I suppose. I carried water for a baker once, and now I carry it for plague. But the living tried to burn me twice, and it's hard to weep for them." },
       },
       choices = {
-        { text = "The living brought this on themselves.", next = "BACK", reply = "Lydon says so, between hums.", fx = { align = { light = -1 } } },
+        { text = "The living brought this on themselves.", next = "BACK", reply = "Maybe. It's an easier thought to carry than the water.", fx = { align = { light = -1 } } },
         { text = "Plague is a coward's weapon, whoever uses it.", next = "BACK", reply = "Maybe so. Don't let the apothecaries hear you say it.", fx = { align = { light = 1 } } },
       },
     },
@@ -393,7 +393,7 @@ P:NPC {
     farmers = {
       lines = { { id = "fa_default", text = "Then they shouldn't feed soldiers. The Executor doesn't ask me to weigh their innocence, only to count them." } },
       choices = {
-        { text = "Every enemy supply line should be cut.", next = "BACK", reply = "Spoken like a Deathstalker. Darthalia would like you.", fx = { align = { honor = -1 } } },
+        { text = "Every enemy supply line should be cut.", next = "BACK", reply = "Darthalia would like you. Every Deathstalker says the same.", fx = { align = { honor = -1 } } },
         { text = "There's no honour in burning farms.", next = "BACK", reply = "Honour is a luxury of the living, {class}.", fx = { align = { honor = 1 } } },
       },
     },
@@ -478,7 +478,7 @@ P:NPC {
       },
       choices = {
         { text = "What did it look like?", next = "w3_look" },
-        { text = "That's a dangerous admission for a sergeant.", next = "BACK", reply = "It is, and that's why you'll keep it to yourself, along with my opinion of the mud." },
+        { text = "That's a dangerous admission for a sergeant.", next = "BACK", reply = "Which is why you'll keep it to yourself, along with my opinion of the mud." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -522,7 +522,7 @@ P:NPC {
       },
     },
     die = {
-      lines = { { id = "d_default", text = "It does, and nobody's died of it yet that I know of, though a few came back smelling of pitch. Call it a tradition, and a little poke in the eye for the Dark Lady." } },
+      lines = { { id = "d_default", text = "Nobody's died of it yet that I know of, though a few came back smelling of pitch. Call it a tradition, and a little poke in the eye for the Dark Lady." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     pine = {
@@ -541,7 +541,7 @@ P:NPC {
       lines = { { id = "ta_default", text = "It was a living town once, with a mill and a smithy and a fair every harvest, and now it's the Forsaken's, every stone of it. Some of the folk walking its streets were neighbours of ours, and that's the part none of us can talk about for long." } },
       choices = {
         { text = "Then we take it back, one day.", next = "BACK", reply = "One day, aye, when Stormwind sends us more than letters.", fx = { align = { order = 1 } } },
-        { text = "Let the dead keep it. Look after the living.", next = "BACK", reply = "Spoken like someone who never lived there, but you may be right.", fx = { align = { order = -1 } } },
+        { text = "Let the dead keep it. Look after the living.", next = "BACK", reply = "You never lived there, I can tell, but you may be right.", fx = { align = { order = -1 } } },
       },
     },
     refugee = {
@@ -612,7 +612,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you know Jory well?", next = "w3_jory" },
-        { text = "A herring on a headstone. That's lovely.", next = "BACK", reply = "It is, isn't it? I've half a mind to ask for one myself, only I can't decide what fish I'd be." },
+        { text = "A herring on a headstone. That's lovely.", next = "BACK", reply = "Isn't it? I've half a mind to ask for one myself, only I can't decide what fish I'd be." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -626,13 +626,13 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Smithers, caretaker of this yard. I dig the graves and keep them tidy, and these days I keep an eye on them too." } },
-      again = { { id = "h_again", text = "Anything else? I've a grave half dug." } },
+      again = { { id = "h_again", text = "Mind the spade; I've a grave half dug." } },
       choices = {
         { text = "How many graves have you dug since the plague?", next = "xcount" },
         { text = "Has anything ever risen in your yard?", next = "xrisen" },
         { text = "I am one of the dead you worry about.", next = "xdead", when = { race = "Scourge" } },
         { text = "I could bless these graves, if you'd like.", next = "xbless", when = { class = "PRIEST" } },
-        { text = "Why keep an eye on graves?", next = "eye" },
+        { text = "Is watching the graves really needed here?", next = "eye" },
         { text = "You look worried.", next = "worried" },
         { text = "Did you know many of the folk buried here?", next = "yknew" },
         { text = "Who will dig your grave, Smithers?", next = "ymine" },
@@ -778,7 +778,7 @@ P:NPC {
       again = { { id = "h_again", text = "Quickly, {class}, there's no time, and my voice is going!" } },
       choices = {
         { text = "Calm down. Who are you, exactly?", next = "xwho" },
-        { text = "Why does anyone want Maleb dead?", next = "xmaltory" },
+        { text = "Who would want Maleb dead?", next = "xmaltory" },
         { text = "You're making a lot of noise for a warning.", next = "xnoise" },
         { text = "Who would want the Magistrate dead?", next = "who" },
         { text = "Where did you see them?", next = "where" },
@@ -903,7 +903,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I sew for the farms of Hillsbrad Fields, mostly work shirts and the odd wedding dress, though there haven't been many weddings since the plague." } },
-      again = { { id = "h_again", text = "Anything else? I've a seam to finish." } },
+      again = { { id = "h_again", text = "Needle's threaded, so talk while I sew." } },
       choices = {
         { text = "A tailor should sew a farmhand's shirt as well as a lord's.", next = "BACK", reply = "I always have. A farmhand's shirt does more honest work than any lord's coat in Lordaeron.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Use the cheap thread on the farmhands. They'll never notice.", next = "BACK", reply = "They notice when it tears halfway through harvest, and then they don't come back. I need every one of them.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -923,7 +923,7 @@ P:NPC {
     hard = {
       lines = { { id = "h2_default", text = "Hard as stone. The Forsaken raid the fields, the farmers can barely pay, and half my thread comes up from Southshore on carts that don't always arrive." } },
       choices = {
-        { text = "Why not move to Southshore?", next = "move" },
+        { text = "Wouldn't Southshore be safer?", next = "move" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1195,7 +1195,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Mirvyna Jinglepocket, Smokywood Pastures, valley concession. The Stormpike dwarves eat like starved bears, and I've the only stove on this side of the mountain." } },
-      again = { { id = "h_again", text = "Anything else? Bell's gettin' cold, and so are the pies." } },
+      again = { { id = "h_again", text = "Bell's gettin' cold, an' so are the pies." } },
       choices = {
         { text = "The Stormpikes deserve honest pies for honest coin.", next = "BACK", reply = "Honest pies, aye, and honest prices, give or take the mountain surcharge. A girl's got overhead.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the ale. The Stormpikes are too cold to taste it.", next = "BACK", reply = "Ha! You've never met a thirsty dwarf, sweetheart. They'd know, and they'd take the stall apart.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -1398,7 +1398,7 @@ P:NPC {
       },
     },
     spirits = {
-      lines = { { id = "sh_default", text = "They are, shaman, because these peaks remember the old clan and the wolves who ran with it. Drek'Thar listens to them every night, and lately they speak of iron and digging." } },
+      lines = { { id = "sh_default", text = "Loud tonight, shaman, because these peaks remember the old clan and the wolves who ran with it. Drek'Thar listens to them every night, and lately they speak of iron and digging." } },
       choices = { { text = "I'll listen too. Something else.", next = "BACK" } },
     },
     camps = {
@@ -1737,8 +1737,8 @@ P:NPC {
         { id = "w3_scars_1", text = "A rifle ball in the shoulder, still in there, that aches when the weather turns, and a burn across my back from a dwarf's black powder. The dwarves fight with fire and iron, and they never stop until you've broken the iron or put out the fire." },
       },
       choices = {
-        { text = "Why keep the ball in your shoulder?", next = "w3_ball" },
-        { text = "The dwarves are worthy enemies.", next = "BACK", reply = "They are, and I'll say so to their faces, between blows. An enemy who never runs deserves to be fought properly." },
+        { text = "You kept the ball in your shoulder?", next = "w3_ball" },
+        { text = "The dwarves are worthy enemies.", next = "BACK", reply = "Worthy, and I'll say so to their faces, between blows. An enemy who never runs deserves to be fought properly." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1891,7 +1891,7 @@ P:NPC {
         { text = "Dwarves don't hate dry kegs. We mourn them.", next = "keg", when = { race = "Dwarf" } },
         { text = "How long have you been buried?", next = "ylong" },
         { text = "Can you feel your feet?", next = "yfeet" },
-        { text = "Why do the Greench hate Winter Veil?", next = "yhate" },
+        { text = "What has the Greench got against Winter Veil?", next = "yhate" },
         { text = "I'm a goblin. This is hilarious.", next = "ygob", when = { race = "Goblin" } },
         { text = "Good luck with that.", next = "END" },
       },
@@ -2066,7 +2066,7 @@ P:NPC {
         { text = "You don't look like you miss Southshore.", next = "xsouth" },
         { text = "I'm Horde, Captain. I'm only passing.", next = "xhorde", when = { faction = "Horde" } },
         { text = "What's happening in the valley?", next = "valley" },
-        { text = "Why is a human with the Stormpike?", next = "human" },
+        { text = "A human with the Stormpike? How did that happen?", next = "human" },
         { text = "What do the dwarves make of a human captain?", next = "w3_dwarves" },
         { text = "How do you keep a cave supplied up here?", next = "x7_supply" },
         { text = "Have you ever met a Frostwolf face to face?", next = "x7_wolf" },
@@ -2105,7 +2105,7 @@ P:NPC {
         { id = "xw1", text = "Iron, he says, and the old relics under the mountain, and a valley to call the Stormpike's own. Between you and me, I think the Frostwolves insulted his grandfather and he's never forgotten it." },
       },
       choices = {
-        { text = "A war over a grudge is still a war worth winning.", next = "BACK", reply = "Spoken like a Stormpike. Vanndar would buy you a drink.", fx = { align = { honor = -1 } } },
+        { text = "A war over a grudge is still a war worth winning.", next = "BACK", reply = "Vanndar would buy you a drink for that.", fx = { align = { honor = -1 } } },
         { text = "Men shouldn't bleed in the snow for an old grudge.", next = "BACK", reply = "No, they shouldn't, and yet here we all are, bleeding.", fx = { align = { honor = 1 } } },
       },
     },
@@ -2168,7 +2168,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they mean it?", next = "w3_mean" },
-        { text = "Every mine needs a pair like that.", next = "BACK", reply = "It does, and every foreman needs to keep them from fighting each other. I spend half my day at it." },
+        { text = "Every mine needs a pair like that.", next = "BACK", reply = "Every foreman needs to keep them from fighting each other, too. I spend half my day at it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

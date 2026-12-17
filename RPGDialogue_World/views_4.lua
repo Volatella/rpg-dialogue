@@ -36,7 +36,7 @@ P:Views { topic = "spitelash", views = {
 
 P:Views { topic = "satyrs", views = {
   { id = "purge", text = "Satyrs are demon-spawn, and the only good one is a dead one.", fx = { opinion = { satyrs = "hate" }, trait = { stern = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "You'll get no argument here. The Haldarr, the Legashi, every satyr tribe sold itself to the Legion and kept the horns to prove it.", fx = { affinity = 1 } },
+    { id = "a", text = "Not a soul here would argue. The Haldarr, the Legashi, every satyr tribe sold itself to the Legion and kept the horns to prove it.", fx = { affinity = 1 } },
     { id = "b", when = { race = "NightElf" }, text = "Spoken like a Sentinel. Every satyr was a kaldorei before he bargained his soul away, and that is why your people cannot forgive them.", fx = { affinity = 1 } },
   } },
   { id = "pity", text = "Elves who traded everything for power are sad more than anything.", fx = { opinion = { satyrs = "pity" }, trait = { kind = 1 }, align = { light = -1 } }, replies = {
@@ -177,7 +177,7 @@ P:Views { topic = "silithid_hives", views = {
     { id = "b", text = "That's the sentiment at Cenarion Hold, more or less. Some of the druids would rather study them first, but they're losing the argument.", fx = { affinity = 1 } },
   } },
   { id = "study", text = "Somebody's guiding those bugs. Learn how the hives work and you'll know who.", fx = { align = { light = 1 }, opinion = { silithid_hives = "doubt" }, trait = { curious = 1 } }, replies = {
-    { id = "a", text = "Larksbane at Cenarion Hold says the same, and she's been in Hive'Ashi with a notebook, which is either very brave or very silly.", fx = { affinity = 1 } },
+    { id = "a", text = "Larksbane at Cenarion Hold is trying exactly that, and she's been in Hive'Ashi with a notebook, which is either very brave or very silly.", fx = { affinity = 1 } },
     { id = "b", text = "Maybe, but you'll learn it from inside a tunnel, and the tunnel will be learning about you as well." },
   } },
   { id = "fear", text = "I've seen those tunnels. I'll not be going back in.", fx = { opinion = { silithid_hives = "fear" }, trait = { cautious = 1 } }, replies = {
@@ -253,7 +253,7 @@ P:Views { topic = "bronze_dragonflight", views = {
   } },
   { id = "help", text = "If the bronze dragons know what's coming, they should be helping us.", fx = { opinion = { bronze_dragonflight = "distrust" }, trait = { stern = 1 }, align = { order = -1 } }, replies = {
     { id = "a", text = "They'd say they are, in their own way. Nozdormu's brood think in thousands of years, and we barely count in that." },
-    { id = "b", text = "I've said the same myself. Knowing and doing nothing is still a choice." },
+    { id = "b", text = "Knowing and doing nothing is still a choice, whatever the bronze care to call it." },
   } },
   { id = "trust", text = "They've watched the world longer than anyone. I'll trust their patience.", fx = { opinion = { bronze_dragonflight = "trust" }, trait = { patient = 1 }, align = { order = 1 } }, replies = {
     { id = "a", text = "Patience is the right word for them. They stopped the qiraji once, a thousand years ago, and they've been watching the wall since." },
@@ -402,7 +402,7 @@ P:Views { topic = "lordaeron", views = {
 
 P:Views { topic = "stratholme", views = {
   { id = "cleanse", text = "Stratholme has to be cleansed, for the sake of everyone who died there.", fx = { opinion = { stratholme = "hate" }, trait = { pious = 1 }, align = { light = 2 } }, replies = {
-    { id = "a", text = "The Argent Dawn says the same, and so does the Crusade, in its way. The Baron and his dead don't make it easy.", fx = { affinity = 1 } },
+    { id = "a", text = "That's the Argent Dawn's whole purpose, and the Crusade's too, in its way. The Baron and his dead don't make it easy.", fx = { affinity = 1 } },
     { id = "b", text = "It's been tried, more than once. Even the Scarlets only hold a corner of it, and they're half mad from the effort." },
   } },
   { id = "mercy", text = "He killed a city before the Plague could take it. Maybe that was mercy.", fx = { opinion = { stratholme = "doubt" }, trait = { skeptical = 1 }, align = { light = -1, order = 1 } }, replies = {
@@ -659,7 +659,7 @@ P:Views { topic = "varian", views = {
 
 P:Views { topic = "magni", views = {
   { id = "w2_king", when = { race = "Dwarf" }, text = "There's no better king under any mountain than Magni Bronzebeard.", fx = { opinion = { magni = "loyal" }, trait = { proud = 1 }, align = { order = 1 } }, replies = {
-    { id = "a", text = "Spoken like a true Bronzebeard, {g:lad|lass}, and I'll drink to it twice. He's a good king and a better host, and he's never once forgotten the Wildhammer were kin.", fx = { affinity = 1 } },
+    { id = "a", text = "I'll drink to that twice, {g:lad|lass}! He's a good king and a better host, and he's never once forgotten the Wildhammer were kin.", fx = { affinity = 1 } },
     { id = "b", text = "Aye, though his brother Muradin was the one with the head for war, and we've had no word of Muradin since Northrend." },
   } },
   { id = "w2_digging", when = { race = "Dwarf" }, text = "He spends more gold on old titan stones than on the Thandol Span.", fx = { opinion = { magni = "doubt" }, trait = { skeptical = 1 }, align = { order = -1 } }, replies = {
@@ -682,7 +682,7 @@ P:Views { topic = "cairne", views = {
     { id = "b", text = "That's a thing to say softly at Thunder Bluff, {class}, because Magatha would say it loudly and smile while she did." },
   } },
   { id = "w2_respect", when = { faction = "Alliance" }, text = "The tauren chieftain is the one Horde leader I'd trust to keep a truce.", fx = { opinion = { cairne = "respect" }, trait = { kind = 1 } }, replies = {
-    { id = "a", text = "Theramore says the same, and Lady Proudmoore would know. He speaks slowly, they say, and never says a thing he doesn't mean." },
+    { id = "a", text = "Lady Proudmoore trusts him, and she would know. He speaks slowly, they say, and never says a thing he doesn't mean." },
     { id = "b", text = "Trust him if you like, but remember he still answers to an orc warchief when the drums start." },
   } },
 } }

@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The Silver Hand looks at what a person does, not the alleys they do it in, though I've seen more of the second than I'd like. Uther worked with men of your trade during the war, and he never once pretended to enjoy it." } },
       choices = {
         { text = "Then I'll give you no reason to doubt me, my lord.", next = "BACK", reply = "Then we'll get on well. Uther would have said the same, and he'd have watched you just as closely.", fx = { align = { honor = 1 } } },
-        { text = "The war was won with knives as much as hammers, my lord.", next = "BACK", reply = "It was, and I've buried men who carried both. I'll not quarrel with you there, rogue, though I'll not cheer either.", fx = { align = { honor = -1 } } },
+        { text = "The war was won with knives as much as hammers, my lord.", next = "BACK", reply = "I've buried men who carried both. I'll not quarrel with you there, rogue, though I'll not cheer either.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -144,7 +144,7 @@ P:NPC {
         { text = "Priests and paladins must serve the same Light.", next = "priest", when = { class = "PRIEST" } },
         { text = "I'm ready to practise whatever you set me, my lord.", next = "practise", when = { class = "PALADIN" } },
         { text = "The Light seems a weapon in your hands, my lord.", next = "weapon", when = { class = "PALADIN" } },
-        { text = "Why does a dwarf need a human's Silver Hand?", next = "dwarf", when = { race = "Dwarf", class = "PALADIN" } },
+        { text = "Does a dwarf even need a human's Silver Hand?", next = "dwarf", when = { race = "Dwarf", class = "PALADIN" } },
         { text = "What does a paladin have that a warrior doesn't?", next = "warrior", when = { class = "WARRIOR" } },
         { text = "The other trainers here seem a mixed lot.", next = "others" },
         { text = "Do the Silver Hand look down on rogues, my lord?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -372,7 +372,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you keep your arms clean and your word cleaner, and I judge a {class} by both. You have not yet given me cause to find fault with either." },
+      { id = "rg_1", text = "You keep your arms clean and your word cleaner, and I judge a {class} by both. You have not yet given me cause to find fault with either." },
       { id = "rg_2", text = "I am not an easy man to please, as my students will tell you at length. You please me, and you may take that as a rare thing." },
       { id = "rg_values", when = { fondness = "values" }, text = "You hold to discipline when no one is there to see it, and that is the whole of what I try to teach. Most never learn it." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light answers you readily, I can see it in the way you carry yourself. Uther had that same ease, and I have rarely seen it since." },
@@ -500,7 +500,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I think it hears every honest prayer, though I'm only Arthur and not the Archbishop, so take that as you like. If your goddess hears them too, then nobody's being left out, and I find that a comfort." } },
+      lines = { { id = "xdruid_default", text = "It hears every honest prayer, I believe, though I'm only Arthur and not the Archbishop, so take that as you like. If your goddess hears them too, then nobody's being left out, and I find that a comfort." } },
       choices = {
         { text = "Every honest prayer is heard. That's comfort enough for me.", next = "BACK", reply = "And to me, friend. I suspect the Light and Elune have more in common than our scholars think.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My prayers are for Elune alone, Arthur. Your Light needn't listen.", next = "BACK", reply = "Then I'll not presume, and I'll keep my prayers to myself. Still, they'll be for you, whether the Light listens or not.", fx = { align = { light = -1 } } },
@@ -961,7 +961,7 @@ P:NPC {
       },
       choices = {
         { text = "The clerks were right to take them, Milton.", next = "BACK", reply = "I suppose they were, and I've told myself so every winter since. I still miss the bindings, mind you.", fx = { align = { order = 1 } } },
-        { text = "Half a library is no library at all, Milton.", next = "BACK", reply = "I said the same to the clerks, very quietly, after they'd left. You're a braver reader than I am.", fx = { align = { order = -1 } } },
+        { text = "Half a library is no library at all, Milton.", next = "BACK", reply = "I told the clerks exactly that, very quietly, after they'd left. You're a braver reader than I am.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Milton.", next = "BACK" },
       },
     },
@@ -1221,7 +1221,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "It's all I'd ever confess to, even in the Cathedral, and I'd thank you to note that I said so with a straight face. Some of us serve the kingdom from behind a counter, and we sleep about as well as you'd expect." } },
       choices = {
-        { text = "Confession eases the soul, Elling. The Cathedral's door is always open.", next = "BACK", reply = "It is, friend, and I go every week, and I confess to cheese. The Bishop has stopped asking.", fx = { align = { light = 1 } } },
+        { text = "Confession eases the soul, Elling. The Cathedral's door is always open.", next = "BACK", reply = "Every week, friend, and I confess to cheese. The Bishop has stopped asking.", fx = { align = { light = 1 } } },
         { text = "Keep your secrets. Not everything needs confessing.", next = "BACK", reply = "Thank you, friend. You'd be surprised how few people say so in this city.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1259,7 +1259,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Well, I sell cheese, only cheese, nothing but plain good cheese, and your spirits are welcome to inspect it if they like." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Cheese-related, ideally." },
+        { id = "h_again", text = "Was there more? Cheese-related, ideally." },
         { id = "h_again2", text = "Something more? Lower your voice, though; I'm told it carries." },
       },
       choices = {
@@ -1272,7 +1272,7 @@ P:NPC {
         { text = "Do soldiers really buy cheese for the march, Elling?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do you ever trade cheese for game, Elling?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Is cheesemaking all you do, Elling?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why would a cheesemaker need to say he's honest?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Does a cheesemaker often have to swear he's honest?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What exactly are you afraid I'll sniff out, Elling?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do the Slaughtered Lamb's regulars buy your cheese, Elling?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What do the spirits make of your cheese, Elling?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },

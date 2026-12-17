@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Something should be done about them. I'll thin their numbers.", next = "BACK", reply = "Then thin them, and gladly, and come back to tell me. The canyon has too many already.", fx = { align = { light = 1 } } },
-        { text = "I go down there to learn. What I learn is my own business.", next = "BACK", reply = "It is, but my Sentinels will watch you go down, and come up. Mind what you learn.", fx = { align = { light = -1 } } },
+        { text = "I go down there to learn. What I learn is my own business.", next = "BACK", reply = "Your business, but my Sentinels will watch you go down, and come up. Mind what you learn.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -275,7 +275,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Only fallen wood, and only from trees the storms brought down, because I learned long ago that a bow cut from a living tree never sits right in the hand. The orcs cut living wood by the cartload, and it shows in everything they make." } },
       choices = {
-        { text = "A good rule. The forest gives enough without cutting.", next = "BACK", reply = "It is, and it's served me well. This stave came off a limb the storm dropped last spring, and it'll outshoot anything cut green.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A good rule. The forest gives enough without cutting.", next = "BACK", reply = "It's served me well. This stave came off a limb the storm dropped last spring, and it'll outshoot anything cut green.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A bow's a bow. The wood doesn't care how it fell.", next = "BACK", reply = "The wood cares, friend, whether you do or not. Try a living-cut bow and you'll see.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I'll not hide behind someone else's hammer, though I'll thank you for swinging it. Walls are only as good as the people behind them, and the woods have kept me alive longer." } },
       choices = {
         { text = "Then I'll swing it for anyone who needs it.", next = "BACK", reply = "Then the woods are lucky to have you, and so am I. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Everyone fights their own battles out here.", next = "BACK", reply = "They do, and I prefer it that way. I'll watch my own back.", fx = { align = { honor = -1 } } },
+        { text = "Everyone fights their own battles out here.", next = "BACK", reply = "I prefer it that way. I'll watch my own back.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -367,9 +367,9 @@ P:NPC {
         { text = "Why would a mage come out here for the quiet?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Will you make a bow for a warrior, Bhaldaran?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do you ever wish for company out here, Bhaldaran?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why trust the woods over Astranaar's walls, Bhaldaran?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "You trust the woods over Astranaar's walls, Bhaldaran?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you really only use fallen wood for your bows?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why keep my companion away from your staves, Bhaldaran?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "What harm could my companion do to your staves, Bhaldaran?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "I'd have thought a shaman had no need of a bow, Bhaldaran.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "What's the oldest wood you've ever worked?", next = "w_old" },
         { text = "I'll let you work.", next = "END" },
@@ -393,7 +393,7 @@ P:NPC {
     },
     hunter = {
       lines = {
-        { id = "hunter_default", text = "You'll pay for it, and you'll treat it better than you treat your boots. A bow remembers how it's handled, whatever the humans say." },
+        { id = "hunter_default", text = "Pay for it, then, and treat it better than you treat your boots. A bow remembers how it's handled, whatever the humans say." },
       },
       choices = {
         { text = "Understood.", next = "BACK" },
@@ -452,7 +452,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The kelp is dying and the fish are leaving, and the naga have been working at something in the bay that they don't want seen. An orc can guard a camp, but he can't read the water, so I'd hear what a druid makes of it." } },
       choices = {
         { text = "I'll study the water first, then strike the naga where it matters.", next = "BACK", reply = "Good, and the shaman will be glad of you. Know the water, then strike.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Why read the water? Kill the naga and the shore will settle.", next = "BACK", reply = "Maybe it would, and I'd be glad of the heads. But I'd like to know what they're doing first.", fx = { align = { order = -1 } } },
+        { text = "Wouldn't killing the naga settle the shore faster than reading the water?", next = "BACK", reply = "Maybe it would, and I'd be glad of the heads. But I'd like to know what they're doing first.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -513,8 +513,8 @@ P:NPC {
         { id = "xcl_bfd_default", text = "Then the Twilight's Hammer have lost whatever beast they were feeding in the dark, and the naga will have to choose between a new master and the open sea. I've sent warriors into that cave who never came back, so I'll remember your face, whatever else the Horde forgets." },
       },
       choices = {
-        { text = "Remember your dead, Karang, not me. They went first.", next = "BACK", reply = "I do, every night, and I'll remember you with them. Lok'tar.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Remember me well. I'll want that favour back someday.", next = "BACK", reply = "You'll have it, if I'm still standing. Zoram'gar remembers.", fx = { align = { honor = -1 } } },
+        { text = "Remember your dead, Karang, not me. They went first.", next = "BACK", reply = "Them I remember already, and I'll remember you with them. Lok'tar.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Remember me well. I'll want that favour back someday.", next = "BACK", reply = "If I'm still standing, it's yours. Zoram'gar remembers.", fx = { align = { honor = -1 } } },
         { text = "The naga must have wanted something down there.", next = "xcl_bfd2" },
       },
     },
@@ -546,7 +546,7 @@ P:NPC {
         { text = "What has the sea brought ashore since the naga came?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What does Zoram'gar need from someone who works spells?", next = "xhcast", when = { class = { "PRIEST", "MAGE", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Who watches Zoram'gar from the trees?", next = "xhrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } } },
-        { text = "Why hold this strand at all?", next = "strand" },
+        { text = "Is this strand really worth holding?", next = "strand" },
         { text = "The naga must come from somewhere.", next = "naga" },
         { text = "You must send word to Splintertree now and then.", next = "splinter" },
         { text = "Then plainly: what do you need?", next = "orc", when = { race = "Orc" } },
@@ -719,7 +719,7 @@ P:NPC {
         { text = "Where do the Thistlefur keep their stores and their keys?", next = "xhrogue", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") }, class = "ROGUE", race = { "Orc", "Troll", "Scourge" } } },
         { text = "What drove the Thistlefur mad?", next = "madness" },
         { text = "Where will you go if you're freed?", next = "ruul", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } } },
-        { text = "Why did they take you for a bear?", next = "horde" },
+        { text = "They took you for a bear?", next = "horde" },
         { text = "Yama is waiting for you at Splintertree.", next = "tauren", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") }, faction = "Horde" } },
         { text = "I'll come back for you, Ruul.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } } },
         { text = "Rest well, Ruul, and stay out of cages.", next = "END", when = { questDone = TODO_QUEST("Freedom to Ruul") } },

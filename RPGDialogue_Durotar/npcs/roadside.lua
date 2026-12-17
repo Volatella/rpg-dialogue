@@ -388,7 +388,7 @@ P:NPC {
     blade_who = {
       lines = { { id = "bw_default", text = "If I knew a name, I'd have sent it to Thrall already. I only know the cultists go north with full packs and come back with empty ones, and that the Cleft of Shadow in the city is dark enough to hide anything." } },
       choices = {
-        { text = "Traitors deserve to be dragged into the light.", next = "BACK", reply = "They do, and I'll drag them out myself if I find them. Thrall will want to see their faces.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Traitors deserve to be dragged into the light.", next = "BACK", reply = "I'll drag them out myself if I find them. Thrall will want to see their faces.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Every orc chooses his own masters. That's freedom.", next = "BACK", reply = "Freedom, is it? We had our freedom once, and we chose demons. I'd rather have masters who don't want my soul.", fx = { affinity = -2, align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -593,7 +593,7 @@ P:NPC {
     land = {
       lines = { { id = "l_default", text = "That it be hard and honest, like the people who chose it. On the Echo Isles the rain came every day; here the fire sit close to the surface and the water be scarce, so we learn to give thanks for every rain." } },
       choices = {
-        { text = "A hard land makes a strong people.", next = "BACK", reply = "It does, mon, and we be strong because of it. Still, I won't say no if the clouds ever want to visit.", fx = { align = { honor = 1 } } },
+        { text = "A hard land makes a strong people.", next = "BACK", reply = "Strong as de rock, mon, and we be strong because of it. Still, I won't say no if the clouds ever want to visit.", fx = { align = { honor = 1 } } },
         { text = "Strong or not, we deserved better land.", next = "BACK", reply = "Maybe, but we got what we got, mon, and we make it home. The Echo Isles be Zalazane's for now, and Swart be patient.", fx = { align = { honor = -1 } } },
       },
     },
@@ -654,7 +654,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Keep your shield up when you're tired, because that's when everybody drops it. The quilboar at Razormane Grounds fight dirty and the Kul Tirans fight in lines, so learn both, and never charge a musket line across open ground unless you want a scar like mine." } },
       choices = {
         { text = "Scars are lessons, not trophies. I'll learn discipline.", next = "BACK", reply = "Now you're thinking like a warrior who'll live. Show me a scar and I'll show you the mistake that bought it.", fx = { align = { order = 1 } } },
-        { text = "Scars are trophies, and I want plenty of them.", next = "BACK", reply = "You'll get plenty, don't worry, and some of them will be the last. Keep your shield up.", fx = { align = { order = -1 } } },
+        { text = "Scars are trophies, and I want plenty of them.", next = "BACK", reply = "Durotar hands them out freely, and some of them will be the last. Keep your shield up.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -800,7 +800,7 @@ P:NPC {
     good = {
       lines = { { id = "g_default", text = "Feet first, then shield, then blade, and the head over all of them. A warrior who only knows how to swing dies young and loud." } },
       choices = {
-        { text = "Discipline wins more fights than rage.", next = "BACK", reply = "It does, and you'll learn it faster than most. Rage is good, but discipline keeps you alive.", fx = { align = { order = 1 } } },
+        { text = "Discipline wins more fights than rage.", next = "BACK", reply = "You'll learn that faster than most. Rage is good, but discipline keeps you alive.", fx = { align = { order = 1 } } },
         { text = "Rage won the orcs plenty of fights.", next = "BACK", reply = "Plenty, and lost plenty too. Ask any grunt who survived the camps what rage cost us before you make a friend of it.", fx = { align = { order = -1 } } },
       },
     },

@@ -144,7 +144,7 @@ P:NPC {
     neighbours = {
       lines = { { id = "n_default", text = "Better than I feared and worse than I hoped, which I'm told is how most guests are treated. The High Executor gives me a corner and asks me nothing, and the apothecaries ask me questions all day, mostly about which mushrooms are poisonous." } },
       choices = {
-        { text = "Why do the apothecaries want to know that?", next = "neigh_apoth" },
+        { text = "What do the apothecaries want with that?", next = "neigh_apoth" },
         { text = "And the others at the Sepulcher?", next = "neigh_others" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -154,7 +154,7 @@ P:NPC {
       lines = { { id = "na_default", text = "They tell me it's for their work against the Scourge, and I've decided to believe them, since the other choice is to stop answering. Renferrel listens very closely, though, and writes everything down in a hand too small for me to read." } },
       choices = {
         { text = "You should stop answering them, Mura.", next = "BACK", reply = "Perhaps I should, but they always ask so politely. I will keep watching what they do with my answers.", fx = { align = { honor = 1 } } },
-        { text = "Their work keeps the Forsaken alive. Help them.", next = "BACK", reply = "It does, and I have seen it. I will help where I can, and pray to the Earth Mother that I am right.", fx = { align = { honor = -1 } } },
+        { text = "Their work keeps the Forsaken alive. Help them.", next = "BACK", reply = "I have seen it. I will help where I can, and pray to the Earth Mother that I am right.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -261,7 +261,7 @@ P:NPC {
           text = "One of the Warchief's people! You'll be wanting a letter carried home to Orgrimmar, I expect, and I'm afraid my route is a short one, though I could recommend a bat." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a long walk ahead and I'd like to start it before dark." },
+        { id = "h_again", text = "The walk ahead is long, and I'd like to start it before dark." },
         { id = "h_again2", text = "I always have time for a friend, or something like a friend." },
       },
       choices = {

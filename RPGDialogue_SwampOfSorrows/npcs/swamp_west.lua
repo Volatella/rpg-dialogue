@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "What happened to your caravan?", next = "ambush" },
         { text = "What's so important about these supplies?", next = "reagents" },
-        { text = "Why not leave the wagon and walk out?", next = "stay" },
+        { text = "Couldn't you leave the wagon and walk out?", next = "stay" },
         { text = "Where did the caravan come from?", next = "darkshire" },
         { text = "Can you mend the wagon?", next = "wood", when = { questDone = TODO_QUEST("The Lost Caravan") } },
         { text = "Tell me about Quartermaster Lungertz.", next = "lungertz", when = { questActive = TODO_QUEST("Deliver the Shipment") } },
@@ -132,7 +132,7 @@ P:NPC {
         { id = "ng_default", text = "A fortress in the hills of the Blasted Lands, built to watch the Dark Portal day and night. The mages there study it, and the soldiers keep the ogres off them while they do, and none of them can grow so much as a turnip in that red dirt, so everything comes by caravan." },
       },
       choices = {
-        { text = "Someone has to watch the Portal. It's worth the cost.", next = "BACK", reply = "It is, and the lads knew it when they signed on. I'll get these crates there if it kills me.", fx = { align = { order = 1 }, learn = { "nethergarde" } } },
+        { text = "Someone has to watch the Portal. It's worth the cost.", next = "BACK", reply = "The lads knew it when they signed on. I'll get these crates there if it kills me.", fx = { align = { order = 1 }, learn = { "nethergarde" } } },
         { text = "A dead gate isn't worth all these dead caravans.", next = "BACK", reply = "Dead, maybe, but the things that come through it aren't. I'll not argue the point with the lads' graves around me.", fx = { align = { order = -1 }, learn = { "nethergarde" } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "nethergarde" } } },
       },
@@ -389,7 +389,7 @@ P:NPC {
         { id = "lf_default", text = "When they come for us, yes, and I have done it with my own hands, more than once. It is the worst thing I know, to look at a face you knew and strike it, and I would not wish it on you." },
       },
       choices = {
-        { text = "You protect the living. That's what a leader does.", next = "BACK", reply = "It is, and I do it, though it breaks something in me each time. Thank you for saying it plainly.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "You protect the living. That's what a leader does.", next = "BACK", reply = "A leader does, though it breaks something in me each time. Thank you for saying it plainly.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Let strangers do it for you, then. We don't know their faces.", next = "BACK", reply = "Strangers would be kinder to us, perhaps, and crueller to them. I will think on it, friend.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -402,7 +402,7 @@ P:NPC {
       choices = {
         { text = "Where are they keeping them?", next = "crystals_where" },
         { text = "Some things are worth fighting for. I'll fetch them.", next = "BACK", reply = "Thank you, friend. They are only crystals to you, but to us they are memory, and memory is all we have.", fx = { align = { order = 1 }, affinity = 1, learn = { "draenethyst" } } },
-        { text = "Crystals are only stones. Your people matter more.", next = "BACK", reply = "They do, and I would not trade one of them for a crystal. But the crystals hold something of who we were.", fx = { align = { order = -1 }, learn = { "draenethyst" } } },
+        { text = "Crystals are only stones. Your people matter more.", next = "BACK", reply = "I would not trade one of them for a crystal. But the crystals hold something of who we were.", fx = { align = { order = -1 }, learn = { "draenethyst" } } },
       },
     },
     crystals_where = {
@@ -518,7 +518,7 @@ P:NPC {
     w8_fine = {
       lines = { { id = "w8_fine_a", text = "A vest of green scale, stitched so close the rain beads on it and runs away, which I made for no one and sold to no one. It hangs in my tent, and I look at it when I cannot remember why I still work." } },
       choices = {
-        { text = "Why not sell it?", next = "w8_fine2" },
+        { text = "Would you ever sell it?", next = "w8_fine2" },
         { text = "It sounds beautiful.", next = "w8_fine2" },
         { text = "I work leather. Could I see the stitching?", next = "w8_fine2", when = { profession = "Leatherworking" } },
         { text = "I have another question for you, Masat.", next = "BACK" },
@@ -563,7 +563,7 @@ P:NPC {
     },
     mas_lost1 = {
       lines = {
-        { id = "mas_lost1_1", text = "They do, and some of them were our own once, before they forgot themselves entirely. They walk the swamp with nothing in their eyes, and they strike at anyone who comes near, even those who knew their names." },
+        { id = "mas_lost1_1", text = "Too close, and some of them were our own once, before they forgot themselves entirely. They walk the swamp with nothing in their eyes, and they strike at anyone who comes near, even those who knew their names." },
       },
       choices = {
         { text = "Can they be brought back?", next = "mas_lost2" },

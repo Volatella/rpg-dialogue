@@ -106,7 +106,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wagons, and the crates on them, and who signs for them when they arrive, because they come from the Forsaken lands. And keep {pet} still, please, because the orcs keep wolves down there, and a wolf can smell a beast on the ridge." },
       },
       choices = {
-        { text = "If it's plague, we stop it, whatever it costs.", next = "BACK", reply = "Phin says the same, and he's usually right. I'd rather it cost us than Hillsbrad.", fx = { align = { light = 1 } } },
+        { text = "If it's plague, we stop it, whatever it costs.", next = "BACK", reply = "Then we're agreed. I'd rather it cost us than Hillsbrad.", fx = { align = { light = 1 } } },
         { text = "Watch and report. What the Forsaken brew isn't our concern.", next = "BACK", reply = "Easy to say from up here, where the wind blows the smell away. I'll report, but I'll not pretend it's nothing.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -171,13 +171,13 @@ P:NPC {
       choices = {
         { text = "What are the Forsaken doing at Go'Shek Farm?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What's going on down at Go'Shek Farm?", next = "courier" },
-        { text = "Why does Phin care about an orc farm?", next = "phin" },
+        { text = "What's an orc farm to Phin?", next = "phin" },
         { text = "You look like you've been out here a long while.", next = "watch" },
         { text = "Phin said you hadn't checked in. He was frantic.", next = "frantic", when = { questActive = TODO_QUEST("Hints of a New Plague?") } },
         { text = "What kind of writing is on the courier's papers?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What are the Forsaken doing at Go'Shek Farm?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "You seem to fear the plague is coming to the Highlands.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why not just attack Go'Shek Farm outright, Quae?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Couldn't we just attack Go'Shek Farm outright, Quae?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What should I watch for at Go'Shek Farm, Quae?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What would you have a paladin do about Go'Shek Farm, Quae?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Something of mine could scout Go'Shek unseen, Quae. It doesn't need sleep.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of the Forsaken, Quae?", next = "opn_forsaken" },
-        { text = "Stealing their papers beats a fight.", next = "BACK", reply = "It does, and it's safer for Kinelory. Thank you for seeing it that way.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Stealing their papers beats a fight.", next = "BACK", reply = "And it's safer for Kinelory. Thank you for seeing it that way.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "We should face the courier openly and take them.", next = "BACK", reply = "Openly? Kinelory would love that, and I'd spend the whole time terrified. Let's try it quietly first.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -317,7 +317,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Somebody has to, and Phin trusted me with this. I've been scared since the day we got here, so scared I couldn't eat the first week. It turns out you can be scared and still keep walking." } },
       choices = {
         { text = "That's true courage. The Light walks with you.", next = "BACK", reply = "Thank you. I'll take any company the Light offers, and yours too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your fear is telling you something. Let someone else take him.", next = "BACK", reply = "It is, and it's been telling me since I woke up. I'm going anyway.", fx = { align = { light = -1 } } },
+        { text = "Your fear is telling you something. Let someone else take him.", next = "BACK", reply = "Since I woke up, it's been telling me. I'm going anyway.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

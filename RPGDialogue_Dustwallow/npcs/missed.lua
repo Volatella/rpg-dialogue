@@ -67,7 +67,7 @@ P:NPC {
     },
     ythink = {
       lines = {
-        { id = "ymikalpierce4", text = "I think a family should stay together. And I think a father should keep his children safe. I can't do both." },
+        { id = "ymikalpierce4", text = "A family should stay together. And a father should keep his children safe. I can't do both." },
       },
       choices = {
         { text = "Stay together. The walls will hold.", next = "BACK", reply = "I want to believe it. Amie would be pleased to hear you say so.", fx = { align = { order = 1 } } },
@@ -139,7 +139,7 @@ P:NPC {
       choices = { { text = "Well said. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     marsh = {
-      lines = { { id = "m_default", text = "It is, and I won't pretend the damp doesn't get into everything. But the marsh is a wall of its own, and since the Shady Rest burned I've been glad to have water on every side of us." } },
+      lines = { { id = "m_default", text = "Hard, and I won't pretend the damp doesn't get into everything. But the marsh is a wall of its own, and since the Shady Rest burned I've been glad to have water on every side of us." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Let her choose. A child should follow her own heart.", next = "BACK", reply = "You sound like Mikal. Perhaps you're both right, and I'm only frightened.", fx = { align = { order = 1 } } },
-        { text = "Guide her firmly. A mother knows best.", next = "BACK", reply = "My own mother would have said the same. I'll think on it, though Sara won't thank either of us.", fx = { align = { order = -1 } } },
+        { text = "Guide her firmly. A mother knows best.", next = "BACK", reply = "That's how I was raised, and I turned out well enough. I'll think on it, though Sara won't thank either of us.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -332,7 +332,7 @@ P:NPC {
         { id = "ybsarapierce2", when = { class = "PRIEST" }, text = "Are you a priest? Our priest says the Light is in everyone, even Dahne when he's being annoying." },
       },
       choices = {
-        { text = "Learning your letters is important.", next = "BACK", reply = "The priest says so too! I'm getting good at them.", fx = { align = { order = 1 } } },
+        { text = "Learning your letters is important.", next = "BACK", reply = "I know! I can write my whole name now, and Dahne's too.", fx = { align = { order = 1 } } },
         { text = "Letters are boring. Adventure is better.", next = "BACK", reply = "Me too! But Mama says no.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -479,7 +479,7 @@ P:NPC {
         { id = "ybdahnepierce2", when = { class = { "WARRIOR", "PALADIN" } }, text = "What's your sword called? Is it something brave? Mine's called Splinter, but that's brave too." },
       },
       choices = {
-        { text = "Splinter is a fine name for a sword.", next = "BACK", reply = "Papa says so too! I'm going to be a guard.", fx = { align = { honor = 1 } } },
+        { text = "Splinter is a fine name for a sword.", next = "BACK", reply = "It's the best name! I'm going to be a guard.", fx = { align = { honor = 1 } } },
         { text = "Wooden swords are for babies.", next = "BACK", reply = "They're not! Sara, they said a mean thing.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -703,7 +703,7 @@ P:NPC {
         { text = "Jim, you can rest now. Go to the Light.", next = "BACK", when = { class = { "PRIEST", "PALADIN" } }, reply = "Rest? I can't rest, friend, not with the hearth to keep. Lynn will be home soon, and someone must have the kettle on." },
         { text = "What's your favourite part of the job?", next = "yfav" },
         { text = "What's on your menu tonight, Jim?", next = "w7_menu" },
-        { text = "Why do they call you Smiling Jim?", next = "x7_smile" },
+        { text = "Who gave you the name Smiling Jim?", next = "x7_smile" },
         { text = "What's the road like outside your door?", next = "x7_road" },
         { text = "Rest easy, Jim.", next = "END" },
       },
@@ -907,7 +907,7 @@ P:NPC {
     },
     w7_league3 = {
       lines = {
-        { id = "w7_league3_l1", text = "I do, and they're grand drawings, if I say so myself. But a drawing of a stone doesnae tell ye what the stone means, and that's the bit I care about." },
+        { id = "w7_league3_l1", text = "Every month, and they're grand drawings, if I say so myself. But a drawing of a stone doesnae tell ye what the stone means, and that's the bit I care about." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -929,7 +929,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     swamp = {
-      lines = { { id = "sw_default", text = "It is, and my boots will never forgive me for it. But the League goes where the old secrets are, and nae dwarf ever found anything worth finding by staying where it was comfortable." } },
+      lines = { { id = "sw_default", text = "My boots will never forgive me for it. But the League goes where the old secrets are, and nae dwarf ever found anything worth finding by staying where it was comfortable." } },
       choices = { { text = "Spoken like an explorer. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -1001,7 +1001,7 @@ P:NPC {
     x7_gun3 = {
       lines = { { id = "x7_gun3_l", text = "Well, I'll not say you're wrong to your face. But try keeping powder dry in Dustwallow for a week, and then come back and tell me how loudly it argues." } },
       choices = {
-        { text = "Fair point. The marsh is your country.", next = "BACK", reply = "It is, for my sins. Keep a bow handy, just in case." },
+        { text = "Fair point. The marsh is your country.", next = "BACK", reply = "For my sins. Keep a bow handy, just in case." },
         { text = "I'll take my chances. Something else.", next = "BACK" },
       },
     },
@@ -1079,7 +1079,7 @@ P:NPC {
     },
     w7_hard3 = {
       lines = {
-        { id = "w7_hard3_l1", text = "It is, but a craftsman without a little pride makes nothing worth keeping." },
+        { id = "w7_hard3_l1", text = "Dangerous, maybe, but a craftsman without a little pride makes nothing worth keeping." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1276,8 +1276,8 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     everyone = {
-      lines = { { id = "e_default", text = "I do, and I remember most of them. More swords and fewer families are coming ashore these days, which tells you what the east thinks is happening out here." } },
-      choices = { { text = "And what do you think?", next = "BACK", reply = "I think Lady Proudmoore has kept us safe this long, and I'll keep meeting the ship until she says otherwise." } },
+      lines = { { id = "e_default", text = "Most of them, and I remember most of them too. More swords and fewer families are coming ashore these days, which tells you what the east thinks is happening out here." } },
+      choices = { { text = "And what do you think?", next = "BACK", reply = "That Lady Proudmoore has kept us safe this long, and I'll keep meeting the ship until she says otherwise." } },
     },
     kt_jaina = {
       big = true,
@@ -1333,7 +1333,7 @@ P:NPC {
     x7_peel2 = {
       lines = { { id = "x7_peel2_l", text = "Soft? Ask any of them after a sack of onions in this heat. Half go back to their posts swearing never to sleep again, and one or two ask to stay, and those I keep, because a soldier who likes a kitchen is rarer than a dry boot." } },
       choices = {
-        { text = "So the punishment finds you your best help.", next = "BACK", reply = "It does, and don't you tell the captain, or he'll stop sending them." },
+        { text = "So the punishment finds you your best help.", next = "BACK", reply = "Every time, and don't you tell the captain, or he'll stop sending them." },
         { text = "Let me ask you about something else, Dwane.", next = "BACK" },
       },
     },
@@ -1361,7 +1361,7 @@ P:NPC {
         { id = "ybdwanewertle2", when = { race = "Dwarf" }, text = "For a dwarf, I'd roast a ram, if I had one. I'll settle for a boar and a barrel, and you'll not complain." },
       },
       choices = {
-        { text = "A good feast keeps the town cheerful.", next = "BACK", reply = "It does, and a cheerful garrison eats its greens without complaint. A feast is the cheapest morale there is, if you know how to stretch it.", fx = { align = { light = 1 } } },
+        { text = "A good feast keeps the town cheerful.", next = "BACK", reply = "Cheerful, fed and eating its greens without complaint. A feast is the cheapest morale there is, if you know how to stretch it.", fx = { align = { light = 1 } } },
         { text = "A feast is a waste of good supplies.", next = "BACK", reply = "A waste? You'll not be at my table, then. Out of the doorway.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1456,7 +1456,7 @@ P:NPC {
       big = true,
       lines = { { id = "ktj_default", text = "I cooked for the Admiral's own crew, and I've fed his daughter's soldiers every day since he died on this island, and there's not a night I don't think about that. She let the orcs and those trolls cut down her own father, and then she asked us to set the table for the Warchief's envoys." } },
       choices = {
-        { text = "That's betrayal, plain and simple.", next = "BACK", reply = "It is, and I've said it to my pots every night for years. They're the only ones who don't argue.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
+        { text = "That's betrayal, plain and simple.", next = "BACK", reply = "I've said it to my pots every night for years. They're the only ones who don't argue.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "The Admiral attacked allies. She had to choose.", next = "BACK", reply = "Allies, {g:he|she} calls them. Well, maybe you're right, but I'll not be the one to tell the old crew so.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1510,7 +1510,7 @@ P:NPC {
         { id = "x7_dry2_m", when = { class = "MAGE" }, text = "You'll know better than I do why it fails every spring, if you care to look at it. The Lady says a town is only as good as its memory, and when the charm goes soft I copy everything by candlelight, and lose a week and very nearly my temper." },
       },
       choices = {
-        { text = "A town's memory is worth the trouble.", next = "BACK", reply = "I think so. Few others do, until they need a deed found." },
+        { text = "A town's memory is worth the trouble.", next = "BACK", reply = "It is. Few others agree, until they need a deed found." },
         { text = "I had something else on my mind, Clerk.", next = "BACK" },
       },
     },

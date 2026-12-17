@@ -91,7 +91,7 @@ P:NPC {
         { text = "How did a human end up here?", next = "human" },
         { text = "Your archive must go back centuries.", next = "archive" },
         { text = "Something must have been sealed inside that chitin.", next = "journal", when = { questDone = TODO_QUEST("Under the Chitin Was...") } },
-        { text = "Why call Rabine the den mother?", next = "rabine" },
+        { text = "Rabine is the den mother? How so?", next = "rabine" },
         { text = "Could a mage help you read the oldest texts?", next = "xmage", when = { class = "MAGE" } },
         { text = "I'll leave you to your shelves.", next = "END" },
       },
@@ -257,7 +257,7 @@ P:NPC {
         { id = "f_default", text = "A celebration of the new year and of the people who came before us. We honor our elders, and we light the sky so the ancestors can see we haven't forgotten them." },
       },
       choices = {
-        { text = "Why hold it in Moonglade?", next = "festival_why" },
+        { text = "What makes Moonglade the place to hold it?", next = "festival_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -459,7 +459,7 @@ P:NPC {
       choices = {
         { text = "What do you make of the Horde, sharing this field?", next = "op_ask" },
         { text = "Show me where I can fly.", next = "BUSINESS", when = { faction = "Alliance" } },
-        { text = "Why keep your birds out here, away from the village?", next = "edge" },
+        { text = "Do the druids not want the birds in the village?", next = "edge" },
         { text = "Where do your birds fly from here?", next = "routes" },
         { text = "Horde and Alliance seem to share this place.", next = "peace" },
         { text = "Do you ever speak with the wind rider master?", next = "xhorde", when = { faction = "Horde" } },
@@ -473,7 +473,7 @@ P:NPC {
         { id = "e_default", text = "Have you ever heard a hippogryph at dawn? Noisy creatures, whatever the songs say, and the druids like their quiet. Out here the birds can see the lake, and that keeps them calm." },
       },
       choices = {
-        { text = "Why should the lake calm them?", next = "edge_lake" },
+        { text = "The lake calms them? How?", next = "edge_lake" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -511,7 +511,7 @@ P:NPC {
         { id = "rs_default", text = "Burned, or healed? The druids would say healed, and they'd say it slowly, over a hundred years. I only know that I'd like my birds to cross that forest without their feathers standing on end, and I'm not patient enough to wait a century for it." },
       },
       choices = {
-        { text = "Heal it, however long it takes. Burning only spreads the ruin.", next = "BACK", reply = "The Circle says so, and my birds would agree, I think. A hundred years is a long time to wait, but not to a forest.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Heal it, however long it takes. Burning only spreads the ruin.", next = "BACK", reply = "Patience is the Circle's whole creed, and my birds would agree. A hundred years is a long time to wait, but not to a forest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn out the worst of it. Some things can't be saved.", next = "BACK", reply = "That's a hard road, and the druids would wince to hear it. Still, I can't say my birds haven't wished for it, crossing that rot.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -559,7 +559,7 @@ P:NPC {
     },
     peace = {
       lines = {
-        { id = "p_default", text = "They do, and so do I, with the wind rider master on the far side of the glade. Keeper Remulos will not have blood spilled here, and nobody yet has been foolish enough to test him." },
+        { id = "p_default", text = "They share it the way I share the glade with the wind rider master on the far side. Keeper Remulos will not have blood spilled here, and nobody yet has been foolish enough to test him." },
       },
       choices = {
         { text = "Does it trouble you, sharing it?", next = "peace_feel" },
@@ -572,7 +572,7 @@ P:NPC {
         { id = "pf_default", text = "Sometimes, when I think of Ashenvale. But the birds don't care which banner you fly under, and here I try to be more like the birds." },
       },
       choices = {
-        { text = "Peace here is worth guarding, whatever the war.", next = "BACK", reply = "It is, and I'll guard it gladly. Faustron and I even share a water trough now, which took us a whole season to agree on.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Peace here is worth guarding, whatever the war.", next = "BACK", reply = "With my life, if need be. Faustron and I even share a water trough now, which took us a whole season to agree on.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Horde doesn't belong here, truce or not.", next = "BACK", reply = "The Keeper says otherwise, and on this ground his word is law, whatever I feel. I keep my bow unstrung here, and so should you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -635,7 +635,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "Respect's the right word. The Warchief said the same of them after Hyjal, and he was there to see it." } },
+      lines = { { id = "op_r2_default", text = "Respect's the right word. Orcs and elves bled together at Hyjal, and the Warchief has never forgotten it." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r3 = {

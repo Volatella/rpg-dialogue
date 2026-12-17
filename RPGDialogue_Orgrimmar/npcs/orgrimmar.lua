@@ -152,7 +152,7 @@ P:NPC {
         { id = "xrogue_default", text = "You serve it in a way many forget, and I won't be one of them. When I escaped Durnholde, a quiet friend and an unlocked door freed me as surely as any battle, so I know the worth of work done in the dark, so long as it's done for the Horde and never against it." },
       },
       choices = {
-        { text = "Knives in the dark win battles before they start, Warchief.", next = "BACK", reply = "They do, and I've had cause to be grateful for them. Just make sure the knife is always pointed outward.", fx = { align = { honor = -1 } } },
+        { text = "Knives in the dark win battles before they start, Warchief.", next = "BACK", reply = "I've had cause to be grateful for them. Just make sure the knife is always pointed outward.", fx = { align = { honor = -1 } } },
         { text = "I'd still rather stand in the open for the Horde.", next = "BACK", reply = "Then stand in the open, and I'll be proud to have you there. The Horde needs both.", fx = { align = { honor = 1 } } },
         { text = "What does the Horde stand for?", next = "horde" },
       },
@@ -292,7 +292,7 @@ P:NPC {
           text = "A primer stolen from a camp guard, I'm told. I learned my letters from a human too, in Durnholde, so I won't be the one to tell you where knowledge may come from." },
       },
       choices = {
-        { text = "The Horde needs new strength, Warchief, not only the old ways.", next = "BACK", reply = "It does, and I won't deny it. Seek it, but ask what it costs.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Horde needs new strength, Warchief, not only the old ways.", next = "BACK", reply = "I won't deny it. Seek it, but ask what it costs.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask what it costs. I'll answer to the Horde.", next = "BACK", reply = "That's all I ask of anyone. Answer to the Horde, and you'll have my trust.", fx = { affinity = 2, align = { order = 1 } } },
       },
     },
@@ -526,7 +526,7 @@ P:NPC {
       },
     },
     sylvanas_truth = {
-      lines = { { id = "st_default", text = "Trust is the wrong word, though Vol'jin says so more loudly than I would. I believe she hates the Lich King more than anything alive or dead, but her apothecaries brew plague beneath Lordaeron, and a plague is a plague whoever it's aimed at, because I watched the last one empty a kingdom." } },
+      lines = { { id = "st_default", text = "Trust is the wrong word. I believe she hates the Lich King more than anything alive or dead, but her apothecaries brew plague beneath Lordaeron, and a plague is a plague whoever it's aimed at, because I watched the last one empty a kingdom." } },
       choices = {
         { text = "Then why keep her close?", next = "sylvanas_truth2" },
         { text = "I'll say nothing of this, Warchief.", next = "BACK", fx = { affinity = 2, trait = { discreet = 1 } } },
@@ -589,7 +589,7 @@ P:NPC {
       narr = "He looks past you to the great doors, where the dust of the Valley of Strength hangs in the light, and is quiet a moment before he speaks.",
       lines = { { id = "pc_default", text = "It holds because neither of us lets it break, and there are men in Theramore and orcs in Razor Hill who'd break it tomorrow if we turned our backs. Every Kul Tiran soldier at Tiragarde Keep makes my chieftains ask why we don't strike first, so tell me, would you?" } },
       choices = {
-        { text = "Keep the peace, Warchief. Your word to Jaina binds us.", next = "BACK", reply = "It does, and I'll keep it. Say that again where my chieftains can hear you, would you?", fx = { affinity = 1, align = { honor = 1 }, opinion = { peace = "for" } } },
+        { text = "Keep the peace, Warchief. Your word to Jaina binds us.", next = "BACK", reply = "My word holds. Say that again where my chieftains can hear you, would you?", fx = { affinity = 1, align = { honor = 1 }, opinion = { peace = "for" } } },
         { text = "Strike first. The humans will never forget the camps.", next = "BACK", reply = "They won't forget, and neither will I. But a war now would cost us everything we've built.", fx = { align = { honor = -1 }, opinion = { peace = "against" } } },
         { text = "I'd ask Jaina what she fears before deciding.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -648,7 +648,7 @@ P:NPC {
       },
     },
     alterac2 = {
-      lines = { { id = "al2_default", text = "They do, and they'll never leave it, because the valley is where Durotan's people learned to live without the fire. I asked Drek'Thar to come south with me, and he told me an old wolf doesn't change its den, which was his way of saying someone must keep the old ways where they were kept." } },
+      lines = { { id = "al2_default", text = "Still, and they'll never leave it, because the valley is where Durotan's people learned to live without the fire. I asked Drek'Thar to come south with me, and he told me an old wolf doesn't change its den, which was his way of saying someone must keep the old ways where they were kept." } },
       choices = { { text = "I have another question for you, Warchief.", next = "BACK" } },
     },
     durotan = {
@@ -700,7 +700,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde needs one strong hand, Warchief, not a council.", next = "BACK", reply = "Perhaps, but a strong hand can become a cruel one. I'll keep my chieftains close.", fx = { align = { order = 1 } } },
-        { text = "Let the chieftains share the weight, Warchief.", next = "BACK", reply = "They do, more than you know. Perhaps I should let them share more of it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let the chieftains share the weight, Warchief.", next = "BACK", reply = "More than you know. Perhaps I should let them share more of it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Do the elements give you no counsel?", next = "shaman_harder" },
         { text = "I'm one of your students. We listen for you.", next = "student", when = { origin = "orc_thrall_shaman" } },
         { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
@@ -792,7 +792,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are what I hoped the Horde would become when I led my people out of the camps. You fight hard, but you think before you fight, and that is the harder lesson." },
+      { id = "rg_1", text = "You are what I hoped the Horde would become when I led my people out of the camps. You fight hard, but you think before you fight, and that is the harder lesson." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have done more for the Horde than most who come into this hall asking for something. I notice who gives and who takes, {name}, and I remember." },
       { id = "rg_3", when = { fondness = "town" }, text = "Orgrimmar speaks well of you, from the Kor'kron to the peons in the Valley of Strength. My people are hard to please, so I take their word gladly." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "Your honor is plain to see, {class}, and it shames some of my own captains. Orgrim would have liked you, and he was harder to please than I am." },
@@ -840,7 +840,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Remember what we were in the camps, and choose to be something better. That is the only thing I ask of anyone who calls themselves Horde." },
     },
     spite = {
-      { id = "sp1", text = "I think you have the strength the old Horde valued and none of the wisdom we paid so dearly to learn. That frightens me more than any Alliance army." },
+      { id = "sp1", text = "You have the strength the old Horde valued and none of the wisdom we paid so dearly to learn. That frightens me more than any Alliance army." },
       { id = "sp_values", when = { grudge = { worst = "values" } }, text = "I think you would have served Gul'dan gladly, and never once asked what he was buying with your blood. Go, before I say more than a warchief should." },
     },
     _gated = {
@@ -931,7 +931,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_voljin_default", text = "Know that we were nearly wiped out, mon, hunted by the sea witch's murlocs and by our own kin, until Thrall's ships came through the storm and took us off the Echo Isles. A Darkspear remembers every debt, good and bad, so be the kind of friend they owe something to and not the other kind." } },
       choices = {
-        { text = "I'll stand by my companion as Thrall stood by you.", next = "BACK", reply = "Spoken like a Darkspear, mon. We stand by who stood by us, and we never forget the name.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stand by my companion as Thrall stood by you.", next = "BACK", reply = "Dat be de Darkspear way, mon. We stand by who stood by us, and we never forget the name.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Debts are for merchants. I fight for what I can take.", next = "BACK", reply = "Merchants keep us alive, mon, same as spears. Debts be what keep the Darkspear breathing, and we won't trust a man who laughs at them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Vol'jin.", next = "BACK" },
       },
@@ -979,8 +979,8 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "They agree more often than the priests of either would like to admit. Both say the land remember everything you do to it, and both say it don't forgive easy." } },
       choices = {
-        { text = "The old spirits deserve the old respect.", next = "BACK", reply = "They do, mon, and you be wiser than most who come up dis hill. The land remember everything done on it.", fx = { align = { order = 1 } } },
-        { text = "Spirits or not, the Horde does what it must.", next = "BACK", reply = "It does, mon, but the land remember that too. Careful what the Horde does.", fx = { align = { order = -1 } } },
+        { text = "The old spirits deserve the old respect.", next = "BACK", reply = "You be wiser than most who come up dis hill, mon. The land remember everything done on it.", fx = { align = { order = 1 } } },
+        { text = "Spirits or not, the Horde does what it must.", next = "BACK", reply = "Maybe, mon, but the land remember that too. Careful what the Horde does.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1005,7 +1005,7 @@ P:NPC {
       choices = {
         { text = "I'll respect the loa, as they deserve.", next = "BACK", reply = "The loa be glad of it, mon. Leave a little somethin' at the shrine now and then, and they remember your face.", fx = { align = { light = 1 } } },
         { text = "The loa can watch. I'll study what I like.", next = "BACK", reply = "Study what you like, mon, but the loa be watching. They don't like being ignored.", fx = { align = { light = -1 } } },
-        { text = "Why follow Thrall, chief?", next = "thrall" },
+        { text = "What binds you to Thrall, chief?", next = "thrall" },
       },
     },
     hu_view = {
@@ -1183,7 +1183,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a heavy debt.", next = "BACK", reply = "It be, mon, and I carry it gladly. Thrall be worth every bit of it.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "A debt's only as heavy as you let it be.", next = "BACK", reply = "Spoken like somebody who never owed a life, mon. Pray you never do.", fx = { align = { honor = -1 } } },
+        { text = "A debt's only as heavy as you let it be.", next = "BACK", reply = "Ha, you never owed a life, then, mon. Pray you never do.", fx = { align = { honor = -1 } } },
         { text = "Is there anyone in the Horde you don't trust, chief?", next = "dark_lady_op" },
       },
     },
@@ -1367,7 +1367,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Go to Sen'jin Village and look at my people, really look, mon. Then come back and tell me what you see." },
     },
     spite = {
-      { id = "sp1", text = "I think you be the kind of fool the spirits like to play with, mon. They play rough, and I won't be cuttin' you down when they done." },
+      { id = "sp1", text = "You be the kind of fool the spirits like to play with, mon. They play rough, and I won't be cuttin' you down when they done." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think you be no better than Zalazane's puppets, dancing to somebody else's hate. At least the puppets got an excuse." },
     },
     _gated = {
@@ -1488,7 +1488,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Work? Oh, the Cleft is perfectly peaceful, I assure you, and the Warchief's guards see to that. If it's a fight you want, Orgnil Soulscar hunts the Burning Blade down in Durotar, and I'm told he's never short of cultists, though I can't imagine where they all come from." } },
       choices = {
         { text = "Then I'll help Orgnil cut the Burning Blade down.", next = "BACK", reply = "Orgnil will be glad of you at Razor Hill. Give him my regards, and tell him the Cleft is still listening.", fx = { align = { honor = 1 } } },
-        { text = "Cultists pay well too, I hear. I'm not particular.", next = "BACK", reply = "They do, I'm told, but they don't live long to spend it. Choose carefully.", fx = { align = { honor = -1 } } },
+        { text = "Cultists pay well too, I hear. I'm not particular.", next = "BACK", reply = "So I'm told, but they don't live long to spend it. Choose carefully.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1561,7 +1561,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Searing Blade", min = 20 } }, text = "The Searing Blade in the chasm beneath the city have lost many of their number, and I hear you were among those responsible. The Warchief's enemies have fewer places to hide now." },
       },
       choices = {
-        { text = "Why does the Warchief allow a place like the Cleft?", next = "ne_cleft" },
+        { text = "Surely the Warchief could shut a place like the Cleft?", next = "ne_cleft" },
         { text = { normal = "You knew Fizzle Darkstorm, Neeru?", polite = "If I may ask, did you know Fizzle Darkstorm, Neeru?", blunt = "You knew Fizzle Darkstorm?" }, next = "dd_darkstorm", when = { questDone = TODO_QUEST("Dark Storms") } },
         { text = { normal = "Do you watch the Horde's priests as closely as its warlocks?", polite = "If I may ask, do you watch the priests as closely as the warlocks?", blunt = "Do you watch priests as close as warlocks?" }, next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = { normal = "What do you make of the Horde's warlocks, Neeru?", polite = "I'd value your view, sir. What do you make of the Horde's warlocks?", blunt = "What do you think of the warlocks?" }, next = "druid_q", when = { class = "DRUID" } },
@@ -1782,7 +1782,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a great deal more interesting than the cultists I spend my days with, {name}, which I mean as a compliment, though I understand if you don't take it as one." },
+      { id = "rg_1", text = "You're a great deal more interesting than the cultists I spend my days with, {name}, which I mean as a compliment, though I understand if you don't take it as one." },
       { id = "rg_2", when = { fondness = "tone" }, text = "You speak to me with manners, and almost nobody does that in Orgrimmar. A shadowmaster gets used to scowls, so courtesy rather catches me off guard." },
       { id = "rg_3", when = { class = "WARLOCK" }, text = "You keep your demons on a short chain and your wits about you, which is all I ask of a warlock. Most of my students manage one or the other." },
       { id = "rg_al", when = { alignment = { axis = "light", max = -30 } }, text = "You don't flinch from shadow, and you don't drown in it either. That balance is rarer than talent, and far more useful." },
@@ -1830,12 +1830,12 @@ P:NPC {
       { id = "am_wronged", when = { grudge = "wronged" }, text = "A little courtesy, offered where people can see it, would go a long way. Appearances are everything in the Cleft." },
     },
     spite = {
-      { id = "sp1", text = "I think you are the sort the Burning Blade recruit by the dozen, loud and easily flattered. I think one day I shall see your name on one of my little lists." },
+      { id = "sp1", text = "You are the sort the Burning Blade recruit by the dozen, loud and easily flattered. One day I expect I shall see your name on one of my little lists." },
       { id = "sp_pers", when = { grudge = "persuade" }, text = "I think you mistake shouting for strength, my friend. The Cleft is full of people who made that mistake, and most of them are very quiet now." },
     },
     _gated = {
       { id = "gt1", text = "That is a conversation for friends, and we are not yet quite friends, are we? Prove yourself useful, and I may find I have more to say." },
-      { id = "gt2", text = "I think I shall keep that to myself for the present. One doesn't hand one's confidences to every {class} who wanders in out of the sun." },
+      { id = "gt2", text = "I shall keep that to myself for the present. One doesn't hand one's confidences to every {class} who wanders in out of the sun." },
     },
     knows = {
       { id = "tp_knows", text = "Oh, I hear all sorts of things down here in the Cleft, and I'm generous with most of them. Ask about whatever catches your eye." },
@@ -1889,7 +1889,7 @@ P:NPC {
         { id = "dd_or_default", text = "The usual, which is to say everything and nothing. One table says the humans mean to land a whole army at Tiragarde, another says it's only a few stubborn sailors who won't go home, and an old wolf rider says Proudmoore's ghost is behind it all. What did you make of them, since you carried the things?" },
       },
       choices = {
-        { text = "Let them land. Durotar will bury every one.", next = "BACK", reply = "The loud table says the same, and they'll love you for it. I'll keep the stew hot either way.", fx = { align = { honor = -1 } } },
+        { text = "Let them land. Durotar will bury every one.", next = "BACK", reply = "Go tell that to the loud table, they'll love you for it. I'll keep the stew hot either way.", fx = { align = { honor = -1 } } },
         { text = "I didn't read them. They were for the Warchief.", next = "BACK", reply = "A messenger who doesn't peek, now there's a rare thing. Thrall's lucky in his runners, if nothing else.", fx = { align = { honor = 1 } } },
         { text = "Let me take this another way, Gryshka.", next = "BACK" },
       },
@@ -1981,7 +1981,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "My grandmother said a well-kept hearth is the first thing the spirits look for, and I keep this one burning night and day. The warlocks from the Cleft never sit near it, though, and you can make of that whatever you like." } },
       choices = {
         { text = "A warm hearth and a full plate honor the spirits best.", next = "BACK", reply = "They do. My grandmother kept a hearth like this in the camps, if you can believe it, with nothing to burn but straw.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Warlock or not, their coin spends the same at an inn.", next = "BACK", reply = "It does, and I take it. But they still never sit near the hearth.", fx = { align = { light = -1 } } },
+        { text = "Warlock or not, their coin spends the same at an inn.", next = "BACK", reply = "I take it gladly. But they still never sit near the hearth.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1996,7 +1996,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "They do, and what's said in the Broken Tusk stays in the Broken Tusk, so don't go repeating it in the Drag. I've thrown bigger orcs than you out the door for listening at tables, and I'll do it again." },
+        { id = "xrogue_default", text = "And what's said in the Broken Tusk stays in the Broken Tusk, so don't go repeating it in the Drag. I've thrown bigger orcs than you out the door for listening at tables, and I'll do it again." },
       },
       choices = {
         { text = "Understood. What's said here stays here.", next = "BACK", reply = "Good, and you're welcome at any table. You'd be surprised what grunts tell each other after the third ale.", fx = { align = { honor = 1 } } },
@@ -2105,7 +2105,7 @@ P:NPC {
         { text = "Just resting.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask while you chew, nobody minds at the Tusk." },
+        { id = "h_again", text = "Pull up a stool if there's more. Ask while you chew, nobody minds at the Tusk." },
       },
     },
     hunter = {
@@ -2262,7 +2262,7 @@ P:NPC {
       choices = {
         { text = "Some lessons go down better with a knife at the throat.", next = "BACK", reply = "Ha! They'd learn it, I don't doubt, little one. Then they'd come back angrier, and I'd be the one on the floor again.", fx = { align = { honor = -1 } } },
         { text = "Next time, I'll stand beside you openly.", next = "BACK", reply = "You would? Then maybe I'll stand up a little straighter. Thank you, friend.", fx = { align = { honor = 1 } } },
-        { text = "Why does everyone attack you?", next = "why" },
+        { text = "Is there a reason they single you out?", next = "why" },
       },
     },
     xwarlock = {
@@ -2274,7 +2274,7 @@ P:NPC {
       choices = {
         { text = "You're right to be wary. I'll stay careful.", next = "BACK", reply = "Stay careful, friend. I'd hate to see you end up on this floor next to me.", fx = { align = { light = 1 } } },
         { text = "Power has a cost, and I'll pay it gladly.", next = "BACK", reply = "Then pay it, and I'll hope it's not too much. I've paid enough of my own.", fx = { align = { light = -1 } } },
-        { text = "Why do they keep knocking you down?", next = "why" },
+        { text = "What do they have against you, Gamon?", next = "why" },
       },
     },
     xdruid = {
@@ -2316,7 +2316,7 @@ P:NPC {
         { text = "Why don't you let someone heal you, Gamon?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "I'd guess the spirits spoke to you once, Gamon.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Would the wild do you more good than this inn, Gamon?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Why does everyone attack you?", next = "why" },
+        { text = "Do you know what everyone has against you?", next = "why" },
         { text = "I could teach whoever keeps knocking you down a lesson.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Did you ever hunt, Gamon, before you ended up on this floor?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Something about me seems to frighten you, Gamon.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
@@ -2324,7 +2324,7 @@ P:NPC {
         { text = "I won't hit you.", next = "END", fx = { affinity = 3, trait = { kind = 1 } } },
         { text = "You carry yourself like an old warrior, Gamon. What happened?", next = "warrior", when = { class = "WARRIOR" } },
         { text = "I'd bet a mage has knocked you down before.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why would I knock you down, Gamon?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Do you think I'd knock you down, Gamon?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Bye, Gamon.", next = "END" },
       },
       again = {

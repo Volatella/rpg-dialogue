@@ -33,10 +33,10 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "It is, for fishing, though Nessa Shadowsong over in Rut'theran would argue. Ask your water spirits, and I'd wager they side with me." } },
+      lines = { { id = "xdsham_default", text = "Best spot on the coast for fishing, though Nessa Shadowsong over in Rut'theran would argue. Ask your water spirits, and I'd wager they side with me." } },
       choices = {
         { text = "Fair fishing on a fair coast, Laird.", next = "BACK", reply = "Fair fishing, aye, and a fair price for it at my stall. Nessa can keep her opinions on her own side of the water.", fx = { align = { honor = 1 } } },
-        { text = "Fish wherever pays best.", next = "BACK", reply = "Spoken like {g:a man|a woman} from Menethil, and I can't say you're wrong. Still, the best fish are where the murlocs are, so mind yourself.", fx = { align = { honor = -1 } } },
+        { text = "Fish wherever pays best.", next = "BACK", reply = "Ha! You'd fit right in at Menethil, and I can't say you're wrong. Still, the best fish are where the murlocs are, so mind yourself.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll earn their respect in time.", next = "BACK", reply = "You will, I think, if you give them a few decades. Elves are patient, but so are fish, and I've caught plenty of those.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Their grudge is their own business.", next = "BACK", reply = "It is, and I'd not try to change their minds. The room by the dock has a fine view of the boats, at least.", fx = { align = { order = -1 } } },
+        { text = "Their grudge is their own business.", next = "BACK", reply = "I'd not try to change their minds. The room by the dock has a fine view of the boats, at least.", fx = { align = { order = -1 } } },
         { text = "Who's Nessa, then?", next = "nessa" },
       },
     },
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "The Sentinels are right to watch us. I would.", next = "BACK", reply = "Honest of you, and I think they'd like you better for saying it. Most of your kind bristle at the watching.", fx = { align = { order = 1 } } },
-        { text = "Good. Business is business, Laird.", next = "BACK", reply = "It is, and I'll sell you fish the same as anyone. Just don't bring your friend near the stall.", fx = { align = { order = -1 } } },
+        { text = "Good. Business is business, Laird.", next = "BACK", reply = "I'll sell you fish the same as anyone. Just don't bring your friend near the stall.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -167,7 +167,7 @@ P:NPC {
         { text = "Let me see your fish.", next = "BUSINESS" },
         { text = "This coast seems a dangerous one.", next = "coast" },
         { text = "You must know Nessa Shadowsong.", next = "nessa" },
-        { text = "Why sell fish inside the inn?", next = "inn" },
+        { text = "Fish, sold inside an inn?", next = "inn" },
         { text = "Murlocs at your nets? I could thin them quietly.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I suppose the elves don't like my sort much.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "They say the murlocs on this coast are bad.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -185,7 +185,7 @@ P:NPC {
         { id = "co_default", text = "Murlocs up and down the shore, threshers out past the reefs, and the furbolgs coming down from the hills more angry every season. The fishers here keep a bow beside the net, and none of them would think it strange." },
       },
       choices = {
-        { text = "Why do they keep fishing, then?", next = "coast2" },
+        { text = "And still they keep fishing?", next = "coast2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -258,7 +258,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They always do, and it worries me, because carelessness gets people killed out here. I'd guess your elements forgive it no more than Darkshore does." } },
       choices = {
-        { text = "You are right, Dalmond. Preparation saves lives.", next = "BACK", reply = "They do, and I'm glad someone listens. You wouldn't believe how many come back to me soaked and starving.", fx = { align = { order = 1 } } },
+        { text = "You are right, Dalmond. Preparation saves lives.", next = "BACK", reply = "Someone listens, at last. You wouldn't believe how many come back to me soaked and starving.", fx = { align = { order = 1 } } },
         { text = "I travel light and trust the spirits.", next = "BACK", reply = "Then travel light, but take a waterskin at least. The streams up the coast taste of that moss.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Thread and bandages, and waterskins above all, because they tell me the streams up the coast aren't safe to drink from any more. That worries me more than I like to say, since nobody knows water better than a druid." } },
       choices = {
         { text = "Better to be prepared. I'll buy what I need before I go.", next = "BACK", reply = "Wise. Water first, bread second, and a spare bag if you've the coin.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The land provides. I'll trust it over a shop shelf.", next = "BACK", reply = "It does, in a better season, but not this one. Take a waterskin anyway, druid.", fx = { align = { order = -1 } } },
+        { text = "The land provides. I'll trust it over a shop shelf.", next = "BACK", reply = "In a better season, but not this one. Take a waterskin anyway, druid.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stock up. Better safe than parched.", next = "BACK", reply = "Good. It's strange, I know, but the coast is very dry for something so wet.", fx = { align = { order = 1 } } },
-        { text = "The land provides. I'll find what we need.", next = "BACK", reply = "It does, mostly, but not near the Blackwood camps. Be careful what you drink.", fx = { align = { order = -1 } } },
+        { text = "The land provides. I'll find what we need.", next = "BACK", reply = "Mostly, but not near the Blackwood camps. Be careful what you drink.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Plain candles are fine. Nothing dark here.", next = "BACK", reply = "Good, then you're welcome to them. I'll not ask about the rest.", fx = { align = { light = 1 } } },
         { text = "Some work needs darker light than reading.", next = "BACK", reply = "Then I'd rather not know what you read by it. Plain candles, please.", fx = { align = { light = -1 } } },
-        { text = "Why do you worry about travelers?", next = "worry" },
+        { text = "Do travelers worry you?", next = "worry" },
       },
     },
     xapriest = {
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll check my packs. Thank you for the warning.", next = "BACK", reply = "Thank you, and I hope it saves you a wait on the docks. They do look very cross.", fx = { align = { order = 1 } } },
-        { text = "Worry less, Dalmond. Mages manage.", next = "BACK", reply = "They do, mostly, after a long wait on the docks. I'll keep worrying anyway, it's my job.", fx = { align = { order = -1 } } },
+        { text = "Worry less, Dalmond. Mages manage.", next = "BACK", reply = "Mostly, after a long wait on the docks. I'll keep worrying anyway, it's my job.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -355,12 +355,12 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Have you packed everything, rope and water and bandages? Elune watches over travellers, but neither she nor your spirits will pack for you." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'd rather you asked now than wished you had later." },
+        { id = "h_again", text = "I'd rather you asked now than wished you had later." },
         { id = "h_again2", text = "Have you checked your water skin?" },
       },
       choices = {
         { text = "It's wise to be prepared before the road.", next = "BACK", reply = "Yes! Thank you. So few people listen.", fx = { align = { order = 1 } } },
-        { text = "I'll manage with what I have.", next = "BACK", reply = "Everyone says so, and then they come back. Please, go.", fx = { align = { order = -1 } } },
+        { text = "I'll manage with what I have.", next = "BACK", reply = "Managing never lasts past the first river. Please, go.", fx = { align = { order = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "Travelers must forget all sorts of things.", next = "forget" },
         { text = "Why do you worry so much?", next = "worry" },
@@ -368,7 +368,7 @@ P:NPC {
         { text = "Do you sell anything a warrior actually needs?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What does a hunter forget to pack, Dalmond?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you sell candles? Black ones, if you have them.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why worry about priests running short?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Do priests often run short?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do I look unprepared to you, Dalmond?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do druids buy much from you, Dalmond?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do mages really forget their reagents so often?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -447,7 +447,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I do, because troubles look smaller after a cup and the furbolgs look further away. Perhaps your spirits would agree." } },
+      lines = { { id = "xdsham_default", text = "Every night, because troubles look smaller after a cup and the furbolgs look further away. Perhaps your spirits would agree." } },
       choices = {
         { text = "Kindness in a cup, Taldan. I accept.", next = "BACK", reply = "Then let me pour you a cup, and the troubles can wait outside the awning.", fx = { align = { light = 1 } } },
         { text = "Drinks do not fix troubles.", next = "BACK", reply = "No, but they make them easier to carry for an evening. That's all I promise.", fx = { align = { light = -1 } } },
@@ -459,7 +459,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A little hollow north of the village, past the old ruins, and the druids keep the sickness out of it as best they can. I don't ask how they do it, because I'm only a man who sells juice, but I'm grateful every time I pour a cup." } },
       choices = {
         { text = "The grove belongs to the Circle. Pick only what they allow.", next = "BACK", reply = "That's the right way, and the druids will thank you for it. The grove up the coast is the only clean one left.", fx = { align = { order = 1 } } },
-        { text = "Berries grow for everyone. Pick whatever the village needs.", next = "BACK", reply = "They do, but not in this season, with the sickness creeping in. The druids decide, and I respect it.", fx = { align = { order = -1 } } },
+        { text = "Berries grow for everyone. Pick whatever the village needs.", next = "BACK", reply = "Not in this season, with the sickness creeping in. The druids decide, and I respect it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -468,7 +468,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty, more than they'd admit, because a clear head keeps you alive longer than a brave one when the furbolgs come out of the trees. The Sentinels drink my juice before they patrol, and not one of them has complained." } },
       choices = {
         { text = "Clear head, steady hand. I'll take a cup.", next = "BACK", reply = "Good. I've watched too many sailors stagger off the Bravery and straight into the sea.", fx = { align = { order = 1 } } },
-        { text = "I'd rather have something stronger.", next = "BACK", reply = "You'll need to take the boat to Menethil for that, I'm afraid. I sell juice and water, mostly.", fx = { align = { order = -1 } } },
+        { text = "I'd rather have something stronger.", next = "BACK", reply = "The boat to Menethil is your best hope for that, I'm afraid. I sell juice and water, mostly.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
       choices = {
         { text = "Just asking. Juice is fine.", next = "BACK", reply = "Juice is lovely, and it keeps better on the road than ale ever did. Moonberry, perhaps?", fx = { align = { honor = 1 } } },
         { text = "I'll find it myself, then.", next = "BACK", reply = "Suit yourself. You'll find it on the boats, and I'll not point the way.", fx = { align = { honor = -1 } } },
-        { text = "Why nothing strong?", next = "strong" },
+        { text = "Nothing stronger than juice?", next = "strong" },
       },
     },
     xapriest = {
@@ -529,7 +529,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think most troubles look smaller after a cold cup, and I've seen a great many troubled faces come off the boats. Your {pet} is a new one, I'll give it that, though I'll ask it not to drink straight from the jug, whatever it's peering at in there." },
       },
       choices = {
-        { text = "Thank you. A little kindness goes a long way.", next = "BACK", reply = "It does, and it costs me nothing but a cup. Come back any time.", fx = { align = { light = 1 } } },
+        { text = "Thank you. A little kindness goes a long way.", next = "BACK", reply = "A cup costs me nothing. Come back any time.", fx = { align = { light = 1 } } },
         { text = "Your kindness is wasted on me, Taldan.", next = "BACK", reply = "Perhaps it is, but I'd rather waste it than keep it. Come back anyway.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
@@ -589,7 +589,7 @@ P:NPC {
         { id = "st2_default", text = "The Highborne drank from the Well of Eternity until it drowned them, and we've been wary of anything we can't stop drinking ever since. I'm talking about juice and ale, of course, but the lesson still holds." },
       },
       choices = {
-        { text = "Moderation is wisdom.", next = "BACK", reply = "It is, and I wish the sailors off the Bravery believed it. Moonberry, then?", fx = { align = { order = 1 }, learn = { "highborne" } } },
+        { text = "Moderation is wisdom.", next = "BACK", reply = "I wish the sailors off the Bravery believed it. Moonberry, then?", fx = { align = { order = 1 }, learn = { "highborne" } } },
         { text = "A little ale never drowned anyone.", next = "BACK", reply = "Perhaps not, but the Highborne would disagree. Moderation, friend.", fx = { align = { order = -1 }, trait = { witty = 1 }, learn = { "highborne" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -620,7 +620,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you. Your hands are steady now. Let me show you a blade worthy of them." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want a blade? Show me your hands first. No, I don't think so." },
-    { id = "g_default", text = "You'll want a better blade than that if you're heading north. Let me see your hands." },
+    { id = "g_default", text = "That blade won't do if you're heading north. Let me see your hands." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, I see. Either you're good or your blade is, and I'd like to think it's the blade." },
   },
 
@@ -689,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "Plain wood suits me fine.", next = "BACK", reply = "Good. Plain wood has never once whispered to the one who carries it.", fx = { align = { order = 1 } } },
-        { text = "Runes are only dangerous to fools.", next = "BACK", reply = "They are, and the fools are usually the ones who pick them up. Plain wood, please.", fx = { align = { order = -1 } } },
+        { text = "Runes are only dangerous to fools.", next = "BACK", reply = "Usually the fools are the ones who pick them up. Plain wood, please.", fx = { align = { order = -1 } } },
         { text = "What should I carry, then?", next = "need" },
       },
     },
@@ -750,7 +750,7 @@ P:NPC {
         { text = "What weapon should a hunter keep for close quarters?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Should a priest carry a weapon at all, Naram?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What does a paladin need to fight in Darkshore?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why do you think druids rarely carry a blade, Naram?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "Druids rarely carry a blade, do they, Naram?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What's wrong with letting my companion fight, Naram?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What do my scars tell you, Naram?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Farewell, Naram.", next = "END" },
@@ -771,7 +771,7 @@ P:NPC {
       },
       choices = {
         { text = "Strike first and ask questions later. Agreed.", next = "BACK", reply = "Agreed, and I'll arm you for it. The cultists at the Glaive won't give you time for questions anyway.", fx = { align = { light = -1 }, learn = { "dark_strand" } } },
-        { text = "The ghosts deserve rest, not more swords.", next = "BACK", reply = "They do, and I'd not argue it. But the cultists deserve swords.", fx = { align = { light = 1 }, learn = { "dark_strand" } } },
+        { text = "The ghosts deserve rest, not more swords.", next = "BACK", reply = "I'd not argue it. But the cultists deserve swords.", fx = { align = { light = 1 }, learn = { "dark_strand" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -850,7 +850,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "Spoken like a proper Ironforge {g:lad|lass}. My da said much the same, then went and argued with the King's tax collectors for forty years." } },
+      lines = { { id = "op_r4_default", text = "Ha! My da said much the same, then went and argued with the King's tax collectors for forty years." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xdsham = {
@@ -860,7 +860,7 @@ P:NPC {
         { text = "Good beer and good work go together.", next = "BACK", reply = "Aye, they do! You're a sensible one.", fx = { align = { order = 1 } } },
         { text = "A smith should work, not drink.", next = "BACK", reply = "Ye've never worked a forge in this drizzle. Pay up.", fx = { align = { order = -1 } } },
         { text = "We dwarves stick together, Elisa.", next = "BACK", reply = "Aye, we do, and it's good tae hear a proper voice on these docks. Come by any time.", fx = { align = { honor = 1 } } },
-        { text = "The old-timers have a point. Spirits aren't dwarvish.", next = "BACK", reply = "They do, and I'll not argue it. But a dwarf's a dwarf, whatever they pray to.", fx = { align = { honor = -1 } } },
+        { text = "The old-timers have a point. Spirits aren't dwarvish.", next = "BACK", reply = "Maybe so, an' I'll not argue it. But a dwarf's a dwarf, whatever they pray to.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -900,8 +900,8 @@ P:NPC {
       },
       choices = {
         { text = "Honest work only, I promise.", next = "BACK", reply = "Good, and I'll sell ye whatever ye need. I'll no' count the lockpicks, either.", fx = { align = { honor = 1 } } },
-        { text = "A lock is just a puzzle with a door on it.", next = "BACK", reply = "It is, and I'll not ask which door. Mind the Sentinels.", fx = { align = { honor = -1 } } },
-        { text = "Why sell here, of all places?", next = "why" },
+        { text = "A lock is just a puzzle with a door on it.", next = "BACK", reply = "I'll not ask which door. Mind the Sentinels.", fx = { align = { honor = -1 } } },
+        { text = "What made you open shop here, of all places?", next = "why" },
       },
     },
     xmage = {
@@ -978,7 +978,7 @@ P:NPC {
         { text = "Do you pray much, Elisa, out here among the elves?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you look over my armour before I head out?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do the druids here object to your forges, Elisa?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why keep my companion away from your coal, Elisa?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "You'd rather my companion stayed away from your coal, Elisa?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you miss Ironforge, Elisa?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Farewell, Elisa.", next = "END" },
       },

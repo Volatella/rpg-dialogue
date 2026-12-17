@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it away from you, Jitters.", next = "BACK", reply = "Thank you, oh thank you, and please keep it far away. I can't look at it without seeing the farm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shadows follow me. Get used to it.", next = "BACK", reply = "Get used to it? I can't even get used to the trees. Please, just go the other way round the hill.", fx = { align = { light = -1 } } },
-        { text = "Why are you hiding?", next = "hiding" },
+        { text = "Who are you hiding from?", next = "hiding" },
       },
     },
     xapala = {

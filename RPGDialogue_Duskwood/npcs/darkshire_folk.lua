@@ -82,11 +82,11 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "It does, and the Light works better, but I'll not turn away fire from someone willing to stand beside us at Raven Hill. Only keep your flames off the grave markers, because the families still come to read them." } },
+      lines = { { id = "xma_default", text = "The Light works better, but I'll not turn away fire from someone willing to stand beside us at Raven Hill. Only keep your flames off the grave markers, because the families still come to read them." } },
       choices = {
         { text = "Careful fire, then. I'll spare the markers.", next = "BACK", reply = "That's all I ask, and the families will thank you, though they won't know it. Raven Hill at dusk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fire doesn't choose. The dead must burn.", next = "BACK", reply = "They must, but the markers stay. You'll learn the difference, or you'll not come with us.", fx = { align = { order = -1 } } },
-        { text = "Why do you hunt the dead?", next = "hunt" },
+        { text = "You hunt the dead? Is there more to it?", next = "hunt" },
       },
     },
     hello = {
@@ -148,7 +148,7 @@ P:NPC {
       },
     },
     die = {
-      lines = { { id = "d_default", text = "It is, but so is staying home, here, and at least we pick the ground." } },
+      lines = { { id = "d_default", text = "So is staying home, here, and at least we pick the ground." } },
       choices = { { text = "That's fair.", next = "BACK" } },
     },
     hunt_who = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's on it?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "That's a dangerous list to keep.", next = "BACK", reply = "It is, and I keep it carefully. Someone must, or the next Abercrombie walks among us.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "That's a dangerous list to keep.", next = "BACK", reply = "I keep it carefully. Someone must, or the next Abercrombie walks among us.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Good. Someone in Darkshire ought to keep that list.", next = "BACK", reply = "Good, and I'm glad someone sees it. The list grows, and I check it every night.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
@@ -240,7 +240,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Many wear it, and few keep it on once the dead come close enough to smell. Ride out past Raven Hill with my household one night, and then tell me what you wear." } },
       choices = {
         { text = "I'll ride, and the Light will ride with me.", next = "BACK", reply = "We'll see what the Light does when the dead come close. I'll be watching.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Faith or no faith, the dead fall to a hammer.", next = "BACK", reply = "They do, and I'll not argue. Come anyway, and bring the hammer.", fx = { align = { light = -1 } } },
+        { text = "Faith or no faith, the dead fall to a hammer.", next = "BACK", reply = "I'll not argue. Come anyway, and bring the hammer.", fx = { align = { light = -1 } } },
       },
     },
     warlock = {
@@ -324,7 +324,7 @@ P:NPC {
       choices = {
         { text = "Then I'll face them like a soldier.", next = "BACK", reply = "Good, and you'll learn quick what that means. The dead don't play fair.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "There's always another trick.", next = "BACK", reply = "Maybe so, but you'll need one I haven't seen. Good luck to you.", fx = { align = { honor = -1 } } },
-        { text = "Why did you leave the Watch?", next = "watch" },
+        { text = "Tell me about leaving the Watch.", next = "watch" },
       },
     },
     xmage = {
@@ -865,7 +865,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I'd want a guard just for breathing in this forest, friend. The worgs think my lens is a shiny thing worth stealing, and I can't tell a star's position and a wolf's at the same time." } },
       choices = {
         { text = "I'll stand watch while you work. Science deserves a guard.", next = "BACK", reply = "Oh, splendid, splendid! The wolves will never know what hit them, and I'll finally get a full night's measurements.", fx = { align = { honor = 1 } } },
-        { text = "Stargazing in Duskwood is your problem, not mine.", next = "BACK", reply = "It is, entirely, and I'll keep a lamp handy. Thank you anyway.", fx = { align = { honor = -1 } } },
+        { text = "Stargazing in Duskwood is your problem, not mine.", next = "BACK", reply = "Entirely, and I'll keep a lamp handy. Thank you anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Viktori.", next = "BACK" },
       },
     },
@@ -894,7 +894,7 @@ P:NPC {
       choices = {
         { text = "Wise. Some things shouldn't be waved at.", next = "BACK", reply = "Exactly, and I'm glad someone agrees. I keep the shutters half closed on that side of the tower now.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whatever watches back might teach you something.", next = "BACK", reply = "Perhaps, but I'd rather not find out what. Patterns, not watchers.", fx = { align = { light = -1 } } },
-        { text = "Why study stars here, of all places?", next = "why" },
+        { text = "Isn't this a poor place to study stars?", next = "why" },
       },
     },
     xapala = {
@@ -1486,7 +1486,7 @@ P:NPC {
           fx = { learn = { "morbent_fel" } } },
       },
       choices = {
-        { text = "Why would they stop it?", next = "ward_stockade" },
+        { text = "On what grounds would they stop it?", next = "ward_stockade" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1496,7 +1496,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should finish what you started.", next = "BACK", reply = "My blessing goes with you, and my letters, for whatever they're worth. Mind the law.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "The law is the law.", next = "BACK", reply = "It is, and I've read it twice. It still feels like a lie.", fx = { affinity = -1, align = { order = 2 } } },
+        { text = "The law is the law.", next = "BACK", reply = "I've read it twice. It still feels like a lie.", fx = { affinity = -1, align = { order = 2 } } },
       },
     },
     place = {
@@ -1656,7 +1656,7 @@ P:NPC {
       choices = {
         { text = "Fair. Candles you can count.", next = "BACK", reply = "Exactly, and I count them twice. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A spell holds if you trust it.", next = "BACK", reply = "Trust is for people, mage, not spells. Candles, please.", fx = { align = { order = -1 } } },
-        { text = "Why check the shutters twice?", next = "sleep_shutters" },
+        { text = "You check the shutters twice?", next = "sleep_shutters" },
       },
     },
     xlock = {
@@ -1702,7 +1702,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Don't stand in the lit doorway, please. Come inside, and keep your spirits away from the shutters." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've beds to turn down." },
+        { id = "h_again", text = "I've beds to turn down, but I can spare a moment." },
       },
       choices = {
         { text = "I was there when Stitches fell, Trelayne.", next = "dd_stitches_t", when = { killed = { name = "Stitches" } } },
@@ -1717,7 +1717,7 @@ P:NPC {
         { text = "Do the wolves come into Darkshire at night, Trelayne?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Your guests would sleep safer with something of mine at the door.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Your guests must feel safe under this roof, Trelayne.", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why do you keep guests indoors after dark, Trelayne?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "You keep guests indoors after dark, Trelayne?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Why must I avoid the lit doorway, Trelayne?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Just passing through.", next = "END" },
       },
@@ -1861,7 +1861,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The Watch bring me their blades to sharpen, and half of them ask me to say something over the edge while I'm at it. I'm no priest, so I say 'cut true', but I'd not stop you saying something better." } },
       choices = {
         { text = "Then I'll bless them. Every edge here guards someone.", next = "BACK", reply = "Thank you, and the Watch will be glad of it. Cut true, as I say.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A sharp edge needs no blessing, Clarise.", next = "BACK", reply = "It does, whether you believe it or not, and I'll say 'cut true' over every blade I sell you anyway.", fx = { align = { light = -1 } } },
+        { text = "A sharp edge needs no blessing, Clarise.", next = "BACK", reply = "Mine get one, whether you believe in it or not, and I'll say 'cut true' over every blade I sell you anyway.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Clarise.", next = "BACK" },
       },
     },
@@ -1878,7 +1878,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It did once, from the hills past the Yorgen farm, but nobody's dug there since the dead came up. Now it comes down the road from Lakeshire in carts the Watch has to escort, and every bar costs me twice what it should." } },
       choices = {
-        { text = "The Watch guards those carts with their lives. Pay it gladly.", next = "BACK", reply = "I do, and I'm grateful for them. I just grumble about it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Watch guards those carts with their lives. Pay it gladly.", next = "BACK", reply = "Gladly, and I'm grateful for them. I just grumble about it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Twice the price? Buy it off a smuggler instead.", next = "BACK", reply = "And have the Watch at my door? No, thank you. I'll pay twice.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

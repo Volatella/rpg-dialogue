@@ -185,7 +185,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Go on. The fire is warm and the Sentinels are pretending not to listen." },
       },
       choices = {
-        { text = "Why would a tauren live in a night elf camp?", next = "guest" },
+        { text = "A tauren living in a night elf camp? How did that happen?", next = "guest" },
         { text = "What is wrong with this land?", next = "land" },
         { text = "I know little of Azshara.", next = "queen" },
         { text = "What else is there to see in Azshara?", next = "places" },
@@ -199,8 +199,8 @@ P:NPC {
         { text = "I'd like to show the Sentinels I mean no trouble.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do the beasts here feel the restless spirits?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "You must have learned something of this land's sickness.", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why do you stay among the Alliance, Loh'atu?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
-        { text = "Why would the Sentinels blame you for me, Loh'atu?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "You chose the Alliance over your own people, Loh'atu?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
+        { text = "Would the Sentinels really blame you for me, Loh'atu?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What do the spirits say of this land, Loh'atu?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "Will the Sentinels tolerate a Forsaken paladin, Loh'atu?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "What do the spirits tell you of Azshara, Loh'atu?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -257,7 +257,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the satyr.", next = "land_satyr" },
-        { text = "Why do the Highborne dead linger?", next = "land_spirits" },
+        { text = "Tell me about the Highborne dead that linger here.", next = "land_spirits" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -345,8 +345,8 @@ P:NPC {
           text = "You have met Ogtinc, on the cliff above the ruins. He is the proof that not all of them are lost, and I would like to believe there are others like him." },
       },
       choices = {
-        { text = "They deserve pity, not arrows.", next = "BACK", reply = "They do, and I am glad you see it. The furbolgs here were friends to everyone once.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A hostile furbolg is still hostile.", next = "BACK", reply = "It is, and I will not ask you to stand still before it. Only remember what it was.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "They deserve pity, not arrows.", next = "BACK", reply = "I am glad you see it. The furbolgs here were friends to everyone once.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A hostile furbolg is still hostile.", next = "BACK", reply = "Still hostile, yes, and I will not ask you to stand still before it. Only remember what it was.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
     places_dragons = {
@@ -370,7 +370,7 @@ P:NPC {
       },
     },
     priest_earth = {
-      lines = { { id = "pe_default", text = "I do, though they were never hers. The Earthmother is generous with strangers, and I think your Light is too, or else you would not have offered." } },
+      lines = { { id = "pe_default", text = "At sunrise, though they were never hers. The Earthmother is generous with strangers, and I think your Light is too, or else you would not have offered." } },
       choices = {
         { text = "Then we pray together.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -401,7 +401,7 @@ P:NPC {
     hnt_shared = {
       lines = { { id = "hsh_d", text = "Not here, friend, not in my lifetime, but I like to think so. I hunt the way my father taught me and the Sentinels hunt the way their mothers taught them, and when we pass each other on the deer trails we nod and say nothing, which is more peace than the bridge to Valormok has ever seen." } },
       choices = {
-        { text = "A nod on the trail is a start.", next = "BACK", reply = "It is, and I count each one. The Earth Mother is patient, and so am I.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A nod on the trail is a start.", next = "BACK", reply = "I count each one. The Earth Mother is patient, and so am I.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A nod changes nothing while the war goes on.", next = "BACK", reply = "Perhaps not for the war, but it changes something for me. That is enough to keep nodding.", fx = { align = { honor = -1 } } },
       },
     },
@@ -461,7 +461,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Do some kindness for the Sentinels of Talrendis. They let me stay, and I will think well of anyone who repays them for it." },
     },
     spite = {
-      { id = "sp1", text = "I think you walk through the world as if no one walked it before you, and the ground remembers every heavy step." },
+      { id = "sp1", text = "You walk through the world as if no one walked it before you, and the ground remembers every heavy step." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you would cut down the last tree in Azshara if someone paid you for the wood. My people have a word for that, and it is not a kind one." },
     },
     _gated = {
@@ -596,7 +596,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The wild hippogryphs of Azshara are hunted by the satyrs and the naga both, and my birds remember it. Your {pet} hasn't so much as twitched at them. Bring it round more often, and they'll come to think of it as one of the flock." },
       },
       choices = {
-        { text = "A well-trained beast keeps the peace. That's a hunter's duty.", next = "BACK", reply = "It is, and my birds will thank you for it. The last hunter's cat had them shrieking for a week.", fx = { align = { order = 1 } } },
+        { text = "A well-trained beast keeps the peace. That's a hunter's duty.", next = "BACK", reply = "My birds will thank you for it. The last hunter's cat had them shrieking for a week.", fx = { align = { order = 1 } } },
         { text = "My beast does as it likes. It's not one of your birds.", next = "BACK", reply = "Then keep it well away from my roost, please. My birds have enough to fear.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Poorly. They will not eat the grass past the ridge, and one of them sickened after drinking from the stream below the Legashi camp. I keep them on water carried up from the sea, and I ask Elune each night to make the Sentinels' work go quicker." } },
       choices = {
-        { text = "Drive the satyrs back and the land will mend. That's our work.", next = "BACK", reply = "It is, and I am glad you will help with it. The land remembers who healed it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Drive the satyrs back and the land will mend. That's our work.", next = "BACK", reply = "I am glad you will help with it. The land remembers who healed it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Move the roost somewhere safer. The beasts come first.", next = "BACK", reply = "Perhaps, but where? Azshara is wounded everywhere. I will stay and carry the water.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -681,15 +681,15 @@ P:NPC {
         { text = "Why not fly over the bay?", next = "bay" },
         { text = "The hippogryphs don't seem to like Azshara.", next = "birds" },
         { text = "Show me where I can fly.", next = "BUSINESS" },
-        { text = "Why won't you fly over the bay at night?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "You won't fly over the bay at night?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Is there anything I can do to ease your mistrust?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What do the Sentinels fear most at Talrendis Point?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "They say the quarrel with Valormok is a bitter one.", next = "xapala", when = { class = "PALADIN" } },
         { text = "The Haldarr satyrs must be dangerous, Jarrodenus.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why do your hippogryphs dislike other beasts?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "Your hippogryphs don't care for other beasts, do they?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "How do the hippogryphs fare so near the satyrs?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why do your hippogryphs fear arcane magic, Jarrodenus?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why won't your hippogryphs fly the bay at night?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "What is it about arcane magic that frightens your hippogryphs, Jarrodenus?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What's out on the bay at night that spooks your hippogryphs?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Not today.", next = "END" },
       },
     },

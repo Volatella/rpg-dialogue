@@ -59,7 +59,7 @@ P:NPC {
       },
     },
     mg_inn = {
-      lines = { { id = "mg_inn_l", text = "It is, after the patrols come in, and loud enough that you can hear it from the barracks. Grosk keeps the fire going and the stew warm, and the grunts argue about whose kill was bigger until he throws them out." } },
+      lines = { { id = "mg_inn_l", text = "Lively after the patrols come in, and loud enough that you can hear it from the barracks. Grosk keeps the fire going and the stew warm, and the grunts argue about whose kill was bigger until he throws them out." } },
       choices = {
         { text = "Is it safe to sleep there?", next = "mg_inn2" },
         { text = "I could use a warm stew.", next = "mg_inn2" },
@@ -179,7 +179,7 @@ P:NPC {
     w2keep = {
       lines = { { id = "w2kp_default", text = "Grey stone and blue banners on the coast, built by Proudmoore's men when they came to drive us out of Durotar and failed. The ones left behind never went home, and now they sit behind their walls and send patrols up my road to remind us they're there." } },
       choices = {
-        { text = "Why hasn't Razor Hill taken it?", next = "w2keep2" },
+        { text = "How has Razor Hill not taken it yet?", next = "w2keep2" },
         { text = "They sound more stubborn than dangerous.", next = "w2keep2" },
         { text = "I had something else on my mind, grunt.", next = "BACK" },
       },
@@ -218,7 +218,7 @@ P:NPC {
       lines = { { id = "kj_father2_l", text = "I fight because I'm a grunt, and because Durotar is mine to keep. But when I hold this road, I think about him holding his, and I don't step back one pace." } },
       choices = {
         { text = "A warrior holds the line no matter the cost.", next = "BACK", reply = "Lok'tar. You understand, then, even if Rawrk never will.", fx = { align = { honor = 1 } } },
-        { text = "A dead grunt holds no road at all.", next = "BACK", reply = "Hm. Tai'jin said the same, and maybe you're both right. I'll go to the barracks when this watch ends, and not before.", fx = { align = { honor = -1 } } },
+        { text = "A dead grunt holds no road at all.", next = "BACK", reply = "Hm. Hard to argue with that. I'll go to the barracks when this watch ends, and not before.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "internment" } } },
       },
     },
@@ -234,12 +234,12 @@ P:NPC {
       },
       choices = {
         { text = "A grunt's wounds are a mark of honor.", next = "BACK", reply = "They are. I wear mine proudly.", fx = { align = { honor = 1 } } },
-        { text = "Getting hurt is just carelessness.", next = "BACK", reply = "Spoken like someone who's never stood in a real fight.", fx = { align = { honor = -1 } } },
+        { text = "Getting hurt is just carelessness.", next = "BACK", reply = "You've never stood in a real fight, then.", fx = { align = { honor = -1 } } },
         { text = "Who gave you those wounds, Kor'ja?", next = "who" },
         { text = "You should be in the barracks, not on the road.", next = "barracks" },
         { text = "How many marines did you face?", next = "ymany" },
         { text = "What will you do when you heal?", next = "yheal" },
-        { text = "Why not let others fight for a while?", next = "yrest" },
+        { text = "Don't you ever want to let others fight for a while?", next = "yrest" },
         { text = "A troll priest sent me. Are you friends?", next = "ytaijin" },
         { text = "Your stretch of road looks quiet now.", next = "kj_road" },
         { text = "Was your father a warrior too, Kor'ja?", next = "kj_father" },
@@ -250,7 +250,7 @@ P:NPC {
     who = {
       lines = { { id = "w_default", text = "A patrol out of Tiragarde Keep, four of Proudmoore's old marines who came up the gully thinking the road was unwatched. I put two of them down and the other two ran, though not before they'd left me these to remember them by." } },
       choices = {
-        { text = "Why do they still fight? Their admiral is dead.", next = "why" },
+        { text = "They still fight, with their admiral dead?", next = "why" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -45,7 +45,7 @@ P:NPC {
       },
     },
     w8_eve2 = {
-      lines = { { id = "w8_eve2_a", text = "It is, smell and all, and I'd not trade it for a house in Stormwind with a garden. Though if you ever see a house in Stormwind with a garden going cheap, you may mention it to me, quietly, when James isn't listening." } },
+      lines = { { id = "w8_eve2_a", text = "Smell and all, and I'd not trade it for a house in Stormwind with a garden. Though if you ever see a house in Stormwind with a garden going cheap, you may mention it to me, quietly, when James isn't listening." } },
       choices = {
         { text = "I'll keep an eye out.", next = "BACK" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "kc_default", text = "Learn what, how to break a leg? His father says the same as you, mind, and his father isn't the one picking him up after. What would you do, if he were yours?" } },
       choices = {
         { text = "Keep him safe. There's time enough for risks later.", next = "BACK", reply = "Thank you! I'll tell James a stranger agreed with me, and he'll hate that.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let him fall once. He'll learn faster.", next = "BACK", reply = "Spoken like someone who's never had to carry a crying child home. But maybe you're right.", fx = { align = { order = -1 } } },
+        { text = "Let him fall once. He'll learn faster.", next = "BACK", reply = "You've never had to carry a crying child home, have you? But maybe you're right.", fx = { align = { order = -1 } } },
       },
     },
     harbor = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     danger = {
-      lines = { { id = "da_default", text = "They are, with the Dark Irons on the Span and the Dragonmaw in the hills, but nobody seems to trouble a man with nothing worth taking. I sleep in the old farmhouses, and the raptors leave me alone, mostly." } },
+      lines = { { id = "da_default", text = "With the Dark Irons on the Span and the Dragonmaw in the hills, yes, but nobody seems to trouble a man with nothing worth taking. I sleep in the old farmhouses, and the raptors leave me alone, mostly." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     roads = {
@@ -354,7 +354,7 @@ P:NPC {
         { text = "A thumb on the scale is just good business.", next = "BACK", reply = "Then ye'd better hope I'm no' the one weighin' yer silver, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "What comes in on the ships?", next = "ships" },
-        { text = "Why trade from a tavern?", next = "tavern" },
+        { text = "A tradesman, working from a tavern?", next = "tavern" },
         { text = "How does the damp treat your stock?", next = "damp" },
         { text = "What sells to crafters in a port?", next = "craft", when = { profession = { "Tailoring", "Blacksmithing", "Alchemy", "Leatherworking", "Engineering" } } },
         { text = "What's the best bargain you ever made?", next = "bargain" },
@@ -437,7 +437,7 @@ P:NPC {
     },
     damp = {
       lines = { { id = "da_default", text = "Cruelly. Thread rots, flux cakes, an' I've had a sack o' salt turn tae a single brick overnight. Everythin' I own is in waxed cloth inside a tarred box beside a fire, an' I still lose a tenth o' it." } },
-      choices = { { text = "A hard place to keep a shop.", next = "BACK", reply = "It is, an' that's why there's only the one o' me. A hard place keeps the competition away.", fx = { trait = { witty = 1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
+      choices = { { text = "A hard place to keep a shop.", next = "BACK", reply = "Aye, an' that's why there's only the one o' me. A hard place keeps the competition away.", fx = { trait = { witty = 1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     craft = {
       lines = { { id = "cr_default", text = "Thread an' needles tae the sailors, vials tae Dewin Shimmerdawn's customers when he runs short, an' flux tae Brak Durnad, who goes through it like ale. If ye make somethin' that keeps the wet out, ye'll sell it in this town before ye've finished it." } },
@@ -528,7 +528,7 @@ P:NPC {
     },
     gr_family = {
       lines = {
-        { id = "gr_family_1", text = "It is, for my wife Derina keeps the books, an' she's better at it than I'll ever be. Our lad Gimlok is meant tae be helpin' as well, but he's usually down on the beach wi' his pockets full o' crabs." },
+        { id = "gr_family_1", text = "Family through an' through, for my wife Derina keeps the books, an' she's better at it than I'll ever be. Our lad Gimlok is meant tae be helpin' as well, but he's usually down on the beach wi' his pockets full o' crabs." },
       },
       choices = {
         { text = "Crabs in his pockets? He sounds like a born explorer.", next = "gr_gimlok" },
@@ -687,7 +687,7 @@ P:NPC {
     },
     dw_tel = {
       lines = {
-        { id = "dw_tel_1", text = "I do, and we are glad of each other, for two kaldorei in a dwarven harbor have a great deal to say. Telurinon teaches the gathering and I sell what the gathering becomes, so the herbalists of Menethil pass from his hands to mine." },
+        { id = "dw_tel_1", text = "Well enough, and we are glad of each other, for two kaldorei in a dwarven harbor have a great deal to say. Telurinon teaches the gathering and I sell what the gathering becomes, so the herbalists of Menethil pass from his hands to mine." },
       },
       choices = {
         { text = "Do you agree on how the marsh should be treated?", next = "dw_tel_differ" },
@@ -715,7 +715,7 @@ P:NPC {
     },
     dw_forget = {
       lines = {
-        { id = "dw_forget_1", text = "It is, and I have not finished learning it. The bloodthistle and the kingsblood that grow by Saltspray Glen are fiercer than any I knew at home, and I think it is because each season they must fight the water for their place." },
+        { id = "dw_forget_1", text = "Strange, and I have not finished learning it. The bloodthistle and the kingsblood that grow by Saltspray Glen are fiercer than any I knew at home, and I think it is because each season they must fight the water for their place." },
       },
       choices = {
         { text = "I'll look for kingsblood near Saltspray Glen.", next = "BACK" },
@@ -1007,7 +1007,7 @@ P:NPC {
         { id = "jp_home_1", text = "Every single day, honestly, and especially the thread spinners on the third level, which could do forty yards a minute without a single knot. I came out with a needle case, two bolts of silk and the clothes I was wearing, and that was a lucky escape compared to most." },
       },
       choices = {
-        { text = "Why come all the way to Menethil?", next = "jp_why" },
+        { text = "How did a gnome tailor end up in Menethil?", next = "jp_why" },
         { text = "Forty yards a minute? I'd like to see that.", next = "BACK", reply = "So would I, but Thermaplugg's lot are sitting on it now." },
       },
     },
@@ -1022,7 +1022,7 @@ P:NPC {
     },
     jp_watch = {
       lines = {
-        { id = "jp_watch_1", text = "I do, and I could tell you who's going to come back soaked by the shoes they're wearing. The Explorers' League people are the worst, for they're all off to Whelgar's dig in their good coats, and they come back with mud to the elbows." },
+        { id = "jp_watch_1", text = "Every last one, and I could tell you who's going to come back soaked by the shoes they're wearing. The Explorers' League people are the worst, for they're all off to Whelgar's dig in their good coats, and they come back with mud to the elbows." },
       },
       choices = {
         { text = "What's at Whelgar's Excavation?", next = "jp_whelgar" },
@@ -1127,7 +1127,7 @@ P:NPC {
     },
     w8_bell2 = {
       lines = {
-        { id = "w8_bell2_a", text = "They do, which is fascinating and slightly alarming, so I move the wires every third night and they're back to being surprised. Wenna says I care more about the raptors' learning curve than my own safety, and she's correct, but I think it all evens out." },
+        { id = "w8_bell2_a", text = "Within a week, which is fascinating and slightly alarming, so I move the wires every third night and they're back to being surprised. Wenna says I care more about the raptors' learning curve than my own safety, and she's correct, but I think it all evens out." },
         { id = "w8_bell2_eng", when = { profession = "Engineering" }, text = "Quieter, yes, but the whole point is noise, colleague, and a spring rusts in this damp in a fortnight, which I've measured. Bells don't rust, they just go green and keep ringing, and frankly I find them very reassuring." },
       },
       choices = {
@@ -1150,7 +1150,7 @@ P:NPC {
         { text = "An engineer should warn the buyer about any explosive faults.", next = "BACK", reply = "Of course! The warning label is the most important part of any device I sell.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let them discover the faults themselves. It's practically research.", next = "BACK", reply = "Well, it is research, technically, but I'd prefer my customers to keep their eyebrows.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why set up shop in the middle of a marsh?", next = "why" },
+        { text = "Who sets up shop in the middle of a marsh?", next = "why" },
         { text = "Who shares this camp with you?", next = "camp" },
         { text = "Aren't you worried, out here alone?", next = "worry" },
         { text = "What fails first in this damp?", next = "fail", when = { profession = "Engineering" } },
@@ -1466,7 +1466,7 @@ P:NPC {
         { text = "A potion seller should say plainly what's in the bottle.", next = "BACK", reply = "Plainly? Pal, that's bad for business, but fine, I'll tell you, for a valued customer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Swamp water with a bit of colour sells just as well.", next = "BACK", reply = "Now that's a business plan, buddy, though I'd keep it quiet near the guards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you're selling.", next = "BUSINESS" },
-        { text = "Why set up on an empty road?", next = "road" },
+        { text = "An empty road seems a strange place to set up.", next = "road" },
         { text = "You sell to both sides?", next = "sides" },
         { text = "Where do the herbs come from?", next = "herbs" },
         { text = "I brew my own. What do you pay for stock?", next = "alch", when = { profession = { "Alchemy", "Herbalism" } } },
@@ -1781,7 +1781,7 @@ P:NPC {
         { text = "Arrows should be fletched to the same standard, every one.", next = "BACK", reply = "That's how I make them, and every hunter in Menethil knows it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Fletch the cheap sheaves sloppily. Nobody checks every arrow.", next = "BACK", reply = "The hunter checks the one that misses, and then they come back to me shouting.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
-        { text = "Why a heavy bow?", next = "heavy" },
+        { text = "Is a heavy bow really needed here?", next = "heavy" },
         { text = "You fletch every arrow yourself?", next = "fletch" },
         { text = "Has the town ever needed your arrows on the wall?", next = "wall" },
         { text = "Naela says a wading hunter wants something light.", next = "naela" },
@@ -1798,7 +1798,7 @@ P:NPC {
       },
       choices = {
         { text = "I could bring you raptor feathers.", next = "em_raptor" },
-        { text = "Gull feathers seem a poor second.", next = "BACK", reply = "They are, and I use them only on the cheap sheaves." },
+        { text = "Gull feathers seem a poor second.", next = "BACK", reply = "A poor second, and I use them only on the cheap sheaves." },
       },
     },
     em_raptor = {
@@ -1954,7 +1954,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind must seem very dry by comparison.", next = "fa_storm" },
-        { text = "A harbor full of mages is a good market.", next = "BACK", reply = "It is, though they all want everything at once." },
+        { text = "A harbor full of mages is a good market.", next = "BACK", reply = "A good one, though they all want everything at once." },
       },
     },
     fa_storm = {
@@ -1978,7 +1978,7 @@ P:NPC {
     },
     fa_elem = {
       lines = {
-        { id = "fa_elem_1", text = "It is, and the Dark Irons seem to have a talent for it. Rhag wants their bindings studied and broken, and he's been buying my sulphur and asking me what I know, which is nothing, though I keep hoping a clever mage will tell me." },
+        { id = "fa_elem_1", text = "Very, and the Dark Irons seem to have a talent for it. Rhag wants their bindings studied and broken, and he's been buying my sulphur and asking me what I know, which is nothing, though I keep hoping a clever mage will tell me." },
       },
       choices = {
         { text = "I'll speak to Rhag Garmason.", next = "BACK" },
@@ -2169,7 +2169,7 @@ P:NPC {
       lines = { { id = "sg_default", text = "At Bloodsail raiders, twice. The second time they struck their colours, and I had to choose between taking forty pirates aboard a ship full of passengers or leaving them on a sinking hull. I've thought about that choice on a good many night watches." } },
       choices = {
         { text = "You take them aboard. The sea makes that law.", next = "BACK", reply = "So I did, in irons, and handed them to the Theramore guard. I'm glad to hear another say it.", fx = { align = { light = 1 } } },
-        { text = "Your passengers come first. Leave them.", next = "BACK", reply = "My first mate said the same. I didn't listen, and I can't say he was wrong to say it.", fx = { align = { light = -1 } } },
+        { text = "Your passengers come first. Leave them.", next = "BACK", reply = "My first mate begged me to. I didn't listen, and I can't say he was wrong to ask.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2260,12 +2260,12 @@ P:NPC {
       },
       choices = {
         { text = "You prefer the pier to the sea, then.", next = "al_pier" },
-        { text = "A stone city on an island sounds splendid.", next = "BACK", reply = "It is, if you can keep your breakfast down getting there." },
+        { text = "A stone city on an island sounds splendid.", next = "BACK", reply = "Splendid, if you can keep your breakfast down getting there." },
       },
     },
     al_pier = {
       lines = {
-        { id = "al_pier_1", text = "I do, for the pier stays still and the sea doesn't. I get to see everyone who goes and everyone who comes back, and that's travel enough for me, if you take my meaning." },
+        { id = "al_pier_1", text = "Much, for the pier stays still and the sea doesn't. I get to see everyone who goes and everyone who comes back, and that's travel enough for me, if you take my meaning." },
       },
       choices = {
         { text = "I take it. That's a kind of travel too.", next = "BACK" },
@@ -2305,7 +2305,7 @@ P:NPC {
       big = true,
       lines = { { id = "wp_default", text = "The harbormaster gives us a few coppers, and travellers tip when they remember. Don says we should charge for the directions, a copper a question. I say you don't sell a man the way to his own ship." } },
       choices = {
-        { text = "You're right. Some help should be free.", next = "BACK", reply = "I think so too. I'll tell Don the passengers voted.", fx = { align = { honor = 1 } } },
+        { text = "You're right. Some help should be free.", next = "BACK", reply = "Glad to hear it. I'll tell Don the passengers voted.", fx = { align = { honor = 1 } } },
         { text = "Don's right. Your time is worth a copper.", next = "BACK", reply = "Well, maybe. I'd feel a thief the first time somebody's child asked, though.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2322,7 +2322,7 @@ P:NPC {
       choices = { { text = "That's a kind way to think of them.", next = "BACK", fx = { affinity = 1 } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     damp = {
-      lines = { { id = "da_default", text = "It is, and my boots have never once been dry. Innkeeper Helbrek keeps a pot of something hot for the dock hands, and Andrea Halloran's husband sold me a coat that's nearly waterproof. You get by." } },
+      lines = { { id = "da_default", text = "Damp? My boots have never once been dry. Innkeeper Helbrek keeps a pot of something hot for the dock hands, and Andrea Halloran's husband sold me a coat that's nearly waterproof. You get by." } },
       choices = { { text = "Good neighbours make a hard post easier.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     strange = {
@@ -2471,7 +2471,7 @@ P:NPC {
       },
     },
     elves_beside = {
-      lines = { { id = "eb_default", text = "It was, until I saw her slip on the same wet plank as everybody else. Ten thousand years and the pier still gets you. I've felt better about them ever since." } },
+      lines = { { id = "eb_default", text = "Until I saw her slip on the same wet plank as everybody else. Ten thousand years and the pier still gets you. I've felt better about them ever since." } },
       choices = { { text = "The pier treats everyone alike.", next = "BACK", fx = { affinity = 1 } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     heavy = {
@@ -2716,7 +2716,7 @@ P:NPC {
     },
     jb_road = {
       lines = {
-        { id = "jb_road_1", text = "It is, wi' the Dragonmaw on the ridges an' the troggs in the tunnels, so I've no' brought a cart down since spring. The mountaineers at Algaz Station do what they can, but they've their own walls tae watch." },
+        { id = "jb_road_1", text = "Worse than it's been in years, wi' the Dragonmaw on the ridges an' the troggs in the tunnels, so I've no' brought a cart down since spring. The mountaineers at Algaz Station do what they can, but they've their own walls tae watch." },
       },
       choices = {
         { text = "Then the wall's waiting on safer roads.", next = "BACK" },
@@ -2839,7 +2839,7 @@ P:NPC {
         { id = "h_default", text = "Murphy West. I keep the keep's stores, which means flour, salt pork, lamp oil and powder, and I keep them down here because it's the one dry room in the Wetlands. I'd be a fool to leave it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've nowhere to be, as you can see." },
+        { id = "h_again", text = "I've nowhere to be, as you can see." },
         { id = "h_again2", text = "If anyone asks, talking counts as work." },
       },
       choices = {
@@ -2992,7 +2992,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? I'm not busy, I'm only waiting to be useful." },
       },
       choices = {
-        { text = "Why do you want to be a guard?", next = "why" },
+        { text = "Guard duty seems a hard life to want.", next = "why" },
         { text = "What's stopping you from joining?", next = "stop" },
         { text = "Guard duty here looks cold and wet.", next = "wet" },
         { text = "Who's the best soldier in the harbor?", next = "best" },
@@ -3048,7 +3048,7 @@ P:NPC {
       },
     },
     why_nine = {
-      lines = { { id = "wn_default", text = "My mother says so. I still think about it, though. Glorin Steelbrow told me every guard he knows started out frightened of something, and that the ones who say otherwise are the ones to watch." } },
+      lines = { { id = "wn_default", text = "Maybe it was. I still think about it, though. Glorin Steelbrow told me every guard he knows started out frightened of something, and that the ones who say otherwise are the ones to watch." } },
       choices = { { text = "Glorin gave you good counsel.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     stop = {
@@ -3191,7 +3191,7 @@ P:NPC {
     },
     cg_court = {
       lines = {
-        { id = "cg_court_1", text = "It was, but it worked, didn't it? He's brought me every odd plant in the Wetlands since then, and I've a shelf of them that nobody else in Lordaeron could name, so I'd like him back to bring me more." },
+        { id = "cg_court_1", text = "Strange, maybe, but it worked, didn't it? He's brought me every odd plant in the Wetlands since then, and I've a shelf of them that nobody else in Lordaeron could name, so I'd like him back to bring me more." },
       },
       choices = {
         { text = "He'll come back with his arms full.", next = "BACK" },
@@ -3223,7 +3223,7 @@ P:NPC {
       big = true,
       lines = { { id = "db_default", text = "Perhaps not. But I've wondered since whether I ought to have forbidden it. He'd have listened, and he'd have been miserable, and he'd be here. Is it right to keep someone safe against their will?" } },
       choices = {
-        { text = "No. He had to choose his own road.", next = "BACK", reply = "I think so too, on my better days. I'll try to have more of those.", fx = { align = { order = -1 } } },
+        { text = "No. He had to choose his own road.", next = "BACK", reply = "On my better days, I believe that. I'll try to have more of those.", fx = { align = { order = -1 } } },
         { text = "Yes, when you love them. Next time, say no.", next = "BACK", reply = "Next time I may. He can sulk in a dry kitchen as well as anywhere.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

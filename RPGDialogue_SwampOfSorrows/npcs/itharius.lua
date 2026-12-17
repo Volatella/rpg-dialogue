@@ -83,7 +83,7 @@ P:NPC {
         { text = "What happened in the sunken temple?", next = "temple" },
         { text = "Who is Eranikus?", next = "eranikus", when = { any = { { questActive = TODO_QUEST("The Essence of Eranikus") }, { questDone = TODO_QUEST("The Essence of Eranikus") } } } },
         { text = "Why keep so many whelps here?", next = "whelps" },
-        { text = "Why take the shape of a high elf?", next = "visage" },
+        { text = "There must be a reason you chose a high elf's shape?", next = "visage" },
         { text = "Tell me of the Dream.", next = "dream", when = { class = "DRUID" } },
         { text = "I've seen the green dragons in the temple.", next = "xtemple", when = { minLevel = 50 } },
         { text = "I'll leave you to your watch.", next = "END" },
@@ -336,7 +336,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are less brief than most of your kind, mortal, though you do not live any longer. You pause before you act, and in a dragon's eyes that is the beginning of wisdom." },
+      { id = "rg_1", text = "You are less brief than most of your kind, mortal, though you do not live any longer. You pause before you act, and in a dragon's eyes that is the beginning of wisdom." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have gone into the temple on my behalf and come back unchanged, which many of my own flight could not manage. I have not forgotten it, and I do not intend to." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is a clarity in you that the Dream recognises, mortal. When you sleep, I expect its edges are kinder to you than to most." },
       { id = "rg_druid", when = { class = "DRUID" }, text = "You walk the Dream's paths with the Cenarion Circle's blessing, and the whelps grow quiet when you enter, as they do for my own kin. That is no small thing." },
@@ -387,7 +387,7 @@ P:NPC {
       { id = "am_tone_b", when = { grudge = "tone", tone = "blunt" }, text = "Learn courtesy, mortal. It costs you little, and it is the least a dragon is owed." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a brief and careless creature who mistakes being noticed for being important. The whelps have better manners." },
+      { id = "sp1", text = "You mistake being noticed for being important, mortal, as brief and careless creatures do. The whelps have better manners." },
       { id = "sp_wronged", when = { grudge = { worst = "wronged" } }, text = "I think you are exactly the sort of mortal my mistress warned me of, and I am sorry she was right. Leave my cave." },
     },
     knows = {

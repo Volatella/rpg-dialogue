@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Oralius is drinking out of a helmet?", next = "dd_gc_party", when = { questDone = TODO_QUEST("Ogre Head On A Stick = Party") } },
         { text = "What have you got to eat?", next = "BUSINESS" },
-        { text = "Why stay in a place like this?", next = "stay" },
+        { text = "What keeps you in a place like this?", next = "stay" },
         { text = "What happened to the town?", next = "town" },
         { text = "Who comes through the Vigil these days?", next = "folk" },
         { text = "Do you know anything about Marshal Windsor?", next = "windsor", when = { questBefore = Q_JAILBREAK } },
@@ -165,7 +165,7 @@ P:NPC {
     town = {
       lines = { { id = "to_default", text = "The Blackrock orcs came down from the Spire and burned it, more than once, and the dragons finished what the orcs left. There used to be a mage's tower, and a well, and real houses, and now there's tents and ash and that one wall nobody's had the heart to pull down." } },
       choices = {
-        { text = "Why not pull it down?", next = "town_wall" },
+        { text = "Couldn't you pull it down?", next = "town_wall" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

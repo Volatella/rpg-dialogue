@@ -81,7 +81,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "I think the Kul Tirans in Tiragarde Keep didn't swim there, and I think a human admiral has a son somewhere, or a cousin. Sergra laughs at me for it, and I let her laugh, because one of us has to be ready." },
+        { id = "hum_s_default", text = "Those Kul Tirans in Tiragarde Keep didn't swim there, and I'd wager a human admiral has a son somewhere, or a cousin. Sergra laughs at me for it, and I let her laugh, because one of us has to be ready." },
       },
       choices = {
         { text = "Better ready than surprised. You're right to watch.", next = "BACK", reply = "Finally, someone with sense. Write that to Orgrimmar for me, would you, since they never read mine.", fx = { align = { order = 1 }, opinion = { humans = "dangerous" }, affinity = 1 } },
@@ -306,7 +306,7 @@ P:NPC {
     w5_heed = {
       lines = { { id = "w5_heed_l", text = "Some do. The scouts listen, because they have seen the fires too. The others hear the word cult and think of old men chanting in caves. The Burning Blade are not old men, {class}. They are young orcs who were told the Horde has gone soft, and believed it." } },
       choices = {
-        { text = "Why not lead a strike on the peak yourself?", next = "w5_heed2" },
+        { text = "Couldn't you lead a strike on the peak yourself?", next = "w5_heed2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -514,7 +514,7 @@ P:NPC {
       big = true,
       lines = { { id = "b2_default", text = "Only when I remember what I used to forge. I made blades for the Horde when the warlocks ruled it, and I watched the fire in those blades turn green, and I didn't stop until I'd stared so long I couldn't see it any more. Some days I think the blindness was a mercy." } },
       choices = {
-        { text = "You've paid for it. Forge for the new Horde now.", next = "BACK", reply = "I tell myself so every morning when I light the coals. Some mornings it's even true.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You've paid for it. Forge for the new Horde now.", next = "BACK", reply = "I try to believe it every morning when I light the coals. Some mornings it's even true.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A smith forges what he's paid for. No shame in that.", next = "BACK", reply = "Paid, aye, and look where it put me, up here alone. Be careful who pays you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -536,7 +536,7 @@ P:NPC {
     make2 = {
       lines = { { id = "mk2_default", text = "No shield ever started a war. I forged blades my whole life and watched them carry our people into ruin, so I'd rather the young ones learn to love their shields before they learn to love the axe." } },
       choices = {
-        { text = "A shield is worth more than any blade.", next = "BACK", reply = "Spoken like Uzzek's student. He'll be glad of you.", fx = { align = { honor = 1 } } },
+        { text = "A shield is worth more than any blade.", next = "BACK", reply = "Uzzek says the same, every day. He'll be glad of you.", fx = { align = { honor = 1 } } },
         { text = "A shield never won a war either.", next = "BACK", reply = "No, but it brought a great many warriors home from them. Think on which matters more.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -547,7 +547,7 @@ P:NPC {
         { id = "br_ruga", when = { questBefore = TODO_QUEST("Trial at the Field of Giants") }, text = "Not yet, young one. Go to Ruga Ragetotem at Camp Taurajo first and pass his trial at the Field of Giants, and when he sends you back to me, I'll start on the hauberk." },
       },
       choices = {
-        { text = "Why send me to four smiths instead of one?", next = "brutal2" },
+        { text = "Four smiths? Wouldn't one do?", next = "brutal2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -559,7 +559,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "They make me ashamed of the green fire I once worked by. They light fel braziers on Dreadmist Peak, not far from here, and I can smell it on the wind, sour like hot copper, every time the wind turns north." } },
       choices = {
         { text = "Then they should be stopped.", next = "BACK", reply = "They should, and if I were thirty years younger and could see past my own hand, I'd climb Dreadmist myself. Go in my place, if you're willing.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
-        { text = "Fire is fire, whatever colour it burns.", next = "BACK", reply = "Spoken like the young smith I was, and I'd not wish his eyes on you. Fel fire eats more than it burns.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
+        { text = "Fire is fire, whatever colour it burns.", next = "BACK", reply = "I said that once, when I was a young smith, and I'd not wish his eyes on you. Fel fire eats more than it burns.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -625,7 +625,7 @@ P:NPC {
         { text = "Where did you learn to fight?", next = "learn" },
         { text = "What's the most dangerous thing out here?", next = "danger" },
         { text = "Teach me to hold the line.", next = "line", when = { class = "WARRIOR" } },
-        { text = "Why does the defensive stance matter so much?", next = "w_stance", when = { class = "WARRIOR" } },
+        { text = "Is the defensive stance really so important?", next = "w_stance", when = { class = "WARRIOR" } },
         { text = "Where do I go once I've passed your test?", next = "w_next", when = { class = "WARRIOR" } },
         { text = "I'm ready for my test.", next = "BUSINESS" },
         { text = "I've heard what the others say about Garvak.", next = "garvak_end",
@@ -688,7 +688,7 @@ P:NPC {
         { id = "c_forsaken", when = { race = "Scourge" }, text = "The knights rode them down in the open. For all I know, one of those knights is standing in front of me, wearing a different face, and if so, you rode well." },
       },
       choices = {
-        { text = "Their bravery still deserves honor.", next = "BACK", reply = "It does, and I'd never say otherwise, because I stood beside some of them. But I'd rather honor you living than carve your name on a stone, young one.", fx = { align = { honor = 1 } } },
+        { text = "Their bravery still deserves honor.", next = "BACK", reply = "I'd never say otherwise, because I stood beside some of them. But I'd rather honor you living than carve your name on a stone, young one.", fx = { align = { honor = 1 } } },
         { text = "Bravery that loses a war is just foolishness.", next = "BACK", reply = "A hard thing to say about orcs who died beside me, but you're not wrong about the result. Learn from them, then, and don't become one of them.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

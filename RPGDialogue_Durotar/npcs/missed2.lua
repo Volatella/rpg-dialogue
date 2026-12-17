@@ -94,7 +94,7 @@ P:NPC {
         { text = "Every other farm I've passed keeps pigs.", next = "pigs" },
         { text = "Bladeshadow isn't a farmer's name.", next = "name" },
         { text = "Is it safe out here, so far from Razor Hill?", next = "safe" },
-        { text = "Why did you put down the blade?", next = "ywhy" },
+        { text = "What made you put down the blade?", next = "ywhy" },
         { text = "What do you think of Harroc?", next = "yharroc" },
         { text = "You were in the old Horde?", next = "yold", when = { race = "Orc" } },
         { text = "What was the first thing you planted here?", next = "w2first" },
@@ -104,7 +104,7 @@ P:NPC {
       },
     },
     pigs = {
-      lines = { { id = "p_default", text = "They do, because a pig will eat anything and Durotar offers little else. I wanted to know whether this land could be made to grow something, the way the land we came from once did before we ruined it." } },
+      lines = { { id = "p_default", text = "Pigs eat anything, and Durotar offers little else. I wanted to know whether this land could be made to grow something, the way the land we came from once did before we ruined it." } },
       choices = {
         { text = "Durotar reminds you of Draenor?", next = "draenor" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "The demon blood was to blame, not you.", next = "BACK", reply = "Some say so. I am not sure the ancestors agree.", fx = { align = { light = 1 } } },
-        { text = "You chose those deeds. Carry them.", next = "BACK", reply = "I do, every day, in every furrow.", fx = { align = { light = -1 } } },
+        { text = "You chose those deeds. Carry them.", next = "BACK", reply = "Every day, in every furrow.", fx = { align = { light = -1 } } },
       },
     },
   },
@@ -202,7 +202,7 @@ P:NPC {
         { id = "x4_harpy2_1", text = "I don't know. He just stands there looking at them, and they look back, and then they fly off screaming. I asked him once what he does, and he said he remembers what he used to be, and they can tell." },
       },
       choices = {
-        { text = "He was something fearsome once.", next = "BACK", reply = "Everyone says so. I've only ever seen him plant turnips." },
+        { text = "He was something fearsome once.", next = "BACK", reply = "Maybe once. I've only ever seen him plant turnips." },
         { text = "Maybe you'll learn that look one day.", next = "BACK", reply = "I hope not. I don't think it's a good thing to remember." },
       },
     },
@@ -218,7 +218,7 @@ P:NPC {
     },
     x4_city2 = {
       lines = {
-        { id = "x4_city2_1", text = "Rokar says the same thing, that the city is for the young and the land is for the patient. I think I'm still young enough to want the city, and patient enough to stay here until I know why." },
+        { id = "x4_city2_1", text = "The city for the young, the land for the patient. Well, I'm still young enough to want the city, and patient enough to stay here until I know why." },
       },
       choices = {
         { text = "That's wiser than you think.", next = "BACK", reply = "Rokar says that too. I'm starting to think he's right." },
@@ -244,7 +244,7 @@ P:NPC {
         { id = "h_again2", text = "Talking keeps my mind off how many rows are left, and Rokar never says a word while he hoes. Ask!" },
       },
       choices = {
-        { text = "Digging the fields is honest work.", next = "BACK", reply = "It is, though I'd rather fight sometimes.", fx = { align = { honor = 1 } } },
+        { text = "Digging the fields is honest work.", next = "BACK", reply = "Honest, though I'd rather fight sometimes.", fx = { align = { honor = 1 } } },
         { text = "You should be fighting, not digging.", next = "BACK", reply = "Maybe. But Rokar needs me here.", fx = { align = { honor = -1 } } },
         { text = "What grows in ground like this?", next = "grow" },
         { text = "You'd rather be a grunt, I think.", next = "grunt" },
@@ -366,7 +366,7 @@ P:NPC {
     jr_ot_cups = {
       lines = { { id = "jr_ot_cups_l", text = "More every year. At the first festival there was only mine, and last year there were thirty cups at the end of the table, and a tauren set one down for a son lost to the centaur. Nobody asked them to, and nobody asked me either." } },
       choices = {
-        { text = "That's a remembrance worth keeping.", next = "BACK", reply = "It is, and it keeps itself now, which is the best kind." },
+        { text = "That's a remembrance worth keeping.", next = "BACK", reply = "It keeps itself now, which is the best kind." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -400,7 +400,7 @@ P:NPC {
       choices = { { text = "It sounds like one.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     jn_table = {
-      lines = { { id = "jn_table_l", text = "It does, because the Barrens send grain, Mulgore sends meat and bread, and the Darkspear bring fish up from Sen'jin. Durotar itself gives us cactus and boar, and we eat those first, so the land knows we're grateful." } },
+      lines = { { id = "jn_table_l", text = "The Barrens send grain, Mulgore sends meat and bread, and the Darkspear bring fish up from Sen'jin. Durotar itself gives us cactus and boar, and we eat those first, so the land knows we're grateful." } },
       choices = {
         { text = "The Horde feeds itself together.", next = "jn_table2" },
         { text = "Cactus is hardly a feast.", next = "jn_table2" },
@@ -411,12 +411,12 @@ P:NPC {
       lines = { { id = "jn_table2_l", text = "It isn't, but it's ours, and it was hard won. On Draenor we raided for our food, and in the camps we begged for it, so a feast we grew ourselves tastes better than any banquet I could describe." } },
       choices = {
         { text = "The Horde should feed itself, and never raid again.", next = "BACK", reply = "That's the Warchief's hope, and mine. A full harvest is a quieter victory than any battle, and a longer one.", fx = { align = { light = 1 } } },
-        { text = "If the harvest fails, the Horde takes what it needs.", next = "BACK", reply = "Spoken like the old Horde, and some days I fear you're right. Let's pray to the spirits the harvest never fails.", fx = { align = { light = -1 } } },
+        { text = "If the harvest fails, the Horde takes what it needs.", next = "BACK", reply = "That's the old Horde talking, and some days I fear you're right. Let's pray to the spirits the harvest never fails.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     jn_kin = {
-      lines = { { id = "jn_kin_l", text = "They do, and every year more of them. The tauren bring their drums and the Darkspear bring their dances, and last year the Forsaken sent a cask of something I'd rather not describe." } },
+      lines = { { id = "jn_kin_l", text = "More of them every year. The tauren bring their drums and the Darkspear bring their dances, and last year the Forsaken sent a cask of something I'd rather not describe." } },
       choices = {
         { text = "Did anyone drink it?", next = "jn_kin2" },
         { text = "The Forsaken have strange gifts.", next = "jn_kin2" },

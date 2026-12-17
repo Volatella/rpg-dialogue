@@ -47,7 +47,7 @@ P:NPC {
         { id = "h_again3", text = "I can hear them gathering on the north road, but they're not here yet." },
       },
       choices = {
-        { text = "A paladin's oath holds, even when the battle is lost.", next = "BACK", reply = "It does, friend, and mine still holds, though I fell here with it on my lips.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A paladin's oath holds, even when the battle is lost.", next = "BACK", reply = "Mine still holds, friend, though I fell here with it on my lips.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "When the battle's lost, an oath is just words. Save yourself.", next = "BACK", reply = "Darrowshire would have seen you run, and I'd have no right to blame you, but I'd still be ashamed.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What brought you back to Darrowshire?", next = "home" },
         { text = "Tell me about Horgus.", next = "horgus" },
@@ -65,7 +65,7 @@ P:NPC {
     w9_libram = {
       lines = { { id = "w9_libram_d", text = "Every prayer I learned in the Silver Hand's chapter house, in my own clumsy hand, and the names of every soul I failed to save, written in the margins. I meant it as a record of my faith, and it turned into a record of my failures, which I think is what faith is for." } },
       choices = {
-        { text = "Why write down your failures?", next = "w9_libram2" },
+        { text = "You write down your failures?", next = "w9_libram2" },
         { text = "Your failures weren't your fault.", next = "w9_libram2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "hs_default", text = "More knights would have come too late, and Joseph's people would have been ash by then. Still, my disciples died with me, and they had mothers too." } },
       choices = {
         { text = "You were right to ride. Waiting would have doomed them.", next = "BACK", reply = "I'd like to believe that, and some nights I do. Thank you, {class}.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Orders exist for a reason. Waiting might have saved more.", next = "BACK", reply = "They do, and I broke them, and I'd break them again. I'll answer for it when the Light asks.", fx = { align = { order = 1 } } },
+        { text = "Orders exist for a reason. Waiting might have saved more.", next = "BACK", reply = "And I broke them, and I'd break them again. I'll answer for it when the Light asks.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "ha_default", text = "I hear the prince turned on us, and the order's scattered, and some of its best wear Scarlet now and burn villages. I'd rather have died in Darrowshire than lived to burn it." } },
       choices = {
-        { text = "The Crusade has lost its way. The Dawn keeps the true faith.", next = "BACK", reply = "It has, and I'm glad the Dawn still stands. Tell them a dead knight of Darrowshire blesses them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Crusade has lost its way. The Dawn keeps the true faith.", next = "BACK", reply = "I'm glad the Dawn still stands. Tell them a dead knight of Darrowshire blesses them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Crusade is hard, but hard times need hard men.", next = "BACK", reply = "Hard men burned Darrowshire's neighbours on a rumour. I'll not call that faith.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
@@ -118,7 +118,7 @@ P:NPC {
       big = true,
       lines = { { id = "xf_default", text = "The same way I kept it in the square, {class}: one more swing, one more prayer, and never mind how many are still coming. Faith isn't believing you'll win; it's standing there anyway." } },
       choices = {
-        { text = "Standing anyway is all any of us can do.", next = "BACK", reply = "It is, and it was enough for the folk who got out down the south road. I'm glad you understand.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Standing anyway is all any of us can do.", next = "BACK", reply = "It was enough for the folk who got out down the south road. I'm glad you understand.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather win. Standing and dying helps nobody.", next = "BACK", reply = "So would I, and so would every one of us in the square. We stood anyway, and some got away.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

@@ -51,7 +51,7 @@ P:NPC {
       choices = { { text = "Clever. I'll keep that in mind.", next = "BACK" }, { text = "I had something else on my mind, Shenthul.", next = "BACK" } },
     },
     sh_hand = {
-      lines = { { id = "sh_hand_l", text = "They do, and they're the best two I've ever had. Ormok teaches the knife and Gest teaches the waiting, and between them they make a rogue I can send anywhere without worrying what comes back." } },
+      lines = { { id = "sh_hand_l", text = "Both of them, and they're the best two I've ever had. Ormok teaches the knife and Gest teaches the waiting, and between them they make a rogue I can send anywhere without worrying what comes back." } },
       choices = {
         { text = "And what do you teach, then?", next = "sh_hand2" },
         { text = "You trust them more than you let on.", next = "sh_hand2" },
@@ -75,7 +75,7 @@ P:NPC {
       },
     },
     sh_neeru2 = {
-      lines = { { id = "sh_neeru2_l", text = "I think everyone in the Cleft is playing at least two sides, and Neeru knows I'm watching him. If his friends from the Searing Blade ever come up out of Ragefire, he'll be the first to tell me, because he knows he'll be the first I come for." } },
+      lines = { { id = "sh_neeru2_l", text = "Everyone in the Cleft is playing at least two sides, and Neeru knows I'm watching him. If his friends from the Searing Blade ever come up out of Ragefire, he'll be the first to tell me, because he knows he'll be the first I come for." } },
       choices = {
         { text = "Then I'll watch him too.", next = "BACK", fx = { learn = { "burning_blade" } } },
         { text = "I'd like to talk about something else, Shenthul.", next = "BACK" },
@@ -219,7 +219,7 @@ P:NPC {
         { text = "I'm ready to ride a felsteed.", next = "steed", when = { class = "WARLOCK", minLevel = 40, maxLevel = 59 } },
         { text = "Tell me about the Ritual of Doom.", next = "doom", when = { class = "WARLOCK", minLevel = 60 } },
         { text = "I lost my grip on my voidwalker once.", next = "lock_slip", when = { class = "WARLOCK" } },
-        { text = "Why does the city tolerate warlocks?", next = "tolerate" },
+        { text = "Doesn't it surprise you that the city tolerates warlocks?", next = "tolerate" },
         { text = "Demons nearly destroyed the orcs.", next = "demons" },
         { text = "What's the worst mistake your students make?", next = "circle" },
         { text = "What do you make of Zevrost?", next = "zevrost" },
@@ -433,7 +433,7 @@ P:NPC {
         { id = "h_succ", when = { pet = { family = "Succubus" } }, text = "I'm Kurgul, and your succubus has already told me three lies about you and one about herself. I believed the one about herself, because it was the least flattering." },
       },
       again = {
-        { id = "h_again", text = "Anything else? My grimoires don't like being left open." },
+        { id = "h_again", text = "Close the book behind you if you're done. My grimoires don't like being left open." },
         { id = "h_again2", text = "There's more? I'm listening, and so is your demon, though it'll pretend it isn't." },
         { id = "h_again3", text = "The Duke of Ashes used to interrupt at this point, but he's not here, thank the ancestors. Carry on." },
       },
@@ -465,7 +465,7 @@ P:NPC {
       big = true,
       lines = { { id = "pi_default", text = "Pity a demon? They'd burn this city to the ground and laugh about it, so pity comes hard to me. But I don't torment them more than I need to, because a tormented demon is a dangerous one." } },
       choices = {
-        { text = "They're tools. Use them however works.", next = "BACK", reply = "Spoken like Mirket, and she'd agree. Use them, then, but don't come to me when they bite.", fx = { align = { light = -1 } } },
+        { text = "They're tools. Use them however works.", next = "BACK", reply = "Mirket would kiss you for that. Use them, then, but don't come to me when they bite.", fx = { align = { light = -1 } } },
         { text = "Even a demon shouldn't be tormented for sport.", next = "BACK", reply = "Then we agree, which is rarer down here than you'd think. A tormented imp spends the rest of its binding plotting your death.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -513,7 +513,7 @@ P:NPC {
       lines = { { id = "mw_default", text = "Both of us, which neither of us will ever admit. A leash without care makes a demon spiteful and care without a leash gets you eaten, so I suppose the Cleft needs the pair of us bickering." } },
       choices = {
         { text = "A firm hand works better than kindness.", next = "BACK", reply = "That's Mirket's way, and it works, mostly. The demons she leashes hate her for it, though.", fx = { align = { order = 1 } } },
-        { text = "Care keeps a demon steadier than fear does.", next = "BACK", reply = "It does, and I'm glad to hear someone else say it. Mirket thinks I'm soft, but my demons don't bite.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Care keeps a demon steadier than fear does.", next = "BACK", reply = "I'm glad to hear someone else say it. Mirket thinks I'm soft, but my demons don't bite.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -618,13 +618,13 @@ P:NPC {
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Rekkul, and you're a rogue, so you know the routine by now. Crippling for the ones who run, instant for the ones who don't, and washed hands for everybody." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Mind the green jar, it's in a mood today." },
+        { id = "h_again", text = "Still here? Mind the green jar, then, it's in a mood today." },
         { id = "h_again2", text = "Anything else, friend? Keep your hands where I can see them, for your sake rather than mine." },
       },
       choices = {
         { text = "Who buys poisons in Orgrimmar?", next = "who" },
         { text = "Poison seems a dishonorable way to fight.", next = "honor" },
-        { text = "Why are your labels in a script nobody can read?", next = "labels" },
+        { text = "What's that script on your labels? I can't read a word.", next = "labels" },
         { text = "Do you ask your buyers what it's for?", next = "ask_for" },
         { text = "What do you make of Hagrus next door?", next = "hagrus" },
         { text = "That cough doesn't sound like nothing.", next = "cough" },
@@ -643,7 +643,7 @@ P:NPC {
       big = true,
       lines = { { id = "ho_default", text = "So is dying, friend, and the Alliance doesn't send their soldiers home just because ours fight fair. A poisoned blade ends a fight quicker, and quicker means fewer orcs coming home on a stretcher." } },
       choices = {
-        { text = "A quick end is a mercy to both sides.", next = "BACK", reply = "It is, and you see it plainer than most grunts do. Fewer stretchers for everybody.", fx = { align = { honor = -1 } } },
+        { text = "A quick end is a mercy to both sides.", next = "BACK", reply = "You see it plainer than most grunts do. Fewer stretchers for everybody.", fx = { align = { honor = -1 } } },
         { text = "I'd rather win clean or not at all.", next = "BACK", reply = "Clean wins are rarer than you think, and the grunts pay for them. I've never found honor much comfort at a graveside.", fx = { align = { honor = 1 } } },
         { text = "Who taught you poisons?", next = "teacher" },
       },
@@ -791,7 +791,7 @@ P:NPC {
       },
       choices = {
         { text = "What crawls up out of Ragefire Chasm?", next = "hg_chasm" },
-        { text = "Why sell reagents down here in the Cleft?", next = "cleft" },
+        { text = "How did you end up selling reagents down in the Cleft?", next = "cleft" },
         { text = "Who's your worst customer?", next = "worst" },
         { text = "Why are you always counting?", next = "count" },
         { text = "What do you think of Rekkul?", next = "rekkul" },
@@ -850,7 +850,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     cp_blunt = {
-      lines = { { id = "cb_default", text = "It does, because it's a reagent stall and sulfur is a reagent. You'd be more worried if it smelled of flowers, believe me, because down here a sweet smell usually means poison." } },
+      lines = { { id = "cb_default", text = "Of course it does, because it's a reagent stall and sulfur is a reagent. You'd be more worried if it smelled of flowers, believe me, because down here a sweet smell usually means poison." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     cp_flatter = {

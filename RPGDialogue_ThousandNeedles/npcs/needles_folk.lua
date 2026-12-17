@@ -31,7 +31,7 @@ P:NPC {
   nodes = {
     dd_falling = {
       lines = {
-        { id = "dd_fa_default", text = "They are, and the wind makes them worse, pushing at your back when you least expect it. Our people have lived on these heights for a long time, and even we lose someone to the canyon every few seasons. Were you trying to take a shortcut, or did the wind take you?" },
+        { id = "dd_fa_default", text = "Treacherous indeed, and the wind makes them worse, pushing at your back when you least expect it. Our people have lived on these heights for a long time, and even we lose someone to the canyon every few seasons. Were you trying to take a shortcut, or did the wind take you?" },
       },
       choices = {
         { text = "A shortcut. The lifts are too slow.", next = "BACK", reply = "Every young brave thinks the canyon is a friend. It isn't, so next time, take the lift, or take a wind rider.", fx = { align = { order = -1 } } },
@@ -53,7 +53,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They did in the wars on this continent, so the orcs tell me, and they would again if the Warchief asked it. But a wind rider sent into battle is one I may not get back, and I want them carrying soldiers home, not carrying them off to die." } },
       choices = {
         { text = "If the Warchief calls, they fly. That's duty.", next = "BACK", reply = "If Thrall calls, they will fly, and I will send them, but I will grieve every empty roost when they do not return.", fx = { align = { order = 1 } } },
-        { text = "Keep them home. No order is worth a wind rider.", next = "BACK", reply = "My heart says the same, but I owe the Horde too much to keep them from it forever, so I will pray the call never comes.", fx = { align = { order = -1 } } },
+        { text = "Keep them home. No order is worth a wind rider.", next = "BACK", reply = "My heart wants that, but I owe the Horde too much to keep them from it forever, so I will pray the call never comes.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not the ones who know you, and most of mine have carried druids since they were young. It's when someone shifts into a bear on the landing platform that they get skittish, so please wait until you're down off the mesa." } },
       choices = {
-        { text = "Respect the wind riders. They carry us freely.", next = "BACK", reply = "They do, and they know who respects them. Old Greycrest still nuzzles the brave who brought her a fish after a storm, and that was four summers ago.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Respect the wind riders. They carry us freely.", next = "BACK", reply = "They know who respects them, too. Old Greycrest still nuzzles the brave who brought her a fish after a storm, and that was four summers ago.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're beasts of burden. They'll carry what they're told.", next = "BACK", reply = "Tell them that, and see how far they carry you before they set you down on the salt flats to walk home.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -147,7 +147,7 @@ P:NPC {
       lines = { { id = "mc_default", text = "I don't know. Cliffwatcher Longhorn doesn't think so, and he's buried more of our people than I have, but I'd like to think the Earth Mother wants something better for us all." } },
       choices = {
         { text = "Peace is worth hoping for.", next = "BACK", reply = "Then we hope together, and perhaps the Earth Mother hears two voices louder than one.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The centaur only understand the spear.", next = "BACK", reply = "Longhorn says the same, and he has earned the right to say it, but I will keep hoping all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "The centaur only understand the spear.", next = "BACK", reply = "The spear is all they've ever been shown, so how would we know? I will keep hoping all the same.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -173,9 +173,9 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I think they do, because I've never lost a rider over the salt flats, and the gusts up here could knock a kodo off its feet. I leave a little offering at the roost every morning, and I don't tell the riders, in case it stops working." } },
+      lines = { { id = "xhsham_default", text = "They must, because I've never lost a rider over the salt flats, and the gusts up here could knock a kodo off its feet. I leave a little offering at the roost every morning, and I don't tell the riders, in case it stops working." } },
       choices = {
-        { text = "Keep the offerings. The old ways look after us.", next = "BACK", reply = "They do, and my riders come home, so I will keep leaving them until I am too old to climb the roost.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep the offerings. The old ways look after us.", next = "BACK", reply = "My riders come home, so I will keep leaving them until I am too old to climb the roost.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your riders' skill keeps them aloft, not offerings.", next = "BACK", reply = "Skill keeps them aloft, yes, and the offerings keep the wind kind, so I see no reason to stop either.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "Are the beasts content up here on the mesa?", next = "druid_q", when = { class = "DRUID" } },
         { text = "I'd like to see my stabled pets.", next = "BUSINESS", when = { class = "HUNTER" } },
-        { text = "Why do the animals settle around shamans, Awenasa?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "The animals settle around shamans, Awenasa?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Does magic frighten the animals you keep?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "How do you get animals up a mesa?", next = "lift" },
         { text = "Hunters must tame all sorts of beasts around here.", next = "tame" },
@@ -514,7 +514,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! Good, because if anyone crashes while you're standing there, you'll be on the clock for free, and we've got two races before supper." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The next race starts in roughly eleven minutes, give or take a flaming wheel!" },
+        { id = "h_again", text = "The next race starts in roughly eleven minutes, give or take a flaming wheel!" },
         { id = "h_again2", text = "I can talk and count gears at the same time!" },
       },
       choices = {

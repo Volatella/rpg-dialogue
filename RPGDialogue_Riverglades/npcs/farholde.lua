@@ -242,7 +242,7 @@ P:NPC {
     enemy_peace = {
       lines = { { id = "ep_default", text = "Ask me after they've left my riders alone for a year. I'll wait." } },
       choices = {
-        { text = "Peace has to start somewhere.", next = "BACK", reply = "It does, and when they stop burning our fields, I'll be the first one at the table. Until then, I'll keep the gate shut.", fx = { align = { light = 1 }, opinion = { peace = "for" } } },
+        { text = "Peace has to start somewhere.", next = "BACK", reply = "When they stop burning our fields, I'll be the first one at the table. Until then, I'll keep the gate shut.", fx = { align = { light = 1 }, opinion = { peace = "for" } } },
         { text = "There won't be peace out here, Commander.", next = "BACK", reply = "You've been here long enough, then. I'm sorry to hear it, but I'm not surprised.", fx = { align = { order = 1 }, opinion = { peace = "against" }, affinity = 1 } },
       },
     },
@@ -406,7 +406,7 @@ P:NPC {
         text = "Fern Crimsonleaf, our lead agent, who went into the Horde camp the night before Howard's charge and killed their leaders in the dark. We never saw her again. I've never cared much for your trade, but I've never once said a word against it since that night." } },
       choices = {
         { text = "What happened to her?", next = "fern" },
-        { text = "Some work only gets done in the dark.", next = "BACK", reply = "It does, and Fern did it for us. I'll not forget it, and I'll not say a word against your trade.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Some work only gets done in the dark.", next = "BACK", reply = "Fern did it for us. I'll not forget it, and I'll not say a word against your trade.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather win it Howard's way, in the open.", next = "BACK", reply = "Howard's way, then, and I hope it ends better for you than it did for him. Ride carefully.", fx = { affinity = 1, align = { honor = 1 } } },
       },
     },
@@ -510,7 +510,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Kill Hammer summoners, and bring me proof of it. That's the only argument for your craft I'll ever accept." },
     },
     spite = {
-      { id = "sp1", text = "I think you'd have opened the gate for Howard and called it good sense. I've no use for anyone who'd do that." },
+      { id = "sp1", text = "You'd have opened the gate for Howard and called it good sense. I've no use for anyone who'd do that." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think one day your own summonings will turn on you the way the Hammer's turned on my riders. I'll not ride out to save you." },
     },
     knows = {
@@ -547,7 +547,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "If it isn't in the Riverglades, it isn't my concern. Ask Ashe; she reads." } },
     regard = {
-      { id = "rg_1", text = "I think you're the kind of rider the Brotherhood used to have plenty of and doesn't anymore. I'd put you on the wall tonight without a second thought." },
+      { id = "rg_1", text = "The Brotherhood used to have plenty of riders like you and doesn't anymore. I'd put you on the wall tonight without a second thought." },
       { id = "rg_2", text = "You came to the Riverglades when Stormwind wouldn't, and you stayed when it got ugly. That's the only measure I've ever trusted." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep your word and hold your post without anyone standing over you. Give me ten like you and I'd have our banner over Sunnyglade by autumn." },
       { id = "rg_pal", when = { class = "PALADIN" }, text = "A paladin who'll ride east of Stormwind's walls is worth a company of them that won't. I told Rowland so, and she agreed with me, which is rare enough to mention." },
@@ -578,7 +578,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "You're Brotherhood in all but the oath, {name}, and I count you a friend. I don't say that to many, because I've buried most of the ones I said it to." },
-      { id = "fr_2", text = "I do, and there's a place at my table whenever you ride back through the gate. That's not something I offer lightly." },
+      { id = "fr_2", text = "There's a place at my table whenever you ride back through the gate. That's not something I offer lightly." },
       { id = "fr_values", when = { fondness = "values" }, text = "You're brave and you're loyal, and that's all the Brotherhood ever asked of anyone. Friend, then, and I'll stand by it." },
     },
     never_told = {
@@ -906,7 +906,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhc_default", text = "They do, and not only animals that are with a hunter. The dogs at the keep won't walk past my door, and Cady the ranger's dog growls at the stairs, so animals notice things before we do, which is useful and a little insulting to scholarship." },
+        { id = "xhc_default", text = "Not only animals that are with a hunter, either. The dogs at the keep won't walk past my door, and Cady the ranger's dog growls at the stairs, so animals notice things before we do, which is useful and a little insulting to scholarship." },
       },
       choices = {
         { text = "Trust the animals. Get rid of those things.", next = "BACK", reply = "You may be right, and the dogs certainly agree. I'll keep them in the box until I know more.", fx = { align = { light = 1 } } },
@@ -982,7 +982,7 @@ P:NPC {
     },
   },
   blurts = {
-    { id = "bl1", text = "I think the Knight Commander is unfair to Lord Bolvar, and I'd never say so in front of Demar. Please forget I said it." },
+    { id = "bl1", text = "The Knight Commander is unfair to Lord Bolvar, if you ask me, and I'd never say so in front of Demar. Please forget I said it." },
     { id = "bl2", text = "The mage tower in Sunnyglade is still warded, and I'm fairly certain the wards were my father's work. Whatever the Hammer wants inside, they can't get to it yet." },
     { id = "bl3", text = "I came back from the western expedition alone, and I haven't told anyone all of what we found there. Some of it still hums in a locked box under my bed." },
   },
@@ -1003,7 +1003,7 @@ P:NPC {
       { id = "am_wronged", when = { grudge = "wronged" }, text = "Read my father's notes, honestly read them, and then tell me what you think. I'd like to hear you say something kind about him." },
     },
     spite = {
-      { id = "sp1", text = "I think you're the sort of person who would use a book to prop a door open. I'm sorry, but there it is, and I've said it now." },
+      { id = "sp1", text = "You're the sort of person who would use a book to prop a door open. I'm sorry, but there it is, and I've said it now." },
       { id = "sp_values", when = { grudge = { worst = "values" } }, text = "I think if the Hammer offered you a relic that hummed, you'd take it and never wonder why. I've buried people who did exactly that." },
     },
     knows = {
@@ -1034,7 +1034,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "I don't know! I'd love to, though, so write it down for me, would you? I'll look into it." } },
     regard = {
-      { id = "rg_1", text = "I think you're wonderful, honestly, and I'm sorry if that's too much. You listen, and you bring me interesting things, and you don't sigh when I start explaining them." },
+      { id = "rg_1", text = "Honestly, you're wonderful, and I'm sorry if that's too much. You listen, and you bring me interesting things, and you don't sigh when I start explaining them." },
       { id = "rg_2", text = "You're clever, {name}, properly clever, not the sort who only repeats things. I don't meet many people I can really talk to, and I've noticed you're one of them." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "A fellow mage, and a good one! My father would have kept you up all night arguing ward theory, and I'm very tempted to do the same." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's something steady about you, a sort of light, the way Sister Rowland has it. I don't understand it in the least, but I've learned to be glad of it." },
@@ -1710,7 +1710,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. A guard should hear everything.", next = "BACK", reply = "He does, and he'll tell me before you've finished thinking about it. Good dog.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll get past him one day. You'll see.", next = "BACK", reply = "You'll try, and he'll be waiting with his tail wagging. I'd like to see that.", fx = { align = { order = -1 } } },
+        { text = "I'll get past him one day. You'll see.", next = "BACK", reply = "Try all you like; he'll be waiting with his tail wagging. I'd like to see that.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1804,7 +1804,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think they've more sense than most riders, and that's spirit enough. Treat them well and the spirits can say what they like." } },
+      lines = { { id = "xdsham_default", text = "They've more sense than most riders, and that's spirit enough. Treat them well and the spirits can say what they like." } },
       choices = {
         { text = "Every beast has a spirit. I'll treat them so.", next = "BACK", reply = "Then they'll know it, and they'll work all the harder for you.", fx = { align = { light = 1 } } },
         { text = "A horse is a horse. It works or it doesn't.", next = "BACK", reply = "It works, mostly, when it's treated well. That's the whole trick.", fx = { align = { light = -1 } } },
@@ -1834,7 +1834,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "The horses don't like you, and I've learned to trust them. Stand by the door, if you would." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. You'll be telling me the horses have spirits, and I'll be telling you they eat before you do, so we'll get along." },
       },
-      again = { { id = "h_again", text = "Anything else? Hold this bucket while you ask." } },
+      again = { { id = "h_again", text = "Hold this bucket while you talk." } },
       choices = {
         { text = "What will become of Ryan's mare now?", next = "dd_ryan", when = { questDone = TODO_QUEST("Dying Wish") } },
         { text = "Let me see the stables.", next = "BUSINESS" },
@@ -1847,7 +1847,7 @@ P:NPC {
         { text = "Someone must have tried to steal a horse here once.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Shall I bless the horses before a ride?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Could magic make a horse faster?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why do the horses fear me, Wheatley?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "The horses shy from me, Wheatley. What is it?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "The Brotherhood must need a steady supply of new horses.", next = "remounts" },
         { text = "Do you think the horses have spirits, Wheatley?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Goodbye.", next = "END" },
@@ -1879,7 +1879,7 @@ P:NPC {
       },
       choices = {
         { text = "Train them hard. A soldier's life depends on it.", next = "BACK", reply = "Hard, yes, and then harder, and then they'll stand. That's the job.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them run when they must. Horses know best.", next = "BACK", reply = "They do, sometimes, better than their riders. But not at the gate.", fx = { align = { order = -1 } } },
+        { text = "Let them run when they must. Horses know best.", next = "BACK", reply = "Sometimes better than their riders. But not at the gate.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1960,7 +1960,7 @@ P:NPC {
       lines = { { id = "rmb_default", text = "My horses come home; that's the difference. One raised in these glades knows the fog and the river, and one off a boat from Tanaris knows sand. Melbin, the goblin who runs the port, calls me sentimental, and he's right." } },
       choices = {
         { text = "Raise your own. A goblin's horse won't know the fog.", next = "BACK", reply = "That's my thinking too. A horse raised here knows the fog, and the fog kills.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Riders need horses now. Pay the goblin.", next = "BACK", reply = "They do, and I know it, and I hate it. I'll talk to Melbin, but I'll not like it.", fx = { align = { order = -1 } } },
+        { text = "Riders need horses now. Pay the goblin.", next = "BACK", reply = "I know it, and I hate it. I'll talk to Melbin, but I'll not like it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2036,7 +2036,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! If you can talk to animals, ask the old female on the end why she won't eat fish, because I've tried everything else." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The birds like you already; they always settle when the wind's friendly, and it seems the wind's friendly to you." },
       },
-      again = { { id = "h_again", text = "Anything else? My gryphons like to be off before the river mist closes in again." } },
+      again = { { id = "h_again", text = "My gryphons like to be off before the river mist closes in again." } },
       choices = {
         { text = "I fell to my death once. Do your birds ever drop riders?", next = "dd_fall", when = { deathCause = "falling" } },
         { text = "I need a ride.", next = "BUSINESS" },
@@ -2048,9 +2048,9 @@ P:NPC {
         { text = "Where did you learn to handle gryphons?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Can a gryphon fly quietly?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "That one seems to be sulking.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why fly when a portal is faster?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Isn't a portal faster than flying?", next = "xmage", when = { class = "MAGE" } },
         { text = "Why don't the birds like me, Gretchen?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Why won't she eat fish?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "She won't eat fish?", next = "xdruid", when = { class = "DRUID" } },
         { text = "One of your routes must give you trouble.", next = "route" },
         { text = "Does the river wind trouble your gryphons, Gretchen?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Goodbye.", next = "END" },
@@ -2089,7 +2089,7 @@ P:NPC {
       },
       choices = {
         { text = "A few minutes could save a rider's life, Gretchen.", next = "BACK", reply = "It could, and it might cost a bird. That's the trade I make every night.", fx = { align = { light = 1 } } },
-        { text = "Right call. The birds are hard to replace.", next = "BACK", reply = "They are, and they're friends besides. Thank you.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Right call. The birds are hard to replace.", next = "BACK", reply = "Hard to replace, and they're friends besides. Thank you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2155,7 +2155,7 @@ P:NPC {
       },
       choices = {
         { text = "Find her some mutton. She's earned a little comfort.", next = "BACK", reply = "I've tried, and Melbin charges a fortune for it. Still, she's worth it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Hunger will settle it. Don't spoil her.", next = "BACK", reply = "Demar says so, and I'll not tell him you agreed. She'll come round.", fx = { align = { light = -1 } } },
+        { text = "Hunger will settle it. Don't spoil her.", next = "BACK", reply = "Don't let Demar hear you agreeing with him; he's insufferable enough. She'll come round.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2257,7 +2257,7 @@ P:NPC {
         { text = "Can you make a blade that doesn't catch the light?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You must say a prayer at the forge now and then.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What odd things has Ashe asked for?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why don't your embers like me, smith?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Your embers flare when I come near, smith.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Where does your charcoal come from?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Would you forge a mace for a shaman, Alphonse?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Goodbye.", next = "END" },

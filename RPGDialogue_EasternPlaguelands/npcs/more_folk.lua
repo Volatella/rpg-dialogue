@@ -57,7 +57,7 @@ P:NPC {
         { text = "Tell me about your wife.", next = "ysida" },
         { text = "How did you die?", next = "death" },
         { text = "I came about Valthalak's medallion.", next = "medallion" },
-        { text = "Why can't you rest?", next = "rest" },
+        { text = "What keeps you from resting?", next = "rest" },
         { text = "Who else was in your company?", next = "company" },
         { text = "You stand very close to that gate.", next = "gate" },
         { text = "I serve the Argent Dawn. Ysida chose well.", next = "dawn", when = { reputation = { faction = "Argent Dawn", min = "friendly" } } },
@@ -266,7 +266,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the Crystal of Zin-Malor?", next = "crystal" },
-        { text = "Why do you stand apart from the lodge?", next = "lodge" },
+        { text = "You stand apart from the lodge?", next = "lodge" },
         { text = "What happened to this forest?", next = "forest" },
         { text = "Do you carry your ancestors' guilt, priestess?", next = "guilt" },
         { text = "Our peoples were one, once.", next = "kin", when = { race = "NightElf" } },
@@ -282,7 +282,7 @@ P:NPC {
         { id = "w9_books_v1", when = { class = "PRIEST" }, text = "You would understand their worth, priest. Three volumes, copied by the priests of Quel'Thalas from texts older than our kingdom, and they are the only reason I knew your crystal for what it was." },
       },
       choices = {
-        { text = "Why keep them out here?", next = "w9_books2" },
+        { text = "You keep them all the way out here?", next = "w9_books2" },
         { text = "Do the others at the lodge read them?", next = "w9_books2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

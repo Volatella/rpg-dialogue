@@ -159,7 +159,7 @@ P:NPC {
         { id = "yanturf_yafter_d", text = "Walk the plains for a season, I hope, the way my mother did, before I decide whether to hunt or to trade. My father wants a trader. I think I want to be a hunter, but I have never told him so." },
       },
       choices = {
-        { text = "Why haven't you told him?", next = "ytell" },
+        { text = "Have you not told him yet?", next = "ytell" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -214,7 +214,7 @@ P:NPC {
       again = { { id = "h_again", text = "Stone is patient, but even stone wears thin under a hundred small questions." } },
       choices = {
         { text = "What does the earth want of a shaman?", next = "want" },
-        { text = "Why are you so small?", next = "small" },
+        { text = "You're so small. Is that how you're meant to be?", next = "small" },
         { text = "How old are you?", next = "xold" },
         { text = "Do you remember the world before the tauren?", next = "xbefore" },
         { text = "I call on the earth too.", next = "xshaman", when = { class = "SHAMAN" } },
@@ -365,7 +365,7 @@ P:NPC {
       },
       choices = {
         { text = "How did a sand troll end up with the Faire?", next = "ri_how" },
-        { text = "Why do you buy engineering parts?", next = "parts" },
+        { text = "What does the Faire want with engineering parts?", next = "parts" },
         { text = "Must I really keep smiling?", next = "smile" },
         { text = "How did a troll join the Faire?", next = "faire" },
         { text = "I've brought you some gizmos.", next = "gizmo", when = { profession = "Engineering" } },
@@ -598,7 +598,7 @@ P:NPC {
         { id = "x_xgran", text = "She cooked for the whole Thunderhorn tribe when we still wandered the Barrens, over a fire built in a pit dug with her own hooves. Every dish I make is a memory of her hands." },
       },
       choices = {
-        { text = "Why didn't you stay in Mulgore?", next = "xstay" },
+        { text = "Was Mulgore too small for you?", next = "xstay" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -658,7 +658,7 @@ P:NPC {
     },
     yright = {
       lines = {
-        { id = "ystampt_yright_d", text = "I think so. But a carnie who cannot work is a Faire that cannot pay, and Silas reminded me of that very politely. My grandmother would have fed the children first. Silas would have fed the workers." },
+        { id = "ystampt_yright_d", text = "Maybe. But a carnie who cannot work is a Faire that cannot pay, and Silas reminded me of that very politely. My grandmother would have fed the children first. Silas would have fed the workers." },
       },
       choices = {
         { text = "Feed the children first. Always.", next = "BACK", reply = "My grandmother would agree with you, and so do I. Silas forgave me in the end.", fx = { align = { light = 1 } } },
@@ -746,7 +746,7 @@ P:NPC {
     },
     eb_da_lost = {
       lines = {
-        { id = "ebdl_default", narr = "He chuckles, deep and slow.", text = "Spoken like a young bull who has never been cold. Something was lost, yes. But something was found, too. The trick is remembering the old songs while living in the new lodges." },
+        { id = "ebdl_default", narr = "He chuckles, deep and slow.", text = "You have never been cold, young bull, I can tell. Something was lost, yes. But something was found, too. The trick is remembering the old songs while living in the new lodges." },
       },
       choices = {
         { text = "That's a good trick.", next = "BACK" },
@@ -807,7 +807,7 @@ P:NPC {
     festival = {
       lines = { { id = "f_default", text = "Once a year the moon brings the new year, and the living honour those who came before them, with lanterns and fireworks and too much food. The elders of every race walk again for the length of it, and the Earth Mother allows it." } },
       choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "What draws the elders to Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -996,7 +996,7 @@ P:NPC {
     festival = {
       lines = { { id = "f_default", text = "The Lunar Festival marks the turning of the year, when Mu'sha's light is full and the veil between the living and their elders is thin. We are honoured with lanterns and red envelopes, and in return we offer what wisdom we kept." } },
       choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "Is it true the elders all gather in Moonglade?", next = "moonglade" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1146,13 +1146,13 @@ P:NPC {
       },
       choices = {
         { text = "Is it still there?", next = "w7_star2" },
-        { text = "Why trust a star over the weather?", next = "w7_star3" },
+        { text = "You'd trust a star over the weather?", next = "w7_star3" },
         { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     w7_star2 = {
       lines = {
-        { id = "w7_star2_l1", text = "It is, {class}, and it rises over these needles a little later than it did over Mulgore. Look for it at dusk in the spring, and when you see it, you will know what an old seer saw, and the planters will be glad." },
+        { id = "w7_star2_l1", text = "Still there, {class}, and it rises over these needles a little later than it did over Mulgore. Look for it at dusk in the spring, and when you see it, you will know what an old seer saw, and the planters will be glad." },
         { id = "w7_star2_l2", when = { race = "Tauren" }, text = "It is, and your grandmother would have watched for it too. When you see it next spring, look for it the way she did, and tell your herd the planting has begun." },
       },
       choices = {
@@ -1185,7 +1185,7 @@ P:NPC {
     festival = {
       lines = { { id = "f_default", text = "It is the new year by the moon, and the turning of the sky's great wheel. The living honour their elders, set off bright fireworks to frighten away the dark, and remember that they are part of something older than themselves." } },
       choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "Tell me about the gathering in Moonglade.", next = "moonglade" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1334,7 +1334,7 @@ P:NPC {
         { id = "w7_raise_l1", text = "With ropes of kodo hide, rollers of ironwood, and every tauren of the tribe pulling together on the same song. One stone took a whole summer, and when it stood at last, the youngest calf touched it first, and the oldest elder last." },
       },
       choices = {
-        { text = "Why the youngest first?", next = "w7_raise2" },
+        { text = "The youngest goes first? I'd have thought the eldest.", next = "w7_raise2" },
         { text = "That's a lot of work for a stone.", next = "w7_raise3" },
         { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
@@ -1351,7 +1351,7 @@ P:NPC {
     },
     w7_raise3 = {
       lines = {
-        { id = "w7_raise3_l1", text = "It is, child. That is why it still stands. Easy things do not last." },
+        { id = "w7_raise3_l1", text = "A great deal, child. That is why it still stands. Easy things do not last." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1828,14 +1828,14 @@ P:NPC {
       choices = { { text = "Then I will finish them. Something else.", next = "BACK" } },
     },
     redrocks = {
-      lines = { { id = "rr_default", text = "They are, child. Our people raised them when we first came to these plains, and we have laid our dead beneath them ever since. The centaur and the quilboar never dared to trouble this place." } },
+      lines = { { id = "rr_default", text = "Older than our songs, child. Our people raised them when we first came to these plains, and we have laid our dead beneath them ever since. The centaur and the quilboar never dared to trouble this place." } },
       choices = {
         { text = "The centaur are still out there, though.", next = "centaur" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     centaur = {
-      lines = { { id = "ce_default", text = "They are, and the Venture Company's machines bite at the plains as well. Cairne will not let Mulgore fall, but every generation must guard it again, as we did in ours." } },
+      lines = { { id = "ce_default", text = "Still out there, and the Venture Company's machines bite at the plains as well. Cairne will not let Mulgore fall, but every generation must guard it again, as we did in ours." } },
       choices = { { text = "Let's speak of something else, ancestor.", next = "BACK" } },
     },
     kin = {

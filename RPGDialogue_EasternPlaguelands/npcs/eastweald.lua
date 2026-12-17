@@ -181,7 +181,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I was a paladin, and I'm not sure what I am now, but Hearthglen taught me that the ones doing right in the open aren't always the ones doing right. I showed an orc named Eitrigg mercy where no one could see it, and it cost me everything, and it was still worth it." } },
       choices = {
-        { text = "Quiet mercy is still mercy.", next = "BACK", reply = "It is, and sometimes it's the only kind that survives out here. Go carefully, and don't let anyone tell you a quiet kindness doesn't count.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Quiet mercy is still mercy.", next = "BACK", reply = "Sometimes it's the only kind that survives out here. Go carefully, and don't let anyone tell you a quiet kindness doesn't count.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mercy got you exiled. I'll stick to the knife.", next = "BACK", reply = "Exile's a quiet thing, and I've had years by this river to think. The knife has its uses, I won't deny it, but I've never once caught a fish with it.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -190,7 +190,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I blame no single city, for Lordaeron fell because too many of us looked away at once, my own order among them. Kel'Thuzad came out of Dalaran, true, but so did the mages who fought the Scourge while the rest of us were still arguing." } },
       choices = {
-        { text = "Everyone shares the blame. That's the honest answer.", next = "BACK", reply = "It is, and it took me years by this river to come to it. Every one of us who watched Lordaeron sicken and told ourselves it was someone else's duty carries a share.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Everyone shares the blame. That's the honest answer.", next = "BACK", reply = "It took me years by this river to come to it. Every one of us who watched Lordaeron sicken and told ourselves it was someone else's duty carries a share.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some carry more blame than others, Tirion.", next = "BACK", reply = "Some do, and I'll not argue. But I'd rather look at my own share first.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't seem to regret it.", next = "regret" },
-        { text = "That's a cruel reward for mercy.", next = "BACK", reply = "It was, but the Light doesn't keep score the way men do. Most mornings I've made my peace with it, and the river helps with the rest.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "That's a cruel reward for mercy.", next = "BACK", reply = "Cruel, but the Light doesn't keep score the way men do. Most mornings I've made my peace with it, and the river helps with the rest.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Hearthglen's people were only protecting their own.", next = "BACK", reply = "They thought they were, and that's what makes it so sad. Some of the men who came for Eitrigg had eaten at my table, and they were sure they were doing right.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Do you still think the orcs were worth it?", next = "op_orcs" },
       },
@@ -313,7 +313,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier follows orders. The blame is the commander's.", next = "BACK", reply = "The commander carries most of it, but not all. I watched good men learn that too late.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Every soldier answers for what their own hands do.", next = "BACK", reply = "They do, and I've had to answer for mine. It's the only way I know to stay honest.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Every soldier answers for what their own hands do.", next = "BACK", reply = "I've had to answer for mine. It's the only way I know to stay honest.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -353,7 +353,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you've a good heart, friend, and you've kept it in a land that's done its best to take it from you. That's worth more than any title I ever held." },
+      { id = "rg_1", text = "There's a good heart in you, friend, and you've kept it in a land that's done its best to take it from you. That's worth more than any title I ever held." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've sat by this river with an old exile and helped him when nobody else would. I don't forget kindness, because I've had so little of it these last years." },
       { id = "rg_orc", when = { race = "Orc" }, text = "You remind me of Eitrigg a little, in the way you carry yourself. He was the best friend I ever made, and it cost me everything, and I'd make him again." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is in you, and you carry it gently, the way Uther meant it to be carried. I'd almost forgotten what that looks like." },
@@ -430,7 +430,7 @@ P:NPC {
       { id = "am_val", when = { grudge = "values" }, text = "Keep an oath when it costs you something. Do that once, and I'll think differently of you." },
     },
     spite = {
-      { id = "sp_1", text = "I think you've a hard heart, friend, and the Plaguelands have plenty of those already. I hope you find a softer one." },
+      { id = "sp_1", text = "Your heart's gone hard, friend, and the Plaguelands have plenty of those already. I hope you find a softer one." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think you'd have stood with the lords at my trial and said nothing. Most men did." },
     },
   },
@@ -723,7 +723,7 @@ P:NPC {
         { id = "xf_soldier", when = { origin = "forsaken_lordaeron_soldier" }, text = "You wore Lordaeron's colors once, as I did. Then you know what this land was, and you'll fight for what it can be under her." },
       },
       choices = {
-        { text = "My will is my own, Blightcaller. Nobody gave it to me.", next = "BACK", reply = "It is, now, because she gave it back. Remember who did the giving.", fx = { affinity = -2, align = { order = -1 } } },
+        { text = "My will is my own, Blightcaller. Nobody gave it to me.", next = "BACK", reply = "Yours now, because she gave it back. Remember who did the giving.", fx = { affinity = -2, align = { order = -1 } } },
         { text = "I owe her everything, and I'll repay it here.", next = "BACK", reply = "Then repay it, and I'll stand beside you while you do.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -773,7 +773,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're adequate, which from me is a considerable compliment. Most who come to Marris Stead fail to reach even that." },
+      { id = "rg_1", text = "You're adequate, which from me is a considerable compliment. Most who come to Marris Stead fail to reach even that." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done the work I set you, and done it well, without complaint. My lady would approve, and her approval is the only measure I keep." },
       { id = "rg_hunter", when = { class = "HUNTER" }, text = "You know how to track and how to wait, which few of the living ever learn properly. My lady trained me to it, and I can see someone trained you well." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "You don't flinch from the dark work, and you don't pretend the Light will save this land. That's the beginning of wisdom, in Lordaeron." },
@@ -840,7 +840,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "You may not. But bring me enough plaguehound pelts, and I will learn to look past you." },
     },
     spite = {
-      { id = "sp_1", text = "I think you are a tool with a poor edge, and I would not waste the oil to sharpen you." },
+      { id = "sp_1", text = "A tool with a poor edge is what you are, and I would not waste the oil to sharpen you." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think the Amani made a better enemy than you will ever make an ally. At least they were honest about their hatred." },
     },
   },

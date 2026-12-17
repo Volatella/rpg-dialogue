@@ -61,12 +61,12 @@ P:NPC {
     ev_miss = {
       lines = { { id = "evmiss_default", text = "I miss the view, if ye can believe it, for ye could see the whole city glowin' from the shafts. I dinnae miss the Emperor's overseers countin' our coughs, though. A Sootsmoker's lungs belonged tae Thaurissan once, an' now they're mine." } },
       choices = {
-        { text = "They suit you better out here, I think.", next = "BACK", reply = "They do, aye, though they still wheeze when the wind's cold.", fx = { affinity = 1 } },
+        { text = "They suit you better out here, I think.", next = "BACK", reply = "Aye, though they still wheeze when the wind's cold.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ev_keep = {
-      lines = { { id = "evkeep_default", text = "Spoken like my granny, bless her soot-black heart. She'd have chained me tae a vent if she'd known I'd go off explorin'. Still, I keep the trick o' it, an' maybe I'll teach it tae someone worth the trouble." } },
+      lines = { { id = "evkeep_default", text = "My granny said the same, bless her soot-black heart. She'd have chained me tae a vent if she'd known I'd go off explorin'. Still, I keep the trick o' it, an' maybe I'll teach it tae someone worth the trouble." } },
       choices = {
         { text = "Teach me sometime, and I'll pay the fee.", next = "BACK", reply = "A fee! Now ye're speakin' my language, friend.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -173,7 +173,7 @@ P:NPC {
       big = true,
       lines = { { id = "sld_default", text = "Is there? The Emperor exploited us an' called it glory, an' the Brotherhood pays us an' calls it work, an' I'd say the Brotherhood's the honest one. If I'm goin' tae exploit anythin', I'd rather it was a seam o' ore than a dwarf." } },
       choices = {
-        { text = "The world's there to be taken. Nothing wrong with that.", next = "BACK", reply = "Spoken like someone who's earned a wage, an' I'll drink tae that. The world owes us a bit, after all.", fx = { align = { honor = -1 } } },
+        { text = "The world's there to be taken. Nothing wrong with that.", next = "BACK", reply = "Now that's a wage-earner talkin', an' I'll drink tae that. The world owes us a bit, after all.", fx = { align = { honor = -1 } } },
         { text = "Explore all you like, but leave something for the next dwarf.", next = "BACK", reply = "Fair, an' sensible, an' I'll grant it's kinder than the Emperor ever was. Leave a bit for the next lot.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

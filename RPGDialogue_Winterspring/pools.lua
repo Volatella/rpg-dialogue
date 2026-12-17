@@ -31,7 +31,7 @@ P:Pool {
       },
       again = {
         { id = "a_cold", text = "Talk fast, buddy, my teeth are chattering and I'm not paid by the word." },
-        { id = "a_feet", text = "Anything else? I'd stamp my feet while I listen, if I could still feel them; I think the left one's frozen to the sock." },
+        { id = "a_feet", text = "I'd stamp my feet while I listen, if I could still feel them; I think the left one's frozen to the sock." },
       },
       choices = {
         { text = "What are the rules in this town?", next = "rules" },

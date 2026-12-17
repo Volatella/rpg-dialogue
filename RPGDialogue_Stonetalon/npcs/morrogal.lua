@@ -74,7 +74,7 @@ P:NPC {
         { id = "ea_default", text = "Legend says they are beings of living stone, made by the titans to shape the very land our hooves walk on. Few tauren have ever seen one, and I'd hoped never to be one of them." },
       },
       choices = {
-        { text = "Why fear something that shaped the land?", next = "earthen_fear" },
+        { text = "Something that shaped the land seems worth respecting, surely?", next = "earthen_fear" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "Better to strike first than mourn later.", next = "BACK", reply = "Maggran would say so, and he's buried more braves than I have. I'll hear you, though it sits heavy on me.", fx = { align = { light = -1 } } },
-        { text = "It feels wrong to slay a sleeper.", next = "BACK", reply = "It does, and I'm glad someone else feels it. The Earth Mother does not love a blow struck in the dark, even at a monster.", fx = { align = { light = 1 } } },
+        { text = "It feels wrong to slay a sleeper.", next = "BACK", reply = "You feel it too, then. The Earth Mother does not love a blow struck in the dark, even at a monster.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

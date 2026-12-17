@@ -234,14 +234,14 @@ P:NPC {
     deed = {
       lines = { { id = "de_default", text = "Our deed, to start with. The thieves leaned on me till I signed it over, and I'm not proud of it. They'd have burned the house with us in it." } },
       choices = {
-        { text = "Why would thieves want a deed?", next = "forgery" },
+        { text = "What use is a deed to thieves?", next = "forgery" },
         { text = "You did what you had to.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
       },
     },
     forgery = {
       lines = { { id = "fg_default", text = "To copy, so they could forge their own deeds and call our farms theirs, all neat and legal. Paper's a weapon too, in the wrong hands." } },
       choices = {
-        { text = "Then the deed's worth fighting for.", next = "BACK", reply = "It is, and I'll keep it under my shirt where it belongs. Thank you for understanding, friend.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then the deed's worth fighting for.", next = "BACK", reply = "I'll keep it under my shirt where it belongs. Thank you for understanding, friend.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Paper's only paper. Hold the land and let them forge all they like.", next = "BACK", reply = "Easy to say when they haven't forged your name on a deed. I'll keep mine close, all the same.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -97,12 +97,12 @@ P:NPC {
     alliance = {
       lines = { { id = "a_default", text = "They know, and they send their soldiers from Southshore to douse it with their little buckets. The Wickerman guardians are there to see that they don't, and they do it with great enthusiasm." } },
       choices = {
-        { text = "Let them try. They'll learn.", next = "BACK", reply = "Spoken like one of us. I'll tell the guardians to save one for you.", fx = { align = { honor = -1 } } },
+        { text = "Let them try. They'll learn.", next = "BACK", reply = "Ha, one of us, through and through. I'll tell the guardians to save one for you.", fx = { align = { honor = -1 } } },
         { text = "A festival shouldn't be a battlefield.", next = "BACK", reply = "Then tell that to Southshore, {class}, because we didn't start the custom.", fx = { align = { honor = 1 } } },
       },
     },
     human = {
-      lines = { { id = "hu_default", text = "It was, once, and most of us were human when it was. We have kept what we liked of it and burned the rest, which is how the Forsaken deal with most of what we inherited." } },
+      lines = { { id = "hu_default", text = "Once, and most of us were human when it was. We have kept what we liked of it and burned the rest, which is how the Forsaken deal with most of what we inherited." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     help = {
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone obey it?", next = "w3_obey" },
-        { text = "Every notice deserves the same dignity.", next = "BACK", reply = "It does, and so I gave it mine, every syllable. Bauhaus sent me a note of thanks, which I've kept." },
+        { text = "Every notice deserves the same dignity.", next = "BACK", reply = "So I gave it mine, every syllable. Bauhaus sent me a note of thanks, which I've kept." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -480,7 +480,7 @@ P:NPC {
       lines = { { id = "v_default", text = "Durotan raised Thrall's people there, and Drek'Thar kept the clan alive through the long winters. A Frostwolf would sooner give up his own blood than give up that ground." } },
       choices = {
         { text = "Then the Frostwolves must hold it.", next = "BACK", reply = "We will, with your help. Lok'tar, {class}.", fx = { align = { order = 1 } } },
-        { text = "Land is land. Share it and be done.", next = "BACK", reply = "Spoken like one who's never buried kin in it.", fx = { align = { order = -1 } } },
+        { text = "Land is land. Share it and be done.", next = "BACK", reply = "Easy to say, until you've buried kin in it.", fx = { align = { order = -1 } } },
       },
     },
     gh_mane = {
@@ -582,7 +582,7 @@ P:NPC {
         { id = "h_default", text = "Brother Malach, of the Forgotten Shadow. I keep the bouts in this pit, and I mend the fighters afterward, because a priest of shadow knows exactly where a body breaks." },
         { id = "yh_priest", when = { class = "PRIEST" }, text = "A priest. You'll understand, then, that suffering is a teacher, and that I merely provide it with a classroom." },
       },
-      again = { { id = "h_again", text = "Anything else? The next bout starts soon, and Edward is already pacing." } },
+      again = { { id = "h_again", text = "The next bout starts soon, and Edward is already pacing." } },
       choices = {
         { text = "Who fights here?", next = "fighters" },
         { text = "A priest running fights is an odd thing.", next = "priest" },
@@ -854,7 +854,7 @@ P:NPC {
         { id = "yh_orc", when = { race = "Orc" }, text = "An orc! You lot love a good holiday ham, I know it. Got a deal for you, pal, a real steal, practically criminal." },
         { id = "yh_scourge", when = { race = "Scourge" }, text = "Hey, a Forsaken customer! You don't eat, I don't judge. Have a look at the hats, they're very popular with your crowd." },
       },
-      again = { { id = "h_again", text = "Anything else? Cocoa's gettin' cold, and so's everybody, and cold folks don't buy." } },
+      again = { { id = "h_again", text = "Cocoa's gettin' cold, an' so's everybody, an' cold folks don't buy. What'll it be?" } },
       choices = {
         { text = "Do the Forsaken even eat cookies?", next = "eat" },
         { text = "Who is Greatfather Winter?", next = "greatfather" },
@@ -1008,7 +1008,7 @@ P:NPC {
       },
     },
     alliance = {
-      lines = { { id = "a_default", text = "They are, in Ironforge, and they're counting their bars as fast as we count ours. For once, the Horde and the Alliance are racing toward the same enemy, and I'd like us to win the race." } },
+      lines = { { id = "a_default", text = "Ironforge knows, and they're counting their bars as fast as we count ours. For once, the Horde and the Alliance are racing toward the same enemy, and I'd like us to win the race." } },
       choices = {
         { text = "Then we should share the effort.", next = "BACK", reply = "Share? I'll share a battlefield with them, {class}, not a warehouse.", fx = { align = { order = -1 } } },
         { text = "The Horde must arrive first and strongest.", next = "BACK", reply = "Exactly so. Now go and help me make it happen.", fx = { align = { order = 1 } } },
@@ -1119,7 +1119,7 @@ P:NPC {
     ak_norman = {
       lines = { { id = "ak_n_default", text = "Innkeeper Norman, by the Trade Quarter. He keeps a few bottles of scent behind the bar for guests who would rather not notice the canals, and he sells them to me at a discount, since I am the only one who asks." } },
       choices = {
-        { text = "Why does perfume matter to you?", next = "ak_why" },
+        { text = "How did perfume become your trade?", next = "ak_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1359,7 +1359,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Anything else for the festival, {class}? The fires burn whether we're merry or not." } },
       choices = {
-        { text = "Why would the Forsaken celebrate fire?", next = "fire" },
+        { text = "The Forsaken celebrate fire? Isn't that strange?", next = "fire" },
         { text = "What's the festival about?", next = "festival" },
         { text = "Let me see what you sell.", next = "BUSINESS" },
         { text = "Do you remember Midsummer in Lordaeron?", next = "mm_memory" },
@@ -1391,7 +1391,7 @@ P:NPC {
       lines = { { id = "mm_s_default", text = "The Horde goes to Ironforge and Stormwind and carries off their city flames, and they do the same to us. It's sport, mostly. Some say it shames the holiday, and some say a flame stolen from your enemy burns sweeter." } },
       choices = {
         { text = "A sacred fire should be honoured, not stolen.", next = "BACK", reply = "You'd have got on with my wife. She never jumped either.", fx = { align = { honor = 1 } } },
-        { text = "Take their fire. It's war, even on holidays.", next = "BACK", reply = "Spoken like a true soldier of the Horde. Bring it back without burning me.", fx = { align = { honor = -1 } } },
+        { text = "Take their fire. It's war, even on holidays.", next = "BACK", reply = "A true soldier of the Horde, even at a bonfire. Bring it back without burning me.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1434,7 +1434,7 @@ P:NPC {
       },
       choices = {
         { text = "The gnome waving is quite funny.", next = "w3_funny" },
-        { text = "A skull's a touch plain for you.", next = "BACK", reply = "It is, and it will outlast every joke ever stitched onto cloth, which is what a crest is for." },
+        { text = "A skull's a touch plain for you.", next = "BACK", reply = "Plain, and it will outlast every joke ever stitched onto cloth, which is what a crest is for." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1450,7 +1450,7 @@ P:NPC {
       lines = { { id = "yfinest_x", text = "A tabard for a knight of the Silver Hand, worked in white and gold, with a lion so fine it seemed to breathe. I cannot remember his name. I remember every stitch of the lion, which tells you what kind of man I was." } },
       choices = {
         { text = "A tabard should be stitched as finely for a pauper as a lord.", next = "BACK", reply = "Every stitch, yes. The thread doesn't know who's paying for it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Rush the cheap orders. Save your best work for the rich.", next = "BACK", reply = "You'll never stitch a lion that breathes. Not once in your life.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Rush the cheap orders. Save your best work for the rich.", next = "BACK", reply = "Work that way and you'll never stitch a lion that breathes. Not once in your life.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Would you make such a thing again?", next = "yagain" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1567,7 +1567,7 @@ P:NPC {
         { id = "tso_default", narr = "She is still for a long moment, and then one hand moves to her apron pocket.", text = "I have a button. It is brass, with a little ship on it, and I found it on the floor by the Apothecarium. Master Gerard did not give it to me, so I think it is mine. I have not told him about it." },
       },
       choices = {
-        { text = "Why a ship, do you think?", next = "ts_ow_ship" },
+        { text = "A ship, of all things? What do you make of it?", next = "ts_ow_ship" },
         { text = "Why haven't you told Gerard?", next = "ts_ow_secret" },
         { text = "Keep it. It's yours, whatever Gerard says.", next = "ts_ow_keep", fx = { align = { order = -1 } } },
         { text = "Give it to Gerard. A servant shouldn't keep secrets.", next = "ts_ow_give", fx = { align = { order = 1 } } },

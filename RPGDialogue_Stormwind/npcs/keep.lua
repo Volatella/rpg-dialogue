@@ -52,7 +52,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "That you're too old, too strange and too far away to be worth an envoy's salary, mostly. I tell them that a people who kept their forests for ten thousand years are worth listening to, and they nod and do nothing." } },
       choices = {
-        { text = "Keep telling them, Your Grace. Courts tire before you do.", next = "BACK", reply = "They do, child, and I've outlasted three chancellors on that strength alone. I'll keep at it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep telling them, Your Grace. Courts tire before you do.", next = "BACK", reply = "Every court I've known, child, and I've outlasted three chancellors on that strength alone. I'll keep at it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Courts never listen. My people should act without them.", next = "BACK", reply = "Some days I'd agree with you, but courts have long memories for those who went around them. Act, by all means, but tell me first.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I try, though the Church's voice is often lost beneath the sound of the treasury closing. I've asked the Regent for chaplains in Lakeshire and Sentinel Hill, and I'll ask again, because asking is the one thing I'm here to do." } },
       choices = {
         { text = "Keep asking, Bishop. Someone has to speak for them.", next = "BACK", reply = "I will, and thank you. It helps to know the people in the field still want to hear us.", fx = { align = { light = 1 } } },
-        { text = "Soldiers need swords and coin, not chaplains.", next = "BACK", reply = "They need those too, and the treasury says so loudly. I'll keep asking for chaplains anyway, for the ones who come back hollow.", fx = { align = { light = -1 } } },
+        { text = "Soldiers need swords and coin, not chaplains.", next = "BACK", reply = "They need those too, I'll not deny it. I'll keep asking for chaplains anyway, for the ones who come back hollow.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
         { id = "d_default", text = "Someone whose safe arrival mattered to the whole kingdom, and that's all I'll say in this chamber. The meeting in Theramore never took place, and the silence since has been louder than any message." },
       },
       choices = {
-        { text = "Why suspect the Defias?", next = "diplomat_defias" },
+        { text = "The Defias? What points to them?", next = "diplomat_defias" },
         { text = "You're keeping something back.", next = "diplomat_more" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "Secrets have their place, and I'll keep yours.", next = "BACK", reply = "You're welcome in my confidence, and I'll trust you with more as you earn it.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "People deserve the truth, Your Grace.", next = "BACK", reply = "They do, and they'll have it, in time. I'd only ask that you let me choose the time, for their sake as much as mine.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "People deserve the truth, Your Grace.", next = "BACK", reply = "They'll have it, in time. I'd only ask that you let me choose the time, for their sake as much as mine.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
     court = {
@@ -231,7 +231,7 @@ P:NPC {
       },
     },
     noble = {
-      lines = { { id = "n_default", text = "You'll know the House is three parts gossip and one part business, and that the business is usually done over dinner. If your family ever needs the Church's ear, come to me before you go to the floor; it saves embarrassment on all sides." } },
+      lines = { { id = "n_default", text = "The House, as you surely know, is three parts gossip and one part business, and the business is usually done over dinner. If your family ever needs the Church's ear, come to me before you go to the floor; it saves embarrassment on all sides." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 2 } },
         { text = "My family can speak for itself.", next = "BACK", fx = { trait = { stern = 1 } } },

@@ -183,7 +183,7 @@ P:Pool {
   },
   choices = {
     { text = "Some knowledge should stay locked away.", next = "END", reply = "My master would agree with you. I'm not sure I do, but I'll keep the forbidden shelf shut.", fx = { align = { light = 1 } } },
-    { text = "Knowledge is for everyone. Read it all.", next = "END", reply = "I think so too! Don't tell my master I said so.", fx = { align = { light = -1 } } },
+    { text = "Knowledge is for everyone. Read it all.", next = "END", reply = "Exactly! Don't tell my master I said so.", fx = { align = { light = -1 } } },
     { text = "Good luck with your studies.", next = "END" } },
   topics = {
     violet_citadel = { { id = "tp_yviolet_citadel", when = { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } }, text = "The heart of the city. The archmagi meet there, and apprentices aren't allowed past the second floor." } },

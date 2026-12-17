@@ -24,7 +24,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "From the ridges on the north side, mostly, where the ground's high and the sun's at their backs. And keep {pet} away from the kodos' heels, friend, because a kodo spooked by a beast can kick a wagon over, and I've the bills to prove it." },
       },
       choices = {
-        { text = "I'll warn you first and fight second. The caravan comes first.", next = "BACK", reply = "Spoken like a caravan hand, friend, because a warning on time saves more kodos than any arrow ever has.", fx = { align = { honor = 1 } } },
+        { text = "I'll warn you first and fight second. The caravan comes first.", next = "BACK", reply = "Now that's a caravan hand talking, friend, because a warning on time saves more kodos than any arrow ever has.", fx = { align = { honor = 1 } } },
         { text = "I'd rather pick off centaurs than mind your wagons.", next = "BACK", reply = "Pick off all you like, friend, but if the wagons burn while you're up on the ridge, you'll walk to Feralas.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -41,7 +41,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a hired guard who thought a crate of Gadgetzan whiskey wouldn't be missed between two centaur raids. My brother Rigger caught it in the ledger by sundown, and we left him at the next waystone with a waterskin and a long walk." } },
       choices = {
-        { text = "That's fair justice. A caravan runs on trust.", next = "BACK", reply = "It does, and Rigger never forgets a crate, so anyone who tries it on this road learns fast.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's fair justice. A caravan runs on trust.", next = "BACK", reply = "Rigger never forgets a crate, so anyone who tries it on this road learns fast.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Harsh. Out here, a man takes what he can.", next = "BACK", reply = "Maybe out here he does, but not from my wagons, and not while Rigger's keeping the books.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Stubbornness and pay, mostly, and knowing that the caravan doesn't stop for anybody. The Kolkar and the Magram both reckon a kodo train is a gift on legs, so my folk pray in their own fashion, which is loudly and with a crossbow handy." } },
       choices = {
-        { text = "Faith steadies the hand better than coin. I'll pray with them.", next = "BACK", reply = "You'll be welcome at the evening fire, friend, because the drivers could use a bit of steadying.", fx = { align = { light = 1 } } },
+        { text = "Faith steadies the hand better than coin. I'll pray with them.", next = "BACK", reply = "The evening fire is open to you, friend, because the drivers could use a bit of steadying.", fx = { align = { light = 1 } } },
         { text = "A crossbow answers faster than any prayer. Keep them armed.", next = "BACK", reply = "They're armed, believe me, but a crossbow and a prayer together never hurt anybody on this road.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Cork.", next = "BACK" },
       },
@@ -98,7 +98,7 @@ P:NPC {
         { text = "I can hold a line against centaurs.", next = "x_1", when = { class = "WARRIOR" } },
         { text = "Do the Kolkar and the Magram trouble the caravan often, Cork?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Your caravan could use a spellcaster on the road.", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
-        { text = "Why not just pay the centaurs off?", next = "s_1" },
+        { text = "Have you thought of paying the centaurs off?", next = "s_1" },
         { text = "Someone must have tried robbing the caravan from inside, Cork.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Mages must have guarded the caravan before, Cork.", next = "xmage", when = { class = "MAGE" } },
         { text = "How do your drivers keep their nerve out here?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -235,8 +235,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Water at every stop, whether they want it or not, and I count every barrel twice. Cork thinks I fuss, but we've lost three kodos to this road in five years and I can tell you the date and the cause of every one." } },
       choices = {
-        { text = "Good. Beasts that work for you deserve that much care.", next = "BACK", reply = "I think so too, and I'll keep fussing, whatever Cork says about it.", fx = { align = { light = 1 } } },
-        { text = "Three kodos in five years? That's a fair cost of business.", next = "BACK", reply = "It is, by the ledger, but each one had a name, and the drivers remember them better than the ledger does.", fx = { align = { light = -1 } } },
+        { text = "Good. Beasts that work for you deserve that much care.", next = "BACK", reply = "I'll keep fussing, whatever Cork says about it.", fx = { align = { light = 1 } } },
+        { text = "Three kodos in five years? That's a fair cost of business.", next = "BACK", reply = "By the ledger, but each one had a name, and the drivers remember them better than the ledger does.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
         { text = "Does the caravan ever lose kodos to wild beasts, Rigger?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "You'll want protecting on this road, Rigger.", next = "xapala", when = { class = "PALADIN" } },
         { text = "How do you keep the kodos healthy out here, Rigger?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "This road must keep a healer busy, Rigger.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Does Cork ever let a healer patch him up, Rigger?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would conjured water really ruin your ledger, Rigger?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Farewell.", next = "END" },
       },
@@ -317,7 +317,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "You'll know the worst sound in the world is a sum that won't come out even. Mine hasn't balanced since the spring raids." } },
+      lines = { { id = "x_1_l", text = "The worst sound in the world is a sum that won't come out even, as any trader knows. Mine hasn't balanced since the spring raids." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     s_1 = {
@@ -471,7 +471,7 @@ P:NPC {
         { text = "What is the Kombobulator?", next = "b2_1" },
         { text = "How's business?", next = "b3_1" },
         { text = "My people do not sell the kodo's last walk.", next = "x_1", when = { race = "Tauren" } },
-        { text = "Why sell the kodos of the Graveyard at all, Smeed?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Doesn't selling kodos from the Graveyard bother you, Smeed?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "People don't seem to like the Kodo Graveyard.", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Graverobbing kodos seems wrong to me.", next = "s_1" },
         { text = "Who are your buyers for these kodos, Smeed?", next = "xrogue", when = { class = "ROGUE" } },
@@ -717,7 +717,7 @@ P:NPC {
       lines = { { id = "pj_vahl_default", text = "Not yet, but I count everyone who bargains with demons as one step from it. The Blade didn't begin as a cult; it began as fighters who wanted a little more strength, and the Legion was glad to lend it until the debt came due." } },
       choices = {
         { text = "How would you know where that step is?", next = "pj_vahl2" },
-        { text = "I hold the leash, and I'll never kneel to what's on it.", next = "BACK", reply = "Every warlock says so, and some of them believe it until the very end, so forgive me if I wait to see.", fx = { align = { order = 1 } } },
+        { text = "I hold the leash, and I'll never kneel to what's on it.", next = "BACK", reply = "Every warlock believes it, and some of them believe it until the very end, so forgive me if I wait to see.", fx = { align = { order = 1 } } },
         { text = "Strength is strength. Your fear only slows you down.", next = "BACK", reply = "Fear has kept me alive for many years, and it has killed many who thought as you do.", fx = { align = { order = -1 } } },
         { text = "Watch me, then. I'd rather be watched than blindly trusted.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -763,7 +763,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "What they always do, which is drink it dry and leave the husk. Their warlocks draw on fel power in the fortress and the Mannoroc Coven, nothing green grows near either, and they still hold Dalinda Malem inside those walls." } },
       choices = {
         { text = "Free their captives first. Dalinda matters more than revenge.", next = "BACK", reply = "You are right, and I know it, though my heart wants the other more than I care to admit.", fx = { align = { honor = 1 } } },
-        { text = "Kill every warlock. Demon-servants deserve no quarter.", next = "BACK", reply = "They do, and I will not argue, but Dalinda comes out first, and then we finish them.", fx = { align = { honor = -1 } } },
+        { text = "Kill every warlock. Demon-servants deserve no quarter.", next = "BACK", reply = "I will not argue, but Dalinda comes out first, and then we finish them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -824,7 +824,7 @@ P:NPC {
       choices = {
         { text = "What have the demon-worshippers done to this land?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Tell me about the Burning Blade.", next = "b1_1" },
-        { text = "Why do they call you Demonslayer?", next = "b2_1" },
+        { text = "How did you earn the name Demonslayer?", next = "b2_1" },
         { text = "What of Dalinda Malem?", next = "b3_1" },
         { text = "I've stood near that fire too. I serve no cult.", next = "x_1", when = { class = "WARLOCK" } },
         { text = "Some of the Blade's followers might still be saved.", next = "s_1" },
@@ -903,7 +903,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_rexxar_default", text = "Stay among people and they ask things of you. I've given the Horde all I mean to give. Misha asks for nothing but meat and quiet, and the wilds are honest in a way that cities never are." } },
       choices = {
-        { text = "A pack is stronger than a lone wolf, Rexxar.", next = "BACK", reply = "It is, for some, and the Horde is proof of it, but Misha and I have always hunted better alone.", fx = { align = { order = 1 } } },
+        { text = "A pack is stronger than a lone wolf, Rexxar.", next = "BACK", reply = "For some, and the Horde is proof of it, but Misha and I have always hunted better alone.", fx = { align = { order = 1 } } },
         { text = "I understand. Some of us are meant to walk alone.", next = "BACK", reply = "You know the wilds, and you know Misha, and that is more than most who ask me questions.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1013,7 +1013,7 @@ P:NPC {
         { text = "How did you and Misha come to hunt together, Rexxar?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "You seem to judge creatures differently from most, Rexxar.", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Do you trust a shaman of the Alliance, Rexxar?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Why do you walk alone, Rexxar?", next = "xpt_rexxar", when = { party = { size = { min = 1 } }, faction = "Horde" } },
+        { text = "Don't you ever tire of walking alone, Rexxar?", next = "xpt_rexxar", when = { party = { size = { min = 1 } }, faction = "Horde" } },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1063,7 +1063,7 @@ P:NPC {
       lines = { { id = "rmy_default", text = "Let them say it, for they train hunters by the hundred and must teach what works for most. I have tamed many and kept one, and if you ask Misha, she will tell you that is the right number." } },
       choices = {
         { text = "One companion, for life. That's my way too.", next = "r_beast", reply = "Misha would like you, and you will learn things about your beast that the trainers never will.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "The trainers know their craft. I'll heed them.", next = "r_beast", reply = "They do, and you should. Only do not let the halls teach you that a beast is a set of tricks.", fx = { align = { order = 1 } } },
+        { text = "The trainers know their craft. I'll heed them.", next = "r_beast", reply = "Heed them, then. Only do not let the halls teach you that a beast is a set of tricks.", fx = { align = { order = 1 } } },
         { text = "Back to the beasts.", next = "r_beast" },
       },
     },
@@ -1163,7 +1163,7 @@ P:NPC {
         { id = "war_again2", text = "I'm in the mood to answer, so have the rest." },
       },
       choices = {
-        { text = "Why did you leave the old Horde?", next = "war_old" },
+        { text = "What made you turn your back on the old Horde?", next = "war_old" },
         { text = "What happened at Theramore?", next = "war_daelin" },
         { text = "Tell me about the harpies of the Barrens.", next = "war_harpy" },
         { text = "I'd guess the Stonemaul ogres took some convincing to join the Horde.", next = "war_stonemaul" },
@@ -1255,7 +1255,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "The Horde gave the orcs a home and a future, and Thrall leads it well. Still, I've seen what the old Horde did, and I don't forget it." } },
-      choices = { { text = "It's worth fighting for, whatever it was.", next = "BACK", reply = "It is, and I would fight for it, as long as it never becomes what it was.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Loyalty to a banner is a cage. Trust yourself first.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "It's worth fighting for, whatever it was.", next = "BACK", reply = "I would fight for it, as long as it never becomes what it was.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Loyalty to a banner is a cage. Trust yourself first.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xhcast = {
       big = true,

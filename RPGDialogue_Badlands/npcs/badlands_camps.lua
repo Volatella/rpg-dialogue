@@ -37,7 +37,7 @@ P:NPC {
         { id = "dw_kin2_default", text = "A dwarf's word, then. Here's a crumb. I made a fine axe once for Gath'Ilzogg of the Blackrock, and I don't regret the axe, only the arm I made it for. Neither the Blackrock nor the Warchief's Horde will have me now." },
       },
       choices = {
-        { text = "A smith can't answer for every hand that holds his work.", next = "BACK", reply = "I tell myself so on the long nights. It sounds better coming from a dwarf, strangely enough.", fx = { align = { order = -1 } } },
+        { text = "A smith can't answer for every hand that holds his work.", next = "BACK", reply = "On the long nights that's what I hope. It sounds better coming from a dwarf, strangely enough.", fx = { align = { order = -1 } } },
         { text = "You knew whose axe it was. You own that.", next = "BACK", reply = "I own it every day I wake up out here. Maybe you're right, and maybe that's why I'm here and you're not.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Martek.", next = "BACK" },
       },
@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not in words, but I listen all the same, and I hear when a vein's run thin or a seam's about to crack. The troggs dig without listening, and Uldaman's full of things better left buried, so you might tell the spirits not everyone down here is so careless." } },
       choices = {
-        { text = "Then work gently, Martek. The earth rewards those who listen.", next = "BACK", reply = "It does, and you're one of the few who'd know it. I'll keep listening, and I'll keep it gentle.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then work gently, Martek. The earth rewards those who listen.", next = "BACK", reply = "You're one of the few who'd know it. I'll keep listening, and I'll keep it gentle.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Metal's metal. Take what the earth won't defend.", next = "BACK", reply = "Metal's metal, until the seam collapses on your head. The earth defends itself, friend, just slower than you'd think.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Old stone that wakes when you touch the wrong thing, and old seals the dwarves keep breaking because they can't leave a door shut. Whatever the titans locked away down there, they locked it for a reason, and your magic would only be one more key in the wrong hand." } },
       choices = {
         { text = "Doors like that should stay shut, Martek. I'll respect the seals.", next = "BACK", reply = "Good, that's more sense than the whole Explorers' League has. I've seen what crawls out of Uldaman when a door gets opened.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Old seals are made to be broken. I'll take what's inside.", next = "BACK", reply = "You'll find out why they were sealed, and I'll not be there to dig you out. Mind yourself.", fx = { align = { order = -1 } } },
+        { text = "Old seals are made to be broken. I'll take what's inside.", next = "BACK", reply = "Old seals keep things in for a reason, and I'll not be there to dig you out. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "They do, and that's why I'll not let a mage near mine. Metal that's been made strong by a charm forgets how to be strong on its own, and the day your charm fails, the blade fails with it." } },
+      lines = { { id = "xmage_default", text = "For a while, and that's why I'll not let a mage near mine. Metal that's been made strong by a charm forgets how to be strong on its own, and the day your charm fails, the blade fails with it." } },
       choices = {
         { text = "Honest steel needs no magic. You're right.", next = "BACK", reply = "You've a smith's sense, whatever else you are. Bring me honest ore and I'll show you what fire alone can do.", fx = { align = { order = 1 } } },
         { text = "Magic makes metal better. That's progress, Martek.", next = "BACK", reply = "Progress, until it fails you in a fight. I'll stick with fire and hammer, thank you.", fx = { align = { order = -1 } } },

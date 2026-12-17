@@ -68,7 +68,7 @@ P:NPC {
         { text = "The Scarlets were your own people once. Do you hate them?", next = "bu_scarlet" },
         { text = "What work do you have for me?", next = "quest" },
         { text = "Who is Lord Varimathras?", next = "varim" },
-        { text = "Why does the Crusade hate the Forsaken so much?", next = "crusade" },
+        { text = "What turned the Crusade so hard against the Forsaken?", next = "crusade" },
         { text = "What's it like keeping watch in Brill?", next = "watch" },
         { text = "Did you serve Lordaeron in life, Burgess?", next = "past", when = { race = "Scourge" } },
         { text = "Do the Forsaken hate all the living, Burgess?", next = "xliving", when = { race = { "Tauren", "Orc", "Troll" } } },
@@ -119,7 +119,7 @@ P:NPC {
     },
     bu_sc_spare = {
       lines = {
-        { id = "busp_default", text = "Spoken like the living. Maybe you're right, about some. The young recruits shake when they see us. But they shake and they still light the torch, and I've buried too many of ours to be generous." },
+        { id = "busp_default", text = "Only the living would say that. Maybe you're right, about some. The young recruits shake when they see us. But they shake and they still light the torch, and I've buried too many of ours to be generous." },
       },
       choices = {
         { text = "I understand.", next = "BACK" },
@@ -132,7 +132,7 @@ P:NPC {
         { id = "q_done", when = { questDone = TODO_QUEST("Proof of Demise") }, text = "You've given me your proof already, and it was well received. The Crusade hasn't run short of rings, though, so if you're in the fields anyway, keep cutting." },
       },
       choices = {
-        { text = "Why rings, and not heads?", next = "quest_rings" },
+        { text = "Rings, and not heads?", next = "quest_rings" },
         { text = "Where will I find the Crusaders?", next = "quest_where" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -170,7 +170,7 @@ P:NPC {
       big = true,
       lines = { { id = "vt_default", text = "The Dark Lady trusts him, and I trust the Dark Lady, so the question never troubles me for long. Some of the deathguards mutter about it in the Gallows' End, and I write their names down, purely out of habit." } },
       choices = {
-        { text = "The Dark Lady's judgment is good enough for me.", next = "BACK", reply = "You'll go far in the Dark Lady's service, and you'll never find your name in my book. Varimathras serves her, and that is the whole of what we need to know.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Dark Lady's judgment is good enough for me.", next = "BACK", reply = "Loyal to the bone, then, and your name will never turn up in my book. Varimathras serves her, and that is the whole of what we need to know.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd keep a close eye on any demon, lieutenant or not.", next = "BACK", reply = "Careful, now, because that's the sort of thing the deathguards mutter in the Gallows' End. I'll not write your name down, this once, but I'd keep that opinion quieter.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "You write down their names?", next = "varim_names" },
       },
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "A rider should treat a dead horse as well as a living one.", next = "BACK", reply = "Exactly. They can't feel it, but they know it, in their way, and they'll carry you further for it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A dead horse feels nothing. Drive it until its bones crack.", next = "BACK", reply = "You'll walk the rest of the way, and you'll deserve to. I don't teach riders like that.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A dead horse feels nothing. Drive it until its bones crack.", next = "BACK", reply = "Ride like that and you'd walk the rest of the way, and deserve to. I don't teach riders like that.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to ride.", next = "BUSINESS", when = { minLevel = 40 } },
         { text = "How is a dead horse different?", next = "horses" },
         { text = "Who rides them besides the Forsaken?", next = "others" },

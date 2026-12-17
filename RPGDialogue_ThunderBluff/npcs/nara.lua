@@ -54,7 +54,7 @@ P:NPC {
     x7_zamah = {
       lines = { { id = "x7_zamah_l", text = "Does she? She keeps her pots by the Pools of Vision under Spirit Rise, and she knows more about the serpentbloom than anyone I've met. I was frightened of her the first week, I'll admit it, and now I take her my questions." } },
       choices = {
-        { text = "Why were you frightened of her?", next = "x7_zamah2" },
+        { text = "What frightened you about her at first?", next = "x7_zamah2" },
         { text = "A Forsaken in the Pools of Vision seems wrong to me.", next = "x7_zamah2" },
         { text = "I'd rather hear something else.", next = "BACK" },
       },
@@ -62,7 +62,7 @@ P:NPC {
     x7_zamah2 = {
       lines = { { id = "x7_zamah2_l", text = "I know what she is. She's dead, she doesn't pretend otherwise, and she smells of the Undercity's alchemy. But serpentbloom grows only in the caverns where the nightmare is strongest, and she's the one who sees what it does to living things." } },
       choices = {
-        { text = "The tribes are right to welcome her learning.", next = "BACK", reply = "I think so too. The Earth Mother didn't ask whether the hands that study her are warm.", fx = { align = { light = -1 } } },
+        { text = "The tribes are right to welcome her learning.", next = "BACK", reply = "The tribes have that much right. The Earth Mother never asked whether the hands that study her are warm.", fx = { align = { light = -1 } } },
         { text = "She should study her poisons in her own city.", next = "BACK", reply = "Some of the elders would say the same. I only know she has never once lied to me, which is more than the Druids of the Fang can claim.", fx = { align = { light = 1 } } },
         { text = "Let's talk of other things.", next = "BACK" },
       },
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "A druid should face the nightmare, not hide from it.", next = "d_sleep2",
-          reply = "The Druids of the Fang said the same, every one of them, before they went down into the caverns.",
+          reply = "The Druids of the Fang went down into the caverns to face it, every one of them. Look at what came back up.",
           fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Then I'll sing the herding song, foolish or not.", next = "BACK",
           reply = "Good! Hamuul will be delighted, and so will I, because it means I'm not the only grown druid humming to herself at night.",

@@ -287,7 +287,7 @@ P:NPC {
         { id = "kh_default", text = "Kurzen's men will take anyone off the roads these days, and they need cooks as badly as anyone, so Wendel was a prize to them. I'd have marched up there with my crew, but sailors in a jungle are just noisy meat for the panthers." },
       },
       choices = {
-        { text = "Why not pay a mercenary to fetch him?", next = "kurzen_quiet" },
+        { text = "Couldn't you pay a mercenary to fetch him?", next = "kurzen_quiet" },
         { text = "I have another question for you, Captain.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
     },
@@ -305,7 +305,7 @@ P:NPC {
         { id = "qo_default", text = "Ye heard right, and ye've the walk of someone who could do something about it. My cook, Wendel Mathers, is held in Kurzen's Compound, and I need him out without a war being started over it." },
       },
       choices = {
-        { text = "Why trust a rogue with your crewman's life?", next = "q_offer2" },
+        { text = "You'd trust a rogue with your crewman's life?", next = "q_offer2" },
         { text = "I'd want something for my trouble, Captain.", next = "q_pay" },
         { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
@@ -407,7 +407,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwar_default", text = "Badly, unless someone holds the rail, for sailors are brawlers and not soldiers. A warrior with a shield at the gangway is worth five of my lads with cutlasses, and I'd pay double to have one aboard when the Bloodsail come." } },
       choices = {
-        { text = "Hold the gangway and keep the line. That wins boardings.", next = "BACK", reply = "Spoken like an old sergeant, and ye'd do well on my deck. Hold the gangway and the Bloodsail will break on ye like a wave.", fx = { align = { order = 1 } } },
+        { text = "Hold the gangway and keep the line. That wins boardings.", next = "BACK", reply = "Ye've the sound of an old sergeant, and ye'd do well on my deck. Hold the gangway and the Bloodsail will break on ye like a wave.", fx = { align = { order = 1 } } },
         { text = "Forget the line. Swing over and take their captain.", next = "BACK", reply = "Bold, and the last man who tried it went into the water with a cutlass in his belly. Keep the line, {class}, and let the captain come to you.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
@@ -444,7 +444,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I think the sea minds everything and forgives nothing, and I've buried enough sailors to respect it for that. If yer kind can talk to it, tell it the Gull's Wager means no harm, and ask it kindly to keep the Bloodsail on the reefs." } },
+      lines = { { id = "xdruid_default", text = "The sea minds everything and forgives nothing, and I've buried enough sailors to respect it for that. If yer kind can talk to it, tell it the Gull's Wager means no harm, and ask it kindly to keep the Bloodsail on the reefs." } },
       choices = {
         { text = "The sea keeps its own balance. I'd not ask favors.", next = "BACK", reply = "Wise words, and the sea would agree. It gives what it gives, and it takes what it takes, and asking only makes it angry.", fx = { align = { order = 1 } } },
         { text = "I'd gladly ask it to drown a few Bloodsail.", next = "BACK", reply = "Ye and every sailor on this coast, {class}. If the sea ever listens to ye, tell it I'll buy it a drink.", fx = { affinity = 1, align = { order = -1 } } },

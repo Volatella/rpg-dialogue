@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "They do: Pillagers, they call them, and they throw fire about like it costs nothing, which to them it doesn't. Where they learned it I never asked, but they've no love for Stormwind's towers, I'll tell you that for free." } },
       choices = {
         { text = "Then they've betrayed the craft as well as the kingdom.", next = "BACK", reply = "Betrayed it gladly, I'd say, and they'll tell you they had reasons. Most of them were turned away from the towers same as the masons were from their wages.", fx = { align = { order = 1 } } },
-        { text = "Stormwind threw away a lot of good people. That's on the city.", next = "BACK", reply = "It is, and I'll not pretend otherwise, though it doesn't make me sleep any easier. The city left us, and then we left ourselves.", fx = { align = { order = -1 } } },
+        { text = "Stormwind threw away a lot of good people. That's on the city.", next = "BACK", reply = "I'll not pretend otherwise, though it doesn't make me sleep any easier. The city left us, and then we left ourselves.", fx = { align = { order = -1 } } },
         { text = "Where is VanCleef now?", next = "vancleef" },
       },
     },
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Talk straight with me and you've nothing to fear.", next = "BACK", reply = "Straight is all I've got left, friend, so you'll have it. I'd only ask you keep that whiff to yourself on the road.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sell me out and you'll learn what I keep.", next = "BACK", reply = "I'll not sell you, I swear it on what's left of my good name. Not that it's worth much, and not that I'd dare.", fx = { align = { honor = -1 } } },
-        { text = "Why did you turn on them?", next = "why" },
+        { text = "What made you turn on them?", next = "why" },
       },
     },
     xapriest = {

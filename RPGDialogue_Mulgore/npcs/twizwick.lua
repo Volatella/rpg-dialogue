@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Train me.", next = "BUSINESS" },
         { text = "Are you with the Venture Company?", next = "venture" },
-        { text = "Why live up here alone?", next = "alone" },
+        { text = "You live all alone up here?", next = "alone" },
         { text = "What's the best thing you've ever built?", next = "best" },
         { text = "What are you working on right now?", next = "project" },
         { text = "The tauren must find you strange.", next = "tauren_odd" },
@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     tauren_odd = {
-      lines = { { id = "tauren_odd_d", text = "They do, and I find them strange right back, so we're even. They bring me broken things, buckets and wagon wheels and the odd spear, and they never haggle, which is the strangest thing I ever saw in my life." } },
+      lines = { { id = "tauren_odd_d", text = "Strange as a two-headed kodo, and I find them strange right back, so we're even. They bring me broken things, buckets and wagon wheels and the odd spear, and they never haggle, which is the strangest thing I ever saw in my life." } },
       choices = {
         { text = "They never haggle at all?", next = "tauren_haggle" },
         { text = "You must charge them too much, then.", next = "BACK", reply = "Listen, I charge 'em fair, and that's more than the Venture boys would. I've got a reputation up here." },

@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll be the one who walks in.", next = "BACK", reply = "Then the Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
-        { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "It was, I suppose, and they did it anyway. That's why we remember them.", fx = { align = { light = -1 } } },
+        { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "Foolish, I suppose, and they did it anyway. That's why we remember them.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

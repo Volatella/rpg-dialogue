@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "What money did the goblin promise?", next = "money" },
-        { text = "Why not go home?", next = "home" },
+        { text = "Have you thought of going home?", next = "home" },
         { text = "What's Everlook like to live in?", next = "town" },
         { text = "Who was the goblin who promised you money?", next = "ygob" },
         { text = "Do you have family back home?", next = "yfam" },
@@ -397,7 +397,7 @@ P:NPC {
         { text = "What do you watch for out here?", next = "watch" },
         { text = "Could you teach me to ride a frostsaber?", next = "ride" },
         { text = "A human lives in the house nearby.", next = "umbranse" },
-        { text = "Why are you posted so far from the Rock?", next = "yfar" },
+        { text = "How did you end up posted so far from the Rock?", next = "yfar" },
         { text = "Have you lost a saber to the wild?", next = "ylost" },
         { text = "What do you think of Everlook's goblins?", next = "ygob" },
         { text = "A daughter of Teldrassil, so far from home?", next = "yhome", when = { race = "NightElf" } },
@@ -581,7 +581,7 @@ P:NPC {
     w9_train = {
       lines = { { id = "w9_train_d", text = "Chal Fairwind thinks I am harmless, which is true, and Rivern Frostwind thinks I am a spy, which is not. A tauren who watches the sabers so closely must be planning something, he says, and I tell him I plan only to sit very still." } },
       choices = {
-        { text = "Why does he think you're a spy?", next = "w9_train2" },
+        { text = "Rivern thinks you're a spy?", next = "w9_train2" },
         { text = "Chal seems more sensible.", next = "w9_train2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -606,7 +606,7 @@ P:NPC {
       choices = { { text = "Tell me something else.", next = "BACK" } },
     },
     hard = {
-      lines = { { id = "h_default2", text = "It is, and I miss the smell of rain on warm earth more than I can say. But the ancestors walked through worse than snow to find Mulgore, and I am only visiting." } },
+      lines = { { id = "h_default2", text = "Hard, and I miss the smell of rain on warm earth more than I can say. But the ancestors walked through worse than snow to find Mulgore, and I am only visiting." } },
       choices = { { text = "Tell me something else.", next = "BACK" } },
     },
     rilan = {
@@ -732,7 +732,7 @@ P:NPC {
         { text = "Is it lonely, being Forsaken?", next = "ylonely" },
         { text = "I'm Forsaken too. How do you bear it?", next = "ybear", when = { race = "Scourge" } },
         { text = "What do you write in your reports?", next = "w9_report" },
-        { text = "Why do the frostsabers frighten you?", next = "x8_saber" },
+        { text = "The frostsabers frighten you?", next = "x8_saber" },
         { text = "Do you ever go into Everlook?", next = "x8_town" },
         { text = "I'll leave you to the snow.", next = "END" },
       },
@@ -882,7 +882,7 @@ P:NPC {
         { id = "h_again2", text = "Yes, yes, what now?" },
       },
       choices = {
-        { text = "Why is an imp keeping shop down here?", next = "why" },
+        { text = "An imp, keeping shop down here?", next = "why" },
         { text = "Who is your master?", next = "master" },
         { text = "Can you repair my armour?", next = "repair" },
         { text = "What would it cost to bind you instead?", next = "bind", when = { class = "WARLOCK" } },

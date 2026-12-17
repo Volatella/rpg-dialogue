@@ -142,7 +142,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The camps we lost still have our maps and journals in them, and the beasts have no use for paper. If someone could slip in and out without waking what's nesting there, I'd sleep better knowing our work wasn't wasted." } },
       choices = {
-        { text = "Your scholars' work is worth the risk.", next = "BACK", reply = "It is, to me, and I'd be grateful for anything you find. But come back alive, that's the first rule here.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your scholars' work is worth the risk.", next = "BACK", reply = "Worth it to me, and I'd be grateful for anything you find. But come back alive, that's the first rule here.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the crater keep it. No journal's worth a life.", next = "BACK", reply = "You're right, and I'd never ask anyone to die for a journal. But if you're passing by, keep an eye open.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
@@ -388,7 +388,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Williden says the same, and kindly, which almost makes it worse. I suppose I'll have to find it one bruise at a time, the way you'd search a marsh for a dropped coin." } },
+      lines = { { id = "xmage_default", text = "You're kind to say it plainly, which almost makes it worse. I suppose I'll have to find it one bruise at a time, the way you'd search a marsh for a dropped coin." } },
       choices = {
         { text = "You'll find it. Don't give up on yourself.", next = "BACK", reply = "I won't, I promise! I've written it on my hand, so I can't forget, though I may forget to look.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some things are better left forgotten.", next = "BACK", reply = "Maybe they are, and maybe I'll come to agree. But there's a green field in my head that I'd like to see properly before I give up on it.", fx = { align = { light = -1 } } },
@@ -646,7 +646,7 @@ P:NPC {
       choices = {
         { text = "What do the crystals do to the land?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Those crystals must do something.", next = "crystals" },
-        { text = "Why live in a cave?", next = "cave" },
+        { text = "You live in a cave? By choice?", next = "cave" },
         { text = "Could your crystals help Linken remember?", next = "linken", when = { any = { { questActive = TODO_QUEST("A Gnome's Assistance") }, { questActive = TODO_QUEST("Linken's Memory") }, { heardLine = "linken.h_default" } } } },
         { text = "I can feel them. The crystals.", next = "resonate", when = { class = { "MAGE", "PRIEST", "SHAMAN" } } },
         { text = "A gnome scholar out here? I'd have studied with you.", next = "x_gnome", when = { race = "Gnome" } },
@@ -787,7 +787,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Ringo went that way, friend. The ground round the volcano moves, and the fire walks about at night where you can see it from the ledge, and I've watched those lights every night since, wonderin' which one is him with a torch." } },
       choices = {
-        { text = "Fear keeps you alive down there. Trust it.", next = "BACK", reply = "I do, and it has, so far. But it's not doing Ringo much good.", fx = { align = { order = 1 } } },
+        { text = "Fear keeps you alive down there. Trust it.", next = "BACK", reply = "So far it has. But it's not doing Ringo much good.", fx = { align = { order = 1 } } },
         { text = "Fear keeps you on this ledge. Go and look for him.", next = "BACK", reply = "I know, I know, but my legs won't move. Maybe if you went first?", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -852,7 +852,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Anything else, friend? Sorry, I'm a bit distracted, but I always am, it's bad for the books." } },
       choices = {
-        { text = "Why does everyone here fear the volcano so much?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What is it about the volcano that frightens everyone?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Is Un'Goro too dangerous for the expedition?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Who is Ringo, Spraggle?", next = "ringo" },
         { text = "How do supplies even get here?", next = "supplies" },

@@ -118,7 +118,7 @@ P:NPC {
       big = true,
       lines = { { id = "ewi_default", text = "Every time one comes back wi' a crack in the boiler, aye, for I'd like tae see what did it. But somebody has tae stay an' mend them, an' I'm better wi' a spanner than an axe. Would ye stay, or go?" } },
       choices = {
-        { text = "Stay. Somebody has to keep the machines running.", next = "BACK", reply = "I tell myself so, an' most days I believe it. The Depot needs a steady hand.", fx = { align = { order = 1 } } },
+        { text = "Stay. Somebody has to keep the machines running.", next = "BACK", reply = "Most days I believe that. The Depot needs a steady hand.", fx = { align = { order = 1 } } },
         { text = "Go. You'd build better if you'd seen the front.", next = "BACK", reply = "Ye might be right, an' that's what keeps me up at night. Maybe someday.", fx = { align = { order = -1 } } },
       },
     },
@@ -139,7 +139,7 @@ P:NPC {
     },
     gnomes = {
       big = true,
-      lines = { { id = "gn_default", text = "They do, an' they're the best hands I've ever had, though they talk the whole time an' half o' it's numbers. Tell me true, do ye think your people will ever go back tae Gnomeregan?" } },
+      lines = { { id = "gn_default", text = "Best hands I've ever had, though they talk the whole time an' half o' it's numbers. Tell me true, do ye think your people will ever go back tae Gnomeregan?" } },
       choices = {
         { text = "We will. Mekkatorque swears it, and so do I.", next = "BACK", reply = "Then I'll build ye the engines tae do it, an' gladly. Ye'll need a bigger Trollplow.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "No. That city is dead, and we should move on.", next = "BACK", reply = "That's a hard thing tae say about home, an' I'll no' argue wi' ye. Ye're welcome here as long as ye like.", fx = { align = { light = -1 } } },
@@ -204,7 +204,7 @@ P:NPC {
         { id = "q4_file_l", text = "A fine file, an' I'll tell ye why. Every tooth on it's cut by hand wi' a wee chisel, one blow at a time, hundreds o' them, an' if one's crooked the whole file drags. I make four a season an' I curse every one." },
       },
       choices = {
-        { text = "Why not let the gnomes build a machine for it?", next = "q4_file2" },
+        { text = "Couldn't the gnomes build a machine to do this?", next = "q4_file2" },
         { text = "Hundreds of blows for one tool.", next = "q4_file2" },
       },
     },
@@ -380,7 +380,7 @@ P:NPC {
         { text = "A strider should be sold with every fault in its gears disclosed.", next = "BACK", reply = "Every fault, every rattle, and every slightly alarming hiss, which I list on a card for each buyer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let the buyer find the faults. That's what the warranty's for.", next = "BACK", reply = "We don't offer a warranty, which is exactly why I tell you the faults first.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your mechanostriders.", next = "BUSINESS", when = { any = { { race = "Gnome" }, { reputation = { faction = "Gnomeregan", min = "exalted" } } } } },
-        { text = "Why only sell to gnomes?", next = "gnomes" },
+        { text = "Do you only sell to gnomes?", next = "gnomes" },
         { text = "How do you build them?", next = "build" },
         { text = "Steelgrill's Depot is a long way from Tinker Town.", next = "depot" },
         { text = "Tell me about those knee joints.", next = "knees", when = { profession = "Engineering" } },
@@ -439,7 +439,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     depot = {
-      lines = { { id = "dp_default", text = "It is, but there's no room in Tinker Town to test a strider at full stride, and the snow out here is marvellous for finding faults. Beldin Steelgrill lets me keep the pen so long as my striders stay out of the way of his siege engines." } },
+      lines = { { id = "dp_default", text = "Far, but there's no room in Tinker Town to test a strider at full stride, and the snow out here is marvellous for finding faults. Beldin Steelgrill lets me keep the pen so long as my striders stay out of the way of his siege engines." } },
       choices = {
         { text = "And do they stay out of the way?", next = "depot_stay" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -731,7 +731,7 @@ P:NPC {
     },
     rend = {
       lines = {
-        { id = "rd_default", text = "It is, for Rend keeps cuttin' while ye do somethin' else, an' a troll that's bleedin' is a troll that's thinkin' about the bleedin' an' no' about ye. Charge in, Rend him, then hit him while he's worried, an' that's the first real fight ye'll ever win proper." },
+        { id = "rd_default", text = "Worth more than Charge, some days, for Rend keeps cuttin' while ye do somethin' else, an' a troll that's bleedin' is a troll that's thinkin' about the bleedin' an' no' about ye. Charge in, Rend him, then hit him while he's worried, an' that's the first real fight ye'll ever win proper." },
       },
       choices = {
         { text = "Making it bleed feels a bit low.", next = "rend_low" },
@@ -840,7 +840,7 @@ P:NPC {
         { text = "A hunter should leave the young beasts to grow, for next season.", next = "BACK", reply = "Aye, that's the auld way, an' it's kept the valley fu' o' game since afore my grandda's time.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Take the young ones too. There's always more game in the hills.", next = "BACK", reply = "That's wot the Frostmane think, an' look how thin the boar's got up on their side o' the ridge.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
-        { text = "Why learn in the field?", next = "field" },
+        { text = "Is there no learning this from books?", next = "field" },
         { text = "What's good hunting nearby?", next = "hunting" },
         { text = "Folk say your accent takes some getting used to.", next = "accent" },
         { text = "Rifle or bow, Thorgas?", next = "rifle", when = { class = "HUNTER" } },
@@ -1055,7 +1055,7 @@ P:NPC {
         { text = "Take credit where you can. The ballads remember the bold.", next = "BACK", reply = "The ballads remember the bold, aye, but the Light remembers the honest, an' it's the Light I answer tae.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "PALADIN" } },
         { text = "Tell me about the Silver Hand.", next = "hand" },
-        { text = "Why do dwarves follow a human order?", next = "why" },
+        { text = "Dwarves, following a human order?", next = "why" },
         { text = "You're fond of a speech, I'm told.", next = "speech" },
         { text = "You fought in the Second War yourself?", next = "war" },
         { text = "What should a young paladin fear most?", next = "fear", when = { class = "PALADIN" } },
@@ -1103,7 +1103,7 @@ P:NPC {
       },
     },
     war_road = {
-      lines = { { id = "wd_default", text = "It was, an' the humans were patient wi' a stubborn dwarf who kept askin' why. I've tried tae be as patient wi' every recruit since, for that's how the debt gets paid." } },
+      lines = { { id = "wd_default", text = "A long road, an' the humans were patient wi' a stubborn dwarf who kept askin' why. I've tried tae be as patient wi' every recruit since, for that's how the debt gets paid." } },
       choices = { { text = "A good way to pay it. Something else.", next = "BACK" } },
     },
     fear = {
@@ -1155,7 +1155,7 @@ P:NPC {
         { id = "q4_cavern_l", text = "Answer is a strong word. Hulfdan Blackbeard an' Ormyr Flinteye down in the Forlorn Cavern send me the ones who are too green for the city, an' I send back the ones who've learned tae stand still, an' none o' us writes any of it down." },
       },
       choices = {
-        { text = "Why not write it down?", next = "q4_cavern2" },
+        { text = "Couldn't you write it down for me?", next = "q4_cavern2" },
         { text = "So Anvilmar is the first step.", next = "q4_cavern2" },
       },
     },
@@ -1218,7 +1218,7 @@ P:NPC {
         { text = "Take the coin from both sides and vanish.", next = "BACK", reply = "Then both sides will be lookin' for ye, an' they'll find ye sooner than ye'd like.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "Honour among thieves? Really?", next = "honor" },
-        { text = "Why does Ironforge need rogues?", next = "need" },
+        { text = "What does Ironforge want with rogues?", next = "need" },
         { text = "A rogue trainer among paladins and warriors.", next = "anvilmar" },
         { text = "What's the first thing you teach?", next = "first" },
         { text = "What would you have me unlearn?", next = "unlearn", when = { class = "ROGUE" } },
@@ -1240,7 +1240,7 @@ P:NPC {
       lines = { { id = "hb_default", text = "Then they were never a friend, an' ye deal wi' them as ye see fit. What would ye do?" } },
       choices = {
         { text = "Forgive them, once. Everyone deserves a chance.", next = "BACK", reply = "That's kind, maybe too kind, but I respect it all the same.", fx = { align = { light = 1 } } },
-        { text = "Make sure they never do it again.", next = "BACK", reply = "Spoken like a true rogue. Mind ye don't enjoy it too much.", fx = { align = { light = -1 } } },
+        { text = "Make sure they never do it again.", next = "BACK", reply = "There's the rogue in ye. Mind ye don't enjoy it too much.", fx = { align = { light = -1 } } },
       },
     },
     need = {
@@ -1360,7 +1360,7 @@ P:NPC {
     d0_ingr = {
       lines = { { id = "d0ig_default", text = "From the alchemists in Tinker Town, when they're not looking at me strangely, and from Tally Berryfizz, who asks too many questions but keeps the cleanest vials in the city. Soolie washes them, so that's at least one person I trust." } },
       choices = {
-        { text = "Why do you trust Soolie?", next = "d0_ingr_soolie" },
+        { text = "How did Soolie earn your trust?", next = "d0_ingr_soolie" },
         { text = "Clean vials must matter in your line.", next = "BACK", reply = "They matter in every line you'd like to survive. A speck of dust in NG-5 is a crater." },
       },
     },
@@ -1722,7 +1722,7 @@ P:NPC {
       choices = { { text = "I'd have liked to see that.", next = "BACK", fx = { trait = { witty = 1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     distillery = {
-      lines = { { id = "di_default", text = "It is, an' it's the best arrangement in Dun Morogh. The Thunderbrews brew below, Belm pours above, Granis Swiftaxe drills his warriors in the back, an' Jarven guards the cellar an' suffers." } },
+      lines = { { id = "di_default", text = "Both, an' it's the best arrangement in Dun Morogh. The Thunderbrews brew below, Belm pours above, Granis Swiftaxe drills his warriors in the back, an' Jarven guards the cellar an' suffers." } },
       choices = { { text = "Poor Jarven.", next = "BACK", reply = "Aye, poor Jarven. I take him his supper, an' I've learned no' tae breathe ale on him when I do.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     balir = {
@@ -1863,7 +1863,7 @@ P:NPC {
     kadrell = {
       lines = { { id = "ka_default", text = "Mountaineer Kadrell, who walks the road through Thelsamar in Loch Modan. Go south-east through the tunnel, then turn north-east where the path forks intae a road, an' it'll take ye straight intae town." } },
       choices = {
-        { text = "Why Kadrell in particular?", next = "kadrell_why" },
+        { text = "What makes Kadrell the one to ask?", next = "kadrell_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1893,7 +1893,7 @@ P:NPC {
       },
       choices = {
         { text = "Then someone should go and free those miners.", next = "BACK", reply = "Aye, an' braver dwarves than me have gone tae try it. If ye ever do, come back by this gate, for I'd like tae buy ye a stout.", fx = { align = { honor = 1 } } },
-        { text = "Better to hold the roads than lose more chasing them.", next = "BACK", reply = "The captain says so, an' it's sense, I'll grant. But it's cold sense, an' it doesnae sit well wi' me when the carts come back empty.", fx = { align = { honor = -1 } } },
+        { text = "Better to hold the roads than lose more chasing them.", next = "BACK", reply = "It's sense, I'll grant. But it's cold sense, an' it doesnae sit well wi' me when the carts come back empty.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Mountaineer?", next = "BACK" },
       },
     },
@@ -1969,7 +1969,7 @@ P:NPC {
         { text = "Pour me something.", next = "BUSINESS" },
         { text = "Who drinks at Bruuk's Corner?", next = "regulars" },
         { text = "What do the soldiers talk about?", next = "talk" },
-        { text = "Why open a tavern in the Military Ward?", next = "ward" },
+        { text = "How did you come to open a tavern here?", next = "ward" },
         { text = "I've stood a watch or two myself.", next = "watch", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "What's the best thing you pour?", next = "pour" },
         { text = "Where did you stand guard, in your soldiering days?", next = "d0_soldier" },
@@ -2146,7 +2146,7 @@ P:NPC {
     d0_racks = {
       lines = { { id = "d0ra_default", text = "Aye, for the dwarves come in by that door an' I'd no' like them tae get lost. Swords an' spears are along the back for the humans, an' the wee daggers are behind the counter, where Grenil sells them tae the gnomes." } },
       choices = {
-        { text = "Why keep the daggers behind the counter?", next = "d0_racks_why" },
+        { text = "The daggers live behind the counter now?", next = "d0_racks_why" },
         { text = "A dwarf never gets lost looking for an axe.", next = "BACK", when = { race = "Dwarf" }, reply = "No, but he'll stand at the rack an hour arguin' wi' himself, an' that's worse for trade." },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2198,7 +2198,7 @@ P:NPC {
     },
     sells = {
       lines = { { id = "se_default", text = "Axes tae dwarves, same as always, an' swords tae the humans who come up on the tram wantin' somethin' dwarf-made tae show off at home. This last year it's been hammers, though, for there's more young paladins about than I've ever seen." } },
-      choices = { { text = "Hard times make for hammer sales.", next = "BACK", reply = "They do, an' I'd trade the lot for a quiet year.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "Hard times make for hammer sales.", next = "BACK", reply = "I'd trade the lot for a quiet year.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -2423,7 +2423,7 @@ P:NPC {
         { text = "Warm it by the forge and call it fresh.", next = "BACK", reply = "The Stormwind bakers do just that, an' it's why folk come tae me for my bread instead.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll take some bread.", next = "BUSINESS" },
         { text = "You know everyone in the Commons, I'd guess.", next = "commons" },
-        { text = "Why sell from a basket and not a shop?", next = "basket" },
+        { text = "You sell from a basket, not a shop?", next = "basket" },
         { text = "How do you bake, under a mountain?", next = "bake" },
         { text = "I bake too. What's in the dark loaf?", next = "cook", when = { profession = "Cooking" } },
         { text = "What sells best on a feast day?", next = "d0_feast" },
@@ -2435,7 +2435,7 @@ P:NPC {
     d0_feast = {
       lines = { { id = "d0fe_default", text = "Spice loaves at Winter Veil, wi' a twist on top for Greatfather Winter's beard, an' seed cakes at Harvest Festival for Wagner Hammerstrike's table at the gates. I bake through the night for both, an' I'm sold out by noon." } },
       choices = {
-        { text = "Why send bread to Wagner's table?", next = "d0_feast_wagner" },
+        { text = "Who's the bread at Wagner's table for?", next = "d0_feast_wagner" },
         { text = "Feast days must be your busiest.", next = "BACK" },
       },
     },
@@ -2449,7 +2449,7 @@ P:NPC {
     d0_walk = {
       lines = { { id = "d0wa_default", text = "I have tae, dear, or the bread goes cold an' the price goes wi' it. I start at the bank, go round by the auction house, past Steelfury's an' the Stonefire, an' end at the Deeprun Tram, where the travellers are always hungriest." } },
       choices = {
-        { text = "Why are the tram travellers hungriest?", next = "d0_walk_tram" },
+        { text = "The tram travellers are your hungriest customers?", next = "d0_walk_tram" },
         { text = "That's a well-planned round.", next = "BACK" },
       },
     },
@@ -2570,7 +2570,7 @@ P:NPC {
         { text = "Call any filling meat. Nobody asks what kind of meat.", next = "BACK", reply = "Everybody asks, actually, especially the dwarves, and they ask with great suspicion.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll have a pie.", next = "BUSINESS" },
         { text = "It's hot work, selling by the Great Forge.", next = "forge" },
-        { text = "Why pies?", next = "pies" },
+        { text = "What made you settle on pies?", next = "pies" },
         { text = "You apologise a great deal for a good cook.", next = "sorry" },
         { text = "Do you miss Gnomeregan's kitchens?", next = "home", when = { race = "Gnome" } },
         { text = "What goes into a forge-side pie?", next = "filling" },
@@ -2595,7 +2595,7 @@ P:NPC {
       },
     },
     d0_smiths = {
-      lines = { { id = "d0sm_default", text = "They do, don't they? When I first came, a smith shouted at me for standing too near the pour, and I thought he was cross, but he only didn't want my tray melted. Now they clear a path for me and shout about it, which I've decided is kindness." } },
+      lines = { { id = "d0sm_default", text = "Isn't it lovely? When I first came, a smith shouted at me for standing too near the pour, and I thought he was cross, but he only didn't want my tray melted. Now they clear a path for me and shout about it, which I've decided is kindness." } },
       choices = {
         { text = "Have you ever watched a pour up close?", next = "d0_smiths_pour" },
         { text = "Dwarves shout kindly. It took me a while too.", next = "BACK", when = { race = "Gnome" }, reply = "Oh, I'm so glad it isn't only me! I used to apologise to every one of them." },
@@ -2610,7 +2610,7 @@ P:NPC {
       },
     },
     forge = {
-      lines = { { id = "fo_default", text = "It is, but the heat keeps the pies warm, which saves me a great deal of trouble. I walk a circuit: the smiths first, then the miners' benches, then the gryphon master, because Gryth Thurden always wants one for himself and one for the bird." } },
+      lines = { { id = "fo_default", text = "Hot, but the heat keeps the pies warm, which saves me a great deal of trouble. I walk a circuit: the smiths first, then the miners' benches, then the gryphon master, because Gryth Thurden always wants one for himself and one for the bird." } },
       choices = {
         { text = "The gryphons eat pie?", next = "forge_gryph" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -3169,13 +3169,13 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? I can weigh and talk at once, I've had the practice." },
-        { id = "h_again2", text = "Anything else? Mind the left-hand shelf, the jars there don't like being bumped." },
+        { id = "h_again2", text = "Browse all you like. Mind the left-hand shelf, the jars there don't like being bumped." },
       },
       choices = {
         { text = "Reagents should be weighed fairly, down to the last grain.", next = "BACK", reply = "Down to the last grain, and I've a scale calibrated to the width of a hair to prove it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Short the weight a little. Casters never check.", next = "BACK", reply = "I check, and Tilli checks, and every mage in the Ward checks, so I'm afraid that won't work here.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your reagents.", next = "BUSINESS" },
-        { text = "Why does a spell need reagents at all?", next = "why" },
+        { text = "What does a reagent actually do for a spell?", next = "why" },
         { text = "You're well placed, beside the Hall of Mysteries.", next = "place" },
         { text = "Is Bimble Longberry a relation of yours?", next = "bimble" },
         { text = "What sells out fastest?", next = "fast" },
@@ -3324,7 +3324,7 @@ P:NPC {
         { text = "Where does fruit come from, up here?", next = "from" },
         { text = "That basket is nearly as big as you are.", next = "basket" },
         { text = "Who buys the most from you?", next = "buyers" },
-        { text = "Why walk, when you could have a stall?", next = "walk" },
+        { text = "You'd rather walk than keep a stall?", next = "walk" },
         { text = "What's the best fruit you've ever sold?", next = "best" },
         { text = "Which fruit do the priests buy?", next = "d0_priests" },
         { text = "You must know every corner of the Mystic Ward.", next = "d0_corners" },
@@ -3462,7 +3462,7 @@ P:NPC {
         { text = "A gun should be test-fired before it leaves the shop.", next = "BACK", reply = "Every one, out back, an' my ears are worse for it, but my guns are better.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Skip the test-firing. Let the buyer find out if it works.", next = "BACK", reply = "They'd find out, aye, wi' the barrel in their face, an' I'll no' have that on Goldfury's name.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your guns.", next = "BUSINESS" },
-        { text = "Why a gun over a bow?", next = "why" },
+        { text = "What makes a gun better than a bow?", next = "why" },
         { text = "Who makes these rifles?", next = "makers" },
         { text = "You two share a shop and disagree on everything.", next = "skolmin" },
         { text = "What should a hunter carry in Dun Morogh?", next = "carry", when = { class = "HUNTER" } },
@@ -3649,7 +3649,7 @@ P:NPC {
       },
     },
     rare = {
-      lines = { { id = "ra_default", text = "It is, an' I've stopped mindin' the jokes. I learned it huntin' wi' my grandfather in the high passes, where one shot from a gun brings the snow down on yer head. Ye learn tae love a quiet weapon up there." } },
+      lines = { { id = "ra_default", text = "Rare enough, an' I've stopped mindin' the jokes. I learned it huntin' wi' my grandfather in the high passes, where one shot from a gun brings the snow down on yer head. Ye learn tae love a quiet weapon up there." } },
       choices = {
         { text = "Did the snow ever come down?", next = "rare_snow" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -3752,7 +3752,7 @@ P:NPC {
         { text = "A blade should be sold with its true temper, not a pretty one.", next = "BACK", reply = "Aye, an' every blade at Timberline is tempered by the book, whatever it looks like.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Polish a soft blade bright. Shine sells better than steel.", next = "BACK", reply = "Shine sells, aye, right up until it bends on a gnoll's skull, an' then nobody buys at all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your blades.", next = "BUSINESS" },
-        { text = "Why swords, in a city of axes?", next = "why" },
+        { text = "Swords, in a city of axes?", next = "why" },
         { text = "Four merchants in one shop sounds crowded.", next = "four" },
         { text = "How do you tell a good edge?", next = "edge" },
         { text = "What blade suits a quiet sort of work?", next = "quiet", when = { class = "ROGUE" } },
@@ -3778,10 +3778,10 @@ P:NPC {
       },
     },
     d0_own = {
-      lines = { { id = "d0ow_default", text = "It is, an' it's the one I'll never sell. It's the first blade I ever made that rang true, an' I carry it on the walk home through the ward at night, though I've only had tae draw it twice." } },
+      lines = { { id = "d0ow_default", text = "Well used an' never for sale. It's the first blade I ever made that rang true, an' I carry it on the walk home through the ward at night, though I've only had tae draw it twice." } },
       choices = {
         { text = "What made you draw it?", next = "d0_own_draw" },
-        { text = "A sword you trust is worth more than gold.", next = "BACK", when = { class = "WARRIOR" }, reply = "Spoken like somebody who's learned it the hard way. Keep yer trust well oiled." },
+        { text = "A sword you trust is worth more than gold.", next = "BACK", when = { class = "WARRIOR" }, reply = "Ye've learned that the hard way, by the sound of it. Keep yer trust well oiled." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3804,7 +3804,7 @@ P:NPC {
       choices = { { text = "That's a quiet sort of victory.", next = "BACK", fx = { trait = { witty = 1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     four = {
-      lines = { { id = "fo_default", text = "It is, an' it works. Nobody steps on another's counter, an' a customer who cannae decide gets passed along the room till somethin' fits. The only quarrel is over who sweeps." } },
+      lines = { { id = "fo_default", text = "Crowded, an' it works. Nobody steps on another's counter, an' a customer who cannae decide gets passed along the room till somethin' fits. The only quarrel is over who sweeps." } },
       choices = {
         { text = "And who does sweep?", next = "four_sweep" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -3898,7 +3898,7 @@ P:NPC {
         { text = "An axe should bite as deep as the seller swears it will.", next = "BACK", reply = "Aye, an' mine do, for I've tested every one on a block o' Dun Morogh pine.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Swear it bites deep. The buyer can't prove otherwise.", next = "BACK", reply = "They'd prove it on the first orc, an' then they'd come back here wi' the orc's axe instead.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your axes.", next = "BUSINESS" },
-        { text = "Why does a dwarf love an axe so?", next = "love" },
+        { text = "What is it about an axe that dwarves love?", next = "love" },
         { text = "You're kin to Granis Swiftaxe in Kharanos, I'd guess.", next = "granis" },
         { text = "One hand or two?", next = "hands" },
         { text = "Brenwyn says a sword has a dozen answers.", next = "brenwyn" },
@@ -4044,7 +4044,7 @@ P:NPC {
         { text = "A mace should be weighted honestly, not hollowed to look heavy.", next = "BACK", reply = "Aye, for a hollow mace is a lie ye find out about in the worst possible moment.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hollow the head. It looks the same and costs half.", next = "BACK", reply = "It looks the same until it caves in, an' I'll no' sell anyone that sort o' surprise.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your maces and staves.", next = "BUSINESS" },
-        { text = "Why do priests carry maces?", next = "priests" },
+        { text = "Is it true some priests won't carry an edged weapon?", next = "priests" },
         { text = "A staff is a strange thing to sell beside hammers.", next = "staff" },
         { text = "How do you get on with the other three?", next = "others" },
         { text = "What makes a paladin's hammer different?", next = "hammer", when = { class = "PALADIN" } },
@@ -4101,7 +4101,7 @@ P:NPC {
       },
     },
     staff = {
-      lines = { { id = "sf_default", text = "It is, an' Hegnar calls my end o' the shop the firewood counter. But a mage's staff is turned an' balanced as careful as any blade, an' I have mine made from Elwynn ash by a turner who's never rushed a job in his life." } },
+      lines = { { id = "sf_default", text = "Hegnar calls my end o' the shop the firewood counter. But a mage's staff is turned an' balanced as careful as any blade, an' I have mine made from Elwynn ash by a turner who's never rushed a job in his life." } },
       choices = {
         { text = "Do the mages know the difference?", next = "staff_mages" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -4362,7 +4362,7 @@ P:NPC {
       },
     },
     d0_labels = {
-      lines = { { id = "d0lb_default", text = "I do, don't I? It's a habit from the parts store at home, where a crooked label meant a crooked engine. Pithwick says it calms the customers, and I've decided it calms me." } },
+      lines = { { id = "d0lb_default", text = "Oh dear, I do, don't I? It's a habit from the parts store at home, where a crooked label meant a crooked engine. Pithwick says it calms the customers, and I've decided it calms me." } },
       choices = {
         { text = "What did your store at home hold?", next = "d0_labels_home" },
         { text = "I straighten things too, when I think of home.", next = "BACK", when = { race = "Gnome" }, reply = "Then let's both straighten something, and say nothing more about it." },
@@ -4800,7 +4800,7 @@ P:NPC {
       },
     },
     d0_smokehouse = {
-      lines = { { id = "d0sk_default", text = "It is, an' I've had recruits ask tae sleep in it on cold nights. I say no every time, for a recruit smoked for a night comes out smellin' like a ham, an' the sergeants would never let him forget it." } },
+      lines = { { id = "d0sk_default", text = "Warmest in the city, an' I've had recruits ask tae sleep in it on cold nights. I say no every time, for a recruit smoked for a night comes out smellin' like a ham, an' the sergeants would never let him forget it." } },
       choices = {
         { text = "Has anyone tried anyway?", next = "d0_smokehouse_try" },
         { text = "Smelling of ham is no shame for a dwarf.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye'd fit right in, then. Mind the sergeants all the same." },
@@ -4963,7 +4963,7 @@ P:NPC {
         { text = "What do miners buy that surprises people?", next = "surprise" },
         { text = "Here's your crate from Thelsamar.", next = "crate", when = { questActive = TODO_QUEST("Ride to Ironforge") } },
         { text = "What's the strangest thing anyone's brought back from a mine?", next = "w2_strange" },
-        { text = "Why do you sell coal at a mining counter?", next = "q4_coal" },
+        { text = "What's coal doing on a mining counter?", next = "q4_coal" },
         { text = "What do you make of gnomish mining drills?", next = "q4_drill" },
         { text = "Good day, Golnir.", next = "END" },
       },
@@ -5002,7 +5002,7 @@ P:NPC {
     surprise = {
       lines = { { id = "y1_default", text = "Candles. A miner will spend more on candles in a year than on picks. Ye can dig wi' a blunt pick, but ye cannae dig in the dark, an' the lamp oil the city sells smokes somethin' terrible." } },
       choices = {
-        { text = "Why not gnomish lamps?", next = "surprise_lamps" },
+        { text = "Don't miners prefer gnomish lamps now?", next = "surprise_lamps" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -5086,7 +5086,7 @@ P:NPC {
         { text = "The gnomes must have changed the Forge.", next = "gnomes" },
         { text = "What's it like selling beside Bengus?", next = "d0_bengus" },
         { text = "Burbik Gearspanner set up three paces closer to the anvils.", next = "d0_burbik" },
-        { text = "Why did you leave the anvil for the counter?", next = "w2_left" },
+        { text = "What took you from the anvil to the counter?", next = "w2_left" },
         { text = "Good day, Thurgrum.", next = "END" },
       },
     },
@@ -5228,7 +5228,7 @@ P:NPC {
         { text = "Spread rumours about the dwarven shops. Their loss is your gain.", next = "BACK", reply = "That's the sort of thing that gets a gnome quietly barred from the Commons, and I rather like the Commons.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you stock.", next = "BUSINESS" },
         { text = "How do you compete with the dwarven shops?", next = "compete" },
-        { text = "Why set up beside the Great Forge?", next = "forge" },
+        { text = "There must be a reason you set up beside the Great Forge.", next = "forge" },
         { text = "You said the coin goes toward Gnomeregan.", next = "gnomer" },
         { text = "What sells best beside a forge?", next = "sells" },
         { text = "How do you keep up with every forge at once?", next = "d0_runner" },
@@ -5278,7 +5278,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "A little. Thurgrum Deepforge has been decent, and he was here a century before me. I could take half his custom if I dropped my flux by two coppers, and I've done the sums more than once. We're guests in this city, though." } },
       choices = {
         { text = "Leave him be. A guest doesn't ruin his host.", next = "BACK", reply = "No. No, he doesn't. I'll put the sums back in the drawer.", fx = { align = { honor = 1 } } },
-        { text = "Trade is trade. Drop the price.", next = "BACK", reply = "The chart says the same. I'll think about it over the weekend, with the door shut.", fx = { align = { honor = -1 } } },
+        { text = "Trade is trade. Drop the price.", next = "BACK", reply = "That's what the chart wants me to do. I'll think about it over the weekend, with the door shut.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -5367,14 +5367,14 @@ P:NPC {
         { id = "h_default", text = "I'm Soolie Berryfizz. Tally's my kin and she does the teaching, Vosur does the stirring, and I do the supplies, which means I'm the only one in the shop who knows where anything is." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm only rinsing." },
+        { id = "h_again", text = "Take your time, I'm only rinsing." },
         { id = "h_again2", text = "Yes? Do go on, I can hear over the bubbling." },
       },
       choices = {
         { text = "A vial should be sold clean, every single time.", next = "BACK", reply = "Every single time, because one dirty vial can ruin a whole batch, and I've a study that proves it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rinse them once and call them clean. Nobody checks.", next = "BACK", reply = "Tally checks, and the potion checks, and the stomach of whoever drinks it checks hardest of all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why does a clean vial matter so much?", next = "clean" },
+        { text = "Does a clean vial really matter that much?", next = "clean" },
         { text = "Potions and Mixed Drinks?", next = "sign" },
         { text = "A dwarf apprentice in a gnome's shop?", next = "vosur" },
         { text = "What do alchemists run out of most?", next = "runout" },
@@ -5522,7 +5522,7 @@ P:NPC {
         { text = "Arcane dust should be sold pure, never mixed with ordinary grit.", next = "BACK", reply = "Of course, and Gimble would never forgive me if I did, which is a long time for a gnome.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix a little sand into the dust. Enchanters never notice.", next = "BACK", reply = "Enchanters notice immediately, usually when the sword they're enchanting catches fire.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why is Gimble so nervous?", next = "gimble" },
+        { text = "What has Gimble so nervous?", next = "gimble" },
         { text = "What is an enchanting rod actually for?", next = "rod" },
         { text = "Where does the dust come from?", next = "dust" },
         { text = "Does enchanting belong beside a forge?", next = "beside" },
@@ -5535,7 +5535,7 @@ P:NPC {
     d0_sell = {
       lines = { { id = "d0se_default", text = "Small ones, for weapons and boots, because adventurers want to hit harder and run faster before they want anything clever. The dwarves ask for anything that makes an axe sharper and nothing that makes it glow." } },
       choices = {
-        { text = "Why nothing that glows?", next = "d0_sell_glow" },
+        { text = "Nothing that glows? I'd have thought dwarves liked a bit of shine.", next = "d0_sell_glow" },
         { text = "Practical customers.", next = "BACK" },
       },
     },
@@ -5816,7 +5816,7 @@ P:NPC {
         { text = "Call any red dye crimson. People love crimson.", next = "BACK", reply = "People love crimson until they find out it's pink, and then they come back, and they are very upset.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "A Finespindle who can't sew?", next = "sew" },
-        { text = "Why does a leather shop sell so much salt?", next = "salt" },
+        { text = "That's a lot of salt for a leather shop.", next = "salt" },
         { text = "How does a family share one small shop?", next = "family" },
         { text = "What's the oddest thing in the stock book?", next = "odd" },
         { text = "Does anyone owe the shop money?", next = "d0_owe" },
@@ -5888,7 +5888,7 @@ P:NPC {
     odd = {
       lines = { { id = "x1_default", text = "Forty pounds of dragon scale, entered in my grandfather's hand, with a note saying not for sale. We left it behind when we fled, and I still carry it over on the books each year." } },
       choices = {
-        { text = "Why keep it on the books?", next = "odd_why" },
+        { text = "You still keep it on the books?", next = "odd_why" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -5957,7 +5957,7 @@ P:NPC {
       },
       choices = {
         { text = "I skin, but I don't work leather.", next = "q4_sell2", when = { profession = "Skinning" } },
-        { text = "Why never throw one away?", next = "q4_sell2" },
+        { text = "Not even the poorest hide gets thrown away?", next = "q4_sell2" },
       },
     },
     q4_sell2 = {
@@ -6326,7 +6326,7 @@ P:NPC {
       lines = { { id = "dm_default", text = "No' a word, an' I've asked nicely. I've a wee sample put by, an' Soolie Berryfizz says she could work out what's in it in a week. It'd be worth a fortune tae the shop. It'd also be takin' what isnae mine." } },
       choices = {
         { text = "Leave it. A craftsman's secret is his own.", next = "BACK", reply = "Aye, dear, ye're right. I'd no' thank anybody for doin' it tae me.", fx = { align = { honor = 1 } } },
-        { text = "Find out. They're selling to you, after all.", next = "BACK", reply = "The wicked half o' me says the same. I'll see how I feel on Monday.", fx = { align = { honor = -1 } } },
+        { text = "Find out. They're selling to you, after all.", next = "BACK", reply = "Och, don't tempt the wicked half o' me. I'll see how I feel on Monday.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -6467,7 +6467,7 @@ P:NPC {
       },
     },
     mountain = {
-      lines = { { id = "mo_default", text = "It is, an' my mother said so every day. But the smiths burn themselves an' the miners cough, an' somebody must ken which leaf helps. I go out tae the valley every spring wi' a basket, an' it keeps me sane the rest o' the year." } },
+      lines = { { id = "mo_default", text = "My mother said so every day. But the smiths burn themselves an' the miners cough, an' somebody must ken which leaf helps. I go out tae the valley every spring wi' a basket, an' it keeps me sane the rest o' the year." } },
       choices = {
         { text = "You'd live outside, if you could.", next = "mountain_out" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -6602,7 +6602,7 @@ P:NPC {
       },
     },
     d0_drying = {
-      lines = { { id = "d0dy_default", text = "They do, an' the Forge dries a bundle in a day that'd take a week on a rack in Kharanos. The trouble is the soot, so I hang them in muslin bags, an' Reyna says they cannae breathe, which is nonsense, for they're dead." } },
+      lines = { { id = "d0dy_default", text = "The Forge dries a bundle in a day that'd take a week on a rack in Kharanos. The trouble is the soot, so I hang them in muslin bags, an' Reyna says they cannae breathe, which is nonsense, for they're dead." } },
       choices = {
         { text = "Does Reyna talk to the herbs?", next = "d0_drying_reyna" },
         { text = "My herbs go mouldy if I dry them too slowly.", next = "BACK", when = { profession = { "Herbalism" } }, reply = "Then hang them nearer a fire an' further from the damp. Bring me a mouldy bundle an' I'll show ye where ye went wrong." },
@@ -6726,7 +6726,7 @@ P:NPC {
         { text = "Show me your patterns.", next = "BUSINESS" },
         { text = "A tuxedo, in Ironforge?", next = "tuxedo" },
         { text = "What do you make of dwarven dress?", next = "dwarves" },
-        { text = "Why Outfitter, and not just Eric?", next = "name" },
+        { text = "Is there a story behind 'Outfitter' Eric?", next = "name" },
         { text = "What should a well-dressed adventurer own?", next = "own" },
         { text = "Who in Ironforge dresses best?", next = "d0_best" },
         { text = "Your collar is very precisely pressed.", next = "d0_collar" },
@@ -6752,7 +6752,7 @@ P:NPC {
       lines = { { id = "d0co_default", text = "Thank you for noticing! A collar is the first thing anyone sees after your face, and a limp one says you've given up. I press mine with a little iron heated on the Forge rail, which the smiths find very funny." } },
       choices = {
         { text = "Do the smiths tease you?", next = "d0_collar_smiths" },
-        { text = "Gnomeregan's promenade was full of pressed collars.", next = "BACK", when = { race = "Gnome" }, reply = "It was, and I weep a little whenever I think of it. One day we'll press our collars there again." },
+        { text = "Gnomeregan's promenade was full of pressed collars.", next = "BACK", when = { race = "Gnome" }, reply = "Oh, wasn't it, and I weep a little whenever I think of it. One day we'll press our collars there again." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -6872,7 +6872,7 @@ P:NPC {
         { text = "An armorsmith should test every piece before it leaves the forge.", next = "BACK", reply = "Aye, every piece, for the day ye skip it is the day someone dies in yer plate.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Skip the testing. A good look is enough for most buyers.", next = "BACK", reply = "A good look never stopped an axe, an' I'll no' send out armour on a good look alone.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you can.", next = "BUSINESS" },
-        { text = "Why armour, and not weapons?", next = "why" },
+        { text = "You chose armour over weapons?", next = "why" },
         { text = "What makes a breastplate good?", next = "plate" },
         { text = "You and Ironus stand at the same anvil.", next = "ironus" },
         { text = "What do you ask of an apprentice?", next = "apprentice" },
@@ -6995,7 +6995,7 @@ P:NPC {
         { id = "w2_proud_l0", text = "A plain short sword, made for no one, after a hundred that I melted down. It had no ornament, no edge-runes, and it rang true when I struck it. I kept it, and it hangs over my door. I've made finer since, but none I loved more." },
       },
       choices = {
-        { text = "Why did you melt the hundred?", next = "w2_proud_melt" },
+        { text = "You melted down all hundred swords?", next = "w2_proud_melt" },
         { text = "A plain sword is a fine first pride.", next = "BACK" },
       },
     },
@@ -7085,7 +7085,7 @@ P:NPC {
       big = true,
       lines = { { id = "gs_default", text = "That is what I tell myself. I also know that every blade I make will outlast the cause it was made for, and be picked up by someone I would not have chosen. Should a smith answer for that?" } },
       choices = {
-        { text = "Yes. You should mind who you arm.", next = "BACK", reply = "I think so too. It is why I teach few, and slowly.", fx = { align = { honor = 1 } } },
+        { text = "Yes. You should mind who you arm.", next = "BACK", reply = "Hm. It is why I teach few, and slowly.", fx = { align = { honor = 1 } } },
         { text = "No. The hand that swings it answers, not yours.", next = "BACK", reply = "That is the comfortable view, and it may even be the true one. Thank you.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -7339,7 +7339,7 @@ P:NPC {
       },
       choices = {
         { text = "Dignity's for the living. I'll learn it.", next = "BACK", reply = "Ha! Well said. I'll steal that, if ye don't mind.", fx = { align = { honor = -1 } } },
-        { text = "I'd rather die on my feet than play dead.", next = "BACK", reply = "Spoken like a warrior, an' they've a hall o' their own across the way, but I'll respect it.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather die on my feet than play dead.", next = "BACK", reply = "The warriors have a hall o' their own across the way for that, but I'll respect it.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -7538,7 +7538,7 @@ P:NPC {
       },
     },
     boar = {
-      lines = { { id = "bo_default", text = "I do, an' she deserves it. It's a fine boar, I'll grant her, an' it would follow her intae a volcano. But it ate my left boot last Winter Veil, an' she said the boot must have provoked it." } },
+      lines = { { id = "bo_default", text = "Every chance I get, an' she deserves it. It's a fine boar, I'll grant her, an' it would follow her intae a volcano. But it ate my left boot last Winter Veil, an' she said the boot must have provoked it." } },
       choices = { { text = "Did the boot provoke it?", next = "BACK", reply = "It was sittin' there bein' leather. That's all the provocation a boar wants.", fx = { trait = { witty = 1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     rule = {
@@ -7635,7 +7635,7 @@ P:NPC {
         { text = "What's the first thing you teach?", next = "first" },
         { text = "How did you come to work for Hulfdan?", next = "d0_hulfdan" },
         { text = "You keep glancing at the ceiling vents.", next = "d0_vents" },
-        { text = "Why do you say good morning to everyone?", next = "w2_morning" },
+        { text = "You greet everyone in the cavern. Isn't that risky for a rogue?", next = "w2_morning" },
         { text = "Goodbye, Fenthwick.", next = "END" },
       },
     },
@@ -7957,7 +7957,7 @@ P:NPC {
       },
       choices = {
         { text = "Train me.", next = "BUSINESS" },
-        { text = "Why do you teach frost first?", next = "frost" },
+        { text = "Frost is the first thing you teach?", next = "frost" },
         { text = "You were there when Gnomeregan fell.", next = "fell" },
         { text = "What do you make of Nittlebur's lectures?", next = "nittlebur" },
         { text = "What should a mage carry besides spells?", next = "carry" },
@@ -8118,10 +8118,10 @@ P:NPC {
     },
     devices_measure = {
       big = true,
-      lines = { { id = "dm_default", text = "I think so! Nittlebur says some things ought to stay a mystery, and that a mage who trusts a dial stops trusting his own sense. I say a mystery is only a thing nobody has built the right gauge for yet." } },
+      lines = { { id = "dm_default", text = "Of course! Nittlebur says some things ought to stay a mystery, and that a mage who trusts a dial stops trusting his own sense. I say a mystery is only a thing nobody has built the right gauge for yet." } },
       choices = {
         { text = "Measure it all. Ignorance never saved anyone.", next = "BACK", reply = "That's the spirit! I'll put you down for a turn on the big dial.", fx = { align = { order = -1 } } },
-        { text = "Nittlebur's right. Some arts shouldn't be reduced to dials.", next = "BACK", reply = "Hm. Bink says the same, and she's usually right, which is very annoying.", fx = { align = { order = 1 } } },
+        { text = "Nittlebur's right. Some arts shouldn't be reduced to dials.", next = "BACK", reply = "Hm. Nittlebur would be delighted to hear it, so please don't tell him.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -8203,12 +8203,12 @@ P:NPC {
       },
       choices = {
         { text = "A warlock should be honest about what they summon and why.", next = "BACK", reply = "Honest, yes, and careful, because the guards here hang first and ask about circles afterwards.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Keep your demons secret. The less anyone knows, the better.", next = "BACK", reply = "You'll be the warlock everyone suspects, and in Ironforge that's a very short career.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Keep your demons secret. The less anyone knows, the better.", next = "BACK", reply = "Secret warlocks are the ones everyone suspects, and in Ironforge that's a very short career.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS" },
         { text = "Teach me something the trainers' books leave out.", next = "shards", when = { class = "WARLOCK" } },
         { text = "How do I banish a demon that isn't mine?", next = "banish", when = { class = "WARLOCK", minLevel = 28 } },
         { text = "I'm ready for the Inferno and the Ritual of Doom.", next = "doom", when = { class = "WARLOCK", minLevel = 50 } },
-        { text = "Why would a gnome become a warlock?", next = "why" },
+        { text = "How does a gnome end up a warlock?", next = "why" },
         { text = "How does Ironforge permit this?", next = "permit" },
         { text = "You make it sound like engineering.", next = "mistake" },
         { text = "What do you make your students practise most?", next = "practise" },
@@ -8445,7 +8445,7 @@ P:NPC {
       choices = { { text = "Thank you, Thistleheart.", next = "BACK", fx = { affinity = 1 } } },
     },
     void = {
-      lines = { { id = "vd_default", text = "Everyone says so at first. A voidwalker doesn't steal your strength, but holding it in this world is like holding a door shut against a draught all day, and your body notices before your mind does." } },
+      lines = { { id = "vd_default", text = "It would. A voidwalker doesn't steal your strength, but holding it in this world is like holding a door shut against a draught all day, and your body notices before your mind does." } },
       choices = {
         { text = "Does it get easier?", next = "void2" },
         { text = "I'll eat more, then.", next = "BACK", reply = "Do, and sleep more, which my students always think is the less important half." },
@@ -8611,7 +8611,7 @@ P:NPC {
     dread2 = {
       lines = { { id = "dr2_default", text = "From a demon lord of the Nether, by way of a ritual in the ruins of Dire Maul, and you'll want friends you trust with you, because you'll be standing in a circle while things try very hard to break it. Mor'zul will explain the rest, at great length, and his imp Gorzeeki will interrupt him throughout." } },
       choices = {
-        { text = "That sounds worth the trouble.", next = "BACK", reply = "It is, and the look on a paladin's face when you ride past is worth a fair bit too." },
+        { text = "That sounds worth the trouble.", next = "BACK", reply = "Every copper of it, and the look on a paladin's face when you ride past is worth a fair bit too." },
         { text = "I'll gather my friends first.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },

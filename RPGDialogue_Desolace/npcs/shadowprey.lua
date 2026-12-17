@@ -167,7 +167,7 @@ P:NPC {
     secret = {
       lines = { { id = "se_default", text = "I'll let you in on a little secret, mon, but keep it between us. Deep in the water there be bubbly cracks in the sand, and you can breathe at them as long as you like." } },
       choices = {
-        { text = "Why keep it secret?", next = "secret_why" },
+        { text = "Surely telling one fisher wouldn't hurt?", next = "secret_why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

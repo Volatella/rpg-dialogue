@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help you trace it to its source.", next = "BACK", reply = "Follow it far enough and you may find the Blackwood furbolgs at the end of the trail. Tread carefully, for fel spreads to whoever handles it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fel or arcane, I'd still want to study it.", next = "BACK", reply = "Study it from a distance, mage, and with a great deal of care. Fel has a way of studying you back.", fx = { align = { light = -1 } } },
-        { text = "Why do you need them alive?", next = "alive" },
+        { text = "What good are they to you alive?", next = "alive" },
       },
     },
     xapriest = {
@@ -103,7 +103,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Fel moss grows thick near the Blackwood camps, and the furbolgs there have gone the same way the bears are going. My cubs have backed into their pens at the sight of your servant, so leave it here when you go, because I need a sick bear brought to me alive, not torn apart by a demon." },
       },
       choices = {
-        { text = "The bears deserve a cure, not a blade.", next = "BACK", reply = "Spoken like one who knows what fel does to a living thing. I will not ask how you came to know it.", fx = { align = { light = 1 } } },
+        { text = "The bears deserve a cure, not a blade.", next = "BACK", reply = "You know what fel does to a living thing, then. I will not ask how you came to know it.", fx = { align = { light = 1 } } },
         { text = "A sickness is a sickness. Put the poor beasts down.", next = "BACK", reply = "A sickness can be cured, if someone cares enough to try. I would rather try than give up.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "Then whoever poisoned them should answer for it.", next = "BACK", reply = "If we ever find them, they will, and I will not stand in the Sentinels' way. Until then I tend what I can.", fx = { align = { order = 1 } } },
-        { text = "Heal the bears first. Blame can wait.", next = "BACK", reply = "Spoken like a druid. Yes, the bears first, always, and the hunting of satyrs to those with the stomach for it.", fx = { align = { order = -1 } } },
+        { text = "Heal the bears first. Blame can wait.", next = "BACK", reply = "Yes, the bears first, always, and the hunting of satyrs to those with the stomach for it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -153,7 +153,7 @@ P:NPC {
       choices = {
         { text = "If the furbolgs were poisoned, could the bears have been too?", next = "dd_blackwood", when = { questDone = TODO_QUEST("The Blackwood Corrupted") } },
         { text = "What's making the bears mad?", next = "cause" },
-        { text = "Why take a bear alive?", next = "alive" },
+        { text = "You want to take a bear alive?", next = "alive" },
         { text = "Is anyone else in Auberdine chasing this sickness?", next = "terenthis_t" },
         { text = "I've felt that sour note in bear form myself.", next = "druid_th", when = { class = "DRUID" } },
         { text = "What waits for me at the Moonkin Stone?", next = "d_luna", when = { class = "DRUID", minLevel = 10, maxLevel = 20 } },
@@ -189,7 +189,7 @@ P:NPC {
       lines = { { id = "dr_abolish", text = "It would ease the poison in one bear for a while, and I have tried it, but this sickness is more than poison. It is in the water and the moss and in something deeper that I cannot name yet, and a spell cannot mend a whole shore one bear at a time." } },
       choices = {
         { text = "Then I'll cure every bear I meet, one by one.", next = "BACK", reply = "As stubborn as I am, and the bears are lucky in both of us. Come and tell me which ones you reach.", fx = { affinity = 1, align = { light = 1 }, opinion = { druids = "admire" } } },
-        { text = "Then the sickest should be put down quickly.", next = "BACK", reply = "I have said the same, on the bad nights, and it shames me every time. Do it cleanly, if you must.", fx = { align = { light = -1 } } },
+        { text = "Then the sickest should be put down quickly.", next = "BACK", reply = "Those words have crossed my mind on the bad nights, and they shame me every time. Do it cleanly, if you must.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -232,7 +232,7 @@ P:NPC {
     },
     alive2 = {
       lines = {
-        { id = "a2_default", text = "It is, a little, and I do not pretend otherwise. But one bear in a cage for a season may spare a hundred bears in the hills, and I sit with it every evening so it is not alone." },
+        { id = "a2_default", text = "A little, and I do not pretend otherwise. But one bear in a cage for a season may spare a hundred bears in the hills, and I sit with it every evening so it is not alone." },
       },
       choices = {
         { text = "One suffering for a hundred is a fair bargain.", next = "BACK", reply = "It is a fair bargain, and a cruel one, and I hate myself a little for making it. The bear will be cared for.", fx = { align = { light = -1 } } },
@@ -372,7 +372,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Herbs and linen, mostly, and more clean water than you would think, because every sick creature they bring back to the village has to be washed and fed. I keep a careful tally, since the Circle asks for more each month and Darnassus sends less." } },
       choices = {
-        { text = "Keep your tally. Fair shares keep a village alive.", next = "BACK", reply = "They do, and I am glad someone understands it. You'd be amazed how many travellers think my crates refill themselves.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep your tally. Fair shares keep a village alive.", next = "BACK", reply = "Someone understands it, at last. You'd be amazed how many travellers think my crates refill themselves.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The sick need what they need. Give it without counting.", next = "BACK", reply = "I wish I could, druid, but the stores run out faster than you would think. I give what I can.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -424,7 +424,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Always, for linen and salves go out with every patrol and come back stained or not at all. If you have the gift of healing, spend it here before you spend it in the woods, because the Sentinels are what holds this coast." } },
       choices = {
         { text = "Then I'll tend the patrols before I go anywhere.", next = "BACK", reply = "Then I will tell the patrols you are coming, priest. Half of them have been binding their own wounds with sailcloth.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I've my own road. The Sentinels manage without me.", next = "BACK", reply = "They do, after a fashion, and they will go on managing. I only wish they did not have to.", fx = { align = { light = -1 } } },
+        { text = "I've my own road. The Sentinels manage without me.", next = "BACK", reply = "After a fashion, and they will go on managing. I only wish they did not have to.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -524,7 +524,7 @@ P:NPC {
         { id = "s_default", text = "A cult of warlocks, holed up in the Tower of Althalaxx out in the hills. Balthule Shadowstrike watches them for Delgren, and Feero Ironhand carries word between his camp and ours." },
       },
       choices = {
-        { text = "Why here, of all places?", next = "strand2" },
+        { text = "What drew the cult to Darkshore, of all places?", next = "strand2" },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "dark_strand" } } },
       },
     },
@@ -653,7 +653,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They are restless, yes, because something on this coast unsettles them. Perhaps your spirits could calm them." } },
       choices = {
         { text = "Then I will help calm them, Caylais.", next = "BACK", reply = "Thank you, shaman. They have been restless for weeks, and two of them have stopped eating.", fx = { align = { order = 1 } } },
-        { text = "Restless birds fly faster.", next = "BACK", reply = "They do, but they also throw riders, and I would rather they were calm. Help me, if you can.", fx = { align = { order = -1 } } },
+        { text = "Restless birds fly faster.", next = "BACK", reply = "Faster, but they also throw riders, and I would rather they were calm. Help me, if you can.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

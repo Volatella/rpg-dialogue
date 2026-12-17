@@ -68,7 +68,7 @@ P:NPC {
         { text = "Who is Lord Vyletongue?", next = "vyletongue" },
         { text = "How did you escape?", next = "escape" },
         { text = "What is the scepter?", next = "scepter" },
-        { text = "Why did your brother come here?", next = "zaetar" },
+        { text = "What was your brother looking for here?", next = "zaetar" },
         { text = "What would you have me do?", next = "BUSINESS" },
         { text = "The Dream itself must grieve for this place.", next = "dream", when = { class = "DRUID" } },
         { text = "Your father Remulos must be told of this.", next = "remulos", when = { race = "NightElf" } },
@@ -197,7 +197,7 @@ P:NPC {
     },
     dream = {
       lines = {
-        { id = "dream_d", text = "It does, and those of us who are children of the grove can hear it. Where Zaetar lies, the Dream has gone thin and sour, like fruit left on the stone, and I cannot bear to listen there for long." },
+        { id = "dream_d", text = "Those of us who are children of the grove can hear it grieve. Where Zaetar lies, the Dream has gone thin and sour, like fruit left on the stone, and I cannot bear to listen there for long." },
       },
       choices = {
         { text = "Then I'll listen for you, while I'm within.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

@@ -91,7 +91,7 @@ P:NPC {
         { id = "h_again2", text = "I can tally the master's catch and hear you out at the same time, and I'll not lose count." },
       },
       choices = {
-        { text = "Why buy the losers' fish?", next = "buy" },
+        { text = "You buy the losers' fish?", next = "buy" },
         { text = "What's it like working for Riggle?", next = "boss" },
         { text = "You sound like you want his job.", next = "job" },
         { text = "Who cheats worst on contest day?", next = "cheats" },
@@ -178,7 +178,7 @@ P:NPC {
     x7_hex2 = {
       lines = { { id = "x7_hex2_l", text = "A bundle of feathers and bone hangs at every landing, and when one of Hakkar's people passes, de feathers turn black by mornin'. Two turned last moon, {class}, and Falthir smelled de blood on de wind de same night." } },
       choices = {
-        { text = "Then the isle is watched.", next = "BACK", reply = "It is, and it watches back. Dat is what charms are for." },
+        { text = "Then the isle is watched.", next = "BACK", reply = "Watched, and it watches back. Dat is what charms are for." },
         { text = "I had something else on my mind, Maywiki.", next = "BACK" },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the spirits say of Zul'Gurub?", next = "spirits" },
-        { text = "Why do the Zandalar trust outsiders?", next = "outsiders" },
+        { text = "Do the Zandalar really trust outsiders?", next = "outsiders" },
         { text = "What do you ask of my kind?", next = "ask", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "Tell me of Zuldazar.", next = "zuldazar" },
         { text = "The elements here are troubled.", next = "elements", when = { class = "SHAMAN" } },

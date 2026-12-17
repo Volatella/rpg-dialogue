@@ -73,10 +73,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Short of feeding ye, what can I do for ye?" },
-        { id = "h_again2", text = "Anything else? I've time, aye, for there's not much to hammer without metal." },
+        { id = "h_again2", text = "I've time, aye, for there's not much to hammer without metal." },
       },
       choices = {
-        { text = "Why did you leave the dig in such a hurry?", next = "dig" },
+        { text = "You left the dig in an awful hurry. What happened?", next = "dig" },
         { text = "Who is Feranor Steeltoe?", next = "feranor" },
         { text = "This camp looks short of nearly everything.", next = "needs" },
         { text = "What do you make of the Badlands?", next = "land" },
@@ -165,7 +165,7 @@ P:NPC {
         { id = "ne_default", text = "Food first, then metal, then salt, in that order, and a letter from Ironforge if anyone ever thinks to write one. The ogres have the first two, and I've no idea where the third went." },
       },
       choices = {
-        { text = "Why do you need salt?", next = "needs_salt" },
+        { text = "What do you need salt for?", next = "needs_salt" },
         { text = "What would you build, with enough metal?", next = "needs_build" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

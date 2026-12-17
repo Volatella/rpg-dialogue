@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "What are your students listening for?", next = "be_listen" },
         { text = "Train me.", next = "BUSINESS", when = { class = "PRIEST" } },
-        { text = "Why test the Light, if we serve the shadow?", next = "test" },
+        { text = "We serve the shadow. What's the use of testing the Light?", next = "test" },
         { text = "Who is Deathguard Kel?", next = "kel" },
         { text = "Does the Light still answer the dead?", next = "light" },
         { text = "What is the Forgotten Shadow?", next = "shadow" },
@@ -149,7 +149,7 @@ P:NPC {
 
     light = {
       lines = {
-        { id = "l_default", text = "It does, though it stings us to call it, and some can't bear the sting. The Light doesn't seem to ask whether the hand reaching for it is warm or cold, and I find that more interesting than the priests of Lordaeron ever did." },
+        { id = "l_default", text = "Grudgingly, and it stings us to call it, and some can't bear the sting. The Light doesn't seem to ask whether the hand reaching for it is warm or cold, and I find that more interesting than the priests of Lordaeron ever did." },
         { id = "l_scourge", when = { race = "Scourge", class = "PRIEST" }, text = "You know it does, because you've felt it burn in your hands when you heal. The Light doesn't ask whether the hand is warm or cold, only whether it's willing to bear the pain." },
       },
       choices = {
@@ -240,7 +240,7 @@ P:NPC {
       lines = { { id = "pu_default", text = "They have, and I point to each one with pride. That long scorch is a girl from Deathknell who had never held a flame before, and the round one is a clerk who sneezed halfway through the incantation, and both of them are in the Undercity now, doing well." } },
       choices = {
         { text = "A mage should never use his art to cheat the unlearned.", next = "BACK", reply = "No, that's how Dalaran's lot behaved, and look where their wisdom got Lordaeron. You're better than them.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Magic is power. Use it to take what the weak can't keep.", next = "BACK", reply = "Spoken like a Kirin Tor archmage, and I mean that as an insult. Get out of my sight for a while.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Magic is power. Use it to take what the weak can't keep.", next = "BACK", reply = "That's a Kirin Tor archmage talking, and I mean that as an insult. Get out of my sight for a while.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What does Renee say about her ceiling?", next = "pupils2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -281,7 +281,7 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll", class = "MAGE" }, text = "A troll mage, and I'm told your people's magic is mostly whispers and bones. Let me show you what a Lordaeron education can do, and you can tell me which you prefer." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm happy to talk; it's the listening I've trouble with." },
+        { id = "h_again", text = "I'm happy to talk; it's the listening I've trouble with." },
         { id = "h_again2", text = "The fire's warm, or so they tell me." },
         { id = "h_again3", text = "I've a lesson in an hour, and until then I am entirely yours." },
       },
@@ -377,7 +377,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dalaran = {
-      lines = { { id = "d_default", text = "I think they sat behind their walls arguing about protocol while Kel'Thuzad walked out of their halls with the plague in his pocket. Then they sent mages to Ambermill in Silverpine to guard a ruin, which tells you everything about their priorities." } },
+      lines = { { id = "d_default", text = "Dalaran sat behind its walls arguing about protocol while Kel'Thuzad walked out of its halls with the plague in his pocket. Then they sent mages to Ambermill in Silverpine to guard a ruin, which tells you everything about their priorities." } },
       choices = {
         { text = "They suffered too, Cain.", next = "dalaran_stance" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -615,7 +615,7 @@ P:NPC {
         { text = "Teach me herbalism.", next = "BUSINESS" },
         { text = "What grows in Tirisfal?", next = "grows" },
         { text = "Do the apothecaries buy from you?", next = "apoth" },
-        { text = "Why herbs, for one of the dead?", next = "why" },
+        { text = "What draws one of the dead to herbs?", next = "why" },
         { text = "Do you keep a garden of your own?", next = "garden" },
         { text = "What's the first thing an herbalist learns?", next = "lesson" },
         { text = "Here. Smell my satchel and tell me what's off.", next = "xherb", when = { profession = "Herbalism" } },

@@ -43,12 +43,12 @@ P:NPC {
         { id = "h_lock_old", when = { class = "WARLOCK", minLevel = 10 }, text = "You've outgrown Deathknell, by the look of you, and yet here you are with my little graveyard of books. If you're after anything bigger than an imp, Brill and the Undercity have the shelves for it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask quickly, before he finds my ink again." },
+        { id = "h_again", text = "Quickly, before he finds my ink again." },
         { id = "h_again2", text = "He's asleep, more or less, and I'd like to enjoy it, so ask softly." },
       },
       choices = {
         { text = "A warlock should keep his bargains, even with an imp.", next = "BACK", reply = "You should, or the imp remembers, and an imp with a grudge is the worst kind of houseguest.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Promise the demon anything. You never have to deliver.", next = "BACK", reply = "You'll learn otherwise, and the lesson will bite. Mine certainly did, and he still sulks about it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Promise the demon anything. You never have to deliver.", next = "BACK", reply = "Break a promise to a demon and the lesson bites. Mine certainly did, and he still sulks about it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach my demon something new. It's grown restless.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "My imp won't listen to a word I say.", next = "xwarlock", when = { class = "WARLOCK" } },
         { text = "What should I expect from my first imp?", next = "firstimp", when = { class = "WARLOCK", maxLevel = 12 } },
@@ -240,10 +240,10 @@ P:NPC {
         { id = "h_default", key = true, text = "Archibald Kava, cloth and leather, for those who woke in the Deathknell graves with nothing but a burial shroud. You've moved on from the shroud, I see, and I've something better if you have the coin." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've seams to finish, and these risen keep splitting them." },
+        { id = "h_again", text = "I've seams to finish, and these risen keep splitting them." },
       },
       choices = {
-        { text = "A tailor should say where his cloth came from, Scarlet or not.", next = "BACK", reply = "I do, and I unpick the red myself. Folk deserve to know they're wearing a dead Crusader's coat.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A tailor should say where his cloth came from, Scarlet or not.", next = "BACK", reply = "Always, and I unpick the red myself. Folk deserve to know they're wearing a dead Crusader's coat.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Leave the red on and sell the coats as disguises. They'd pay more.", next = "BACK", reply = "They would, and then the Deathguard would hang them for spies, and me beside them. No, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armor.", next = "BUSINESS" },
         { text = "Where do your clothes come from?", next = "source" },
@@ -304,7 +304,7 @@ P:NPC {
     },
     shroud3 = {
       big = true,
-      lines = { { id = "s3_default", text = "It is, and there are two schools of thought among the risen. Some say keep the shroud and never forget what was done to us, and some say burn it and never look back. Which school are you?" } },
+      lines = { { id = "s3_default", text = "One way, and there are two schools of thought among the risen. Some say keep the shroud and never forget what was done to us, and some say burn it and never look back. Which school are you?" } },
       choices = {
         { text = "Keep it. Never forget what was done to us.", next = "BACK", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn it. What's past is past.", next = "BACK", fx = { align = { order = -1 } } },

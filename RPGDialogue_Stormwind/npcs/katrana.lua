@@ -456,7 +456,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "What do I make of you? I think you're strong, darling, and the strong are the only people in this kingdom who interest me in the least." },
-      { id = "rg_2", text = "I think you're rather more than the usual sort who wanders into the Keep with mud on their boots. I've been watching you, little one, and I so rarely trouble to watch anyone." },
+      { id = "rg_2", text = "You're rather more than the usual sort who wanders into the Keep with mud on their boots. I've been watching you, little one, and I so rarely trouble to watch anyone." },
       { id = "rg_power", when = { minLevel = 50 }, text = "You've grown remarkably formidable, haven't you? Most heroes are spent by now, and you seem to be only beginning, which I find quite fascinating." },
       { id = "rg_honor", when = { alignment = { axis = "honor", max = -30 } }, text = "You know that the truth is merely the first draft of a story, darling, to be improved upon. We understand one another, I think, better than either of us would say at council." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "You're one of the Light's earnest little lanterns, aren't you? It's terribly sweet, and I find I can forgive it in you, which surprises me more than it should you." },
@@ -510,7 +510,7 @@ P:NPC {
       { id = "am_rival", when = { grudge = "rival" }, text = "Stop running errands for the City Architect, little one. A sensible person knows which side of the Keep the bread is buttered on." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a little hero with a borrowed sword, darling, and the world is full of those. They end up as statues or as bones, and rarely as statues." },
+      { id = "sp1", text = "A little hero with a borrowed sword, darling, that's all you are, and the world is full of those. They end up as statues or as bones, and rarely as statues." },
       { id = "sp_wronged", when = { grudge = { worst = "wronged" } }, text = "I think you are exactly the sort of creature this kingdom used to keep in kennels. Do run along before I remember the way to them." },
     },
     _gated = {

@@ -74,11 +74,11 @@ P:NPC {
       choices = { { text = "Let me ask you something else.", next = "BACK" } },
     },
     op_jaina_4 = {
-      lines = { { id = "op_jaina_r4", text = "They do, and Magni has never let me forget it. If it comes to war again, I'll want every dwarf who feels as you do on the wall beside me." } },
+      lines = { { id = "op_jaina_r4", text = "Magni has never let me forget it. If it comes to war again, I'll want every dwarf who feels as you do on the wall beside me." } },
       choices = { { text = "Let me ask you something else.", next = "BACK" } },
     },
     op_jaina_5 = {
-      lines = { { id = "op_jaina_r5", text = "It does, and Uther said the same when they filled the camps after the war. He was a better man than most of us, and I try to remember him when the nobles shout." } },
+      lines = { { id = "op_jaina_r5", text = "Uther said the same when they filled the camps after the war. He was a better man than most of us, and I try to remember him when the nobles shout." } },
       choices = { { text = "Let me ask you something else.", next = "BACK" } },
     },
     xpt_bolvar = {
@@ -129,7 +129,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "It does, so long as I hold this seat, though the House of Nobles asks what the Alliance owes a people it barely knows. Darnassus answered when we called, and I mean to answer when they do." } },
+      lines = { { id = "xdruid_default", text = "So long as I hold this seat, though the House of Nobles asks what the Alliance owes a people it barely knows. Darnassus answered when we called, and I mean to answer when they do." } },
       choices = {
         { text = "Then I'll hold you to it, Highlord, and so will my people.", next = "BACK", reply = "Do, and I'll be glad of it. A promise that nobody holds you to is only a pleasant sound in a council chamber.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My people stood alone for ages. We need nobody's oath.", next = "BACK", reply = "I know, and I respect it, and I'll keep my oath all the same. Darnassus may never need us, but it will never find us absent.", fx = { align = { honor = -1 } } },
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Alliance carries its share, or we let it go.", next = "BACK",
-          reply = "Gilneas and Stromgarde said the same, and look where it left them, alone behind their walls. I'll not have Stormwind join them, but I hear the anger, and it's honest.",
+          reply = "That's how Gilneas and Stromgarde talked, and look where it left them, alone behind their walls. I'll not have Stormwind join them, but I hear the anger, and it's honest.",
           fx = { align = { order = -1 } } },
         { text = "We hold the Alliance together because nobody else will.", next = "BACK",
           reply = "That's the hard truth of it, and I'm glad to hear a citizen say it without being ordered to. Some nights it's the only reason I sleep.",
@@ -332,7 +332,7 @@ P:NPC {
         { text = "I speak to the spirits of the earth, Highlord.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "Do you trust SI:7's methods, Highlord?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Where would a hunter serve the kingdom best, Highlord?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why does the crown tolerate what gathers beneath the Lamb, Highlord?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "The crown tolerates what gathers beneath the Lamb, Highlord?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you ever find time to pray, Highlord?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you miss the field, Highlord?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does Stormwind truly mean to stand by the night elves, Highlord?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -403,7 +403,7 @@ P:NPC {
       },
       choices = {
         { text = "Then send them help.", next = "help", fx = { opinion = { westfall = "abandoned" }, align = { honor = 1 } } },
-        { text = "Patience is wise, Highlord, however much it chafes.", next = "BACK", reply = "It is, so my councillors keep telling me, and I know a kingdom cannot spend what it does not have. Still, patience comes easier in a palace than on a burning farm, and I try never to forget that.", fx = { opinion = { westfall = "patience" }, affinity = 1, align = { order = 1 } } },
+        { text = "Patience is wise, Highlord, however much it chafes.", next = "BACK", reply = "So my councillors keep telling me, and I know a kingdom cannot spend what it does not have. Still, patience comes easier in a palace than on a burning farm, and I try never to forget that.", fx = { opinion = { westfall = "patience" }, affinity = 1, align = { order = 1 } } },
       },
     },
     help = {
@@ -576,7 +576,7 @@ P:NPC {
     dalaran_doors = {
       lines = { { id = "dd_default", text = "Perhaps. They opened them once, to the Scourge, without meaning to, and I can't blame them for being careful now. Can you?" } },
       choices = {
-        { text = "Caution is how a kingdom survives.", next = "BACK", reply = "It is, and I learned that the hard way at Lordaeron. Dalaran has earned its caution.", fx = { align = { order = 1 } } },
+        { text = "Caution is how a kingdom survives.", next = "BACK", reply = "I learned that the hard way at Lordaeron. Dalaran has earned its caution.", fx = { align = { order = 1 } } },
         { text = "Caution is how a kingdom dwindles.", next = "BACK", reply = "Sometimes, and I fear for theirs. But better a smaller Dalaran than another Scourge in its halls.", fx = { align = { order = -1 } } },
       },
     },
@@ -639,7 +639,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the sort of {class} the Alliance was built on, in the days before it was all treaties and tariffs. You do the work in front of you and don't wait to be thanked." },
+      { id = "rg_1", text = "You're the sort of {class} the Alliance was built on, in the days before it was all treaties and tariffs. You do the work in front of you and don't wait to be thanked." },
       { id = "rg_2", text = "I spend my days among men who speak a great deal and do little, so you'll forgive me if I find you a relief. You've never once asked me for anything you hadn't earned." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done this city more good than half the lords who sit in the Keep, and I've seen the reports to prove it. I don't forget that, {name}." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is on you, plain as dawn on a shield. I knew men like that in the Silver Hand, and I trusted every one of them with my life." },

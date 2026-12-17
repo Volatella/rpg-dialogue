@@ -74,7 +74,7 @@ P:NPC {
       },
       choices = {
         { text = "They eat their enemies?", next = "eat" },
-        { text = "Why does he matter now?", next = "why_now" },
+        { text = "He matters now? How so?", next = "why_now" },
         { text = "How do I kill him?", next = "kill" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -247,11 +247,11 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "A tauren. Your bones are magnificent, do you know that? I set a brave's thigh last week, and it was like mending a tree trunk." },
       },
       again = {
-        { id = "h_again", text = "Anything else? My patients are waiting, though not patiently." },
+        { id = "h_again", text = "My patients are waiting, though not patiently. Quickly, then." },
         { id = "h_again2", text = "I've nowhere to be; I've been dead for years. Whatever you like." },
       },
       choices = {
-        { text = "Why does a Forsaken set bones for orcs?", next = "why" },
+        { text = "How does a Forsaken end up setting bones for orcs?", next = "why" },
         { text = "Do the orcs trust you?", next = "trust" },
         { text = "What's the worst you've seen?", next = "worst" },
         { text = "Can you set your own bones?", next = "own" },
@@ -356,7 +356,7 @@ P:NPC {
     before2 = {
       lines = { { id = "bf2_default", text = "Only the shape of him, and that he was afraid. I think I was telling him it would be all right, which was the last lie I told while I still had a pulse. I've found the dead are rather better at telling the truth." } },
       choices = {
-        { text = "I remember Lordaeron too. It's best left buried.", next = "BACK", reply = "Spoken like one of us. We're the only ones who can say it and mean it.", when = { race = "Scourge" } },
+        { text = "I remember Lordaeron too. It's best left buried.", next = "BACK", reply = "Only the Forsaken can say that and mean it. Welcome among us.", when = { race = "Scourge" } },
         { text = "Let me take this another way, Pallwick.", next = "BACK" },
       },
     },
@@ -411,7 +411,7 @@ P:NPC {
         { id = "h_druid", when = { ["not"] = { questDone = QSU }, class = "DRUID" }, text = "A druid! Maybe you could ask the beasts nicely to leave? No? I didn't think so, but it was worth asking." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Take your time. These beasts below certainly are." },
+        { id = "h_again", text = "Take your time. These beasts below certainly are." },
         { id = "h_again2", text = "Stay if you like. I've got all day. All week, maybe." },
       },
       choices = {
@@ -479,7 +479,7 @@ P:NPC {
         { id = "cl_default", text = "For grazing, and so the next tauren who walks through here doesn't end up where I am. I don't like killing beasts that are only defending their ground, but the herds have to eat. Does that sound wrong to you?" },
       },
       choices = {
-        { text = "The land should be shared. Drive them off, don't slaughter them.", next = "BACK", reply = "My heart says the same, and the Earth Mother would like it better, I think. Drive them east toward Dustwallow, then, and let them keep their lives somewhere the kodo don't graze.", fx = { align = { order = -1 } } },
+        { text = "The land should be shared. Drive them off, don't slaughter them.", next = "BACK", reply = "That sits better with my heart, and with the Earth Mother too. Drive them east toward Dustwallow, then, and let them keep their lives somewhere the kodo don't graze.", fx = { align = { order = -1 } } },
         { text = "The herds come first. The tribe needs that field.", next = "BACK", reply = "You speak like an elder, and they'd agree with you, though it sits heavy on me. The tribe must eat, so I'll clear the field, but I'll thank each beast's spirit as I do.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -919,7 +919,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the tauren healers share their remedies with you?", next = "dh_tauren" },
-        { text = "Why would the Society send you here?", next = "society" },
+        { text = "I'd have thought the Society would keep you in Tirisfal.", next = "society" },
         { text = "What do the caravans need most?", next = "caravans" },
         { text = "You don't seem to like the living much.", next = "living" },
         { text = "Show me your recipes.", next = "BUSINESS" },
@@ -975,7 +975,7 @@ P:NPC {
       big = true,
       lines = { { id = "rp_default", text = "I trust him to do what he likes with whatever I send him. The Society asks for loyalty, and the Horde asks for elixirs, and I sometimes wonder which I'm really out here for. Where would you send the weed, in my place?" } },
       choices = {
-        { text = "To the Society. You're sworn to the Undercity first.", next = "BACK", reply = "Spoken like a good subject. I'll write the letter, eventually, once I've finished my own notes.", fx = { align = { order = 1 } } },
+        { text = "To the Society. You're sworn to the Undercity first.", next = "BACK", reply = "How dutiful. I'll write the letter, eventually, once I've finished my own notes.", fx = { align = { order = 1 } } },
         { text = "Keep it. Some knowledge is safer in one head.", next = "BACK", reply = "Careful, now, that sounds almost like conscience. I'll pretend I didn't hear it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1151,7 +1151,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "He does, and I've chewed on that for years. Some grunts call it wisdom, and some call it weakness. Which is it, to you?" } },
       choices = {
         { text = "Wisdom. Endless war is how we got the demon blood.", next = "BACK", reply = "Hm. You speak like a shaman. Maybe you're right, and maybe that's why he's Warchief and I'm not.", fx = { align = { order = 1 } } },
-        { text = "Weakness. The humans haven't earned peace.", next = "BACK", reply = "My blood says the same. But I follow the Warchief, so I'll keep my hammer for raptors.", fx = { align = { order = -1 } } },
+        { text = "Weakness. The humans haven't earned peace.", next = "BACK", reply = "My blood boils at it too. But I follow the Warchief, so I'll keep my hammer for raptors.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1846,7 +1846,7 @@ P:NPC {
       },
       choices = {
         { text = "You sell to the Alliance too?", next = "both" },
-        { text = "Why set up out here, of all places?", next = "why" },
+        { text = "What brought you out here, of all places?", next = "why" },
         { text = "Let's see the auctions.", next = "BUSINESS" },
         { text = "Tell me about the Bruisers.", next = "bruisers" },
         { text = "What sells best out here?", next = "sells" },
@@ -1893,7 +1893,7 @@ P:NPC {
     sells = {
       lines = { { id = "se_default", text = "Linen, wool, copper bars, anything a fella can make bandages or daggers out of, because everybody out here's either bleedin' or about to. Hides from the Barrens go for a fortune up in Orgrimmar, so I'm the middleman, and the middle's where the money sits." } },
       choices = {
-        { text = "The auction house keeps the trade moving.", next = "BACK", reply = "It does, friend. That's business.", fx = { align = { order = 1 } } },
+        { text = "The auction house keeps the trade moving.", next = "BACK", reply = "Business, friend, pure and simple. Moves my coin too.", fx = { align = { order = 1 } } },
         { text = "Auctioneers are just thieves with a counter.", next = "BACK", reply = "The house takes a little more from you, then.", fx = { align = { order = -1 } } },
         { text = "So you buy low here, sell high there?", next = "sells_deal" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1994,7 +1994,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Steamwheedle Courier, and I carry the camp's letters and parcels for a reasonable fee, which is to say a fee. Your post goes out to anybody's mailbox, and if a parcel blows up on the way, that's covered in the small print, so read the small print." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I got a bag full of somebody's socks to deliver." },
+        { id = "h_again", text = "I got a bag full of somebody's socks to deliver, so make it snappy." },
       },
       choices = {
         { text = "Does anyone ever send you mail?", next = "cm_home" },
@@ -2013,7 +2013,7 @@ P:NPC {
     w5_lost = {
       lines = { { id = "w5_lost_l", text = "Lost? Never. Misplaced, twice. Delivered to the wrong orc, once, and that was the most interesting week of my career. But there's one I've still got in the bag, three months now, for a grunt at Mor'shan who isn't at Mor'shan any more." } },
       choices = {
-        { text = "Why haven't you sent it back?", next = "w5_lost2" },
+        { text = "You still haven't sent it back?", next = "w5_lost2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2040,7 +2040,7 @@ P:NPC {
     tired = {
       lines = { { id = "ti_default", text = "I am, buddy, because the boss says time is money and he means my time and his money. Three runs a day to the Crossroads and back, and I swear the kodo walk slower when I'm in a hurry." } },
       choices = {
-        { text = "The mail keeps the Horde connected.", next = "BACK", reply = "It does, pal. Every letter counts.", fx = { align = { order = 1 } } },
+        { text = "The mail keeps the Horde connected.", next = "BACK", reply = "Connected, and well fed on gossip, pal. Even the letters about socks count.", fx = { align = { order = 1 } } },
         { text = "The mail's too slow to be useful.", next = "BACK", reply = "Then walk it yourself, pal.", fx = { align = { order = -1 } } },
         { text = "You should ask for better pay.", next = "tired_stance" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2066,7 +2066,7 @@ P:NPC {
     boss = {
       lines = { { id = "bo_default", text = "The postmaster down in Ratchet, pal, a goblin with a pocket watch for a heart. He's got a chart on the wall with every run timed to the minute, and if I'm late he docks me, and if I'm early he asks why I didn't take another sack." } },
       choices = {
-        { text = "Why not work for yourself?", next = "boss2" },
+        { text = "Ever thought of working for yourself?", next = "boss2" },
         { text = "Sounds like every goblin boss I've heard of.", next = "boss2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

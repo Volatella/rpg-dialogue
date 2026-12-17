@@ -123,7 +123,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Who went in and who came back, and what they said they saw, even when it makes no sense. Someday somebody in Stormwind will want to know how this wood went wrong, and I mean to have the answer in my book." } },
       choices = {
         { text = "Keep writing. Someone must remember what happened here.", next = "BACK", reply = "I will, as long as I've ink and breath. Someday someone will read it and understand what we went through.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some things are better forgotten, Smitts.", next = "BACK", reply = "They are, for those who can manage it. I can't, so I write it down instead and pour the drinks.", fx = { align = { order = -1 } } },
+        { text = "Some things are better forgotten, Smitts.", next = "BACK", reply = "For those who can manage it. I can't, so I write it down instead and pour the drinks.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away, since nobody's leaving before dawn anyway." },
       },
       choices = {
-        { text = "Why do you stay in Darkshire, with all its dangers?", next = "sm_stay" },
+        { text = "With all its dangers, what keeps you in Darkshire?", next = "sm_stay" },
         { text = "A drink, please.", next = "BUSINESS" },
         { text = "What does this town want to forget?", next = "murders" },
         { text = "Heard anything?", next = "rumors" },
@@ -451,8 +451,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a good listener, friend, and that's the rarest thing that walks through my door. Most folk want to talk at a barkeep; you talk with one." },
-      { id = "rg_2", text = "I think you've got a sharp eye for detail, the kind I'd have liked when I was chasing old cases. You notice what's out of place, and in Duskwood that keeps you alive." },
+      { id = "rg_1", text = "Most folk want to talk at a barkeep, friend; you talk with one, and that's the rarest thing that walks through my door." },
+      { id = "rg_2", text = "That's a sharp eye for detail you've got, the kind I'd have liked when I was chasing old cases. You notice what's out of place, and in Duskwood that keeps you alive." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done this town a dozen good turns and never asked for a free round, which in my trade is practically sainthood. I keep a list, friend, and you're near the top." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "You bring a bit of warmth in with you, friend, and in Duskwood that's no small thing. The regulars sit up straighter when you come in, and they don't do that for the Watch." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "You've a darkness about you, friend, and in a town this close to Raven Hill, folk notice it. I don't hold it against you, but I'd be lying if I said I hadn't noticed too." },
@@ -533,7 +533,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Stand a night with the Watch, and they'll speak for you at the bar. In Darkshire, that's how a name gets mended." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're the kind of tale I'd rather not tell, friend. Drink up and go." },
+      { id = "sp_1", text = "There's a tale in you I'd rather not tell, friend. Drink up and go." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think you'd have done well in Stalvan's day. You've his way of smiling at people you don't care for." },
     },
   },

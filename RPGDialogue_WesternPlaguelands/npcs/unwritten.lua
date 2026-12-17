@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I keep the peace in Caer Darrow, same as every day, though the town's been terribly quiet of late. The Barovs keep to the keep and the folk keep to their houses, and nobody tells a guardsman why." } },
       again = { { id = "h_again", text = "Anything else, traveller? I've my rounds to walk." } },
       choices = {
-        { text = "Lord Barov's law keeps Caer Darrow peaceful. I'll respect it.", next = "BACK", reply = "Spoken like a good guest. Keep to it, and the town will keep you safe.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Lord Barov's law keeps Caer Darrow peaceful. I'll respect it.", next = "BACK", reply = "A good guest, then. Keep to it, and the town will keep you safe.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Barov's laws only protect Barov. I'll do as I please here.", next = "BACK", reply = "In the stocks, traveller, is where you'll do it, and I'll be glad to put you there.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "When did you last see Lord Barov?", next = "xbarov" },
         { text = "What do you do when your shift ends?", next = "xshift" },
@@ -222,7 +222,7 @@ P:NPC {
     cn_aim = {
       lines = { { id = "cna_1", text = "There, at the point where the water darkens, because a boat coming for us would have to round it. I've got the elevation marked on the carriage in chalk, and I've checked that chalk every morning for longer than I care to count." } },
       choices = {
-        { text = "That's a fine line of fire.", next = "BACK", reply = "It is, isn't it? Wasted on an empty lake, but it's fine all the same.", fx = { affinity = 1 } },
+        { text = "That's a fine line of fire.", next = "BACK", reply = "Finest on the island. Wasted on an empty lake, but it's fine all the same.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -701,14 +701,14 @@ P:NPC {
     apothecary = {
       lines = { { id = "a_default", text = "Ingredients, mostly, and they are not particular about where those ingredients were walking yesterday. Master Apothecary Faranell's people are working on something for the Dark Lady, and they'll tell you as much as they think you need." } },
       choices = {
-        { text = "Whatever they brew, the Scourge deserve it.", next = "BACK", reply = "Spoken like one of us. The Society will like you.", fx = { align = { order = -1 } } },
+        { text = "Whatever they brew, the Scourge deserve it.", next = "BACK", reply = "Then you will get along with the Society.", fx = { align = { order = -1 } } },
         { text = "Secret brews make me uneasy.", next = "BACK", reply = "They make me uneasy too, but I keep that between myself and the road.", fx = { align = { order = 1 } } },
       },
     },
     threats = {
       lines = { { id = "t_default", text = "The Scarlet Crusade, chiefly, who think every Forsaken is a ghoul to be burned. The Scourge still wander out of the north fields, and there are wolves and worse in the woods toward Agamand Mills." } },
       choices = {
-        { text = "Why does the Crusade hate you so?", next = "crusade" },
+        { text = "The Crusade really hates you?", next = "crusade" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -721,7 +721,7 @@ P:NPC {
       choices = { { text = "Some habits outlast death. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     graveyard = {
-      lines = { { id = "graveyard_default", text = "It is, and a busy one, which is more than most villages in Lordaeron can say now. The dead here keep shop, brew potions and pour ale, so you may judge for yourself whether that is better or worse." } },
+      lines = { { id = "graveyard_default", text = "A busy one, which is more than most villages in Lordaeron can say now. The dead here keep shop, brew potions and pour ale, so you may judge for yourself whether that is better or worse." } },
       choices = { { text = "Better, I think. Something else.", next = "BACK" } },
     },
   
@@ -817,7 +817,7 @@ P:NPC {
       },
       choices = {
         { text = "No. You did your duty, and the cult did the rest.", next = "BACK", reply = "The Executor tells me the same, more or less. I'd like to believe it on the days it's quiet.", fx = { align = { order = 1 } } },
-        { text = "Yes. Duty doesn't excuse what you put your name to.", next = "BACK", reply = "Hard, but I've said the same to myself. I'll keep standing this post, then, by way of paying it off.", fx = { align = { order = -1 } } },
+        { text = "Yes. Duty doesn't excuse what you put your name to.", next = "BACK", reply = "Hard, but it's nothing I haven't lain awake over. I'll keep standing this post, then, by way of paying it off.", fx = { align = { order = -1 } } },
         { text = "I won't judge that. Let's talk of something else.", next = "BACK" },
       },
     },
@@ -983,7 +983,7 @@ P:NPC {
       },
     },
     ly_feed2 = {
-      lines = { { id = "lyf2_1", text = "They do, and they write down how long each one lasts on it, which tells you what the tonic is really for. Master Faranell's people come down with their ledgers every week, and I've learned to stand well back when they open the vials." } },
+      lines = { { id = "lyf2_1", text = "Nor would I. They write down how long each one lasts, which tells you what the tonic is really for. Master Faranell's people come down with their ledgers every week, and I've learned to stand well back when they open the vials." } },
       choices = {
         { text = "So your cages are their laboratory too.", next = "BACK", reply = "Everything in the Undercity is somebody's laboratory, dear. I just hold the keys." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -991,7 +991,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Lysta Bancroft, and I tend the captives of the War Quarter: humans, ghouls, the odd abomination. When Brother Malach calls, I bring one out for his pupils to fight." } },
-      again = { { id = "h_again", text = "Anything else? My charges get restless if I leave them." } },
+      again = { { id = "h_again", text = "Be quick; my charges get restless if I leave them." } },
       choices = {
         { text = "Who is Brother Malach?", next = "xmalach" },
         { text = "Do the captives ever escape?", next = "xescape" },
@@ -1127,7 +1127,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Meadowrun, an elder, and I stand here because the ancestors wished someone to bear witness to this broken land. Seekers who come to me carry honour from elder to elder through the festival." } },
       again = { { id = "h_again", text = "Child, the dark does not hurry me." }, { id = "h_again2", text = "Your mind is yours to share; the ancestors are listening as well." } },
       choices = {
-        { text = "Why stand in such a cursed place?", next = "why" },
+        { text = "You'd stand vigil in such a cursed place?", next = "why" },
         { text = "I come to honour you, elder.", next = "honour", when = { questActive = TODO_QUEST("Meadowrun the Elder") } },
         { text = "Can this land ever heal?", next = "heal" },
         { text = "I see you're a Kaldorei, like me. Why come so far east?", next = "kaldorei", when = { race = "NightElf" } },
@@ -1278,7 +1278,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he know you keep vigil here?", next = "x3_gandling2" },
-        { text = "Elune's light outlasts any darkmaster, elder.", next = "BACK", when = { race = "NightElf" }, reply = "It does, little sister, but it must be carried in by someone. Remember that, if you ever pass those doors." },
+        { text = "Elune's light outlasts any darkmaster, elder.", next = "BACK", when = { race = "NightElf" }, reply = "Always, little sister, but it must be carried in by someone. Remember that, if you ever pass those doors." },
         { text = "Then someone should cut him down. Something else.", next = "BACK" },
       },
     },
@@ -1298,7 +1298,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Gently, young one; the dead behind these doors do not sleep." } },
       choices = {
-        { text = "Why does your spirit linger here, of all places?", next = "why" },
+        { text = "What holds your spirit here, of all places?", next = "why" },
         { text = "What is the Lunar Festival?", next = "festival" },
         { text = "What happens inside Scholomance?", next = "school" },
         { text = "A priest of the Light can't abide that school.", next = "priest", when = { class = "PRIEST" } },

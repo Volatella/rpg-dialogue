@@ -179,7 +179,7 @@ P:NPC {
         { id = "w_first2_w1", when = { profession = "Herbalism" }, text = "You gather, so you will see it at once. Look at the ring by the well before you go. Those are the cleanest herbs in Felwood." },
       },
       choices = {
-        { text = "Eleven is more than one.", next = "BACK", fx = { align = { order = -1 } }, reply = "It is, and Tenell will agree, after he counts them again." },
+        { text = "Eleven is more than one.", next = "BACK", fx = { align = { order = -1 } }, reply = "Tenell will agree, after he counts them again." },
         { text = "Eleven plants won't save a forest.", next = "BACK", fx = { align = { order = 1 } }, reply = "Not yet. But nothing that saves a forest ever starts larger." },
         { text = "I'd like to talk about something else, Ivy.", next = "BACK" },
       },
@@ -274,7 +274,7 @@ P:NPC {
         { text = "The road must be watched, whatever it costs.", next = "BACK", reply = "It must. Someone has to stand here while the rest of the world forgets.", fx = { align = { order = 1 } } },
         { text = "Watching the road is pointless. Clear out the corruption at its root.", next = "BACK", reply = "Bold words from someone who will be gone tomorrow. I will still be here.", fx = { align = { order = -1 } } },
         { text = "What do you watch for?", next = "watch" },
-        { text = "Why did you check my eyes?", next = "eyes" },
+        { text = "What were you looking for in my eyes?", next = "eyes" },
         { text = "Your sister seems more hopeful than you are.", next = "ivy" },
         { text = "Guarding a garden is a waste of a good bow.", next = "waste" },
         { text = "What should I fear most on the road north?", next = "fear", when = { class = { "HUNTER", "ROGUE", "WARRIOR" } } },
@@ -290,7 +290,7 @@ P:NPC {
         { id = "watch_default", text = "Deadwood furbolgs, who wander south when the madness drives them, and now and then something worse from the ruins. And travellers, who are the greater number, and whom I count." },
       },
       choices = {
-        { text = "Why count the travellers?", next = "watch_count" },
+        { text = "You count the travellers?", next = "watch_count" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -483,7 +483,7 @@ P:NPC {
     },
     glade_small = {
       lines = {
-        { id = "glade_small_default", text = "It is, and it was never meant to be more than that. We are here so that those who fight in Felwood have somewhere to mend, and their beasts as well." },
+        { id = "glade_small_default", text = "Small, and it was never meant to be more than that. We are here so that those who fight in Felwood have somewhere to mend, and their beasts as well." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },

@@ -62,7 +62,7 @@ P:NPC {
     },
     x6_climb3 = {
       lines = {
-        { id = "x6_climb3_l0", text = "Regina says so too. But you're grown, so you're allowed to be sensible, and nobody calls you a scaredy for it. I'll climb it for you, and you can watch." },
+        { id = "x6_climb3_l0", text = "That's allowed, for grown-ups. You're grown, so you can be sensible and nobody calls you a scaredy for it. I'll climb it for you, and you can watch." },
       },
       choices = {
         { text = "No, thank you, Jesse. Stay on the ground.", next = "BACK", reply = "Aw. You sound just like Mum." },
@@ -228,7 +228,7 @@ P:NPC {
     },
     x6_rules3 = {
       lines = {
-        { id = "x6_rules3_l0", text = "Jesse says so, but he only says it about the wind tower. I'll think about it, though, because Brother Glorin said once that rules are for helping people, so a rule that hurts people might be a bad one." },
+        { id = "x6_rules3_l0", text = "Maybe so. I'll think about it, though, because Brother Glorin said once that rules are for helping people, so a rule that hurts people might be a bad one." },
       },
       choices = {
         { text = "That's wise, for anyone your age or mine.", next = "BACK", fx = { affinity = 1 } },
@@ -258,7 +258,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you going to tell your mother?", next = "tell" },
-        { text = "Why don't you climb up after him?", next = "climb" },
+        { text = "Won't you climb up after him?", next = "climb" },
         { text = "Do you like living in the harbor?", next = "harbor" },
         { text = "What do you want to be when you're grown?", next = "ygrown" },
         { text = "Do you ever break the rules?", next = "ybreak" },
@@ -309,10 +309,10 @@ P:NPC {
     },
     yright = {
       lines = {
-        { id = "yregina_yright_d", text = "I think so. Jesse says I was silly, because nobody saw. But I saw, and that's the same thing, isn't it? Mum says rules are for keeping people safe. Jesse says rules are for being broken." },
+        { id = "yregina_yright_d", text = "Yes. Jesse says I was silly, because nobody saw. But I saw, and that's the same thing, isn't it? Mum says rules are for keeping people safe. Jesse says rules are for being broken." },
       },
       choices = {
-        { text = "Rules matter, even when nobody's watching.", next = "BACK", reply = "I think so too! I'll tell Jesse a grown-up agreed with me.", fx = { align = { order = 1 } } },
+        { text = "Rules matter, even when nobody's watching.", next = "BACK", reply = "Yes! I'll tell Jesse a grown-up agreed with me.", fx = { align = { order = 1 } } },
         { text = "Sometimes rules are meant to be broken.", next = "BACK", reply = "Don't tell Jesse you said that. He'll never stop climbing.", fx = { align = { order = -1 } } },
       },
     },
@@ -761,7 +761,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened at the Thandol Span?", next = "span" },
-        { text = "Why couldn't you send word?", next = "word" },
+        { text = "Was there no way to send word?", next = "word" },
         { text = "What are the Dark Irons doing in Dun Modr?", next = "darkiron" },
         { text = "What are the Dark Irons up to in Dun Modr, Roggo?", next = "spirit" },
         { text = "I'm a hunter too. What rifle do you carry?", next = "gt_rifle", when = { class = "HUNTER" } },
@@ -894,7 +894,7 @@ P:NPC {
     },
     ta_scale = {
       lines = {
-        { id = "ta_scale_1", text = "The scholar said the same, and he wouldn't tell me why. I'd not go near that mountain for all the gold in Ironforge, for the dwarves say it's cursed, and the things that fly over it at dusk are no birds I know." },
+        { id = "ta_scale_1", text = "The scholar went quiet when he saw it, and he wouldn't tell me why. I'd not go near that mountain for all the gold in Ironforge, for the dwarves say it's cursed, and the things that fly over it at dusk are no birds I know." },
       },
       choices = {
         { text = "I'll stay well clear of Grim Batol.", next = "BACK", fx = { learn = { "grim_batol" } } },
@@ -996,7 +996,7 @@ P:NPC {
       choices = {
         { text = "What did you make of the human lands?", next = "humans" },
         { text = "How do the people here treat you?", next = "treat" },
-        { text = "Why go home now?", next = "home" },
+        { text = "Is something calling you home now?", next = "home" },
         { text = "What will you do in Darkshore?", next = "yplan" },
         { text = "Did anything here surprise you?", next = "ysurprise" },
         { text = "What do you make of the dwarves?", next = "ydwarves" },

@@ -591,7 +591,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I walk the swamp's edges for the garrison, from the Blasted Lands' red border to the Deadwind Pass. Somebody has to know what's out there before it comes knocking on our gates." } },
-      again = { { id = "h_again", text = "Anything else? I leave at dusk." } },
+      again = { { id = "h_again", text = "I leave at dusk, so ask while I'm still here." } },
       choices = {
         { text = "A scout's report should be honest, even when it's bad news.", next = "BACK", reply = "It should, because a bad report that's true has saved more orcs than any good one.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pad your report a little; the Commander loves good news.", next = "BACK", reply = "And then the Commander marches us into a bog that doesn't exist. No, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -600,7 +600,7 @@ P:NPC {
         { text = "Have you ever seen Stormwind?", next = "stormwind" },
         { text = "What's the strangest thing you've found?", next = "xstrange" },
         { text = "Have you met the Broken?", next = "xbroken" },
-        { text = "Why do you keep walking?", next = "xwhy" },
+        { text = "What keeps you walking?", next = "xwhy" },
         { text = "I'm a Darkspear, and I'll look at those carvings.", next = "BACK", when = { race = "Troll" }, reply = "Ha! Thank you, troll. Bring back a drawing, and I will buy you a drink of whatever the swamp hasn't spoiled." },
         { text = "What does the tower in the pass look like up close?", next = "exp_tow1" },
         { text = "How do you get past the ogres at Rockard?", next = "exp_rock1" },
@@ -738,7 +738,7 @@ P:NPC {
       choices = {
         { text = "An orc mapmaker? That's unusual.", next = "orc" },
         { text = "What's the hardest place to map?", next = "hard" },
-        { text = "Why does Stonard need maps at all?", next = "why" },
+        { text = "Does Stonard really need maps?", next = "why" },
         { text = "Can I see one of your maps?", next = "xmap" },
         { text = "Who was the old raider who taught you?", next = "xraider" },
         { text = "Do scouts ever lie to you?", next = "xlie" },

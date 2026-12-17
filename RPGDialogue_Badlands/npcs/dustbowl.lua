@@ -41,7 +41,7 @@ P:NPC {
           text = "Yer folk are quick tae help an' quick tae leave. A human from Lakeshire went in after Hammertoe first, an' went home a week later without askin' if we'd found him." },
       },
       choices = {
-        { text = "Why did the hunter leave?", next = "hu_view2" },
+        { text = "Did the hunter just leave?", next = "hu_view2" },
         { text = "He went in first. That counts for something.", next = "hu_view2" },
         { text = "I have another question for you, Prospector.", next = "BACK" },
       },
@@ -515,7 +515,7 @@ P:NPC {
         { text = "Do the elementals suffer under your experiments?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What's the Assembly?", next = "assembly" },
         { text = "Lucien seems to keep a close eye on you.", next = "lucien" },
-        { text = "Why rock?", next = "rock" },
+        { text = "Rock? Of all the elements?", next = "rock" },
         { text = "Engineer to engineer: what are you building?", next = "engineer", when = { profession = "Engineering" } },
         { text = "I study magic too, Lotwil.", next = "k_mage", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "The elements speak to me. You only measure them.", next = "k_shaman", when = { class = "SHAMAN" } },

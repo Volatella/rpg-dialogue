@@ -88,7 +88,7 @@ P:NPC {
     gulch = {
       lines = { { id = "gu_default", text = "The Warsong Outriders cut their way into the forest, and we cut them back out. Each side tries to carry off the other's banner, and each banner carried home buys the trees another day." } },
       choices = {
-        { text = "Why fight over banners instead of the trees themselves?", next = "banner" },
+        { text = "Banners matter more than the trees themselves?", next = "banner" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -207,7 +207,7 @@ P:NPC {
         { id = "bsk_default", narr = "He rubs the rim of his shield with a thumb, slow and thoughtful.", text = "My brother Hargan holds the wall at Dun Baldar, and his two lads run messages through the snow, quick as hares. The Stoneshields have made shields for the Stormpike for six generations, and every one o' them has a crack in it from some Frostwolf axe. I'd give my last mug o' Thunderbrew tae be standin' beside them instead o' this tree." },
       },
       choices = {
-        { text = "Why didn't you stay with them?", next = "bs_ki_why" },
+        { text = "What took you away from them?", next = "bs_ki_why" },
         { text = "Tell me about the Stoneshield shields.", next = "bs_ki_shield" },
         { text = "A dwarf's place is beside his kin in battle.", next = "bs_ki_stand", fx = { align = { honor = 1 } } },
         { text = "War is no place for your brother's young lads.", next = "bs_ki_young", fx = { align = { honor = -1 } } },
@@ -254,7 +254,7 @@ P:NPC {
         { text = "Do you have kin fighting in Alterac?", next = "bs_kin" },
         { text = "The Stormpike Guard fights for Ironforge.", next = "BACK", reply = "Aye, we do! Join us!", fx = { align = { order = 1 } } },
         { text = "Alterac Valley isn't worth fighting for.", next = "BACK", reply = "It is to us, and to every dwarf buried in that snow.", fx = { align = { order = -1 } } },
-        { text = "Why are the Stormpike fighting the Frostwolves?", next = "why" },
+        { text = "What started the fight between the Stormpike and the Frostwolves?", next = "why" },
         { text = "You don't look happy among the trees.", next = "trees" },
         { text = "Send me to Alterac Valley.", next = "BUSINESS" },
         { text = "How did you end up in Darnassus?", next = "x_how" },
@@ -431,7 +431,7 @@ P:NPC {
         { text = "The League fights for Arathor's honor.", next = "BACK", reply = "We do! Join us!", fx = { align = { honor = 1 } } },
         { text = "Arathi Basin isn't worth the blood.", next = "BACK", reply = "It is to us. Those are our fathers' fields.", fx = { align = { honor = -1 } } },
         { text = "Who are the Defilers?", next = "defilers" },
-        { text = "Why recruit in Darnassus, so far from Arathi?", next = "far" },
+        { text = "You recruit in Darnassus, so far from Arathi?", next = "far" },
         { text = "Send me to Arathi Basin.", next = "BUSINESS" },
         { text = "What's at stake in Arathi Basin?", next = "x_st2" },
         { text = "You've a long way from home.", next = "x_home" },
@@ -525,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "Land should go back to its people.", next = "BACK", fx = { align = { honor = 1 } }, reply = "That's the whole of what we fight for, friend. Say it to the next one who doubts us." },
-        { text = "Soldiers shouldn't dream of farms.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Spoken like one who's never stood in a burnt field. Every soldier dreams of something." },
+        { text = "Soldiers shouldn't dream of farms.", next = "BACK", fx = { align = { honor = -1 } }, reply = "You've never stood in a burnt field, then. Every soldier dreams of something." },
         { text = "I have another question for you, Keras.", next = "BACK" },
       },
     },
@@ -557,7 +557,7 @@ P:NPC {
   nodes = {
     x5_owls = {
       lines = {
-        { id = "x5_owls_default", text = "They do, and they see more than I do at night, which is why I have learned to watch them. When the owls go quiet over a stretch of path, someone is walking it who should not be, and I go to look." },
+        { id = "x5_owls_default", text = "More than I do at night, which is why I have learned to watch them. When the owls go quiet over a stretch of path, someone is walking it who should not be, and I go to look." },
       },
       choices = {
         { text = "Has it ever led you to real trouble?", next = "x5_owls2" },
@@ -600,7 +600,7 @@ P:NPC {
         { id = "h_again2", text = "I'm standing still for once, so make use of it." },
       },
       choices = {
-        { text = "The paths keep the city safe.", next = "BACK", reply = "They do, and only because someone walks them every night. Paths left unwatched soon belong to someone else.", fx = { align = { order = 1 } } },
+        { text = "The paths keep the city safe.", next = "BACK", reply = "Only because someone walks them every night. Paths left unwatched soon belong to someone else.", fx = { align = { order = 1 } } },
         { text = "Paths are just suggestions.", next = "BACK", reply = "Not in Darnassus.", fx = { align = { order = -1 } } },
         { text = "What do you see on your rounds?", next = "rounds" },
         { text = "Darnassus seems too peaceful to need guarding.", next = "peace" },
@@ -664,7 +664,7 @@ P:NPC {
         { id = "xs1", text = "Many, yes. Humans, dwarves, and gnomes who get lost on the walkways and ask me the way to the bank three times in an hour. I do not mind, though some of the Sentinels do." },
       },
       choices = {
-        { text = "The world is coming to Darnassus.", next = "BACK", reply = "It is, and it does not take its boots off.", fx = { align = { order = -1 } } },
+        { text = "The world is coming to Darnassus.", next = "BACK", reply = "And it does not take its boots off.", fx = { align = { order = -1 } } },
         { text = "Too many strangers weaken a city.", next = "BACK", reply = "Perhaps, though not yet. Not while we watch.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -964,7 +964,7 @@ P:NPC {
         { id = "h_again2", text = "Vigilance starts with questions, friend." },
       },
       choices = {
-        { text = "Why does the Argent Dawn watch Darnassus, so far from the plague?", next = "se_why" },
+        { text = "What brings the Argent Dawn to Darnassus, so far from the plague?", next = "se_why" },
         { text = "What darkness has crept into Kalimdor?", next = "bfd" },
         { text = "What is the Argent Dawn?", next = "dawn" },
         { text = "A human in Darnassus must stand out.", next = "human" },
@@ -1035,7 +1035,7 @@ P:NPC {
     kelris = {
       lines = { { id = "ke_default", text = "Even the kaldorei are not proof against whispers in the dark. Argent Guard Thaelrid is in the Deeps already, and he could use help. Bring me Kelris's head, and the Dawn will remember you." } },
       choices = {
-        { text = "Darkness must be destroyed wherever it hides.", next = "BACK", reply = "Spoken like a friend of the Dawn.", fx = { align = { light = 1 } } },
+        { text = "Darkness must be destroyed wherever it hides.", next = "BACK", reply = "The Dawn would be glad of you, friend.", fx = { align = { light = 1 } } },
         { text = "I'll do it for the reward, not the cause.", next = "BACK", reply = "The Dawn pays either way. Perhaps the cause will find you later.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1045,7 +1045,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     human = {
-      lines = { { id = "hu_default", text = "I do, a head shorter than everyone and twice as loud on these wooden floors. But the kaldorei have been kind, and the Dawn goes where it is needed." } },
+      lines = { { id = "hu_default", text = "A head shorter than everyone and twice as loud on these wooden floors. But the kaldorei have been kind, and the Dawn goes where it is needed." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     light = {
@@ -1201,7 +1201,7 @@ P:NPC {
     festival = {
       lines = { { id = "f_default", text = "The Lunar Festival is the turning of the year, when the Kaldorei and our allies honour the elders who came before. Elune smiles on it, and for a few nights her light lets us walk among our descendants." } },
       choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "What draws the elders to Moonglade?", next = "moonglade" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1275,7 +1275,7 @@ P:NPC {
       again = { { id = "h_again_x", text = "The moon is patient, and so am I. Ask, friend." }, { id = "h_again", text = "The moon will not set while we talk, friend." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
-        { text = "Why does a tauren herald serve in Darnassus?", next = "tauren" },
+        { text = "How does a tauren come to herald in Darnassus?", next = "tauren" },
         { text = "How do I reach Moonglade?", next = "travel" },
         { text = "What tribe are you from?", next = "x_tribe" },
         { text = "Tell me about Omen.", next = "x_omen" },
@@ -1295,7 +1295,7 @@ P:NPC {
     elders = {
       lines = { { id = "e_default", text = "Everywhere, friend: in the cities, on the plains, in the deep places under the mountains and even in the burnt lands. Elder Bladeswift stands here in Darnassus, and many more wait for those willing to walk far." } },
       choices = {
-        { text = "Honouring the dead is a sacred duty.", next = "BACK", reply = "It is, and the elders feel it when it is done with a true heart.", fx = { align = { light = 1 } } },
+        { text = "Honouring the dead is a sacred duty.", next = "BACK", reply = "The elders feel it when it is done with a true heart.", fx = { align = { light = 1 } } },
         { text = "I'll go for the coins and the fireworks.", next = "BACK", reply = "Ha! Then you will still go, and the elders are not proud. Perhaps you will find more than coins.", fx = { align = { light = -1 } } },
       },
     },
@@ -1625,7 +1625,7 @@ P:NPC {
         { text = "The Sentinels keep Darnassus safe.", next = "BACK", reply = "We do, every hour of every night. It is kind of you to notice.", fx = { align = { order = 1 } } },
         { text = "Darnassus is safe enough without guards.", next = "BACK", reply = "It is not. It is safe because we stand here.", fx = { align = { order = -1 } } },
         { text = "Who leads the kaldorei?", next = "leaders" },
-        { text = "Why are the Sentinels all women?", next = "women" },
+        { text = "Is it true the Sentinels are all women?", next = "women" },
         { text = "How does one become a Sentinel?", next = "x_bec" },
         { text = "Where is the Cenarion Enclave?", next = "x_enc" },
         { text = "I'm kaldorei. Should I join?", next = "x_ne", when = { race = "NightElf" } },
@@ -1653,7 +1653,7 @@ P:NPC {
         { id = "xb1", text = "A long apprenticeship on the Warrior's Terrace, followed by an oath to the High Priestess. We learn the glaive, the bow, and patience, and patience is the hardest of the three." },
       },
       choices = {
-        { text = "Why is patience hardest?", next = "x_bec2" },
+        { text = "Patience is the hardest part?", next = "x_bec2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1713,7 +1713,7 @@ P:NPC {
         { id = "w_peace2_w1", when = { class = "ROGUE" }, text = "You would be that one face, perhaps, on the wrong night. I say it without offence; I simply notice how you stand." },
       },
       choices = {
-        { text = "Vigilance is its own reward.", next = "BACK", fx = { align = { order = 1 } }, reply = "It is, though it is a quiet one. Most rewards in this city are." },
+        { text = "Vigilance is its own reward.", next = "BACK", fx = { align = { order = 1 } }, reply = "A quiet one, though. Most rewards in this city are." },
         { text = "Sometimes peace really is a gift.", next = "BACK", fx = { align = { order = -1 } }, reply = "Perhaps, from Elune. From the rest of the world, I prefer to stay awake." },
         { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
@@ -1749,7 +1749,7 @@ P:NPC {
         { id = "x5_omen_default", text = "He rises every year at the festival's height, and the druids and their friends beat him back down into Lake Elune'ara. The fireworks are partly to call him, so that he rises when we are ready for him and not some winter night when we are not." },
       },
       choices = {
-        { text = "Why not destroy him for good?", next = "x5_omen2" },
+        { text = "Can't he be destroyed for good?", next = "x5_omen2" },
       },
     },
     x5_omen2 = {
@@ -1789,7 +1789,7 @@ P:NPC {
         { text = "The Lunar Festival honors our ancestors.", next = "BACK", reply = "It does! Join us!", fx = { align = { light = 1 } } },
         { text = "Festivals are a waste of time.", next = "BACK", reply = "Then miss it.", fx = { align = { light = -1 } } },
         { text = "Who was Omen?", next = "omen" },
-        { text = "Why honour the elders?", next = "elders" },
+        { text = "Where are these elders I should honour?", next = "elders" },
         { text = "How do I reach Moonglade?", next = "x_how" },
         { text = "What happens at the festival?", next = "x_fest" },
         { text = "I'm a druid. Should I go?", next = "x_dr", when = { class = "DRUID" } },
@@ -1807,7 +1807,7 @@ P:NPC {
     elders = {
       lines = { { id = "el_default", text = "Everywhere, friend: in cities and wild places across Azeroth, where their spirits wait. Their wisdom kept our peoples alive, and those who seek them out are given coins of ancestry." } },
       choices = {
-        { text = "The old ways deserve honour.", next = "BACK", reply = "They do, and the elders will thank you.", fx = { align = { order = 1 } } },
+        { text = "The old ways deserve honour.", next = "BACK", reply = "The elders will thank you for saying so.", fx = { align = { order = 1 } } },
         { text = "The young should make their own way.", next = "BACK", reply = "They will. But no tree grows without roots.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1856,7 +1856,7 @@ P:NPC {
     },
     x_ta = {
       lines = {
-        { id = "xt1", text = "They do, and many! The Runetotem have been friends of the Cenarion Circle for years. At the festival, we put down our swords and eat together, whatever the generals say." },
+        { id = "xt1", text = "Many! The Runetotem have been friends of the Cenarion Circle for years. At the festival, we put down our swords and eat together, whatever the generals say." },
       },
       choices = {
         { text = "I'm glad. Something else.", next = "BACK" },
@@ -1912,7 +1912,7 @@ P:NPC {
         { id = "x5_where_default", text = "Back to Moonglade, mostly, to pack up, and then I winter in Auberdine where the rents are kind. I spend most of the year mending lanterns and arguing with the dwarf about his prices." },
       },
       choices = {
-        { text = "Why sell here in Darnassus at all?", next = "x5_where2" },
+        { text = "What keeps you selling here in Darnassus?", next = "x5_where2" },
       },
     },
     x5_where2 = {

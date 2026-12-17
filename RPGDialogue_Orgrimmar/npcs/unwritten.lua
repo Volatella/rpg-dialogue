@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "mb_fear2_l", text = "I read the names aloud on the first night of the children's week, every one of them, the living and the dead. It takes most of the evening, and the little ones fall asleep before the end, but they wake up knowing their name is in there." } },
       choices = {
         { text = "Children need strength more than comfort.", next = "BACK", reply = "They need both, {class}, and they'll get strength from the world soon enough. In this house, they get the comfort first.", fx = { align = { honor = -1 } } },
-        { text = "Remembering them is the Horde's duty.", next = "BACK", reply = "It is, and I'm glad to hear a warrior say so. Come and listen on the first night, if you're in the city.", fx = { align = { honor = 1 } } },
+        { text = "Remembering them is the Horde's duty.", next = "BACK", reply = "Good to hear a warrior say so. Come and listen on the first night, if you're in the city.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "childrens_week" } } },
       },
     },
@@ -77,7 +77,7 @@ P:NPC {
         { id = "bwb_night_l", narr = "She glances back through the doorway, where a dozen small heads are pretending very hard to be asleep.", text = "Stories, when they will lie still long enough to hear them. They want Grom and the demon every night, and the older ones want to know what their own fathers did in the wars. Some nights I tell them, and some nights I tell them about the sea instead, and let them sleep." },
       },
       choices = {
-        { text = "Why do they ask for Grom so often?", next = "bwb_grom" },
+        { text = "What is it about Grom that the children love so?", next = "bwb_grom" },
         { text = "What do you tell them about the sea?", next = "bwb_sea" },
         { text = "They should hear the whole truth about their fathers.", next = "bwb_truth", fx = { align = { honor = 1 } } },
         { text = "Let them keep their heroes. The truth can wait.", next = "bwb_spare", fx = { align = { honor = -1 } } },
@@ -145,10 +145,10 @@ P:NPC {
       },
     },
     fightpath = {
-      lines = { { id = "fp_default", text = "It does, and I will not pretend otherwise. But I have buried too many of my old charges already, so forgive me if I hope a few of them grow up to be smiths." } },
+      lines = { { id = "fp_default", text = "I will not pretend otherwise. But I have buried too many of my old charges already, so forgive me if I hope a few of them grow up to be smiths." } },
       choices = {
         { text = "A strong Horde keeps them safe.", next = "BACK", reply = "Strength keeps them alive, aye, but it is love that makes them worth keeping alive.", fx = { align = { honor = 1 } } },
-        { text = "A child should choose their own road.", next = "BACK", reply = "Spoken like someone who had a choice. I am glad you did.", fx = { align = { honor = -1 } } },
+        { text = "A child should choose their own road.", next = "BACK", reply = "You had a choice, I think, and I am glad you did.", fx = { align = { honor = -1 } } },
       },
     },
     otherpath = {
@@ -238,7 +238,7 @@ P:NPC {
         { id = "xgrow_default", text = "A grunt like the ones at the gate, with big shoulders and an axe, and I'll stand very still and nobody will get past me ever. Or a wolf rider, because the wolves are faster." },
       },
       choices = {
-        { text = "Why a wolf rider?", next = "xwolf" },
+        { text = "A wolf rider? What's so grand about that?", next = "xwolf" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
         { id = "x4_vial_1", text = "A failed elixir, kept as a lesson. I tried to brew a draught of resistance against the desert heat, and it turned violet and sour and ate through the bottom of my best flask before I could note the temperature." },
       },
       choices = {
-        { text = "Why keep a failure?", next = "x4_vial2" },
+        { text = "You keep your failures too?", next = "x4_vial2" },
         { text = "Violet usually means something went wrong.", next = "x4_vial2" },
         { text = "I'll keep my distance from it. Something else.", next = "BACK" },
       },
@@ -394,7 +394,7 @@ P:NPC {
       again = { { id = "h_again", text = "Something further? I have a ledger to keep." }, { id = "h_again2", text = "The dead have patience, but not unlimited amounts of it." } },
       choices = {
         { text = "What war in Silithus?", next = "war" },
-        { text = "Why purple lotus?", next = "lotus" },
+        { text = "What's purple lotus used for?", next = "lotus" },
         { text = "I'll gather lotus for you.", next = "BUSINESS" },
         { text = "A Forsaken in Orgrimmar seems out of place.", next = "place" },
         { text = "I serve the Dark Lady too, Apothecary.", next = "kin", when = { race = "Scourge" } },
@@ -425,7 +425,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     place = {
-      lines = { { id = "p_default", text = "It is, and the orcs remind me of it with their eyes every day. But the Warchief keeps his word to the Dark Lady, and I keep mine to the war effort, so we tolerate each other well enough." } },
+      lines = { { id = "p_default", text = "Out of place, and the orcs remind me of it with their eyes every day. But the Warchief keeps his word to the Dark Lady, and I keep mine to the war effort, so we tolerate each other well enough." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     kin = {
@@ -548,7 +548,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Bloodguard Rawtar, and I feed the soldiers who will march to Silithus. Lean wolf steaks keep well in the heat and make a grunt strong, so that is what I collect." } },
       again = { { id = "h_again", text = "The fire needs tending, so talk while I feed it." } },
       choices = {
-        { text = "Why does a bloodguard cook?", next = "cook" },
+        { text = "How does a bloodguard end up cooking?", next = "cook" },
         { text = "Where do I find good wolves?", next = "wolves" },
         { text = "I'll bring you steaks.", next = "BUSINESS" },
         { text = "I cook too, Bloodguard. Any advice?", next = "tips", when = { profession = "Cooking" } },
@@ -593,7 +593,7 @@ P:NPC {
     complain = {
       lines = { { id = "cp_default", text = "Every day, about the salt, the gristle and the cook. I let them, because an orc who still has breath to complain still has breath to fight." } },
       choices = {
-        { text = "A soldier eats what he is given.", next = "BACK", reply = "Spoken like a sergeant. I will tell them you said so.", fx = { align = { order = 1 } } },
+        { text = "A soldier eats what he is given.", next = "BACK", reply = "Ha, the sergeants will love you. I will tell them you said so.", fx = { align = { order = 1 } } },
         { text = "Let them grumble. They have earned it.", next = "BACK", reply = "Aye, they have, and they will earn more before this is done.", fx = { align = { order = -1 } } },
       },
     },
@@ -709,7 +709,7 @@ P:NPC {
     fear = {
       lines = { { id = "fe_default", text = "I fear for them as the herd fears for its calves, though the herd still walks on to the next grazing ground. Some will not come home, and the Earth Mother will take them back gently." } },
       choices = {
-        { text = "They know the price. It is their choice.", next = "BACK", reply = "It is, and I honor them for it, though my heart still aches.", fx = { align = { order = -1 } } },
+        { text = "They know the price. It is their choice.", next = "BACK", reply = "Their choice, and I honor them for it, though my heart still aches.", fx = { align = { order = -1 } } },
         { text = "The Warchief must not waste them.", next = "BACK", reply = "Thrall is wise, young one, and I believe he knows the weight of each life.", fx = { align = { order = 1 } } },
       },
     },
@@ -861,7 +861,7 @@ P:NPC {
     y_stop = {
       lines = { { id = "y_stop_d", text = "Stopped? By whom? The Dark Lady wants weapons against the Scourge, and a plague that kills only the Scourge would be a fine weapon. A plague that kills everyone would be a finer one. That is what troubles me." } },
       choices = {
-        { text = "Any weapon against the Scourge is worth it.", next = "BACK", reply = "Spoken like someone who never saw Stratholme.", fx = { align = { light = -1 } } },
+        { text = "Any weapon against the Scourge is worth it.", next = "BACK", reply = "You never saw Stratholme, then.", fx = { align = { light = -1 } } },
         { text = "Some weapons should never be made.", next = "BACK", reply = "I agree, though I will deny saying so.", fx = { align = { light = 1 } } },
       },
     },
@@ -956,14 +956,14 @@ P:NPC {
       },
     },
     weigh = {
-      lines = { { id = "we_default", text = "It does, friend, every evening when the work is done and the camp is quiet. I sing to the Earth Mother then, and she takes a little of the weight from me so I can carry the rest." } },
+      lines = { { id = "we_default", text = "Most evenings, friend, when the work is done and the camp is quiet. I sing to the Earth Mother then, and she takes a little of the weight from me so I can carry the rest." } },
       choices = {
         { text = "Mercy is a strength, healer.", next = "BACK", reply = "Thank you. Not every warrior believes that, and I am glad you do.", fx = { align = { light = 1 } } },
         { text = "You must harden your heart to do this work.", next = "BACK", reply = "Perhaps, but a hard heart makes for rough hands, and I need gentle ones.", fx = { align = { light = -1 } } },
       },
     },
     spirits = {
-      lines = { { id = "sp_default", text = "They do, and gladly. A shaman's healing wave closes a wound faster than any bandage, but the spirits tire and the wool does not, so we need both." } },
+      lines = { { id = "sp_default", text = "Gladly, too. A shaman's healing wave closes a wound faster than any bandage, but the spirits tire and the wool does not, so we need both." } },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1022,7 +1022,7 @@ P:NPC {
     w2flower = {
       lines = { { id = "w2fw_default", text = "The little white ones that grow on the mesa tops above Bloodhoof, too small and too bitter to be any use to an alchemist. Nobody gathers them, and so they cover the stone every spring like a fall of snow." } },
       choices = {
-        { text = "Why love a flower that's no use?", next = "w2flower2" },
+        { text = "What do you love about a flower that's no use?", next = "w2flower2" },
         { text = "I'd like to see that.", next = "w2flower2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1038,7 +1038,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Proudfeather, and I gather peacebloom for the Horde's healing draughts. It is a humble flower, but a thousand humble flowers will keep an army on its feet." } },
       again = { { id = "h_again", text = "The flowers will keep a moment longer. Is there something more you wished to ask?" } },
       choices = {
-        { text = "Why peacebloom, of all things?", next = "why" },
+        { text = "Peacebloom, of all things? Is it so valuable?", next = "why" },
         { text = "You seem homesick.", next = "home" },
         { text = "I'll gather peacebloom.", next = "BUSINESS" },
         { text = "I miss Mulgore too.", next = "mulgore", when = { race = "Tauren" } },
@@ -1083,7 +1083,7 @@ P:NPC {
       lines = { { id = "af_default", text = "And then they bring me flowers, crushed in their great fists, as thanks. I keep every one of them pressed in a book, even the ones that are mostly weeds." } },
       choices = {
         { text = "Every warrior owes the healers a debt.", next = "BACK", reply = "That is kind, though I would settle for them watching where they step.", fx = { align = { order = -1 } } },
-        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "Spoken like an orc, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
+        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "That is an orc talking, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
       },
     },
     herbs = {
@@ -1146,7 +1146,7 @@ P:NPC {
     w2gown = {
       lines = { { id = "w2gn_default", text = "With a needle, nightly, as any lady's maid would have done for me once. It is Lordaeron silk, the last of my wardrobe, and the Durotar dust is a war I fight every evening and lose every morning." } },
       choices = {
-        { text = "Why not wear something more practical?", next = "w2gown2" },
+        { text = "Wouldn't something more practical serve you better?", next = "w2gown2" },
         { text = "You mend it yourself? I'm surprised.", next = "w2gown2" },
         { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
@@ -1163,7 +1163,7 @@ P:NPC {
       again = { { id = "h_again", text = "Is there more you wish to say? Be brief." } },
       choices = {
         { text = "You were a noble in Lordaeron?", next = "noble" },
-        { text = "Why mageweave bandages?", next = "mageweave" },
+        { text = "Mageweave bandages? Won't wool do?", next = "mageweave" },
         { text = "I'll bring you bandages.", next = "BUSINESS" },
         { text = "Did you know the Dark Lady in life?", next = "sylvanas", when = { race = "Scourge" } },
         { text = "What became of your roses?", next = "roses" },
@@ -1557,7 +1557,7 @@ P:NPC {
     trust = {
       lines = { { id = "t_default", text = "I trust them to fight, and to fight well. Guarding a stack of crates takes patience, though, and that is not something every orc has." } },
       choices = {
-        { text = "The orcs are our brothers. Trust them.", next = "BACK", reply = "I do, friend, but I also watch the crates.", fx = { align = { honor = 1 } } },
+        { text = "The orcs are our brothers. Trust them.", next = "BACK", reply = "As brothers, friend, but I also watch the crates.", fx = { align = { honor = 1 } } },
         { text = "Trust is earned, even between allies.", next = "BACK", reply = "Wise words, and stoneguard words.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1595,7 +1595,7 @@ P:NPC {
         { id = "y_post_ta", when = { race = "Tauren" }, text = "Once, shu'halo. A calf fell from the bluffs and I ran to catch her, and a thief took the spears I guarded. Magatha's people still speak of it. You may have heard the tale." },
       },
       choices = {
-        { text = "You did right to save the child.", next = "BACK", reply = "I think so too. The spears were replaced. She was not.", fx = { align = { order = -1 } } },
+        { text = "You did right to save the child.", next = "BACK", reply = "I would do it again. The spears were replaced. She was not.", fx = { align = { order = -1 } } },
         { text = "A guard must never leave her post.", next = "BACK", reply = "That is the stoneguard oath. I broke it, and I would break it again.", fx = { align = { order = 1 } } },
       },
     },
@@ -1795,7 +1795,7 @@ P:NPC {
       choices = {
         { text = "Tell me about the South Seas.", next = "seas" },
         { text = "Could you trade me those arrows?", next = "trade" },
-        { text = "Why does a tauren hunt bounties?", next = "why" },
+        { text = "I'd have thought a tauren would hunt kodo, not bounties.", next = "why" },
         { text = "Show me those arrows, hunter.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Any bounties worth taking now?", next = "bounties" },
         { text = "Do you miss Mulgore, brother?", next = "mulgore", when = { race = "Tauren" } },
@@ -1935,7 +1935,7 @@ P:NPC {
     where = {
       lines = { { id = "wh_default", text = "Near Mulgore, by Thunder Bluff, when it comes to Horde lands, and near Goldshire in Elwynn when it visits the Alliance. Both sides come, and nobody fights, because Silas will not have it." } },
       choices = {
-        { text = "A place without war sounds good.", next = "BACK", reply = "It is, and it is good for business too.", fx = { align = { order = -1 } } },
+        { text = "A place without war sounds good.", next = "BACK", reply = "Good for business too, I find.", fx = { align = { order = -1 } } },
         { text = "I don't share a field with the Alliance.", next = "BACK", reply = "Your loss, friend! The best fun in Azeroth, and you'll miss it.", fx = { align = { order = 1 } } },
       },
     },
@@ -2043,7 +2043,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Name's Rilli, and I work for Nogg now, which is a lot better than workin' for the Venture Company, believe you me. Over there it was all shouting and quotas, and Boss Copperplug never once said thank you." } },
       again = { { id = "h_again", text = "Somethin' else? Talk fast, I got a bomb in the oven." } },
       choices = {
-        { text = "Why did you leave the Venture Company?", next = "left" },
+        { text = "There must be a story in how you left the Venture Company.", next = "left" },
         { text = "Who is Boss Copperplug?", next = "copperplug" },
         { text = "I hear you have a job for me.", next = "BUSINESS" },
         { text = "What are you building for Nogg?", next = "build" },
@@ -2205,7 +2205,7 @@ P:NPC {
       },
     },
     zalazane = {
-      lines = { { id = "zz_default", text = "I think a witch doctor dat binds his own kin deserves a quiet knife in de night. Vol'jin says patience, and Vol'jin be wiser dan me, so I wait." } },
+      lines = { { id = "zz_default", text = "A witch doctor dat binds his own kin deserves a quiet knife in de night. Vol'jin says patience, and Vol'jin be wiser dan me, so I wait." } },
       choices = {
         { text = "Then use that knife. Zalazane deserves it.", next = "BACK", reply = "Ha! Maybe one day, mon, if Vol'jin looks de other way.", fx = { align = { light = -1 } } },
         { text = "Vol'jin is right. Free the isles properly.", next = "BACK", reply = "Properly, ya, which means slower. I be patient, mostly.", fx = { align = { light = 1 } } },
@@ -2588,7 +2588,7 @@ P:NPC {
     y_trick = {
       lines = { { id = "y_trick_d", text = "Trickin'? Pal, it was the same fruitcake, and folk were happier eatin' it with a ribbon on. Is it trickery if the customer smiles?" } },
       choices = {
-        { text = "Yes. Honesty matters more than smiles.", next = "BACK", reply = "Spoken like someone who's never had to sell fruitcake.", fx = { align = { honor = 1 } } },
+        { text = "Yes. Honesty matters more than smiles.", next = "BACK", reply = "Clearly you've never had to sell fruitcake.", fx = { align = { honor = 1 } } },
         { text = "No. A happy customer is fair trade.", next = "BACK", reply = "Exactly! You'd make a fine Smokywood rep.", fx = { align = { honor = -1 } } },
       },
     },
@@ -2794,7 +2794,7 @@ P:NPC {
     hallow = {
       lines = { { id = "h2_default", text = "It is the day the Forsaken broke free of the Scourge, and we celebrate it with masks, sweets and the burning of a wicker man. The living find it a little unsettling, which is half the fun." } },
       choices = {
-        { text = "Freedom is worth celebrating.", next = "BACK", reply = "It is, and I celebrate it every day I wake.", fx = { align = { order = -1 } } },
+        { text = "Freedom is worth celebrating.", next = "BACK", reply = "I celebrate it every day I wake.", fx = { align = { order = -1 } } },
         { text = "Burning effigies sounds dangerous.", next = "BACK", reply = "Only for the wicker man, dear.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2914,7 +2914,7 @@ P:NPC {
         { text = "Let me see your sweets.", next = "BUSINESS" },
         { text = "Orcs really buy candy?", next = "orcs" },
         { text = "Where do you get your sweets?", next = "source" },
-        { text = "Why sell candy outside the inn?", next = "xinn" },
+        { text = "Candy outside an inn? Is that good business?", next = "xinn" },
         { text = "Do trolls like sweets?", next = "xtrolls" },
         { text = "I'm a cook. What's your secret ingredient?", when = { profession = "Cooking" }, next = "xcook" },
         { text = "How'd a goblin end up selling in Orgrimmar?", next = "y_how" },
@@ -3061,7 +3061,7 @@ P:NPC {
         { text = "Where do you make these?", next = "xwhere" },
         { text = "I'm an engineer. Let's talk powder.", when = { profession = "Engineering" }, next = "xeng" },
         { text = "Has a show ever gone really wrong?", next = "y_wrong" },
-        { text = "Why fireworks, of all things?", next = "y_why" },
+        { text = "What drew you to fireworks?", next = "y_why" },
         { text = "Which colour is hardest to make in the sky?", next = "w2colour" },
         { text = "I'll keep my distance.", next = "END" },
       },
@@ -3199,7 +3199,7 @@ P:NPC {
         { text = "I'm a mage. What staff would you choose for me?", when = { class = "MAGE" }, next = "xmagestaff" },
         { text = "Do you carve anything besides staves?", next = "y_other" },
         { text = "Is the Ashenvale wood hard to come by?", next = "y_ashen" },
-        { text = "Why call the shop Skyfury Staves?", next = "y_skyfury" },
+        { text = "Where does the name Skyfury Staves come from?", next = "y_skyfury" },
         { text = "Which staff took you longest to carve?", next = "w2long" },
         { text = "Farewell.", next = "END" },
       },
@@ -3277,7 +3277,7 @@ P:NPC {
     y_stop = {
       lines = { { id = "y_stop_d", text = "And sell only Mulgore wood, that cracks in the Durotar heat? The shamans want Ashenvale oak. Should a carver serve his customers, or his conscience?" } },
       choices = {
-        { text = "His conscience. Use Mulgore wood.", next = "BACK", reply = "My teacher would have said the same. I will try.", fx = { align = { light = 1 } } },
+        { text = "His conscience. Use Mulgore wood.", next = "BACK", reply = "Mulgore wood, then. It grew under kinder skies. I will try.", fx = { align = { light = 1 } } },
         { text = "His customers. The Horde needs staves.", next = "BACK", reply = "That is what I tell myself each morning.", fx = { align = { light = -1 } } },
       },
     },
@@ -3330,7 +3330,7 @@ P:NPC {
       again = { { id = "h_again", text = "Somethin' else, mon? Talk while we watch dat big one fall over, he does it every hour." } },
       choices = {
         { text = "Do trolls train differently?", next = "trolls" },
-        { text = "Why are you in Orgrimmar?", next = "why" },
+        { text = "Is Sen'jin Village too quiet for you?", next = "why" },
         { text = "Who's the best fighter in the valley?", next = "xbest" },
         { text = "Have you seen Vol'jin in the city?", next = "xvoljin" },
         { text = "Darkspear here too. What brings you to the city?", when = { race = "Troll" }, next = "xtroll" },
@@ -3586,7 +3586,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else, friend? Make it worth my while, or at least make it interesting; this table's rented by the hour." } },
       choices = {
         { text = "What kind of business?", next = "business" },
-        { text = "Why do business in an inn?", next = "inn" },
+        { text = "Isn't an inn an odd place to do business?", next = "inn" },
         { text = "What do you trade, exactly?", next = "xtrade" },
         { text = "Who are your best customers?", next = "xcustomers" },
         { text = "I'm a rogue. Got any work for me?", when = { class = "ROGUE" }, next = "xrogue" },
@@ -3647,7 +3647,7 @@ P:NPC {
         { id = "y_start_gob", when = { race = "Goblin" }, text = "Same as you, probably, runnin' messages for some foreman and readin' every one. The Venture Company never figured out why their prices leaked, pal." },
       },
       choices = {
-        { text = "Why did you leave the Company?", next = "y_leave" },
+        { text = "You quit the Venture Company? What happened?", next = "y_leave" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3862,7 +3862,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Mostly the first one. He saved my life at the Crossroads, and the grog is cheap." } },
+      lines = { { id = "w_default", text = "He saved my life at the Crossroads, and the grog here is cheap. Mostly it is the first reason." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xmet = {
@@ -3955,7 +3955,7 @@ P:NPC {
     w2axe = {
       lines = { { id = "w2ax_default", text = "Quilboar-Ender! Or Centaur-Splitter. Or maybe Grom, because Gorehowl is already taken, and Goma says you shouldn't name an axe after a living orc in case he wants it back." } },
       choices = {
-        { text = "Why does an axe need a name?", next = "w2axe2" },
+        { text = "Does an axe really need a name?", next = "w2axe2" },
         { text = "Name it after your father.", next = "w2axe2" },
         { text = "I'd like to talk about something else, Zazo.", next = "BACK" },
       },
@@ -4151,7 +4151,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a tauren elder think of this orc city?", next = "dk_city" },
-        { text = "Why stand beside Grommash Hold?", next = "hold" },
+        { text = "You chose to stand beside Grommash Hold?", next = "hold" },
         { text = "What is the Lunar Festival for?", next = "festival" },
         { text = "What were the plains like in your day?", next = "plains" },
         { text = "I am of the Bloodhoof's people, Elder.", next = "kin", when = { race = "Tauren" } },
@@ -4277,7 +4277,7 @@ P:NPC {
         { id = "x4_omen_1", text = "You have heard true, friend, though I wish you had not heard it from a grunt in a tavern. They call it Omen, an ancient beast that sleeps beneath the lake in Moonglade, and it rises when too many fireworks are set off above the water." },
       },
       choices = {
-        { text = "Why would anyone wake it on purpose?", next = "x4_omen2" },
+        { text = "Someone wakes it on purpose? Who would do that?", next = "x4_omen2" },
         { text = "So the festival has teeth.", next = "x4_omen2" },
         { text = "I'll keep my fireworks dry. Something else.", next = "BACK" },
       },
@@ -4336,7 +4336,7 @@ P:NPC {
         { text = "Do the orcs honour the elders?", next = "y_orcs2" },
         { text = "How should I dress for the festival?", next = "w2dress" },
         { text = "I've heard a great beast rises in Moonglade during the festival.", next = "x4_omen" },
-        { text = "Why do you call out here, of all places?", next = "x4_bank" },
+        { text = "Of all places, you call out here in the street?", next = "x4_bank" },
         { text = "I'll go to the valley.", next = "END" },
       },
     },
@@ -4438,7 +4438,7 @@ P:NPC {
       },
       choices = {
         { text = "Then it's half invention.", next = "BACK", reply = "Half, perhaps. The other half is why the Darkspear followed a stranger across the sea." },
-        { text = "The trolls deserve that tale told well.", next = "BACK", reply = "They do, and I try. Vol'jin heard it once and did not object, which I count as a review.", fx = { affinity = 1 } },
+        { text = "The trolls deserve that tale told well.", next = "BACK", reply = "I try. Vol'jin heard it once and did not object, which I count as a review.", fx = { affinity = 1 } },
       },
     },
     x4_me = {
@@ -4479,7 +4479,7 @@ P:NPC {
         { id = "h_again2", text = "Lean in close. The fire crackles loud tonight." },
       },
       choices = {
-        { text = "Why does a Forsaken celebrate a fire festival?", next = "forsaken" },
+        { text = "What does a fire festival mean to the Forsaken?", next = "forsaken" },
         { text = "Tell me a tale, then.", next = "tale" },
         { text = "I hear the Alliance cities have flames too.", next = "flames" },
         { text = "I'm Forsaken too. The fire troubles me.", next = "fear", when = { race = "Scourge" } },
@@ -4507,7 +4507,7 @@ P:NPC {
       choices = { { text = "Then I'll keep my torch lit.", next = "BACK" } },
     },
     flames = {
-      lines = { { id = "fl_default", text = "They do, burning proudly in Stormwind, Ironforge and Darnassus. A daring Horde hero might slip in and bring a little of that flame home to Orgrimmar." } },
+      lines = { { id = "fl_default", text = "Burning proudly in Stormwind, Ironforge and Darnassus. A daring Horde hero might slip in and bring a little of that flame home to Orgrimmar." } },
       choices = {
         { text = "Stealing their flame would shame them. I'll do it.", next = "BACK", reply = "That's the spirit! Come back with fire in your hands.", fx = { align = { honor = 1 } } },
         { text = "Let them keep their fire. It's a holiday.", next = "BACK", reply = "How generous of you. The Alliance would never return the favour.", fx = { align = { honor = -1 } } },
@@ -4739,7 +4739,7 @@ P:NPC {
     mount = {
       lines = { { id = "m_default", text = "Armour, training and temper. A war wolf will charge into a line of spears without flinching, and it will not run even when its rider falls." } },
       choices = {
-        { text = "Glory in war is worth any cost.", next = "BACK", reply = "Spoken like a true raider. Go and earn it.", fx = { align = { honor = 1 } } },
+        { text = "Glory in war is worth any cost.", next = "BACK", reply = "A true raider's answer. Go and earn it.", fx = { align = { honor = 1 } } },
         { text = "I'd rather a mount that brings me home alive.", next = "BACK", reply = "Hmph. Wisdom, perhaps. But legends are not made that way.", fx = { align = { honor = -1 } } },
       },
     },
@@ -4762,7 +4762,7 @@ P:NPC {
       },
       choices = {
         { text = "Revenge is a warrior's right.", next = "BACK", reply = "It is. Some call it hatred, but I call it justice.", fx = { align = { light = -1 } } },
-        { text = "Freedom matters more than revenge.", next = "BACK", reply = "Spoken like the Warchief. I suppose he is right, but I still enjoyed the fire.", fx = { align = { light = 1 } } },
+        { text = "Freedom matters more than revenge.", next = "BACK", reply = "The Warchief says the same. I suppose he is right, but I still enjoyed the fire.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -4838,14 +4838,14 @@ P:NPC {
       lines = { { id = "w2ft_default", text = "With patience and a great deal of leather. The orc smiths forge for orc shoulders, so every tauren piece must be let out at the seams and given a higher collar, and a helm that leaves room for horns is a craft of its own." } },
       choices = {
         { text = "Who does that work?", next = "w2fit2" },
-        { text = "Why not have tauren smiths make it?", next = "w2fit2" },
+        { text = "Couldn't tauren smiths make it instead?", next = "w2fit2" },
         { text = "Let me take this another way, Sergeant.", next = "BACK" },
       },
     },
     w2fit2 = {
       lines = {
         { id = "w2ft2_tauren", when = { race = "Tauren" }, text = "I do, young one, with these hands, in the evenings. When you earn your rank, come to me and I will fit it myself, so that you go into Warsong Gulch in armour made for a child of Mulgore and not a borrowed orc's shell." },
-        { id = "w2ft2_default", text = "I do, with these hands, in the evenings. Taruk taught me, and it is a small way to keep him near, so I have never asked anyone else to do it." },
+        { id = "w2ft2_default", text = "Me, with these hands, in the evenings. Taruk taught me, and it is a small way to keep him near, so I have never asked anyone else to do it." },
       },
       choices = { { text = "That is good work.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
@@ -5014,7 +5014,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I keep the peace in Orgrimmar, by the Warchief's order. Brawlers, thieves, and the odd drunk ogre; I've seen all of them on these streets before noon." } },
-      again = { { id = "h_again", text = "Anything else? Keep it short." } },
+      again = { { id = "h_again", text = "Something more? Keep it short." } },
       choices = {
         { text = "What does the Warchief ask of his grunts?", next = "thrall" },
         { text = "Where's the Valley of Strength?", next = "dir" },

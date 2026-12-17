@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are the Hatefury?", next = "hatefury" },
-        { text = "Why do you hate them so much?", next = "hate" },
+        { text = "Is your hatred of the satyrs personal?", next = "hate" },
         { text = "What's Shadowprey Village like?", next = "shadowprey" },
         { text = "What do you think of Desolace?", next = "desolace" },
         { text = "I deal with demons too, Aka'rai. Is that a problem?", next = "xwarlock", when = { class = "WARLOCK" } },
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Who is Khan Hratha?", next = "hratha" },
         { text = "Why do you hate him?", next = "why" },
-        { text = "Why are you out here alone?", next = "alone" },
+        { text = "Where are the rest of your people?", next = "alone" },
         { text = "Tell me about the centaur clans.", next = "clans" },
         { text = "My people have no love for the centaur.", next = "xtauren", when = { race = "Tauren" } },
         { text = "You have no love for the Horde, do you?", next = "xhorde", when = { faction = "Horde" } },
@@ -377,7 +377,7 @@ P:NPC {
         { id = "cl_default", text = "The Kolkar, the Gelkis, the Magram, and the Maraudine above them all, or so they believe. We fight each other more than we fight anyone, outsider, and the Alliance and the Horde have learned to use that against us." },
       },
       choices = {
-        { text = "Why do the clans fight?", next = "clans_why" },
+        { text = "What do the clans fight over?", next = "clans_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

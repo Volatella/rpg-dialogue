@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Heavy riders, and fidgety ones, because they don't like sitting still while something else does the work. Hold the harness, keep your shield off the bat's wing, and you'll reach the Sepulcher with your dignity and most of your armour." } },
       choices = {
         { text = "I'll sit still and trust the bat, Garrett.", next = "BACK", reply = "Good, and the bat will thank you for it by not tipping you into the river. Off you go.", fx = { align = { order = 1 } } },
-        { text = "I'd rather walk. I like my feet on the ground.", next = "BACK", reply = "You'll get there by Tuesday, warrior, and your feet will hate you. The bats are faster.", fx = { align = { order = -1 } } },
+        { text = "I'd rather walk. I like my feet on the ground.", next = "BACK", reply = "Walk it and you'll arrive by Tuesday, warrior, with feet that hate you. The bats are faster.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -115,7 +115,7 @@ P:NPC {
         { text = "Your bats shy from me, Garrett. They smell something, don't they?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "I'd guess warriors make poor bat riders, Garrett.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Do your bats mind carrying a hunter's beast, Garrett?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why would a mage fly your bats, Garrett?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Would a mage have any use for your bats, Garrett?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Do the bats really not mind the Light, Garrett?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not now.", next = "END" },
       },
@@ -140,7 +140,7 @@ P:NPC {
         { id = "li_default", text = "I kept horses in Lordaeron, before the plague, and I was good at it. The horses wouldn't have me when I came back, so the Dark Lady gave me bats, and I've found I like them better." },
       },
       choices = {
-        { text = "The past is better left buried.", next = "BACK", reply = "It is, mostly, though I miss the smell of hay. The bats don't smell nearly as nice.", fx = { align = { light = -1 } } },
+        { text = "The past is better left buried.", next = "BACK", reply = "Mostly, though I miss the smell of hay. The bats don't smell nearly as nice.", fx = { align = { light = -1 } } },
         { text = "It's good you remember who you were.", next = "BACK", reply = "Thank you, and I suppose I do. The horses would be glad to hear it, if they'd ever listen.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "They mind the smell of your blood, but they'll carry you, and they'll be good about it. A bat's not like a horse, because a horse remembers who it used to belong to, and a bat only remembers who fed it last." } },
       choices = {
         { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "Good, and they'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop {g:him|her}.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A mount is a mount. Feeding it is your job.", next = "BACK", reply = "It is, and I do it, but a friendly hand never hurts. Suit yourself, druid.", fx = { align = { honor = -1 } } },
+        { text = "A mount is a mount. Feeding it is your job.", next = "BACK", reply = "Feeding it's my job, and I do it, but a friendly hand never hurts. Suit yourself, druid.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -335,7 +335,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Constantly, and they're wrong to, because {pet} shows more discipline than most of my students. A beast that comes when called has never once blown up in its owner's face, and my students can't say the same." },
       },
       choices = {
-        { text = "Every trade has its use to the Forsaken.", next = "BACK", reply = "It does, and I'll remind my students of that the next time they sneer. Your arrow is welcome here.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Every trade has its use to the Forsaken.", next = "BACK", reply = "I'll remind my students of that the next time they sneer. Your arrow is welcome here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them sneer. I answer to nobody's opinion.", next = "BACK", reply = "Good, then you'll go far, and they'll keep sneering. You'll outlast them all.", fx = { align = { order = -1 } } },
       },
     },
@@ -574,7 +574,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Nothing the Scourge hasn't already done to it, I should think. Your spirits may complain, but spirits don't fund research and the Dark Lady does, so they can take it up with the Master Apothecary." } },
       choices = {
-        { text = "The earth's suffering matters too, Zinge.", next = "BACK", reply = "It does, and I'll tell the Master Apothecary you said so. He'll ignore it, but I'll have told him.", fx = { align = { light = 1 } } },
+        { text = "The earth's suffering matters too, Zinge.", next = "BACK", reply = "I'll tell the Master Apothecary you said so. He'll ignore it, but I'll have told him.", fx = { align = { light = 1 } } },
         { text = "Results come first. The earth will recover.", next = "BACK", reply = "Exactly, and the earth has recovered from worse than us. I'll carry on, then.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -596,7 +596,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll stay patient and follow your method.", next = "BACK", reply = "Good, and the ceiling thanks you. The last apprentice who rushed a distillation is still being scraped off it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Risk is how anyone learns anything, Zinge.", next = "BACK", reply = "It is, and I've the scars to prove it. Still, I'd rather not learn it from the ceiling.", fx = { align = { order = -1 } } },
+        { text = "Risk is how anyone learns anything, Zinge.", next = "BACK", reply = "I've the scars to prove it. Still, I'd rather not learn it from the ceiling.", fx = { align = { order = -1 } } },
         { text = "What do you work on here?", next = "work" },
       },
     },
@@ -608,7 +608,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "We tried once, but the imp kept setting the notes on fire, and Master Faranell decided the results weren't reproducible. Yours may watch me work so long as it watches from over there, because prisoners are tidier, and they don't argue with the method." },
       },
       choices = {
-        { text = "Prisoners scream, Zinge, but the work matters more.", next = "BACK", reply = "It does, and someone has to do it. I'm glad not everyone looks at me sideways for it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Prisoners scream, Zinge, but the work matters more.", next = "BACK", reply = "Someone has to do it. I'm glad not everyone looks at me sideways for it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Even I find testing on prisoners beneath us, Zinge.", next = "BACK", reply = "Beneath us? We're beneath the ground, warlock, and so are they. The work carries on.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Faranell seems a hard master.", next = "faranell" },
       },

@@ -69,7 +69,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_zf_default", text = "You see what Zalazane be wantin' to make of the Echo Isles. The Sandfury witch doctors drag their dead up to guard the walls and call it devotion, but a spirit pulled back into rotten flesh never be grateful for it. I teach that the dead deserve rest, and Zul'Farrak be a whole city that forget it." } },
       choices = {
-        { text = "The dead deserve their rest, whoever raised them.", next = "BACK", reply = "They do, and Gadrin be glad to hear you say it. Rest be the last gift we give our dead, and Zalazane steal even that.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The dead deserve their rest, whoever raised them.", next = "BACK", reply = "Gadrin be glad to hear you say it. Rest be the last gift we give our dead, and Zalazane steal even that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If the dead can still fight, it's a waste not to use them.", next = "BACK", reply = "A waste, you say, like the dead be tools on a shelf. That be how Zalazane talk, child, before he fall.", fx = { align = { light = -1 } } },
         { text = "You must have known the Sandfury witch doctors.", next = "xcl_zf2" },
       },
@@ -278,7 +278,7 @@ P:NPC {
     mage = {
       lines = { { id = "ma_default", text = "Strange? A little, yes, because the Darkspear got the loa and the witch doctors and never need human books. But a sharp mind be a sharp mind, and Zalazane prove a witch doctor can go wrong too, so I judge the student and not the school." } },
       choices = {
-        { text = "The tribe needs every kind of power it can get.", next = "BACK", reply = "It does, child, and Vol'jin say the same. Learn your books, and bring what you learn home to the tribe.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The tribe needs every kind of power it can get.", next = "BACK", reply = "Vol'jin say the same, child. Learn your books, and bring what you learn home to the tribe.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll keep the old ways close, beside the new.", next = "BACK", reply = "That be wisdom, child, more than most young ones have. The loa will watch over you, books and all.", fx = { affinity = 2, align = { order = 1 } } },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you got a good spirit in you, child, and old Gadrin can see spirits better than he see faces these days. Yours be a bright one." },
+      { id = "rg_1", text = "Old Gadrin can see spirits better than he see faces these days, child, and yours be a bright one." },
       { id = "rg_2", when = { fondness = "tone" }, text = "You speak to an old troll with manners, and dat warm my bones more than the sun on the shore. Not many young ones bother." },
       { id = "rg_3", when = { race = "Troll" }, text = "You be Darkspear through and through, and you make your people proud. I see Sen'jin's stubbornness in you, mon, and I mean it kindly." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "Dere be a warmth in you the loa like, child, a light dat don't burn. Keep it, because Zalazane lost his and never found it again." },

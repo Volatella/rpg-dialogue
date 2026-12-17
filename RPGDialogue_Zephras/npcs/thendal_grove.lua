@@ -42,7 +42,7 @@ P:NPC {
   nodes = {
     x8_log = {
       lines = {
-        { id = "x8_log_1", text = "I do, though Rorian calls it a journal of my handwriting more than of the winds. Every dawn I mark which way the air moves through the stones, how hard, and whether the sprites came with it, and lately the pages read like a fever chart." },
+        { id = "x8_log_1", text = "Every dawn, though Rorian calls it a journal of my handwriting more than of the winds. I mark which way the air moves through the stones, how hard, and whether the sprites came with it, and lately the pages read like a fever chart." },
       },
       choices = {
         { text = "Show me the worst of the pages.", next = "x8_log2" },
@@ -280,7 +280,7 @@ P:NPC {
     },
     ela_hal3 = {
       lines = {
-        { id = "ela_hal3_1", text = "It is, but nobody on this isle ever got lost twice after one of Halaan's walks. He's grateful for every ranger who comes back, and he says so stiffly, as if gratitude were a piece of armour that didn't fit him." },
+        { id = "ela_hal3_1", text = "Hard, but nobody on this isle ever got lost twice after one of Halaan's walks. He's grateful for every ranger who comes back, and he says so stiffly, as if gratitude were a piece of armour that didn't fit him." },
       },
       choices = {
         { text = "Then I'll thank him for you. Something else.", next = "BACK" },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "ela_st1_1", text = "Yala Windwatcher keeps the stones, but I keep an eye on Yala, because the cultists who stirred up the sprites came out of those same trees. If the Al'Aketh want the grove, they'll go through the stones first." },
       },
       choices = {
-        { text = "Why would the cult want the stones?", next = "ela_st2" },
+        { text = "What would the cult want with the stones?", next = "ela_st2" },
         { text = "I've walked the stones. The air there hums.", next = "ela_st2", when = { race = "Skyborne" } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -320,7 +320,7 @@ P:NPC {
           text = "A visitor from below, out among the bugs. You didn't come all this way for cirrusflies, I'd hope, but since you're here, I won't turn down help." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The bugs won't wait." },
+        { id = "h_again", text = "The bugs won't wait, so be quick." },
         { id = "h_again2", text = "Quickly, then; the stones won't watch themselves." },
       },
       choices = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "The elders should act, not argue.", next = "BACK", reply = "They should, and I've said so more than once, quietly. Until they do, I'll keep my bow strung.", fx = { align = { order = -1 } } },
-        { text = "Do your duty and trust the elders.", next = "BACK", reply = "I do, every day, and it's good to hear it called duty and not stubbornness. Winds guide you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Do your duty and trust the elders.", next = "BACK", reply = "Each day, and it's good to hear it called duty and not stubbornness. Winds guide you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -576,7 +576,7 @@ P:NPC {
         { id = "k_default", text = "For now it is, and I hate it. If we cull the hungriest, the rest may keep away, but I'd rather we fed them than buried them, if we had food enough for both." },
       },
       choices = {
-        { text = "The village comes first. Cull them.", next = "BACK", reply = "It does, and I'll do what I must. I just don't have to like it.", fx = { align = { light = -1 } } },
+        { text = "The village comes first. Cull them.", next = "BACK", reply = "I'll do what I must. I just don't have to like it.", fx = { align = { light = -1 } } },
         { text = "Then we should find them another way to live.", next = "BACK", reply = "If you find one, I'll be the first to try it. Until then, I'll do what keeps the children safe.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

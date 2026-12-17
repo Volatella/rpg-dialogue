@@ -67,7 +67,7 @@ P:NPC {
     },
     promise = {
       big = true,
-      lines = { { id = "pr_default", text = "It is, and I've kept it twenty years, though most who come to me want the secrets without the sweat. I tell them the same thing Galvan told me: the steel doesn't care who your father was." } },
+      lines = { { id = "pr_default", text = "Twenty years I've carried it, though most who come to me want the secrets without the sweat. I tell them the same thing Galvan told me: the steel doesn't care who your father was." } },
       choices = {
         { text = "A promise kept that long deserves respect.", next = "BACK", reply = "Respect's fine, but I'd sooner have six good bracers. Still, I thank you for saying it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Twenty years is long enough. He's not coming back.", next = "BACK", reply = "Maybe not, but a promise doesn't end because the man who heard it left. That's rather the point of one.", fx = { align = { honor = -1 } } },
@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Six bracers. You'll have them.", next = "BACK", reply = "Good. Every rivet, mind, and I'll be counting.", fx = { affinity = 1 } },
-        { text = "Why bracers, and not a breastplate?", next = "test_why" },
+        { text = "You'd take bracers over a breastplate?", next = "test_why" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -255,7 +255,7 @@ P:NPC {
       big = true,
       lines = { { id = "s_default", text = "I know where people live and when they were born, which is not the same as their secrets, though some think it is. A man who sold what I know would be rich within a week and hanged within a month." } },
       choices = {
-        { text = "Then keep your silence. The city depends on it.", next = "BACK", reply = "It does, and I do. Thank you for understanding it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then keep your silence. The city depends on it.", next = "BACK", reply = "I keep it, too. Thank you for understanding.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A clever man could sell a little and never hang.", next = "BACK", reply = "Then he'd be a clever man with a short career. Good day to you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -355,13 +355,13 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("The Touch of Zanzil") }, text = "And how's the patient? No lingering green tinge, no voices in the night that aren't your own? Splendid, that's a ninety percent success, which is excellent for voodoo." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a flask about to do something interesting." },
+        { id = "h_again", text = "Stand back a pace, would you? I've a flask about to do something interesting." },
         { id = "h_again2", text = "Quickly, quickly, I'm counting bubbles." },
       },
       choices = {
         { text = "What is the Touch of Zanzil?", next = "zanzil" },
         { text = "You were talking to that squirrel.", next = "squirrel" },
-        { text = "Why does SI:7 keep a doctor in the cellar?", next = "cellar" },
+        { text = "SI:7 keeps its own doctor down here?", next = "cellar" },
         { text = "Fellow gnome. Do you miss Gnomeregan?", next = "gnomeregan", when = { race = "Gnome" } },
         { text = "What's in the green flask?", next = "green" },
         { text = "Who else comes down here for treatment?", next = "e3_patients" },
@@ -587,7 +587,7 @@ P:NPC {
         { id = "k_tailor", when = { profession = "Tailoring" }, text = "Whatever you can spare after your own needles have had their fill, friend; I know a tailor's hoard when I see one. Wool, silk, mageweave, runecloth, it all finds a use." },
       },
       choices = {
-        { text = "Why should the officers get the fine cloth?", next = "officers" },
+        { text = "Who decided the officers get the fine cloth?", next = "officers" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -626,7 +626,7 @@ P:NPC {
     },
     e3_wagon2 = {
       lines = {
-        { id = "e3_wagon2_l0", text = "You'll get no argument from me, and you'll find plenty of folk at Sentinel Hill who say the same. Gryan Stoutmantle takes volunteers, I hear, and every bandit he puts away is another cart of wool I might see again." },
+        { id = "e3_wagon2_l0", text = "No argument here. Gryan Stoutmantle takes volunteers at Sentinel Hill, I hear, and every bandit he puts away is another cart of wool I might see again." },
       },
       choices = {
         { text = "Perhaps I'll visit Sentinel Hill. Something else.", next = "BACK" },
@@ -714,7 +714,7 @@ P:NPC {
     morganth = {
       lines = { { id = "m_default", text = "A mage of this Sanctum who fell to the dark arts and would not turn back from them, so we banished him. He took Ur's Treatise on Shadow Magic when he went, and he sits with it now in the Tower of Ilgalar in Redridge.", fx = { learn = { "morganth" } } } },
       choices = {
-        { text = "Why not burn the book?", next = "burn" },
+        { text = "Wouldn't it be safer to burn the book?", next = "burn" },
         { text = "You should have watched him closer.", next = "watched" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -723,7 +723,7 @@ P:NPC {
       big = true,
       lines = { { id = "b_default", text = "Would you burn the only map of an enemy's fortress? A book that dangerous also teaches us how to stop what's in it, so we keep it sealed and read it only when we must. That is the whole purpose of a Sanctum." } },
       choices = {
-        { text = "Then keep it sealed. Knowledge has its uses.", next = "BACK", reply = "It does, and it has its dangers, and we bear both. I'm glad you see it.", fx = { align = { order = 1 } } },
+        { text = "Then keep it sealed. Knowledge has its uses.", next = "BACK", reply = "Uses and dangers alike, and we bear both. It's good that you see it.", fx = { align = { order = 1 } } },
         { text = "Some knowledge is better burned than kept.", next = "BACK", reply = "Perhaps, and Morganth would have agreed with you before he fell. We'll keep it all the same.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -736,7 +736,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Behind its walls and its shield, rebuilding, since Archimonde left it in ruin. The Kirin Tor are reclusive now and slow to trust, and they struggle to contain the wild arcane energies the destruction left behind.", fx = { learn = { "dalaran", "kirin_tor" } } } },
       choices = {
         { text = "Will they ask Stormwind for help?", next = "dalaran_help" },
-        { text = "Why aren't you in Dalaran yourself?", next = "dalaran_why" },
+        { text = "Wouldn't Dalaran suit a mage like you better?", next = "dalaran_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -776,7 +776,7 @@ P:NPC {
       big = true,
       lines = { { id = "wl_default", text = "We both draw power from somewhere other than ourselves, true, but I know where mine goes when I am done with it. Yours has a will of its own and a long memory." } },
       choices = {
-        { text = "What serves me stays on a short leash, Sorcerer.", next = "BACK", reply = "Every one of your kind says so, until the leash snaps. I hope yours is stronger than most.", fx = { align = { order = 1 } } },
+        { text = "What serves me stays on a short leash, Sorcerer.", next = "BACK", reply = "Leashes hold right up until they snap. I hope yours is stronger than most.", fx = { align = { order = 1 } } },
         { text = "Power is power. Your wards are just politer chains.", next = "BACK", reply = "Then be glad of my chains, because they're what keeps your kind welcome in this city.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -857,7 +857,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Shelf Picked") }, text = "The shelf is full again, thanks to you, and I've stopped waking up at night thinking about it. That's a great service to a librarian." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quietly, please." },
+        { id = "h_again", text = "Quietly, please; the readers here startle easily." },
         { id = "h_again2", text = "Yes? I've a cart of returns, but I can spare you a moment." },
       },
       choices = {
@@ -895,7 +895,7 @@ P:NPC {
     thieves = {
       lines = { { id = "t_default", text = "Nobles' sons who forget to return what they borrow, scholars who think a margin is for their opinions, and the odd clerk who sells a page to a collector. Nobody steals a whole book, but they take it a page at a time." } },
       choices = {
-        { text = "A page at a time is still theft.", next = "BACK", reply = "It is, and I say so, and they laugh. You're kind to agree." },
+        { text = "A page at a time is still theft.", next = "BACK", reply = "I say so, and they laugh. You're kind to agree." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -927,7 +927,7 @@ P:NPC {
     },
     e3_care2 = {
       lines = {
-        { id = "e3_care2_l0", text = "They could, and Garion Wendell says so every time we meet, but a ward wants paying for and the crown's purse is closed. I've asked three times in writing, and I've had two replies telling me my request has been filed, which, I'll admit, amuses me." },
+        { id = "e3_care2_l0", text = "They could, and I've said as much in writing three times, but a ward wants paying for and the crown's purse is closed. I've had two replies telling me my request has been filed, which, I'll admit, amuses me." },
       },
       choices = {
         { text = "Filed, like everything else. Something else.", next = "BACK" },

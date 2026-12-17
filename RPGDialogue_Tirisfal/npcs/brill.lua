@@ -48,7 +48,7 @@ P:NPC {
   nodes = {
     prej_zygand = {
       big = true,
-      lines = { { id = "prej_zygand_default", text = "I think the Crusade trained you to hate what you now are, and that kind of training doesn't rot away with the flesh. Their scouts come into Tirisfal wearing our faces more often than you'd like to know, and each of them swore they were done with the red." } },
+      lines = { { id = "prej_zygand_default", text = "The Crusade trained you to hate what you now are, and that kind of training doesn't rot away with the flesh. Their scouts come into Tirisfal wearing our faces more often than you'd like to know, and each of them swore they were done with the red." } },
       choices = {
         { text = "The Crusade burned me. I'll burn them back, every last one.", next = "BACK", reply = "That's the answer I want to hear, and you'll get your chance soon enough at Solliden. Burn them back, but burn them where I can see it.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I still think some of them were right about the Scourge.", next = "BACK", reply = "Right about the Scourge, perhaps, and wrong about everything else, including you. Say that a little more quietly in Brill, corpse.", fx = { align = { light = 1 }, affinity = -1 } },
@@ -260,7 +260,7 @@ P:NPC {
           reply = "They bled at Hyjal for their tree, and the rest of the world happened to be standing behind it. I'll grant you they bled, though, and the Deathguard respects anyone who holds a line.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "Then they share the blame for Lordaeron.", next = "BACK",
-          reply = "They do, in my ledger, and the Dark Lady keeps a longer one than mine. Remember that if a Sentinel ever tells you how much the kaldorei have suffered.",
+          reply = "In my ledger they do, and the Dark Lady keeps a longer one than mine. Remember that if a Sentinel ever tells you how much the kaldorei have suffered.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { night_elves = "hate" } } },
         { text = "Can we turn to something else, Executor?", next = "BACK" },
       },
@@ -274,7 +274,7 @@ P:NPC {
           reply = "The Lich King has my blade already, and he'll have it to the end. You're right that I've only so much hatred to spend, and I'd be a fool to waste it on a forest.",
           fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Blame them all. The living owe us for Lordaeron.", next = "BACK",
-          reply = "They do, every one of them, and don't let anyone tell you the dead have short memories. We have nothing else left to keep.",
+          reply = "Every one of them, and don't let anyone tell you the dead have short memories. We have nothing else left to keep.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "distrust" } } },
         { text = "I had something else on my mind, Executor.", next = "BACK" },
       },
@@ -387,7 +387,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're useful, and you've proven it more than once in Tirisfal. I don't say that to many, so take it for what it's worth." },
+      { id = "rg_1", text = "Useful. That's what you are, and you've proven it more than once in Tirisfal. I don't say that to many, so take it for what it's worth." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've killed Scarlets for me without being asked twice and without asking for thanks. That puts you ahead of half the Deathguard I command." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak plainly and you don't waste my time with flattery. I've no patience left for anything else, and you seem to understand that." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you finish the work, which is the whole of a soldier's worth. I'd put you on the walls of Brill tomorrow." },
@@ -670,7 +670,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my spells off your square, Magistrate.", next = "BACK", reply = "Splendid. My thatch thanks you, and so do I.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll practise where I like, Magistrate.", next = "BACK", reply = "You'll practise in front of the Deathguard, and they're not known for their patience. Do keep it modest.", fx = { align = { order = -1 } } },
+        { text = "I'll practise where I like, Magistrate.", next = "BACK", reply = "Then practise in front of the Deathguard, who are not known for their patience. Do keep it modest.", fx = { align = { order = -1 } } },
         { text = "How did you take Brill back, Magistrate?", next = "brill" },
       },
     },
@@ -1169,7 +1169,7 @@ P:NPC {
 
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I think I would, yes, because burning is still feeling, and I've not felt a thing since I woke. You're luckier than you know, {class}, and I hope you don't waste it on being bitter." } },
+      lines = { { id = "xfpala_default", text = "Yes, I would, because burning is still feeling, and I've not felt a thing since I woke. You're luckier than you know, {class}, and I hope you don't waste it on being bitter." } },
       choices = {
         { text = "Then I'll hold it gladly, for both of us.", next = "BACK", reply = "That's sweet of you, dear, and I'll take it gladly. Hold it tight, because the rest of us are a little colder for not having it.", fx = { align = { light = 1 } } },
         { text = "It's no gift, Gretchen. Be glad you're spared it.", next = "BACK", reply = "Spared it, yes, and spared everything else besides. I'd trade a great deal for a little burning, dear.", fx = { align = { light = -1 } } },
@@ -1225,7 +1225,7 @@ P:NPC {
         { text = "Would you want to feel the Light, even if it burned?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "What was your old farm like, Gretchen?", next = "w3_farm" },
         { text = "I'll be back with it.", next = "END", fx = { affinity = 1 } },
-        { text = "Why would Coleman go quiet over the Agamands?", next = "dd_family", when = { questDone = TODO_QUEST("Deaths in the Family") } },
+        { text = "Coleman went quiet over the Agamands?", next = "dd_family", when = { questDone = TODO_QUEST("Deaths in the Family") } },
       },
       again = {
         { id = "h_again", text = "Something else, dear? I'll be in this chair until the tea goes cold, and it always does." },
@@ -1491,7 +1491,7 @@ P:NPC {
         { text = "I'm a rogue. Who in Brill should I know?", next = "rogue", when = { class = "ROGUE" } },
         { text = "I doubt many mages drink at the Gallows' End, Renee.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Will you serve someone with fire at their heel, Renee?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why do you ask paladins how sure they are, Renee?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "You ask paladins how sure they are, Renee?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "You keep looking over here, Renee.", next = "fl", when = { flirt = true, ["not"] = { npcFlagBefore = "ren_fl_rebuff" } } },
         { text = "You were Scarlet once, Renee. What do you think of humans?", next = "hu_renee" },
         { text = "Just a room, thanks.", next = "END" },
@@ -1558,7 +1558,7 @@ P:NPC {
       choices = {
         { text = "I'll mind the furniture and keep my spells quiet.", next = "BACK", reply = "Bless you, love, and Cain will owe you a drink for being the first mage who meant it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If a Crusader comes through that door, he burns.", next = "BACK", reply = "Then aim carefully, love, because the bar's oak and I'm fond of it. The bucket's by the door if you need it.", fx = { align = { order = -1 } } },
-        { text = "Why keep an inn now, Renee?", next = "why" },
+        { text = "An inn, Renee, after everything?", next = "why" },
       },
     },
     xwarlock = {
@@ -1630,7 +1630,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "I knelt in their chapels once, in Lordaeron, before they decided that every grieving face belonged to a spy. I keep my own small prayers now, by the fire and away from them, and I find the habit hard to break and harder to explain." } },
       choices = {
         { text = "Keep your prayers, Eleanor. The Crusade doesn't own them.", next = "BACK", reply = "No, they don't, and it's taken me years to believe it. Thank you for saying it aloud.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Every Crusader prays too. Your prayers prove nothing.", next = "BACK", reply = "They do, and I've heard them pray over pyres, so I know better than most. I'll keep mine quiet all the same, because they're mine.", fx = { align = { light = -1 } } },
+        { text = "Every Crusader prays too. Your prayers prove nothing.", next = "BACK", reply = "I've heard them pray over pyres, so I know better than most. I'll keep mine quiet all the same, because they're mine.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1639,7 +1639,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Back to the fire and face to the dark, and never let the fire grow so bright that you can't see past it. A good camp is a small fort, {class}, and I've watched soldiers forget that the moment they sit down." } },
       choices = {
         { text = "Then I'll take the first watch tonight.", next = "BACK", reply = "Good, then I'll sleep easier than I have in weeks. Wake me if the fire burns down, or if anything with red tabards walks by.", fx = { align = { order = 1 } } },
-        { text = "I'd rather the fire roared, and let whatever comes, come.", next = "BACK", reply = "You'll be the first thing they see, {class}, and the last thing you'll see is them. I'd rather you kept it small.", fx = { align = { order = -1 } } },
+        { text = "I'd rather the fire roared, and let whatever comes, come.", next = "BACK", reply = "A roaring fire makes you the first thing they see, {class}, and they'll be the last thing you see. I'd rather you kept it small.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1684,7 +1684,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. I'm not with the Crusade, before you ask, and I'll admit I've never been so relieved to see the Light in someone's hands as I am now that it isn't theirs." },
       },
       choices = {
-        { text = "Why do you keep so far from the Crusade, Eleanor?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "You keep well clear of the Crusade, Eleanor?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do you light your fires with flint, Eleanor, or ask them?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Why stay in a dead land, Eleanor, when the world is wide?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You'd be warmer in an inn than out here.", next = "why" },
@@ -1694,8 +1694,8 @@ P:NPC {
         { text = "I could light your fire with a word, Eleanor.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "How does a warrior keep a camp safe, Eleanor?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "There must be some game worth taking along this road, Eleanor.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why would I need a campfire, Eleanor? I carry my own flame.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why are you so quick to say you're not with the Crusade?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "What would I want with a campfire, Eleanor? I carry my own flame.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "You're very quick to deny the Crusade. Is that habit?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Safe travels.", next = "END" },
       },
       again = {
@@ -1740,7 +1740,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll sit by the fire and learn.", next = "BACK", reply = "Good, sit close, and watch the road while you're at it. You'll learn more than you expect.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Firelight's bad for a rogue, Eleanor. People remember your face.", next = "BACK", reply = "They do, and that's half the reason I keep one. A face I've seen by firelight is a face I'll remember on the road.", fx = { align = { honor = -1 } } },
+        { text = "Firelight's bad for a rogue, Eleanor. People remember your face.", next = "BACK", reply = "That's half the reason I keep one. A face I've seen by firelight is a face I'll remember on the road.", fx = { align = { honor = -1 } } },
         { text = "You'd be warmer in an inn than out here.", next = "why" },
       },
     },
@@ -1752,8 +1752,8 @@ P:NPC {
       },
       choices = {
         { text = "Flint first, then. I'll learn it properly.", next = "BACK", reply = "Good. Wet wood and wind will teach you more than any spellbook, and you'll thank me on a cold night.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll use the spell; that's what it's for.", next = "BACK", reply = "It is, and you're welcome to it, but one day you'll be too tired to cast. Remember the flint then, and remember me.", fx = { align = { order = -1 } } },
-        { text = "Why camp at all, when there are inns?", next = "why" },
+        { text = "I'll use the spell; that's what it's for.", next = "BACK", reply = "You're welcome to it, but one day you'll be too tired to cast. Remember the flint then, and remember me.", fx = { align = { order = -1 } } },
+        { text = "A camp, when there are inns?", next = "why" },
       },
     },
   },

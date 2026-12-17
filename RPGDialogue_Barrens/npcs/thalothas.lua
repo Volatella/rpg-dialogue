@@ -140,7 +140,7 @@ P:NPC {
       lines = { { id = "al_default", text = "Then I'll not ask you to sail against them, friend. I'll not hold Northwatch's guns against everyone who wears the same tabard, but I'll not pretend they didn't sink my ship, either." } },
       choices = {
         { text = "Some of our soldiers forget whose peace they keep.", next = "BACK", reply = "That's a generous thing to admit, and you're the first in that tabard to say it to me. Perhaps the peace is worth more than I've been giving it credit for.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A ship from a Horde port takes its chances.", next = "BACK", reply = "Spoken like someone who's never watched cannon fire take a hull to pieces. My crew weren't soldiers, friend, and they took no chances but the sea's.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "A ship from a Horde port takes its chances.", next = "BACK", reply = "Have you ever watched cannon fire take a hull to pieces? My crew weren't soldiers, friend, and they took no chances but the sea's.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

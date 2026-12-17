@@ -53,7 +53,7 @@ P:NPC {
     },
     opn_wildhammer_r = {
       lines = {
-        { id = "opn_wildhammer_r_default", text = "It is, and it sit on me heavy, mon. Go, and come back with Vilebranch blood on you." },
+        { id = "opn_wildhammer_r_default", text = "Dat it is, and it sit on me heavy, mon. Go, and come back with Vilebranch blood on you." },
       },
       choices = {
         { text = "I'd like to talk about something else, Primal.", next = "BACK" },
@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "The Revantusk need more warriors, Primal. I can fight.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "Tell me about the raid.", next = "raid" },
-        { text = "Why do the other trolls hate you?", next = "tribes" },
+        { text = "The other tribes seem to hate you. What happened?", next = "tribes" },
         { text = "How did the Revantusk come to the Horde?", next = "horde" },
         { text = "The Wildhammer must trouble you too.", next = "wildhammer" },
         { text = "The name Malkhor seems to weigh on you.", next = "malkhor" },
@@ -406,7 +406,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you be good people, {name}, and de Revantusk don't say dat to many outsiders. You fight for us when you don't have to, and I see it." },
+      { id = "rg_1", text = "You be good people, {name}, and de Revantusk don't say dat to many outsiders. You fight for us when you don't have to, and I see it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've killed Vilebranch for me and brought back what I asked, mon. My people speak your name around de fires now, and dat be no small thing." },
       { id = "rg_troll", when = { race = "Troll" }, text = "You be troll, and you remember what dat means, mon. De Revantusk be your family whenever you need one." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word, and you fight straight, mon. Dat be rare in de Hinterlands, where everybody got a knife behind de back." },
@@ -471,7 +471,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "You can't, mon, not wearin' dat banner. Go home and tell de dwarves to stay out of de sky over my village." },
     },
     spite = {
-      { id = "sp_1", text = "I think you be a coward with a big mouth, mon. Even de Vilebranch got more spine." },
+      { id = "sp_1", text = "Coward with a big mouth, dat be you, mon. Even de Vilebranch got more spine." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think de dwarves send you to count my spears. Go back and tell dem we got plenty." },
     },
   },
@@ -1163,7 +1163,7 @@ P:NPC {
         { text = "What's the best bait on this coast?", next = "bait", when = { profession = "Fishing" } },
         { text = "I could freeze the water and catch them that way.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Sitting this still is a lot like keeping watch.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Why would a warrior sit and watch the water, Katoom?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "A warrior who sits and watches the water, Katoom?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Could your rod catch anything a hunter couldn't, Katoom?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Do you fish with respect for the waters, Katoom?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Does the Light ever trouble a fisherman's peace, Katoom?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -1492,7 +1492,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Plate is plate, and a dent is a dent, whoever wears it. I'll say this, though: the knights who guarded the camps kept their armour very clean, and you keep yours dented, and I like you better for it." } },
       choices = {
-        { text = "Dents are honest. I earn them in the fight.", next = "BACK", reply = "Spoken like a warrior. Hang that plate on my rack and every grunt who walks past will know you stood in the front rank.", fx = { align = { honor = 1 } } },
+        { text = "Dents are honest. I earn them in the fight.", next = "BACK", reply = "Good. Hang that plate on my rack and every grunt who walks past will know you stood in the front rank.", fx = { align = { honor = 1 } } },
         { text = "Clean or dented, it's only armour. Don't read into it.", next = "BACK", reply = "Only armour, yes, but I can tell from these scratches that you take your hits on the left and you don't step back. That's a lot to learn from a plate.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1501,7 +1501,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The coal comes from the hills and the wood from the forest, and I'll not deny I've burned a good deal of both. But the village needs its blades, and the Vilebranch don't wait for a druid to give us permission." } },
       choices = {
-        { text = "The village needs blades. The forest can spare the wood.", next = "BACK", reply = "They do, and I'm grateful every day I swing the hammer. The shamans grumble at my smoke, but none of them turn down a new spearhead.", fx = { align = { order = 1 } } },
+        { text = "The village needs blades. The forest can spare the wood.", next = "BACK", reply = "Grateful I am, every day I swing the hammer. The shamans grumble at my smoke, but none of them turn down a new spearhead.", fx = { align = { order = 1 } } },
         { text = "Burn less, smith. The forest is all we have.", next = "BACK", reply = "I've heard that from the shamans too, and I'll try. I already burn the deadfall first, and I don't cut anything the Mystic has tied a charm to.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1513,7 +1513,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I mend anything broken, and a bow is just a long thing that breaks more often. Keep {pet} back from the coals while I work, hunter, because I don't mend fur." },
       },
       choices = {
-        { text = "Your tools should come back. A debt like that matters.", next = "BACK", reply = "It does, and I'll get them back one day. He kept them safe for me when I couldn't carry them, and I'd like to put them in his hands myself.", fx = { align = { honor = 1 } } },
+        { text = "Your tools should come back. A debt like that matters.", next = "BACK", reply = "I'll get them back one day. He kept them safe for me when I couldn't carry them, and I'd like to put them in his hands myself.", fx = { align = { honor = 1 } } },
         { text = "Tools are tools. Forge new ones and forget the gnome.", next = "BACK", reply = "Forget him? He saved my life, and you'd not forget that either. The tools come home.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Slagtree.", next = "BACK" },
       },
@@ -1532,7 +1532,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Ask away, but tell it I'm grateful already, because it never let me down, even when the Vilebranch took my tools. The trolls here leave little offerings by the coals, and I've stopped sweeping them up, since the steel's come out cleaner ever since." } },
       choices = {
         { text = "I'll bless it for the whole village. Revantusk's forge serves everyone.", next = "BACK", reply = "Then the village thanks you, and so do I. Every spear and fishhook on this beach came out of that fire.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The fire answers whoever feeds it. You don't need a blessing.", next = "BACK", reply = "It does, and it's always answered me. Bless it anyway, if you like.", fx = { align = { order = -1 } } },
+        { text = "The fire answers whoever feeds it. You don't need a blessing.", next = "BACK", reply = "It's always answered me. Bless it anyway, if you like.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1953,7 +1953,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Everything scares off my grouper, so I'd not single out the Light. Still, I've sat on this pier a long time, and I'd rather blame a paladin than admit I'm a poor fisherman, so do me the kindness of standing further down." } },
       choices = {
         { text = "I'll stand further down, Gorkas. Good fishing.", next = "BACK", reply = "Good fishing to you too, and thank you. The grouper will thank you as well, by staying near.", fx = { align = { order = 1 } } },
-        { text = "The pier's as much mine as yours, Gorkas.", next = "BACK", reply = "It is, aye, and you're welcome to it, so long as you're quiet. Grouper don't like company.", fx = { align = { order = -1 } } },
+        { text = "The pier's as much mine as yours, Gorkas.", next = "BACK", reply = "Yours as much as mine, and you're welcome to it, so long as you're quiet. Grouper don't like company.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1992,7 +1992,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Every time we fly west past Aerie Peak, though the riders keep high and the gryphons don't like the cold up there. A spellcaster riding with us makes the dwarves think twice, because they're happy to shoot at a wind rider but they don't like being shot back at." } },
       choices = {
         { text = "I'll fly escort, and fight only if they strike first.", next = "BACK", reply = "Good. The Wildhammer patrols watch for a rider who turns toward them, so keep your beast's head pointed down the coast and they'll mostly let you be.", fx = { align = { honor = 1 } } },
-        { text = "I'll knock a few gryphons down before they get the chance.", next = "BACK", reply = "You'll start a war over the Hinterlands, and the Primal will have your head. Mind yourself.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll knock a few gryphons down before they get the chance.", next = "BACK", reply = "Knock one down and you start a war over the Hinterlands, and the Primal will have your head. Mind yourself.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2029,7 +2029,7 @@ P:NPC {
           text = "You fell off a cliff, didn't you? There's a lot of them in the Hinterlands, and my wind riders would have carried you past every one for a few coins." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Be quick, and keep your shadow off the water; the line's twitching." },
+        { id = "h_again", text = "Be quick, and keep your shadow off the water; the line's twitching." },
         { id = "h_again2", text = "Say it, but quietly." },
       },
       choices = {
@@ -2052,7 +2052,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every rider brings a bag and a mouth, and the mouth is worth more. I hear what Hammerfall worries about before Drum Fel does, and what the Undercity whispers before the Dark Lady hears it, and I keep it all behind my tusks, mostly." } },
       choices = {
-        { text = "Keep it behind your teeth. Loose talk gets riders killed.", next = "BACK", reply = "It does, and I keep it there. The riders tell me where they're flying because they know it won't reach Aerie Peak.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Keep it behind your teeth. Loose talk gets riders killed.", next = "BACK", reply = "I keep it there. The riders tell me where they're flying because they know it won't reach Aerie Peak.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "News like that should be sold, Gorkas.", next = "BACK", reply = "Sold to whom? The Alliance? You'd have every rider in Revantusk after you. It stays with me.", fx = { align = { honor = -1 } } },
         { text = "Fine, then. Something else.", next = "BACK" },
       },

@@ -50,7 +50,7 @@ P:NPC {
         { text = "What is the balance of Light and Shadow?", next = "balance" },
         { text = "What is your trial?", next = "trial" },
         { text = "Who were you, in life?", next = "life" },
-        { text = "Why keep watch beneath Light's Hope?", next = "chapel" },
+        { text = "What keeps you watching beneath Light's Hope?", next = "chapel" },
         { text = "Some say Shadow has no place in a priest.", next = "shadow", when = { class = "PRIEST" } },
         { text = "Can a Forsaken priest still serve the Light?", next = "forsaken", when = { race = "Scourge", class = "PRIEST" } },
         { text = "I'll leave you to your vigil.", next = "END" },
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "shh_default", text = "Your teachers lived in cities with walls, and I lived here, at the end of things. Whose lesson will you carry out of this crypt, theirs or mine?" } },
       choices = {
         { text = "Yours. The Plaguelands taught you what walls never could.", next = "BACK", reply = "Then carry it carefully, because the Plaguelands teach hard lessons. Walls are not the only things that fall.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Theirs. Doctrine keeps priests from losing themselves.", next = "BACK", reply = "It does, and I won't mock it. Only remember that much of it was written in Stormwind, by men who never stood where we are standing.", fx = { align = { order = 1 } } },
+        { text = "Theirs. Doctrine keeps priests from losing themselves.", next = "BACK", reply = "I won't mock it. Only remember that much of it was written in Stormwind, by men who never stood where we are standing.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -230,7 +230,7 @@ P:NPC {
       },
     },
     mb_ledger = {
-      lines = { { id = "mbl_1", text = "It does, if ye can read numbers the way some folk read tea leaves. Holy water up, linen down, an' two more names crossed off the duty roll every week, an' that's the war at Light's Hope in a single page." } },
+      lines = { { id = "mbl_1", text = "Aye, if ye can read numbers the way some folk read tea leaves. Holy water up, linen down, an' two more names crossed off the duty roll every week, an' that's the war at Light's Hope in a single page." } },
       choices = {
         { text = "Whose names are crossed off?", next = "mb_ledger2" },
         { text = "Two a week is better than it could be.", next = "mb_ledger2" },
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Do the officers really count every Scourge I kill?", next = "dd_scourge", when = { killed = { name = { "Skeletal", "Ghoul", "Rotting", "Zombie", "Gargoyle", "Abomination" }, min = 100 } } },
         { text = "Show me what you have.", next = "BUSINESS" },
-        { text = "Why won't you sell to strangers?", next = "strangers" },
+        { text = "You won't sell to strangers?", next = "strangers" },
         { text = "What are the mantles of the Dawn?", next = "mantles", when = { reputation = { faction = "Argent Dawn", min = "honored" } } },
         { text = "How does a dwarf end up at Light's Hope?", next = "how" },
         { text = "What does the chapel run short of?", next = "short" },
@@ -321,7 +321,7 @@ P:NPC {
     mantles = {
       lines = { { id = "mn_default", text = "Enchanted mantles for yer shoulders, tae turn aside fire, frost, shadow, nature or the arcane. Once the Dawn reveres ye, bring me ten valor tokens as a sign o' faith, an' I'll sell ye whichever ye need." } },
       choices = {
-        { text = "Why ask for tokens on top of reputation?", next = "mantles_why" },
+        { text = "Tokens, on top of reputation?", next = "mantles_why" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

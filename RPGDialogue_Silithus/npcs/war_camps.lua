@@ -172,7 +172,7 @@ P:NPC {
       },
     },
     circle2 = {
-      lines = { { id = "cr2_default", text = "I think they know more than they're telling, and that's never comforted a soldier. Commander Mar'alith walks the walls of the Hold every night, staring south, and a man doesn't do that unless he's expecting company." } },
+      lines = { { id = "cr2_default", text = "They know more than they're telling, and that's never comforted a soldier. Commander Mar'alith walks the walls of the Hold every night, staring south, and a man doesn't do that unless he's expecting company." } },
       choices = { { text = "Unwelcome company. Something else.", next = "BACK" } },
     },
   },
@@ -226,13 +226,13 @@ P:NPC {
         { id = "h_horde", when = { faction = "Horde" },
           text = "You're in the wrong camp, friend. The Orgrimmar Legion's down south by Hive'Regal, and Kaldon keeps us apart for good reason." },
       },
-      again = { { id = "h_again", text = "Anything else? I've a camp full of thirsty soldiers to shout at." },
+      again = { { id = "h_again", text = "Out with it; I've a camp full of thirsty soldiers to shout at." },
         { id = "h_again_b1", text = "What now? Speak up, the hive drowns out half of what anyone says." },
         { id = "h_again_b2", text = "The bugs aren't going anywhere, more's the pity." },
       },
       choices = {
         { text = "What does field duty actually involve?", next = "duty" },
-        { text = "Why is the Ironforge Brigade here?", next = "why" },
+        { text = "Who sent the Ironforge Brigade here?", next = "why" },
         { text = "What's Hive'Zora like up close?", next = "hive" },
         { text = "What do you think of the Circle?", next = "circle" },
         { text = "Which clan are you from, Captain?", next = "clan", when = { race = "Dwarf" } },
@@ -382,7 +382,7 @@ P:NPC {
           text = "Armor kits! You've no idea how many dents a silithid can put in a breastplate. Bring them as soon as you can." },
       },
       again = { { id = "h_again", text = "I've a ledger with too many minus signs in it." },
-        { id = "h_again_b1", text = "Anything else? Talk while I count, I'm used to it." },
+        { id = "h_again_b1", text = "Talk while I count, I'm used to it." },
         { id = "h_again_b2", text = "The ledger won't balance any quicker for my staring at it." },
       },
       choices = {
@@ -446,7 +446,7 @@ P:NPC {
     },
     ledger = {
       lines = {
-        { id = "b_ledger_default", text = "It does, and the red is all sand. Sand in the scabbards, sand in the mail links, sand in the water barrels, and every grain of it wears something down that I then have to replace." },
+        { id = "b_ledger_default", text = "Red as a wound, and all of it sand. Sand in the scabbards, sand in the mail links, sand in the water barrels, and every grain of it wears something down that I then have to replace." },
       },
       choices = {
         { text = "What wears out fastest?", next = "ledger_wear" },
@@ -547,7 +547,7 @@ P:NPC {
       },
       choices = {
         { text = "Why fight the dwarves, when the silithid threaten us all?", next = "ki_why" },
-        { text = "Why does the Horde want silithyst?", next = "why" },
+        { text = "What's silithyst worth to the Horde?", next = "why" },
         { text = "What do you think of the dwarves?", next = "dwarves" },
         { text = "Do you answer to the Circle here?", next = "circle" },
         { text = "How did you become a general?", next = "rank" },
@@ -610,7 +610,7 @@ P:NPC {
     w9_org = {
       lines = { { id = "w9_org_d", text = "Recruits, too young, and rations, too few, and once a month a letter asking why I need more of both. The Warchief has a whole Horde to feed, so I do not blame him, but I do keep the letters, and I count them." } },
       choices = {
-        { text = "Why count them?", next = "w9_org2" },
+        { text = "What's the point of counting them?", next = "w9_org2" },
         { text = "You could ask the Circle for help.", next = "w9_org2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

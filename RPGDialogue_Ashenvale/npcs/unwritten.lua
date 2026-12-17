@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "Who did you bury, Bolyun?", next = "ybol_buried" },
         { text = "A fellow hermit, of sorts. How do you live?", next = "ybol_hermit", when = { class = { "HUNTER", "ROGUE" } } },
-        { text = "Why hide up here in the mountains?", next = "hide" },
+        { text = "What made you hide up here in the mountains?", next = "hide" },
         { text = "Who is Harlown?", next = "harlown" },
         { text = "The Shrine of Aessina is close by.", next = "shrine" },
         { text = "Is there anything I could do for you?", next = "favor" },
@@ -188,7 +188,7 @@ P:NPC {
       },
     },
     hd_sent = {
-      lines = { { id = "hdsent_default", text = "They do, and that is the trouble. They wanted it for their scouts, and when I refused, they found a tanner in Astranaar who promised them the same colour. It came out brown, and they blame me for that too." } },
+      lines = { { id = "hdsent_default", text = "That is the trouble. They wanted it for their scouts, and when I refused, they found a tanner in Astranaar who promised them the same colour. It came out brown, and they blame me for that too." } },
       choices = {
         { text = "Brown is a poor colour for a forest at night.", next = "BACK", reply = "It is. Some good came of it, though: they stopped asking.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "hi_default", text = "From the beasts of these hills, taken cleanly and never more than we need. The forest gives, and we don't take advantage of it." } },
       choices = {
         { text = "That's the right way to hunt.", next = "BACK", reply = "It is. Tell that to the Warsong lumber camps.", fx = { align = { light = 1 } } },
-        { text = "The forest has plenty. Take what you can sell.", next = "BACK", reply = "Spoken like someone who has never seen it run out.", fx = { align = { light = -1 } } },
+        { text = "The forest has plenty. Take what you can sell.", next = "BACK", reply = "You have never seen it run out, then.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
         { id = "yyhar_miss_d", text = "I miss the market there, and the old tanner who taught me after my mother died. But the Sentinels came to my stall one day and asked me to make armour for them, and I said no, and they never forgave me for it." },
       },
       choices = {
-        { text = "Why did you refuse them?", next = "yhar_refuse" },
+        { text = "You refused them outright?", next = "yhar_refuse" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xkin = {
-      lines = { { id = "xkin_default", text = "It does, though not in words. It is more like standing at the edge of a song you almost remember. Sit a while, if you like; Aessina never minds another listener." } },
+      lines = { { id = "xkin_default", text = "Not in words. It is more like standing at the edge of a song you almost remember. Sit a while, if you like; Aessina never minds another listener." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
@@ -547,7 +547,7 @@ P:NPC {
         { id = "yygap_business_d", text = "Really? Okay, between you and me, pal, it's slow. The Sentinels buy one candy cane apiece and act like they've robbed a bank, and the druids won't touch anything with sugar in it. I'm runnin' at a loss on the gingerbread, and the eggnog's barely holdin' up the books." },
       },
       choices = {
-        { text = "Why not move to a better market?", next = "ygap_move" },
+        { text = "Ever thought of moving to a better market?", next = "ygap_move" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -807,7 +807,7 @@ P:NPC {
         { text = "I am kaldorei. Do you know my people?", next = "xkin", when = { race = "NightElf" } },
         { text = "I am a mage. Did you practice the arcane?", next = "xmage", when = { class = "MAGE" } },
 
-        { text = "Why did Athrikus trap you?", next = "athrikus" },
+        { text = "What did Athrikus want with you?", next = "athrikus" },
         { text = "What was it like inside the gem?", next = "gem" },
         { text = "Rest now, Sargath.", next = "END" },
       },
@@ -914,7 +914,7 @@ P:NPC {
       lines = { { id = "xwar_default", text = "Prices go up and customers go down, and I'm told I should raise my rates while I can. But these are my neighbours. Should a merchant profit from her own people's war?" } },
       choices = {
         { text = "Keep prices fair. Your neighbours need you.", next = "BACK", reply = "I'll do it, and my purse will forgive me eventually.", fx = { align = { honor = 1 } } },
-        { text = "Charge what the market bears. It's only business.", next = "BACK", reply = "Spoken like a goblin. I'll think about it, but I don't like it.", fx = { align = { honor = -1 } } },
+        { text = "Charge what the market bears. It's only business.", next = "BACK", reply = "That is goblin talk. I'll think about it, but I don't like it.", fx = { align = { honor = -1 } } },
       },
     },
     xcraft = {
@@ -1056,7 +1056,7 @@ P:NPC {
         { text = "What is the Falfarren river like?", next = "yriv_falfarren" },
         { text = "Do you know my family, Elder?", next = "yriv_kin", when = { race = "NightElf" } },
         { text = "What does the festival mean to the kaldorei?", next = "festival" },
-        { text = "Why are you called Riversong?", next = "name" },
+        { text = "Is there a story behind the name Riversong?", next = "name" },
         { text = "You must have seen a great deal.", next = "seen" },
         { text = "The Horde takes this forest's trees. Does that grieve you?", next = "trees", when = { faction = "Horde" } },
         { text = "Is there a song you remember from before the Sundering?", next = "w_song" },
@@ -1725,7 +1725,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I gather for the Apothecarium, which means I spend my nights crawling through elven ruins in search of weeds. The Dark Lady's work is rarely dignified." } },
-      again = { { id = "h_again", text = "Anything else? The light is fading, and I work better without it." } },
+      again = { { id = "h_again", text = "The light is fading, and I work better without it." } },
       choices = {
         { text = "What were you, before you died?", next = "xbefore" },
         { text = "You've never told me your name.", next = "fh_name" },
@@ -1886,7 +1886,7 @@ P:NPC {
         { text = "I'm no orc, but I'll fight with you.", next = "xother", when = { ["not"] = { race = "Orc" } } },
 
         { text = "Who is Torek?", next = "torek" },
-        { text = "Why attack the outpost?", next = "why" },
+        { text = "What's the quarrel with the outpost?", next = "why" },
         { text = "What will you do after the raid?", next = "w_after" },
         { text = "You look ready. Ask me if I'm ready too.", next = "x5_ask" },
         { text = "What do you know of the Silverwing Outpost?", next = "x5_silverwing" },
@@ -1962,7 +1962,7 @@ P:NPC {
       narr = "He bounces on his heels, still moving even while standing.",
       lines = { { id = "xlong_default", text = "Since I was too small to swing an axe. The chieftain said legs are worth as much as arms, and in this forest they're worth more, since arms can't outrun arrows." } },
       choices = {
-        { text = "A runner's legs matter as much as any axe.", next = "BACK", reply = "They do! The chieftain says so, and so do I.", fx = { align = { order = 1 } } },
+        { text = "A runner's legs matter as much as any axe.", next = "BACK", reply = "They do! Nobody gets an axe to the front without someone running ahead of it.", fx = { align = { order = 1 } } },
         { text = "A runner's just a messenger. Not a warrior.", next = "BACK", reply = "Tell that to the elves who chase me.", fx = { align = { order = -1 } } },
         { text = "Have you ever been caught?", next = "xcaught" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -2065,7 +2065,7 @@ P:NPC {
     },
     w_fast2 = {
       lines = {
-        { id = "w_fast2_default", text = "I think of Grutha, mostly, and what he'd say if I stopped. Then I think of the lists, and how many names would be on the next one if my message came late. That gets me up the hills faster than any wolf." },
+        { id = "w_fast2_default", text = "Mostly I remember Grutha, and what he'd say if I stopped. Then I think of the lists, and how many names would be on the next one if my message came late. That gets me up the hills faster than any wolf." },
         { id = "w_fast2_w1", when = { class = "HUNTER" }, text = "You run the wilds too. Tell me, do you ever stop for the view? I never do, and I wonder sometimes what I'm missing." },
       },
       choices = {
@@ -2123,7 +2123,7 @@ P:NPC {
       lines = { { id = "xgrom_default", text = "Grom slew the demigod in this forest, and then he slew the demon who cursed us. The clan honors both. Some say only the second deed should be remembered. What do you say?" } },
       choices = {
         { text = "Both deeds made him who he was. Honor both.", next = "BACK", reply = "That is the Warsong way. Good.", fx = { align = { light = -1 } } },
-        { text = "Only the freeing matters. The first was the curse.", next = "BACK", reply = "Thrall says the same. I am still deciding.", fx = { align = { light = 1 } } },
+        { text = "Only the freeing matters. The first was the curse.", next = "BACK", reply = "A tidy answer. I am still deciding.", fx = { align = { light = 1 } } },
       },
     },
     xorc = {
@@ -2135,7 +2135,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I watch the gulch and the paths to it. The Silverwing Sentinels want our clan out of these woods, and the Warsong want every axe they own back in the trees." } },
       again = { { id = "h_again", text = "Something else? Speak low; the trees here have ears, and some of them have bows." } },
       choices = {
-        { text = "Why haven't you told anyone about the ancient?", next = "ywsc_ancient" },
+        { text = "You haven't told anyone about the ancient?", next = "ywsc_ancient" },
         { text = "A night elf, here? You should not have come.", next = "ywsc_elf", when = { race = "NightElf" } },
         { text = "How did you become a scout?", next = "xbecame" },
         { text = "What do you see out there at night?", next = "xnight" },
@@ -2208,7 +2208,7 @@ P:NPC {
     },
     w_close2 = {
       lines = {
-        { id = "w_close2_default", text = "I think she saw me. I think she was tired, or kind, or both. I have not told anyone, because they would call me soft, and I have not shot at a white cat since. Perhaps that makes me a poor scout." },
+        { id = "w_close2_default", text = "She saw me, I am sure of it. I think she was tired, or kind, or both. I have not told anyone, because they would call me soft, and I have not shot at a white cat since. Perhaps that makes me a poor scout." },
         { id = "w_close2_w1", when = { race = "NightElf" }, text = "You are kaldorei. Would one of your Sentinels do that, let an orc go, if she were tired enough of killing?" },
       },
       choices = {
@@ -2297,7 +2297,7 @@ P:NPC {
         { text = "A Horde scout, at your gate. Will you let me pass?", next = "yast_horde", when = { faction = "Horde" } },
         { text = "Tell me about Astranaar itself.", next = "xtown" },
         { text = "What of the satyrs to the south?", next = "xsatyr" },
-        { text = "Why have the furbolgs gone mad?", next = "xfurbolg" },
+        { text = "What drove the furbolgs mad?", next = "xfurbolg" },
         { text = "I am kaldorei too. How can I help?", next = "xkin", when = { race = "NightElf" } },
         { text = "Do you trust the humans and dwarves who come here?", next = "xally", when = { ["not"] = { race = "NightElf" } } },
 

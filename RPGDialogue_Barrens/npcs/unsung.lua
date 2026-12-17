@@ -57,7 +57,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They'd like to, and they'd count your {pet} as fair game if it wandered off. Keep it by your side near the roost, because my wind riders know a hunter's beast from a meal, mostly." },
       },
       choices = {
-        { text = "A hunter at heart deserves respect, beast or rider.", next = "BACK", reply = "Spoken like one who knows beasts, and they'll know it too. Treat them as hunters, and they'll carry you like one of their own.", fx = { align = { order = 1 } } },
+        { text = "A hunter at heart deserves respect, beast or rider.", next = "BACK", reply = "The beasts will know it too. Treat them as hunters, and they'll carry you like one of their own.", fx = { align = { order = 1 } } },
         { text = "A beast that hunts without leave needs a firmer hand.", next = "BACK", reply = "A firmer hand gets you thrown into the grass, and I've seen it happen to bigger orcs than you. Respect works better up there, believe me.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every afternoon, when the wind turns hot off the plains. The riders open their wings into it and hang there without a single beat, and I don't need a shaman to tell me something out there is holding them up." } },
       choices = {
-        { text = "The air spirits deserve thanks for every safe flight.", next = "BACK", reply = "They do, and the riders seem to agree, in their own way. Leave a word for the wind when you land, and it'll carry you home again.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The air spirits deserve thanks for every safe flight.", next = "BACK", reply = "The riders seem to agree, in their own way. Leave a word for the wind when you land, and it'll carry you home again.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The riders fly on their own wings. Leave the spirits out of it.", next = "BACK", reply = "Maybe so, but I've never seen wings hang still without help. Fly with whatever you believe, and the wind won't mind either way.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -151,7 +151,7 @@ P:NPC {
         { text = "Will your wind riders carry a paladin, Devrak?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not now.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? The beasts are restless, and so am I." } },
+      again = { { id = "h_again", text = "The beasts are restless, and so am I. Quickly." } },
     },
     riders = {
       lines = { { id = "r_default", text = "They're proud beasts with a lion's body and a bat's wings, and they bite if you don't respect them. The Horde has ridden them since we came to Kalimdor, because nothing else crosses all this empty land as fast." } },
@@ -237,7 +237,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "For the beast, aye, and your {pet} looks parched already. Give it water before anything else, and it'll carry you through the Barrens." },
       },
       choices = {
-        { text = "My beast drinks before I do.", next = "BACK", reply = "Spoken like a true hunter, and your beast will be loyal for it. Take an extra skin for the pair of you.", fx = { align = { light = 1 } } },
+        { text = "My beast drinks before I do.", next = "BACK", reply = "Your beast will be loyal for it. Take an extra skin for the pair of you.", fx = { align = { light = 1 } } },
         { text = "My beast can find its own water.", next = "BACK", reply = "It'll find water, sure, but maybe not clean water. Take a skin anyway, because a sick beast is worse than a thirsty one.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -253,7 +253,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "It is, and faster every season, so I sell more waterskins every month. The Lushwater Oasis used to reach the rocks on its western side, and now you can walk all the way round it before your skin's half full." } },
+      lines = { { id = "xdruid_default", text = "Faster every season, so I sell more waterskins every month. The Lushwater Oasis used to reach the rocks on its western side, and now you can walk all the way round it before your skin's half full." } },
       choices = {
         { text = "Ration the water and guard it. That's the only way through.", next = "BACK", reply = "Ration it, aye, and guard it from the Kolkar. That's how the Crossroads has lasted this long.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Water belongs to all. Nobody should be guarding an oasis.", next = "BACK", reply = "In a kinder land, maybe, but the Kolkar don't share. Somebody has to stand by the water, or nobody drinks.", fx = { align = { order = -1 } } },
@@ -277,7 +277,7 @@ P:NPC {
         { id = "xmage_default", text = "Water's only the start of what the Barrens takes out of you. Conjured water keeps off thirst, but you'll want bread, thread and a pack that won't split. And share that water with the grunts on the road; they can't make their own." },
       },
       choices = {
-        { text = "I'll share my water with anyone who needs it.", next = "BACK", reply = "Spoken like a Crossroads hand. Share it, and nobody will leave you lying by a dry well.", fx = { align = { light = 1 } } },
+        { text = "I'll share my water with anyone who needs it.", next = "BACK", reply = "Good. Share it, and nobody will leave you lying by a dry well.", fx = { align = { light = 1 } } },
         { text = "My water's for me. The grunts can buy their own.", next = "BACK", reply = "Drink alone, then, and maybe die alone. The grunts remember who shared and who didn't.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -319,12 +319,12 @@ P:NPC {
         { text = "All sorts must come through the Crossroads.", next = "who" },
         { text = "Plenty of travelers must come in needing more than water.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What does a rogue need from you, Barg?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Why would a mage need your supplies, Barg?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Surely a mage has no need of your supplies, Barg?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Does what follows me need supplies, Barg?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "What do the dead need in the Barrens, Barg?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not today.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? I have more customers waiting." } },
+      again = { { id = "h_again", text = "I have more customers waiting, so be quick." } },
     },
     carry = {
       lines = { { id = "c_default", text = "Water, and then more water, because the oases are few and some of them are fouled now. After that, food that doesn't spoil in the sun, and a bag big enough to carry everything you take from the centaur." } },
@@ -639,7 +639,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll fight close and look them in the eye.", next = "BACK", reply = "Brave, but I've seen how those stories end. Look them in the eye if you like, but take a bow for when you can't.", fx = { align = { honor = 1 } } },
-        { text = "A shot from cover is still a kill.", next = "BACK", reply = "It is, and the scout won't complain about how he died. Take the bow, rogue, and stay in the grass.", fx = { align = { honor = -1 } } },
+        { text = "A shot from cover is still a kill.", next = "BACK", reply = "And the scout won't complain about how he died. Take the bow, rogue, and stay in the grass.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -693,10 +693,10 @@ P:NPC {
         { text = "Should a rogue carry a bow, Uthrok?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "I'd guess mages rarely buy from you, Uthrok.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Does my sort buy weapons from you, Uthrok?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "Why should a paladin use a bow, Uthrok?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Should a paladin really bother with a bow, Uthrok?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not today.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? I've got arrows to fletch." } },
+      again = { { id = "h_again", text = "I've got arrows to fletch, so talk while I work." } },
     },
     which = {
       lines = {
@@ -797,7 +797,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They are digging into old earth, older than the tauren, and the herders say the ground there groans at night. The dwarves dig for treasure and the quilboar dig for their god, and between them the land south of Taurajo has no peace." } },
       choices = {
-        { text = "The land deserves defending from both of them.", next = "BACK", reply = "It does, and I'm glad to hear someone say so. Go carefully, because both of them dig deep, and neither one likes strangers.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The land deserves defending from both of them.", next = "BACK", reply = "I'm glad to hear someone say so. Go carefully, because both of them dig deep, and neither one likes strangers.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the dwarves and quilboar weaken each other first.", next = "BACK", reply = "A cold plan, but perhaps a wise one. Let them bleed each other, and the land may heal faster.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -816,11 +816,11 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "They do, and so do I, though I'm better at hiding it. My riders have never smelled anything like it and they will not carry it, so it must stay behind while you fly, the same as for the Warchief's own warlocks." },
+        { id = "xwarlock_default", text = "So do I, though I'm better at hiding it. My riders have never smelled anything like it and they will not carry it, so it must stay behind while you fly, the same as for the Warchief's own warlocks." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and you can see it, because every one of them has backed to the far end of the platform since your {pet} came up the path. My riders will not carry it, so it must stay behind while you fly, the same as for the Warchief's own warlocks." },
       },
       choices = {
-        { text = "It can stay behind. Your riders deserve calm skies.", next = "BACK", reply = "They do, and they'll thank you in their own way. Fly calm, and the wind will be kind.", fx = { align = { light = 1 } } },
+        { text = "It can stay behind. Your riders deserve calm skies.", next = "BACK", reply = "They'll thank you in their own way. Fly calm, and the wind will be kind.", fx = { align = { light = 1 } } },
         { text = "Your beasts should learn to bear it.", next = "BACK", reply = "They won't, and they'll throw you from the sky to prove it. Leave it behind, or walk to Thunder Bluff.", fx = { align = { light = -1 } } },
         { text = "Do your wind riders have names?", next = "names" },
       },
@@ -866,7 +866,7 @@ P:NPC {
         { text = "Your wind riders must have names.", next = "names" },
         { text = "I could watch the dwarves at Bael Modan without being seen.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "What are the dwarves doing at Bael Modan, Omusa?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "Why are the southern lions hungry, Omusa?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
+        { text = "What's got the southern lions so hungry, Omusa?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Your wind riders seem to shy from what follows me.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Taurajo could use a priest's help, by the look of it.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Will the wind riders carry a mage, Omusa?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
@@ -1030,7 +1030,7 @@ P:NPC {
         { text = "The beasts work hard in the salt air.", next = "BACK", reply = "They do. Most don't notice.", fx = { align = { light = 1 } } },
         { text = "The beasts should toughen up.", next = "BACK", reply = "Then fly yourself.", fx = { align = { light = -1 } } },
         { text = "Do the spirits mind the goblins' smoke and steam?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why do you keep your roost among the goblins, Bragok?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
+        { text = "How did you come to keep your roost among the goblins, Bragok?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "The goblins of Ratchet look like they need protecting.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Is there good hunting around Ratchet, Bragok?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "I need a flight.", next = "BUSINESS" },
@@ -1039,20 +1039,20 @@ P:NPC {
         { text = "Do you ever wish Ratchet had a proper temple, Bragok?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "I doubt you trust anyone in Ratchet, Bragok.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Why fly when I could teleport, Bragok?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why do the wind riders hate what I keep, Bragok?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "What do the wind riders have against my companion, Bragok?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do orcs mind flying a paladin, Bragok?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not now.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? Ask it quick, because the beasts are getting restless." } },
+      again = { { id = "h_again", text = "Quick, then, because the beasts are getting restless." } },
     },
     ratchet = {
       lines = { { id = "r_default", text = "It's too loud, too salty and too full of goblins. They'll sell you your own boots if you stand still long enough, so keep walking." } },
-      choices = { { text = "Why stay, then?", next = "ratchet_why" } },
+      choices = { { text = "And yet you stay?", next = "ratchet_why" } },
     },
     ratchet_why = {
       lines = { { id = "rw_default", text = "Somebody has to keep a roost by the sea, and it may as well be me. The goblins pay on time, I'll give them that. More than some orcs do." } },
       choices = {
-        { text = "Goblins keep their deals. That counts for something.", next = "BACK", reply = "It does, more than I like to admit. They pay on time, and that's more than most.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Goblins keep their deals. That counts for something.", next = "BACK", reply = "More than I like to admit. They pay on time, and that's more than most.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I wouldn't trust a goblin's deal.", next = "BACK", reply = "Neither would I, at first, but they've kept every one with me. Still, keep your eyes open, because they're goblins.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1209,7 +1209,7 @@ P:NPC {
         { text = "What's your best axe, Ironzar?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Hunters must buy plenty from you, Ironzar.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Does a priest really need one of your weapons, Ironzar?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Why would someone like me need your blades, Ironzar?", next = "xwarlock", when = { class = "WARLOCK" } },
+        { text = "I'd have thought someone like me had no need of your blades, Ironzar.", next = "xwarlock", when = { class = "WARLOCK" } },
         { text = "What's the hammer's story, Ironzar?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not today.", next = "END" },
       },

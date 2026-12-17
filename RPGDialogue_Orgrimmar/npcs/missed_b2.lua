@@ -652,7 +652,7 @@ P:NPC {
       choices = { { text = "You'll use it soon enough.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     ug_arm = {
-      lines = { { id = "ug_arm_l", text = "It is, but I would not tell the master that, because he would make me strike for another hour to teach my arm a lesson. A smith's arm is like a grunt's, it only gets strong if you use it until it hurts." } },
+      lines = { { id = "ug_arm_l", text = "Like lead, but I would not tell the master that, because he would make me strike for another hour to teach my arm a lesson. A smith's arm is like a grunt's, it only gets strong if you use it until it hurts." } },
       choices = {
         { text = "Then keep swinging, Ug'thok.", next = "ug_arm2" },
         { text = "You'll hurt yourself working like that.", next = "ug_arm2" },
@@ -940,7 +940,7 @@ P:NPC {
         { id = "x4_pit2_1", text = "Twice, and I was beaten so badly they did not bother to put me back in the pens. What I learned there is why I sell weapons as I do, because a weapon in the wrong hand is a wager on someone's death, and I will not make that bet for anyone." },
       },
       choices = {
-        { text = "That's a hard lesson to carry.", next = "BACK", reply = "It is, but I would rather carry it than forget it." },
+        { text = "That's a hard lesson to carry.", next = "BACK", reply = "I would rather carry it than forget it." },
         { text = "Then you choose who you arm well.", next = "BACK", reply = "I try. Some days I am wrong, and someone pays for it." },
       },
     },
@@ -985,7 +985,7 @@ P:NPC {
         { id = "h_again2", text = "Yes, {class}? I am listening." },
       },
       choices = {
-        { text = "Why call it Arms of Legend?", next = "legend" },
+        { text = "Isn't Arms of Legend a bold name for a shop?", next = "legend" },
         { text = "How do you work alongside a troll?", next = "zendo" },
         { text = "A weapon is only a tool.", next = "tool" },
         { text = "How should a warrior choose a weapon?", next = "choose", when = { class = "WARRIOR" } },
@@ -1104,11 +1104,11 @@ P:NPC {
     },
     x4_isles = {
       lines = {
-        { id = "x4_isles_1", text = "Vol'jin says so, mon, and he don't say things lightly. Zalazane still sits on de isles with his hexed trolls, and Vol'jin waits at Sen'jin Village gathering strength, and every Darkspear in dis city sends coin home to help." },
+        { id = "x4_isles_1", text = "Dat be de plan, mon. Zalazane still sits on de isles with his hexed trolls, and Vol'jin waits at Sen'jin Village gathering strength, and every Darkspear in dis city sends coin home to help." },
       },
       choices = {
         { text = "Do you send coin home too?", next = "x4_isles2" },
-        { text = "Why doesn't the Horde help take them?", next = "x4_isles2" },
+        { text = "Won't the Horde help you take them back?", next = "x4_isles2" },
         { text = "Let's leave the isles for now. Something else.", next = "BACK" },
       },
     },
@@ -1150,7 +1150,7 @@ P:NPC {
         { text = "What's it like selling beside Shoma?", next = "shoma" },
         { text = "Orcs seem to prefer their axes.", next = "orcs" },
         { text = "Teach me something about throwing.", next = "lesson", when = { class = { "HUNTER", "ROGUE", "WARRIOR" } } },
-        { text = "Why did you leave the Echo Isles?", next = "y_left" },
+        { text = "What made you leave the Echo Isles?", next = "y_left" },
         { text = "What worries a Darkspear in this city?", next = "y_worry" },
         { text = "What happened to your uncle with nine axes?", next = "y_uncle" },
         { text = "What do you practise throwing at?", next = "w2target" },
@@ -1177,7 +1177,7 @@ P:NPC {
     orcs = {
       lines = {
         { id = "or_orc", when = { race = "Orc" }, text = "Ya do, and no offence meant, you swing them well. I just like to watch an orc's face the first time a little troll knife goes past his ear and into the post." },
-        { id = "or_default", text = "They do, and they swing them well, I'm not saying otherwise. But I've sold more throwing axes to orcs dis year than last, so somebody in this valley is learning from the Darkspear." },
+        { id = "or_default", text = "Always, and they swing them well, I'm not saying otherwise. But I've sold more throwing axes to orcs dis year than last, so somebody in this valley is learning from the Darkspear." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },

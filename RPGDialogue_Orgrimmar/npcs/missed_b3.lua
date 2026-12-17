@@ -94,7 +94,7 @@ P:NPC {
         { text = "Is there anything worth catching in that pond?", next = "pond" },
         { text = "Fishing seems dull work for a warrior.", next = "dull" },
         { text = "I fish. What bait do you swear by?", next = "bait", when = { profession = "Fishing" } },
-        { text = "Why did you choose a quiet life?", next = "y_quiet" },
+        { text = "There must be a reason you chose a quiet life.", next = "y_quiet" },
         { text = "Who is Lumak to you?", next = "y_lumak" },
         { text = "Do you ever fish the Southfury River?", next = "w2river" },
         { text = "What happens to all the fish caught in this city?", next = "x4_catch" },
@@ -251,7 +251,7 @@ P:NPC {
         { id = "h_again2", text = "Mind where you stand, {class}, and tell me what you need." },
       },
       choices = {
-        { text = "Why would a warrior keep small beasts?", next = "why" },
+        { text = "A warrior keeping small beasts? What draws you to them?", next = "why" },
         { text = "What sort of creatures are they?", next = "what" },
         { text = "Stonebleeder is a fearsome name for this work.", next = "name" },
         { text = "A hunter knows the worth of a companion.", next = "hunter", when = { class = "HUNTER" } },
@@ -563,7 +563,7 @@ P:NPC {
       choices = {
         { text = "Teaching even a snake manners is worthy work.", next = "BACK", reply = "Ha! You get it, mon. Discipline be good for snakes and for people.", fx = { align = { order = 1 } } },
         { text = "Snakes should be left wild, not trained to beg.", next = "BACK", reply = "Wild snakes bite customers, mon. Trained ones only bite thieves.", fx = { align = { order = -1 } } },
-        { text = "Why would anyone buy a snake?", next = "why" },
+        { text = "Who would ever buy a snake?", next = "why" },
         { text = "How do you catch them?", next = "catch" },
         { text = "They follow you like hounds.", next = "follow" },
         { text = "Do the loa favour snakes?", next = "loa", when = { race = "Troll" } },
@@ -759,7 +759,7 @@ P:NPC {
     },
     xfeet = {
       lines = {
-        { id = "xfeet_default", text = "They do, and I have walked every stone of this city a thousand times. Still, my feet complain less than my head does when I sit, because sitting lets me think about what I missed." },
+        { id = "xfeet_default", text = "Like old boots, and I have walked every stone of this city a thousand times. Still, my feet complain less than my head does when I sit, because sitting lets me think about what I missed." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },

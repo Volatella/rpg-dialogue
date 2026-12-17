@@ -51,7 +51,7 @@ P:NPC {
         { text = "You're not wasting it. Pour me one.", next = "flirt_warm", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "flirt_warm" } } } },
         { text = "Does your father know you flirt with mages?", next = "flirt_mage", when = { class = "MAGE" } },
         { text = "Your rum's safe, but my heart isn't on offer.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "flirt_declined" } } },
-          reply = "Spoken like someone with sense, which is rarer in here than a dry stool. No harm done, and the stool's still yours, without the eyeing." },
+          reply = "That's sense, which is rarer in here than a dry stool. No harm done, and the stool's still yours, without the eyeing." },
         { text = "Find yourself another mark, pirate.", next = "BACK", fx = { affinity = -1, trait = { stern = 1 }, npcFlag = { set = { "flirt_declined" } } },
           reply = "Ouch, clean through the ribs, and I'll admit I asked for it! Go on, then, before I start liking you for it." },
       },
@@ -135,7 +135,7 @@ P:NPC {
         { id = "h_again3", text = "More questions? You'd have made a fine apprentice in my father's tower." },
       },
       choices = {
-        { text = "Why do they call you the Blade?", next = "blade" },
+        { text = "How did you come by the name 'the Blade'?", next = "blade" },
         { text = "Who are you, before the second cup?", next = "family" },
         { text = "Life with the Blackwater Raiders must be a hard one.", next = "raiders" },
         { text = "Do you have enemies among the Bloodsail?", next = "duncan" },
@@ -295,7 +295,7 @@ P:NPC {
     regulars = {
       lines = { { id = "rg_default", text = "Deeg's at the bar complaining about his snuff, Dizzy's at the window looking for a ship he can't see, and Ian Strom, the rogue trainer, is in the corner pretending not to watch any of us. Sly Garrett sells poison by the stairs, and he's the only honest crook I know." } },
       choices = {
-        { text = "Why can't Dizzy see the ships?", next = "regulars_dizzy" },
+        { text = "What's the trouble with Dizzy's eyes?", next = "regulars_dizzy" },
         { text = "An honest crook? Garrett?", next = "regulars_garrett" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -325,7 +325,7 @@ P:NPC {
     rogue_mark = {
       lines = { { id = "rom_default", text = "The Bloodsail paymasters, who carry the fleet's wages in leather satchels and drink in their camps along the coast. Rob them and you'll have the Baron's thanks and the Bloodsail's undying hatred, and both are worth having." } },
       choices = {
-        { text = "Stealing from pirates is still stealing.", next = "BACK", reply = "It is, and I'll not lose a wink of sleep over it. The Bloodsail stole every copper in those satchels first, so call it returning the goods.", fx = { align = { honor = 1 } } },
+        { text = "Stealing from pirates is still stealing.", next = "BACK", reply = "Stealing it is, and I'll not lose a wink of sleep over it. The Bloodsail stole every copper in those satchels first, so call it returning the goods.", fx = { align = { honor = 1 } } },
         { text = "A pirate's purse belongs to whoever takes it.", next = "BACK", reply = "Now you're talking like a Raider, and I'd buy you a drink if I weren't saving for a new blade. Mind their guards, they're not all drunk.", fx = { align = { honor = -1 }, learn = { "bloodsail" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -446,7 +446,7 @@ P:NPC {
         { id = "h_again3", text = "More questions? Aye, ask away, I've all night and half a cask." },
       },
       choices = {
-        { text = "Why does a pirate fleet need so much snuff?", next = "snuff" },
+        { text = "A pirate fleet goes through that much snuff?", next = "snuff" },
         { text = "How does a dwarf end up a Blackwater Raider?", next = "origin" },
         { text = "Something must have happened to your tobacco shipment.", next = "theft", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } } },
         { text = "Who are the folk drinking in here?", next = "folk" },
@@ -643,7 +643,7 @@ P:NPC {
       choices = {
         { text = "How did you lose your eyes?", next = "eyes" },
         { text = "Tell me about the glass eye.", next = "glass" },
-        { text = "Why do they call you One-Eye, Dizzy?", next = "name" },
+        { text = "How did you come to be called One-Eye, Dizzy?", next = "name" },
         { text = "You must hear plenty, sitting by the window.", next = "listen" },
         { text = "Can a mage make you a new eye?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, class = "MAGE" } },
         { text = "Can the Light heal your sight, Dizzy?", next = "xpriest", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, class = { "PRIEST", "PALADIN" } } },
@@ -660,7 +660,7 @@ P:NPC {
       },
     },
     eyes_after = {
-      lines = { { id = "eya_default", text = "It was, for a while, and I won't lie to ye about the drinking. But Seahorn kept me on the crew roll and paid me anyway, and he said a lookout's ears were half his job, so I learned to listen until my ears were better than most men's eyes." } },
+      lines = { { id = "eya_default", text = "For a while, and I won't lie to ye about the drinking. But Seahorn kept me on the crew roll and paid me anyway, and he said a lookout's ears were half his job, so I learned to listen until my ears were better than most men's eyes." } },
       choices = {
         { text = "Seahorn's a good captain to stand by you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -810,7 +810,7 @@ P:NPC {
       },
     },
     x7_cure2 = {
-      lines = { { id = "x7_cure2_l", text = "I do, and I sleep fine. If you want better, there's a troll at Grom'gol called Kin'weelay who knows the jungle venoms better than any apothecary in Lordaeron ever did, though you'll have to walk past the Horde to ask him." } },
+      lines = { { id = "x7_cure2_l", text = "Me, and I sleep fine. If you want better, there's a troll at Grom'gol called Kin'weelay who knows the jungle venoms better than any apothecary in Lordaeron ever did, though you'll have to walk past the Horde to ask him." } },
       choices = {
         { text = "Selling both is just good sense.", next = "BACK", reply = "Skindle says the same. I'd rather it were said by someone who doesn't own the building.", fx = { align = { order = -1 } } },
         { text = "A man who sells cures shouldn't sell the sickness.", next = "BACK", reply = "Maybe so, but if I stopped, the goblins on the docks would sell worse of both.", fx = { align = { order = 1 } } },
@@ -877,7 +877,7 @@ P:NPC {
         { id = "h_again2", text = "Put it to me straight. I'd rather answer questions than have you guess." },
       },
       choices = {
-        { text = "A poison seller should tell buyers exactly what they're getting.", next = "BACK", reply = "I do, and it's why I'm still in business when cleverer men are on the bottom of the bay. Nobody's ever come back to me surprised.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A poison seller should tell buyers exactly what they're getting.", next = "BACK", reply = "Always, and it's why I'm still in business when cleverer men are on the bottom of the bay. Nobody's ever come back to me surprised.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water down the strong stuff; buyers can't tell till it fails.", next = "BACK", reply = "They can tell, and when it fails, it fails in the middle of a fight. A dead customer's friends always know where to find me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "How does a man end up selling poison?", next = "origin" },
@@ -895,7 +895,7 @@ P:NPC {
     origin = {
       lines = { { id = "or_default", text = "I was an apothecary's apprentice in Hillsbrad, making tonics for the farmers and rat poison for their barns. Then the plague swept through Lordaeron, and my master fled, and I came south with his recipe book and a bad feeling about anything sold as medicine." } },
       choices = {
-        { text = "Why not keep making tonics?", next = "origin_tonics" },
+        { text = "You gave up making tonics for poison?", next = "origin_tonics" },
         { text = "You must miss Hillsbrad some days.", next = "origin_home" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -957,7 +957,7 @@ P:NPC {
 
     xpala = {
       big = true,
-      lines = { { id = "xpala_default", text = "It is, and I've never said otherwise. But the Bloodsail would burn this town to the waterline if the Blackwater didn't stop them, and the Blackwater fight a little better with my oil on their blades." } },
+      lines = { { id = "xpala_default", text = "Vile, and I've never said otherwise. But the Bloodsail would burn this town to the waterline if the Blackwater didn't stop them, and the Blackwater fight a little better with my oil on their blades." } },
       choices = {
         { text = "Some trades can't be justified, whatever the cause.", next = "BACK", reply = "Some can't, and I'm not saying mine can. I'm saying the Bloodsail would burn this town, and I'd rather it was them who drank the poison.", fx = { align = { light = 1 } } },
         { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "That's the trade I made with myself too, {class}. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
@@ -1029,7 +1029,7 @@ P:NPC {
       choices = {
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "What brings an Undermine trader to Booty Bay?", next = "origin" },
-        { text = "Why do your brothers owe you money?", next = "money" },
+        { text = "How did your brothers come to owe you money?", next = "money" },
         { text = "Tell me about your brothers.", next = "brothers" },
         { text = "What kind of curiosities do you buy?", next = "relics", when = { minLevel = 50 } },
         { text = "You seem to have taken to Booty Bay.", next = "bay" },
@@ -1108,7 +1108,7 @@ P:NPC {
       },
     },
     brothers_plan = {
-      lines = { { id = "brp_default", text = "Frix said the same, and it would've been a great plan, except Rix's first rocket blew the roof off our cabin on the ship down. Nobody got hurt, except his eyebrows, and he's growing them back slowly." } },
+      lines = { { id = "brp_default", text = "On paper, sure, and it would've been a great plan, except Rix's first rocket blew the roof off our cabin on the ship down. Nobody got hurt, except his eyebrows, and he's growing them back slowly." } },
       choices = {
         { text = "Ha! Goblin rockets always find a roof.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },

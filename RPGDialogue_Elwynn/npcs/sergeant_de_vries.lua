@@ -46,7 +46,7 @@ P:NPC {
           text = "Quiet night, so far. The gnolls usually wait till the small hours, and so do I before I pour the strong stuff." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The cask's not going anywhere." },
+        { id = "h_again", text = "That cask will keep, and so will I." },
         { id = "h_again2", text = "I've time for a chat, friend; it's a good part of the job." },
       },
       choices = {

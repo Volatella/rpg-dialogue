@@ -84,7 +84,7 @@ P:NPC {
       choices = { { text = "I have another question for you, my lady.", next = "BACK" } },
     },
     op_warchief_r4 = {
-      lines = { { id = "opwc_r4", text = "Spoken like one of mine. Useful is the highest praise I give anyone, the Warchief included, and it lasts precisely as long as he does." } },
+      lines = { { id = "opwc_r4", text = "You think like one of mine. Useful is the highest praise I give anyone, the Warchief included, and it lasts precisely as long as he does." } },
       choices = { { text = "Let me take this another way, my lady.", next = "BACK" } },
     },
     xpt_sylvanas = {
@@ -261,7 +261,7 @@ P:NPC {
     },
     sy_si_cut = {
       lines = {
-        { id = "sysc_default", narr = "Her lips curl, though whether in approval or contempt is hard to say.", text = "Spoken like someone who has never had anything taken. I did not cut it away. Arthas did that for me. I have merely stopped bleeding." },
+        { id = "sysc_default", narr = "Her lips curl, though whether in approval or contempt is hard to say.", text = "Has anything ever been taken from you? I did not cut it away. Arthas did that for me. I have merely stopped bleeding." },
       },
       choices = {
         { text = "Then let it make you strong.", next = "BACK", fx = { affinity = 1 } },
@@ -718,7 +718,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are useful, {name}, and I have learned to value usefulness above affection. That I trouble to say so at all should tell you more than the words." },
+      { id = "rg_1", text = "Useful, {name}. I have learned to value usefulness above affection, and that I trouble to say so at all should tell you more than the words." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have done what I asked without needing to be asked twice. Few of the living manage that, and fewer of the dead." },
       { id = "rg_scourge", when = { race = "Scourge" }, text = "You clawed your way out of the Lich King's grip as I did, and you have made something of the freedom. That is all I have ever asked of my people." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "You do not shrink from the dark, and you do not pretend to be cleaner than you are. I find that honest, which is more than I can say of the Light's servants." },
@@ -771,7 +771,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "There is nothing you can do while you wear their colours. Some debts are owed by whole kingdoms." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a pawn who believes itself a player, and I have outlived far greater pieces than you. Go, before I decide what you are worth to me." },
+      { id = "sp1", text = "A pawn who believes itself a player is what you are, and I have outlived far greater pieces than you. Go, before I decide what you are worth to me." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think your kings left Lordaeron to die and now pretend they were never here. You are what remains of their conscience, and it is very small indeed." },
     },
     humans = { { id = "tp_humans", text = "Most of my people were human once, and their living kin have answered them with torches and the Crusade's pyres. I expect nothing from humanity, and so far it has never disappointed me." } },
@@ -902,7 +902,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "I think they are useful to the Dark Lady, as all her servants are, and I serve her as faithfully as any of you. Pray to whatever you like, little priest, but remember who rules in this city, and that her will is the only one that matters here." } },
+      lines = { { id = "xhpriest_default", text = "They are useful to the Dark Lady, as all her servants are, and I serve her as faithfully as any of you. Pray to whatever you like, little priest, but remember who rules in this city, and that her will is the only one that matters here." } },
       choices = {
         { text = "The Dark Lady has my loyalty, Varimathras.", next = "BACK", reply = "As does mine, little priest. We are all her loyal servants here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My faith answers to me, not to any throne.", next = "BACK", reply = "A dangerous creed in a city with a throne. I'll remember you said it.", fx = { align = { order = -1 } } },
@@ -1141,7 +1141,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are a remarkably durable mortal, which in this city is very nearly a compliment. The Dark Lady values you, and so, naturally, do I." },
+      { id = "rg_1", text = "You have proven remarkably durable for a mortal, which in this city is very nearly a compliment. The Dark Lady values you, and so, naturally, do I." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have made yourself useful to my queen time and again, and I always notice who is useful. I always choose wisely, after all, and I find I have chosen to like you." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You address me properly, which is so rare among the living that I had almost forgotten the pleasure of it." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You understand that a truth told at the wrong moment is merely a blunder. We could have such interesting conversations, you and I." },
@@ -1192,7 +1192,7 @@ P:NPC {
       { id = "am_tone_b", when = { grudge = "tone", tone = "blunt" }, text = "Learn to address your betters with proper courtesy. It is a small thing, and small things are all I expect of you." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a short-lived, short-sighted creature who mistakes being tolerated for being liked. In a century no one will remember your name, and I shall not try." },
+      { id = "sp1", text = "In a century no one will remember your name, and I shall not try. You are a short-lived, short-sighted creature who mistakes being tolerated for being liked." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you would sell your own soul for a sharper sword, and the buyer would still be overcharged." },
     },
     knows = {
@@ -1246,7 +1246,7 @@ P:NPC {
     dd_pain = {
       lines = { { id = "dd_pain_default", text = "For pain, {class}, as the name rather plainly says. Lydon tests his small brews on Hillsbrad's beasts, and each result tells the Society a little more about how the living suffer, which we will need to know very precisely one day." } },
       choices = {
-        { text = "The living earned whatever the Society brews for them.", next = "BACK", reply = "Spoken like a true servant of the Dark Lady. Run along, and do send Lydon more of whatever he asks for.", fx = { align = { light = -1 } } },
+        { text = "The living earned whatever the Society brews for them.", next = "BACK", reply = "The Dark Lady chose well when she raised you. Run along, and do send Lydon more of whatever he asks for.", fx = { align = { light = -1 } } },
         { text = "I fetched those reagents for Lydon. I didn't sign up for cruelty.", next = "BACK", reply = "You signed up the moment you handed him the first vial. Conscience is an expensive habit down here, {class}, and the Society does not cover it.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else, Master Apothecary.", next = "BACK" },
       },
@@ -1457,7 +1457,7 @@ P:NPC {
     },
     fr_so_terrible = {
       lines = {
-        { id = "frst_default", text = "Spoken like the living. You still believe the world keeps score. I assure you, the plague that killed Lordaeron was not terrible to the one who brewed it. It was merely effective." },
+        { id = "frst_default", text = "How very living of you. You still believe the world keeps score. I assure you, the plague that killed Lordaeron was not terrible to the one who brewed it. It was merely effective." },
       },
       choices = {
         { text = "That doesn't make it right.", next = "BACK" },
@@ -1610,7 +1610,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a splendid specimen, my friend, and I mean that in the nicest possible way! You're sturdy and reliable, and you keep coming back from things that would kill most people." },
+      { id = "rg_1", text = "Oh, you're a splendid specimen, my friend, and I mean that in the nicest possible way! You're sturdy and reliable, and you keep coming back from things that would kill most people." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You bring me exactly what I ask for, in usable condition, which is more than I can say for half my apprentices. I'd hire you, honestly, if you'd ever stand still long enough." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "You don't flinch at the vats, and you never stop to ask whether the Light approves. Oh, we'd have got on famously when I was alive, and better still now." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "You've still got that Light-touched glow about you, and I can't decide whether to admire it or bottle it. Don't worry, I've decided to admire it, for now." },
@@ -1660,7 +1660,7 @@ P:NPC {
       { id = "am_wronged", when = { grudge = "wronged" }, text = "Show a little respect for the work, that's all, and perhaps a little awe. Awe is always welcome in the Apothecarium." },
     },
     spite = {
-      { id = "sp1", text = "I think you'd make a splendid test subject, honestly, and I mean that as the cruellest thing I can say. Do keep well away from the green vats." },
+      { id = "sp1", text = "Honestly? You'd make a splendid test subject, and I mean that as the cruellest thing I can say. Do keep well away from the green vats." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you're a coward who wants the Scourge gone but won't dirty your hands with the how. The Society will save you anyway, and you'll never thank us." },
     },
     humans = { { id = "tp_humans", text = "Humans are the finest reagent in Lordaeron, my friend, and the Scarlet Crusade keeps delivering them right to our door. I was one once, and I can say with authority that it's overrated." } },
@@ -1969,7 +1969,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_scarlet = {
-      lines = { { id = "dd_scarlet_default", text = "They do, and loudly. Most of them lost someone to the Crusade's pyres after they rose, and a name to blame the dead Scarlets on is the nearest thing to a toast they've got left." } },
+      lines = { { id = "dd_scarlet_default", text = "Loudly. Most of them lost someone to the Crusade's pyres after they rose, and a name to blame the dead Scarlets on is the nearest thing to a toast they've got left." } },
       choices = {
         { text = "Good. Tell them I'm not finished with the Crusade.", next = "BACK", reply = "I'll tell them, and they'll like it. Just don't let the pyres take you as well; I'd hate to lose a regular.", fx = { align = { light = -1 } } },
         { text = "I'd rather they didn't. Killing isn't something to toast.", next = "BACK", reply = "That's an old living notion, and a decent one. I'll keep it behind the bar with the other things nobody asks for.", fx = { align = { light = 1 } } },
@@ -2100,7 +2100,7 @@ P:NPC {
           text = "You've died a good many times for someone still walking about, if the spirit healers' gossip is to be believed. Sit down, and let one evening pass without anyone killing you." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The chairs aren't going to fill themselves." },
+        { id = "h_again", text = "The chairs aren't going to fill themselves, so make it quick." },
         { id = "h_again2", text = "Nobody down here is in a rush to be anywhere." },
       },
       choices = {
@@ -2138,7 +2138,7 @@ P:NPC {
       },
       choices = {
         { text = "It'll stay on the floor, where it belongs.", next = "BACK", reply = "Thank you, friend, and the chairs thank you too. I'll find it a scrap.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "It'll sit where it likes. It's earned that much.", next = "BACK", reply = "It has, I don't doubt, but so has everyone else down here. Floor or nothing, friend.", fx = { align = { order = -1 } } },
+        { text = "It'll sit where it likes. It's earned that much.", next = "BACK", reply = "I don't doubt it, but so has everyone else down here. Floor or nothing, friend.", fx = { align = { order = -1 } } },
       },
     },
     xhsham = {

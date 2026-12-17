@@ -53,11 +53,11 @@ P:NPC {
           text = "A priest of the Light at Nijel's Point, and not a Scarlet one, I hope. We've had enough preaching from Brother Anton, and too little praying from anyone else." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The ledger can wait a minute." },
+        { id = "h_again", text = "The ledger can wait a minute." },
         { id = "h_again2", text = "I've a watch to post, but not for an hour." },
       },
       choices = {
-        { text = "Why ears?", next = "ears" },
+        { text = "Ears? Of all things, ears?", next = "ears" },
         { text = "How bad are the centaur here?", next = "centaur" },
         { text = "What's it like serving at Nijel's Point?", next = "post" },
         { text = "What do you think of Captain Pentigast?", next = "captain" },
@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "Holding the Point is enough. Leave the clans alone.", next = "BACK", reply = "That's my thinking too, but it'll stay between you and me and the corporal's pay.", fx = { align = { order = -1 } } },
-        { text = "The Captain's plan is sound. Follow it.", next = "BACK", reply = "It is, I suppose, and I'll follow it, because that's what corporals do, even when they've got doubts.", fx = { align = { order = 1 } } },
+        { text = "The Captain's plan is sound. Follow it.", next = "BACK", reply = "Sound enough, I suppose, and I'll follow it, because that's what corporals do, even when they've got doubts.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -158,7 +158,7 @@ P:NPC {
         { id = "ca_default", text = "He's the best officer I've served under, and the hardest, and he never asks anyone to do what he wouldn't. He writes to Stormwind every week for more men, and every week they send him a letter saying no." },
       },
       choices = {
-        { text = "Why won't Stormwind send more?", next = "captain_why" },
+        { text = "Has Stormwind forgotten you out here?", next = "captain_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "What is a satyr?", next = "satyr" },
-        { text = "Why do you care so much about Maraudon?", next = "why" },
+        { text = "Is Maraudon sacred to your people?", next = "why" },
         { text = "How does the vial heal the vines?", next = "vial" },
         { text = "Do you work with Keeper Marandis?", next = "marandis" },
         { text = "Why can't you go yourself?", next = "self" },
@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "npoint_d", text = "Corporal Melkins keeps the watch and pays the bounties on centaur, which keeps the Kolkar wary of our walls. We're a handful of soldiers and a few of my people at the end of a long road, and the birds are the only thing that makes us feel less alone." } },
       choices = {
         { text = "A small post for a large country.", next = "npoint_small" },
-        { text = "Why hold this place at all?", next = "npoint_why" },
+        { text = "Is this place really worth holding?", next = "npoint_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -514,7 +514,7 @@ P:NPC {
       },
     },
     fires = {
-      lines = { { id = "fires_d", text = "I do, and the birds hate it. Over Mannoroc Coven the air tastes of brimstone, and on clear nights the Burning Blade's fires glow green out at Thunder Axe Fortress, so I keep the flights well away from both." } },
+      lines = { { id = "fires_d", text = "Clear as a beacon, and the birds hate it. Over Mannoroc Coven the air tastes of brimstone, and on clear nights the Burning Blade's fires glow green out at Thunder Axe Fortress, so I keep the flights well away from both." } },
       choices = {
         { text = "Has anyone tried to stop them?", next = "fires_stop" },
         { text = "I'd rather see Desolace from the ground.", next = "BACK", reply = "Braver than me, {class}, or you haven't been up there yet." },

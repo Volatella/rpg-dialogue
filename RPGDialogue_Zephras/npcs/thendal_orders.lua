@@ -66,7 +66,7 @@ P:NPC {
         { text = "How do things stand on Zephras?", next = "state" },
         { text = "What do the Windshapers want?", next = "order" },
         { text = "What is skysight?", next = "skysight" },
-        { text = "Why warn me off the Windshapers?", next = "xwarn", when = { race = "Skyborne", faction = "Alliance" } },
+        { text = "You're warning me off the Windshapers?", next = "xwarn", when = { race = "Skyborne", faction = "Alliance" } },
         { text = "Your shamans must differ from mine.", next = "xshaman", when = { class = "SHAMAN", ["not"] = { race = "Skyborne" } } },
         { text = "My people have welcomed yours in Mulgore.", next = "xmulgore", when = { race = "Tauren" } },
         { text = "I drank the sapta, Ventaari. The winds still don't answer me.", next = "xsapta", when = { origin = "skyborne_windshaper" } },
@@ -374,7 +374,7 @@ P:NPC {
         { id = "le_default", text = "Here in the elemental plane we draw much of our arcane strength from ley lines running beneath the ground. Lately they've begun breaking through the surface, which gives us far more direct access, and I find that very exciting." },
       },
       choices = {
-        { text = "Why are they breaking through?", next = "leylines_why" },
+        { text = "Does anyone know what's making them break through?", next = "leylines_why" },
         { text = "It can't be safe to draw on them.", next = "leylines_safe" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -422,7 +422,7 @@ P:NPC {
         { id = "xw_default", text = "People have already died over it in the highlands. Windshaper novices keep trying to heal the ley lines shut, and the High Order regards them as treasures. I won't add a promising youngster to the count, even one of yours." },
       },
       choices = {
-        { text = "I'll keep clear of your order's work. I've no wish to fight.", next = "BACK", reply = "You'll live longer than most of your order, and I'll be glad of it. Keep away from the highland lines.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep clear of your order's work. I've no wish to fight.", next = "BACK", reply = "Wise. Most of your order won't live as long as you, and I'll be glad of it. Keep away from the highland lines.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If your people harm the land, I'll stand in their way.", next = "BACK", reply = "Then stand, and see how long the Windshapers' good intentions hold against a living ley line. I'll not warn you twice.", fx = { affinity = -2, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -433,7 +433,7 @@ P:NPC {
         { id = "xl_default", text = "Interest me? It terrifies me, and those are not always different things. Our ancestors bled to stop Tortheldrin drinking from the Nether, so tell me plainly, what makes you so sure you won't end the way he meant to?" },
       },
       choices = {
-        { text = "Discipline. What I bind serves me, never the reverse.", next = "BACK", reply = "Discipline, is it? Tortheldrin said the same, I'm told, right up until he didn't. I'll watch you closely.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Discipline. What I bind serves me, never the reverse.", next = "BACK", reply = "Discipline, is it? Tortheldrin had plenty of that, I'm told, right up until he didn't. I'll watch you closely.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'm not sure. That's what makes it worth doing.", next = "BACK", reply = "That's an honest answer, and a frightening one. Keep your distance from my students.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -526,7 +526,7 @@ P:NPC {
       choices = {
         { text = "What are the quieter arts, exactly?", next = "arts" },
         { text = "Ren says you two disagree about almost everything.", next = "ren" },
-        { text = "Why keep watch from a tower in a peaceful village?", next = "watch" },
+        { text = "A watchtower, in a village this peaceful?", next = "watch" },
         { text = "Train me, Akeri.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "I ran windstones once, past the Council's counting.", next = "xrunner", when = { origin = "skyborne_windstone_runner" } },
         { text = "I carried words between the two orders for years.", next = "xgo", when = { origin = "skyborne_go_between" } },
@@ -550,7 +550,7 @@ P:NPC {
         { id = "ak_a2_default", text = "Of course it is, and that's what manners are for. So tell me, when you've a choice between a fair fight and a living one, which do you take?" },
       },
       choices = {
-        { text = "The fair one. A dishonest win isn't worth having.", next = "BACK", reply = "Spoken like Ren's favourite pupil. I'll remember you fondly at the funeral.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
+        { text = "The fair one. A dishonest win isn't worth having.", next = "BACK", reply = "Ren's favourite pupil, I see. I'll remember you fondly at the funeral.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
         { text = "The living one. The dead don't care how fair it was.", next = "BACK", reply = "There, you see, you already know the first lesson. The second is not saying it where Ren can hear.", fx = { affinity = 1, align = { honor = -1 }, trait = { cautious = 1 } } },
         { text = "That depends entirely on who's watching.", next = "BACK", reply = "Now that's the answer of someone I could teach. Nobody should be watching, if you've done it right.", fx = { trait = { witty = 1 } } },
       },
@@ -852,7 +852,7 @@ P:NPC {
       },
       choices = {
         { text = "Why are there so few druids among our people?", next = "few", when = { race = "Skyborne" } },
-        { text = "Why are there so few druids among the Skyborne?", next = "few", when = { ["not"] = { race = "Skyborne" } } },
+        { text = "Are there really so few druids among the Skyborne?", next = "few", when = { ["not"] = { race = "Skyborne" } } },
         { text = "The fang, the claw, the feather and the branch?", next = "forms" },
         { text = "Valreaa says you tried to calm the ursera.", next = "ursera" },
         { text = "Teach me the next step, Xyton.", next = "BUSINESS", when = { class = "DRUID" } },
@@ -895,7 +895,7 @@ P:NPC {
         { id = "xy_fo_default", text = "It's only the old way of naming all that lives, the beasts that hunt and the birds that fly and the green things that take root. A druid learns from each of them in turn, and I've found the branch the hardest teacher by far, because it never hurries." },
       },
       choices = {
-        { text = "Why is the branch the hardest?", next = "forms2" },
+        { text = "The branch is the hardest? I'd have guessed otherwise.", next = "forms2" },
         { text = "I'd like to ask about something else.", next = "BACK" },
       },
     },
@@ -915,7 +915,7 @@ P:NPC {
         { id = "xy_ur_default", text = "Valreaa is kind to call it trying. I went out to the den to speak with them and came back with these marks on my arm, because a starving beast has no room in its head for any voice but its hunger's." },
       },
       choices = {
-        { text = "Why are they starving?", next = "ursera2" },
+        { text = "They're starving? What's gone wrong?", next = "ursera2" },
         { text = "Those marks look painful. Something else.", next = "BACK" },
       },
     },
@@ -956,7 +956,7 @@ P:NPC {
       },
       choices = {
         { text = "They speak, if you're patient enough to listen.", next = "BACK", reply = "I'd hoped so, and feared it. Patience is what we have least of.", fx = { affinity = 2, trait = { patient = 1 } } },
-        { text = "Plainer than this place. Your isle mumbles.", next = "BACK", reply = "It does, I'll grant you, and lately it mumbles in its sleep.", fx = { affinity = 1, trait = { witty = 1 } } },
+        { text = "Plainer than this place. Your isle mumbles.", next = "BACK", reply = "I'll grant you that, and lately it mumbles in its sleep.", fx = { affinity = 1, trait = { witty = 1 } } },
       },
     },
   },

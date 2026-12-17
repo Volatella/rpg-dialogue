@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "What did he leave behind?", next = "arathi_items" },
         { text = "Have you been back there yourself?", next = "arathi_ask" },
-        { text = "Why not go and get them yourself?", next = "arathi_self" },
+        { text = "Couldn't you fetch them yourself?", next = "arathi_self" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
         { id = "p_default", text = "Skuerto is the best scout I could afford and the rudest dwarf I've ever met, and Kryten is the most promising apprentice I've had in twenty years. Between them they make one sensible person, most days." },
       },
       choices = {
-        { text = "Why send an apprentice into ogre country?", next = "pair_kryten" },
+        { text = "Isn't ogre country a dangerous place for an apprentice?", next = "pair_kryten" },
         { text = "How did you find Skuerto?", next = "pair_skuerto" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -293,8 +293,8 @@ P:NPC {
         { id = "sh_default", text = "Perhaps, if Stormwind hadn't been rebuilding itself from the ash at the time, and if anyone at court had cared to look north. I've said as much to the House of Nobles, and they thanked me politely and moved on to the price of grain." },
       },
       choices = {
-        { text = "Stormwind should look after its own first.", next = "BACK", reply = "The court said the same, and look where it got Stromgarde. I'll not argue with you, but I'll remember you said it.", fx = { align = { order = 1 } } },
-        { text = "The Alliance left Stromgarde to die. That's shameful.", next = "BACK", reply = "It is, and I've said so to faces that didn't want to hear it. Trelane gave his life for that city, and Stormwind sent a letter.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Stormwind should look after its own first.", next = "BACK", reply = "Stromgarde looked after its own first, and look where it got them. I'll not argue with you, but I'll remember you said it.", fx = { align = { order = 1 } } },
+        { text = "The Alliance left Stromgarde to die. That's shameful.", next = "BACK", reply = "Shameful, and I've said so to faces that didn't want to hear it. Trelane gave his life for that city, and Stormwind sent a letter.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -410,7 +410,7 @@ P:NPC {
         { id = "xl_default", text = "I don't trust what you bargain with, which isn't quite the same thing. You may be a perfectly decent sort, {class}, but every warlock I've known believed that right up to the end." },
       },
       choices = {
-        { text = "I hold the leash, Archmage. What's on the other end obeys.", next = "BACK", reply = "Every one who walks your road says so, and every one of them was right until the day he wasn't. I'll take you at your word, for now.", fx = { align = { light = -1 } } },
+        { text = "I hold the leash, Archmage. What's on the other end obeys.", next = "BACK", reply = "Every warlock is right about that until the day he isn't. I'll take you at your word, for now.", fx = { align = { light = -1 } } },
         { text = "You're right to be wary. I watch myself.", next = "BACK", reply = "That's the first sensible thing anyone from the Lamb has said to me in this Sanctum. Keep watching, {class}, and I'll keep watching you.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },

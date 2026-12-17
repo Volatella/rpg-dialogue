@@ -64,10 +64,10 @@ P:NPC {
       again = {
         { id = "h_again", text = "Quickly, {g:lad|lass}, before the stone starts humming again!" },
         { id = "h_again2", text = "I'm listening, but I'm also listening to the rocks." },
-        { id = "h_again3", text = "Anything else? I've plenty of fears to share, so don't be shy." },
+        { id = "h_again3", text = "I've plenty of fears to share, so don't be shy." },
       },
       choices = {
-        { text = "Why do they call you 'the Lost'?", next = "lost" },
+        { text = "How did you come to be called 'the Lost'?", next = "lost" },
         { text = "What do you fear is coming, Theldurin?", next = "doom" },
         { text = "What are you guarding out here?", next = "scroll" },
         { text = "This place has the feel of a grave about it.", next = "agmond" },

@@ -116,7 +116,7 @@ P:NPC {
     },
     d2_coat = {
       lines = {
-        { id = "d2_coat_1", text = "It has, and I'll thank you not to point it out in front of the customers. A tailor's coat is always the last one mended, and a saddler's is even later, since nobody ever pays me to mend my own." },
+        { id = "d2_coat_1", text = "Seen worse winters than you, this coat, and I'll thank you not to point it out in front of the customers. A tailor's coat is always the last one mended, and a saddler's is even later, since nobody ever pays me to mend my own." },
       },
       choices = {
         { text = "Then I'll keep the secret.", next = "BACK" },
@@ -297,7 +297,7 @@ P:NPC {
       choices = {
         { text = "Let me see your bows.", next = "BUSINESS" },
         { text = "What's wrong with Silverpine wood?", next = "wood" },
-        { text = "Why bows, for the Forsaken?", next = "why" },
+        { text = "Do the Forsaken make good archers?", next = "why" },
         { text = "Any advice for a hunter here?", next = "hunter", when = { class = "HUNTER" } },
         { text = "There's another bowyer in Silverpine, I've heard.", next = "sawyer" },
         { text = "Fletching must be hard to come by here.", next = "fletch" },
@@ -555,7 +555,7 @@ P:NPC {
         { text = "Selling a crafter short-weight flux is no better than stealing.", next = "BACK", reply = "Worse, I'd say, because their whole piece fails for it. My scales are honest, and you're welcome to check them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A pinch light on every bag adds up nicely over a year.", next = "BACK", reply = "Oh, it adds up, until a crafter weighs it at home, and then it adds up to no customers at all!", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your goods.", next = "BUSINESS" },
-        { text = "Why do the apothecaries need so many vials?", next = "vials" },
+        { text = "The apothecaries buy a great many vials, don't they?", next = "vials" },
         { text = "Who buys the most from you?", next = "buyers" },
         { text = "You're very cheerful for a dead man.", next = "cheer" },
         { text = "Your prices are higher than Brill's.", next = "markup" },
@@ -576,7 +576,7 @@ P:NPC {
       big = true,
       lines = { { id = "vw_default", text = "I think it's not my business, and I think I sell vials, and I think those two thoughts keep me in work. If the Dark Lady wants a weapon against the Scourge, I'll sell her the bottles to put it in." } },
       choices = {
-        { text = "Good. The Scourge deserves whatever we brew.", next = "BACK", reply = "It does, and it'll get it, by the barrel. I only sell the bottles.", fx = { align = { light = -1 } } },
+        { text = "Good. The Scourge deserves whatever we brew.", next = "BACK", reply = "By the barrel, it'll get it. I only sell the bottles.", fx = { align = { light = -1 } } },
         { text = "Someone should ask what's in those bottles.", next = "BACK", reply = "Someone probably should, but it won't be me. I like my work, and I like my head.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -608,7 +608,7 @@ P:NPC {
       },
     },
     markup = {
-      lines = { { id = "mk_default", text = "They are, and I'll tell you why, because I'm an honest man even if I'm a dead one. Every crate comes down the road from Brill past the worgen, and I add what the road eats to the price." } },
+      lines = { { id = "mk_default", text = "Higher, and I'll tell you why, because I'm an honest man even if I'm a dead one. Every crate comes down the road from Brill past the worgen, and I add what the road eats to the price." } },
       choices = {
         { text = "What does the road eat?", next = "markup2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -622,7 +622,7 @@ P:NPC {
       },
     },
     markup3 = {
-      lines = { { id = "m3_default", text = "They do, when they can spare a man, which is never when I need one. The High Executor has the wall and the woods and Dalaran's apprentices at Ambermill to worry about, and my thread comes somewhere after all three." } },
+      lines = { { id = "m3_default", text = "When they can spare a man, which is never when I need one. The High Executor has the wall and the woods and Dalaran's apprentices at Ambermill to worry about, and my thread comes somewhere after all three." } },
       choices = { { text = "I'll keep an eye on the road. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xalch = {
@@ -702,7 +702,7 @@ P:NPC {
       },
     },
     bats = {
-      lines = { { id = "ba_default", text = "I do, and they aren't mine to keep, thank goodness. Karos has the bats that carry riders, great leathery things that sleep all day, and he and I have an understanding that I don't comment on the smell and he doesn't let them hunt near my stalls." } },
+      lines = { { id = "ba_default", text = "Share is a kind word for it, and they aren't mine to keep, thank goodness. Karos has the bats that carry riders, great leathery things that sleep all day, and he and I have an understanding that I don't comment on the smell and he doesn't let them hunt near my stalls." } },
       choices = {
         { text = "Do the other beasts mind them?", next = "bats2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -734,7 +734,7 @@ P:NPC {
         { id = "h_back", when = { metBefore = true }, text = "Sarah Goode, at the stables, where else? The grey wolf has stopped pacing since you were last here, and I'd like to think he's settling, though he may only be tired." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a wolf that needs a bit of talking to, and she's waiting." },
+        { id = "h_again", text = "I've a wolf that needs a bit of talking to, and she's waiting." },
         { id = "h_again2", text = "I'm listening. So are they." },
         { id = "h_again3", text = "Softly, and nobody in the stalls will mind." },
       },

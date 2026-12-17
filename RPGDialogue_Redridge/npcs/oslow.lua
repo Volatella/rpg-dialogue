@@ -127,7 +127,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Every one, and I'd tell their mothers so to their faces, because without that bridge Lakeshire is an island the Blackrock can starve at leisure. I don't build bridges for the beauty of them; I build them so people can run." } },
       choices = {
         { text = "Then I'll guard it until the last stone is set.", next = "BACK", reply = "A friend in Foreman Oslow for life, that is, and no small thing. The crew will cheer when they see you at the far end.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Bridges come and go, Oslow. I won't bleed for one.", next = "BACK", reply = "Spoken like someone who's never been trapped on the wrong side of the water with orcs at your back. I hope you never are.", fx = { align = { honor = -1 } } },
+        { text = "Bridges come and go, Oslow. I won't bleed for one.", next = "BACK", reply = "You've never been trapped on the wrong side of the water with orcs at your back, then. I hope you never are.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Oslow?", next = "BACK" },
       },
     },
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't trust gnomish engineering, do you, Foreman?", next = "prej", when = { prejudiced = true } },
-        { text = "Why does the bridge matter so much?", next = "why" },
+        { text = "Does the bridge really matter that much?", next = "why" },
         { text = "Your crew seems to be working without its tools.", next = "tools", when = { ["not"] = { questDone = TODO_QUEST("The Lost Tools") } } },
         { text = "Where are your building supplies?", next = "supplies", when = { ["not"] = { questDone = TODO_QUEST("The Everstill Bridge") } } },
         { text = "Brother Paxton needs Rethban ore for his ink.", next = "paxton", when = { questActive = TODO_QUEST("Ink Supplies") } },

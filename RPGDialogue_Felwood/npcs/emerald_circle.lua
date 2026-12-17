@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "I'll stay. This forest needs druids who stay.", next = "BACK", reply = "You're the third this year to say so, and I'm hoping you'll be the first who means it. There's a bedroll by the east wall.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help, but I won't die for a lost forest.", next = "BACK", reply = "Honest, at least, and honesty's in short supply out here. Help, then, and leave when you must; the forest won't hold it against you, and neither will I.", fx = { align = { honor = -1 } } },
-        { text = "Why do the Circle's cities send so few?", next = "d_circle2" },
+        { text = "How is it the Circle's cities send so few?", next = "d_circle2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -59,13 +59,13 @@ P:NPC {
           text = "A druid! Good, then I don't have to explain why I'd rather talk to a furbolg than an archdruid. The furbolgs were the first of Cenarius's children to trust us, and look what has become of them." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've an hour before the light goes and I can't read." },
+        { id = "h_again", text = "I've an hour before the light goes and I can't read." },
         { id = "h_again2", text = "I'm a better listener than the furbolgs, at least." },
       },
       choices = {
         { text = "What's wrong with the Winterfall?", next = "winterfall" },
         { text = "Tell me about the Timbermaw.", next = "timbermaw" },
-        { text = "Why do the Deadwood attack everyone?", next = "deadwood" },
+        { text = "How did the Deadwood come to attack everyone?", next = "deadwood" },
         { text = "What's in the log I brought you?", next = "log", when = { questDone = TODO_QUEST("Words of the High Chief") } },
         { text = "The Timbermaw call me friend now.", next = "friend", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } } },
         { text = "Furbolgs were Cenarius's children?", next = "cenarius", when = { race = "NightElf" } },

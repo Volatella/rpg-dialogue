@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand. I'll keep it far from your caravans.", next = "BACK", reply = "Thank you, that's all I'll ask of you. The caravans have suffered enough without that thing frightening the kodo.", fx = { align = { light = 1 } } },
-        { text = "Wrong fire burns your enemies just the same.", next = "BACK", reply = "It does, but it burns the grass just as quickly. Keep it off my road, and use it where the dwarves are.", fx = { align = { light = -1 } } },
+        { text = "Wrong fire burns your enemies just the same.", next = "BACK", reply = "Burns the grass just as quickly, too. Keep it off my road, and use it where the dwarves are.", fx = { align = { light = -1 } } },
         { text = "What happened to the caravan?", next = "caravan" },
       },
     },
@@ -408,7 +408,7 @@ P:NPC {
       lines = { { id = "dr_gr2_default", text = "A little, the way any herd grumbles when one calf gets the best grass. The Wildmane have their own druids now, like Kym and young Nara, and the Grimtotem say the whole path is an elven fancy, but most tribes are glad of anyone who can heal a kodo." } },
       choices = {
         { text = "The path should belong to every tribe equally.", next = "BACK",
-          reply = "It should, and Hamuul says so too, and he's taught anyone who comes to him with a true heart. The Runetotem only got there first.",
+          reply = "It should, and Hamuul has taught anyone who comes to him with a true heart. The Runetotem only got there first.",
           fx = { align = { order = -1 }, opinion = { druids = "balance" } } },
         { text = "The Runetotem earned it. Hamuul did the work.", next = "BACK",
           reply = "That's kind of you, and he did, but he'd scold us both for saying it. Pride is a weed, child, even when it grows in good soil.",
@@ -427,7 +427,7 @@ P:NPC {
     druid = {
       lines = { { id = "d_default", text = "A druid keeps the balance between growth and decay, and between the wild and the people who live within it. We heal, and we take the shapes of beasts, and sometimes we must let things die." } },
       choices = {
-        { text = "Balance means accepting hard things.", next = "BACK", reply = "It does, and it's the hardest thing a druid learns. I'm glad to hear you understand it so young.", fx = { align = { order = 1 } } },
+        { text = "Balance means accepting hard things.", next = "BACK", reply = "The hardest thing a druid learns. I'm glad to hear you understand it so young.", fx = { align = { order = 1 } } },
         { text = "I'd save what I could, balance or not.", next = "BACK", reply = "That's a kind heart speaking, and I would never fault it. But the land sometimes needs things to end, child, and a druid must learn to let them.", fx = { align = { order = -1 } } },
       },
     },
@@ -481,7 +481,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Some do, and I do not stop them, because a wounded companion deserves every kindness. A troll priest once mended my old cat after a Palemane spear found her, and I have thought better of the loa ever since." } },
       choices = {
-        { text = "Every living thing deserves healing, beast or brave.", next = "BACK", reply = "It does, and I'm glad you see it. My cat would thank you, if she could, and I'll thank you for her.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every living thing deserves healing, beast or brave.", next = "BACK", reply = "My cat would thank you, if she could, and I'll thank you for her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My prayers are for people, not for pets.", next = "BACK", reply = "That's your choice, and I'll not argue with it. But my cat was a person to me, and the troll who mended her saw that.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Yaw.", next = "BACK" },
       },
@@ -706,7 +706,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not in words, the way the elements speak to you, but a good hunter learns to listen all the same. When my hawk won't leave my arm, I know something on the plains is wrong, and most often it's the Palemane gnolls." } },
       choices = {
-        { text = "Then the beasts and the elements both deserve our thanks.", next = "BACK", reply = "They do, and I thank both, every morning before I string my bow. My hawk seems to like it, anyway.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the beasts and the elements both deserve our thanks.", next = "BACK", reply = "I thank both, every morning before I string my bow. My hawk seems to like it, anyway.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hunter owes the beast a clean kill, and nothing more.", next = "BACK", reply = "A clean kill is a great deal, and more than many give. I'd still say a word over it, but I'll not make you.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

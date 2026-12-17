@@ -67,7 +67,7 @@ P:NPC {
         { text = "What's the secret to fishing?", next = "secret" },
         { text = "Tell me about Khara.", next = "khara" },
         { text = "What's the best bait in the loch?", next = "wd_bait" },
-        { text = "Why does Khara run the shop and you don't?", next = "wd_shop" },
+        { text = "Khara runs the shop, then, and not you?", next = "wd_shop" },
         { text = "What's the biggest fish you've ever lost?", next = "w2_lost" },
         { text = "Good day, Warg.", next = "END" },
       },
@@ -151,7 +151,7 @@ P:NPC {
         { id = "se_default", text = "There's no secret, only sittin' still longer than ye think ye can, an' then a wee bit longer. Most folk quit just before the fish decides tae trust them." },
       },
       choices = {
-        { text = "Patience wins in the end.", next = "BACK", reply = "It does, an' ye've the makin's o' a proper fisher for knowin' it. Sit down an' I'll show ye how long a wee bit longer is.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
+        { text = "Patience wins in the end.", next = "BACK", reply = "Ye've the makin's o' a proper fisher for knowin' it. Sit down an' I'll show ye how long a wee bit longer is.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
         { text = "I'd rather try a new spot every hour.", next = "BACK", reply = "Every hour? Ye'll spend more time walkin' than fishin', an' the fish will laugh at ye from every spot ye leave.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -526,7 +526,7 @@ P:NPC {
       },
       choices = {
         { text = "Even Dark Irons can change their ways.", next = "BACK", reply = "Maybe some can, an' I'd like tae believe it. But I'll no' bet the valley on it, no' wi' this gate.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
-        { text = "A Dark Iron is a Dark Iron. Keep it shut.", next = "BACK", reply = "The sergeant says the same, an' it's what the gate's for. Shut an' barred, an' my axe on it.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
+        { text = "A Dark Iron is a Dark Iron. Keep it shut.", next = "BACK", reply = "Shut it is, an' that's what the gate's for. Barred, an' my axe on it.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

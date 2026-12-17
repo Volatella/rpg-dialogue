@@ -83,7 +83,7 @@ P:NPC {
         { id = "f_default", text = "I walked into the cave as Karna told me, slowly, with my head low, because that is how a polite ape walks. The alpha male did not believe I was polite, and he struck my shoulder and my head, and then I was outside by the water and I did not remember walking there." },
       },
       choices = {
-        { text = "Why didn't you fight back?", next = "fight" },
+        { text = "You didn't fight back?", next = "fight" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

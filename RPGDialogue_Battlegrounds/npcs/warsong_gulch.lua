@@ -441,7 +441,7 @@ P:NPC {
         { id = "h_default", key = true, text = "The banner is my charge, and I have not left this room since the fighting began. If the orcs reach it, they will have passed me first." },
       },
       again = {
-        { id = "h_again", text = "Anything else? My eyes stay on the doors." },
+        { id = "h_again", text = "My eyes stay on the doors while we talk." },
         { id = "xh_again2", text = "You remain. Speak, then, but keep one eye on the doorway." },
       },
       choices = {
@@ -469,7 +469,7 @@ P:NPC {
     },
     routes_roof = {
       lines = {
-        { id = "rr_default", text = "It does, and the archers would agree with you, but most warriors prefer the field. Bring a friend with a bow and stand up there with them." },
+        { id = "rr_default", text = "The archers would agree with you, but most warriors prefer the field. Bring a friend with a bow and stand up there with them." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -591,7 +591,7 @@ P:NPC {
         { text = "How do the elves get in?", next = "routes" },
         { text = "You've seen many fights here, I'd guess.", next = "fights" },
         { text = "Who leads the Warsong Outriders?", next = "xlead" },
-        { text = "Why fight the elves over this gulch?", next = "xwhy" },
+        { text = "What do the orcs want from this gulch?", next = "xwhy" },
         { text = "What do you think of the Silverwing?", next = "xsilver" },
         { text = "I'm an orc. The Warsong is my clan.", next = "xorc", when = { race = "Orc" } },
         { text = "Were you always a guard?", next = "y_hist" },

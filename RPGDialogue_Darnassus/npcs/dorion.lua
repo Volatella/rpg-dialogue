@@ -85,7 +85,7 @@ P:NPC {
         { text = "What makes a good hunter?", next = "hunting" },
         { text = "I'd like to learn how to bond with a beast.", next = "bond", when = { class = "HUNTER" } },
         { text = "I'd like to train.", next = "BUSINESS", when = { class = "HUNTER" } },
-        { text = "Why did you leave Ashenvale?", next = "leave" },
+        { text = "What made you leave Ashenvale?", next = "leave" },
         { text = "What beast should I tame next?", next = "tame", when = { class = "HUNTER", minLevel = 10 } },
         { text = "My people hunt with a gun. You disapprove?", next = "gun", when = { race = "Dwarf" } },
         { text = "Has Shadow ever saved your life?", next = "hr_saved", when = { class = "HUNTER", minLevel = 20 } },
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "I hunt only what I need.", next = "BACK", reply = "Then the forest will feed you for as long as you walk in it. That is the oldest bargain the kaldorei know, and the only one worth keeping.", fx = { align = { light = 1 } } },
-        { text = "The strong hunt as they please.", next = "BACK", reply = "They do, until the herds are gone and the strong go hungry like everyone else. The forest has outlived many proud hunters, and it will outlive you.", fx = { align = { light = -1 } } },
+        { text = "The strong hunt as they please.", next = "BACK", reply = "Until the herds are gone and the strong go hungry like everyone else. The forest has outlived many proud hunters, and it will outlive you.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go alone with my companion, as the test asks.", next = "BACK", reply = "Good. Shadow would approve, and she rarely approves of anything.", fx = { align = { honor = 1 } } },
-        { text = "I'll find a way around the rules if I must.", next = "BACK", reply = "You'll have a bow, and Vartrus will know how you earned it, and so will you.", fx = { align = { honor = -1 } } },
+        { text = "I'll find a way around the rules if I must.", next = "BACK", reply = "A bow got that way is still a bow, but Vartrus will know how you earned it, and so will you.", fx = { align = { honor = -1 } } },
         { text = "Have you seen the bow yourself?", next = "hr_ancients2" },
       },
     },

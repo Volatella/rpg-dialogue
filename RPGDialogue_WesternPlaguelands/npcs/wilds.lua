@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Left to the wild? But it's our farm, and John says we'll plant again in spring, once the sickness passes. Oh, but the sickness doesn't pass, does it? I keep forgetting that." } },
       choices = {
         { text = "Let the wild have it, Janice. It's time to rest.", next = "BACK", reply = "Rest? But there's the wheat to bring in, and John's not back yet. Perhaps a little rest, once the package comes.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Your family's farm should stay yours, even now.", next = "BACK", reply = "Pa says so, and he's always right about the farm. You're very kind to say so, {class}.", fx = { align = { order = 1 } } },
+        { text = "Your family's farm should stay yours, even now.", next = "BACK", reply = "Pa would hug you for saying it. You're very kind, {class}.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Quiet as the wind in the grass, and twice as swift. Now they cough and limp between Northridge and Dalson's Tears and snap at their own shadows, and the ones that can still hunt do it badly, which is a cruel thing to see in a hunter." } },
       choices = {
-        { text = "I'll give them a clean end. They deserve that much.", next = "BACK", reply = "They do, and I thank you for it. Let them run with the wind again, wherever they go.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll give them a clean end. They deserve that much.", next = "BACK", reply = "Thank you for it. Let them run with the wind again, wherever they go.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A crippled wolf is an easy kill. That's all.", next = "BACK", reply = "Easy, yes, and that is the sorrow of it. I would ask you to remember what they were.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Mulgris.", next = "BACK" },
       },
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Only that it feels cold and still from here, and the birds won't fly over it. I've not found the courage to walk east since, but some nights I hear Pamela singing, very far away, and I'd give anything to know whether she's really out there." } },
       choices = {
         { text = "I'll ask the spirits, and I'll find her.", next = "BACK", reply = "Thank you. If she's singing, I want to know where, and if she isn't, I want to know why.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "They are, I know, but silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
+        { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "I know, but silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Marlene?", next = "BACK" },
       },
     },
@@ -711,8 +711,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Plenty, while they were chasing me, and none of it kind, because Hearthglen thinks anything that isn't the Light is the Scourge in disguise. If they ever caught a dwarf calling down lightning, they'd burn you twice, once for heresy and once for being from Ironforge." } },
       choices = {
-        { text = "They're zealots, but they fight the Scourge. Leave them be.", next = "BACK", reply = "They do, I'll grant them that, but they'd sooner burn a dwarf than thank one. Leave them be, then, and keep out of their sight.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Zealots like that need tearing down, Scourge or not.", next = "BACK", reply = "They do, and you'd have my blessing if Stormwind would let me give it. Mind you don't get caught doing it.", fx = { align = { order = -1 } } },
+        { text = "They're zealots, but they fight the Scourge. Leave them be.", next = "BACK", reply = "I'll grant them that, but they'd sooner burn a dwarf than thank one. Leave them be, then, and keep out of their sight.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Zealots like that need tearing down, Scourge or not.", next = "BACK", reply = "You'd have my blessing if Stormwind would let me give it. Mind you don't get caught doing it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -758,7 +758,7 @@ P:NPC {
           text = "A hunter? Then you'll understand how I was tracked, {class}, because the Crusade had dogs out after me, and I've never been so glad of a stream in my life." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Keep it quiet, though, sound carries up here." },
+        { id = "h_again", text = "Keep it quiet, though, sound carries up here." },
         { id = "h_again2", text = "I'm not going anywhere, not on this leg." },
       },
       choices = {
@@ -1049,7 +1049,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I poured his wine and took his cloak, and he always thanked me, which I thought gracious at the time. He spent long hours in the master's library and longer ones below it, and by the time Lucien and I understood what was being taught, the house was no longer ours to keep." } },
       choices = {
-        { text = "You couldn't have known. Don't blame yourself.", next = "BACK", reply = "Thank you. Lucien says the same, and some evenings I nearly believe him.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You couldn't have known. Don't blame yourself.", next = "BACK", reply = "Thank you. Some evenings I nearly believe that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Servants see everything. You should have spoken.", next = "BACK", reply = "We should have, and we didn't, and that's the whole of our story. Thank you for saying so plainly.", fx = { align = { light = -1 } } },
         { text = "I'm sorry. Let's speak of something else.", next = "BACK" },
       },

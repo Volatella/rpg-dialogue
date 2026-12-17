@@ -108,7 +108,7 @@ P:NPC {
     caught = {
       lines = { { id = "ca_default", text = "Weegli was supposed to blow the temple doors, and instead he blew the alarm, more or less. Next thing we knew there were Sandfury priests everywhere and we were hanging in cages over the pit, waiting to be dinner or a sacrifice." } },
       choices = {
-        { text = "Why hasn't Weegli blown the doors since?", next = "caught_weegli" },
+        { text = "Couldn't Weegli just blow the doors?", next = "caught_weegli" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

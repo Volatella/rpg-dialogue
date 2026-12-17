@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "What do the satyrs want here?", next = "satyrs" },
         { text = "Bashal'Aran must have been something, once.", next = "city" },
-        { text = "Why can't you leave this place?", next = "seal" },
+        { text = "What binds you to this place?", next = "seal" },
         { text = "Do the people of Auberdine know you're here?", next = "neighbors" },
         { text = "Did you know any druids, in your day?", next = "druid", when = { class = "DRUID" } },
         { text = "What magic is left in Bashal'Aran?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -157,7 +157,7 @@ P:NPC {
     },
     city = {
       lines = {
-        { id = "city_default", text = "It was, and the Queen herself had a hand in it. She sent her favoured servants to these twin towns by the lake, Bashal'Aran and Ameth'Aran, and I walked between them as freely as you walk now. Now it is broken stones and old moonlight, and I am all that is left of it." },
+        { id = "city_default", text = "The Queen herself had a hand in it. She sent her favoured servants to these twin towns by the lake, Bashal'Aran and Ameth'Aran, and I walked between them as freely as you walk now. Now it is broken stones and old moonlight, and I am all that is left of it." },
       },
       choices = {
         { text = "I'd like to talk about something else, then.", next = "BACK" },
@@ -265,7 +265,7 @@ P:NPC {
           reply = "Quite right, quite right, and I told them so, though I may have shouted a little.",
           fx = { align = { order = 1 }, opinion = { humans = "careless" } } },
         { text = "They work hard with the time they have. That's admirable.", next = "BACK",
-          reply = "It is, I suppose, and I'd rather a fast digger than a lazy one. Still, I miss that carving.",
+          reply = "I suppose so, and I'd rather a fast digger than a lazy one. Still, I miss that carving.",
           fx = { align = { order = -1 }, opinion = { humans = "respect" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -518,7 +518,7 @@ P:NPC {
           text = "Fond! They look at my pick the way they look at your folk's gadgets, as if it might go off in my hands. A Sentinel called me a grave-robber, an' I've labelled every shard in triplicate, so I ask ye." },
       },
       choices = {
-        { text = "Why do they object so strongly?", next = "ne_why" },
+        { text = "What has them objecting so strongly?", next = "ne_why" },
         { text = "These are their dead. They've every right to be angry.", next = "BACK",
           reply = "Aye, aye, I'll grant ye the dead, an' I fill my holes back in, mostly. Though I'll say there was a bit o' business wi' an old door lintel an' a cookpot, an' Sentinel Glynda's no' forgiven me for that.",
           fx = { align = { order = 1 }, opinion = { night_elves = "respect" } } },
@@ -804,7 +804,7 @@ P:NPC {
         { id = "glaive2_default", text = "I am too old and too rooted to walk there, so I ask the young ones to go for me. Some would scatter the cult and let them run, and some would end them before the whispering spreads." },
       },
       choices = {
-        { text = "Scatter them. They're people, however lost.", next = "BACK", reply = "They are, and lost people may yet be found, as some of my saplings were. Scatter them, and let the land heal behind you.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Scatter them. They're people, however lost.", next = "BACK", reply = "People, yes, and lost people may yet be found, as some of my saplings were. Scatter them, and let the land heal behind you.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
         { text = "End them, before whatever they call answers.", next = "BACK", reply = "Perhaps that is the wiser road, and I fear you may be right. Do what must be done, and do not look into what they were calling.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
@@ -1170,7 +1170,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? I'm listening, I swear it." },
       },
       choices = {
-        { text = "Why do you keep falling asleep?", next = "sleep" },
+        { text = "What keeps pulling you back into sleep?", next = "sleep" },
         { text = "Who is Liladris?", next = "liladris" },
         { text = "Is the road to Auberdine safe?", next = "road" },
         { text = "I've felt the Dream's pull, too.", next = "druidk", when = { class = "DRUID" } },
@@ -1191,7 +1191,7 @@ P:NPC {
       lines = { { id = "dr_sleep", text = "Oh, I hope not, or at least I hope you'll have someone to shake you awake the way Liladris shakes me. The old druids slept ten thousand years for the sake of the Dream, and I think it was noble, and I also think I've slept quite enough for one lifetime." } },
       choices = {
         { text = "The long sleep was noble. I'd take it on.", next = "BACK", reply = "Then tie a bell to your ankle first, as Liladris once tied one to mine. It helped, a little.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
-        { text = "Druids should wake and stay woken.", next = "BACK", reply = "Spoken like Liladris, and she's usually right, which is very annoying to someone as drowsy as I am.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
+        { text = "Druids should wake and stay woken.", next = "BACK", reply = "Liladris says that, and she's usually right, which is very annoying to someone as drowsy as I am.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "Let me ask you about something else, Kerlonian.", next = "BACK" },
       },
     },
@@ -1304,7 +1304,7 @@ P:NPC {
         { id = "th_default", text = "The Blackwood furbolgs, first. They were good neighbours once, and now they drink something foul and come at the trees with fire. Hrm. South, the cultists at the Master's Glaive. And north, on the hill, the drowned city keeps giving up its ghosts." },
       },
       choices = {
-        { text = "The furbolgs should be cured, not killed.", next = "BACK", reply = "Hroom. Onu says the same, and he is wiser than I am. Bring them a cure and I will lower my branches gladly.", fx = { align = { light = 1 } } },
+        { text = "The furbolgs should be cured, not killed.", next = "BACK", reply = "Hroom. A cure is kinder, though kindness grows slower than an axe swings. Bring them a cure and I will lower my branches gladly.", fx = { align = { light = 1 } } },
         { text = "If they burn trees, put them down.", next = "BACK", reply = "Hrm. That is a soldier's answer, and I have given it myself. It does not taste better for being old.", fx = { align = { light = -1 } } },
         { text = "Tell me about the cultists at the Glaive.", next = "glaive" },
       },

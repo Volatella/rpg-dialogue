@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They know the forest, which may be near enough. They play in the light and sleep in the shade, and I think your spirits would like them." } },
       choices = {
-        { text = "They are a joy, Conservator. Guard them well.", next = "BACK", reply = "They are, and I guard them as fiercely as I can. Thank you for seeing it.", fx = { align = { light = 1 } } },
+        { text = "They are a joy, Conservator. Guard them well.", next = "BACK", reply = "I guard them as fiercely as I can. Thank you for seeing the joy in them.", fx = { align = { light = 1 } } },
         { text = "Cubs grow into hunters. Do not grow too fond.", next = "BACK", reply = "Every cub grows, and that is as it should be. I am fond of them anyway, and I do not mean to stop.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -163,7 +163,7 @@ P:NPC {
         { id = "hi_default", text = "You must, young hunter, and your companion would understand it better than you think, because every beast culls. The glade has more boars and nightsabers than it can feed this year, and thinning them keeps the rest from starving through winter." },
       },
       choices = {
-        { text = "Then the cull is a kindness.", next = "BACK", reply = "It is, and a hard one, but a kindness all the same. Thank you for understanding.", fx = { align = { order = 1 } } },
+        { text = "Then the cull is a kindness.", next = "BACK", reply = "A hard one, but a kindness all the same. Thank you for understanding.", fx = { align = { order = 1 } } },
         { text = "The glade would find its own balance without us.", next = "BACK", reply = "It would, in time, but the time would be cruel to the young ones. I would rather help it along gently.", fx = { align = { order = -1 } } },
       },
     },
@@ -528,7 +528,7 @@ P:NPC {
     },
     ne_remember = {
       lines = {
-        { id = "nrm_default", text = "I think it remembers something, because it hums the same way the old druids say Nordrassil hummed before the Legion came. It grows from Teldrassil, and Teldrassil was grown in Nordrassil's image, so perhaps every tree in this glade is a little homesick." },
+        { id = "nrm_default", text = "It remembers something, I'm sure, because it hums the same way the old druids say Nordrassil hummed before the Legion came. It grows from Teldrassil, and Teldrassil was grown in Nordrassil's image, so perhaps every tree in this glade is a little homesick." },
       },
       choices = {
         { text = "Homesick for a mountain it never saw.", next = "ne_remember2" },
@@ -623,7 +623,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I hope for every one of them, though not all return. Perhaps a shaman's spirits could watch over the ones who don't." } },
       choices = {
-        { text = "I hope they all return, Tenaron. That is a good hope.", next = "BACK", reply = "It is, and I hold to it every night. Thank you for sharing it.", fx = { align = { light = 1 } } },
+        { text = "I hope they all return, Tenaron. That is a good hope.", next = "BACK", reply = "I hold to it every night. Thank you for sharing it.", fx = { align = { light = 1 } } },
         { text = "Not all can return. Accept it.", next = "BACK", reply = "I know, and I have accepted it more times than I can count. But I still hope.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -795,7 +795,7 @@ P:NPC {
     },
     tn_mo_short = {
       lines = {
-        { id = "tnms_default", narr = "He smiles warmly.", text = "Spoken like one of the younger races. Perhaps that is the gift in it, learning from humans and dwarves how to treasure a single season. I am still learning. It is a slow lesson for an old elf." },
+        { id = "tnms_default", narr = "He smiles warmly.", text = "Perhaps that is the gift in your short years, learning from humans and dwarves how to treasure a single season. I am still learning. It is a slow lesson for an old elf." },
       },
       choices = {
         { text = "You'll get there.", next = "BACK", fx = { affinity = 1 } },
@@ -912,7 +912,7 @@ P:NPC {
         { id = "nwr_default", text = "Proud, brilliant and deathless, and dangerously fond of magic. We built cities of marble on the shores of the Well of Eternity, and a queen named Azshara drew something terrible through it, and the world broke under our feet. Everything you see here is what came after." },
       },
       choices = {
-        { text = "Why does no one tell the young ones this?", next = "ne_were2" },
+        { text = "Do the young ones never hear this?", next = "ne_were2" },
         { text = "Let me take this another way, Tenaron.", next = "BACK" },
       },
     },
@@ -977,7 +977,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Learn to tend before you take, young one. Plant something, mend something, and watch it grow." },
     },
     spite = {
-      { id = "sp1", text = "I think you came down this tree and forgot every lesson it gave you. I had hoped for more from you, and that hope is all I truly regret." },
+      { id = "sp1", text = "You came down this tree and forgot every lesson it gave you. I had hoped for more from you, and that hope is all I truly regret." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you would strip this whole forest bare and never once look back at the stumps. Our people nearly ended the world with that same hunger, long ago." },
     },
     _gated = {
@@ -1027,7 +1027,7 @@ P:NPC {
       { id = "fv_2", text = "Come up and tell me what you have seen out in the world whenever you are passing. My eyes are good from up here, but they do not reach past the edge of Teldrassil." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, young one, and I have since the day you first climbed these stairs out of breath and pretending you were not." },
+      { id = "fr_1", text = "Remember you? Young one, I have since the day you first climbed these stairs out of breath and pretending you were not." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have helped this glade and come back to tell me of it, and an old elf cannot ask more of a friend than that." },
     },
     never_told = {
@@ -1085,7 +1085,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Iverron, first, though he'd never say it, and then any young elf foolish enough to wander toward Shadowthread Cave. The spiders have grown bold this season, and I'd sleep easier knowing someone in armor walked those paths." } },
       choices = {
         { text = "Then I'll walk those paths until they're safe.", next = "BACK", reply = "Iverron will be glad to hear it, and so will the young ones who have to walk those paths after dark. Go carefully, paladin.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Fools who wander into spider caves get what they find.", next = "BACK", reply = "They do, but Iverron is my friend, and I would rather he lived. Please help him anyway.", fx = { align = { honor = -1 } } },
+        { text = "Fools who wander into spider caves get what they find.", next = "BACK", reply = "Perhaps, but Iverron is my friend, and I would rather he lived. Please help him anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1106,7 +1106,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll drive the spiders back from the glade.", next = "BACK", reply = "The small animals will thank you, hunter, and the glade has been so quiet lately that I would welcome their noise again. Drive them back to the cave.", fx = { align = { order = 1 } } },
-        { text = "Spiders hunt like anything else. Leave them be.", next = "BACK", reply = "They do, but they are hunting where they never used to. Something is wrong, and I would rather know what.", fx = { align = { order = -1 } } },
+        { text = "Spiders hunt like anything else. Leave them be.", next = "BACK", reply = "But they are hunting where they never used to. Something is wrong, and I would rather know what.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1218,7 +1218,7 @@ P:NPC {
       },
       choices = {
         { text = "He's lucky to have you.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Why does he keep going to the cave?", next = "iverron2" },
+        { text = "What keeps drawing him to the cave?", next = "iverron2" },
       },
     },
     iverron2 = {
@@ -1329,8 +1329,8 @@ P:NPC {
       },
       choices = {
         { text = "Frost it is. The tree comes first.", next = "BACK", reply = "The tree will thank you for it, mage, and frost will slow them just as well as fire. You have spared Teldrassil a scar.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If the spiders spread, the tree suffers anyway.", next = "BACK", reply = "It does, and I know it, but a fire would hurt it more than the spiders ever could. Frost, please.", fx = { align = { order = -1 } } },
-        { text = "Why do you study the spiders?", next = "why" },
+        { text = "If the spiders spread, the tree suffers anyway.", next = "BACK", reply = "I know it, but a fire would hurt it more than the spiders ever could. Frost, please.", fx = { align = { order = -1 } } },
+        { text = "What got you studying spiders?", next = "why" },
       },
     },
     hunter_g = {
@@ -1386,12 +1386,12 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I study the Webwood spiders, mostly from a respectful distance, and I suspect your spirits could study them a good deal more closely than I'd care to." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm only sitting, after all." },
+        { id = "h_again", text = "I'm only sitting, after all. Stay as long as you like." },
         { id = "h_again2", text = "Those spiders aren't going anywhere, which is rather the problem." },
       },
       choices = {
         { text = "Why study spiders?", next = "why" },
-        { text = "Why sit out here on the steps?", next = "steps" },
+        { text = "You'd rather sit out here than inside?", next = "steps" },
         { text = "What's in the cave to the north?", next = "cave" },
         { text = "I'm an alchemist. Venom interests me.", next = "alch", when = { profession = "Alchemy" } },
         { text = "My companion could take a spider's measure for you.", next = "hunter_g", when = { class = "HUNTER" } },
@@ -1402,7 +1402,7 @@ P:NPC {
         { text = "Would the spiders hear a paladin coming, Gilshalan?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Are the Webwood spiders really part of the balance, Gilshalan?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Are you afraid of my companion, Gilshalan?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why study the spiders from a distance, Gilshalan?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "You keep your distance from the spiders, Gilshalan?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "The Highborne kept rare beasts, didn't they? Did they study them too?", next = "ne_study", when = { race = "NightElf" } },
         { text = "I'll go to the cave.", next = "END", fx = { affinity = 1, trait = { brave = 1 } } },
       },

@@ -98,7 +98,7 @@ P:NPC {
         { text = "I have cloth to donate.", next = "BUSINESS" },
         { text = "What do the dead need with so much cloth?", next = "need" },
         { text = "What does the Undercity give in return?", next = "return_", when = { race = { "Orc", "Troll", "Tauren" } } },
-        { text = "Why keep cloth in the Magic Quarter?", next = "quarter" },
+        { text = "What brought a cloth store to the Magic Quarter?", next = "quarter" },
         { text = "Where did you keep cloth, in Lordaeron?", next = "rf_store" },
         { text = "How do you keep cloth from rotting down here?", next = "w3_damp" },
         { text = "What's the worst donation anyone has brought you?", next = "x3_worst" },

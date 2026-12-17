@@ -53,7 +53,7 @@ P:NPC {
         { text = "How do you speak to the dead?", next = "speak" },
         { text = "Which spirits haunt Winterspring?", next = "spirits" },
         { text = "What book did you give Gregor Greystone?", next = "book" },
-        { text = "Why live out here alone?", next = "alone" },
+        { text = "Doesn't living out here alone wear on you?", next = "alone" },
         { text = "I've walked as a spirit myself.", next = "crossed", when = { deaths = { min = 20 } } },
         { text = "Your door charms are all hung upside down.", next = "charms" },
         { text = "The Light teaches that the dead should rest.", next = "rest", when = { class = { "PRIEST", "PALADIN" } } },
@@ -231,7 +231,7 @@ P:NPC {
           text = "Ishnu-alah, and welcome home, or as near to home as this snow allows. I'm Natheril Raincaller, and I keep Starfall in bread and thread, and I'd be glad of news from Darnassus if you've any to spare." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The kettle's nearly boiled." },
+        { id = "h_again", text = "The kettle's nearly boiled. Stay for a cup if you've more to ask." },
         { id = "h_again2", text = "Sit a while longer. The fire's the only thing in Winterspring that's free." },
       },
       choices = {
@@ -384,7 +384,7 @@ P:NPC {
         { id = "h_hunter_stave", when = { class = "HUNTER", questActive = TODO_QUEST("Stave of the Ancients") }, text = "You have been talking to trees, I think, old dead trees in Felwood who remember things they ought to have forgotten. Never mind, friend, never mind; let us be civil for a little while longer, since we are both so far from home." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I have all the time in the world, quite literally." },
+        { id = "h_again", text = "I have all the time in the world, quite literally." },
         { id = "h_again2", text = "Oh, do keep talking. I do love a conversation." },
       },
       choices = {
@@ -429,7 +429,7 @@ P:NPC {
       choices = { { text = "That's an odd thing to say. Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     beasts = {
-      lines = { { id = "b_d", text = "They do, the silly things, and I have tried everything, sweets, songs, standing very still. Perhaps they smell the road on me, or perhaps they simply know something about me that I have not had the chance to tell you yet." } },
+      lines = { { id = "b_d", text = "Every one of them, the silly things, and I have tried everything, sweets, songs, standing very still. Perhaps they smell the road on me, or perhaps they simply know something about me that I have not had the chance to tell you yet." } },
       choices = { { text = "Beasts are rarely wrong about such things.", next = "BACK", reply = "Rarely, friend, but not never. Let us hope this is one of the rare times, for your sake.", fx = { trait = { cautious = 1 } } } },
     },
     cold = {
@@ -456,7 +456,7 @@ P:NPC {
     road = {
       lines = { { id = "rd_default", text = "Every day, from the springs to the gates of Everlook and back, rain or snow or the other sort of snow. I nod to the bruisers at the gate, I wave to the furbolgs on the hill, and I count the travellers who pass me, which is a little hobby of mine." } },
       choices = {
-        { text = "Why count them?", next = "road2" },
+        { text = "What do you count them for?", next = "road2" },
         { text = "That sounds like a very lonely hobby.", next = "road2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -119,7 +119,7 @@ P:NPC {
     },
     town = {
       lines = {
-        { id = "to_default", text = "It was, until the plague came, and then the Scourge, and then us. It's a graveyard with a few houses still standing, and Shadow Priest Sarvis wakes the dead from it, one by one." },
+        { id = "to_default", text = "A village, until the plague came, and then the Scourge, and then us. It's a graveyard with a few houses still standing, and Shadow Priest Sarvis wakes the dead from it, one by one." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -286,7 +286,7 @@ P:NPC {
         { text = "Shadow and fel are cousins, Elreth. You know it.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Cutting the Damned down seems a mercy, Elreth.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Shall I track the Damned through the fields for you, Elreth?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why do you pity the mindless dead, Elreth?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
+        { text = "You pity the mindless dead, Elreth?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "What do you believe, Elreth, when you see me?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Farewell, Elreth.", next = "END" },
       },
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "That word matters, Elreth. Keep saying it.", next = "BACK", reply = "I will, and I'm glad someone else thinks so. Sarvis would say I'm wasting breath I don't need.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "They're Scourge. Cut them down and move on.", next = "BACK", reply = "Sarvis says so too, and he's usually right. Still, I'll say my word, and you can move on.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "They're Scourge. Cut them down and move on.", next = "BACK", reply = "They were people once, before they were Scourge. Still, I'll say my word, and you can move on.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     marla = {
@@ -462,12 +462,12 @@ P:NPC {
         { text = "I've been tracking something through these fields.", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "I was a rogue before I died. Let's see who's faster.", next = "rogue", when = { class = "ROGUE" } },
         { text = "A living man seems out of place out here.", next = "why" },
-        { text = "Why pick fights with the Forsaken?", next = "fights" },
+        { text = "What do you get from picking fights with the Forsaken?", next = "fights" },
         { text = "What do I win, exactly?", next = "wager", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") } } },
         { text = "Would you still want a fight against a mage, Montague?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Keep pushing and you'll be fighting my demon, Montague.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do you really think you can beat a warrior, Montague?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "Why are you so eager to fight one of the dead, Calvin?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "You're eager to fight one of the dead, Calvin?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not interested.", next = "END" },
         { text = "Those zombies were Forsaken who never woke. Doesn't that bother you?", next = "dd_zombies", when = { killed = { name = "Zombie", min = 20 } } },
       },
@@ -638,7 +638,7 @@ P:NPC {
         { id = "xmage_default", text = "The good ones do, because the Society needs every clever mind it can find, and I'd like to be one of them. Johaan says I'm too eager, but a mage who can keep a steady flame under a still beats three junior apothecaries, two of whom have melted their own fingers." },
       },
       choices = {
-        { text = "The Dark Lady's work is worth the effort.", next = "BACK", reply = "It is, and I'm glad to hear someone say so who isn't wearing an apron. Steady flames, then.", fx = { align = { order = 1 } } },
+        { text = "The Dark Lady's work is worth the effort.", next = "BACK", reply = "I'm glad to hear someone say so who isn't wearing an apron. Steady flames, then.", fx = { align = { order = 1 } } },
         { text = "I'll help, but the Society can't have my secrets.", next = "BACK", reply = "Fair enough, and between you and me, I'd keep a few secrets too. The Society has a long memory.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -660,7 +660,7 @@ P:NPC {
       choices = {
         { text = "Do the apothecaries pray, Holland?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What does the Society really want with all this doom weed?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why does doom weed grow best in the graveyard, Holland?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "Doom weed grows best in the graveyard, Holland?", next = "druid_q", when = { class = "DRUID" } },
         { text = "I know my herbs. The Society could use me.", next = "herb", when = { profession = { "Herbalism", "Alchemy" } } },
         { text = "What is doom weed for?", next = "weed" },
         { text = "Working for Johaan can't be easy.", next = "johaan" },

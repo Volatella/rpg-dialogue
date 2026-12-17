@@ -88,7 +88,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "An Undermine foundry, pal, where I pumped bellows for a Cartel smithy from the age of six for a copper a day and a bowl of fish-head soup. I lost my eyebrows the first week and they never came back, so I figured I might as well stay in the trade that took 'em." } },
       choices = {
         { text = "Six years old? That's a hard start.", next = "past_foundry" },
-        { text = "Why leave Undermine for Booty Bay?", next = "past_leave" },
+        { text = "What brought you from Undermine to Booty Bay?", next = "past_leave" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
         { text = "How did a northern man end up here?", next = "past" },
         { text = "What's the secret to good armor here?", next = "fit" },
         { text = "Tell me about Hurklor.", next = "hurklor" },
-        { text = "Why call the shop Plate-n-Chain?", next = "sign" },
+        { text = "Who came up with the name Plate-n-Chain?", next = "sign" },
         { text = "You sell plate to the Horde, human?", next = "k_horde", when = { faction = "Horde" } },
         { text = "You must miss the north sometimes, Fargon.", next = "k_human", when = { race = "Human" } },
         { text = "Who taught you to set a rivet like that?", next = "k_dwarf", when = { race = "Dwarf" } },
@@ -478,7 +478,7 @@ P:NPC {
     hurklor_talk = {
       lines = { { id = "hut_default", text = "When there's something worth saying, and in this town that makes him a rare bird. Ask him about his crab if you want to see him smile, but don't bring up the Bruisers, because that's a sore spot." } },
       choices = {
-        { text = "Why are the Bruisers a sore spot?", next = "hurklor_bruisers" },
+        { text = "What's the trouble with the Bruisers?", next = "hurklor_bruisers" },
         { text = "I'll ask him about the crab.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
     },
@@ -509,7 +509,7 @@ P:NPC {
     -- Who the player is
     k_horde = {
       big = true,
-      lines = { { id = "kh_default", text = "I do, and I fit an orc as carefully as I'd fit a knight of Stormwind, because a rivet doesn't know whose side it's on. I fought your people in the last war, and the plate I sell you may one day stand against men I trained beside, and I've made my peace with that, mostly." } },
+      lines = { { id = "kh_default", text = "To anyone who pays, and I fit an orc as carefully as I'd fit a knight of Stormwind, because a rivet doesn't know whose side it's on. I fought your people in the last war, and the plate I sell you may one day stand against men I trained beside, and I've made my peace with that, mostly." } },
       choices = {
         { text = "The peace here is worth keeping. I'll honor it.", next = "BACK", reply = "Welcome at my bench as long as you like, then. The war's over for me, and I'd like it to stay over in this port at least.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Peace or not, I remember who fought whom.", next = "BACK", reply = "So do I, and I still fit your armor carefully. Remembering doesn't mean refusing a man a decent helm, though maybe it ought to sometimes.", fx = { align = { light = -1 } } },
@@ -534,7 +534,7 @@ P:NPC {
       big = true,
       lines = { { id = "xw_default", text = "Loose at the joints, padded in linen, and the helm off whenever you're not fighting, which most warriors hate because they think they look smaller without it. Vanity killed more of Kurzen's men than trolls ever did, soldier, and I'd say the same to any warrior who'd listen." } },
       choices = {
-        { text = "Discipline over vanity. I'll do as you say.", next = "BACK", reply = "You'll live longer for it, warrior, and you'll smell better too. Come back in a week and tell me you aren't cooler already.", fx = { align = { order = 1 }, learn = { "kurzen" } } },
+        { text = "Discipline over vanity. I'll do as you say.", next = "BACK", reply = "Wise. It'll keep you alive longer, warrior, and you'll smell better too. Come back in a week and tell me you aren't cooler already.", fx = { align = { order = 1 }, learn = { "kurzen" } } },
         { text = "I'll wear my helm however I please.", next = "BACK", reply = "Then wear it, and I'll see you when you've cooked in it. The jungle doesn't care how big you look, only how long you last.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -835,7 +835,7 @@ P:NPC {
         { text = "A tailor should tell the Baron honestly when his coat's too tight.", next = "BACK", reply = "Honestly? Sweetheart, I tell the Baron his coat is magnificent and then let it out an inch while he isn't lookin'. That's honesty with good manners.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Flatter the rich and pad their bills; they'll never check.", next = "BACK", reply = "Pad the bill? I'd never, sweetheart, I only itemize generously. There's a difference, and it's about twelve percent.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me tailoring.", next = "BUSINESS" },
-        { text = "Why call the shop 'A Tailor to Cities'?", next = "name" },
+        { text = "Where does the name 'A Tailor to Cities' come from?", next = "name" },
         { text = "Tell me about the Goodstitch family.", next = "family" },
         { text = "Who are your best customers?", next = "customers" },
         { text = "A good tailor must need a deal of patience.", next = "craft" },
@@ -898,7 +898,7 @@ P:NPC {
     qixdi = {
       lines = { { id = "qx_default", text = "Qixdi sells finished robes, which means Qixdi sells what I teach other people to make, and prices them so low it makes my teeth ache. We've had words about it, sweetheart, a great many words, some of them in front of customers." } },
       choices = {
-        { text = "Why do Qixdi's prices matter so much to you?", next = "feud" },
+        { text = "Do Qixdi's prices bother you that much?", next = "feud" },
         { text = "Someone else.", next = "BACK" },
       },
     },
@@ -1286,7 +1286,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me gnomish engineering.", next = "BUSINESS" },
-        { text = "Why is a gnome engineer in Booty Bay?", next = "exile" },
+        { text = "What's a gnome engineer doing in Booty Bay?", next = "exile" },
         { text = "These homing robots of yours look like a fine piece of work.", next = "oox" },
         { text = "How do you like working among goblins?", next = "goblins" },
         { text = "What are you building now?", next = "project" },
@@ -1345,7 +1345,7 @@ P:NPC {
     oox_where = {
       lines = { { id = "oxw_default", text = "OOX-17/TN came down in the Tanaris desert, OOX-09/HL in the Hinterlands among the trolls, and OOX-22/FE somewhere in the forests of Feralas. Each of them carries a distress beacon, so if you ever find one, bring it to me and I'll explain everything at great length." } },
       choices = {
-        { text = "Why do they all crash?", next = "oox_crash" },
+        { text = "What keeps making them crash?", next = "oox_crash" },
         { text = "I'll keep my eyes open for them.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
       },
     },
@@ -1424,7 +1424,7 @@ P:NPC {
       },
     },
     k_dwarf = {
-      lines = { { id = "kd_default", text = "They do, and they make wonderful rifles and dreadful conversation about rifles. I've no quarrel with Ironforge, my friend, only with one small corner of it full of gnomes who signed my banishment." } },
+      lines = { { id = "kd_default", text = "Oh, wonderful tinkers, who make wonderful rifles and dreadful conversation about rifles. I've no quarrel with Ironforge, my friend, only with one small corner of it full of gnomes who signed my banishment." } },
       choices = {
         { text = "Tinker Town's not so small.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },

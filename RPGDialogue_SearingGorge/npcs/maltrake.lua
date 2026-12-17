@@ -93,7 +93,7 @@ P:NPC {
         { id = "st_default", text = "He has never lied to me, I said, and I chose my words carefully. What he tells others is his own business, and a squire who asks about his lord's business is a squire who's looking for a new lord." },
       },
       choices = {
-        { text = "Loyalty like that is rare.", next = "BACK", reply = "It is, and it's the only thing I have to give him. Go and do his errand, and you'll understand.", fx = { align = { order = 1 } } },
+        { text = "Loyalty like that is rare.", next = "BACK", reply = "It's the only thing I have to give him. Go and do his errand, and you'll understand.", fx = { align = { order = 1 } } },
         { text = "Blind loyalty's just slavery with a nicer name, squire.", next = "BACK", reply = "Call it what you like, and I'll call it service. Slaves don't choose their masters, and I chose mine.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

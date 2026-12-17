@@ -29,7 +29,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I requisition supplies for the Brigade and reward those who bring silithyst back to our camp. Silithyst is the glowing dust from the geysers, and every pinch keeps the Brigade fighting." } },
-      again = { { id = "h_again", text = "Anything else? I've four forms in triplicate waiting." } },
+      again = { { id = "h_again", text = "Be brisk; I've four forms in triplicate waiting." } },
       choices = {
         { text = "Do all these forms actually help the war?", next = "en_forms" },
         { text = "What does silithyst do?", next = "silithyst" },
@@ -37,7 +37,7 @@ P:NPC {
         { text = "What do you offer in return?", next = "offer" },
         { text = "I've brought silithyst in before.", next = "offer", when = { questDone = TODO_QUEST("Dust to Dust") } },
         { text = "Three gnomes? Who are the other two?", next = "count", when = { race = "Gnome" } },
-        { text = "Why join the Brigade, Enkles?", next = "y_why" },
+        { text = "What made you join the Brigade, Enkles?", next = "y_why" },
         { text = "Any trouble with the ledgers?", next = "y_trouble" },
         { text = "Your title seems longer than your camp.", next = "w9_title" },
         { text = "Farewell, Enkles.", next = "END" },
@@ -93,7 +93,7 @@ P:NPC {
       },
     },
     w9_title = {
-      lines = { { id = "w9_title_d", text = "It is, and I'm very proud of that, thank you for noticing! I started as Junior Requisitioner, was promoted to Requisitioner, then Senior, then Expeditionary, then Chief, and each time the Brigade gave me a longer title instead of a raise." } },
+      lines = { { id = "w9_title_d", text = "Much longer, and I'm very proud of that, thank you for noticing! I started as Junior Requisitioner, was promoted to Requisitioner, then Senior, then Expeditionary, then Chief, and each time the Brigade gave me a longer title instead of a raise." } },
       choices = {
         { text = "Wouldn't you rather have the raise?", next = "w9_title2" },
         { text = "It does have a ring to it.", next = "w9_title2" },
@@ -234,7 +234,7 @@ P:NPC {
         { id = "qusc_default", text = "Yes. That is what keeps me awake, insofar as I sleep. The Scourge was made this way by a lich. The silithid were born this way, by something far older. I would very much like to know what." },
       },
       choices = {
-        { text = "Careful what you wish to know.", next = "BACK", reply = "Spoken like the living. The dead have little left to be careful with.", fx = { affinity = 1 } },
+        { text = "Careful what you wish to know.", next = "BACK", reply = "A very living worry. The dead have little left to be careful with.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -317,7 +317,7 @@ P:NPC {
       },
     },
     desert = {
-      lines = { { id = "de_default", text = "It does, in a way, because the heat can't make me sweat and the scorpids find me unappetising. The sand, however, gets into every joint I have left, and I have fewer than I'd like." } },
+      lines = { { id = "de_default", text = "In a way, because the heat can't make me sweat and the scorpids find me unappetising. The sand, however, gets into every joint I have left, and I have fewer than I'd like." } },
       choices = {
         { text = "What else lives out here?", next = "hive" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -502,7 +502,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I study the Colossus of Zora, the great stone figure over there. Nobody knows who built the colossi or why, and the silithid don't like us asking." } },
-      again = { { id = "h_again", text = "Anything else? My measurements won't take themselves." } },
+      again = { { id = "h_again", text = "Talk if you must; my measurements won't take themselves." } },
       choices = {
         { text = "What have you learned?", next = "learned" },
         { text = "Who else studies the colossi?", next = "others" },
@@ -585,7 +585,7 @@ P:NPC {
     y_fright = {
       lines = { { id = "y_fright_d", text = "The dreams. Since I set up camp, I've dreamed of an eye beneath the sand, watching. Nestor says it's heat and bad water. I'm not sure. I've stopped writing the dreams in my journal." } },
       choices = {
-        { text = "Why stop writing them?", next = "y_dreams" },
+        { text = "You stopped writing them?", next = "y_dreams" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
         { text = "A Dark Iron, out here?", next = "darkiron" },
         { text = "What have you found?", next = "found" },
         { text = "Do the others trust you?", next = "xtrust" },
-        { text = "Why did you leave Blackrock?", next = "xleave" },
+        { text = "How did you come to leave Blackrock?", next = "xleave" },
         { text = "The Colossus is cracked along one side.", next = "xcrack" },
         { text = "I'm a warlock. Do you sense magic in the stone?", next = "xwarlock", when = { class = "WARLOCK" } },
         { text = "Do you have family still in the Mountain?", next = "y_family" },
@@ -876,7 +876,7 @@ P:NPC {
       lines = { { id = "y_bring_d", text = "If I try and fail, he burns. If I leave him, he lives as a slave to a fire lord. Which would ye choose for yer own kin?" } },
       choices = {
         { text = "Try. Freedom is worth the risk.", next = "BACK", reply = "Aye. Bold words. I'll think on them.", fx = { align = { order = -1 } } },
-        { text = "Leave him. He's alive, at least.", next = "BACK", reply = "I tell myself so, and it never sits right.", fx = { align = { order = 1 } } },
+        { text = "Leave him. He's alive, at least.", next = "BACK", reply = "Alive, aye, and still it never sits right with me.", fx = { align = { order = 1 } } },
       },
     },
     y_rag = {
@@ -934,7 +934,7 @@ P:NPC {
     w9_relic = {
       lines = { { id = "w9_relic_d", text = "Some are cracked past mending, and some carry a hatred in them that no blessing will wash out. Those I bury far from the Hold, wrapped in hide and marked with the Earth Mother's sign, so that the sand may take them slowly." } },
       choices = {
-        { text = "Why not destroy them?", next = "w9_relic2" },
+        { text = "Couldn't they be destroyed?", next = "w9_relic2" },
         { text = "Someone might dig them up.", next = "w9_relic2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1094,15 +1094,15 @@ P:NPC {
       },
     },
     xthink = {
-      lines = { { id = "xxthink_d", text = "I think a thing made by the enemy can serve the land, if the hands that remake it are clean." } },
+      lines = { { id = "xxthink_d", text = "A thing made by the enemy can serve the land, if the hands that remake it are clean." } },
       choices = {
-        { text = "Use what the enemy leaves. Waste nothing in war.", next = "BACK", reply = "Spoken like a soldier. I agree, mostly, though I bless every piece first.", fx = { align = { light = -1 } } },
+        { text = "Use what the enemy leaves. Waste nothing in war.", next = "BACK", reply = "A soldier's thought. I agree, mostly, though I bless every piece first.", fx = { align = { light = -1 } } },
         { text = "Leave the qiraji craft alone. It's tainted.", next = "BACK", reply = "Perhaps you're right. I'll take more care with the blessings, and watch myself.", fx = { align = { light = 1 } } },
       },
     },
     xalive = {
       narr = "He runs a hand along a half-finished cloak, and the fabric seems to shiver under his fingers.",
-      lines = { { id = "xxalive_d", text = "They are, in a way. The silk carries the hum of the hive, and the blessing turns it, so it guards instead of hungers. Wear it long enough, and you'll feel it breathe." } },
+      lines = { { id = "xxalive_d", text = "In a way. The silk carries the hum of the hive, and the blessing turns it, so it guards instead of hungers. Wear it long enough, and you'll feel it breathe." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1178,7 +1178,7 @@ P:NPC {
     },
 
     w9_elves = {
-      lines = { { id = "w9_elves_d", text = "They do, and they're older than any song I know, which is saying something. Elder Bladesing comes to the Hold at the turn of the year, and the druids say she once sang a war chant here that was ten thousand years old, and I'd give my lute to have heard it." } },
+      lines = { { id = "w9_elves_d", text = "Older than any song I know, which is saying something. Elder Bladesing comes to the Hold at the turn of the year, and the druids say she once sang a war chant here that was ten thousand years old, and I'd give my lute to have heard it." } },
       choices = {
         { text = "Have you asked her to teach you?", next = "w9_elves2" },
         { text = "Some songs aren't meant for strangers.", next = "w9_elves2" },
@@ -1410,7 +1410,7 @@ P:NPC {
       again = { { id = "h_again", text = "Be quick, mon, de bugs don't take a break for talkin'." } },
       choices = {
         { text = "How many have you hit?", next = "count" },
-        { text = "Why are trolls here?", next = "why" },
+        { text = "Trolls, all the way out here?", next = "why" },
         { text = "Who taught you to throw?", next = "xtaught" },
         { text = "What's the hardest bug to hit?", next = "xhard" },
         { text = "Your axes are all different.", next = "xaxes" },
@@ -1582,7 +1582,7 @@ P:NPC {
     xspells = {
       lines = { { id = "xxspells_d", text = "Fire on the drones, frost on the warriors and something very large on anything wearing a crown. Their priests counter arcane like nothing I've seen, so I stay away from it." } },
       choices = {
-        { text = "Why does arcane fail?", next = "xarcane" },
+        { text = "What happens when arcane hits them?", next = "xarcane" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1623,7 +1623,7 @@ P:NPC {
     y_seal = {
       lines = { { id = "y_seal_d", text = "Seal it and lose a few hundred men, or fight on and maybe lose thousands. I've done the arithmetic. I've never had to sign it. What would you sign?" } },
       choices = {
-        { text = "Seal it. Fewer dead is the duty.", next = "BACK", reply = "Spoken like a general. I hate that you're right.", fx = { align = { light = -1 } } },
+        { text = "Seal it. Fewer dead is the duty.", next = "BACK", reply = "You sound like a general. I hate that you're right.", fx = { align = { light = -1 } } },
         { text = "Fight on. Don't spend men like coin.", next = "BACK", reply = "Then I'll argue for it, and pray.", fx = { align = { light = 1 } } },
       },
     },
@@ -1655,7 +1655,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "We ride the flanks and run down anything that slips past the line. Horses are fast on sand, if you keep their hooves out of the holes." } },
-      again = { { id = "h_again", text = "Anything else? She needs water." } },
+      again = { { id = "h_again", text = "Make it short. She needs water." } },
       choices = {
         { text = "The horses don't like it here?", next = "horses" },
         { text = "Where are you from?", next = "home" },
@@ -1916,7 +1916,7 @@ P:NPC {
         { id = "x8_drag_2", when = { race = "NightElf" }, text = "They did, child, at the end, when we had little left. The children of the Aspects came down, the bronze Anachronos at their head, and with the druids they raised the wall. Your people's songs still remember the night the sky burned bronze." },
       },
       choices = {
-        { text = "Why did the dragons wait so long?", next = "x8_drag2" },
+        { text = "What kept the dragons away so long?", next = "x8_drag2" },
         { text = "Dragons and druids together. That must have been a sight.", next = "x8_drag2" },
         { text = "That's enough of the war for now. Something else, Elder.", next = "BACK" },
       },
@@ -1977,7 +1977,7 @@ P:NPC {
     w9_young2 = {
       lines = { { id = "w9_young2_d", text = "Not better, only surer, and sureness is a dangerous thing to carry into a war. These young ones doubt themselves, and they argue with the dwarves and the orcs, and they listen, and I think they will be harder to fool than we were." } },
       choices = {
-        { text = "Doubt keeps you careful.", next = "BACK", reply = "It does, child. Keep a little of it always." },
+        { text = "Doubt keeps you careful.", next = "BACK", reply = "Then keep a little of it always, child." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2069,7 +2069,7 @@ P:NPC {
         { id = "kj_thief_d", narr = "Her eyes narrow, and her tusks shift as she chews on the question.", text = "Once, mon, a young grunt, skinny as a raptor's leg. I count de dried meat three nights runnin' and three nights it come up short, so I sit up in de crates wit' my spear and wait. He come in at moonrise, eatin' wit' both hands, and he cry when he see me." },
       },
       choices = {
-        { text = "Why was he stealing?", next = "kj_why" },
+        { text = "Was he stealing for someone else?", next = "kj_why" },
         { text = "How do you keep count of so many crates?", next = "kj_count" },
         { text = "Feed the boy and forgive him. He was hungry.", next = "kj_mercy", fx = { align = { light = 1 } } },
         { text = "Punish him where the whole camp can watch.", next = "kj_harsh", fx = { align = { light = -1 } } },
@@ -2250,7 +2250,7 @@ P:NPC {
         { id = "x8_after_2", when = { race = "Orc" }, text = "Win it first, warrior, and then ask me. But I will go back to the Valley of Strength and drink with the grunts who carried the crates, because they are the reason any of us are still standing, and you will drink with us." },
       },
       choices = {
-        { text = "The crate-carriers deserve that honour.", next = "BACK", reply = "They do, and they never ask for it, which is why I will give it.", fx = { affinity = 1 } },
+        { text = "The crate-carriers deserve that honour.", next = "BACK", reply = "And they never ask for it, which is why I will give it.", fx = { affinity = 1 } },
         { text = "The warriors at the gate deserve it more.", next = "x8_after2" },
       },
     },
@@ -2270,7 +2270,7 @@ P:NPC {
         { text = "How goes the war?", next = "war" },
         { text = "Will the gates open?", next = "gates" },
         { text = "What is the Horde's greatest need right now?", next = "xneed" },
-        { text = "Why do you hate the qiraji?", next = "xhate" },
+        { text = "You must hate the qiraji, surely?", next = "xhate" },
         { text = "Who fights beside the Horde against the bugs?", next = "xallies" },
         { text = "I am an orc warrior. Point me at the enemy.", next = "xorc", when = { race = "Orc" } },
         { text = "Those scars weren't all from bugs.", next = "w9_scars" },

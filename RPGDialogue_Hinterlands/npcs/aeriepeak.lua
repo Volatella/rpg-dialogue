@@ -189,7 +189,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_dwarf_default", text = "Odds is a strong word for brothers who argue at the same table, though we've been arguing since the War of the Three Hammers and we'll argue long after this one. Ironforge digs and counts and we ride and drink, and each of us thinks the other forgot what it means to be a dwarf." } },
       choices = {
-        { text = "The Wildhammer are right to keep their own skies.", next = "BACK", reply = "They are, aye, an' it's good tae hear it said. We'll keep our sky an' share our hammers when they're needed.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Wildhammer are right to keep their own skies.", next = "BACK", reply = "Aye, an' it's good tae hear it said. We'll keep our sky an' share our hammers when they're needed.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The clans should stand as one again, under one king.", next = "BACK", reply = "One king? Magni's a fine dwarf, but the Wildhammer bow tae the storm an' nae crown. Ask me again in a hundred years.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -198,7 +198,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_zg_default", text = "Then every troll in the south lost its god in one night, an' I'll wager the ones up here felt it too. The Vilebranch witch doctors have been talkin' all year o' blood an' somethin' risin' in the south, so there'll be a good many frightened priests at Jintha'Alor this mornin'." } },
       choices = {
-        { text = "Hakkar threatened every land, so I fought for all of them.", next = "BACK", reply = "Spoken like a true Wildhammer! The Vilebranch'll feel it up here, an' I'll make sure they feel it harder.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Hakkar threatened every land, so I fought for all of them.", next = "BACK", reply = "Ha! The Vilebranch'll feel it up here, an' I'll make sure they feel it harder.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I went for the treasure, High Thane. The world can thank me later.", next = "BACK", reply = "Treasure an' all, eh? Ha! I'll no' grudge ye, so long as Hakkar stays dead an' ye buy the next round.", fx = { align = { light = -1 } } },
         { text = "Will the Hinterlands trolls be weaker without Hakkar?", next = "xcl_zg2" },
       },
@@ -476,7 +476,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think ye're a grand sort, {name}, an' I dinnae say that tae just anyone who climbs up tae the Peak! Ye've the look o' someone who's no' afraid o' the sky." },
+      { id = "rg_1", text = "Ye're a grand sort, {name}, an' I dinnae say that tae just anyone who climbs up tae the Peak! Ye've the look o' someone who's no' afraid o' the sky." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "Ye've put more Vilebranch in the ground than half my riders, an' ye never once asked fer a gryphon in return. That's the Wildhammer way, an' I like it!" },
       { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a dwarf, an' a good one, whatever mountain ye were born under. I'll drink tae that, an' tae ye, any night o' the week." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "Ye keep yer word an' ye fight fair, an' that's the whole o' what a Wildhammer asks o' anyone. Kurdran would have liked ye, {g:lad|lass}, an' that's high praise." },
@@ -548,7 +548,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Prove ye're no' one o' those Ironforge sorts who think we're savages. It'll take a while, mind." },
     },
     spite = {
-      { id = "sp_1", text = "I think ye'd fall off a gryphon in a stiff breeze, an' I'd no' send a rider tae catch ye." },
+      { id = "sp_1", text = "Ye'd fall off a gryphon in a stiff breeze, an' I'd no' send a rider tae catch ye." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think Ironforge grew ye in a cellar, away from the sky. It shows." },
     },
   },
@@ -671,7 +671,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn it, the same as any Wildhammer.", next = "BACK", reply = "Will ye now? Well, that's the right answer, at least. Save Sharpbeak, an' we'll see if the birds agree wi' me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Ironforge's gryphons fly well enough without your blessing.", next = "BACK", reply = "Aye, an' who d'ye think taught Ironforge's riders tae stay in the saddle? Off wi' ye, before the birds hear ye talkin' like that.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Why so sour about Ironforge?", next = "dw_bronze2" },
+        { text = "You sound sour about Ironforge. Bad blood?", next = "dw_bronze2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -728,7 +728,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They do, an' always have, for a gryphon's half wind an' half stubbornness, an' a Wildhammer rider learns tae hear both. An Ironforge dwarf who can hear what the birds hear is the first I've met, an' I'd let ye near the aeries for that alone." } },
+      lines = { { id = "xdsham_default", text = "Welcome as any rider, for a gryphon's half wind an' half stubbornness, an' a Wildhammer rider learns tae hear both. An Ironforge dwarf who can hear what the birds hear is the first I've met, an' I'd let ye near the aeries for that alone." } },
       choices = {
         { text = "A gryphon has to be trained and ruled, or it ruins the rider.", next = "BACK", reply = "Ruled, aye, an' it'll rule ye right back. I've seen it, an' I've buried it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No reins, no orders. Bond with the bird and trust it.", next = "BACK", reply = "That's how a Wildhammer flies, an' ye've a rider's soul. Come up tae the aerie at dawn, when they're hungry an' honest, an' we'll see which o' them picks ye.", fx = { align = { order = -1 } } },
@@ -822,7 +822,7 @@ P:NPC {
       again = { { id = "h_again", text = "What is it? Be quick, they're wantin' fed." } },
       choices = {
         { text = "Who's Sharpbeak?", next = "sharpbeak" },
-        { text = "Why do the trolls want the gryphons?", next = "trolls" },
+        { text = "Is it true the trolls hunt the gryphons?", next = "trolls" },
         { text = "You look like you'd rather be flying.", next = "flying" },
         { text = "Rhapsody seems to be brewing something strong.", next = "rhapsody", when = { any = { { questActive = TODO_QUEST("Rhapsody Shindigger") }, { questDone = TODO_QUEST("Rhapsody Shindigger") } } } },
         { text = "My pet won't bother your birds.", next = "pet", when = { class = "HUNTER" } },
@@ -858,7 +858,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Aye, tae yer own city an' nowhere else, an' ye arrive wi' yer stomach left behind. A gryphon'll take ye tae any aerie I name, an' a rider earns the sky every time he climbs on, which is more than any spell can say." } },
       choices = {
-        { text = "Earned things matter more than easy ones.", next = "BACK", reply = "They do, aye, an' ye'll feel the difference the first time ye fly. Come up an' see.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Earned things matter more than easy ones.", next = "BACK", reply = "Ye'll feel the difference the first time ye fly. Come up an' see.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Easier is better. I'll take the spell, thank you.", next = "BACK", reply = "Easier it is, then, an' ye'll miss the best view in the world. Yer loss.", fx = { align = { honor = -1 } } },
         { text = "Fair enough. Another question, then.", next = "BACK" },
       },
@@ -1153,7 +1153,7 @@ P:NPC {
         { text = "Something foul must happen at those altars.", next = "altars" },
         { text = "An Ironforge dwarf who hears the elements. What do you make of me?", next = "dwarfshaman", when = { race = "Dwarf", class = "SHAMAN" } },
         { text = "I hear them too.", next = "hear", when = { class = { "SHAMAN", "DRUID" } } },
-        { text = "Why do the spirits dislike the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "The spirits dislike the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "How did you know I was there, Fraggar?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Can the Light and your spirits work together, Fraggar?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "I doubt the land cares if a warrior walks on it, Fraggar.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -1161,7 +1161,7 @@ P:NPC {
         { text = "Can the Light and the spirits stand together, Fraggar?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I fought the Soulflayer in Zul'Gurub, Fraggar.", next = "xcl_zg", when = { cleared = "Zul'Gurub", faction = "Alliance" } },
         { text = "My companion is a shaman. Do the Wildhammer keep the old ways?", next = "xpt_shaman", when = { party = { class = "SHAMAN" }, faction = "Alliance" } },
-        { text = "Why did the Wildhammers come to the Hinterlands, Fraggar?", next = "dw_exile" },
+        { text = "What drove the Wildhammers from Grim Batol, Fraggar?", next = "dw_exile" },
         { text = "I'll help the spirits, Fraggar.", next = "END", reply = "Bless ye. They'll be glad o' the help, an' so will I. Walk wi' the wind.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Your spirits flinch when I come near, old man.", next = "xwarlock", when = { class = "WARLOCK" } },
         { text = "I learned from your elders, Fraggar. Ironforge calls it backsliding.", next = "xorig_windshaman", when = { origin = "dwarf_wildhammer_shaman" } },
@@ -1313,7 +1313,7 @@ P:NPC {
     dd_sharpbeak = {
       lines = { { id = "dd_sharpbeak_default", text = "Have ye ever seen a rider lose his bird? A Wildhammer an' his gryphon are bound closer than brothers. When the trolls took young Sharpbeak, the whole Peak felt it in their bellies, an' ye gave them a reason tae smile again." } },
       choices = {
-        { text = "Any creature that loyal deserves rescuing. I'd do it again.", next = "BACK", reply = "Spoken like a Wildhammer, whatever ye were born. The riders'll no' forget it, an' neither will I.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Any creature that loyal deserves rescuing. I'd do it again.", next = "BACK", reply = "There's Wildhammer in ye, whatever ye were born. The riders'll no' forget it, an' neither will I.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "It was a job, and the Peak paid well for it.", next = "BACK", reply = "Aye, well, keep that last bit tae yerself in here, or ye'll be drinkin' alone. The birds dinnae care, but the riders do.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Thulfram.", next = "BACK" },
       },
@@ -1371,7 +1371,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The sky, mostly, an' their birds, an' whoever's listenin' when the wind turns bad. Ye'll hear a fair few call on the Light too once they've had a drink, for there's no' a Wildhammer alive who'd turn down help over Jintha'Alor." } },
       choices = {
-        { text = "A prayer said over ale still counts. The Light hears it.", next = "BACK", reply = "It does, aye, an' I've heard the Light answer a rider or two. Pour ye one?", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A prayer said over ale still counts. The Light hears it.", next = "BACK", reply = "Counts double, I'd say, an' I've heard the Light answer a rider or two. Pour ye one?", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers that come with the third ale aren't worth much.", next = "BACK", reply = "Maybe no', but they're honest. I've heard riders at this bar pray for their dead wi' a mug in their hand, an' I'd no' tell them it didnae count.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1433,7 +1433,7 @@ P:NPC {
         { text = "I'd guess few travellers make it up to the Peak.", next = "xpt_table", when = { party = { size = { min = 2 } }, faction = "Alliance" } },
         { text = "Wildhammer ale or Ironforge ale, Thulfram. Which is better?", next = "dw_ale" },
         { text = "A mug, please.", next = "END", fx = { affinity = 1 } },
-        { text = "Why does Sharpbeak matter so much to the riders, Thulfram?", next = "dd_sharpbeak", when = { questDone = TODO_QUEST("Saving Sharpbeak") } },
+        { text = "What's Sharpbeak to the riders, Thulfram?", next = "dd_sharpbeak", when = { questDone = TODO_QUEST("Saving Sharpbeak") } },
       },
     },
     xrogue = {
@@ -1441,7 +1441,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Everythin', an' I keep it tae myself, so the riders keep drinkin' here. Every flight comes back wi' a tale o' Jintha'Alor or the elves at Quel'Danil, an' a canny listener could learn the whole Hinterlands from that stool." } },
       choices = {
         { text = "What's said at your bar stays there. Good.", next = "BACK", reply = "Aye, it does, an' always will. That's why the riders trust me.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Secrets like that are worth selling, innkeeper.", next = "BACK", reply = "They are, an' I'd lose every customer I have. Mine stay unsold.", fx = { align = { honor = -1 } } },
+        { text = "Secrets like that are worth selling, innkeeper.", next = "BACK", reply = "An' I'd lose every customer I have. Mine stay unsold.", fx = { align = { honor = -1 } } },
         { text = "Pour me something and let's change the subject.", next = "BACK" },
       },
     },

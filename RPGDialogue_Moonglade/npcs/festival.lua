@@ -40,7 +40,7 @@ P:NPC {
   nodes = {
     fs_garb = {
       lines = {
-        { id = "fst_default", narr = "She holds up a dress stitched with silver crescents and turns it so it catches the moonlight.", text = "I do, every stitch, from one festival to the next. Valadar thinks I spend the year in quiet contemplation, when really I'm hunched over a lamp with a needle in my mouth. Each moon on the hem is an elder I've honoured, so the older dresses are very crowded." },
+        { id = "fst_default", narr = "She holds up a dress stitched with silver crescents and turns it so it catches the moonlight.", text = "Me, every stitch, from one festival to the next. Valadar thinks I spend the year in quiet contemplation, when really I'm hunched over a lamp with a needle in my mouth. Each moon on the hem is an elder I've honoured, so the older dresses are very crowded." },
       },
       choices = {
         { text = "Which elders are on this dress?", next = "fs_elder" },
@@ -88,7 +88,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "I've got all night, and so has the moon." },
-        { id = "h_again2", text = "Anything else? Ask quickly, before Valadar comes to fetch me for more cakes." },
+        { id = "h_again2", text = "Quickly, before Valadar comes to fetch me for more cakes." },
       },
       choices = {
         { text = "Let me see your wares.", next = "BUSINESS" },
@@ -116,7 +116,7 @@ P:NPC {
     },
     rockets_make = {
       lines = {
-        { id = "rm_default", text = "I do, mostly, with powders I buy from a goblin in Everlook who swears every barrel is safe and then stands very far back when I open it. The rest is patience, and a good deal of luck, and eyebrows that grow back." },
+        { id = "rm_default", text = "Mostly me, with powders I buy from a goblin in Everlook who swears every barrel is safe and then stands very far back when I open it. The rest is patience, and a good deal of luck, and eyebrows that grow back." },
       },
       choices = {
         { text = "Goblin powder in a druids' glade? Bold.", next = "BACK" },

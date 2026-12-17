@@ -90,7 +90,7 @@ P:NPC {
       },
     },
     heart = {
-      lines = { { id = "heart_d", text = "It is, in a way. The braves come here before they go out, and the elders come here when they have something to think through, and the young come here simply to watch the flames." } },
+      lines = { { id = "heart_d", text = "In a way. The braves come here before they go out, and the elders come here when they have something to think through, and the young come here simply to watch the flames." } },
       choices = {
         { text = "And you tend it for them all.", next = "heart_tend" },
         { text = "I've seen braves leaving offerings.", next = "BACK", reply = "You have sharp eyes. They leave a little of what they carry, so the fire will carry it with them." },
@@ -107,7 +107,7 @@ P:NPC {
     fire = {
       lines = { { id = "f_default", text = "So the ancestors can see their way among us, and so the living remember that they're watched. A city on the bluffs needs reminding, I think, more than a village does." } },
       choices = {
-        { text = "Why does a city need reminding?", next = "city" },
+        { text = "Does a city forget so easily?", next = "city" },
         { text = "It's a beautiful fire.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -130,14 +130,14 @@ P:NPC {
     artifact = {
       lines = { { id = "a_default", text = "Rau would know more, but the centaur tell a story that they were born from the earth itself, long ago. The Galak keep something from that time, and Rau believes it could tell us why the centaur hate everything that isn't centaur." } },
       choices = {
-        { text = "Why does it need moonwell water?", next = "moonwell" },
+        { text = "What has moonwell water to do with it?", next = "moonwell" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     moonwell = {
       lines = { { id = "m_default", text = "Rau says the artifact is bound in a way that only pure water can loosen, and the moonwells are the purest water in Kalimdor. The night elves would not give it to us, so we must take it gently and hope they forgive us." } },
       choices = {
-        { text = "Taking from a moonwell is still taking.", next = "BACK", reply = "It is, and I feel the weight of it each time I think of the elves. We will take only what we need, and give thanks to the water as we would to the hunt.", fx = { align = { light = 1 } } },
+        { text = "Taking from a moonwell is still taking.", next = "BACK", reply = "I feel the weight of it each time I think of the elves. We will take only what we need, and give thanks to the water as we would to the hunt.", fx = { align = { light = 1 } } },
         { text = "The elves don't own the water. We need it.", next = "BACK", reply = "The water belongs to the Earth Mother, yes, though the elves have kept it longer than we have had a city. Need is a good reason, but it is not the same as a right.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

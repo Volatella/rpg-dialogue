@@ -84,7 +84,7 @@ P:NPC {
           text = "You're looking into what happened to Private Thorsen? He walked his last patrol with someone from this camp, and that someone talked. I've the roster, if the Lieutenant ever asks for it." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a roster to finish before the dusk watch." },
+        { id = "h_again", text = "This roster has to be done before the dusk watch." },
         { id = "h_again2", text = "Keep your voice down, if you please, and I'll answer." },
         { id = "h_again3", text = "Mind the ink, and ask your question." },
       },
@@ -92,7 +92,7 @@ P:NPC {
         { text = "Who is in the missing column of your ledger?", next = "se_missing" },
         { text = "Kurzen is dead, Corporal. It's over.", next = "dd_seth_k", when = { questDone = TODO_QUEST("Colonel Kurzen") } },
 
-        { text = "Why does a rebel camp need so much paperwork?", next = "ledger" },
+        { text = "All this paperwork, in a rebel camp?", next = "ledger" },
         { text = "Who patrolled with Thorsen?", next = "thorsen" },
         { text = "What were you, before the jungle?", next = "before" },
         { text = "How do the men feel about the spy?", next = "camp" },
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "Do any of them ever come back?", next = "se_mi_back" },
-        { text = "Why keep reading the names?", next = "se_mi_why" },
+        { text = "There must be a reason you keep reading the names.", next = "se_mi_why" },
         { text = "Remember every one. That's what soldiers owe each other.", next = "se_mi_remember", fx = { align = { honor = 1 } } },
         { text = "Cross them off. The living need your attention more.", next = "se_mi_cross", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -143,7 +143,7 @@ P:NPC {
     },
     se_mi_cross = {
       lines = {
-        { id = "semc_default", text = "The lieutenant says the same, and he's not wrong. But a column of names takes a minute a night to read. I can spare a minute. I'd want someone to spare one for me." },
+        { id = "semc_default", text = "You're not wrong. But a column of names takes a minute a night to read. I can spare a minute. I'd want someone to spare one for me." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
@@ -328,7 +328,7 @@ P:NPC {
         { id = "h_again2", text = "Stay a while; I like the company, and it's a long night out here." },
       },
       choices = {
-        { text = "Why did you leave Kurzen?", next = "leave" },
+        { text = "What made you leave Kurzen?", next = "leave" },
         { text = "Do you know Private Thorsen well?", next = "thorsen" },
         { text = "You ask a lot of questions, Merle.", next = "questions" },
         { text = "What do you think of the Lieutenant?", next = "doren" },
@@ -480,7 +480,7 @@ P:NPC {
     w8_bb = {
       lines = { { id = "w8_bb_a", text = "Medicine, first and always, and arrows second, and the goblins know it, so they charge us like we're buying gold. I send a man down the road once a month with whatever Stormwind silver we've got left, and he comes back lighter and grumpier." } },
       choices = {
-        { text = "Why not trade with Nesingwary's camp instead?", next = "w8_bb2" },
+        { text = "Couldn't you trade with Nesingwary's camp instead?", next = "w8_bb2" },
         { text = "The goblins are bleeding you dry.", next = "w8_bb2" },
         { text = "I'm a priest. I could spare some bandages and prayers.", next = "w8_bb2", when = { class = "PRIEST" } },
         { text = "Let me ask you about something else, Corporal.", next = "BACK" },
@@ -508,16 +508,16 @@ P:NPC {
           text = "A hunter! You'll want arrows or shot, and I've a little of each, though the damp gets into the powder if you leave it in the pack too long." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm counting tins, and I keep losing my place." },
+        { id = "h_again", text = "I'm counting tins, and I keep losing my place." },
         { id = "h_again2", text = "The stores aren't going anywhere, more's the pity, so neither am I." },
       },
       choices = {
-        { text = "Share the stores fairly, even if an officer asks for more.", next = "BACK", reply = "I do, and Lieutenant Doren's never asked for more than his share, to his credit. The men see that, and it matters.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Share the stores fairly, even if an officer asks for more.", next = "BACK", reply = "To the last tin, and Lieutenant Doren's never asked for more than his share, to his credit. The men see that, and it matters.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Keep a private stash; the camp won't miss a little.", next = "BACK", reply = "The camp would miss it, believe me; I count every arrow twice. And I'd never look the men in the eye again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you have.", next = "BUSINESS" },
         { text = "Where do your supplies come from?", next = "supply" },
         { text = "How does the camp eat, out here?", next = "eat" },
-        { text = "Why did you leave Kurzen's command?", next = "why" },
+        { text = "How did you come to leave Kurzen's command?", next = "why" },
         { text = "Nobody's been paid? How does the camp hold together?", next = "pay" },
         { text = "Your powder's damp. Let me show ye how to keep it.", next = "powder", when = { race = "Dwarf" } },
         { text = "Does Brother Nimetz have help with the wounded?", next = "nimetz", when = { class = { "PRIEST", "PALADIN" } } },
@@ -558,7 +558,7 @@ P:NPC {
         { text = "He was your commander. Bring him home for trial.", next = "BACK", fx = { align = { order = 1 } },
           reply = "If we can, aye. Stormwind would want its answers. I just doubt they'd like them." },
         { text = "Kill him and be done. Orders died with his mind.", next = "BACK", fx = { align = { order = -1 } },
-          reply = "Half the camp says so when the Lieutenant isn't listening. Light help me, I'm one of them." },
+          reply = "That's half the camp's grumble when the Lieutenant isn't listening. Light help me, I'm one of them." },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
     },

@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Someone to walk the road to the Emerald Sanctuary and keep it open, mostly, because the Deadwood and the satyrs close it every time we turn our backs. I fly over it every day and count the fires, and there are more each season." } },
       choices = {
-        { text = "Then I'll keep the road open, however long it takes.", next = "BACK", reply = "You'll have my thanks every time I fly over it. Without that road, the Sanctuary would starve in a month.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep the road open, however long it takes.", next = "BACK", reply = "That road keeps us alive, so you have my thanks every time I fly over it. Without it, the Sanctuary would starve in a month.", fx = { align = { order = 1 } } },
         { text = "Roads are for patrols. I'd rather burn the satyrs out of their camps.", next = "BACK", reply = "Burn them if you can, and I'll not mourn a single satyr. But someone still has to keep the road.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Mishellena.", next = "BACK" },
       },
@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "When the Sentinels ask it, yes, though I keep the birds high and the passengers quiet. Satyr archers in Jadefire Glen have tried for my hippogryphs before, so I would rather carry one silent scout than a whole noisy patrol." } },
       choices = {
-        { text = "Scouting from the air is safer for everyone.", next = "BACK", reply = "It is, and the birds can see a satyr camp from higher than any arrow can reach.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Scouting from the air is safer for everyone.", next = "BACK", reply = "Safer, and the birds can see a satyr camp from higher than any arrow can reach.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd sooner go in on foot and do it properly.", next = "BACK", reply = "Then go carefully, and let the Sentinels know where you've gone. The satyrs don't miss twice.", fx = { align = { order = -1 } } },
         { text = "I'll remember to keep quiet up there.", next = "BACK" },
       },
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "Felwood can be healed, given time and care.", next = "BACK", reply = "I pray you are right. The birds still nest here, and that gives me some hope.", fx = { align = { light = 1 } } },
-        { text = "This forest is lost. Burn it and start again.", next = "BACK", reply = "Spoken like someone who never saw it green. Take your flight and go.", fx = { align = { light = -1 } } },
+        { text = "This forest is lost. Burn it and start again.", next = "BACK", reply = "You never saw it green, did you? Take your flight and go.", fx = { align = { light = -1 } } },
         { text = "Where can I fly?", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "How do the hippogryphs bear this forest?", next = "corrupt" },
         { text = "Felwood must have been something else, before.", next = "before" },
@@ -159,7 +159,7 @@ P:NPC {
         { text = "The Sentinels here must need warriors.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What has the corruption done to Felwood's beasts?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "The hippogryphs can't like Felwood's corruption.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why are your hippogryphs wary of my magic, Mishellena?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Your hippogryphs seem wary of my magic, Mishellena.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What has the corruption done to Felwood's winds, Mishellena?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Goodbye.", next = "END" },
       },
@@ -232,7 +232,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "You count as strange, and you smell like the forest, so close enough. My beasts don't care whose Light you carry, only that you sit still in the saddle and don't glow in their eyes." } },
       choices = {
         { text = "I'll sit still and follow your rules, Brakkar.", next = "BACK", reply = "Good. That's all I ask of anybody in my saddles, living or dead.", fx = { align = { order = 1 } } },
-        { text = "I'll fly as I please, rules or none.", next = "BACK", reply = "You'll walk, and the satyrs will be glad of the company. My beasts, my rules.", fx = { align = { order = -1 } } },
+        { text = "I'll fly as I please, rules or none.", next = "BACK", reply = "Then walk, and the satyrs will be glad of the company. My beasts, my rules.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Gul'dan's people said the same, and the Horde paid for it with its whole spirit until Thrall pulled us out. I'll fly you where you need to go, but you'll not summon anything on my landing, and that's not a request." },
+        { id = "xlock_default", text = "Gul'dan's people believed they held the leash too, and the Horde paid for it with its whole spirit until Thrall pulled us out. I'll fly you where you need to go, but you'll not summon anything on my landing, and that's not a request." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's what Gul'dan's people said, and the Horde paid for it with its whole spirit until Thrall pulled us out, and the sight of {pet} on my landing brings it back. I'll fly you where you need to go, but that thing goes back where it came from before you mount, and that's not a request." },
       },
       choices = {

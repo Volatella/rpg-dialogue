@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "Half isn't enough for a war.", next = "fs_half" },
-        { text = "Gryphons carrying steel? That's a heavy load.", next = "BACK", reply = "It is, and Borgus tells me every time." },
+        { text = "Gryphons carrying steel? That's a heavy load.", next = "BACK", reply = "Heavy, and Borgus tells me every time." },
       },
     },
     fs_half = {
@@ -303,7 +303,7 @@ P:NPC {
     w9_hands = {
       lines = { { id = "w9_hands_d", text = "The ground oven bites, and it bites harder than any Blackrock blade I've faced. Every orc who bakes at Flame Crest has hands like these, and the goblins laugh and offer me gloves at three times the price." } },
       choices = {
-        { text = "Why not buy the gloves?", next = "w9_hands2" },
+        { text = "Wouldn't the gloves save you some burns?", next = "w9_hands2" },
         { text = "Do the burns ever heal?", next = "w9_hands2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },

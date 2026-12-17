@@ -45,7 +45,7 @@ P:NPC {
         { id = "d2_accept_1", text = "Some tolerate it and most avoid it. The apothecaries call us relics, and Father Lankester's priests think we're hiding behind the Light to keep from facing what we are, and the Dark Lady permits it, which is all the acceptance I require." },
       },
       choices = {
-        { text = "Why does she permit it?", next = "d2_accept2" },
+        { text = "And the Dark Lady permits it?", next = "d2_accept2" },
         { text = "Being tolerated isn't so bad.", next = "d2_accept2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -80,7 +80,7 @@ P:NPC {
     },
     d2_priest = {
       lines = {
-        { id = "d2_priest_1", text = "It does, because your priests take the Light and turn it inward, toward shadow and the mind, and mine take it outward, into a hammer and a shield. We're two hands of the same body, I suppose, and neither one is cleaner than the other." },
+        { id = "d2_priest_1", text = "Differently, because your priests take the Light and turn it inward, toward shadow and the mind, and mine take it outward, into a hammer and a shield. We're two hands of the same body, I suppose, and neither one is cleaner than the other." },
       },
       choices = {
         { text = "A generous view.", next = "BACK" },
@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "You armed the resistance? Really?", next = "war" },
-        { text = "Why is a merchant cutting hair?", next = "barber" },
+        { text = "Since when does a merchant cut hair?", next = "barber" },
         { text = "Who are your customers down here?", next = "customers" },
         { text = "Any relation to Pix Xizzix in Booty Bay?", next = "family" },
         { text = "How do you know Leonid?", next = "leonid", when = { questDone = TODO_QUEST("Leonid's Letter") } },
@@ -368,7 +368,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with your wife?", next = "wife" },
-        { text = "Why won't the apothecaries help her?", next = "apoth" },
+        { text = "Surely the apothecaries could help her?", next = "apoth" },
         { text = "Why are you afraid of paladins?", next = "fear" },
         { text = "Who was she, before?", next = "merra" },
         { text = "Danitha Morr sent me. I'm here to help.", next = "help", when = { questReady = 94427 } },
@@ -406,7 +406,7 @@ P:NPC {
     },
 
     apoth = {
-      lines = { { id = "ap_default", text = "They can stitch her right as rain, everyone says so, but they're about the Dark Lady's business, all of them, and none are free for a beggar's wife. I asked at the Apothecarium four times, and the fourth time they set a guard on the door." } },
+      lines = { { id = "ap_default", text = "They could stitch her right as rain in an afternoon, but they're about the Dark Lady's business, all of them, and none are free for a beggar's wife. I asked at the Apothecarium four times, and the fourth time they set a guard on the door." } },
       choices = {
         { text = "Should the Society tend to its own people first?", next = "apoth_stance" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -524,7 +524,7 @@ P:NPC {
         { id = "h_again3", when = { class = "PALADIN" }, text = "Go on, {class}. We have to stand together, our kind, or not at all." },
       },
       choices = {
-        { text = "Why must paladins earn their place?", next = "earn" },
+        { text = "What do paladins have to prove here?", next = "earn" },
         { text = "A conduit for fury? Isn't the Light mercy?", next = "fury" },
         { text = "Who was Captain Bandarion?", next = "garek" },
         { text = "Have you a task for someone like me, Morbin?", next = "task", when = { questBefore = TODO_QUEST("Light's Justice"), minLevel = 15 } },
@@ -749,8 +749,8 @@ P:NPC {
       },
       choices = {
         { text = "What happens on the Darkspear Islands?", next = "islands" },
-        { text = "Why is Theramore fighting you?", next = "theramore" },
-        { text = "Why wear a Warsong tabard?", next = "tabard" },
+        { text = "What's the quarrel with Theramore?", next = "theramore" },
+        { text = "That's a Warsong tabard you're wearing, isn't it?", next = "tabard" },
         { text = "Why recruit in the Undercity?", next = "undercity" },
         { text = "Send me to the islands.", next = "BUSINESS", when = { minLevel = 30 } },
         { text = "How does a raider make things go boom, Rugbul?", next = "w3_boom" },

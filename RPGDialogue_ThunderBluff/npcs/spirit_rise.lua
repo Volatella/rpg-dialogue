@@ -100,7 +100,7 @@ P:NPC {
       },
     },
     tribe_teach = {
-      lines = { { id = "tt_default", text = "They do, though I'd not say it to their faces, and neither will you. A tribe needs one who listens, one who builds and one who asks too many questions, and the spirits seem content with the three of us." } },
+      lines = { { id = "tt_default", text = "Well enough, though I'd not say it to their faces, and neither will you. A tribe needs one who listens, one who builds and one who asks too many questions, and the spirits seem content with the three of us." } },
       choices = {
         { text = "Let me ask you about something else, elder.", next = "BACK" },
         { text = "Farewell, Tigor.", next = "END" },
@@ -188,7 +188,7 @@ P:NPC {
         { id = "x7_earn_sh", when = { class = "SHAMAN" }, text = "You've walked some of it, so you tell me. For most it's fire: earth comes gently from Seer Ravenfeather near Camp Narache, and fire sends you across the Barrens into Durotar, where it does not care how gentle you are." },
       },
       choices = {
-        { text = "Why should fire be so hard?", next = "x7_earn2" },
+        { text = "I'd have thought earth or water would be harder.", next = "x7_earn2" },
         { text = "The fire spirits nearly had me.", next = "x7_earn2", when = { class = "SHAMAN" } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
@@ -371,7 +371,7 @@ P:NPC {
       big = true,
       lines = { { id = "be_default", text = "They're uneasy, but they haven't left, and I take that as a good sign. Tigor says the Forsaken shouldn't be so close to the pools, and I think the spirits are more patient than he is." } },
       choices = {
-        { text = "The spirits are wise. Let the Forsaken stay.", next = "BACK", reply = "I think so too, though don't tell Tigor I said that loudly. The spirits have stayed, and they're older and wiser than all three of us.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The spirits are wise. Let the Forsaken stay.", next = "BACK", reply = "Don't tell Tigor I agreed so loudly. The spirits have stayed, and they're older and wiser than all three of us.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tigor's right. The dead don't belong there.", next = "BACK", reply = "Maybe he is, and he's certainly older than me. But the pools haven't gone dark yet, and I'd rather watch and learn than shout and guess.", fx = { align = { light = -1 } } },
       },
     },
@@ -480,7 +480,7 @@ P:NPC {
       again = { { id = "h_again", text = "Something more? Do be brief; even the dead tire of amateurs." } },
       choices = {
         { text = "Teach me.", next = "BUSINESS", when = { class = "MAGE" } },
-        { text = "Why teach mages here, of all places?", next = "here" },
+        { text = "How did you end up teaching in Thunder Bluff?", next = "here" },
         { text = "I've heard magic can burn the untrained.", next = "burn" },
         { text = "Were you of the Kirin Tor?", next = "kirin" },
         { text = "How do you get along with Thurston Xane?", next = "thurston" },
@@ -717,7 +717,7 @@ P:NPC {
         { id = "mr_again2", text = "I'd much rather read to someone than to the walls." },
       },
       choices = {
-        { text = "Why should I go to Tabetha?", next = "m_tabetha", when = { minLevel = 24 } },
+        { text = "What makes Tabetha worth the journey?", next = "m_tabetha", when = { minLevel = 24 } },
         { text = "Why is the rune to Thunder Bluff so slow to learn?", next = "m_tele", when = { minLevel = 20 } },
         { text = "Counterspell. When should I use it?", next = "m_counter", when = { minLevel = 24 } },
         { text = "Mana gems. Are they worth conjuring?", next = "m_gem", when = { minLevel = 28 } },
@@ -727,7 +727,7 @@ P:NPC {
     },
     m_tabetha = {
       lines = {
-        { id = "mtb_default", text = "You'll find no better tutor this side of the sea. She knows the marsh's mana better than any of us, and she's the nearest thing to a proper Kirin Tor teacher the Horde can send you to without starting a war. She left the towers long before the plague, I'm told, and she judges students on their spells and nothing else." },
+        { id = "mtb_default", text = "There's no better tutor this side of the sea. She knows the marsh's mana better than any of us, and she's the nearest thing to a proper Kirin Tor teacher the Horde can send you to without starting a war. She left the towers long before the plague, I'm told, and she judges students on their spells and nothing else." },
         { id = "mtb_done", when = { questDone = TODO_QUEST("Journey to the Marsh") }, text = "You've been to her hut, then, and come back with all your fingers. She sends word of every student I send her, and she wrote that you would do, which from Tabetha is high praise indeed." },
       },
       choices = {
@@ -760,7 +760,7 @@ P:NPC {
     m_gem = {
       lines = { { id = "mg_default", text = "Very much, though Shymm calls them a crutch. A gem is mana set aside for the bad moment, the way a farmer sets aside grain, and I've never yet met a mage who regretted saving." } },
       choices = {
-        { text = "Save for the bad moment. Always.", next = "m_road", reply = "Spoken like a student of Dalaran. They taught us to keep everything, and it was the one lesson that kept me alive.", fx = { align = { order = 1 } } },
+        { text = "Save for the bad moment. Always.", next = "m_road", reply = "Dalaran taught us the same, to keep everything back. It was the one lesson that kept me alive.", fx = { align = { order = 1 } } },
         { text = "I'd rather spend it all and win now.", next = "m_road", reply = "Most fights quickly, and the last one slowly. Conjure a gem anyway.", fx = { align = { order = -1 } } },
         { text = "Back to the list.", next = "m_road" },
       },
@@ -1042,7 +1042,7 @@ P:NPC {
         { text = "Teach me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "What is the Forgotten Shadow?", next = "shadow" },
         { text = "Why did the Light abandon you?", next = "light" },
-        { text = "Why teach here, among the tauren?", next = "here" },
+        { text = "The tauren let you teach here?", next = "here" },
         { text = "Where did you serve, before?", next = "past" },
         { text = "My loa grant Shadowguard. Is that your shadow?", next = "troll_loa", when = { race = "Troll", class = "PRIEST" } },
         { text = "Can a priest walk both the Light and the shadow?", next = "both", when = { class = "PRIEST" } },
@@ -1198,7 +1198,7 @@ P:NPC {
     },
     op_light_r3 = {
       lines = {
-        { id = "op_light_r3", text = "Father Cobb says the same thing, and he says it every morning, and the Light has yet to answer him. Believe what you like." },
+        { id = "op_light_r3", text = "Father Cobb prays that every morning, and the Light has yet to answer him. Believe what you like." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1220,7 +1220,7 @@ P:NPC {
       again = { { id = "h_again_x", text = "If there is more, let's have it." }, { id = "h_again", text = "Well? What else? The Dark Lady's work doesn't wait on the curious." } },
       choices = {
         { text = "Teach me.", next = "BUSINESS", when = { class = "PRIEST" } },
-        { text = "Why does the Dark Lady want you here?", next = "why" },
+        { text = "What does the Dark Lady want you doing here?", next = "why" },
         { text = "What do you think of the Light?", next = "light" },
         { text = "How do the tauren treat you here?", next = "x_ta" },
         { text = "Do you remember your life before?", next = "x_life" },
@@ -1364,7 +1364,7 @@ P:NPC {
     },
     op_scarlet_r4 = {
       lines = {
-        { id = "op_scarlet_r4", text = "It was, I think, at the very start, and that's the saddest part of it. Every good cause has a first bad day, and theirs came early." },
+        { id = "op_scarlet_r4", text = "At the very start, I think, and that's the saddest part of it. Every good cause has a first bad day, and theirs came early." },
       },
       choices = {
         { text = "I'd like to talk about something else, Father.", next = "BACK" },
@@ -1505,7 +1505,7 @@ P:NPC {
       },
       choices = {
         { text = "How does one of the Forsaken still wield the Light?", next = "light" },
-        { text = "Why do they call you the Hopeful?", next = "hope" },
+        { text = "How did you come to be called the Hopeful?", next = "hope" },
         { text = "Why train here, and not in the Undercity?", next = "here" },
         { text = "You look like it hurts you, Alodan.", next = "pain" },
         { text = "Who were you, before you died?", next = "before" },
@@ -1565,7 +1565,7 @@ P:NPC {
     },
     pain = {
       lines = {
-        { id = "p_default", text = "It does, every time, and I have stopped hiding it. A paladin who pretends his burdens weigh nothing teaches his students to lie, and I would rather teach them to carry things." },
+        { id = "p_default", text = "Each time, and I have stopped hiding it. A paladin who pretends his burdens weigh nothing teaches his students to lie, and I would rather teach them to carry things." },
         { id = "p_scourge", when = { race = "Scourge" }, text = "It does, and if you walk this path it will hurt you too. I won't pretend otherwise, but I will tell you the pain grows quieter as the will grows louder." },
       },
       choices = {
@@ -1584,7 +1584,7 @@ P:NPC {
       big = true,
       lines = { { id = "bf2_default", text = "No, but I could have asked, and I didn't. The Light does not ask me to forgive myself, friend, only to do better with what I have left. Some of my brothers in the Undercity would say guilt is a living man's luxury, and the dead should shed it." } },
       choices = {
-        { text = "Carry it. Guilt keeps a paladin honest.", next = "BACK", reply = "It does, and it keeps him humble, which is harder. Thank you for not pretending it away.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Carry it. Guilt keeps a paladin honest.", next = "BACK", reply = "Honest, and humble, which is harder. Thank you for not pretending it away.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shed it. Lordaeron is gone and guilt won't bring it back.", next = "BACK", reply = "You sound like the apothecaries, and perhaps you are wiser than I am. I find I cannot put it down all the same.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1719,7 +1719,7 @@ P:NPC {
     w5_today = {
       lines = { { id = "w5_today_l", text = "Siln was laughing about something the wind had told her. Beram was arguing with a student about a totem. Tigor said nothing at all, which is how Tigor speaks most of the time. I sat and listened to all of it, and I felt better for it." } },
       choices = {
-        { text = "Why does listening to them help?", next = "w5_today2" },
+        { text = "How does listening to them help?", next = "w5_today2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1739,7 +1739,7 @@ P:NPC {
       },
     },
     view = {
-      lines = { { id = "v_default", text = "It is, and that is why I like it. From up here Mulgore looks the way the Earth Mother must see it, small and green and worth keeping." } },
+      lines = { { id = "v_default", text = "That is why I like it. From up here Mulgore looks the way the Earth Mother must see it, small and green and worth keeping." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     waiting = {

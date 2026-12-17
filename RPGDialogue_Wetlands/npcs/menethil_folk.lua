@@ -299,7 +299,7 @@ P:NPC {
         { text = "What wounds do you see here?", next = "wounds" },
         { text = "Where can I learn more after you?", next = "further" },
         { text = "Who are your patients, mostly?", next = "fd_patients" },
-        { text = "Why would a gnome teach bandaging instead of engineering?", next = "fd_engine" },
+        { text = "A gnome teaching bandaging, not engineering?", next = "fd_engine" },
         { text = "What's the worst wound you've ever patched?", next = "w8_wst" },
         { text = "Thanks, Fremal.", next = "END" },
       },
@@ -315,7 +315,7 @@ P:NPC {
     },
     fd_worse = {
       lines = {
-        { id = "fd_worse_1", text = "It is, and you can read it in the wounds, which is a grim sort of science but a reliable one. The arrows used to come from far off and glance, and now they come from close and go deep, so the orcs are getting bolder or the guards are getting fewer." },
+        { id = "fd_worse_1", text = "Worse every month, and you can read it in the wounds, which is a grim sort of science but a reliable one. The arrows used to come from far off and glance, and now they come from close and go deep, so the orcs are getting bolder or the guards are getting fewer." },
       },
       choices = {
         { text = "Or both. What do you need most?", next = "fd_need" },
@@ -501,7 +501,7 @@ P:NPC {
         { text = "An herbalist takes only what the marsh can spare.", next = "BACK", reply = "That is the Kaldorei way, and it is good to hear it in a human harbor.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The swamp is endless. Take everything you can carry.", next = "BACK", reply = "Nothing is endless, as my people learned at great cost. Even the swamp has its limits.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me herbalism.", next = "BUSINESS" },
-        { text = "Why would a night elf live in Menethil?", next = "why" },
+        { text = "How does a night elf come to live in Menethil?", next = "why" },
         { text = "What grows in the Wetlands?", next = "herbs" },
         { text = "Do you work with Dewin Shimmerdawn?", next = "tm_dewin" },
         { text = "What does the marsh need from those who gather here?", next = "tm_need" },
@@ -578,7 +578,7 @@ P:NPC {
       lines = { { id = "wd_default", text = "Loudly, and kindly, and with barrels of ale I do not drink. They dig the earth open for metal and wonder why I wince, but they have never once told me to leave." } },
       choices = {
         { text = "The earth gives freely. Digging is no crime.", next = "BACK", reply = "Perhaps not, to a people who have lived a few centuries. When you have watched a mountain bleed for ten thousand years, young one, you learn to wince.", fx = { align = { order = 1 } } },
-        { text = "You're right to wince. They take too much.", next = "BACK", reply = "They do, and yet they would share their last loaf with me without a second thought. Elune asks me to see both, and I try, though it is not always easy.", fx = { align = { order = -1 } } },
+        { text = "You're right to wince. They take too much.", next = "BACK", reply = "And yet they would share their last loaf with me without a second thought. Elune asks me to see both, and I try, though it is not always easy.", fx = { align = { order = -1 } } },
       },
     },
     herbs = {
@@ -702,7 +702,7 @@ P:NPC {
       },
       choices = {
         { text = "Which takes the Wetlands worst?", next = "bf_worst" },
-        { text = "A bear eating hay? That must have been a sight.", next = "BACK", reply = "It was, an' it cost me a week's fodder an' my good temper." },
+        { text = "A bear eating hay? That must have been a sight.", next = "BACK", reply = "Aye, an' it cost me a week's fodder an' my good temper." },
       },
     },
     bf_worst = {
@@ -754,7 +754,7 @@ P:NPC {
     dry = {
       lines = { { id = "dr_default", text = "I don't, mostly. I bring straw in from Dun Morogh on the dwarven carts an' pay twice what it's worth, an' I've still not won a single argument wi' the rain." } },
       choices = {
-        { text = "Why stay, then?", next = "dry_stay" },
+        { text = "And still you stay?", next = "dry_stay" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -878,7 +878,7 @@ P:NPC {
           text = "A fellow angler! The harbor's thick with bass this season, if you can get them past the murlocs." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The tide's turning, so I've a minute before the boats come in." },
+        { id = "h_again", text = "The tide's turning, so I've a minute before the boats come in." },
       },
       choices = {
         { text = "A fishmonger should say plainly how old the fish is.", next = "BACK", reply = "That's right, and mine's always this morning's, so I've nothing to hide.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -899,8 +899,8 @@ P:NPC {
         { id = "sf_buyers_1", text = "Helbrek takes the most, for the Deepwater's stew, and the keep takes the rest in salt barrels for the soldiers. The elven sailors won't touch it, which is a pity, for a Baradin Bay snapper is as good as anything in the sea." },
       },
       choices = {
-        { text = "Why won't the elves eat it?", next = "sf_elves" },
-        { text = "I'll try a snapper, then.", next = "BACK", reply = "You'll not regret it, friend, so long as it's fresh." },
+        { text = "The elves won't touch it?", next = "sf_elves" },
+        { text = "I'll try a snapper, then.", next = "BACK", reply = "A fine choice, friend, so long as it's fresh, and mine always is." },
       },
     },
     sf_elves = {
@@ -927,7 +927,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe him?", next = "sf_believe" },
-        { text = "Every fisherman has a story like that.", next = "sf_believe", reply = "They do, but mine's true, and that's the difference." },
+        { text = "Every fisherman has a story like that.", next = "sf_believe", reply = "Maybe so, but mine's true, and that's the difference." },
       },
     },
     sf_believe = {
@@ -941,7 +941,7 @@ P:NPC {
     },
     sf_secret = {
       lines = {
-        { id = "sf_secret_1", text = "It does, and I'd rather not go looking for them. I fish the shallows by the harbor where the snapper are fat and the water's clear, and I come home every night, which is the best kind of fishing story there is." },
+        { id = "sf_secret_1", text = "Let it keep them; I'd rather not go looking. I fish the shallows by the harbor where the snapper are fat and the water's clear, and I come home every night, which is the best kind of fishing story there is." },
       },
       choices = {
         { text = "That's a fine way to live.", next = "BACK", fx = { affinity = 1 } },
@@ -1100,7 +1100,7 @@ P:NPC {
     },
     bm_together = {
       lines = {
-        { id = "bm_together_1", text = "It is, an' I'll no' apologise for it. Back in Ironforge we'd be rivals, but down here the swamp is the enemy, an' ye make peace wi' anyone who'll fight it alongside ye." },
+        { id = "bm_together_1", text = "Dwarven tae the bone, an' I'll no' apologise for it. Back in Ironforge we'd be rivals, but down here the swamp is the enemy, an' ye make peace wi' anyone who'll fight it alongside ye." },
       },
       choices = {
         { text = "What do the two of you fight it with?", next = "bm_fight" },

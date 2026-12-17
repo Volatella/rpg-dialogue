@@ -91,7 +91,7 @@ P:NPC {
         { id = "h_again2", text = "More questions? Fine, but make them good ones; I've a camp to guard." },
       },
       choices = {
-        { text = "Why does Belgrom hate the Grimtotem?", next = "belgrom" },
+        { text = "What's between Belgrom and the Grimtotem?", next = "belgrom" },
         { text = "Who are the Grimtotem?", next = "grimtotem" },
         { text = "Horns? Not heads or ears?", next = "horns" },
         { text = "How do the tauren here feel about this?", next = "camp" },
@@ -256,7 +256,7 @@ P:NPC {
         { id = "h_again_b1", text = "There is more, I hope? My scrolls never ask me anything." },
       },
       choices = {
-        { text = "Why follow one elf so far?", next = "why" },
+        { text = "What made you follow one elf so far?", next = "why" },
         { text = "What is Eldre'Thalas?", next = "eldre" },
         { text = "Did you travel alone?", next = "companion" },
         { text = "What do you hope to learn?", next = "learn" },
@@ -359,7 +359,7 @@ P:NPC {
     },
     artifacts_danger = {
       lines = {
-        { id = "b_artifacts_danger_default", text = "They are, and I have thought on it often by this fire. I do not wish to wield them, only to read what is written on them, though I know that every fool who was ever burned by magic said the same." },
+        { id = "b_artifacts_danger_default", text = "In anyone's hands, and I have thought on it often by this fire. I do not wish to wield them, only to read what is written on them, though I know that every fool who was ever burned by magic said the same." },
       },
       choices = {
         { text = "Then read them carefully, Sage.", next = "BACK", fx = { affinity = 1 } },
@@ -463,7 +463,7 @@ P:NPC {
     danger = {
       lines = { { id = "da_default", text = "The Sentinels' hippogryphs sometimes come too close over the coast, and the riders want to fight them. I don't let them, but it takes a firm hand on the reins." } },
       choices = {
-        { text = "Why not let them fight?", next = "danger_stance" },
+        { text = "Wind riders could fight, surely?", next = "danger_stance" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

@@ -104,7 +104,7 @@ P:NPC {
       },
     },
     post_lonely = {
-      lines = { { id = "pl_default", text = "It is, sometimes. But the couriers bring gossip, the hippogryphs bring the couriers, and once in a long while somebody like you walks in with a story, so an old sentry has company enough." } },
+      lines = { { id = "pl_default", text = "Sometimes. But the couriers bring gossip, the hippogryphs bring the couriers, and once in a long while somebody like you walks in with a story, so an old sentry has company enough." } },
       choices = {
         { text = "I'll come back with more stories.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -128,7 +128,7 @@ P:NPC {
     },
     needles = {
       lines = {
-        { id = "b_needles_default", text = "They do, and the forest ends as though someone had drawn a line with a blade. Beyond it the land is all dust and stone spires, and the centaur and the Grimtotem quarrel over every watering hole in it." },
+        { id = "b_needles_default", text = "Right there, and the forest ends as though someone had drawn a line with a blade. Beyond it the land is all dust and stone spires, and the centaur and the Grimtotem quarrel over every watering hole in it." },
       },
       choices = {
         { text = "Do they trouble Thalanaar?", next = "needles_trouble" },
@@ -291,7 +291,7 @@ P:NPC {
       choices = {
         { text = "What do the Grimtotem do to the creatures?", next = "cages" },
         { text = "How did you and Kindal end up here?", next = "kindal" },
-        { text = "Why not bring the Sentinels?", next = "sentinels" },
+        { text = "Wouldn't the Sentinels lend you a few bows?", next = "sentinels" },
         { text = "What happened to the captured sprite darters?", next = "darters" },
         { text = "I'll fight with you.", next = "BUSINESS" },
         { text = "You've a clear view of the whole camp from here.", next = "view" },

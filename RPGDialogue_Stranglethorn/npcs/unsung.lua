@@ -122,17 +122,17 @@ P:NPC {
         { id = "h_again2", text = "Talking's free, friend, but swinging costs extra." },
       },
       choices = {
-        { text = "Why do shamans favor maces over swords, do you think?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Do shamans favor maces over swords, do you think?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Can a caster really make use of one of your maces?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Let me see what you're selling.", next = "BUSINESS" },
-        { text = "Why should I carry a mace over a blade?", next = "why" },
+        { text = "What makes a mace better than a blade?", next = "why" },
         { text = "Where does your steel come from?", next = "steel" },
         { text = "Maces must sell well in a pirate town.", next = "buyers" },
         { text = "I'm told my faith forbids edged weapons.", next = "priest", when = { class = "PRIEST" } },
         { text = "A mace is a dwarf's weapon, goblin.", next = "dwarf", when = { race = "Dwarf" } },
         { text = "What could a mace offer a rogue who'd rather stab, Kizz?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Do warlocks really buy maces for their circles, Kizz?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Why carry a mace instead of a sword, Kizz?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Mace or sword, Kizz? Which would you carry?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Is there really nothing in your shop for a hunter, Kizz?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Why would a druid ever want a mace, Kizz?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Just looking.", next = "END" },
@@ -252,7 +252,7 @@ P:NPC {
       choices = {
         { text = "A fair deal should leave both sides walking away happy.", next = "BACK", reply = "Both sides happy, sure, but one side a little happier, and that's me. Still, you got a point, pal, because repeat customers are gold.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Squeeze the hunters; they've got nowhere else to buy salt.", next = "BACK", reply = "Heh, you're not wrong, pal, the jungle's a captive market. But squeeze too hard and they start tradin' with Blixrez.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I check my straps every morning. Discipline keeps you alive.", next = "BACK", reply = "You'll live long in this jungle, friend, and keep your armor on your back where it belongs. A good buckle's worth a dozen prayers.", fx = { align = { order = 1 } } },
+        { text = "I check my straps every morning. Discipline keeps you alive.", next = "BACK", reply = "Smart. That's how you live long in this jungle, friend, with your armor on your back where it belongs. A good buckle's worth a dozen prayers.", fx = { align = { order = 1 } } },
         { text = "If a strap breaks, I'll fight in my shirt.", next = "BACK", reply = "Ha! And then you'll fight in your shirt, pal, and the raptors will thank you for the snack. Buy the strap.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -444,7 +444,7 @@ P:NPC {
       choices = {
         { text = "Keep your vials clean, even when nobody would notice the dirt.", next = "BACK", reply = "Somebody always notices, pal, usually when their potion turns green and starts talkin'. Clean glass is my whole sales pitch.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rinse the old vials in seawater and sell them again.", next = "BACK", reply = "Seawater! Pal, that's how half the shops on the lower dock do it, and it's why their potions taste like fish. Not at Glyx's, never.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A careful warrior keeps a calm head and a clean kit.", next = "BACK", reply = "Spoken like a warrior who's seen what Skullsplitter poison does, friend. Calm head, clean kit, and you'll walk back through the tunnel.", fx = { align = { order = 1 } } },
+        { text = "A careful warrior keeps a calm head and a clean kit.", next = "BACK", reply = "Calm head, clean kit, friend, and you'll walk back through the tunnel. Skullsplitter poison doesn't forgive much else.", fx = { align = { order = 1 } } },
         { text = "A warrior fights angry. That's what the rage potion's for.", next = "BACK", reply = "Angry warriors are my best customers, pal, so I won't argue. Just drink the healing first, or you won't live to drink the rage.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -484,7 +484,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Most of all, since half the jungle crawls with something venomous and the other half wants to be. I keep them spotless, because a dirty vial ruins a good poison, and a ruined poison makes for a very unhappy rogue." } },
       choices = {
         { text = "A clean vial means a clean kill. I'll take care of them.", next = "BACK", reply = "A professional, I see! Clean vials, clean kills, and I don't ask whose.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little residue never hurt a poison.", next = "BACK", reply = "It does, pal, it hurts the poisoner when the vial explodes in his pocket. Wash your vials, trust me.", fx = { align = { order = -1 } } },
+        { text = "A little residue never hurt a poison.", next = "BACK", reply = "Never hurt the poison, pal, but it hurts the poisoner when the vial explodes in his pocket. Wash your vials, trust me.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Glyx.", next = "BACK" },
       },
     },
@@ -560,7 +560,7 @@ P:NPC {
         { text = "Does the jungle's damp spoil a caster's reagents too?", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
         { text = "Let me see the vials.", next = "BUSINESS" },
         { text = "What grows out there that's worth picking?", next = "herbs" },
-        { text = "Why does cleanliness matter so much?", next = "clean" },
+        { text = "Does cleanliness really matter that much?", next = "clean" },
         { text = "Potions must sell well in Booty Bay.", next = "buyers" },
         { text = "Do the trolls here brew anything worth knowing?", next = "trolls", when = { race = "Troll" } },
         { text = "Do you sell many vials for poisons, Glyx?", next = "xrogue", when = { class = "ROGUE" } },
@@ -594,7 +594,7 @@ P:NPC {
         { id = "cl_default", text = "A dirty vial turns a healing potion into a bellyache, a bellyache mid-fight is a funeral, and funerals are terrible for repeat business. I've seen what the cheap stuff does. So I sell the good stuff, and I sleep fine." },
       },
       choices = {
-        { text = "That's a good principle.", next = "BACK", reply = "It is, friend, and the only one I've got. Clean vials keep customers alive, and alive customers come back.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "That's a good principle.", next = "BACK", reply = "The only one I've got, friend. Clean vials keep customers alive, and alive customers come back.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Sounds like a sales pitch to me.", next = "BACK", reply = "It is a sales pitch, pal, and it's also true, which is the best kind. Clean costs more, but dirty costs you.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
         { text = "Iron should be sold by honest weight, not by the eye.", next = "BACK", reply = "Every bar on the scale, in front of the buyer. The goblins here would catch me otherwise, but I'd do it regardless.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Goblins short everybody, so short them back.", next = "BACK", reply = "It's tempting, in this town, but I'd not last a week. I'm the honest human with the coal, and that's why they buy from me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A warrior looks after their gear before it fails them.", next = "BACK", reply = "You'd be surprised how few do, friend. Look after it and it'll look after you, that's what my old master said.", fx = { align = { order = 1 } } },
-        { text = "Armor's meant to take a beating. That's its whole job.", next = "BACK", reply = "It is, aye, but the beating has to stop somewhere, and that's at my iron. Bring it in before it's too late.", fx = { align = { order = -1 } } },
+        { text = "Armor's meant to take a beating. That's its whole job.", next = "BACK", reply = "Aye, but the beating has to stop somewhere, and that's at my iron. Bring it in before it's too late.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -691,7 +691,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Not much, unless a staff wants shoeing or a wand wants setting in iron. Mostly I see your kind when an enchanter wants a plain rod to work on, and the plain ones take a spell better than fancy ones, because there's nothing in them to argue with it." } },
       choices = {
-        { text = "Plain and honest work. That's worth something.", next = "BACK", reply = "It is, and I'll take honest over fancy any day. The goblins do the fancy, and I do the work.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Plain and honest work. That's worth something.", next = "BACK", reply = "I'll take honest over fancy any day. The goblins do the fancy, and I do the work.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fancy sells better. You should charge more for less.", next = "BACK", reply = "The goblins tell me the same, every week. I'd rather sleep at night, friend, and keep my prices plain.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -709,7 +709,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "For the work, plain and simple, since the forges in Stormwind had more smiths than they needed. I meant to stay a season and go home, but the goblins pay in gold and never ask questions, and I've found I don't miss the questions." } },
       choices = {
-        { text = "Honest work is honest work. Good on you.", next = "BACK", reply = "It is, friend, and I'm glad to have it. Stormwind had too many hammers and too few anvils.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Honest work is honest work. Good on you.", next = "BACK", reply = "Glad to have it, friend. Stormwind had too many hammers and too few anvils.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No questions asked is the best place to work.", next = "BACK", reply = "No questions, aye, and no answers either, which suits most people here. I just sell iron.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Jansen.", next = "BACK" },
       },
@@ -779,8 +779,8 @@ P:NPC {
         { text = "Where does the coal come from?", next = "coal" },
         { text = "Working for goblins can't be easy.", next = "goblins" },
         { text = "I'm learning the forge myself.", next = "smith", when = { profession = "Blacksmithing" } },
-        { text = "Why did you come south to Booty Bay, Jansen?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why would a mage need iron filings and flux, Jansen?", next = "xmage", when = { class = "MAGE" } },
+        { text = "What brought you south to Booty Bay, Jansen?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "What would a mage want with iron filings and flux, Jansen?", next = "xmage", when = { class = "MAGE" } },
         { text = "Do you miss the north, Jansen?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you sell to anyone, even the Bloodsail?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do warriors come to you for their repairs, Jansen?", next = "xwarcl", when = { class = "WARRIOR" } },
@@ -829,7 +829,7 @@ P:NPC {
         { id = "gb_default", text = "They pay on time, and they'll tell you to your face what they think you're worth, and the foremen I worked under in Stormwind never had the nerve for that. You just read every word of a contract twice before you sign it." },
       },
       choices = {
-        { text = "A fair deal is a fair deal, whoever offers it.", next = "BACK", reply = "It is, friend, and I've had worse deals from my own countrymen. Goblins are honest about being dishonest.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A fair deal is a fair deal, whoever offers it.", next = "BACK", reply = "Worse deals than that came from my own countrymen, friend. Goblins are honest about being dishonest.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'd never trust a goblin's contract.", next = "BACK", reply = "You'd be surprised, friend, they've never once cheated me. They charge too much, but they say so first.", fx = { align = { order = -1 }, trait = { skeptical = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -955,7 +955,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Not hard, exactly, just heavy, since your lot store armor and hammers where other folk store coin, and every piece gets counted twice like everything else, at the heavy-goods rate. And I'll say this, pal: a paladin has never once argued with my totals, while the sailors argue with every line." } },
       choices = {
         { text = "Careful counting is a virtue, Rickle.", next = "BACK", reply = "Thank you, friend, at last someone appreciates it. Every coin counted twice is a coin that stays put.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Counting everything twice sounds exhausting, Rickle.", next = "BACK", reply = "It is, friend, but it's the only way I sleep. Exhausting is better than robbed.", fx = { align = { order = -1 } } },
+        { text = "Counting everything twice sounds exhausting, Rickle.", next = "BACK", reply = "Exhausting beats robbed, friend, and it's the only way I sleep.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -987,7 +987,7 @@ P:NPC {
         { text = "Do you really count everyone's coins twice, Rickle?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Has a mage ever tried to conjure coins into the vault, Rickle?", next = "xmage", when = { class = "MAGE" } },
         { text = "Warriors must keep all sorts in your vault, Rickle.", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why do beasts make you nervous at the vault, Rickle?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "Beasts make you nervous at the vault, Rickle?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What's the oddest thing a druid ever left in your vault, Rickle?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Are paladins hard on your bank, Rickle?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Nothing, thanks.", next = "END" },
@@ -1007,7 +1007,7 @@ P:NPC {
         { id = "rw_default", text = "They're fed to the sharks off the end of the pier, friend, and the sharks in this lagoon have grown very fat over the years. The Baron calls it a deterrent, and I call it good for business, and cheaper than a jail." },
       },
       choices = {
-        { text = "That's harsh, but it works.", next = "BACK", reply = "It does, friend, it really does, and the Baron's very proud of the sharks. Nobody's robbed the vault twice.", fx = { align = { order = 1 } } },
+        { text = "That's harsh, but it works.", next = "BACK", reply = "Works beautifully, friend, and the Baron's very proud of the sharks. Nobody's robbed the vault twice.", fx = { align = { order = 1 } } },
         { text = "That's no kind of justice.", next = "BACK", reply = "Maybe not, friend, but it's the Baron's kind, and the Baron makes the rules. I just count the coins.", fx = { align = { order = -1 }, trait = { kind = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1090,7 +1090,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A tiger hears a wool cloak brushing a fern from fifty paces, and then it's gone, or it's coming for you. Silk moves quiet and dries fast. Your {pet} hears you a mile off already, so make it harder for the rest of the jungle." },
       },
       choices = {
-        { text = "A careful hunter prepares every detail. I'll take the silk.", next = "BACK", reply = "You'll be a quiet hunter, dear, and a well-dressed one. The tigers won't hear a thing.", fx = { align = { order = 1 } } },
+        { text = "A careful hunter prepares every detail. I'll take the silk.", next = "BACK", reply = "A quiet hunter and a well-dressed one, dear. The tigers won't hear a thing.", fx = { align = { order = 1 } } },
         { text = "I hunt by instinct, not by tailoring.", next = "BACK", reply = "Instinct's lovely, sweetie, but wool rustles all the same. Come back when the tiger hears you.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1126,7 +1126,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Light silk, loosely woven, with a hood to keep the sun off and enough room in the sleeves for all that hand-waving, sweetie. Wool is for Dalaran and Ironforge, not for a place where the air itself feels like soup." } },
       choices = {
-        { text = "Silk it is, then. You know your trade.", next = "BACK", reply = "I do, dear, and you'll be grateful in the heat. Mind the sleeves near open flames.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Silk it is, then. You know your trade.", next = "BACK", reply = "You'll be grateful in the heat, dear. Mind the sleeves near open flames.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A mage wears the robes of their order, heat or no heat.", next = "BACK", reply = "Oh, sweetie, your order can sweat if it likes, but you'll faint by noon. I'll make you a lighter version in the same colors.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Qixdi.", next = "BACK" },
       },
@@ -1191,7 +1191,7 @@ P:NPC {
         { text = "What should a mage wear in the jungle, Qixdi?", next = "xmage", when = { class = "MAGE" } },
         { text = "Do warlocks really care so much about their robes, Qixdi?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do warriors really buy cloth from you, Qixdi?", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why should a hunter care about rustling, Qixdi?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "Does rustling really matter to a hunter, Qixdi?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What would you dress a druid in for this jungle, Qixdi?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Would linen really help under plate, Qixdi?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'm fine, thanks.", next = "END" },
@@ -1359,7 +1359,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Not that anyone's admitted, but there was a very surprised panther that swore at a hunter in Darnassian last spring. Since then the men look twice before they loose, which is more than I've ever managed to teach them." } },
       choices = {
         { text = "Then they've learned something. Hunters should look before they shoot.", next = "BACK", reply = "You'd think they'd have learned by now, wouldn't you? Hemet's rule is look twice and shoot once.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A druid who runs about as a panther takes that chance.", next = "BACK", reply = "They do, I suppose, but I'd still rather not shoot a druid. The swearing's terrible.", fx = { align = { order = -1 } } },
+        { text = "A druid who runs about as a panther takes that chance.", next = "BACK", reply = "I suppose, but I'd still rather not shoot a druid. The swearing's terrible.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1385,14 +1385,14 @@ P:NPC {
         { text = "Have you seen shamans hunting alongside Nesingwary's people?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Is this camp safe for those of us who fight with spells?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Show me your axes.", next = "BUSINESS" },
-        { text = "Why sell axes at a hunting camp?", next = "why" },
+        { text = "Axes, at a hunting camp? Who buys them?", next = "why" },
         { text = "What's Hemet like to work beside?", next = "hemet" },
         { text = "Something out there must be more dangerous than the rest.", next = "danger" },
         { text = "I'm a hunter. My bow serves me well enough.", next = "hunter", when = { class = "HUNTER" } },
         { text = "Why do you judge customers by how they hold an axe, Jaquilina?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Nesingwary wouldn't mind my demon scaring the game, surely, Jaquilina.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Is an axe any use to a priest, Jaquilina?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why judge a fighter by their grip, Jaquilina?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What can a fighter's grip tell you, Jaquilina?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you sell many axes to warriors out here, Jaquilina?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Has anyone here ever shot a druid by mistake, Jaquilina?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Not right now.", next = "END" },
@@ -1428,7 +1428,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the trolls should be driven out.", next = "BACK", reply = "Maybe they should, but they've been here longer than any of us. I'll leave that to the soldiers.", fx = { align = { order = 1 } } },
-        { text = "It was their jungle first.", next = "BACK", reply = "It was, and maybe it still is, which is why they're so angry. I'd be angry too.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "It was their jungle first.", next = "BACK", reply = "Maybe it still is, which is why they're so angry. I'd be angry too.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1485,7 +1485,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Once, for a troll who poured the first bowl into the sea. I've never cooked for a dwarf shaman, so if your spirits want a fish stew, you tell me how they like it." } },
       choices = {
-        { text = "A cook should tell sailors plainly when the fish is off.", next = "BACK", reply = "I do, every time, and half of them eat it anyway. At least the infirmary can't say I didn't warn them.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A cook should tell sailors plainly when the fish is off.", next = "BACK", reply = "Always, and half of them eat it anyway. At least the infirmary can't say I didn't warn them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pepper hides a bad fish, so don't waste it.", next = "BACK", reply = "It hides it from the tongue, not the stomach. I'd rather lose a fish than send a sailor to the infirmary.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The first bowl goes to the sea, Kelsey. Always.", next = "BACK", reply = "Then I'll pour it, and I'll remember you said so. The sea's always been kind to my pot.", fx = { align = { light = 1 } } },
         { text = "The spirits can catch their own fish.", next = "BACK", reply = "Ha! Maybe they can, and maybe that's why the fishing's so poor some days. I'll keep my bowls for the living.", fx = { align = { light = -1 } } },
@@ -1497,7 +1497,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Fish, mostly, since it's fresh and it's everywhere, and plenty of salt to replace what you sweat out in that armor. I've seen strong men fall over in the jungle heat because they forgot to eat, and it's a shameful way to lose a fight." } },
       choices = {
         { text = "A warrior who forgets to eat is a careless warrior.", next = "BACK", reply = "My thinking exactly, friend. A full belly fights better than an empty one.", fx = { align = { order = 1 } } },
-        { text = "I'll eat when the fighting's done, not before.", next = "BACK", reply = "You'll faint halfway through, and the trolls will eat you instead. Eat first, friend, please.", fx = { align = { order = -1 } } },
+        { text = "I'll eat when the fighting's done, not before.", next = "BACK", reply = "Halfway through you'll faint, and the trolls will eat you instead. Eat first, friend, please.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1526,7 +1526,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "A troll paid me to cook a whole shark for something he called a feast of the waters, and he poured the first bowl into the sea. I was offended at the time, but the fishing was wonderful that week." } },
       choices = {
-        { text = "Giving the sea its share is a good habit.", next = "BACK", reply = "It is, and I've started doing it myself. The sea's been kinder to me since.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Giving the sea its share is a good habit.", next = "BACK", reply = "I've started doing it myself. The sea's been kinder to me since.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Pouring good stew into the sea is a waste.", next = "BACK", reply = "Waste, maybe, but the troll paid for it, and he seemed very happy. Who am I to argue?", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1562,7 +1562,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Fewer clams and more herbs, I'd guess, and the herbs from the jungle are stronger than anything I could buy up north. A druid once taught me which leaf keeps fish fresh for an extra day, and I've been grateful ever since, though I never caught their name." } },
       choices = {
-        { text = "Share what you know with the other cooks. Knowledge should travel.", next = "BACK", reply = "I do, friend, but the other cooks don't listen. Maybe they'll listen to you.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Share what you know with the other cooks. Knowledge should travel.", next = "BACK", reply = "I try, friend, but the other cooks don't listen. Maybe they'll listen to you.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Keep that leaf a secret, Kelsey. Your trade depends on it.", next = "BACK", reply = "I will, friend, and thank you kindly, because a cook's secrets are the only savings a cook ever has.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1571,8 +1571,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Something that keeps, first of all, like dried clam strips or a good jerky, and plenty of pepper, because pepper covers a multitude of sins when the meat's three days old. Any soldier who tells you rations taste fine has simply forgotten what food is supposed to taste like." } },
       choices = {
-        { text = "Plain rations are fine for a soldier, Kelsey.", next = "BACK", reply = "They are, and they'll keep you going. But a little pepper never hurt a soldier.", fx = { align = { order = 1 } } },
-        { text = "Good food is worth the extra weight, Kelsey.", next = "BACK", reply = "It is, friend, and your stomach will thank you somewhere around the third day out, when everyone else is chewing leather.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Plain rations are fine for a soldier, Kelsey.", next = "BACK", reply = "They'll keep you going. But a little pepper never hurt a soldier.", fx = { align = { order = 1 } } },
+        { text = "Good food is worth the extra weight, Kelsey.", next = "BACK", reply = "Your stomach will thank you somewhere around the third day out, friend, when everyone else is chewing leather.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1604,7 +1604,7 @@ P:NPC {
         { text = "What shouldn't I eat in the jungle?", next = "dont" },
         { text = "You must cook for the whole town.", next = "cook_for" },
         { text = "Dried clam strips? Are they any good, Kelsey?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why does pepper matter so much, Kelsey?", next = "xmage", when = { class = "MAGE" } },
+        { text = "What's so special about pepper, Kelsey?", next = "xmage", when = { class = "MAGE" } },
         { text = "Do sailors pray before they eat, Kelsey?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What should a warrior eat in Stranglethorn, Kelsey?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What's the best thing to cook from the jungle, Kelsey?", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -1799,7 +1799,7 @@ P:NPC {
         { text = "I can't tell if all this works or just makes noise.", next = "work" },
         { text = "How does something go bang quietly, Gnaz?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Is engineering really so different from magic, Gnaz?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Why would a warrior carry dynamite, Gnaz?", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Surely a warrior has no need of dynamite, Gnaz?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do goblin scopes really work, Gnaz?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do you blow things up in the jungle, Gnaz, or only your shop?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Your eyebrows look singed again, Gnaz.", next = "xapala", when = { class = "PALADIN" } },

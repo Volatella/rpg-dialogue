@@ -228,7 +228,7 @@ P:NPC {
         { id = "x4_aid_1", text = "Some, and never enough. The Warsong take the best warriors to Ashenvale, and the city keeps the rest behind its walls, so it is left to fighters like you to answer the horn." },
       },
       choices = {
-        { text = "Why doesn't the Warchief send more?", next = "x4_aid2" },
+        { text = "Surely the Warchief could spare more warriors?", next = "x4_aid2" },
         { text = "The Warsong's war matters too.", next = "x4_aid2" },
         { text = "Let's talk of other things, Ambassador.", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "x4_aid2_1", text = "He sends what he can, and he has a whole land to hold with a young Horde. I do not blame him for it, but I have heard grunts in this valley say the Frostwolves chose the snow and may keep it. What do you say to that?" },
       },
       choices = {
-        { text = "The Warchief's own clan deserves the Horde's blood.", next = "BACK", reply = "Spoken like a Frostwolf. Come north, then, and prove it on the ice.", fx = { align = { honor = 1 } } },
+        { text = "The Warchief's own clan deserves the Horde's blood.", next = "BACK", reply = "Then come north and prove it on the ice. The Frostwolves will take your blood, and your sweat with it.", fx = { align = { honor = 1 } } },
         { text = "Every clan must hold its own ground.", next = "BACK", reply = "That is how the clans died before Thrall, one valley at a time. I hope you learn better.", fx = { align = { honor = -1 } } },
         { text = "I'll leave that to the Warchief.", next = "BACK" },
       },
@@ -326,7 +326,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Ambassador?", next = "BACK" } },
     },
     furs = {
-      lines = { { id = "f_default", text = "They are, and I will not take them off. I wear what my clan wears so that every orc who walks through this valley of merchants remembers there is a harder place, and kin who are fighting in it." } },
+      lines = { { id = "f_default", text = "Day and night, and I will not take them off. I wear what my clan wears so that every orc who walks through this valley of merchants remembers there is a harder place, and kin who are fighting in it." } },
       choices = { { text = "Fairly said. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },

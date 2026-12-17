@@ -412,7 +412,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you survive out there?", next = "survive" },
-        { text = "Why keep to the Rogues' Quarter?", next = "quarter" },
+        { text = "What keeps you in the Rogues' Quarter?", next = "quarter" },
         { text = "Tirisfal's game is poor hunting.", next = "hunter", when = { class = "HUNTER" } },
         { text = "What was Agamand Mills like, before?", next = "st_mills" },
         { text = "You flinched when someone shouted just now.", next = "w3_shout" },
@@ -444,7 +444,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "It is, since the plague. The deer are thin, the bats taste of nothing, and half the hounds you'll see have been dead longer than I have. Go south to Silverpine if you want meat that fights back, and mind the worgen while you're about it." } },
+      lines = { { id = "hu_default", text = "Poor since the plague. The deer are thin, the bats taste of nothing, and half the hounds you'll see have been dead longer than I have. Go south to Silverpine if you want meat that fights back, and mind the worgen while you're about it." } },
       choices = { { text = "I'll try Silverpine. Something else.", next = "BACK" } },
     },
     st_mills = {
@@ -526,7 +526,7 @@ P:NPC {
       choices = {
         { text = "There is, and the clasp is broken.", next = "BACK", reply = "Then it's still there, and nobody's taken it into the room with the cages. Thank you, truly; that's a treatise on grave moss, and I'd hate to lose it.", fx = { affinity = 1 } },
         { text = "There's nothing there. The shelf is empty.", next = "BACK", reply = "Is it? You're teasing me, I can tell by the way you said it. I shall assume the volume is safe.", fx = { trait = { witty = 1 } } },
-        { text = "Why don't you just turn round?", next = "x3_behind2" },
+        { text = "Wouldn't it be easier just to turn round?", next = "x3_behind2" },
       },
     },
     x3_behind2 = {
@@ -609,7 +609,7 @@ P:NPC {
       lines = { { id = "tg_t_default", text = "Whether a Gilnean alchemist wrote anything on bone-softening agents before the Greymane Wall went up. The apothecaries want to know, and they want to know by tomorrow, and the index was compiled by a man who could not spell Gilneas." } },
       choices = {
         { text = "Do the apothecaries tell you why they need it?", next = "tg_why" },
-        { text = "I'm an alchemist myself.", next = "BACK", when = { profession = "Alchemy" }, reply = "You'll know how often the old recipes were simply wrong. I find that comforting." },
+        { text = "I'm an alchemist myself.", next = "BACK", when = { profession = "Alchemy" }, reply = "A colleague! Have you noticed how often the old recipes were simply wrong? I find that comforting." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -726,7 +726,7 @@ P:NPC {
       choices = {
         { text = "I'd rather learn the drill properly than look good doing it.", next = "BACK", reply = "Me too. Only the Sergeant wants both, and I've only got the first.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Just look busy when Houser's watching. That's all soldiering is.", next = "BACK", reply = "Don't let him hear you say that. He hears everything, and he shouts.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why did you join the Deathguard?", next = "join" },
+        { text = "How did you come to join the Deathguard?", next = "join" },
         { text = "Is Sergeant Houser as hard as he sounds?", next = "houser" },
         { text = "You drop your guard after each swing.", next = "guard", when = { class = { "WARRIOR", "ROGUE", "PALADIN" } } },
         { text = "How are you finding the training?", next = "tb_training" },
@@ -759,7 +759,7 @@ P:NPC {
       choices = { { text = "A sound plan. Something else.", next = "BACK" } },
     },
     guard = {
-      lines = { { id = "g2_default", text = "Do I? The Sergeant says so too, only he says it with more words in it. If I bring the shield back before I look where the blow landed, would that mend it, do you think?" } },
+      lines = { { id = "g2_default", text = "Do I? That would explain the bruises, and the Sergeant's long speeches. If I bring the shield back before I look where the blow landed, would that mend it, do you think?" } },
       choices = {
         { text = "Yes. Shield first, then look.", next = "BACK", reply = "Shield first, then look. Thank you, I'll say it under my breath until it sticks.", fx = { affinity = 1 } },
         { text = "Ask your sergeant, not me.", next = "BACK", reply = "That's fair, and I will, when he stops for breath." },
@@ -913,7 +913,7 @@ P:NPC {
         { text = "Edward says you were a deserter.", next = "ydesert" },
         { text = "What will you do when you stop fighting?", next = "ystop" },
         { text = "Who's the best fighter Malach ever sent against you?", next = "w3_best" },
-        { text = "Why do you grin when something hits you?", next = "x3_grin" },
+        { text = "You grin whenever something hits you. Doesn't it hurt?", next = "x3_grin" },
         { text = "Do you ever fight just for the love of it?", next = "x3_joy" },
         { text = "Fight well, Tyler.", next = "END" },
       },
@@ -988,7 +988,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens when a student misbehaves?", next = "w3_student" },
-        { text = "Terror keeps a circle safe, I suppose.", next = "BACK", reply = "It does, and I'd never complain of it, though I've been taking notes in a much smaller hand since I started." },
+        { text = "Terror keeps a circle safe, I suppose.", next = "BACK", reply = "I'd never complain of it, though I've been taking notes in a much smaller hand since I started." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1040,7 +1040,7 @@ P:NPC {
         { text = "It didn't hurt. It argued terms, like a lawyer with teeth.", next = "argued", when = { class = "WARLOCK" } },
         { text = "What were you in life?", next = "ylife" },
         { text = "What do you plan to do with your notes?", next = "ynotes" },
-        { text = "Why stand behind the others?", next = "ybehind" },
+        { text = "Is there a reason you stand behind the others?", next = "ybehind" },
         { text = "Is Mistress Pruitt a good teacher?", next = "w3_pruitt" },
         { text = "Mind your notes, Victor.", next = "END" },
       },

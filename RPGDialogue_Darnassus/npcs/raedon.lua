@@ -63,7 +63,7 @@ P:NPC {
         { id = "h_again2", text = "The cloth isn't going anywhere, more's the pity." },
       },
       choices = {
-        { text = "Why does Darnassus need so much cloth?", next = "shortage" },
+        { text = "What does Darnassus need so much cloth for?", next = "shortage" },
         { text = "That's a great deal of cloth.", next = "where" },
         { text = "Why should I give cloth away?", next = "why" },
         { text = "I'm a tailor. I could sew instead of giving.", next = "tailor_r", when = { profession = "Tailoring" } },

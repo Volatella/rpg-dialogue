@@ -138,7 +138,7 @@ P:NPC {
         { id = "c_default", text = "Have you seen it, the abandoned camp south of here? The wildkin went crazy and wrecked just about everything they could get their claws on, crates, tents, the lot, and somebody's insurance won't cover it. I heard one of the survivors is resting at Starfall Village, west of here, and I'm dyin' to know what happened." },
       },
       choices = {
-        { text = "Why not go and ask yourself?", next = "camp_why" },
+        { text = "You wouldn't go and ask yourself?", next = "camp_why" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -306,7 +306,7 @@ P:NPC {
       choices = {
         { text = "Did Seril the swordsmith really smile at you, Meggi?", next = "dd_seril", when = { questDone = TODO_QUEST("Corruption") } },
         { text = "What trouble, Meggi?", next = "trouble" },
-        { text = "Why do you love the wilds so much?", next = "hills" },
+        { text = "What is it about the wilds you love so much?", next = "hills" },
         { text = "I never thought I'd meet a goblin who likes the outdoors.", next = "goblin" },
         { text = "I know the wilds too. I'm a hunter.", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Does anyone in Everlook share your love of the wilds?", next = "w9_share" },

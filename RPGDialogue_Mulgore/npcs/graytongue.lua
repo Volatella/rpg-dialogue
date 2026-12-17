@@ -145,7 +145,7 @@ P:NPC {
       lines = { { id = "r3_default", text = "They win battles, sometimes, and they lose themselves always. The Earth Mother does not punish them, but she stops speaking to them, and a tauren who hears nothing from her goes hollow." } },
       choices = {
         { text = "I'll fight to protect, not for glory.", next = "BACK", reply = "Then the Earth Mother will keep speaking to you, and you will not go hollow. Hold to that, young one, and remember it after your first victory.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Glory gives the young a reason to fight at all.", next = "BACK", reply = "It does, and I will not deny the young their songs. But a reason is not the same as a purpose, and the hollow ones learn that too late.", fx = { align = { honor = -1 } } },
+        { text = "Glory gives the young a reason to fight at all.", next = "BACK", reply = "I will not deny the young their songs. But a reason is not the same as a purpose, and the hollow ones learn that too late.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

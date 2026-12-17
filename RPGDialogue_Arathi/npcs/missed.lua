@@ -53,7 +53,7 @@ P:NPC {
         { id = "w2_help_l", text = "Two deathguards who stand at the gate and do not speak, and a courier who speaks too much. I asked for an assistant with steady hands, and they sent me a ghoul. It eats the samples." },
       },
       choices = {
-        { text = "Why not ask again?", next = "w2_help2" },
+        { text = "You won't ask again?", next = "w2_help2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "What are you working on?", next = "work" },
-        { text = "Why here, on a farm in Arathi?", next = "farm" },
+        { text = "What brought you to a farm in Arathi?", next = "farm" },
         { text = "Your courier rides to Tarren Mill.", next = "courier" },
         { text = "What were you, before the plague?", next = "ybefore" },
         { text = "Do you trust the humans at Refuge Pointe to stay away?", next = "yrefuge" },
@@ -679,7 +679,7 @@ P:NPC {
         { id = "yardeckhandmoishe2", text = "Buy a little stall on the Bay docks and sell grog to sailors, an' never set foot on a deck again. That's the dream, pal. Instead I'm scrubbin' a cannon on a beach full of murlocs and snake-women." },
       },
       choices = {
-        { text = "Why not quit?", next = "yquit" },
+        { text = "Have you thought about quitting?", next = "yquit" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
     q7_scroll2 = {
       lines = { { id = "q7_scroll2_l", text = "One sergeant, on a dare, and he read it on the wall and spent the whole watch asking why the Syndicate always attacked from the same street. Next day we put a barricade there, and the attacks stopped, and he's never bought another." } },
       choices = {
-        { text = "A scroll well spent, I'd say.", next = "BACK", reply = "I said the same. He said once was enough to learn his lesson." },
+        { text = "A scroll well spent, I'd say.", next = "BACK", reply = "I told him so. He said once was enough to learn his lesson." },
         { text = "I'll take a few off your hands.", next = "BACK", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "A customer who reads! Take your pick, and mind the dust." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -1041,7 +1041,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     light = {
-      lines = { { id = "l_default", text = "I do, and I hold to its vows though the Order itself is scattered. A knight needs no grand master to tell him that the weak must be shielded, and there are weak enough along this road.", fx = { learn = { "silver_hand" } } } },
+      lines = { { id = "l_default", text = "Proudly, and I hold to its vows though the Order itself is scattered. A knight needs no grand master to tell him that the weak must be shielded, and there are weak enough along this road.", fx = { learn = { "silver_hand" } } } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },

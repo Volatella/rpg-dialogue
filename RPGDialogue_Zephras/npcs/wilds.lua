@@ -78,7 +78,7 @@ P:NPC {
       },
       choices = {
         { text = "What does it mean to take your shape?", next = "shape" },
-        { text = "Why do you grieve, great spirit?", next = "mate" },
+        { text = "What grieves you, great spirit?", next = "mate" },
         { text = "Do you know where the wind spirits went?", next = "winds" },
         { text = "Who else teaches the shen'dorei druids?", next = "teachers" },
         { text = "Teach me your shape, Urs'endris.", next = "xlearn", when = { class = "DRUID" } },
@@ -260,7 +260,7 @@ P:NPC {
 
     zen_pile1 = {
       lines = {
-        { id = "zen_pile1_1", text = "I do, a mountain of them, because the cult ordered for a congregation it hasn't got any more. Lorthuna wanted every faithful soul in grey, and the faithful have been dying faster than I can cut cloth for them." },
+        { id = "zen_pile1_1", text = "A mountain of them, because the cult ordered for a congregation it hasn't got any more. Lorthuna wanted every faithful soul in grey, and the faithful have been dying faster than I can cut cloth for them." },
       },
       choices = {
         { text = "What will you do with them?", next = "zen_pile2" },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "You survived. Nobody has the right to judge that.", next = "BACK", reply = "Thank you, friend. I'll try to believe you, though some nights I can't.", fx = { affinity = 2, align = { honor = -1 }, trait = { kind = 1 } } },
-        { text = "You clothed them while they killed. That's yours to answer for.", next = "BACK", reply = "It does, and I'll carry it for the rest of my days. Thank you for being honest with me.", fx = { affinity = -2, align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "You clothed them while they killed. That's yours to answer for.", next = "BACK", reply = "I know, and I'll carry it for the rest of my days. Thank you for being honest with me.", fx = { affinity = -2, align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -485,7 +485,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I make a camp of my own?", next = "camp" },
-        { text = "Why are so many young ones leaving the grove?", next = "restless" },
+        { text = "So many young ones are leaving the grove. What's happening?", next = "restless" },
         { text = "What's the road ahead like?", next = "road" },
         { text = "I've made camp in stranger places than this.", next = "xoutsider", when = { ["not"] = { race = "Skyborne" } } },
         { text = "Where's the best spot to camp on this road?", next = "raa_spot1" },
@@ -652,9 +652,9 @@ P:NPC {
     },
     times = {
       big = true,
-      lines = { { id = "ti_default", text = "They are, and it costs me. Feed's dearer every season, and some of the young ones I raise end up carrying riders off the isle for good, which breaks my heart a little each time." } },
+      lines = { { id = "ti_default", text = "Well kept, and it costs me. Feed's dearer every season, and some of the young ones I raise end up carrying riders off the isle for good, which breaks my heart a little each time." } },
       choices = {
-        { text = "Then keep the best ones here. Zephras needs them.", next = "BACK", reply = "Spoken like a true islander. I'll think on it, though my purse won't like it.", fx = { align = { order = 1 } } },
+        { text = "Then keep the best ones here. Zephras needs them.", next = "BACK", reply = "There speaks an islander. I'll think on it, though my purse won't like it.", fx = { align = { order = 1 } } },
         { text = "Let them go. They'll carry our people somewhere new.", next = "BACK", reply = "That's a kinder way to see it, and I'll try. Winds carry them.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -802,7 +802,7 @@ P:NPC {
     },
     peace = {
       big = true,
-      lines = { { id = "pe_default", text = "It is, and that's why I keep at it. Everyone else is choosing between the orders or chasing cultists, and I'd rather sit by the water and feed my neighbours, though some call that hiding." } },
+      lines = { { id = "pe_default", text = "Peaceful, and that's why I keep at it. Everyone else is choosing between the orders or chasing cultists, and I'd rather sit by the water and feed my neighbours, though some call that hiding." } },
       choices = {
         { text = "Feeding people is its own duty. Keep at it.", next = "BACK", reply = "Thank you. I'll tell that to the next Peacekeeper who sneers at my rod.", fx = { align = { order = 1 } } },
         { text = "It is hiding, and the isle needs every hand.", next = "BACK", reply = "Maybe so. But hungry hands don't fight well either.", fx = { align = { order = -1 } } },

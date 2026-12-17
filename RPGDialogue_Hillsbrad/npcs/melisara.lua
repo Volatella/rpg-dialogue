@@ -111,7 +111,7 @@ P:NPC {
         { text = "Who is Sharlindra?", next = "sharlindra" },
         { text = "I can't imagine what it's like, being a banshee.", next = "banshee" },
         { text = "I know what it is to be bound.", next = "bound", when = { race = "Scourge" } },
-        { text = "Why put the ogres' heads on pikes?", next = "w3_pikes" },
+        { text = "What are the ogres' heads on pikes meant to say?", next = "w3_pikes" },
         { text = "What do you make of High Executor Darthalia?", next = "x7_darth" },
         { text = "Can you see Dalaran's barrier from the mountains?", next = "x7_dalaran" },
         { text = "I'll take my leave, Melisara.", next = "END" },

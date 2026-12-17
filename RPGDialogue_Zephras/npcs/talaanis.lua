@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "To the winds, mostly, out of long habit, though the patrons who sheltered us are gone and nobody knows where. The only priests this isle ever knew were Lorthuna's Al'Aketh, so you'll find people wary of the robe, but some of the young have begun asking about Elune, and I won't tell them what to find." } },
       choices = {
-        { text = "Let them find their own faith. That's as it should be.", next = "BACK", reply = "I think so too, though the Council would rather I said otherwise. Let the winds carry them where they will.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let them find their own faith. That's as it should be.", next = "BACK", reply = "As it should be, though the Council would rather I said otherwise. Let the winds carry them where they will.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A people needs a shared faith. Guide them, Elder.", next = "BACK", reply = "A faith handed down by an elder is only obedience, child, and we have had enough of that. I will listen, but I won't lead them.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep the orders apart, then. Both of them.", next = "BACK", reply = "Both of them, yes, and you'll earn no thanks from either. That's how I'll know you're doing it right.", fx = { opinion = { zep_orders = "neutral" }, align = { order = 1 }, affinity = 2 } },
-        { text = "I'll pick a side. Standing between gets you cut.", next = "BACK", reply = "It does, often, but standing between is the only thing keeping this isle in one piece. Think on it, child.", fx = { opinion = { zep_orders = "take_side" }, align = { order = -1 } } },
+        { text = "I'll pick a side. Standing between gets you cut.", next = "BACK", reply = "Often, but standing between is the only thing keeping this isle in one piece. Think on it, child.", fx = { opinion = { zep_orders = "take_side" }, align = { order = -1 } } },
         { text = "Tell me about the Peacekeepers.", next = "peacekeepers" },
       },
     },
@@ -166,7 +166,7 @@ P:NPC {
         { id = "h_again2", text = "Now, while I've the patience for it." },
       },
       choices = {
-        { text = "Why are our people going down to Azeroth?", next = "skywall", when = { race = "Skyborne" } },
+        { text = "What's driving our people down to Azeroth?", next = "skywall", when = { race = "Skyborne" } },
         { text = "Who are the Skyborne?", next = "who", when = { ["not"] = { race = "Skyborne" } } },
         { text = "The two orders don't seem to agree on much.", next = "orders" },
         { text = "What became of the Shal'nan?", next = "shalnan", when = { race = "Skyborne" } },
@@ -343,7 +343,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll guard it.", next = "BACK", reply = "Good, because there are fewer of you every year. Guard it, child, and the winds may yet answer.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Skysight should be shared freely, not guarded.", next = "BACK", reply = "Spoken like a Falorne, and I'll not quarrel with you over it. But skysight given carelessly is skysight lost.", fx = { align = { order = -1 } } },
+        { text = "Skysight should be shared freely, not guarded.", next = "BACK", reply = "A Falorne would say the same, and I'll not quarrel with you over it. But skysight given carelessly is skysight lost.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -392,7 +392,7 @@ P:NPC {
         { id = "rf2_default", text = "The Peacekeepers hold one now who killed one of their own for windstones, a man whose whole family died after they fled Shen'dramar. The law says he hangs, and the law isn't wrong, and I still haven't signed it." },
       },
       choices = {
-        { text = "Spare him. Grief made him what he is.", next = "BACK", reply = "My heart says so, and it's why my pen hasn't moved. Thank you for saying it aloud.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
+        { text = "Spare him. Grief made him what he is.", next = "BACK", reply = "That's why my pen hasn't moved. Thank you for saying it aloud.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
         { text = "Sign it. Mercy for him is cruelty to the Peacekeepers.", next = "BACK", reply = "The Peacekeepers say so, and they are not wrong. I'll sign it, child, when I can bear to.", fx = { opinion = { zep_bandit = "hang" }, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -492,7 +492,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Show our sacred sites the respect you'd want shown to your own dead. That's a beginning, and beginnings are all I ask for." },
     },
     spite = {
-      { id = "sp1", text = "I think you're one more stranger who came to watch our islands drift and stayed to pick through whatever falls. I've met enough of you to know." },
+      { id = "sp1", text = "Another stranger come to watch our islands drift and stay to pick through whatever falls. I've met enough of you to know." },
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think you carry the same hunger that fed Tortheldrin's demons, and I'd not trust it near our children. I'm sorry, child, but I've never been good at lying." },
     },
     _gated = {
@@ -520,7 +520,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "The tauren chieftain, Cairne, has opened his lands in Mulgore to the Windshapers, and I don't know how to thank a man I've never met. I'm told he'd say there's nothing to thank him for, which makes me like him already." } },
     _none = { { id = "tp_none", text = "The Council has many questions and fewer answers, and that's one of the many." } },
     regard = {
-      { id = "rg_1", text = "I think you're honest, {name}, and honest about what you don't know, which is the only kind of honesty I've ever really trusted." },
+      { id = "rg_1", text = "Of everyone who's come asking, {name}, you're the honest one, and honest about what you don't know, which is the only kind of honesty I've ever really trusted." },
       { id = "rg_2", text = "You help both orders without keeping score, and I've watched you do it. Do you know how few people on this isle can say the same?" },
       { id = "rg_kin", when = { race = "Skyborne" }, text = "You're one of ours, child, and you've grown into someone I'd be proud to see on the Council, though I'd never wish the Council on anyone I liked." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect our laws even where they make little sense to someone from below. That costs you something, and I've noticed you pay it without complaint." },

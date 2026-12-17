@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm so sorry, Ealaane.", next = "resaan2", fx = { affinity = 1 } },
-        { text = "Why did nobody stop him?", next = "resaan2" },
+        { text = "Did nobody try to stop him?", next = "resaan2" },
       },
     },
     resaan2 = {
@@ -156,7 +156,7 @@ P:NPC {
         { id = "tw_default", text = "A pair of swords, Eluvi'tor and Eluvi'ana, twins forged together, and both lost for centuries. Their magic would be faint by now, if anyone found them, but even broken they'd be beyond price to our people." },
       },
       choices = {
-        { text = "Treasures like that belong to all your people.", next = "BACK", reply = "They do, and I'd want them in Valanaar, where everyone could see them. Bring them home, if you ever find them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Treasures like that belong to all your people.", next = "BACK", reply = "I'd want them in Valanaar, where everyone could see them. Bring them home, if you ever find them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whoever finds them should keep them. That's the way of things.", next = "BACK", reply = "That's an outsider's way of thinking, and I'll not blame you for it. But to us they'd be a memory, not a prize.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -472,7 +472,7 @@ P:NPC {
         { id = "h_o_side", once = true, when = { gossip = { topic = "zep_orders", stance = { "take_side", "both_proud" } } },
           text = "I hear you've told someone what you think of the orders' quarrel. Do me a kindness and don't repeat it in here, because I've one of each in the corner most nights." },
       },
-      again = { { id = "h_again", text = "Anything else? I've glasses to wipe and a sailor to hush." } },
+      again = { { id = "h_again", text = "I've glasses to wipe and a sailor to hush." } },
       choices = {
         { text = "How is Alvarion doing upstairs?", next = "dd_alvarion", when = { questDone = TODO_QUEST("Blood Tithe") } },
         { text = "Swimmers looks like a man with troubles.", next = "swimmers" },
@@ -682,7 +682,7 @@ P:NPC {
         { id = "cr_default", text = "On Zephras crab is common fare, but on Anvilas and Siroccas it was a treat, and we used to send it out to them by the crate. There are towns out there, Shen'dramar and New Eldre'naar, that I haven't been able to reach in years." },
       },
       choices = {
-        { text = "Why can't you reach them?", next = "crab_cut" },
+        { text = "You can't reach them? Not at all?", next = "crab_cut" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

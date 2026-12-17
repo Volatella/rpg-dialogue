@@ -54,7 +54,7 @@ P:NPC {
       },
     },
     welcomes = {
-      lines = { { id = "welcomes_d", text = "It does, for the High Chieftain's own kin keep it, and he has taught us that a guest is a gift as much as any voucher. Orcs and trolls and even the Forsaken pass through on the road to the Barrens, and every one of them leaves a little different than they came." } },
+      lines = { { id = "welcomes_d", text = "Everyone, for the High Chieftain's own kin keep it, and he has taught us that a guest is a gift as much as any voucher. Orcs and trolls and even the Forsaken pass through on the road to the Barrens, and every one of them leaves a little different than they came." } },
       choices = {
         { text = "Baine Bloodhoof keeps the village?", next = "welcomes_baine" },
         { text = "Even the Forsaken are welcome?", next = "welcomes_dead" },
@@ -69,14 +69,14 @@ P:NPC {
       },
     },
     welcomes_dead = {
-      lines = { { id = "welcomes_dead_d", text = "They are, though the elders watch them closely and so do I. Their sky is always grey, friend, even in full sun, and I cannot read it, which troubles me more than anything they say aloud." } },
+      lines = { { id = "welcomes_dead_d", text = "Even them, though the elders watch them closely and so do I. Their sky is always grey, friend, even in full sun, and I cannot read it, which troubles me more than anything they say aloud." } },
       choices = {
         { text = "Perhaps the grey is only grief.", next = "BACK", reply = "Perhaps. You see more kindly than I do, and I will try to see as you do." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warn = {
-      lines = { { id = "warn_d", text = "They do, if you know how to listen. Storms gather over the Venture Company mine to the east, where the goblins have torn the ground open, and the birds will not fly over the Windfury cliffs at all." } },
+      lines = { { id = "warn_d", text = "If you know how to listen. Storms gather over the Venture Company mine to the east, where the goblins have torn the ground open, and the birds will not fly over the Windfury cliffs at all." } },
       choices = {
         { text = "Storms over the mine?", next = "warn_mine" },
         { text = "Birds avoiding the harpies seems simple enough.", next = "BACK", reply = "It is simple, and that is why I trust it. The sky speaks plainly to those who listen plainly." },

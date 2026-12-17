@@ -77,7 +77,7 @@ P:NPC {
         { id = "gif_default", narr = "His face lights up, and he forgets the scroll he was rolling.", text = "Oh, you mustn't ask a librarian that unless you have an afternoon to spare. But if I must choose, it is an old traveler's account of Lordaeron's northern roads, written before the wars. Every inn, every bridge, every kind of bread. Half those places are gone now." },
       },
       choices = {
-        { text = "Why that book, of all of them?", next = "gi_fav_why" },
+        { text = "Of all your books, that's the one you keep?", next = "gi_fav_why" },
         { text = "Could I read it?", next = "gi_fav_read" },
         { text = "Some books are too precious to lend to just anyone.", next = "gi_fav_guard", fx = { align = { order = 1 } } },
         { text = "A book nobody reads might as well be ash.", next = "gi_fav_share", fx = { align = { order = -1 } } },
@@ -412,8 +412,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're a careful reader, {name}, which is the highest compliment I know how to pay. You take things in properly instead of skimming for the exciting bits." },
-      { id = "rg_2", text = "I think you're good company, the sort I'd invite to supper with Milton if I were brave enough to subject you to him. He'd like you, and he'd lecture you for three hours." },
+      { id = "rg_1", text = "You're a careful reader, {name}, which is the highest compliment I know how to pay. You take things in properly instead of skimming for the exciting bits." },
+      { id = "rg_2", text = "You're good company, the sort I'd invite to supper with Milton if I were brave enough to subject you to him. He'd like you, and he'd lecture you for three hours." },
       { id = "rg_tone", when = { fondness = "tone", tone = "polite" }, text = "You're gentle with old men and old paper, and you'd be amazed how rare that is. I've had customers handle my scrolls like dishrags." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a steadiness in you that I associate with the Cathedral's better priests. I find I can write more neatly when you're in the shop, which is absurd, but true." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I like you, though I'll admit you smell faintly of the Lamb's cellar some days. I'll say no more about it, because you've never once asked me to copy anything I shouldn't." },
@@ -448,7 +448,7 @@ P:NPC {
       { id = "fv_2", text = "Look in on Milton Sheaf at the Library if you pass, and tell him Adair sends his regards and still maintains he's wrong about the Second War dates. It'll make his week." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, and I don't have many. I have Milton, who argues, and Wenna, who's paid, and the cat, who's indifferent, and now you." },
+      { id = "fr_1", text = "Of course, {name}, and I don't have many. I have Milton, who argues, and Wenna, who's paid, and the cat, who's indifferent, and now you." },
       { id = "fr_2", text = "Of course I do. Friends are like good parchment, slow to come by and worth looking after properly, and I mean to look after this one." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a good one, the sort the Light would approve of, if it bothered with scribes. I've written your name in the margin of my prayer book, which I don't do lightly." },
     },

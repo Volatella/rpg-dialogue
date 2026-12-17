@@ -184,7 +184,7 @@ P:NPC {
         { text = "Why do the dead of Valor's Rest not sleep?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What is Valor's Rest?", next = "rest" },
         { text = "What happened at Southwind?", next = "southwind" },
-        { text = "Why does the Circle watch Silithus?", next = "watch" },
+        { text = "Tell me what the Circle watches for in Silithus.", next = "watch" },
         { text = "Who could open the book inside that chitin shell, Layo?", next = "umber", when = { questDone = TODO_QUEST("Hive in the Tower") } },
         { text = "Let me say the words over the dead of Southwind.", next = "priest", when = { class = "PRIEST" } },
         { text = "The land here is wounded. Can it heal?", next = "druid", when = { class = "DRUID" } },
@@ -211,7 +211,7 @@ P:NPC {
       },
     },
     rest_names = {
-      lines = { { id = "rn_default", text = "I do, when there's time. I don't know all their names, which troubles me more than it should; I say what I know over the ones I don't, and hope it counts." } },
+      lines = { { id = "rn_default", text = "When there's time. I don't know all their names, which troubles me more than it should; I say what I know over the ones I don't, and hope it counts." } },
       choices = {
         { text = "It counts, Layo.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -324,7 +324,7 @@ P:NPC {
     },
     x_warlock = {
       lines = {
-        { id = "xwl_default", text = "It does, and I would be lying if I said otherwise, here among graves I have sworn to keep. But you came to Valor's Rest and said it to my face, and I would rather speak with an honest soul-taker than a dishonest priest." },
+        { id = "xwl_default", text = "I would be lying if I said otherwise, here among graves I have sworn to keep. But you came to Valor's Rest and said it to my face, and I would rather speak with an honest soul-taker than a dishonest priest." },
         { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "It does, and I would be lying if I said otherwise, here among graves I have sworn to keep, and you have brought your servant to stand among them too. Still, you came to Valor's Rest and told me plainly, and I would rather speak with an honest warlock and an honest demon than a dishonest priest." },
       },
       choices = {
@@ -337,7 +337,7 @@ P:NPC {
       lines = { { id = "xwe_default", text = "So the Twilight's Hammer would have said of the druids and sentinels they tortured at Southwind. I do not say you are like them, only that the reasoning sounds the same, and I hope you will think on it." } },
       choices = {
         { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give, so thank you for hearing a tired watcher out.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Their reasoning isn't my concern. My enemies are.", next = "BACK", reply = "Every cultist I have met said the same thing, and I hope with all my heart that you are different from them in the end.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Their reasoning isn't my concern. My enemies are.", next = "BACK", reply = "Every cultist I have met reasoned that way, and I hope with all my heart that you are different from them in the end.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "I'm afraid I don't know. Cenarion Hold might; it's down the road, in the heart of the desert, and the moon will light your way there." } },
     regard = {
-      { id = "rg_1", text = "I think you walk carefully among the dead, {name}, and you do not need me to remind you. That is rarer than you might believe, even among my own people." },
+      { id = "rg_1", text = "You walk carefully among the dead, {name}, and you do not need me to remind you. That is rarer than you might believe, even among my own people." },
       { id = "rg_2", text = "You have a gentle way about you, for all the blades you carry. The spirits here are quieter when you come up the road, and I have noticed." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is a brightness in you that the graves seem to lean toward, the way grass leans toward the moon. I would not presume to name it, but I am glad of it." },
       { id = "rg_horde", when = { faction = "Horde" }, text = "You are of the Horde, and still you have honoured the kaldorei dead here as though they were your own. Elune sees that, and so do I." },
@@ -448,7 +448,7 @@ P:NPC {
       { id = "fv_2", text = "If you find anything in Southwind that a druid or a Sentinel once carried, bring it to me rather than to a merchant. Their kin may yet want it." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, and I would be glad to have you beside me on the long nights here. The dead are good company, but they do not answer." },
+      { id = "fr_1", text = "Gladly, {name}, and I would be glad to have you beside me on the long nights here. The dead are good company, but they do not answer." },
       { id = "fr_2", text = "You are my friend, and if you fall in these wastes, I will tend your grave myself and say your name every night after. I hope I never have to keep that promise." },
       { id = "fr_val", when = { fondness = "values" }, text = "We value the same quiet things, you and I: mercy, and memory, and a light step. Friends like that are worth crossing a desert for." },
     },
@@ -564,7 +564,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Robes, a medallion, and the patience to chant at nothing for hours on end, which is more than I ever had. Get the words wrong once and they'll know you, so a rogue had best be a quick study." } },
       choices = {
-        { text = "A good disguise is worth a hundred swords.", next = "BACK", reply = "It is, and if you need help with the chant, I can teach you the first verse, though I always forgot the second.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A good disguise is worth a hundred swords.", next = "BACK", reply = "Worth a hundred, and if you need help with the chant, I can teach you the first verse, though I always forgot the second.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather face them openly than chant for them.", next = "BACK", reply = "Openly? Oh, you're braver than I'll ever be, and I'd only ask you not to mention where you heard about the camp.", fx = { align = { honor = 1 } } },
         { text = "I'll leave the chanting to them.", next = "BACK" },
       },
@@ -621,7 +621,7 @@ P:NPC {
         { text = "A spy would need a good deal to fool the Hammer.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Would the cult want a Horde priest as a recruit, Ortell?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "The Hammer won't be kind if they find you, Ortell.", next = "xwarcl", when = { class = "WARRIOR" } },
-        { text = "Why are you so afraid of being tracked, Ortell?", next = "xhuntcl", when = { class = "HUNTER" } },
+        { text = "What has you so afraid of being tracked, Ortell?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "I'll leave you to your hiding.", next = "END" },
       },
     },
@@ -632,7 +632,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you teach me the words?", next = "or_st_teach" },
-        { text = "Why do the cultists want elementals?", next = "or_st_why" },
+        { text = "What do the cultists want with elementals?", next = "or_st_why" },
         { text = "Use their own stones against them. Summon and slay.", next = "or_st_use", fx = { align = { order = -1 } } },
         { text = "Some doors should stay shut. Smash the stones.", next = "or_st_smash", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -815,7 +815,7 @@ P:NPC {
         { id = "s2", text = "Stars above, don't look at me like that, I've had quite enough of that look from men with knives. I'll talk, I'll talk, only stop looming." },
       },
       fail = {
-        { id = "f1", text = "You'll have to do better, because I've watched what the Hammer does to its own, and nothing you can think of comes close. Fear and I have shared this cave for a long while now." },
+        { id = "f1", text = "Try harder, then, because I've watched what the Hammer does to its own, and nothing you can think of comes close. Fear and I have shared this cave for a long while now." },
         { id = "f2", text = "Oh, go ahead and shout, and bring every cultist in the hills down on the pair of us. I'm frightened of them, friend, and next to them you barely rate." },
       },
     },
@@ -864,7 +864,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "Never heard of it, and I make a point of hearing about everything." } },
     regard = {
-      { id = "rg_1", text = "I think you're the first person in months I haven't wanted to hide from, and I mean that as high praise. I hide from almost everyone." },
+      { id = "rg_1", text = "You're the first person in months I haven't wanted to hide from, and I mean that as high praise. I hide from almost everyone." },
       { id = "rg_2", text = "You're clever, and you know how to keep your mouth shut, which are the two things I value most in this world. Possibly the only two, if I'm honest." },
       { id = "rg_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You're a schemer, aren't you? I can always tell, because I am one, and I'll admit it's rather comforting to have one on my side for a change." },
       { id = "rg_rival", when = { fondness = "rival" }, text = "You've been killing the cultists who hunt me, and I sleep better for every one of them. That seems a fine basis for a friendship, I think." },
@@ -973,7 +973,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Glyphs, mostly, an' stonework that runs deeper than any shaft we've sunk. If the stone remembers who built it, ask it, because Ironforge won't send an army on my say-so." } },
       choices = {
-        { text = "The stone's memory belongs to everyone. I'll share it.", next = "BACK", reply = "Spoken like a true {g:son|daughter} of the mountain, and I'll be glad tae have ye at the dig, because Ironforge needs more like ye.", fx = { align = { honor = 1 } } },
+        { text = "The stone's memory belongs to everyone. I'll share it.", next = "BACK", reply = "Now there's a {g:son|daughter} o' the mountain, an' I'll be glad tae have ye at the dig, because Ironforge needs more like ye.", fx = { align = { honor = 1 } } },
         { text = "If the stone talks, I'll keep what it says to myself.", next = "BACK", reply = "Then ye're no better than the stone itself, friend, and I'll thank ye tae keep at least a wee bit for the League.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1113,7 +1113,7 @@ P:NPC {
         { text = "What happened to Natalia Mar'alith?", next = "natalia" },
         { text = "Brann Bronzebeard doesn't seem to be in camp.", next = "brann" },
         { text = "What are you digging for?", next = "dig" },
-        { text = "Why won't Ironforge send help?", next = "ironforge" },
+        { text = "Is Ironforge sending any help?", next = "ironforge" },
         { text = "There's a monkey in your camp, Rutgar.", next = "monkey" },
         { text = "I'll carry word to Ironforge myself.", next = "dwarf", when = { race = "Dwarf" } },
         { text = "I'd guess the rubbings made little sense.", next = "glyphs", when = { questDone = TODO_QUEST("Glyph Chasing") } },
@@ -1366,7 +1366,7 @@ P:NPC {
         { text = "Those spells she used... I know them.", next = "priest", when = { class = "PRIEST" } },
         { text = "Natalia's magic: was it arcane at all?", next = "x_mage", when = { class = "MAGE" } },
         { text = "That monkey looks like a born thief.", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why do you watch the dragons so closely, Frankal?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "You watch the dragons very closely, Frankal. What have you seen?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What sort of dragons fly over Silithus, Frankal?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "A warrior would stand little chance against a dragon.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Your monkey doesn't seem to like me, Frankal.", next = "xhuntcl", when = { class = "HUNTER" } },

@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "Do the Highborne still trouble the Sisterhood?", next = "op_ask" },
         { text = "I'm ready for my training.", next = "BUSINESS", when = { class = "PRIEST" } },
-        { text = "Why would you teach a priest of the Light?", next = "light", when = { class = "PRIEST", ["not"] = { race = "NightElf" } } },
+        { text = "You'd teach a priest of the Light?", next = "light", when = { class = "PRIEST", ["not"] = { race = "NightElf" } } },
         { text = "What gifts does Elune give her own priests?", next = "gifts", when = { class = "PRIEST", race = "NightElf" } },
         { text = "The Sisterhood must teach more than prayer.", next = "sisterhood" },
         { text = "Elune found me young, Priestess. Why is she so silent now?", next = "xsilence", when = { origin = "nightelf_priestess" } },
@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep praying, and listen better.", next = "BACK", reply = "Good. That is all any of us does, and most of us for longer than you have been alive.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A goddess who never speaks is easy to doubt.", next = "BACK", reply = "It is, and I will not punish you for saying it. Say it to her as well; she has heard worse from me.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
+        { text = "A goddess who never speaks is easy to doubt.", next = "BACK", reply = "Easy, yes, and I will not punish you for saying it. Say it to her as well; she has heard worse from me.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
       },
     },
   },
@@ -465,7 +465,7 @@ P:NPC {
       { id = "am_tone", when = { grudge = "tone" }, text = "Speak softly in the Temple, and remember whose house it is. That will do for a beginning." },
     },
     spite = {
-      { id = "sp1", text = "I think you came here for power and not for faith, and Elune grants the first only to those who seek the second." },
+      { id = "sp1", text = "You came here for power and not for faith, and Elune grants the first only to those who seek the second." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you would bargain with the moon herself if you thought she would pay. She does not, and you will learn it." },
     },
     _gated = {
@@ -561,7 +561,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I do, with all my heart, even those who served darkness, and a shaman is a long way from that." } },
+      lines = { { id = "xdsham_default", text = "With all my heart, even those who served darkness, and a shaman is a long way from that." } },
       choices = {
         { text = "Then I share your hope, Astarii. Every soul matters.", next = "BACK", reply = "Then Elune has another heart beside her in that hope, and I am glad of it. Let us both keep believing.", fx = { align = { light = 1 } } },
         { text = "Some souls are beyond saving.", next = "BACK", reply = "Perhaps some are, but I have not met them yet. I would rather keep hoping than become someone who stops.", fx = { align = { light = -1 } } },
@@ -573,7 +573,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Sit with me some night and count how many come in bleeding; it is very few. Most aren't wounded in any way a prayer can mend. They want to be heard, and once they've been heard, Elune or your Light can do the rest far more easily." } },
       choices = {
         { text = "Then I'll learn to listen before I pray.", next = "BACK", reply = "Already a better healer than most who come here. Listening is half of every cure.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A healer's work is the body, and the rest is for friends.", next = "BACK", reply = "It is, until the friends are gone and only the healer remains. Then the rest falls to you, whether you like it or not.", fx = { align = { light = -1 } } },
+        { text = "A healer's work is the body, and the rest is for friends.", next = "BACK", reply = "Until the friends are gone and only the healer remains. Then the rest falls to you, whether you like it or not.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -581,7 +581,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Mostly the faces of those they couldn't save, and sometimes the faces of those they killed, which troubles them more than they expect. I'd guess you carry a few of each, and you may set them down here if you need to." } },
       choices = {
-        { text = "Every soldier needs mercy, even toward themselves.", next = "BACK", reply = "They do, and it is the hardest mercy to give. Come back when you are ready, and we will start with that.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every soldier needs mercy, even toward themselves.", next = "BACK", reply = "The hardest mercy to give, that one. Come back when you are ready, and we will start with that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are behind me, and I don't look back at them.", next = "BACK", reply = "Then they are following you anyway, paladin, whether you look back or not. Set them down here when you are tired of carrying them.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -590,7 +590,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Often, though they always start by saying they're only passing. Holding the line means seeing what breaks it, and Elune can hear about that as well as anything else, so if you ever want to tell me, I'll listen." } },
       choices = {
-        { text = "Maybe someday. It helps to say it aloud.", next = "BACK", reply = "It does, and I am here whenever you are ready. Elune will listen with me.", fx = { align = { light = 1 } } },
+        { text = "Maybe someday. It helps to say it aloud.", next = "BACK", reply = "I am here whenever you are ready. Elune will listen with me.", fx = { align = { light = 1 } } },
         { text = "What happens on the field stays there.", next = "BACK", reply = "Then it stays out there with you, which is a heavy thing to carry. The door is open if you ever change your mind.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -642,10 +642,10 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I do, because they never chose the corruption that took them, and Elune does not turn away from the lost. Athridas in Dolanaar believes it too, and I would rather stand beside him than beside those who only count the dead." } },
+      lines = { { id = "xdruid_default", text = "I believe it, because they never chose the corruption that took them, and Elune does not turn away from the lost. Athridas in Dolanaar believes it too, and I would rather stand beside him than beside those who only count the dead." } },
       choices = {
         { text = "Then I'll spare any Gnarlpine I can, and help seek a cure.", next = "BACK", reply = "Athridas walks that same path, and I am glad to know you walk it too. Every one you spare is one less ghost in Teldrassil.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A maddened furbolg kills just the same, so I'll do what's needed.", next = "BACK", reply = "It does, and I will not blame you for defending yourself. Only grieve them a little afterward, if you can.", fx = { align = { honor = -1 } } },
+        { text = "A maddened furbolg kills just the same, so I'll do what's needed.", next = "BACK", reply = "I will not blame you for defending yourself. Only grieve them a little afterward, if you can.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -668,7 +668,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and welcome. No soul is too far for Elune to hear, and that includes those who speak with spirits." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm in no hurry tonight." },
+        { id = "h_again", text = "I'm in no hurry tonight. Sit with me a while." },
         { id = "h_again2", text = "I'm listening, and the moon is listening with me." },
       },
       choices = {
@@ -681,7 +681,7 @@ P:NPC {
         { text = "Why do priestesses distrust the arcane so deeply?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do warriors come to you to talk, Astarii?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do hunters bring their troubles to you as well?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why is listening the most important thing a priest does?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Is listening really the most important thing a priest does?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What do the Sentinels bring you after a battle?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you think the Gnarlpine can still be saved, Astarii?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do you believe all souls can be redeemed, Astarii?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -849,7 +849,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think you've chosen a hurt and called it a tool, and that's the hardest sort to heal because you won't let anyone near it. If you ever want to set it down, come back here, and I'll help however I can." },
+        { id = "xlock_default", text = "A hurt called a tool is the hardest sort to heal, because you won't let anyone near it. If you ever want to set it down, come back here, and I'll help however I can." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think you've chosen a hurt and called it a tool, and the tool is standing beside you, watching me as if I meant to take it away. If you ever want to set it down, come back here without it, and I'll help however I can." },
       },
       choices = {
@@ -936,17 +936,17 @@ P:NPC {
       },
       choices = {
         { text = "The Horde should answer for that.", next = "BACK", reply = "They should, and the Sentinels make them answer every day. I would still rather they stopped cutting.", fx = { align = { honor = 1 }, learn = { "warsong" } } },
-        { text = "Every war has two sets of wounded.", next = "BACK", reply = "It does, and I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
+        { text = "Every war has two sets of wounded.", next = "BACK", reply = "I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ne_mortal = {
       big = true,
       lines = {
-        { id = "nmo_default", text = "It does, and I will tell you exactly how. Before Hyjal, a Sentinel with a bad wound would mend if I only kept her alive, and now I must also keep the fever from her and the years from catching up, and some nights I lose the race." },
+        { id = "nmo_default", text = "Very different, and I will tell you exactly how. Before Hyjal, a Sentinel with a bad wound would mend if I only kept her alive, and now I must also keep the fever from her and the years from catching up, and some nights I lose the race." },
       },
       choices = {
-        { text = "Then every life saved matters more now.", next = "BACK", reply = "It does, and that is what keeps me at this pool when I would rather sleep. Thank you for seeing it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then every life saved matters more now.", next = "BACK", reply = "That is what keeps me at this pool when I would rather sleep. Thank you for seeing it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "We should have kept our immortality, whatever it cost.", next = "BACK", reply = "And let Archimonde have the world? No. I mourn it too, but I would not unmake that choice.", fx = { align = { light = -1 } } },
       },
     },
@@ -1051,7 +1051,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be gentle with it. People deserve that.", next = "BACK", reply = "Thank you, rogue, for that is more than most of your trade would promise. The ones who come to this pool at night are usually carrying something heavy.", fx = { align = { light = 1 } } },
-        { text = "What I learn is mine to use as I please.", next = "BACK", reply = "It is, I suppose, and I cannot stop you. Only remember that the pool watches you as well.", fx = { align = { light = -1 } } },
+        { text = "What I learn is mine to use as I please.", next = "BACK", reply = "I suppose, and I cannot stop you. Only remember that the pool watches you as well.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1258,7 +1258,7 @@ P:NPC {
         { id = "xmage_default", text = "Something about the Highborne and the Well of Eternity, which I've read about until I could recite it, though it all happened so long ago. The priestesses still talk as if Azshara were in the next room, and I'm told one day I'll understand why." },
       },
       choices = {
-        { text = "Listen to them. They lived through it.", next = "BACK", reply = "I do, mostly, though it is hard when they speak of things so long ago. I will try to listen harder.", fx = { align = { order = 1 } } },
+        { text = "Listen to them. They lived through it.", next = "BACK", reply = "Mostly, though it is hard when they speak of things so long ago. I will try to listen harder.", fx = { align = { order = 1 } } },
         { text = "Old fear shouldn't decide what you think, Aquinne.", next = "BACK", reply = "That is what I keep thinking, though I am never brave enough to say it. Perhaps one day I will.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1298,7 +1298,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Once, when I was very young, but I couldn't bear the thought of sleeping for years while the world went on without me. The Sisterhood stays awake, and I think I would rather keep watch than dream." } },
       choices = {
         { text = "The Sisterhood's watch is the more needed duty right now.", next = "BACK", reply = "That is what I keep telling myself, and it helps to hear you say it too. Somebody has to keep the lamps lit while the druids sleep.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Dream holds answers no watch on this side ever will.", next = "BACK", reply = "It does, I am sure, and I would love to hear them someday. But not yet, I think, not yet.", fx = { align = { order = -1 } } },
+        { text = "The Dream holds answers no watch on this side ever will.", next = "BACK", reply = "I am sure of it, and I would love to hear them someday. But not yet, I think, not yet.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1342,7 +1342,7 @@ P:NPC {
         { text = "What's it like, training at the Temple?", next = "training" },
         { text = "We study the Light much the same way.", next = "light", when = { class = "PRIEST", ["not"] = { race = "NightElf" } } },
         { text = "My people lived on islands in the sky.", next = "sky_a", when = { race = "Skyborne" } },
-        { text = "Why do the priestesses disapprove of mages, Aquinne?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Do the priestesses still disapprove of mages, Aquinne?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Would you like a warrior to practice your healing on?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do the animals in the gardens keep you company out here?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Are you frightened of me, Aquinne?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -1413,8 +1413,8 @@ P:NPC {
         { id = "lg_default", text = "Do you really? With old books and a teacher who sighs? That makes me feel much better about the whole thing, and about the Light too, I think." },
       },
       choices = {
-        { text = "Our faiths have more in common than not.", next = "BACK", reply = "I think so too, and it makes me feel less alone in my studies. Thank you for telling me.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Our faiths differ, but our teachers sigh the same way.", next = "BACK", reply = "They do, and perhaps the sighing is the part that matters most. It is nice to know teachers are the same everywhere.", fx = { align = { light = -1 }, trait = { witty = 1 } } },
+        { text = "Our faiths have more in common than not.", next = "BACK", reply = "More than either side admits, I suspect. It makes me feel less alone in my studies, so thank you for telling me.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "Our faiths differ, but our teachers sigh the same way.", next = "BACK", reply = "Perhaps the sighing is the part that matters most. It is nice to know teachers are the same everywhere.", fx = { align = { light = -1 }, trait = { witty = 1 } } },
       },
     },
     ne_books = {
@@ -1480,7 +1480,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Everything that leaves my vault does. Your spirits might not need reasons, but my ledgers do." } },
       choices = {
-        { text = "Good records protect us all, Idriana.", next = "BACK", reply = "They do, and I am glad you see it. Every ledger is a little act of trust.", fx = { align = { order = 1 } } },
+        { text = "Good records protect us all, Idriana.", next = "BACK", reply = "I am glad you see it. Every ledger is a little act of trust.", fx = { align = { order = 1 } } },
         { text = "Reasons are overrated.", next = "BACK", reply = "Not to me, and not to my ledgers either. Please give me a reason anyway, if you can.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1489,7 +1489,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "A few, recorded with as much care as any gold and returned exactly as they were left. I don't ask what they mean to their owners, only that they be kept safe until they're needed." } },
       choices = {
-        { text = "Some relics are sacred, and I'm glad they're kept with care.", next = "BACK", reply = "They are, and they are treated as such in my vault. I am glad you understand.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Some relics are sacred, and I'm glad they're kept with care.", next = "BACK", reply = "In my vault they are treated as such. I am glad you understand.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Relics are trinkets, and I'd sell mine if the price were right.", next = "BACK", reply = "You may, and I will record the sale without complaint. Only do not ask me to approve of it.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1498,7 +1498,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Everything here is guarded, recorded and returned, and the Sentinels outside see to the guarding. Plenty have tried, I'll admit, and not one of them has succeeded." } },
       choices = {
-        { text = "An honest record is the best guard of all.", next = "BACK", reply = "It is, and I am glad you understand it. The ledger has never once lied to me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "An honest record is the best guard of all.", next = "BACK", reply = "The ledger has never once lied to me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Locks are fine, but I trust my own hands more.", next = "BACK", reply = "Most do, until the day their hands are elsewhere. The vault will be here when that day comes.", fx = { align = { order = -1 } } },
         { text = "Thank you.", next = "BACK" },
       },
@@ -1543,7 +1543,7 @@ P:NPC {
       },
       choices = {
         { text = "Agreed. Nothing that whispers goes in your vault.", next = "BACK", reply = "Thank you, because the last one was a very long night. Our accounts will stay friendly.", fx = { align = { order = 1 } } },
-        { text = "What I store is my business, banker.", next = "BACK", reply = "It is, until it starts talking to my other customers. Keep it on your person, please.", fx = { align = { order = -1 } } },
+        { text = "What I store is my business, banker.", next = "BACK", reply = "Yours, so long as it doesn't start talking to my other customers. Keep it on your person, please.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1615,7 +1615,7 @@ P:NPC {
         { id = "a2_default", text = "Sealed, labelled and, I'm assured, entirely dead. I don't open the boxes; I only keep the records and the keys." },
       },
       choices = {
-        { text = "Wise policy.", next = "BACK", reply = "It is, and it has served me for centuries. What I do not see, I cannot be blamed for.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "Wise policy.", next = "BACK", reply = "It has served me for centuries. What I do not see, I cannot be blamed for.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "I'd have peeked.", next = "BACK", reply = "Peeked? You would make a very poor banker, and probably a very short-lived one. Some of those boxes are sealed for good reason.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
       },
     },
@@ -1624,7 +1624,7 @@ P:NPC {
         { id = "sto_default", text = "Never, and I intend to keep it that way. The Sentinels walk the gardens day and night, and a thief would have to get past them and then past me." },
       },
       choices = {
-        { text = "The Sentinels are thorough.", next = "BACK", reply = "They are, and I sleep well because of it. They are the best guards in Kalimdor.", fx = { align = { order = 1 }, learn = { "sentinels" } } },
+        { text = "The Sentinels are thorough.", next = "BACK", reply = "I sleep well because of it. They are the best guards in Kalimdor.", fx = { align = { order = 1 }, learn = { "sentinels" } } },
         { text = "Every vault has a weakness.", next = "BACK", reply = "Perhaps, but this one has not found its weakness yet, and I mean to keep it that way. Do not try.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
       },
     },
@@ -1666,14 +1666,14 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Is there more? Ask it quietly." } },
       choices = {
-        { text = "The Temple deserves our reverence.", next = "BACK", reply = "It does, and Elune sees how you keep it.", fx = { align = { light = 1 } } },
+        { text = "The Temple deserves our reverence.", next = "BACK", reply = "Elune sees how you keep it.", fx = { align = { light = 1 } } },
         { text = "The Temple is just a building.", next = "BACK", reply = "Walk softly, or leave.", fx = { align = { light = -1 } } },
         { text = "What do you guard here?", next = "guard" },
         { text = "Who may enter the Temple?", next = "enter" },
         { text = "How does one join the Highguard?", next = "join" },
         { text = "What do you know of the High Priestess?", next = "tyrande" },
         { text = "You've not moved a muscle since I came in.", next = "still" },
-        { text = "Why do the Sisterhood lead, and not the druids?", next = "druids" },
+        { text = "How did the Sisterhood come to lead, and not the druids?", next = "druids" },
         { text = "I serve Elune too, as one of her priests.", next = "priest", when = { class = "PRIEST", race = "NightElf" } },
         { text = "Even a human may pray here?", next = "human", when = { race = "Human" } },
         { text = "What happens here on the night of the full moon?", next = "w_moon" },

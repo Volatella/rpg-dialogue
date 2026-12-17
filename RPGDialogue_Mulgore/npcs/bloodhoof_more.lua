@@ -218,7 +218,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Mind the awl on that bench. What can I tell you?" },
-        { id = "h_again", text = "Anything else? I can talk and sew at the same time." },
+        { id = "h_again", text = "Stay a while if you like. I can talk and sew at the same time." },
         { id = "h_again2", text = "Leather won't mind a little talk, friend." },
       },
       choices = {
@@ -277,7 +277,7 @@ P:NPC {
     ahanu = {
       lines = { { id = "ah_default", text = "A leatherworker in Thunder Bluff who turns my raw hides into finished goods, and I sell them down here. He has the better hands, and I have the better customers, so we both eat." } },
       choices = {
-        { text = "Why not work them yourself?", next = "ah_why" },
+        { text = "You don't work the hides yourself?", next = "ah_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are you looking for?", next = "seeking" },
-        { text = "Why here, among the tauren?", next = "why" },
+        { text = "You chose Bloodhoof over Orgrimmar?", next = "why" },
         { text = "Who is Ur'kyo?", next = "urkyo" },
         { text = "Who is the Forsaken head priestess?", next = "xforsaken", when = { race = "Scourge", class = "PRIEST" } },
         { text = "What's Mulgore like to a troll?", next = "mulgore" },
@@ -576,7 +576,7 @@ P:NPC {
         { text = "Why must outsiders be exalted?", next = "why", when = { race = { "Orc", "Troll", "Scourge" } } },
         { text = "What makes the kodo special?", next = "kodo" },
         { text = "How do you teach a kodo to carry a rider?", next = "train" },
-        { text = "Why are you called Stormsinger?", next = "name" },
+        { text = "Is there a story behind the name Stormsinger?", next = "name" },
         { text = "My family has always ridden kodo.", next = "tauren_family", when = { race = "Tauren" } },
         { text = "Could a kodo be a hunter's companion?", next = "hunter_kodo", when = { class = "HUNTER" } },
         { text = "Would a kodo carry one of the dead?", next = "fk", when = { race = "Scourge" } },
@@ -729,7 +729,7 @@ P:NPC {
           text = "A druid! Please don't change into anything in here, friend; it frightens the cats, and the cats frighten everyone else." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Softly, please, or the cats will wake." },
+        { id = "h_again", text = "Softly, please, if there's more, or the cats will wake." },
         { id = "h_again2", text = "Yes, friend? The swoop is listening, but it won't tell." },
       },
       choices = {

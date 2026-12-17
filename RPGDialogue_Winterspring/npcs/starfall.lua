@@ -92,7 +92,7 @@ P:NPC {
         { text = "Which ruin holds the darkest secret?", next = "kel" },
         { text = "Tell me about Starfall Village.", next = "village" },
         { text = "There must be other ruins up here.", next = "ruins" },
-        { text = "Why give the crystal to Fandral?", next = "crystal", when = { questDone = TODO_QUEST("Remorseful Highborne") } },
+        { text = "The crystal goes to Fandral, not home?", next = "crystal", when = { questDone = TODO_QUEST("Remorseful Highborne") } },
         { text = "Couldn't a mage use the crystal properly?", next = "xmage", when = { class = "MAGE", questDone = TODO_QUEST("Remorseful Highborne") } },
         { text = "The Highborne of Kel'Theril regret what they did. Should we forgive them?", next = "kal_forgive", when = { race = "NightElf", questDone = TODO_QUEST("Remorseful Highborne") } },
         { text = "Our elders don't speak of the Highborne. Why?", next = "kal_silence", when = { race = "NightElf" } },

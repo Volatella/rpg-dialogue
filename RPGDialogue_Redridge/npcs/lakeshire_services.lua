@@ -50,7 +50,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to stable a beast.", next = "BUSINESS", when = { class = "HUNTER" } },
-        { text = "Why have the caravans stopped?", next = "caravans" },
+        { text = "What's stopped the caravans?", next = "caravans" },
         { text = "How do the animals fare, with the orcs so near?", next = "orcs" },
         { text = "What's the strangest beast you've ever stabled?", next = "strange" },
         { text = "You've got a goat eating your hat, Penny.", next = "goat" },
@@ -577,7 +577,7 @@ P:NPC {
     hi_where = {
       lines = { { id = "hiw_default", text = "The slopes east of the lake for goretusk, and Render's Valley for anything bigger, if you don't mind orcs watching you skin it. I keep to the canyon, and the canyon keeps me fed." } },
       choices = {
-        { text = "Why not go into Render's Valley yourself?", next = "hi_render" },
+        { text = "Have you ever been into Render's Valley yourself?", next = "hi_render" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

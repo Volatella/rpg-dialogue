@@ -120,7 +120,7 @@ P:NPC {
     fail = {
       lines = { { id = "f_default", text = "Fewer than ye'd fear an' more than I'd like. The Dragonmaw dinnae hold the road, but they hold the side tunnels, an' a traveller alone at dusk is a gift tae them." } },
       choices = {
-        { text = "Why hasn't the garrison cleared them?", next = "clear" },
+        { text = "Couldn't the garrison clear them out?", next = "clear" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "Sparing a child was right, orc or not.", next = "BACK", reply = "Aye. I'd do it again, an' that worries me less than it should.", fx = { align = { light = 1 } } },
-        { text = "Every orc grows up. That boy will kill dwarves.", next = "BACK", reply = "Rockgar said the same. It's what I think on, some nights.", fx = { align = { light = -1 } } },
+        { text = "Every orc grows up. That boy will kill dwarves.", next = "BACK", reply = "Aye, that's the fear. It's what I think on, some nights.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -423,7 +423,7 @@ P:NPC {
         { id = "x6_supply2_l0", text = "Rats, damp, an' a carter wi' a thirst, in that order, an' nane o' them will own up. I've stopped writin' tae the Magistrate about it, for his clerk writes back the same polite letter every time an' I've three o' them pinned above my bunk." },
       },
       choices = {
-        { text = "Better a short cart than none at all.", next = "BACK", reply = "The Magistrate's clerk says so, near word for word." },
+        { text = "Better a short cart than none at all.", next = "BACK", reply = "Ye sound like the Magistrate's own clerk." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -792,9 +792,9 @@ P:NPC {
         { id = "h_again2", text = "It'll pass the hour, an' it might be my last, so make it a good question." },
       },
       choices = {
-        { text = "Keep to your post and trust the station's orders.", next = "BACK", reply = "I do, an' I'll keep doin' it till the night they come, which is likely tonight.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Keep to your post and trust the station's orders.", next = "BACK", reply = "Till the night they come, which is likely tonight.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If the orcs come, run. No post is worth dying on.", next = "BACK", reply = "Then who'd warn the town, eh? Somebody has tae stand here an' be eaten first.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why are you so sure they'll come?", next = "yzwa_sure" },
+        { text = "How can you be so sure they'll come?", next = "yzwa_sure" },
         { text = "I'm an orc. Should you fear me?", next = "yzwa_orc", when = { race = "Orc" } },
         { text = "What's on Yuttha's tally?", next = "yzwa_tally" },
         { text = "What will be tonight?", next = "tonight" },
@@ -969,7 +969,7 @@ P:NPC {
         { text = "Spread the word freely. Folk deserve to hear the news.", next = "BACK", reply = "That's my thinkin' too, though the Captain's warned me about it twice now.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Any word on the flying machine?", next = "ygan_machine" },
         { text = "I have news from Gnomeregan, of a kind.", next = "ygan_gnome", when = { race = "Gnome" } },
-        { text = "Why do you carry news at all?", next = "ygan_crier" },
+        { text = "Who asked you to carry the news?", next = "ygan_crier" },
         { text = "What's the news from the station?", next = "station" },
         { text = "And from the North Gate?", next = "gate" },
         { text = "I've come from Ironforge, and it stands.", next = "ironforge", when = { race = { "Dwarf", "Gnome" } } },
@@ -1489,7 +1489,7 @@ P:NPC {
         { text = "Dead kings shouldn't rule the living. Let the old laws crumble.", next = "BACK", reply = "Watch yer tongue under their gaze, for stone remembers, an' so do I.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What happened between Bronzebeard and Wildhammer?", next = "ynaa_war" },
         { text = "I'm of Wildhammer blood. Tell me of my thane.", next = "ynaa_wild", when = { race = "Dwarf" } },
-        { text = "Why did you ask for this post?", next = "ynaa_nine" },
+        { text = "Did you ask for this post yourself?", next = "ynaa_nine" },
         { text = "Who are the statues?", next = "who" },
         { text = "What do you guard them from?", next = "from" },
         { text = "Do travellers ever show the statues disrespect?", next = "w2_disrespect" },
@@ -1647,7 +1647,7 @@ P:NPC {
     },
     w2_hours_lunch = {
       lines = {
-        { id = "w2_hours_lunch_l0", text = "It is, an' lunch is worse, for it's whatever Kalmir's shot an' Naarh's cooked, an' Naarh cooks like he's makin' an offerin' tae the stone. Ye've no' lived till ye've eaten boar burnt in reverence." },
+        { id = "w2_hours_lunch_l0", text = "Dreadful, an' lunch is worse, for it's whatever Kalmir's shot an' Naarh's cooked, an' Naarh cooks like he's makin' an offerin' tae the stone. Ye've no' lived till ye've eaten boar burnt in reverence." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1677,7 +1677,7 @@ P:NPC {
     miss = {
       lines = { { id = "m_default", text = "The noise, would ye believe, an' the heat o' the Great Forge on yer face when ye come in from the snow. Out here it's wind an' birdsong, an' a dwarf wasnae made for birdsong." } },
       choices = {
-        { text = "Why were you sent out here?", next = "sent" },
+        { text = "How did you end up posted out here?", next = "sent" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1708,7 +1708,7 @@ P:NPC {
         { id = "yytyr_marry_d", text = "I've the ring already, bought off a Commons jeweller wi' three months' pay. I meant tae ask before I was sent out, but I lost my nerve, an' now I'm stuck under two stone kings wi' a ring an' nae nerve at all." },
       },
       choices = {
-        { text = "Why not ask her by letter?", next = "ytyr_letter" },
+        { text = "Have you thought of asking her by letter?", next = "ytyr_letter" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1837,7 +1837,7 @@ P:NPC {
       choices = {
         { text = "A tracker reports what she finds and lets the captain decide.", next = "BACK", reply = "Aye, that's the right way of it. I read the ground, an' he reads the war.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If you've found the trogg's trail, follow it yourself.", next = "BACK", reply = "An' if I did, there'd be one less tracker an' one well-fed trogg.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why did you leave Dun Morogh's boar for this?", next = "ykal_why" },
+        { text = "You gave up Dun Morogh's boar for this?", next = "ykal_why" },
         { text = "A hunter wants to know the valley's game.", next = "ykal_hunter", when = { class = "HUNTER" } },
         { text = "Have you found anything that wasn't a trogg?", next = "ykal_boot" },
         { text = "What crossed it last night?", next = "last" },
@@ -2211,7 +2211,7 @@ P:NPC {
       },
     },
     back = {
-      lines = { { id = "b_default", text = "I do, an' I remember the ones who dinnae, which is the harder list. It's why I stop them a moment on their way through, for a word costs me nothin' an' it's saved a life or two." } },
+      lines = { { id = "b_default", text = "Aye, an' I remember the ones who dinnae, which is the harder list. It's why I stop them a moment on their way through, for a word costs me nothin' an' it's saved a life or two." } },
       choices = { { text = "It's a good custom. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     trouble = {
@@ -2243,7 +2243,7 @@ P:NPC {
       },
       choices = {
         { text = "Go home. Your son needs his father.", next = "BACK", reply = "Aye, maybe he does. I'll write him tonight, an' see what the pipe says.", fx = { align = { honor = 1 } } },
-        { text = "Stay on the road. The young ones need you more.", next = "BACK", reply = "I tell myself so every mornin'. It's good tae hear somebody agree.", fx = { align = { honor = -1 } } },
+        { text = "Stay on the road. The young ones need you more.", next = "BACK", reply = "Aye, an' that's the thought that keeps me on it. It's good tae hear somebody agree.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

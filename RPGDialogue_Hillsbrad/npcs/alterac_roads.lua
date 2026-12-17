@@ -68,7 +68,7 @@ P:NPC {
     },
     opn_alterac_r_for_sale = {
       lines = {
-        { id = "opn_alterac_r_sale", text = "Spoken like one of mine. I'll pretend that was a jest, and keep a note that it wasn't." },
+        { id = "opn_alterac_r_sale", text = "You'd fit in here. I'll pretend that was a jest, and keep a note that it wasn't." },
       },
       choices = {
         { text = "I had something else on my mind, my lord.", next = "BACK" },
@@ -76,7 +76,7 @@ P:NPC {
     },
     opn_alterac_r_pity = {
       lines = {
-        { id = "opn_alterac_r_pity", text = "They do, and they will not get it. Still, it is pleasant to hear someone say it at Ravenholdt, where we seldom say anything pleasant." },
+        { id = "opn_alterac_r_pity", text = "They will not get it. Still, it is pleasant to hear someone say it at Ravenholdt, where we seldom say anything pleasant." },
       },
       choices = {
         { text = "Can we turn to something else, my lord?", next = "BACK" },
@@ -133,7 +133,7 @@ P:NPC {
     xhcast = {
       big = true,
       lines = {
-        { id = "xhcast_default", text = "They do, a handful of shadow mages who learned just enough in Alterac's better days to be dangerous. They cast from behind their swordsmen, and that is all I need to know of their courage; a spellcaster who struck them first would spare my people a good deal of trouble." },
+        { id = "xhcast_default", text = "A handful of shadow mages who learned just enough in Alterac's better days to be dangerous. They cast from behind their swordsmen, and that is all I need to know of their courage; a spellcaster who struck them first would spare my people a good deal of trouble." },
       },
       choices = {
         { text = "I'll face their casters openly, and let the Syndicate see who came.", next = "BACK", reply = "Then they'll certainly see you, and so will their archers. I hope your announcement is worth what it costs.", fx = { align = { honor = 1 } } },
@@ -207,7 +207,7 @@ P:NPC {
         { text = "Does your house keep this forest, my lord, or only hide in it?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Do the spirits of Alterac speak to your house, my lord?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do the Syndicate keep spellcasters of their own, my lord?", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
-        { text = "Why does the Syndicate trouble you so much?", next = "syndicate" },
+        { text = "What is it about the Syndicate that troubles you?", next = "syndicate" },
         { text = "I can't tell what sort of house this is.", next = "house" },
         { text = "I've walked in shadows a while. Is there a place for me here?", next = "rogue", when = { class = "ROGUE" } },
         { text = "Dalaran sits close to your hills, my lord.", next = "xmage", when = { class = "MAGE" } },
@@ -329,7 +329,7 @@ P:NPC {
     },
     opn_kirintor_r_rebuild = {
       lines = {
-        { id = "opn_kirintor_r_rebuild", text = "It does, though it rarely says so. I'll mention to the Council that one traveller at our walls had sense, and they'll ask your name and then forget it." },
+        { id = "opn_kirintor_r_rebuild", text = "Though the world rarely admits it. I'll mention to the Council that one traveller at our walls had sense, and they'll ask your name and then forget it." },
       },
       choices = {
         { text = "I have another question for you, Archmage.", next = "BACK" },
@@ -427,7 +427,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Some were, and some were never found under the rubble, which troubles me more than I tell my apprentices. Others rose in the Scourge's ranks after Arthas laid siege to the city, and we had to put down our own colleagues with spells meant for lecture halls." } },
       choices = {
         { text = "The fallen deserve the Light's peace, whatever school they followed.", next = "BACK", reply = "Thank you for saying so. A good many of my colleagues would argue it, but I find I agree with you more each year.", fx = { align = { light = 1 } } },
-        { text = "Spells first, prayers after. The dead must be stopped.", next = "BACK", reply = "Spoken like someone who has stood on a wall with the dead coming up it. You're right, of course, though I still say the prayers afterward.", fx = { align = { light = -1 } } },
+        { text = "Spells first, prayers after. The dead must be stopped.", next = "BACK", reply = "You've stood on a wall with the dead coming up it, I think. You're right, of course, though I still say the prayers afterward.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -470,7 +470,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid of the Cenarion Circle, at the edge of Lordaeron. Your people have little love for arcane magic, I know, but you'll find the Kirin Tor more careful with it than the stories say." },
       },
       choices = {
-        { text = "Why was the city sealed so long?", next = "dome" },
+        { text = "What kept the city sealed so long?", next = "dome" },
         { text = "Someone must want Dalaran to stay broken.", next = "enemies" },
         { text = "I studied magic once. Does the Kirin Tor still teach?", next = "teach", when = { class = "MAGE" } },
         { text = "I'm a Forsaken mage. You know what Dalaran did to us.", next = "m_forsaken", when = { class = "MAGE", race = "Scourge" } },
@@ -492,7 +492,7 @@ P:NPC {
     },
     m_forsaken = {
       big = true,
-      lines = { { id = "mf_default", text = "I do, and I sealed the eastern gate with my own hands, so you needn't tell me. We could not save Lordaeron and we dared not let the plague inside, and every mage who died outside these walls is a name I can recite, though I doubt you'll find much comfort in that." } },
+      lines = { { id = "mf_default", text = "I sealed the eastern gate with my own hands, so you needn't tell me. We could not save Lordaeron and we dared not let the plague inside, and every mage who died outside these walls is a name I can recite, though I doubt you'll find much comfort in that." } },
       choices = {
         { text = "I don't forgive it, but I understand it.", next = "BACK", reply = "That's more than I'd have offered in your place. Thank you, and keep your distance all the same.", fx = { align = { light = 1 } } },
         { text = "Then recite mine, when we meet in battle.", next = "BACK", reply = "If it comes to that, I will, and I'll say it properly. I hope it doesn't.", fx = { align = { light = -1 } } },
@@ -616,7 +616,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, mangy hounds starved half to death so they'll bite anything that runs. I've called to them at night with the hunting calls my father taught me, and I think one of them would follow me out if the door were open." },
+        { id = "xhuntcl_default", text = "Wolves, mangy hounds starved half to death so they'll bite anything that runs. I've called to them at night with the hunting calls my father taught me, and I think one of them would follow me out if the door were open." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and your {pet} has a better coat and a fuller belly than any of them. Keep it close when you open my door, because the Syndicate's hounds will smell a free animal and lose their minds." },
       },
       choices = {
@@ -797,7 +797,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Waste them? I use every leaf, and I grind the stems for the next batch. The Society does the grand work in the Undercity with their great vats, but out here a man learns to make a single kingsblood go a very long way." } },
       choices = {
-        { text = "Good. Brew what you like, so long as nothing goes to waste.", next = "BACK", reply = "Spoken like someone who's had to live off these hills. I'll take it as advice, though I've been doing it since before I died.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good. Brew what you like, so long as nothing goes to waste.", next = "BACK", reply = "Waste nothing is the first law of these hills. I'll take it as advice, though I've been doing it since before I died.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your brews poison more than they heal, alchemist.", next = "BACK", reply = "Some of them, certainly, and I'd not pretend otherwise. But my remedies close more wounds than they open, which is more than your claws can say.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else, alchemist.", next = "BACK" },
       },

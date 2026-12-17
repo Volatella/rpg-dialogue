@@ -236,7 +236,7 @@ P:NPC {
         { text = "Did you have a family in Lordaeron?", next = "yfamily" },
         { text = "What do you think of the Red and Blue teams?", next = "yteams" },
         { text = "My people fought the undead too.", next = "BACK", when = { race = "NightElf" }, reply = "I know your Sentinels at Hyjal only from the stories the Lady's guards told. If half of it is true, I'd learn a great deal from watching one of you." },
-        { text = "Why did you choose the sword?", next = "ychoose" },
+        { text = "Who taught you the sword?", next = "ychoose" },
         { text = "What do you do after the recruits leave the yard?", next = "w7_after" },
         { text = "I'll stand clear. Good day.", next = "END" },
       },
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "A bit of competition keeps the soldiers sharp.", next = "BACK", reply = "It does! The Reds are ahead, too.", fx = { align = { order = 1 } } },
-        { text = "Training games are a waste of time.", next = "BACK", reply = "Spoken like someone who's never seen a real fight.", fx = { align = { order = -1 } } },
+        { text = "Training games are a waste of time.", next = "BACK", reply = "You've never seen a real fight, then.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -491,7 +491,7 @@ P:NPC {
         { id = "ycaptainthomas2", text = "One more, and it's not for wagers. I write down every guard who's left the island, by ship or by the marsh, and why, if I know it. The list's grown longer this year than I care to admit." },
       },
       choices = {
-        { text = "Why keep such a list?", next = "ylist" },
+        { text = "What's the list for?", next = "ylist" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -818,7 +818,7 @@ P:NPC {
         { id = "h_default", text = "I fight for Captain Andrews, alongside Jarad and Tark. One of them thinks with his arms and the other thinks too much, and my work is mostly keeping the pair of them pointed at the Blues." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm next up." },
+        { id = "h_again", text = "Quick, I'm next up." },
         { id = "h_again2", text = "Quickly; I'm next in the ring, and if Jarad does something foolish while I'm talking, I'll want to have seen it." },
       },
       choices = {
@@ -876,7 +876,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     better = {
-      lines = { { id = "b_default", text = "It does, because straw doesn't feint and a comrade does. I'd rather take a bruise from Edward today than learn the same lesson from a raptor on the north road." } },
+      lines = { { id = "b_default", text = "Straw doesn't feint and a comrade does. I'd rather take a bruise from Edward today than learn the same lesson from a raptor on the north road." } },
       choices = { { text = "Well put. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xline = {
@@ -965,7 +965,7 @@ P:NPC {
     x7_ships = {
       lines = { { id = "x7_ships_l", text = "That most of them are fishing boats I helped build, and they're sound, and the two warships left from the Admiral's days are not. Their keels are going soft and nobody has the timber to mend them properly." } },
       choices = {
-        { text = "Why not bring timber from Kul Tiras?", next = "x7_ships2" },
+        { text = "Doesn't Kul Tiras send timber any more?", next = "x7_ships2" },
         { text = "Does Theramore need warships now?", next = "x7_ships2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -1001,7 +1001,7 @@ P:NPC {
         { id = "yguardtark1", text = "Apprenticed in the yards by the docks, building the fishing boats. I can tell you where a hull will fail by tapping it, and I can tell you where a guard will fail by watching him walk." },
       },
       choices = {
-        { text = "Why leave the yards?", next = "yleave" },
+        { text = "What took you from the yards to the Guard?", next = "yleave" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1125,7 +1125,7 @@ P:NPC {
     x7_shield = {
       lines = { { id = "x7_shield_l", text = "Forty-one of them are Jarad's, and I know each one. The big one at the top is from the morning he got angry, and the little ones down the rim are from Kahil, who taps it to annoy me." } },
       choices = {
-        { text = "Why not get a new shield?", next = "x7_shield2" },
+        { text = "That shield's seen better days. Ever thought of a new one?", next = "x7_shield2" },
         { text = "You count the dents?", next = "x7_shield2" },
         { text = "Let me ask something else, Edward.", next = "BACK" },
       },
@@ -1224,7 +1224,7 @@ P:NPC {
     },
     w7_hold2 = {
       lines = {
-        { id = "w7_hold2_l1", text = "It is, and that's why I can remember it when Jarad's coming at me like a falling wall. The clever advice goes out of my head in a fight, but 'don't fall over' stays put." },
+        { id = "w7_hold2_l1", text = "Simple's why I can remember it when Jarad's coming at me like a falling wall. The clever advice goes out of my head in a fight, but 'don't fall over' stays put." },
         { id = "w7_hold2_l2", when = { class = { "WARRIOR", "PALADIN" } }, text = "It is, and you'll know why it works. When the shield takes the blow, your knees take it after; bend them, and you stay. Kahil laughs at me, but Kahil's been knocked flat more often than I have." },
       },
       choices = {
@@ -1234,7 +1234,7 @@ P:NPC {
     },
     w7_hold3 = {
       lines = {
-        { id = "w7_hold3_l1", text = "Captain Thomas says the same, and I'm working on it. But my job is to stand, and Kahil's is to win, and that's how we beat the Reds." },
+        { id = "w7_hold3_l1", text = "I'm working on it. But my job is to stand, and Kahil's is to win, and that's how we beat the Reds." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1259,7 +1259,7 @@ P:NPC {
       big = true,
       lines = { { id = "ktj_default", text = "Most of us do, though I won't pretend it's easy. I came over as one of the Admiral's marines, and I stood on the walls when his ships came to burn us out, and I've never decided whether I'm guarding the Lady or guarding against her father's ghost." } },
       choices = {
-        { text = "Your oath was to the Admiral first.", next = "BACK", reply = "It was, and he's dead, and I've had to make my peace with that. Don't make it harder, friend.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
+        { text = "Your oath was to the Admiral first.", next = "BACK", reply = "First, and he's dead, and I've had to make my peace with that. Don't make it harder, friend.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "Your oath is to Theramore now. Hold it.", next = "BACK", reply = "I hold it every watch. Some nights I just hold it a little tighter than others.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1619,7 +1619,7 @@ P:NPC {
       },
     },
     x7_teach2 = {
-      lines = { { id = "x7_teach2_l", text = "Farran says the same: just shoot beside them and let them copy. I tried it once, and the lad next to me hit the barracks roof, so I've been waiting for my nerve to come back." } },
+      lines = { { id = "x7_teach2_l", text = "That's Farran's method: just shoot beside them and let them copy. I tried it once, and the lad next to me hit the barracks roof, so I've been waiting for my nerve to come back." } },
       choices = {
         { text = "One roof isn't a reason to stop.", next = "BACK", reply = "That's fair. I'll try again on a dry day, with the roof well out of range." },
         { text = "Let me take this another way, Lasiter.", next = "BACK" },
@@ -1699,7 +1699,7 @@ P:NPC {
         { text = "What bow do you use?", next = "ybow" },
         { text = "What's the longest shot you've made?", next = "w7_long" },
         { text = "Do you teach the recruits to shoot?", next = "x7_teach" },
-        { text = "Why is there a face painted on your target?", next = "x7_face" },
+        { text = "Whose face is that painted on your target?", next = "x7_face" },
         { text = "I'll leave you to the target.", next = "END" },
       },
     },
@@ -1866,7 +1866,7 @@ P:NPC {
       },
       choices = {
         { text = "That's an unusual name.", next = "name" },
-        { text = "Why does a night elf guard a human mage?", next = "why" },
+        { text = "A night elf guarding a human mage? How did that come about?", next = "why" },
         { text = "Is the Lady in danger?", next = "danger" },
         { text = "Have you known the Lady long?", next = "ylong" },
         { text = "What do you make of Theramore's guards?", next = "yguards" },

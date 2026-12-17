@@ -414,7 +414,7 @@ P:NPC {
         { id = "h_again2", text = "I'm watching the gate while I listen, so don't take it personally." },
       },
       choices = {
-        { text = "Why Tyler over Edward?", next = "tyler" },
+        { text = "You'd back Tyler over Edward?", next = "tyler" },
         { text = "Curthas. You're related to the trainer?", next = "angela" },
         { text = "Have you ever fought down there yourself?", next = "fought" },
         { text = "Footwork wins fights. You're right.", next = "right", when = { class = "WARRIOR" } },
@@ -662,7 +662,7 @@ P:NPC {
         { id = "x3_light_1", text = "Never did, to tell the truth, since a miner spends his life below and only comes up to sleep and argue. Mattie misses it terribly, and she drags me up the lifts once a week to stand in the courtyard and complain about the clouds, so tell me, which are you, the sky or the stone?" },
       },
       choices = {
-        { text = "The stone. It doesn't change on you.", next = "BACK", reply = "Spoken like a Killian. Brom would hand you a pick on the spot.", fx = { trait = { reserved = 1 } } },
+        { text = "The stone. It doesn't change on you.", next = "BACK", reply = "Now that's a Killian answer. Brom would hand you a pick on the spot.", fx = { trait = { reserved = 1 } } },
         { text = "The sky, and the open plains beneath it.", next = "BACK", when = { race = "Tauren" }, reply = "Plains! I've never seen a horizon that wasn't a cave wall or a hedge. You'll have to describe one to Mattie sometime." },
         { text = "The sky. I need air above me.", next = "BACK", reply = "You and Mattie would get on. You can take her up the lifts next week instead of me." },
         { text = "Does Mattie mind that you don't share it?", next = "x3_light2" },
@@ -745,7 +745,7 @@ P:NPC {
     family = {
       lines = { { id = "f_default", text = "Brom teaches the mining and Sarah sells the picks, and I'm the Killian who put his down. Three of us got up out of the ground again, which is fitting enough for a family that spent its whole life under it." } },
       choices = {
-        { text = "Why did you put the pick down?", next = "pick" },
+        { text = "What made you put the pick down?", next = "pick" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -802,7 +802,7 @@ P:NPC {
         { id = "x3_malach_1", text = "Fair, in his way, which is more than I expected of a priest who keeps abominations. He tells us what's coming before it comes, he heals us after with the Forgotten Shadow's blessing, and he's never once sent something through the gate we couldn't beat, though the crowd swears otherwise." },
       },
       choices = {
-        { text = "Why would a priest run a fighting pit?", next = "x3_malach2" },
+        { text = "How does a priest come to run a fighting pit?", next = "x3_malach2" },
         { text = "Fair is rare down here. Something else, Edward.", next = "BACK" },
       },
     },
@@ -890,7 +890,7 @@ P:NPC {
         { text = "How do you and Tyler fight together?", next = "tyler" },
         { text = "What do you make of the crowd?", next = "crowd" },
         { text = "How do you bring down the abomination?", next = "abom", when = { class = { "WARRIOR", "ROGUE", "PALADIN" } } },
-        { text = "Why do you fight in the pit?", next = "ywhy" },
+        { text = "What draws you to fight in the pit?", next = "ywhy" },
         { text = "Who were you before?", next = "ylife" },
         { text = "What do you fear most down there?", next = "yfear" },
         { text = "Have you ever lost a bout on the sand?", next = "w3_lost" },

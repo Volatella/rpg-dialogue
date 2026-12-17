@@ -245,7 +245,7 @@ P:NPC {
     dd_rank = {
       lines = { { id = "dd_rank_default", text = "It is a dangerous thing, and a good one. A soldier the enemy knows is a soldier they fear, and they will send their best against you, so you will either grow stronger or fall, and the clan will honour you either way." } },
       choices = {
-        { text = "Then let them send their best. I'll be waiting in the snow.", next = "BACK", reply = "Spoken like a Frostwolf. Lok'tar, {rank}, and die with honour if you must.", fx = { align = { honor = 1 } } },
+        { text = "Then let them send their best. I'll be waiting in the snow.", next = "BACK", reply = "There speaks a Frostwolf. Lok'tar, {rank}, and die with honour if you must.", fx = { align = { honor = 1 } } },
         { text = "I'd rather they didn't know me. A hidden blade lives longer.", next = "BACK", reply = "That is a rogue's wisdom, and the snow has room for it. But the clan sings of the ones they saw.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Warmaster.", next = "BACK" },
       },
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't trust the Forsaken, Warmaster.", next = "prej", when = { prejudiced = true } },
-        { text = "Why does this valley matter so much?", next = "valley" },
+        { text = "There must be a reason this valley matters so much.", next = "valley" },
         { text = "The Frostwolves must have a strong leader.", next = "drekthar" },
         { text = "What do you make of the Stormpike?", next = "stormpike" },
         { text = "What is this test?", next = "test" },
@@ -417,7 +417,7 @@ P:NPC {
 
     honored = {
       lines = {
-        { id = "ho_default", text = "It does, and it speaks your name with respect. No insignia I hand out can buy that, though I will give you those as well." },
+        { id = "ho_default", text = "With respect, too. No insignia I hand out can buy that, though I will give you those as well." },
       },
       choices = {
         { text = "Lok'tar, Warmaster.", next = "BACK", fx = { affinity = 2 } },

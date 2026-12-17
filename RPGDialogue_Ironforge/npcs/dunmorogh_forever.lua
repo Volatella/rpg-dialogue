@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "A weapon won't give him back his home.", next = "BACK", reply = "No, it willnae, an' I've told him so, but it gives him a reason tae get out o' bed in the mornin', an' that's a start for a lad who's lost everythin'.", fx = { align = { honor = 1 } } },
-        { text = "Good. Let him make the troggs pay.", next = "BACK", reply = "He says the same, near enough, an' I'll no' stop him, but I'd like tae see him build somethin' that isnae meant tae kill, one o' these days.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Good. Let him make the troggs pay.", next = "BACK", reply = "I'll no' stop him, but I'd like tae see him build somethin' that isnae meant tae kill, one o' these days.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -287,7 +287,7 @@ P:NPC {
         { text = "What do you think of Grund?", next = "grund" },
         { text = "Can I help with your shotgun's barrel problem?", next = "xeng", when = { profession = { "Engineering" } } },
         { text = "What do you miss most about Gnomeregan?", next = "w2_miss" },
-        { text = "Why not live in Tinker Town with the other gnomes?", next = "q4_tinker" },
+        { text = "Wouldn't you rather live in Tinker Town with the others?", next = "q4_tinker" },
         { text = "How are you finding life among the dwarves?", next = "q4_dwarves" },
         { text = "Rest well, Gozwin.", next = "END" },
       },
@@ -487,8 +487,8 @@ P:NPC {
         { id = "wc_default", text = "Better than we did, which isnae sayin' much. We left for the Hinterlands after the war an' we liked the sky better than the stone, an' some in Ironforge never forgave us for it." },
       },
       choices = {
-        { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "The King says so, an' he means it, an' I'll drink to it at his table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
-        { text = "Every clan should go its own way.", next = "BACK", reply = "Spoken like a Wildhammer, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
+        { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "Aye, an' I'll drink to it at the King's table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
+        { text = "Every clan should go its own way.", next = "BACK", reply = "Now there's a Wildhammer thought, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -504,7 +504,7 @@ P:NPC {
         { id = "ma_default", text = "Knew him when he was just a prince wi' a loud laugh an' a louder hammer. He calls me an old rockhugger, an' I call him worse, an' we've been friends for longer than either of us admits." },
       },
       choices = {
-        { text = "Why not go see him yourself?", next = "magni_visit" },
+        { text = "Couldn't you go see him yourself?", next = "magni_visit" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

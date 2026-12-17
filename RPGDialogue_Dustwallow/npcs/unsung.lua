@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Very little, because Theramore is small and everyone knows whose boots went where. The real thief is the marsh, which eats through sacks and barrels faster than any pickpocket I've ever caught." } },
       choices = {
         { text = "Then I'll keep my hands honest in your shop.", next = "BACK", reply = "That's all I ask, and you're welcome back any time. The marsh is enough of a thief for one shop.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The marsh steals more than I ever could. Watch the barrels.", next = "BACK", reply = "It does, and I watch the barrels more than I watch the customers. Thank you for the warning, though, I suppose.", fx = { align = { order = -1 } } },
+        { text = "The marsh steals more than I ever could. Watch the barrels.", next = "BACK", reply = "I watch the barrels more than I watch the customers. Thank you for the warning, though, I suppose.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Charity.", next = "BACK" },
       },
     },
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Then the shelves go thin, and folk start counting what they've got left, and the soldiers get short with each other. I try to keep a little back for the families, though I'd never tell the officers that, because they'd only want it for the Guard." } },
       choices = {
         { text = "Families first. You're doing right, Charity.", next = "BACK", reply = "Thank you, dear, it's nice to hear it said. Don't tell the officers, though, I'd never hear the end of it.", fx = { align = { light = 1 } } },
-        { text = "The Guard protects everyone. They should come first.", next = "BACK", reply = "They do, and I keep them stocked, I promise. But the little ones don't stand on walls, and someone has to think of them.", fx = { align = { light = -1 } } },
+        { text = "The Guard protects everyone. They should come first.", next = "BACK", reply = "I keep them stocked, I promise. But the little ones don't stand on walls, and someone has to think of them.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. The Guard needs to know. I'd tell them too.", next = "BACK", reply = "I thought so too, and Captain Vimes was very polite about it. Nobody in my shop burned that inn, I'm sure of it.", fx = { align = { order = 1 } } },
-        { text = "What people buy is their own business, Charity. And what they do after.", next = "BACK", reply = "It is, dear, until an inn burns down and people start dying. I'll tell the Guard whatever they ask, and I'll sleep at night.", fx = { align = { order = -1 } } },
+        { text = "What people buy is their own business, Charity. And what they do after.", next = "BACK", reply = "Their own business, dear, until an inn burns down and people start dying. I'll tell the Guard whatever they ask, and I'll sleep at night.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
         { id = "j_default", text = "Quiet, dear, and I mean that kindly. Lady Jaina keeps the peace with the orcs, and some grumble that it's soft, but I've lived through the war, and I'll take a quiet shop over a brave one any day." },
       },
       choices = {
-        { text = "Peace with the orcs is wise.", next = "BACK", reply = "It is, and I'm glad someone thinks so. Lady Jaina knows what she's doing, whatever the grumblers say.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Peace with the orcs is wise.", next = "BACK", reply = "Oh, I'm glad someone thinks so. Lady Jaina knows what she's doing, whatever the grumblers say.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "The orcs can't be trusted for long.", next = "BACK", reply = "Maybe not, and I'll not pretend I've never worried. But I'd rather trust them a little than fight them a lot.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "Who grumbles?", next = "jaina_grumble" },
       },
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Oil it every night, dry the straps by the fire, and never, ever sleep in it out in the marsh, no matter how tired you are. The Light may keep your spirit clean, friend, but it's never once kept rust off a gorget." } },
       choices = {
         { text = "Discipline every night. Armor is a duty like any other.", next = "BACK", reply = "That's the right attitude, and I wish more of the guard had it. Oil it every night, as I said.", fx = { align = { order = 1 } } },
-        { text = "I'll fight in what I've got and worry about rust later.", next = "BACK", reply = "You'll be worrying about it in a fortnight, friend, I promise. Come back when it squeaks.", fx = { align = { order = -1 } } },
+        { text = "I'll fight in what I've got and worry about rust later.", next = "BACK", reply = "Later comes in about a fortnight out here, friend, I promise. Come back when it squeaks.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -355,7 +355,7 @@ P:NPC {
         { id = "h_again2", text = "Raise your voice; the hammer drowns out quiet ones." },
       },
       choices = {
-        { text = "Good armor honors the smith who makes it.", next = "BACK", reply = "It does, and a smith who forgets that soon finds his name on cracked plate. I'd rather be remembered for the ones that held.", fx = { align = { honor = 1 } } },
+        { text = "Good armor honors the smith who makes it.", next = "BACK", reply = "A smith who forgets that soon finds his name on cracked plate. I'd rather be remembered for the ones that held.", fx = { align = { honor = 1 } } },
         { text = "Armor is armor, whoever makes it.", next = "BACK", reply = "Then buy from someone else.", fx = { align = { honor = -1 } } },
         { text = "Does the marsh treat leather any better than steel?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Let me see your armor.", next = "BUSINESS" },
@@ -364,7 +364,7 @@ P:NPC {
         { text = "Plate or mail for the marsh?", next = "plate" },
         { text = "I'm a smith myself.", next = "smith", when = { profession = "Blacksmithing" } },
         { text = "Do you make anything for those of us in leather, Hans?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why don't mages wear armor in the marsh, Hans?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Mages won't wear armor even in the marsh, Hans?", next = "xmage", when = { class = "MAGE" } },
         { text = "Do you ever forge anything for the faithful, Hans?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "How do I keep my armor sound in this swamp?", next = "xapala", when = { class = "PALADIN" } },
         { text = "How should a warrior choose a shield for this marsh, Hans?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -426,7 +426,7 @@ P:NPC {
       lines = { { id = "ktj_default", text = "I made shields for the Admiral's fleet, and I followed his daughter's ships here because she asked for smiths. When he came with his warships I mended the shields that stood against them, and that's a thing I'll carry to my grave. She was right, and I hate that she was right, and I'll not say more than that." } },
       choices = {
         { text = "She should never have taken the orcs' side.", next = "BACK", reply = "Maybe, and maybe there was no other side worth taking. Either way, the shields got made.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
-        { text = "She was right. That's what matters.", next = "BACK", reply = "It is, and it's cold comfort at night. Mind the rust on your way out.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
+        { text = "She was right. That's what matters.", next = "BACK", reply = "Right, and it's cold comfort at night. Mind the rust on your way out.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -477,7 +477,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I think a good one carries a little of whoever made it. Out in the marsh that counts for more than a sharp edge, and you'd know better than me whether the spirits agree." } },
+      lines = { { id = "xdsham_default", text = "A good one carries a little of whoever made it. Out in the marsh that counts for more than a sharp edge, and you'd know better than me whether the spirits agree." } },
       choices = {
         { text = "A weapon has a spirit. I'll treat mine with respect.", next = "BACK", reply = "Then it'll serve you well, and I'll be glad to have made it. Treat it kindly, and it'll treat you the same.", fx = { align = { order = -1 } } },
         { text = "A weapon is a tool, and a soldier keeps it clean.", next = "BACK", reply = "That's the soldier's way, and I've no quarrel with it. Wipe the marsh off it every night, though, or the edge goes brown in a week.", fx = { align = { order = 1 } } },
@@ -509,7 +509,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Short swords and daggers, mostly, balanced for a quick hand rather than a heavy arm. The marsh's raptors are fast, so a slow blade gets you killed, so I send folk out with something they can trust in the fog." } },
       choices = {
-        { text = "A good blade, used fairly, is worth any price.", next = "BACK", reply = "It is, and I'll sell you one I'm proud of. Feel the balance on this one, and tell me it isn't worth the silver.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A good blade, used fairly, is worth any price.", next = "BACK", reply = "Then I'll sell you one I'm proud of. Feel the balance on this one, and tell me it isn't worth the silver.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The quick strike is all that matters. Fair has no place in fog.", next = "BACK", reply = "That's a rogue's answer, and I'll not argue with it. Quick it is, then, and balanced.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Piter.", next = "BACK" },
       },
@@ -545,7 +545,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Once, a set of iron caps for staves, and the druid who ordered them asked me to forge them without a single sharp edge. I've thought about it often since, a weapon made to keep from killing, and I'm still not sure I understood him." } },
       choices = {
-        { text = "Mercy in steel is still mercy. He was wise.", next = "BACK", reply = "I think so too, now that I've had years to think on it. I'd make him another set gladly.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Mercy in steel is still mercy. He was wise.", next = "BACK", reply = "He was, though it took me years to see it. I'd make him another set gladly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A weapon that won't kill is only a walking stick.", next = "BACK", reply = "I thought so at the time, and I'm not sure I was wrong. Still, he paid well, and he seemed happy.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -558,7 +558,7 @@ P:NPC {
       },
       choices = {
         { text = "You should ask. A smith shares the blame for his blades.", next = "BACK", reply = "Maybe I should, and maybe I will, now you've said it. Hans would agree with you, I think.", fx = { align = { order = 1 } } },
-        { text = "You're right. A blade's a blade, Piter.", next = "BACK", reply = "It is, and I'll not lose sleep over it. Thank you for not judging me, friend.", fx = { align = { order = -1 } } },
+        { text = "You're right. A blade's a blade, Piter.", next = "BACK", reply = "Then I'll not lose sleep over it. Thank you for not judging me, friend.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -630,7 +630,7 @@ P:NPC {
         { id = "hz_default", text = "Never, friend, though one or two have asked through traders at the docks. Lady Jaina keeps the peace with Brackenwall, and I'm glad of it, but peace doesn't mean I arm the people the guard might have to fight next year." },
       },
       choices = {
-        { text = "That seems sensible.", next = "BACK", reply = "I think so too, and so does Lady Jaina. Theramore steel stays in Theramore hands.", fx = { align = { order = 1 } } },
+        { text = "That seems sensible.", next = "BACK", reply = "It keeps us honest. Theramore steel stays in Theramore hands.", fx = { align = { order = 1 } } },
         { text = "Arms sold for peace might keep it.", next = "BACK", reply = "Maybe they would, but I'll not be the one to find out. Let the traders do it, if anyone must.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "Do you think the peace will last?", next = "horde_last" },
       },

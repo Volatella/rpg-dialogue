@@ -108,7 +108,7 @@ P:NPC {
     },
     itself = {
       big = true,
-      lines = { { id = "i_default", text = "It does, {g:sir|madam}, every night, with lamps and a handful of farmers in the Watch's colours. But we are subjects of the crown and we pay its taxes, and a crown that takes and gives nothing is no crown worth the name." } },
+      lines = { { id = "i_default", text = "Darkshire does what it can, {g:sir|madam}, with lamps and a handful of farmers in the Watch's colours. But we are subjects of the crown and we pay its taxes, and a crown that takes and gives nothing is no crown worth the name." } },
       choices = {
         { text = "You're right. The crown owes you its protection.", next = "BACK", reply = "Thank you! Would you put that in writing? I'd attach it to my next letter.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Waiting on nobles won't save anyone. Act yourselves.", next = "BACK", reply = "We do act, but a council can't hold a sword, and I can only write letters.", fx = { align = { order = -1 } } },
@@ -249,7 +249,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "There's always more to tell, though it will probably be about mushrooms." },
-        { id = "h_again", text = "Anything else? I've a basket to sort." },
+        { id = "h_again", text = "I've a basket to sort, but I've ears free." },
         { id = "h_again2", text = "Mushrooms don't mind waiting, so take your time." },
       },
       choices = {
@@ -388,7 +388,7 @@ P:NPC {
         { id = "cal_lan1_1", text = "It's a mining lantern, bought off Kzixx, and it's the only thing I've ever bought from him that was worth the price. Watcher Jan grumbles that it eats oil like a pig eats slops, but out here the light is the whole of the job." },
       },
       choices = {
-        { text = "Why is the light the whole of the job?", next = "cal_lan2" },
+        { text = "The light is the whole of the job?", next = "cal_lan2" },
         { text = "A dwarf would call that a fine lantern.", next = "cal_lan3", when = { race = "Dwarf" } },
         { text = "I had something else on my mind, Callahan.", next = "BACK" },
       },
@@ -444,13 +444,13 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Still here? So am I, and so is the goblin." },
-        { id = "h_again", text = "Anything else? The road's quiet, for now." },
+        { id = "h_again", text = "The road's quiet, for now, so I've time." },
         { id = "h_again2", text = "I'm here until the goblin moves, and the goblin never moves." },
       },
       choices = {
         { text = "A watcher should guard every traveller on the road, rich or poor.", next = "BACK", reply = "Aye, and the poor ones are most of them, these days. Whatever the goblin's customers pay, they get no better guarding than the farmers.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Guard the ones who pay you, and let the rest fend.", next = "BACK", reply = "That's the goblin's way of thinking, not the Watch's. I'll pretend I misheard you, {class}.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why guard the goblin?", next = "goblin" },
+        { text = "You're guarding the goblin?", next = "goblin" },
         { text = "What's on the road north?", next = "road" },
         { text = "Does the Watch pay well?", next = "pay" },
         { text = "That's a long way from town for one watcher.", next = "alone" },
@@ -473,14 +473,14 @@ P:NPC {
       big = true,
       lines = { { id = "p_default", text = "In lamp oil, mostly, and the knowledge that we're keeping Darkshire safe. Some nights that's enough, and some nights I wonder." } },
       choices = {
-        { text = "Keeping folk safe is worth more than coin.", next = "BACK", reply = "It is, most nights. Thank you for reminding me.", fx = { align = { light = 1 } } },
+        { text = "Keeping folk safe is worth more than coin.", next = "BACK", reply = "Most nights. Thank you for reminding me.", fx = { align = { light = 1 } } },
         { text = "Then take the goblin's coin. You've earned it.", next = "BACK", reply = "Maybe I have, but the Commander wouldn't see it that way.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     alone = {
       lines = {
-        { id = "alone_1", text = "It is, and I've told the Commander so. She says the Watch has thirty roads' worth of trouble and a dozen watchers, and that one man who can shout is enough to give the town warning." },
+        { id = "alone_1", text = "Too far, and I've told the Commander so. She says the Watch has thirty roads' worth of trouble and a dozen watchers, and that one man who can shout is enough to give the town warning." },
       },
       choices = {
         { text = "Who hears you shout?", next = "shout" },
@@ -510,7 +510,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the towns should help each other.", next = "BACK", reply = "We'd like to, {class}, but neither one has a watcher to spare.", fx = { align = { light = 1 } } },
-        { text = "Each town must look to its own gate first.", next = "BACK", reply = "The Commander says the same, and she's kept us alive so far.", fx = { align = { light = -1 } } },
+        { text = "Each town must look to its own gate first.", next = "BACK", reply = "That's how the Commander runs Darkshire, and she's kept us alive so far.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -608,9 +608,9 @@ P:NPC {
         { id = "h_again2", text = "You have my ear." },
       },
       choices = {
-        { text = "A watcher should earn a post through service, not favour.", next = "BACK", reply = "Every night I'm stuck trimming lamps, I tell myself so. I'd like to think the Commander sees it the same way.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A watcher should earn a post through service, not favour.", next = "BACK", reply = "It should, and I remind the lamps of it every night I'm stuck trimming them. I'd like to think the Commander agrees.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Flatter the Commander and you'll get the post you want.", next = "BACK", reply = "Oh, I couldn't! Well, I could, but then I'd never know whether I'd earned it, and that would spoil it.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why the western road?", next = "west" },
+        { text = "What's so special about the western road?", next = "west" },
         { text = "How long have you been in the Watch?", next = "long" },
         { text = "You're too young for this.", next = "young" },
         { text = "What's a round in town like?", next = "round" },
@@ -769,7 +769,7 @@ P:NPC {
         { id = "kee_gh1_1", text = "Quiet, mostly, with sheep in the hills and a market on the square every week. The Light shone on it same as anywhere, and you could walk to Raven Hill on a summer evening and back before supper." },
       },
       choices = {
-        { text = "Why was the name changed?", next = "kee_gh2" },
+        { text = "What made them change the name?", next = "kee_gh2" },
         { text = "Hard to picture the sun here.", next = "kee_gh2" },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
@@ -797,11 +797,11 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "My feet ache worse standing than walking, so ask." },
-        { id = "h_again", text = "Anything else?" },
+        { id = "h_again", text = "Keep it short. I'd rather not be talking when something comes up the road." },
         { id = "h_again2", text = "Be quick about it." },
       },
       choices = {
-        { text = "The families deserve the truth about how their dead fell.", next = "BACK", reply = "They do, and I've told it at more doors than I can count. It's never easier, but a lie would rot worse than the bodies.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The families deserve the truth about how their dead fell.", next = "BACK", reply = "I've told it at more doors than I can count. It's never easier, but a lie would rot worse than the bodies.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell grieving folk a kind lie; it costs nothing.", next = "BACK", reply = "It costs plenty, later, when they hear it from someone else. I tried that once, {class}, and never again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's the worst you've seen?", next = "worst" },
         { text = "How many have you lost?", next = "lost" },
@@ -957,7 +957,7 @@ P:NPC {
     },
     moc_orch3 = {
       lines = {
-        { id = "moc_orch3_1", text = "I'd like to think so, and I tell myself so on the long nights. But I've never met a Yorgen in Darkshire, {class}, and I've asked everyone who comes past this gate." },
+        { id = "moc_orch3_1", text = "I'd like to believe it on the long nights. But I've never met a Yorgen in Darkshire, {class}, and I've asked everyone who comes past this gate." },
       },
       choices = {
         { text = "Then keep asking. Something else.", next = "BACK" },
@@ -969,7 +969,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Yes? Sorry, I was counting the trees again, and there's still the right number." },
-        { id = "h_again", text = "Anything else? I'm watching the trees, but I can listen." },
+        { id = "h_again", text = "I'm watching the trees, but I can listen." },
         { id = "h_again2", text = "Did you hear that just now? No? Then carry on, I'm listening." },
       },
       choices = {
@@ -1124,7 +1124,7 @@ P:NPC {
       },
       again = {
         { id = "h_x_again1", text = "Still here? I'm running out of jokes, so I may have to start on the true stories." },
-        { id = "h_again", text = "Anything else? I've got a joke about a ghoul, if you're interested." },
+        { id = "h_again", text = "I've got a joke about a ghoul, if you're interested." },
         { id = "h_again2", text = "All ears, unlike the worgen, who are mostly teeth." },
       },
       choices = {
@@ -1161,7 +1161,7 @@ P:NPC {
       big = true,
       lines = { { id = "m_default", text = "No, it isn't, and I know that better than most. But a laugh keeps a man on his feet, and on his feet is where the Watch needs him." } },
       choices = {
-        { text = "You're right. Laughter has its place.", next = "BACK", reply = "It does, and I'm glad you see it.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "You're right. Laughter has its place.", next = "BACK", reply = "Good. I'm glad somebody sees it.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Discipline keeps a man on his feet, not jokes.", next = "BACK", reply = "Ha. The Commander would like you.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1258,7 +1258,7 @@ P:NPC {
   nodes = {
     har_lamp1 = {
       lines = {
-        { id = "har_lamp1_1", text = "I do, because a lamp is the nearest thing Darkshire has to a candle on an altar. Watcher Jan thinks I'm saying grace over his oil, and I suppose I am, though I'd never tell him so." },
+        { id = "har_lamp1_1", text = "On purpose, because a lamp is the nearest thing Darkshire has to a candle on an altar. Watcher Jan thinks I'm saying grace over his oil, and I suppose I am, though I'd never tell him so." },
       },
       choices = {
         { text = "Is that a prayer you learned in Stormwind?", next = "har_lamp2" },
@@ -1312,7 +1312,7 @@ P:NPC {
         { id = "h_again2", text = "There's time enough, by the Light." },
       },
       choices = {
-        { text = "The Light asks us to fight fair, even against the dead.", next = "BACK", reply = "It does, and I believe it, though the dead don't return the courtesy. We hold to it so we don't become what we fight.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The Light asks us to fight fair, even against the dead.", next = "BACK", reply = "I believe it, though the dead don't return the courtesy. We hold to it so we don't become what we fight.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Against the walking dead, any trick is righteous.", next = "BACK", reply = "Careful, {class}. I've seen men say that and then turn the same tricks on the living, and the Light went quiet for them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Does the Light really walk here?", next = "light" },
         { text = "What do you pray for?", next = "pray" },
@@ -1326,7 +1326,7 @@ P:NPC {
       },
     },
     light = {
-      lines = { { id = "l_default", text = "It does, though you have to look for it. It's in every lamp the Watch lights, and every family that stays when they could leave.", fx = { learn = { "holy_light" } } } },
+      lines = { { id = "l_default", text = "Here and there, though you have to look for it. It's in every lamp the Watch lights, and every family that stays when they could leave.", fx = { learn = { "holy_light" } } } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     pray = {
@@ -1337,7 +1337,7 @@ P:NPC {
       big = true,
       lines = { { id = "w_default", text = "No, but they steady the hand that holds the sword, and that's a start. A man who believes he's not alone fights harder than one who thinks he is." } },
       choices = {
-        { text = "That's true. Faith gives strength.", next = "BACK", reply = "It does, {class}. The Light keep you.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "That's true. Faith gives strength.", next = "BACK", reply = "Strength enough, {class}. The Light keep you.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Steel stops worgen. Prayer's just comfort.", next = "BACK", reply = "Both, I think. I'll pray for you anyway.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1455,7 +1455,7 @@ P:NPC {
       choices = {
         { text = "Keep the tally true, even when the count of the lost is shameful.", next = "BACK", reply = "It's the only thing I've got that tells the truth about this crossroads. I'd sooner write a hard number than a kind one.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Round the losses down; Stormwind needn't know how bad it is.", next = "BACK", reply = "And then Stormwind sends no help, because the book says we don't need it. No, the tally stays honest, {class}.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why keep a tally of travellers?", next = "tally" },
+        { text = "What's the tally of travellers for?", next = "tally" },
         { text = "Which road is the worst?", next = "worst" },
         { text = "This is a lonely post for one watcher.", next = "lonely" },
         { text = "I'm bound for Raven Hill, for Jitters.", next = "jitters", when = { questActive = TODO_QUEST("Raven Hill") } },
@@ -1622,7 +1622,7 @@ P:NPC {
     },
     jan_tal1 = {
       lines = {
-        { id = "jan_tal1_1", text = "It does, and the Scarlet Raven smells of burnt mutton for a week after. Smitts complains, but he's the first to light a tallow candle in his window when the wagon's late, so I don't listen to him." },
+        { id = "jan_tal1_1", text = "Like a dead sheep, and the Scarlet Raven smells of burnt mutton for a week after. Smitts complains, but he's the first to light a tallow candle in his window when the wagon's late, so I don't listen to him." },
       },
       choices = {
         { text = "Is the wagon often late?", next = "jan_tal2" },
@@ -1640,7 +1640,7 @@ P:NPC {
     },
     jan_tal3 = {
       lines = {
-        { id = "jan_tal3_1", text = "It does, so the drivers say, but a gnoll wants your horse and a Defias wants your cargo, and it's the cargo I care about. As long as the oil gets here, I'll leave the horses to the Lakeshire folk to worry over." },
+        { id = "jan_tal3_1", text = "So the drivers say, but a gnoll wants your horse and a Defias wants your cargo, and it's the cargo I care about. As long as the oil gets here, I'll leave the horses to the Lakeshire folk to worry over." },
       },
       choices = {
         { text = "Fair enough. Something else, Jan.", next = "BACK" },
@@ -1652,7 +1652,7 @@ P:NPC {
         { id = "hello_2", when = { timeOfDay = "night" }, text = "Watcher Jan, Night Watch. Forty-one lamps in Darkshire, and every one of them's lit tonight, which is the only report I ever want to give the Commander." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? I've the inn side still to fill." },
+        { id = "hello_again1", text = "I've the inn side still to fill, so walk with me." },
         { id = "hello_again2", text = "Hold the lamp steady while I fill it. I can pour and listen." },
         { id = "hello_again3", text = "Yes? Hold this can a moment, if you would." },
       },
@@ -1798,7 +1798,7 @@ P:NPC {
     },
     pet_smith1 = {
       lines = {
-        { id = "pet_smith1_1", text = "It does, and Gavin and Morg are the only folk in town who leave their forge lit all night. A lit forge is a fine thing for the line, because anything that comes close to it shows up black against the glow." },
+        { id = "pet_smith1_1", text = "Right on it, and Gavin and Morg are the only folk in town who leave their forge lit all night. A lit forge is a fine thing for the line, because anything that comes close to it shows up black against the glow." },
       },
       choices = {
         { text = "They keep it lit on purpose, then?", next = "pet_smith2" },
@@ -1875,7 +1875,7 @@ P:NPC {
     },
     print = {
       lines = {
-        { id = "print_1", text = "It is, and a big one, and you've noticed it's deeper at the toe. That means it was leaning forward, looking at something, and the only thing in front of that fence is the inn's back door." },
+        { id = "print_1", text = "A big one, and you've noticed it's deeper at the toe. That means it was leaning forward, looking at something, and the only thing in front of that fence is the inn's back door." },
       },
       choices = {
         { text = "Tell the innkeeper to bar it. Something else.", next = "BACK" },
@@ -1938,7 +1938,7 @@ P:NPC {
   nodes = {
     buk_gn1 = {
       lines = {
-        { id = "buk_gn1_1", text = "They do, and they never send the council a bill, which is just as well, because the council would only argue about it. Morg does the heavy work and Gavin does the fine work, and between them they've kept the Watch in steel two years past when it should have run out." },
+        { id = "buk_gn1_1", text = "Hard, and they never send the council a bill, which is just as well, because the council would only argue about it. Morg does the heavy work and Gavin does the fine work, and between them they've kept the Watch in steel two years past when it should have run out." },
       },
       choices = {
         { text = "Where do they get the iron?", next = "buk_gn2" },
@@ -1956,7 +1956,7 @@ P:NPC {
     },
     buk_gn3 = {
       lines = {
-        { id = "buk_gn3_1", text = "Dodds says so, every time he refuses one, and it's the one time I can't argue with him. A man fighting with his own plough blade fights harder, I've noticed, even if he doesn't say why." },
+        { id = "buk_gn3_1", text = "Fitting enough. A man fighting with his own plough blade fights harder, I've noticed, even if he doesn't say why." },
       },
       choices = {
         { text = "I'd like to talk about something else, then.", next = "BACK" },
@@ -2143,7 +2143,7 @@ P:NPC {
         { id = "kel_ord1_1", text = "The Commander wrote seven and I proposed the other two, which she accepted after some discussion. The eighth is about keeping the lamps trimmed and the ninth is about reporting to the hall by name, and both were mine." },
       },
       choices = {
-        { text = "Why report by name?", next = "kel_ord2" },
+        { text = "Everyone has to report by name?", next = "kel_ord2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2381,7 +2381,7 @@ P:NPC {
       },
       choices = {
         { text = "Then listening is part of the watch. Keep at it.", next = "BACK", reply = "The Commander told me the same, in fewer words. I do my best.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Folk have a right to their own business.", next = "BACK", reply = "They do, friend, right up to the edge of town. Past that it's ours.", fx = { align = { order = -1 } } },
+        { text = "Folk have a right to their own business.", next = "BACK", reply = "Right up to the edge of town, friend. Past that it's ours.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2468,7 +2468,7 @@ P:NPC {
     },
     wol_carry3 = {
       lines = {
-        { id = "wol_carry3_1", text = "It does, and I keep it in my coat so it's never far. When the day comes, I mean to walk every one of them back to the rows myself, and anyone who'll help me carry is welcome." },
+        { id = "wol_carry3_1", text = "Heavier every month, and I keep it in my coat so it's never far. When the day comes, I mean to walk every one of them back to the rows myself, and anyone who'll help me carry is welcome." },
       },
       choices = {
         { text = "I'd carry with you. Something else.", next = "BACK" },
@@ -2664,7 +2664,7 @@ P:NPC {
         { id = "hello_2", when = { class = "HUNTER", race = "Dwarf" }, text = "Avette Fellwood, bowyer. You'll be a rifle {g:man|woman}, coming from Ironforge, but powder goes damp in Duskwood and a bowstring only wants waxing, so think on it." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? I've a stave in the steam that won't wait long." },
+        { id = "hello_again1", text = "I've a stave in the steam that won't wait long." },
         { id = "hello_again2", text = "This string wants waxing, and I can talk while I do it." },
         { id = "hello_again3", text = "Mind if I keep stringing? This bow's half done and the hunters want it by dusk." },
       },
@@ -2802,7 +2802,7 @@ P:NPC {
     },
     loh_say3 = {
       lines = {
-        { id = "loh_say3_1", text = "I tell myself so, and it's even true, because a grey cloak doesn't show you up against the trees. I still keep one bolt of good red in the back for a wedding, in case anyone in Darkshire ever has one again." },
+        { id = "loh_say3_1", text = "Practical, and it's even true, because a grey cloak doesn't show you up against the trees. I still keep one bolt of good red in the back for a wedding, in case anyone in Darkshire ever has one again." },
       },
       choices = {
         { text = "I hope you sell it soon. Something else.", next = "BACK" },
@@ -2836,7 +2836,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes? Ask, and I promise not to say a word about the stars, unlike the rest of my family." },
       },
       choices = {
-        { text = "A merchant should say when the cloth is mildewed.", next = "BACK", reply = "I do, and it costs me sales, but in this damp a hidden spot is a ruined cloak by spring. Better I lose the coin than the customer.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A merchant should say when the cloth is mildewed.", next = "BACK", reply = "Always, and it costs me sales, but in this damp a hidden spot is a ruined cloak by spring. Better I lose the coin than the customer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Fold the mildew inside and nobody finds it till they're home.", next = "BACK", reply = "And then they'd come back to the house of Eva and blame the stars for it. No, thank you; I've enough of the stars.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "You don't read the stars yourself?", next = "stars" },
@@ -3005,7 +3005,7 @@ P:NPC {
         { text = "Even out here, a trader's word should be good.", next = "BACK", reply = "Out here it's the only thing that is good, pal, 'cause the neighbours sure ain't. My word's my best stock, and I keep it polished.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the dead's belongings; they won't miss them.", next = "BACK", reply = "Whoa, whoa, I'm a vial man, not a grave robber, and the Watch would have my ears. Though I'll admit the overhead would be very low.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
-        { text = "Why set up shop in Raven Hill, of all places?", next = "why" },
+        { text = "Raven Hill, of all places, for a shop?", next = "why" },
         { text = "Aren't you afraid of the dead out there?", next = "afraid" },
         { text = "You're profiting from a dead village.", next = "profit" },
         { text = "Who buys vials out here?", next = "who", when = { profession = "Alchemy" } },
@@ -3298,7 +3298,7 @@ P:NPC {
       choices = {
         { text = "What do you write about?", next = "write" },
         { text = "What's it like, living beside the gryphons?", next = "gryphons" },
-        { text = "Why do you stay in Duskwood?", next = "stay" },
+        { text = "Have you never thought of leaving Duskwood?", next = "stay" },
         { text = "Tell me about your neighbours.", next = "neighbours" },
         { text = "Verses are no use against the dead.", next = "use" },
         { text = "What was Darkshire like before the dark?", next = "before" },
@@ -3459,7 +3459,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the star-glass.", next = "glass" },
-        { text = "Why would gnomes settle in Darkshire?", next = "why" },
+        { text = "What brought gnomes to settle in Darkshire?", next = "why" },
         { text = "What are you three arguing about?", next = "argue" },
         { text = "How do you know Viktori?", next = "viktori" },
         { text = "Stargazing is a strange hobby for a cursed town.", next = "hobby" },

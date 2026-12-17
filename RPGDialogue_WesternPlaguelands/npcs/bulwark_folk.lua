@@ -38,7 +38,7 @@ P:NPC {
     hs_stones = {
       lines = { { id = "hss_1", text = "Garush take de stones, mon, an' Hasana take de tokens Garush give you for dem. Every Scourge minion carry a little stone of its master's will, an' the Dawn want every last one broke." } },
       choices = {
-        { text = "Why do the stones matter so much?", next = "hs_stones2" },
+        { text = "Do the stones really matter that much?", next = "hs_stones2" },
         { text = "I'm Darkspear too. Do you miss the Echo Isles?", next = "hs_isles", when = { race = "Troll" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -97,7 +97,7 @@ P:NPC {
         { text = "The Dawn's friends should pay what's fair, nothing more.", next = "BACK", reply = "Dat be de way, mon. The Dawn don't run on greed, it run on scourgestones and good hearts.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the newcomers extra. They'll never know the difference.", next = "BACK", reply = "Ha! Hasana would know, mon, and de loa be watchin' de ledger too.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your stores.", next = "BUSINESS" },
-        { text = "Why does a troll serve the Argent Dawn?", next = "why" },
+        { text = "What drew a troll to the Argent Dawn?", next = "why" },
         { text = "How do the Forsaken treat the Dawn here?", next = "forsaken" },
         { text = "Tell me about these mantles.", next = "mantles", when = { reputation = { faction = "Argent Dawn", min = "honored" } } },
         { text = "Which of your wares sells best?", next = "wares" },
@@ -207,7 +207,7 @@ P:NPC {
   nodes = {
 
     bd_land = {
-      lines = { { id = "bdl_1", text = "It is, and I knelt to touch it my first morning here and my hand came away cold. The plague did not only take the people of this land, {class}; it went into the soil, and the soil remembers." } },
+      lines = { { id = "bdl_1", text = "Grey and cold. I knelt to touch it my first morning here and my hand came away cold. The plague did not only take the people of this land, {class}; it went into the soil, and the soil remembers." } },
       choices = {
         { text = "Can the land ever heal?", next = "bd_land2" },
         { text = "What do you hunt, in a land like this?", next = "bd_hunt" },
@@ -269,7 +269,7 @@ P:NPC {
       again = { { id = "h_again", text = "Something more? I have a little time yet." } },
       choices = {
         { text = "The road to Hearthglen should be clearer now.", next = "dd_scarlet", when = { killed = { name = "Scarlet", min = 25 } } },
-        { text = "Why does a tauren care about Scarlet weapons?", next = "why" },
+        { text = "I'd not expect a tauren to care about Scarlet weapons.", next = "why" },
         { text = "How do the Forsaken treat you here?", next = "forsaken" },
         { text = "Do you miss Mulgore?", next = "mulgore" },
         { text = "How will you get into Hearthglen?", next = "hearthglen" },
@@ -394,7 +394,7 @@ P:NPC {
         { text = "Sell the plagued hides. The Forsaken won't mind the rot.", next = "BACK", reply = "Hah! They might not, but the orcs who buy from me would, and I'd deserve their axes.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your wares.", next = "BUSINESS" },
         { text = "How's trade at the Bulwark?", next = "trade" },
-        { text = "Why would an orc come here?", next = "why" },
+        { text = "An orc, out here among the Forsaken?", next = "why" },
         { text = "What do you think of the Forsaken?", next = "forsaken" },
         { text = "Who else holds the Bulwark with you?", next = "wall" },
         { text = "You must see everything that crosses east.", next = "east" },
@@ -461,8 +461,8 @@ P:NPC {
       big = true,
       lines = { { id = "fst_default", text = "Some days. A warrior wants to know what drives the one standing next to him, and with them I can't tell, but they hold the wall, so I hold my tongue." } },
       choices = {
-        { text = "They hold the wall. That's all that matters.", next = "BACK", reply = "It is, for now, and that's enough for a grunt like me. I'll keep my tongue held.", fx = { align = { honor = -1 } } },
-        { text = "A comrade's heart matters as much as his blade.", next = "BACK", reply = "It does, and that's what keeps me up at night. Still, they hold, and I'll hold with them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They hold the wall. That's all that matters.", next = "BACK", reply = "For now, and that's enough for a grunt like me. I'll keep my tongue held.", fx = { align = { honor = -1 } } },
+        { text = "A comrade's heart matters as much as his blade.", next = "BACK", reply = "That's what keeps me up at night. Still, they hold, and I'll hold with them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -566,7 +566,7 @@ P:NPC {
       },
     },
     lv_cr_stairs = {
-      lines = { { id = "lvcrstairs_default", text = "It is, in the Gallows' End, and the Forsaken tramp up and down it every night without a thought. The third step still creaks, because I never did fix it, and every time I hear it I think of the living Mickey, leaving a job half done." } },
+      lines = { { id = "lvcrstairs_default", text = "In the Gallows' End, and the Forsaken tramp up and down it every night without a thought. The third step still creaks, because I never did fix it, and every time I hear it I think of the living Mickey, leaving a job half done." } },
       choices = {
         { text = "Maybe you'll fix it one day.", next = "BACK", reply = "Maybe. Time is the one thing dying gave me plenty of.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -607,7 +607,7 @@ P:NPC {
         { id = "x3_enemy2_1", text = "The betrayal and the smugness of it, both. The Scourge want me dead, but the Crusade want me dead and grateful, so you tell me, since you're the one carrying the barrel: is this revenge, or is it war?" },
       },
       choices = {
-        { text = "It's war. Their timber feeds their pyres.", next = "BACK", reply = "Spoken like a soldier, and I'll tell Garush you said so. He likes it when the living sound like they mean it.", fx = { align = { honor = 1 } } },
+        { text = "It's war. Their timber feeds their pyres.", next = "BACK", reply = "A soldier's answer, and I'll tell Garush you said so. He likes it when the living sound like they mean it.", fx = { align = { honor = 1 } } },
         { text = "It's revenge, and that suits me fine.", next = "BACK", reply = "Honest, at least. I don't need it dressed up in banners any more than you do.", fx = { align = { honor = -1 } } },
         { text = "I'd rather not choose. Let's talk of other things.", next = "BACK" },
       },
@@ -617,7 +617,7 @@ P:NPC {
         { id = "x3_mill_1", text = "Lumberjacks with axes, mostly, who look at every Forsaken as a log they haven't split yet. Get the barrel up high, in the rafters if you can, because termites work downward and the main beams are where the weight sits." },
       },
       choices = {
-        { text = "Why not just burn the mill down instead?", next = "x3_mill2" },
+        { text = "Wouldn't burning the mill be quicker?", next = "x3_mill2" },
         { text = "Rafters are a rogue's home. Leave it to me.", next = "BACK", when = { class = "ROGUE" }, reply = "I hoped to hear it, and if you're quiet about it, they'll never know who to blame." },
         { text = "Rafters, not cellars. I'll remember. Anything else?", next = "BACK" },
       },

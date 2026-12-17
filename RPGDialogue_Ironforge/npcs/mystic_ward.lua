@@ -384,7 +384,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the sick gnomes.", next = "work_gnomes" },
-        { text = "Why help druids in Azshara?", next = "work_druids", when = { minLevel = 50 } },
+        { text = "You'd help druids in Azshara?", next = "work_druids", when = { minLevel = 50 } },
         { text = "My blade does more good than my prayers.", next = "BACK", reply = "Maybe it does. In my experience, though, a blade an' a prayer together beat either one alone, an' I've buried enough folk tae know.", fx = { align = { light = -1 } } },
         { text = "I'll take whatever work the Light sets before me.", next = "BACK", reply = "Then ye'll never be idle, for the Light's never once run short o' work in this city.", fx = { align = { light = 1 }, affinity = 1 } },
       },
@@ -509,7 +509,7 @@ P:NPC {
       choices = {
         { text = "The Light came from outside. The earth was always ours.", next = "BACK", reply = "Aye, it was. But the Light's made itself at home here, an' I'd like tae think the earth doesnae mind sharin'.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "There's room in the mountain for both.", next = "BACK", reply = "There is. Say it louder, if ye would, for half my priests need tae hear it more than I do.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Why are your priests so angry?", next = "shaman_angry" },
+        { text = "What has your priests so angry?", next = "shaman_angry" },
       },
     },
     shaman_angry = {
@@ -572,7 +572,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I think ye've a good heart, {name}, an' a steady one, which is a fine combination in a world that's lost its footin'. Ye'd make a grand priest, if ye ever tire o' whatever ye're doin'." },
-      { id = "rg_2", text = "I think ye're the sort the Light likes tae work through, though ye might no' always feel it. I've seen it in the way ye treat folk who cannae do anythin' for ye." },
+      { id = "rg_2", text = "Ye're the sort the Light likes tae work through, though ye might no' always feel it. I've seen it in the way ye treat folk who cannae do anythin' for ye." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "Ye've done good in this city that nobody asked ye tae do, an' half o' it came back tae me through confession. Folk are grateful, {name}, even when they're too proud tae say it." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light shines on ye like the sun on a good seam o' gold, an' I've been minin' for it all my life. It does an old priest good tae see it so plain." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "There's a shadow about ye, an' I'll no' pretend I cannae see it. But the Light's no' given up on ye, an' neither have I, for I've seen deeper darkness come round." },
@@ -608,7 +608,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "Aye, an' a dear one, {name}. A priest has a great many folk he prays for, an' very few he prays wi', an' ye're one o' those." },
-      { id = "fr_2", text = "I do, an' gladly, for ye've a kind heart an' a strong arm, an' I've nae better wish for any friend. My door's always open tae ye, day or night." },
+      { id = "fr_2", text = "Gladly, for ye've a kind heart an' a strong arm, an' I've nae better wish for any friend. My door's always open tae ye, day or night." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend an' kin in the Light, which is the dearest bond I know. When I'm gone, I'd like tae think ye'll say a prayer for this old dwarf now an' then." },
     },
     never_told = {
@@ -645,7 +645,7 @@ P:NPC {
       { id = "am_val", when = { grudge = "values" }, text = "Spend an afternoon in the infirmary helpin' the gnomes. Ye'll learn more about the Light there than in any sermon o' mine." },
     },
     spite = {
-      { id = "sp_1", text = "I think ye've a heart like a cold forge, an' I've seen warmer ones in Dun Morogh's snow." },
+      { id = "sp_1", text = "Ye've a heart like a cold forge, an' I've seen warmer ones in Dun Morogh's snow." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think the Light would have tae shine awful hard tae reach ye, an' I'm no' sure it'll bother." },
     },
   },
@@ -805,7 +805,7 @@ P:NPC {
       choices = {
         { text = "Why does the Light keep bringing me back, Theodrus?", next = "dd_td_deaths", when = { deaths = { min = 10 } } },
         { text = "Train me.", next = "BUSINESS", when = { class = "PRIEST" } },
-        { text = "Why warn everyone the same way?", next = "warn" },
+        { text = "You give everyone the same warning, don't you?", next = "warn" },
         { text = "What should a young priest learn first?", next = "first", when = { class = "PRIEST" } },
         { text = "What's a priest to a fighter like me?", next = "fighter", when = { ["not"] = { class = "PRIEST" } } },
         { text = "How could the arcane lead a soul from the Light?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -823,7 +823,7 @@ P:NPC {
         { id = "wa_default", text = "Cold, lad, nothin' inside them but cold. That's what was left o' some who came back up the tram from Lordaeron, an' every one had been told the Light was for other people." },
       },
       choices = {
-        { text = "Every soul is better for the Light.", next = "BACK", reply = "It is, an' I'll keep tellin' everyone who passes through this ward until my voice gives out.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Every soul is better for the Light.", next = "BACK", reply = "Then we're o' one mind, an' I'll keep tellin' everyone who passes through this ward until my voice gives out.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Some of us do fine on our own strength.", next = "BACK", reply = "Some do, for a while, but I've seen the cold come for the strong ones first, an' they never see it comin'.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "What did you see in Lordaeron's survivors?", next = "warn_more" },
       },
@@ -1024,7 +1024,7 @@ P:NPC {
         { id = "ni_default", text = "Widows, mostly, an' soldiers back from the front, an' gnomes who dream o' their city. I don't preach at them; I bring a blanket an' let them talk if they want tae." },
       },
       choices = {
-        { text = "That's the best kind of ministry.", next = "BACK", reply = "I think so too. Most o' them have had enough preachin' tae last a lifetime, an' a blanket does more good.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
+        { text = "That's the best kind of ministry.", next = "BACK", reply = "It is. Most o' them have had enough preachin' tae last a lifetime, an' a blanket does more good.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
         { text = "Grief should be faced, not wrapped in blankets.", next = "BACK", reply = "Aye, it should, an' they face it, but it's easier tae face somethin' wi' a warm blanket round yer shoulders.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Which widows?", next = "night_widow" },
       },
@@ -1176,7 +1176,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "I think ye'd be tempted, for a stack o' sealed letters tempts most folk, an' a rogue sooner than anyone. I keep them safe because the priests who send them trust me, an' trust is the one thing in this Hall I cannae replace." },
+        { id = "xrogue_default", text = "Ye'd be tempted, I'd wager, for a stack o' sealed letters tempts most folk, an' a rogue sooner than anyone. I keep them safe because the priests who send them trust me, an' trust is the one thing in this Hall I cannae replace." },
       },
       choices = {
         { text = "Your letters are safe from me.", next = "BACK", reply = "Thank ye, an' I'll believe ye, for ye've an honest face for a rogue, an' that's rarer than ye'd think.", fx = { align = { honor = 1 } } },
@@ -1213,7 +1213,7 @@ P:NPC {
         { text = "Who sends letters through you?", next = "letters" },
         { text = "Do night elves pray to the same Light?", next = "elune" },
         { text = "It is strange, praying without stars.", next = "stars", when = { race = "NightElf" } },
-        { text = "Why are the night elves bitter about the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Is it true the night elves hate the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Why do the night elves remember the old enemy so keenly?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What letters need carrying, Braenna?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do the roads give your letters much trouble, Braenna?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -1235,7 +1235,7 @@ P:NPC {
     },
     letters_busy = {
       lines = {
-        { id = "lb_default", text = "It does, but somebody has tae, an' the High Priest walks too fast tae hand anythin' tae. I like knowin' where everyone is, besides; it's a comfort, in times like these." },
+        { id = "lb_default", text = "Run off my feet, but somebody has tae, an' the High Priest walks too fast tae hand anythin' tae. I like knowin' where everyone is, besides; it's a comfort, in times like these." },
       },
       choices = {
         { text = "Every temple should share what it learns.", next = "BACK", reply = "That's why I write so many letters, though my hand aches by the end o' every week. Look at the ink on these fingers!", fx = { align = { order = -1 }, affinity = 1 } },
@@ -1320,7 +1320,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It is if ye serve somethin' bigger than yerself an' ask nothin' back, which is the only test I use. I've known kaldorei who'd give their lives for a grove, an' I'd call that virtue in any tongue." } },
       choices = {
-        { text = "Serving without reward is the truest duty there is.", next = "BACK", reply = "It is, an' that's the whole o' what I teach. It's harder than it sounds, as my young ones keep findin' out.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Serving without reward is the truest duty there is.", next = "BACK", reply = "That's the whole o' what I teach. It's harder than it sounds, as my young ones keep findin' out.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A druid who's never rewarded doesn't last long.", next = "BACK", reply = "No, they dinnae, an' neither do paladins, but the ones who last are the ones who never needed it, an' that's the test.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1342,7 +1342,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I've seen rogues drag wounded paladins off a field when nobody else would go, so I'll keep my opinions gentle. Still, we fight in the open an' ye fight in the dark, an' the Light prefers the open." } },
       choices = {
         { text = "Then I'll work in the dark so others can live.", next = "BACK", reply = "That's a noble thing tae say, an' I'll remember it, for I've seen it done, an' it's braver than most fightin' in the open.", fx = { align = { honor = 1 } } },
-        { text = "Fighting in the open is a good way to die, Tiza.", next = "BACK", reply = "It is, an' I've buried a good many paladins who did it, but I'd still rather die in the open than live in the dark.", fx = { align = { honor = -1 } } },
+        { text = "Fighting in the open is a good way to die, Tiza.", next = "BACK", reply = "I've buried a good many paladins who did it, but I'd still rather die in the open than live in the dark.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1411,7 +1411,7 @@ P:NPC {
         { text = "I've earned my oaths, Tiza.", next = "oath", when = { class = "PALADIN" } },
         { text = "My family's carried the Silver Hand since the Second War.", next = "hand", when = { race = "Dwarf", class = "PALADIN" } },
         { text = "I'm no paladin, but I'd stand with one.", next = "warrior", when = { class = "WARRIOR" } },
-        { text = "Why are paladins uneasy with rogues, Tiza?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Do paladins ever trust rogues, Tiza?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Would your paladins really attack my companion, Tiza?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "How do hunters help folk who can't repay them, Tiza?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Does your husband give the priests much trouble, Tiza?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -1426,7 +1426,7 @@ P:NPC {
         { id = "pa_default", text = "Charity first, an' patience. I send the young ones tae help someone who cannae ever pay them back, like John Turner wi' his orphans, an' I watch what they do when nobody's thankin' them." },
       },
       choices = {
-        { text = "Why start with charity, not combat?", next = "path_why" },
+        { text = "Charity first, before any fighting?", next = "path_why" },
         { text = "Charity's for priests; paladins should fight.", next = "BACK", reply = "They should fight, an' they will, but a paladin who cannae give for nothin' will never understand what he's fightin' for.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "Charity done in secret is the truest kind.", next = "BACK", reply = "Aye, it is, an' I'll be watchin' tae see if ye do it when ye think nobody's lookin', for that's when it counts.", fx = { align = { honor = 1 }, affinity = 1, learn = { "tome_of_divinity" } } },
       },
@@ -1591,7 +1591,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Aye, an' they left my friend Narm in far worse trouble, so I'll no' complain about mine. If ye know a herb for worry, though, I'd take a whole sack o' it." } },
       choices = {
         { text = "Then let's find Narm. Worry wants doing, not herbs.", next = "BACK", reply = "Ha, ye're right, an' I'd be on my way already if these stitches would let me, so go for me, an' bring Narm back laughin'.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Heal first. Rushing back will only get you killed.", next = "BACK", reply = "Aye, ye're right, an' Tiza says the same, but every hour I lie here is an hour Narm's holdin' them off alone.", fx = { align = { honor = -1 } } },
+        { text = "Heal first. Rushing back will only get you killed.", next = "BACK", reply = "Aye, ye're right, an' I know it, but every hour I lie here is an hour Narm's holdin' them off alone.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1713,7 +1713,7 @@ P:NPC {
       },
       choices = {
         { text = "The Senate should act on your word alone.", next = "BACK", reply = "I'd like tae think so, but the Senate's been burned by dwarves wi' good stories before, so I'll get them their proof somehow.", fx = { align = { order = -1 }, affinity = 1, learn = { "dark_iron" } } },
-        { text = "The Senate is right to want proof.", next = "BACK", reply = "It is, an' I cannae fault them. I'll find a way tae bring them somethin' they can read wi' their own eyes.", fx = { align = { order = 1 }, learn = { "dark_iron" } } },
+        { text = "The Senate is right to want proof.", next = "BACK", reply = "I cannae fault them. I'll find a way tae bring them somethin' they can read wi' their own eyes.", fx = { align = { order = 1 }, learn = { "dark_iron" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1960,17 +1960,17 @@ P:NPC {
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE" } },
-        { text = "Why should I befriend a mage?", next = "friend" },
+        { text = "What good is a mage for a friend?", next = "friend" },
         { text = "Who's Tabetha?", next = "tabetha", when = { class = "MAGE", minLevel = 35 } },
         { text = "What's it like, gnome mages in a dwarven temple?", next = "hall" },
         { text = "What should I study next, Bink?", next = "study", when = { class = "MAGE" } },
         { text = "I studied in the Mage Quarter of Stormwind.", next = "quarter", when = { race = "Human", class = "MAGE" } },
         { text = "I'd have made a fine mage, once.", next = "lock", when = { class = "WARLOCK" } },
         { text = "Rogues must have tried to steal spells from you.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why would a mage trainer want a warrior nearby, Bink?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "You want a warrior nearby, Bink?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What do mages and hunters have in common, Bink?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do mages and priests get along in the Hall, Bink?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why are paladins rude about your lightning, Bink?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Has your lightning ever troubled a paladin, Bink?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do mages and druids draw on the same magic, Bink?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Are a shaman's flames anything like a mage's, Bink?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Have you ever studied a moonwell, Bink?", next = "ne_well", when = { ["not"] = { race = "NightElf" } } },
@@ -1987,7 +1987,7 @@ P:NPC {
         { id = "fr_default", text = "Food that appears out of nowhere, water that's always cold, and a portal home when you're too tired to walk! A mage is the most useful friend in Azeroth, and also the most likely to set your eyebrows on fire." },
       },
       choices = {
-        { text = "Magic is a tool like any other.", next = "BACK", reply = "It is, and a very useful one, though I'd ask you not to tell my students, because they already think it's a toy.", fx = { align = { light = -1 }, trait = { practical = 1 } } },
+        { text = "Magic is a tool like any other.", next = "BACK", reply = "A very useful one, though I'd ask you not to tell my students, because they already think it's a toy.", fx = { align = { light = -1 }, trait = { practical = 1 } } },
         { text = "Magic that strong should be handled with reverence.", next = "BACK", reply = "Reverence, yes, and caution too, and I'm very glad you see it, because the last time someone didn't, I lost half my ceiling.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
         { text = "I'll keep my eyebrows clear.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
       },
@@ -2045,7 +2045,7 @@ P:NPC {
       },
       choices = {
         { text = "Your Hall's warmer, Bink.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Stormwind's towers teach more discipline.", next = "BACK", reply = "They do, I'm sure. I'd still rather have a little less discipline and a lot more tea, which is what we have here.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "Stormwind's towers teach more discipline.", next = "BACK", reply = "I'm sure they do. I'd still rather have a little less discipline and a lot more tea, which is what we have here.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Here, nobody minds the odd explosion.", next = "BACK", reply = "Exactly, and that's what I love about it, because in Stormwind they'd have written you up for the very first one.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -2068,7 +2068,7 @@ P:NPC {
         { id = "new_default", text = "Studied? I've begged! A pool that glows all night, every night, for longer than anyone can remember, and never once needs refuelling, and by my sums that's the steadiest source of power I've ever heard of. And not one kaldorei in Darnassus will let me near one with so much as a thermometer." },
       },
       choices = {
-        { text = "Why won't they let you?", next = "ne_well2" },
+        { text = "What's their objection?", next = "ne_well2" },
         { text = "Some things are holy. Leave their wells alone, Bink.", next = "BACK",
           reply = "I know, I know, and I do try to, honestly. But you can't stop a gnome wondering, any more than you can stop a moonwell glowing, and at least my wondering doesn't glow.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
@@ -2272,7 +2272,7 @@ P:NPC {
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE", minLevel = 40 } },
         { text = "How does a portal work?", next = "how" },
         { text = "A careless portal sounds a dangerous thing.", next = "careless" },
-        { text = "Why must I wait for portals?", next = "wait", when = { class = "MAGE", maxLevel = 39 } },
+        { text = "How long before I can learn portals?", next = "wait", when = { class = "MAGE", maxLevel = 39 } },
         { text = "The Kirin Tor brought my people to Dalaran.", next = "sky", when = { race = "Skyborne", class = "MAGE" } },
         { text = "Could a rogue ever use one of your portals?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Are the circles some folk draw really like portals, Milstaff?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },

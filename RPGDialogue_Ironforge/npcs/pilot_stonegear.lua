@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "t_default", text = "She's a steam-driven siege engine wi' a cannon on the front that could knock a troll back tae his grandmother's hut. She's no' pretty, an' she's no' quiet, but she's never failed me." },
       },
       choices = {
-        { text = "Why call her Trollplow?", next = "trollplow_name" },
+        { text = "How did she earn the name Trollplow?", next = "trollplow_name" },
         { text = "So you'd take cannon over armour.", next = "trollplow_armour" },
       },
     },

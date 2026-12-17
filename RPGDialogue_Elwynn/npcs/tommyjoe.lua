@@ -139,7 +139,7 @@ P:NPC {
         { text = "I've a letter from Maybell.", next = "BUSINESS", when = { questActive = TODO_QUEST("Young Lovers") } },
         { text = "I could carry your letters without anyone seeing.", next = "rogue", when = { class = "ROGUE", any = { { questActive = TODO_QUEST("Young Lovers") }, { questDone = TODO_QUEST("Young Lovers") }, { topicKnown = "maybell_tommy" } } } },
         { text = "What sort of stories does Gramma tell, Tommy Joe?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why would anyone want to beat you up, Tommy Joe?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Who would want to beat you up, Tommy Joe?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Why do you need to wait without being seen?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Will you ever stand up to your family, Tommy Joe?", next = "xapala", when = { class = "PALADIN" } },
         { text = "The river must keep secrets better than your family.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -248,7 +248,7 @@ P:NPC {
     },
     farmhand = {
       lines = {
-        { id = "fh_default", text = "Gramma says the same. Westfall folk come down the road with nothing, and here we are fighting over a fence; it makes you think." },
+        { id = "fh_default", text = "That's right. Westfall folk come down the road with nothing, and here we are fighting over a fence; it makes you think." },
       },
       choices = {
         { text = "It should.", next = "BACK", fx = { affinity = 1, opinion = { maybell_tommy = "romantic" } } },

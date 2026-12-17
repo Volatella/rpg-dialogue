@@ -63,7 +63,7 @@ P:NPC {
         { text = "The elders call us Gul'dan's heirs.", next = "heirs", when = { race = "Orc", class = "WARLOCK" } },
         { text = "You call every warlock your star pupil.", next = "star" },
         { text = "Who is Cazul?", next = "cazul" },
-        { text = "Why does Orgrimmar allow warlocks at all?", next = "why" },
+        { text = "I'd have thought Orgrimmar would want no warlocks at all.", next = "why" },
         { text = "What will you tell Zankaja about Dogran?", next = "zankaja", when = { questDone = TODO_QUEST("Love's Gift") } },
         { text = "Where do I find Strahad Farsan?", next = "strahad", when = { class = "WARLOCK", minLevel = 28 } },
         { text = "I'll leave you to your circle.", next = "END" },
@@ -132,7 +132,7 @@ P:NPC {
       choices = { { text = "A little fear. I'll keep it close.", next = "BACK" } },
     },
     star = {
-      lines = { { id = "sr_default", text = "I do, and every one of them works twice as hard to deserve it, which is the whole trick. A warlock who believes he's special will reach further than one who doesn't, and my work is making sure he reaches for the right things." } },
+      lines = { { id = "sr_default", text = "All of them, and every one works twice as hard to deserve it, which is the whole trick. A warlock who believes he's special will reach further than one who doesn't, and my work is making sure he reaches for the right things." } },
       choices = {
         { text = "Isn't that how pride begins?", next = "caution" },
         { text = "So I'm not really your star pupil.", next = "star2", when = { class = "WARLOCK" } },
@@ -145,7 +145,7 @@ P:NPC {
       choices = { { text = "I'll hold you to that.", next = "BACK", reply = "Please do. I like a pupil with a long memory." } },
     },
     heirs = {
-      lines = { { id = "he_default", text = "They do, and they're half right, which is what makes it sting. I learned this craft from the Shadow Council's leavings and hid it in the camps, and I won't pretend the knowledge came from anywhere clean." } },
+      lines = { { id = "he_default", text = "Half right, which is what makes it sting. I learned this craft from the Shadow Council's leavings and hid it in the camps, and I won't pretend the knowledge came from anywhere clean." } },
       choices = {
         { text = "So how are we different from them?", next = "heirs2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -295,8 +295,8 @@ P:NPC {
         { text = "What blinded you?", next = "blind" },
         { text = "What is the price of power?", next = "price" },
         { text = "Where do I find Zankaja?", next = "zankaja", when = { class = "WARLOCK" } },
-        { text = "Why must the succubus be baited with love?", next = "succubus", when = { class = "WARLOCK" } },
-        { text = "Why does an old orc sit down here in the dark?", next = "dark" },
+        { text = "What does love have to do with baiting a succubus?", next = "succubus", when = { class = "WARLOCK" } },
+        { text = "Doesn't the dark down here weigh on you?", next = "dark" },
         { text = "Gan'rul Bloodeye sends students your way, I gather.", next = "cz_ganrul" },
         { text = "You hear everything that passes in the Cleft, I'd wager.", next = "cz_hear" },
         { text = "Who brings you food, down here in the dark?", next = "w2bowl" },
@@ -392,7 +392,7 @@ P:NPC {
       choices = { { text = "I'm glad you have her.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     zk_riders = {
-      lines = { { id = "zk_riders_l", text = "They do, and I've learned to tell from how they fly whether the news is good. A wind rider that comes in low and slow is carrying the wounded, and one that comes in high and fast is carrying orders." } },
+      lines = { { id = "zk_riders_l", text = "Tired or not, I've learned to tell from how they fly whether the news is good. A wind rider that comes in low and slow is carrying the wounded, and one that comes in high and fast is carrying orders." } },
       choices = {
         { text = "Who looks after the wind riders here?", next = "zk_riders2" },
         { text = "That's a sharp eye you've developed.", next = "zk_riders2" },
@@ -436,7 +436,7 @@ P:NPC {
       choices = {
         { text = "Tell me about Dogran.", next = "dogran" },
         { text = "Are you afraid for him?", next = "barrens", when = { ["not"] = { questDone = TODO_QUEST("Love's Gift") } } },
-        { text = "Why wait up here, on the bluffs?", next = "bluffs" },
+        { text = "You wait up here on the bluffs, and not in the valley?", next = "bluffs" },
         { text = "Did you believe Gan'rul?", next = "truth", when = { class = "WARLOCK", questDone = TODO_QUEST("Love's Gift") } },
         { text = "The wind riders come in tired from the south.", next = "zk_riders" },
         { text = "What do you do when you're not up here?", next = "zk_work" },

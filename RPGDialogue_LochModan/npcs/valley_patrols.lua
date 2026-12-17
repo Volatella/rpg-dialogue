@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "Then hunt the idol-carriers first.", next = "BACK", reply = "Aye, that's my reckonin' too, an' I've told the Captain twice. The idol-carriers know somethin' the others don't.", fx = { align = { order = 1 } } },
         { text = "Counting troggs won't stop them. Kill them all.", next = "BACK", reply = "Counting is how I know whether they're stopped or no'. Kill them all, by all means, but I'll be countin' while ye do it.", fx = { align = { order = -1 } } },
-        { text = "Why did Ironband go quiet about the idol?", next = "idol" },
+        { text = "Ironband's gone quiet about the idol, hasn't he?", next = "idol" },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "troggs" } } },
       },
     },
@@ -440,7 +440,7 @@ P:NPC {
         { id = "jf_default", text = "Some nights, aye, for that's where the songs get written. But the Captain says the front's only a front if somebody holds the back, an' I've decided tae believe him." },
       },
       choices = {
-        { text = "The Captain's right. Holding home matters most.", next = "BACK", reply = "I think so too, most days, though it's good tae hear somebody else say it. Somebody has tae mind the gate while the brave ones go chargin' off.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "The Captain's right. Holding home matters most.", next = "BACK", reply = "Aye, most days, though it's good tae hear somebody else say it. Somebody has tae mind the gate while the brave ones go chargin' off.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Go where the glory is, lass. Life's short.", next = "BACK", reply = "It is short, aye, an' I've thought about it every night. But the Captain needs me here, an' I'd no' let him down.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

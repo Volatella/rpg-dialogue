@@ -65,7 +65,7 @@ P:NPC {
     },
     op_horde_trust = {
       lines = {
-        { id = "opht_default", text = "I tell myself so on the good nights, and it's a comfort to hear it from living lips. Thank you, friend; it makes the waiting lighter." },
+        { id = "opht_default", text = "On the good nights I believe it, and it's a comfort to hear it from living lips. Thank you, friend; it makes the waiting lighter." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },

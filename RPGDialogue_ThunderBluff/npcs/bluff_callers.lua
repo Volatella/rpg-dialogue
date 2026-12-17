@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "What does each element teach?", next = "elements" },
-        { text = "Why do they call you Flameweaver?", next = "name" },
+        { text = "How did you earn the name Flameweaver?", next = "name" },
         { text = "What is the Spirit Rise?", next = "rise" },
         { text = "Tell me about Kranal Fiss.", next = "kranal", when = { class = "SHAMAN" } },
         { text = "Tell me about Islen Waterseer.", next = "islen", when = { class = "SHAMAN", minLevel = 20 } },
@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "fail_d", text = "They come back to the fire, and they sit with it, and they try again. The elements do not punish failure, {class}, but they do not forget it either, and the second trial is always harder than the first." } },
       choices = {
         { text = "Harder? Why?", next = "fail_harder" },
-        { text = "So failure is only a lesson.", next = "BACK", reply = "It is, if you learn it. If you do not, it becomes a habit." },
+        { text = "So failure is only a lesson.", next = "BACK", reply = "If you learn it. If you do not, it becomes a habit." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "nowood_d", text = "It burns on the spirit of fire, which I have asked to stay with me. The wood is only for those who cannot speak to the flame, and once you can, you will never need to gather kindling again." } },
       choices = {
         { text = "Can anyone learn to do it?", next = "nowood_learn" },
-        { text = "That must save you a great deal of trouble.", next = "BACK", reply = "It does, though I sometimes miss the smell of cedar." },
+        { text = "That must save you a great deal of trouble.", next = "BACK", reply = "A great deal, though I sometimes miss the smell of cedar." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -293,7 +293,7 @@ P:NPC {
     },
     race = {
       lines = {
-        { id = "race_d", text = "Ha! Every calf on the bluff says so, and every one of them is bent double by the second bridge. Meet me at the totem on the high rise at dawn some day, and we will see which of us still has breath to call the news at the far end." },
+        { id = "race_d", text = "Ha! Every calf on the bluff has tried, and every one of them is bent double by the second bridge. Meet me at the totem on the high rise at dawn some day, and we will see which of us still has breath to call the news at the far end." },
       },
       choices = {
         { text = "At dawn, then. Bring water.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -360,7 +360,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is she now?", next = "gd_br_now" },
-        { text = "Why shout at her more than the others?", next = "gd_br_shout" },
+        { text = "You shouted at her more than the others?", next = "gd_br_shout" },
         { text = "Drill makes a brave. You did right by her.", next = "gd_br_drill", fx = { align = { order = 1 } } },
         { text = "Courage can't be drilled in. She had it already.", next = "gd_br_spirit", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Ghede.", next = "BACK" },
@@ -433,7 +433,7 @@ P:NPC {
     howlong = {
       lines = { { id = "howlong_d", text = "Since the Circle decided that Un'Goro soil was the key to everything, Private, which feels like forever. Every sack comes up the lifts from the crater by caravan, and every sack is heavier than the last, and every one of them is mine to sort." } },
       choices = {
-        { text = "Why Un'Goro soil, of all things?", next = "howlong_ungoro" },
+        { text = "Tell me about this Un'Goro soil.", next = "howlong_ungoro" },
         { text = "That's a lot of dirt.", next = "BACK", reply = "Oh, you noticed! I'll have them carve that on my grave." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

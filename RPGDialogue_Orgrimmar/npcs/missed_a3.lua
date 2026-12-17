@@ -211,7 +211,7 @@ P:NPC {
     mn_as_strange = {
       lines = { { id = "mn_as_strange_l", text = "A Forsaken warlock, who told me that summoning his imp felt like remembering a name he had forgotten while he was alive. I wrote it down, and then I sat with it for a long while, and I did not sell anything else that day." } },
       choices = {
-        { text = "That sounds unsettling to write down.", next = "BACK", reply = "It was, and I am glad I asked all the same. A thing you are afraid to write down is a thing you do not yet understand.", fx = { affinity = 1 } },
+        { text = "That sounds unsettling to write down.", next = "BACK", reply = "My hand shook the whole time, and I am glad I asked all the same. A thing you are afraid to write down is a thing you do not yet understand.", fx = { affinity = 1 } },
         { text = "I'd rather hear about something else.", next = "BACK" },
       },
     },
@@ -236,7 +236,7 @@ P:NPC {
       },
     },
     mg_asoran = {
-      lines = { { id = "mg_asoran_l", text = "It does, and I have told him so, and he has never once offered me a loaf for the compliment. We share a roof because the rent in the Drag is high, and because a customer who forgets his reagents usually forgets his supper too." } },
+      lines = { { id = "mg_asoran_l", text = "I have told him so, and he has never once offered me a loaf for the compliment. We share a roof because the rent in the Drag is high, and because a customer who forgets his reagents usually forgets his supper too." } },
       choices = {
         { text = "So you send each other customers.", next = "mg_asoran2" },
         { text = "An odd pair, a baker and a powder-seller.", next = "mg_asoran2" },
@@ -281,7 +281,7 @@ P:NPC {
         { id = "h_again2", text = "Most traders hate questions, {class}. I happen to enjoy them, so keep them coming." },
       },
       choices = {
-        { text = "Why do you ask every customer what they mean to cast?", next = "mn_ask" },
+        { text = "Do you ask every customer what they mean to cast?", next = "mn_ask" },
         { text = "Show me your reagents.", next = "BUSINESS" },
         { text = "Do you cast anything yourself?", next = "cast" },
         { text = "Who buys the most from you?", next = "buys" },
@@ -311,7 +311,7 @@ P:NPC {
     },
     m_orcmage = {
       big = true,
-      lines = { { id = "mo_default", text = "I think you are braver than I was. I wanted the spirits, and when they would not answer I sold powders rather than reach for anything else, and you know what became of the orcs who did reach. An orc who takes up the arcane in daylight, with no bargain, is what we should have been the first time." } },
+      lines = { { id = "mo_default", text = "You have more courage than I had. I wanted the spirits, and when they would not answer I sold powders rather than reach for anything else, and you know what became of the orcs who did reach. An orc who takes up the arcane in daylight, with no bargain, is what we should have been the first time." } },
       choices = {
         { text = "Then I'll carry it in daylight, always.", next = "BACK", reply = "Then come and buy your runes where the elders can see you do it. It does them good.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. I don't care who it frightens.", next = "BACK", reply = "That is very nearly what my grandfather's warlock said. I hope you will forgive me for not liking it.", fx = { align = { light = -1 } } },
@@ -519,7 +519,7 @@ P:NPC {
       choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     smoke = {
-      lines = { { id = "s_default", text = "It does, and I have never paid a copper for a crier because of it. Asoran says it makes his customers thirsty, and the leatherworkers say it covers the smell of their vats, so the whole street comes out ahead." } },
+      lines = { { id = "s_default", text = "Which is why I have never paid a copper for a crier. Asoran says it makes his customers thirsty, and the leatherworkers say it covers the smell of their vats, so the whole street comes out ahead." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hunters = {
@@ -611,7 +611,7 @@ P:NPC {
       choices = { { text = "That care must save lives.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kg_shelves = {
-      lines = { { id = "kg_shelves_l", text = "They are, because the Drag has no room to spread sideways, so I spread up. The vials go on the top because the students can't reach them, and the students are why I keep losing vials." } },
+      lines = { { id = "kg_shelves_l", text = "The Drag has no room to spread sideways, so I spread up. The vials go on the top because the students can't reach them, and the students are why I keep losing vials." } },
       choices = {
         { text = "How do you reach them yourself?", next = "kg_shelves2" },
         { text = "A clever way to keep the stock safe.", next = "kg_shelves2" },
@@ -694,7 +694,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     glass = {
-      lines = { { id = "g_default2", text = "My father said the same, and he said it louder. But I was a clumsy whelp, and an old alchemist put a crate of empty vials in my arms and told me to carry it a mile, and by the end of that mile I had learned how to be careful." } },
+      lines = { { id = "g_default2", text = "Maybe so. But I was a clumsy whelp once, and an old alchemist put a crate of empty vials in my arms and told me to carry it a mile, and by the end of that mile I had learned how to be careful." } },
       choices = { { text = "A good teacher. Something else.", next = "BACK" } },
     },
     runout = {
@@ -935,7 +935,7 @@ P:NPC {
     },
     x4_young = {
       lines = {
-        { id = "x4_young_1", text = "They are, because Jhag sends them over the moment they have learned to hold a rod. They buy one copper rod and a pouch of dust, and then they come back a day later having enchanted their own boots wrong." },
+        { id = "x4_young_1", text = "Barely weaned, some of them, because Jhag sends them over the moment they have learned to hold a rod. They buy one copper rod and a pouch of dust, and then they come back a day later having enchanted their own boots wrong." },
       },
       choices = {
         { text = "What goes wrong with the boots?", next = "x4_young2" },
@@ -977,7 +977,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your supplies.", next = "BUSINESS" },
-        { text = "Why does dust cost so much?", next = "dust" },
+        { text = "Dust costs a fortune here. Is it really that scarce?", next = "dust" },
         { text = "How is the apprentice coming along?", next = "jhag" },
         { text = "How does an orc come to enchanting?", next = "xorc" },
         { text = "What is the strangest thing anyone sold you?", next = "xstrange" },

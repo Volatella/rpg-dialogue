@@ -198,7 +198,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Johan Focht. I teach mining, which in Silverpine means teaching you to swing a pick without waking anything in the hills that ought to stay asleep." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask it plain, and mind the pick." },
+        { id = "h_again", text = "Say it plain, and mind the pick." },
       },
       choices = {
         { text = "A miner should leave a vein alone if someone's already working it.", next = "BACK", reply = "Aye, that's the old rule, and it's kept more miners alive than any pick ever has.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -217,7 +217,7 @@ P:NPC {
     ore = {
       lines = { { id = "o_default", text = "Copper in the hills east of the road and tin if you look harder, and silver now and then where the rock's been split open. Keep clear of the old workings near Ambermill, because Dalaran's mages have taken a liking to them and they don't like visitors." } },
       choices = {
-        { text = "Why would mages want old mine shafts?", next = "ore2" },
+        { text = "What would mages want with old mine shafts?", next = "ore2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

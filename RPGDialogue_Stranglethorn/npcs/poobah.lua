@@ -33,7 +33,7 @@ P:NPC {
     x7_ships = {
       lines = { { id = "x7_ships_l", text = "Every few days, on their way into Booty Bay, and I wave at every one of them with the finest leaf I can find. The sailors wave back, which is very civil of them, and then they sail on, which is rather less so." } },
       choices = {
-        { text = "Why don't they stop?", next = "x7_ships2" },
+        { text = "And they never stop for you?", next = "x7_ships2" },
         { text = "Perhaps they think you're a gorilla.", next = "x7_ships2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -187,7 +187,7 @@ P:NPC {
     xtauren = {
       big = true,
       lines = {
-        { id = "xt_default", text = "It is, and I miss the grass and the wind and the good honest smell of kodo. Promise me you won't tell anyone in Thunder Bluff how I ended up here, because I'd never hear the end of it." },
+        { id = "xt_default", text = "Far enough that I miss the grass and the wind and the good honest smell of kodo. Promise me you won't tell anyone in Thunder Bluff how I ended up here, because I'd never hear the end of it." },
       },
       choices = {
         { text = "Your secret's safe. The Earth Mother hears all, though.", next = "BACK", reply = "The Earth Mother may hear it, but she's never been one to gossip, and I'm trusting you'll be the same. Thank you, truly.", fx = { align = { honor = 1 }, affinity = 1 } },

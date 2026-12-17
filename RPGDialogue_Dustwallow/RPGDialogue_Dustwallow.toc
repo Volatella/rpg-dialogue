@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Dustwallow Marsh |cff8a8a8a1.47.0|r
+## Title: RPG Dialogue: Dustwallow Marsh |cff8a8a8a1.48.0|r
 ## Notes: Theramore and Brackenwall Village: Jaina's island of peace, a burned inn both sides want answers for, and an orc boss whose Warchief's orders were broken.
 ## Author: RPG Dialogue
-## Version: 1.47.0
+## Version: 1.48.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.dustwallow

@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "rv_j_default", text = "By the sound it makes against bone, mostly. Good steel rings and bad steel thuds, and a thud means some poor Deathguard at the Bulwark is going to find out the hard way. I tell James which ones thudded, and he doesn't thank me." } },
       choices = {
         { text = "Have your blades ever failed in the pit?", next = "rv_fail" },
-        { text = "I work a forge myself.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "You'll know the thud I mean. Come and listen with me some afternoon." },
+        { text = "I work a forge myself.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "A smith! Come and listen with me some afternoon, and you'll know the thud I mean." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -385,7 +385,7 @@ P:NPC {
         { id = "w3_longest_1", text = "The abomination, last winter, eleven minutes by the bat handler's sandglass, and I had it at nine, so I lost two coppers to Gossom and I've not forgiven it. It kept getting up because nobody had told it that it was meant to fall over." },
       },
       choices = {
-        { text = "Why did it last so long?", next = "w3_why" },
+        { text = "How did it last so long?", next = "w3_why" },
         { text = "Only two coppers? Hardly a disaster.", next = "BACK", reply = "It's not the coppers, friend, it's the principle. And the principle was worth two coppers." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -426,7 +426,7 @@ P:NPC {
       },
     },
     loses = {
-      lines = { { id = "l_default", text = "It does, because Brother Malach doesn't always call them up in the same humour, and an angry ghoul throws off all my figures. I've asked him to be more consistent, and he looked at me as if I were the next thing in the pit." } },
+      lines = { { id = "l_default", text = "Half the time, because Brother Malach doesn't always call them up in the same humour, and an angry ghoul throws off all my figures. I've asked him to be more consistent, and he looked at me as if I were the next thing in the pit." } },
       choices = { { text = "I'd stop asking him. Something else.", next = "BACK" } },
     },
     christoph = {
@@ -565,7 +565,7 @@ P:NPC {
         { id = "h_again2", text = "I'm all ears, or one ear at least; the other's still ringing from the last bout." },
       },
       choices = {
-        { text = "Why Tyler over Edward?", next = "tyler" },
+        { text = "What does Tyler have that Edward doesn't?", next = "tyler" },
         { text = "What do the fights accomplish?", next = "point" },
         { text = "This pit would be small by Orgrimmar's measure.", next = "orc", when = { race = "Orc" } },
         { text = "What did Tyler do in life?", next = "rb_tyler_life" },
@@ -620,7 +620,7 @@ P:NPC {
       lines = { { id = "rb_s_default", text = "I don't know, and that's the honest answer. He'd burn me where I stand, given the chance, and he'd call it a kindness. But he was my brother first, and I was his." } },
       choices = {
         { text = "Blood is blood. Spare him, if you can.", next = "BACK", reply = "Aye. I think I would, and I think he'd hate me for it.", fx = { align = { light = 1 } } },
-        { text = "He chose the Crusade. He gets what the Crusade gets.", next = "BACK", reply = "Spoken like Tyler. Tyler never had a brother.", fx = { align = { light = -1 } } },
+        { text = "He chose the Crusade. He gets what the Crusade gets.", next = "BACK", reply = "That's what Tyler says. Tyler never had a brother.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -713,7 +713,7 @@ P:NPC {
       },
       choices = {
         { text = "What are you reading now?", next = "reading" },
-        { text = "Why keep to Gutterspeak?", next = "gutter" },
+        { text = "You prefer Gutterspeak to Common?", next = "gutter" },
         { text = "Are you Pierce Shackleton's kin?", next = "pierce" },
         { text = "It's good to hear our own tongue spoken.", next = "ours", when = { race = "Scourge" } },
         { text = "What did you study in life?", next = "ylife" },
@@ -816,7 +816,7 @@ P:NPC {
       },
       choices = {
         { text = "Then she'd make a fine spy. Something else.", next = "BACK" },
-        { text = "That sounds like respect, Selina.", next = "BACK", reply = "It is, and it's fear, and I've never been able to tell the two apart in anyone worth knowing." },
+        { text = "That sounds like respect, Selina.", next = "BACK", reply = "Respect, and fear, and I've never been able to tell the two apart in anyone worth knowing." },
       },
     },
     w3_davitt = {
@@ -953,7 +953,7 @@ P:NPC {
     },
     w3_southshore = {
       lines = {
-        { id = "w3_southshore_1", text = "It is, and so is she, and one day the Deathguard may march on that town and find her on the wall with a pike. I trained her to hold that line, {class}, and I trained her well, and I'd not want to be the one sent to break it." },
+        { id = "w3_southshore_1", text = "So is she, and one day the Deathguard may march on that town and find her on the wall with a pike. I trained her to hold that line, {class}, and I trained her well, and I'd not want to be the one sent to break it." },
       },
       choices = {
         { text = "That's a cruel turn. Something else.", next = "BACK" },

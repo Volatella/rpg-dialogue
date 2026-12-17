@@ -142,7 +142,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. You look like you've walked a long way. Sit down; I'll find you a quiet table." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Quick, the stew won't stir itself." },
+        { id = "h_again", text = "Quick, the stew won't stir itself." },
         { id = "h_again2", text = "I've three tables waiting, so make it a good one." },
       },
       choices = {

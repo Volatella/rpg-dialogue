@@ -458,8 +458,8 @@ P:NPC {
     q7_hard2 = {
       lines = { { id = "q7_hard2_l", text = "No. A people who will not learn their enemy's words cannot ask for peace in them, and we never did. The Kirin Tor sent me a carved troll stone last spring, and I have read three words of it, and one of them means blood." } },
       choices = {
-        { text = "Then learn the rest. Understanding is worth the effort.", next = "BACK", reply = "Spoken like a scholar. I will try, though the stone does not seem to want me to.", fx = { align = { light = 1 } } },
-        { text = "Leave it. Some enemies only deserve your silence.", next = "BACK", reply = "Spoken like a Highborne. That is not a compliment, and I think you know it.", fx = { align = { light = -1 } } },
+        { text = "Then learn the rest. Understanding is worth the effort.", next = "BACK", reply = "A scholar's counsel. I will try, though the stone does not seem to want me to.", fx = { align = { light = 1 } } },
+        { text = "Leave it. Some enemies only deserve your silence.", next = "BACK", reply = "That is what a Highborne would say. It is not a compliment, and I think you know it.", fx = { align = { light = -1 } } },
         { text = "I wouldn't know where to start.", next = "BACK" },
       },
     },
@@ -503,7 +503,7 @@ P:NPC {
         { text = "How did you come to be... like this?", next = "dead" },
         { text = "Whose cats are these?", next = "cats" },
         { text = "The Skyborne say they descend from the Highborne.", next = "skyborne" },
-        { text = "Why would a kaldorei be glad to see you?", next = "xnightelf", when = { race = "NightElf" } },
+        { text = "Would a kaldorei be glad to see you?", next = "xnightelf", when = { race = "NightElf" } },
         { text = "What did your people know of magic that we don't?", next = "xmage", when = { class = "MAGE" } },
         { text = "What are you translating at the moment?", next = "w8_tr" },
         { text = "Do any of the Kirin Tor's apprentices study with you?", next = "q7_pupil" },
@@ -547,7 +547,7 @@ P:NPC {
       },
       choices = {
         { text = "Not every Highborne was Azshara. You needn't carry her guilt.", next = "BACK", reply = "You're kind, and the cats would agree with you, though I suspect they'd say anything for a warm lap, so I'll weigh your words a little more carefully than theirs.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Your people drowned a world. Some guilt is earned.", next = "BACK", reply = "It is, and I'll not quarrel with you, because I have had ten thousand years to quarrel with myself on the same point, and the argument never ends in my favour.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Your people drowned a world. Some guilt is earned.", next = "BACK", reply = "I'll not quarrel with you, because I have had ten thousand years to quarrel with myself on the same point, and the argument never ends in my favour.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -567,7 +567,7 @@ P:NPC {
         { id = "sk_default", text = "So they tell me, and their eyes say it before their mouths do. One of their scholars from the bookshop, Ysa'bel, comes here asking about Eldre'Thalas and the old court, and I have told her nothing yet." },
       },
       choices = {
-        { text = "Why tell her nothing?", next = "skyborne2" },
+        { text = "Will you tell her nothing, then?", next = "skyborne2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -655,7 +655,7 @@ P:NPC {
         { id = "h_again", text = "Something else? Momo is asleep on the silk, so we'll have to talk until she moves." },
       },
       choices = {
-        { text = "A look should show who you truly are, not hide it.", next = "BACK", reply = "Spoken like someone with nothing to hide, which in this city is rare and rather refreshing.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A look should show who you truly are, not hide it.", next = "BACK", reply = "Someone with nothing to hide, then, which in this city is rare and rather refreshing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "I'd dress as a Kirin Tor magister if it opened doors.", next = "BACK", reply = "You'd be found out by the shoes, but I admire the nerve, if not the ethics.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How does a glamour work?", next = "glamour" },
         { text = "Why does a night elf weave spells here?", next = "why" },
@@ -697,7 +697,7 @@ P:NPC {
           text = "You know why, or you can guess. Our elders remember the Well and what came of it, and they think any kaldorei who touches the arcane is halfway to Azshara's court, and I thought I'd rather prove them wrong somewhere they couldn't watch." },
       },
       choices = {
-        { text = "Your elders are right. That magic drowned a world.", next = "BACK", reply = "They are, and I've heard it at every family gathering since I first lit a cantrip, so you'll forgive me if I don't take the lecture any better from a stranger.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "Your elders are right. That magic drowned a world.", next = "BACK", reply = "I've heard it at every family gathering since I first lit a cantrip, so you'll forgive me if I don't take the lecture any better from a stranger.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Good. Old fears shouldn't decide what you become.", next = "BACK", reply = "How refreshing, and how rare, and if I'd heard that from my mother I might still be living in Ashenvale instead of hemming robes for the Kirin Tor.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -809,7 +809,7 @@ P:NPC {
     dd_deaths = {
       lines = { { id = "dd_deaths_default", text = "The dying doesn't, but the walk back does, once you stop counting. What gets harder is watching the young ones die on their first trip down and never quite come back the same, so I sit here and try to talk them out of the worst of it." } },
       choices = {
-        { text = "Every death taught me something. I'd not trade them back.", next = "BACK", reply = "Spoken like a veteran, and a slightly mad one. That's the only kind that lasts, mind.", fx = { align = { order = -1 } } },
+        { text = "Every death taught me something. I'd not trade them back.", next = "BACK", reply = "Mad, a little, but that's the only kind of veteran that lasts, mind.", fx = { align = { order = -1 } } },
         { text = "I'll plan better. Dying is a mistake I mean to stop making.", next = "BACK", reply = "Good, and I wish you luck with it, because I've been saying the same thing for ten years. Buy a better map, at least.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -824,11 +824,11 @@ P:NPC {
         { id = "h_dd_deaths", when = { deaths = { min = 20 } },
           text = "You've the look of someone who's woken up beside a spirit healer more times than they'd admit, friend. Pull up a stool, because so have I, and it's nicer to compare notes than scars." },
       },
-      again = { { id = "h_again", text = "Anything else? My party's still late." } },
+      again = { { id = "h_again", text = "Stay if you like; my party's still late." } },
       choices = {
         { text = "What's down under the city?", next = "sewers" },
         { text = "Any advice for someone starting out?", next = "advice" },
-        { text = "Why do you keep doing this?", next = "why" },
+        { text = "You keep doing this, after everything?", next = "why" },
         { text = "Who's in this late party of yours?", next = "party" },
         { text = "That's a fine set of scars.", next = "scars" },
         { text = "What about the goblin at the end of the bar?", next = "goblin" },
@@ -883,7 +883,7 @@ P:NPC {
     party = {
       lines = { { id = "pa_default", text = "A dwarf who swears he can open any lock, a young magus who's read about sewers, and a priest who said she'd be along after evening prayers, three days ago. I'm beginning to suspect the prayers are going very well." } },
       choices = {
-        { text = "Why not go without them?", next = "party2" },
+        { text = "Can't you go without them?", next = "party2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

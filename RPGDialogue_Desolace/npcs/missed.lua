@@ -40,7 +40,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Get Me Out of Here!") }, text = "Well, look who it is, my own personal bodyguard! I meant what I said about making it worth your while, and a Brimbuzzle pays her debts, unlike some brothers I could name." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Make it fast, the big ugly one comes back on the hour." },
+        { id = "h_again", text = "Make it fast, the big ugly one comes back on the hour." },
         { id = "h_again2", text = "Talk quick, friend." },
       },
       choices = {
@@ -195,7 +195,7 @@ P:NPC {
         { id = "x8_stone_1", text = "Wounded, the last I saw it, and still wounded now I fear. The goblins of the Venture Company were cutting their way into the valleys with their machines, and a fire swept through the Charred Vale, and Mirkfallon Lake grew murky with the runoff from their works." },
       },
       choices = {
-        { text = "Why didn't the Circle drive them out?", next = "x8_stone2" },
+        { text = "Couldn't the Circle drive them out?", next = "x8_stone2" },
         { text = "Goblins with saws. I'm sorry for your home.", next = "x8_stone2" },
       },
     },
@@ -221,7 +221,7 @@ P:NPC {
       },
       choices = {
         { text = "Who lies in Maraudon?", next = "zaetar" },
-        { text = "Why is a dryad standing on a troll beach?", next = "strand" },
+        { text = "A dryad on a troll beach? How did that come about?", next = "strand" },
         { text = "Your brother is at Nijel's Point.", next = "brother" },
         { text = "What happened to this land?", next = "land" },
         { text = "Theradras is dead. I was there.", next = "dead", when = { cleared = "Maraudon" } },

@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "What was lost can be rebuilt.", next = "BACK", reply = "Rebuilt, perhaps, but not returned, and you speak as one who has never woken to find ten thousand years taken from them in a single night.", fx = { align = { light = 1 } } },
-        { text = "Every victory costs. That's war.", next = "BACK", reply = "Spoken like a soldier, and I cannot fault it. Walk down into Felwood one day, though, and tell me the bill has been settled.", fx = { align = { light = -1 } } },
+        { text = "Every victory costs. That's war.", next = "BACK", reply = "I cannot fault it. Walk down into Felwood one day, though, and tell me the bill has been settled.", fx = { align = { light = -1 } } },
         { text = "Do you regret the battle?", next = "victory_regret" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -353,7 +353,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "You cannot. You chose your road, and I chose mine. They do not meet." },
     },
     spite = {
-      { id = "sp_1", text = "I think you are the kind of fool the Legion finds most useful. I have killed better than you who thought they could bargain." },
+      { id = "sp_1", text = "The Legion finds fools like you most useful. I have killed better than you who thought they could bargain." },
       { id = "sp_val", when = { grudge = { worst = "values" } }, text = "I think you would have stood with the Highborne at the Well of Eternity and called it wisdom." },
     },
     regard = {
@@ -490,7 +490,7 @@ P:NPC {
         { text = "How could you feel the thorn fall?", next = "dd_celastrus", when = { questDone = TODO_QUEST("Celastrus the Bitter") } },
         { text = "What do the Wild Gods make of Teldrassil?", next = "op_ask" },
         { text = "This Cradle of Tranquility feels strangely calm.", next = "cradle" },
-        { text = "Why do you allow the demon hunter here?", next = "maerion" },
+        { text = "The demon hunter stays here with your blessing?", next = "maerion" },
         { text = "What did you see when the Legion came?", next = "legion" },
         { text = "How do I keep my mind clear up here?", next = "xshadow", when = { form = "shadow" } },
         { text = "I will leave you to your watch.", next = "END" },

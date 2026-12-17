@@ -77,7 +77,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "I think everyone in Northshire owes something to the lads who stand at the front, and mages most of all, because you're the ones who can't take a hit. I don't ask for thanks, but I notice who gives it." } },
+      lines = { { id = "xmage_default", text = "Everyone in Northshire owes something to the lads who stand at the front, and mages most of all, because you're the ones who can't take a hit. I don't ask for thanks, but I notice who gives it." } },
       choices = {
         { text = "I owe them my life, and I'll say so, Godric.", next = "BACK", reply = "They'd go red if you said it to their faces, but they'd remember it. Say it anyway, because a soldier rarely hears it.", fx = { align = { honor = 1 } } },
         { text = "They're paid to take hits. Gratitude isn't required.", next = "BACK", reply = "They're paid, aye, and paid poorly, and they bleed for you just the same. Think on that the next time you're standing behind one.", fx = { align = { honor = -1 } } },
@@ -130,7 +130,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Recruits come in, I fit them with mail and they dent it, so don't you dent my work." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've rivets cooling." },
+        { id = "h_again", text = "Quick, if you've more; I've rivets cooling." },
         { id = "h_again2", text = "I can talk and file at once, so ask what you like." },
       },
       choices = {
@@ -139,7 +139,7 @@ P:NPC {
         { text = "I doubt the recruits listen to you much.", next = "recruits" },
         { text = "Do you think mages owe your plate-wearers something?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Has anyone ever asked you to forge a cage for something living, Godric?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why would I want a shield over a better sword, Godric?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Wouldn't a better sword serve me more than a shield, Godric?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Can you make mail that lets me draw a bow?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you ever pray over your work, Godric?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What should a paladin know about plate, Godric?", next = "xapala", when = { class = "PALADIN" } },
@@ -205,7 +205,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Most of them do, I'm afraid, and I mend them quietly. A shaman might be more careful, being calmer than a novice." } },
       choices = {
-        { text = "A novice's robe deserves the same care as a lord's.", next = "BACK", reply = "It does, and more, for the novice will wear it longer. The Light sees every stitch.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A novice's robe deserves the same care as a lord's.", next = "BACK", reply = "More care, if anything, for the novice will wear it longer. The Light sees every stitch.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cheap thread will do for novices; they'll tear it anyway.", next = "BACK", reply = "They will, and then I'll mend it again. I'd rather use good thread and mend it less.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Careful hands save good cloth, Dermot. I'll mind mine.", next = "BACK", reply = "That's kind of you, and the cloth will thank you for it. If you do tear something, bring it to me before it's past saving.", fx = { align = { order = 1 } } },
         { text = "Robes are cheap. Let them tear.", next = "BACK", reply = "Cheap for you, perhaps, but every stitch is mine, and the Abbey's purse isn't deep. I'd ask you to be a little gentler all the same.", fx = { align = { order = -1 } } },
@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A quilted jack to go under the mail, and a good cloak for the nights on watch. They never think of either until they're cold and chafed, and then they come to me looking sheepish." } },
       choices = {
         { text = "I'll buy the padding before I need it.", next = "BACK", reply = "A sensible recruit, and I'll remember the face, because I see so few of them. You'll be glad of it the first frosty night on watch.", fx = { align = { order = 1 } } },
-        { text = "I'll make do with the mail and nothing else.", next = "BACK", reply = "You'll be back, and you'll be sheepish, and I'll have the padding waiting. I don't say it to be cruel, only because I've seen it a hundred times.", fx = { align = { order = -1 } } },
+        { text = "I'll make do with the mail and nothing else.", next = "BACK", reply = "Back you'll come, sheepish as a wet dog, and I'll have the padding waiting. I don't say it to be cruel, only because I've seen it a hundred times.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Oh, you all forget the fellow who stitched your first jerkin by candlelight, once you're off to Goldshire and Stormwind and wherever else. I don't mind, really, but a word of thanks now and then would warm the evenings." } },
       choices = {
         { text = "I'll come back and thank you, Dermot. You have my word.", next = "BACK", reply = "Oh, you needn't, really, though I'll admit it would be nice. I'll be here by the window, mending the next lot of sleeves.", fx = { align = { honor = 1 } } },
-        { text = "Thanks don't pay for candles. Your coin's enough.", next = "BACK", reply = "It is, and I'll not pretend otherwise, but coin doesn't keep a body warm in the evenings. Off you go, then, and mind the brambles.", fx = { align = { honor = -1 } } },
+        { text = "Thanks don't pay for candles. Your coin's enough.", next = "BACK", reply = "Enough for the larder, I'll not pretend otherwise, but coin doesn't keep a body warm in the evenings. Off you go, then, and mind the brambles.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -297,14 +297,14 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I mend the robes the novices tear, which is most of them, so I hope your spirits are gentler with cloth." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a hem half pinned." },
+        { id = "h_again", text = "Mind you don't stand on the hem; it's half pinned." },
         { id = "h_again2", text = "My ears are yours, though my needle isn't." },
       },
       choices = {
         { text = "Show me what you've sewn.", next = "BUSINESS" },
         { text = "Who tears the most robes?", next = "torn" },
         { text = "Where do you get your leather?", next = "leather" },
-        { text = "Why don't rogues ever come back to thank you?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Do rogues ever come back to thank you?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do La Salle's students ruin your robes often?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Warriors can't need much from a cloth merchant.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Which leather is best for walking the Northshire woods?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -337,7 +337,7 @@ P:NPC {
     },
     e3_candle = {
       lines = {
-        { id = "e3_candle_l0", text = "It does, slowly, and Brother Paxton says I'll be blind as a mole by fifty if I keep it up. But the novices tear their robes in the day and need them back by the morning prayers, so the work happens at night or not at all." },
+        { id = "e3_candle_l0", text = "Slowly, and Brother Paxton says I'll be blind as a mole by fifty if I keep it up. But the novices tear their robes in the day and need them back by the morning prayers, so the work happens at night or not at all." },
       },
       choices = {
         { text = "Couldn't the novices mend their own?", next = "e3_candle2" },
@@ -433,7 +433,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every day o' the week, an' twice on feast days, for a gun's a feat o' craft an' a bow's a bent stick. That {pet} o' yours has a proper look about it, too, wi' shoulders like a mountain beast." },
       },
       choices = {
-        { text = "Whatever the weapon, I'll aim for a clean kill.", next = "BACK", reply = "Spoken like a proper hunter, an' I'll respect ye for it even if ye choose the bent stick. The wolf won't care what dropped it, so long as it's quick.", fx = { align = { honor = 1 } } },
+        { text = "Whatever the weapon, I'll aim for a clean kill.", next = "BACK", reply = "Good. I'll respect ye for that even if ye choose the bent stick. The wolf won't care what dropped it, so long as it's quick.", fx = { align = { honor = 1 } } },
         { text = "A gun, for the noise alone.", next = "BACK", reply = "Ha! Now there's a hunter after my own heart! Come back when ye've the silver an' I'll show ye a rifle that'll make the wolves weep.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -513,7 +513,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "Silver, lad, good silver, that's the first of it. The forges back home have more smiths than anvils, an' nobody here argues wi' me about Bronzebeard politics over breakfast." } },
       choices = {
-        { text = "Coin's a fine reason to travel.", next = "BACK", reply = "It is, an' I'll no' pretend otherwise, because a dwarf likes his purse heavy. But I'll no' deny the quiet breakfasts are worth somethin' too.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "Coin's a fine reason to travel.", next = "BACK", reply = "Aye, an' I'll no' pretend otherwise, because a dwarf likes his purse heavy. But I'll no' deny the quiet breakfasts are worth somethin' too.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "Arming the young is the better reason.", next = "BACK", reply = "Aye, maybe, an' I'll admit it when I watch them walk off tae the kobold camps. I'd like tae think my steel brings a few of them back.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -579,7 +579,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "I do, because the Light doesn't ask what you were doing when you got hurt, and neither do I. Jorik Kerridan's students come to me with the strangest wounds, and I mend them without a word, though I do pray a little longer over some of them." } },
+      lines = { { id = "xrogue_default", text = "Every one of them, because the Light doesn't ask what you were doing when you got hurt, and neither do I. Jorik Kerridan's students come to me with the strangest wounds, and I mend them without a word, though I do pray a little longer over some of them." } },
       choices = {
         { text = "Thank you, Brother. I'll try to deserve it.", next = "BACK", reply = "You've nothing to deserve, friend, because the Light gives freely. Only try not to need me too often.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Save your prayers, Brother. The bandages are enough.", next = "BACK", reply = "They'll do the work, I suppose, but I'll pray all the same, because I can't help it. You needn't listen.", fx = { align = { light = -1 } } },
@@ -590,7 +590,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I've done it once, for a cub caught in a snare by the vineyard, and the Brothers scolded me for a week. The Light doesn't ask whether you've got fur, as far as I can tell, though I keep that opinion out of the chapel." } },
       choices = {
-        { text = "Mercy for every creature. The Light and the land agree.", next = "BACK", reply = "They do, I think, though I'll not say so in the chapel. Brother Sammuel already thinks I'm half a druid.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Mercy for every creature. The Light and the land agree.", next = "BACK", reply = "I think so too, though I'll not say it in the chapel. Brother Sammuel already thinks I'm half a druid.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The Brothers were right. Recruits come first, wolves last.", next = "BACK", reply = "Perhaps, and the Brothers would agree with you. Still, I don't think the Light ever had to choose between them, and I'd rather not either.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -699,7 +699,7 @@ P:NPC {
       },
     },
     walk_pride = {
-      lines = { { id = "wp_default", text = "It does, and so does shame, which is pride's quieter sister. I'd sooner heal a boy who's embarrassed than bury one who was brave." } },
+      lines = { { id = "wp_default", text = "So does shame, which is pride's quieter sister. I'd sooner heal a boy who's embarrassed than bury one who was brave." } },
       choices = {
         { text = "The weak should learn to ask for help.", next = "BACK", reply = "I'd rather they learned it gently than the hard way, and I'll keep teaching them. Not every boy knows how to ask.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Then you're doing the Light's work.", next = "BACK", reply = "I hope so, though I'm never quite sure. It's a quiet sort of work, but I wouldn't trade it.", fx = { align = { light = 1 }, affinity = 1 } },

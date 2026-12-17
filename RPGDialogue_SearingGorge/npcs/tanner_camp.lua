@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "What is elemental leatherworking?", next = "craft" },
-        { text = "Why live in the Searing Gorge?", next = "gorge" },
+        { text = "The Searing Gorge, of all places to live?", next = "gorge" },
         { text = "What must I do to learn it?", next = "path", when = { profession = "Leatherworking" } },
         { text = "Isn't it dangerous out here alone?", next = "alone" },
         { text = "Do you hear the elements, like a shaman?", next = "xshaman", when = { class = "SHAMAN" } },
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Family comes first. You should go back someday.", next = "BACK", reply = "Maybe I will, one day, when I've learned what this place has to teach. Don't tell my brother I said so.", fx = { align = { honor = 1 } } },
-        { text = "Your craft is your family now.", next = "BACK", reply = "It is, mostly, and the hides don't write letters asking me to come home. Still, I miss the bread.", fx = { align = { honor = -1 } } },
+        { text = "Your craft is your family now.", next = "BACK", reply = "Mostly, and the hides don't write letters asking me to come home. Still, I miss the bread.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
 
     alone = {
       lines = {
-        { id = "al_default", text = "It is, and I won't tell you otherwise. The Dark Irons leave me be, mostly, because I'm too poor to rob and too odd to bother with, and the Thorium Brotherhood buys my leather, which helps." },
+        { id = "al_default", text = "Very, and I won't tell you otherwise. The Dark Irons leave me be, mostly, because I'm too poor to rob and too odd to bother with, and the Thorium Brotherhood buys my leather, which helps." },
       },
       choices = {
         { text = "You should move closer to Thorium Point.", next = "alone_point" },
@@ -187,7 +187,7 @@ P:NPC {
         { id = "ap_default", text = "And listen to their forges all day instead of the ground? No, I'd learn nothing. Overseer Oilfist offered me a corner once, and I thanked him and stayed where I am." },
       },
       choices = {
-        { text = "Safety matters more than study.", next = "BACK", reply = "It does, to most folk, and Oilfist would agree with you. I've never been very good at being safe.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "Safety matters more than study.", next = "BACK", reply = "To most folk, and Oilfist would agree with you. I've never been very good at being safe.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "Some knowledge is worth the risk.", next = "BACK", reply = "That's my thinking exactly, and it's why I'm still out here. Mind the fire elementals on your way out.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

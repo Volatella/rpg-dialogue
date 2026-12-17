@@ -108,7 +108,7 @@ P:NPC {
     },
     ly_so_power = {
       lines = {
-        { id = "lysp_default", narr = "He regards you for a long, unreadable moment.", text = "Spoken like a Highborne of the old court. I am not sure whether to welcome you or warn you. Perhaps I will do both." },
+        { id = "lysp_default", narr = "He regards you for a long, unreadable moment.", text = "The old court talked so, once. I am not sure whether to welcome you or warn you. Perhaps I will do both." },
       },
       choices = {
         { text = "I'll take both.", next = "BACK" },
@@ -135,14 +135,14 @@ P:NPC {
       lines = { { id = "r_default", text = "Ogres who use the pages to start fires, satyrs who cannot read at all, and my own prince's court, who stopped reading the day they found a demon to feed on. You are the first real reader in a very long while." } },
       choices = {
         { text = "Knowledge should be shared with everyone.", next = "BACK", reply = "A generous thought, and a dangerous one. My people shared what they knew with the wrong guests once, and the Well swallowed half a continent for it.", fx = { align = { order = -1 } } },
-        { text = "Some knowledge belongs under lock and key.", next = "BACK", reply = "Spoken like a librarian. The worst books in this place are kept where only I can find them, and I intend to keep it so.", fx = { align = { order = 1 } } },
+        { text = "Some knowledge belongs under lock and key.", next = "BACK", reply = "A librarian after my own heart. The worst books in this place are kept where only I can find them, and I intend to keep it so.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ghost = {
       lines = { { id = "gh_default", text = "Prince Tortheldrin's magisters bound a demon, Immol'thar, to power the pylons that shield this city. The binding drained the living to keep it fed. I died among my shelves, and I simply did not leave." } },
       choices = {
-        { text = "Why stay?", next = "stay" },
+        { text = "Who would keep the library if you left?", next = "stay" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -187,7 +187,7 @@ P:NPC {
     dragon = {
       lines = { { id = "d_default", text = "One whose fire is hot enough and whose temper is short enough, which is to say Onyxia. The blade must be bathed in her flame while she lives, and it must be held by someone who does not flinch." } },
       choices = {
-        { text = "I don't flinch.", next = "BACK", reply = "Everyone says so until the heat reaches them. Come back with an unscorched blade and I will believe you." },
+        { text = "I don't flinch.", next = "BACK", reply = "Everyone flinches once the heat reaches them. Come back with an unscorched blade and I will believe you." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
       },
       choices = {
         { text = "What books are you looking for?", next = "books" },
-        { text = "Why would the Shen'dralar trade with outsiders?", next = "trade" },
+        { text = "The Shen'dralar trade with outsiders? I'm surprised.", next = "trade" },
         { text = "I carry the Codex of Defense.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "A study of Garona? I'd read that.", next = "rogue", when = { class = "ROGUE" } },
         { text = "The Arcanist's Cookbook is mine to return.", next = "mage", when = { class = "MAGE" } },
@@ -977,7 +977,7 @@ P:NPC {
         { id = "x6_precious_l0", text = "A sealed jar of sea salt from the shore of Zin-Azshari, gathered the summer before the Well was lost. Nothing in it has value except that it cannot be replaced, and I have never once opened it." },
       },
       choices = {
-        { text = "Why keep salt for ten thousand years?", next = "x6_precious2" },
+        { text = "You've kept salt for ten thousand years?", next = "x6_precious2" },
         { text = "Some things are worth more unopened.", next = "x6_precious2" },
       },
     },
@@ -1027,7 +1027,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I keep the Shen'dralar's stores, and lately I sell from them to those the lorekeepers favour. We are too few now to be proud about whom we trade with." } },
       again = {
-        { id = "h_again", text = "Anything else? Speak plainly; the stores do not count themselves." },
+        { id = "h_again", text = "Speak plainly; the stores do not count themselves." },
         { id = "xh_again2", text = "You return. Something else, or are you merely browsing?" },
       },
       choices = {
@@ -1072,7 +1072,7 @@ P:NPC {
       narr = "She glances toward the east wing, where distant ogre voices carry.",
       lines = { { id = "xog_default", text = "The gordok would eat the stores and the storekeeper if they could reach us. We keep our doors warded and our voices low, and we pay outsiders to thin their numbers, which seems to amuse the outsiders." } },
       choices = {
-        { text = "Why not drive them out yourselves?", next = "xdrive" },
+        { text = "Can't you drive them out yourselves?", next = "xdrive" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1339,7 +1339,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is your old friend?", next = "anthion" },
-        { text = "Why do you hate the ogres?", next = "vendetta" },
+        { text = "Is it true you've a grudge against the ogres?", next = "vendetta" },
         { text = "What is this challenge you speak of?", next = "challenge" },
         { text = "Treeshaper sounds like a druid's name.", next = "druid", when = { class = "DRUID" } },
         { text = "Tell me about your brother.", next = "ybrother" },
@@ -1398,7 +1398,7 @@ P:NPC {
         { id = "yl_mage", when = { class = "MAGE" }, text = "With a ward on the door that makes ogres forget why they came. You'll feel it, I expect, prickling at your sleeves. It's old Highborne work I've patched, and it won't last forever, but it lasts long enough for my reading." },
       },
       choices = {
-        { text = "Why not leave?", next = "yleave" },
+        { text = "Have you never thought of leaving?", next = "yleave" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1489,7 +1489,7 @@ P:NPC {
       again = { { id = "h_again", text = "The festival lasts only a little while, child, so let us talk." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
-        { text = "Why wait in a place like this?", next = "why" },
+        { text = "An elder, waiting in Dire Maul? Of all places?", next = "why" },
         { text = "I have come for your blessing, elder.", next = "coin" },
         { text = "The Earth Mother walks with you, elder.", next = "tauren", when = { race = "Tauren" } },
         { text = "Who were you, before you were an elder?", next = "ywho" },

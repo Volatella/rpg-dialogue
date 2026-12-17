@@ -128,7 +128,7 @@ P:NPC {
     },
     op_wc_queen = {
       lines = {
-        { id = "opwq_default", text = "Ha! Hierophant Theodora says the same, with more words and a lot more darlings. Your queen fights the Scourge and the Warchief fights Rend, so as far as I'm concerned you're both on my side." },
+        { id = "opwq_default", text = "Ha! You sound like Hierophant Theodora, only with fewer words and no darlings. Your queen fights the Scourge and the Warchief fights Rend, so as far as I'm concerned you're both on my side." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -165,7 +165,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Ha! I would, if I thought you'd come back, and I'd want every word you heard up there. But Rend's orcs know every shadow on that mountain, so go carefully, and don't die where I can't send anyone to fetch you." } },
       choices = {
-        { text = "The Horde needs knives in the dark as much as axes.", next = "BACK", reply = "It does, and I'll use you gladly. Bring me what you hear, and Rend will find his shadows less friendly.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "The Horde needs knives in the dark as much as axes.", next = "BACK", reply = "I'll use you gladly. Bring me what you hear, and Rend will find his shadows less friendly.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather face Rend's orcs openly, Warlord.", next = "BACK", reply = "Openly, then, and with an axe. You'll find plenty of them on the slopes, and none of them will run.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else, Warlord?", next = "BACK" },
       },
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "The Alliance is the enemy that matters, Warlord.", next = "BACK", reply = "Today, perhaps. But the Dark Irons will still be in that mountain long after the Alliance has gone home.", fx = { align = { honor = -1 } } },
-        { text = "You're right. Blackrock is the real war.", next = "BACK", reply = "It is, and I'm glad you see it. When you're ready to fight it, Kargath will have work for a Blood Guard.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You're right. Blackrock is the real war.", next = "BACK", reply = "Now you're talking. When you're ready to fight it, Kargath will have work for a Blood Guard.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I had something else on my mind, Warlord.", next = "BACK" },
       },
     },
@@ -312,7 +312,7 @@ P:NPC {
       choices = {
         { text = "I pray for such a death too.", next = "dream_young", fx = { trait = { brave = 1 } } },
         { text = "That's grim, Warlord.", next = "BACK", reply = "Grim, maybe, but I'll not apologise for it. Anything's better than dying old in a bed.", fx = { align = { light = 1 } } },
-        { text = "That's the only death worth dreaming of, Warlord.", next = "BACK", reply = "Spoken like an orc who knows what honor means. Lok'tar, friend, and may we both find it.", fx = { align = { light = -1 } } },
+        { text = "That's the only death worth dreaming of, Warlord.", next = "BACK", reply = "Lok'tar, friend, and may we both find it.", fx = { align = { light = -1 } } },
       },
     },
     dream_young = {
@@ -431,7 +431,7 @@ P:NPC {
           text = "You were born behind the camp fences, like the young ones Thrall freed. Those orcs on the mountain never saw a fence; they kept their bloodlust and called it pride, and they would call you weak for having been a prisoner." },
       },
       choices = {
-        { text = "Thrall's Horde is the true one.", next = "BACK", reply = "It is, and I'd stake my life on it. But it's still bitter to fight your own blood.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "Thrall's Horde is the true one.", next = "BACK", reply = "I'd stake my life on it. But it's still bitter to fight your own blood.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "Some of them fight with more honor than Orgrimmar knows.", next = "BACK", reply = "More honor? Maybe, and that's what makes it worse, because they're good orcs serving a bad master.", fx = { align = { order = -1 }, affinity = -2 } },
         { text = "Could any of them be brought home?", next = "k_orc_home" },
       },
@@ -607,7 +607,7 @@ P:NPC {
         { id = "dd_th_deaths1", text = "And yet you keep coming back warm, which is more than the Lich King allowed me. I don't envy you, if that's what you're wondering. Every return costs something, and the living never notice what until it's gone." },
       },
       choices = {
-        { text = "Whatever it costs, I'll pay it to keep fighting.", next = "BACK", reply = "Spoken like a fool or a hero, and out here I can rarely tell them apart.", fx = { align = { light = -1 } } },
+        { text = "Whatever it costs, I'll pay it to keep fighting.", next = "BACK", reply = "A fool or a hero says that, and out here I can rarely tell them apart.", fx = { align = { light = -1 } } },
         { text = "Then I'll try to spend my lives more carefully.", next = "BACK", reply = "How very sensible of you. The Dark Lady values the ones who last.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind, Hierophant.", next = "BACK" },
       },
@@ -942,7 +942,7 @@ P:NPC {
         { text = "What could a spellcaster learn from the Dark Irons' fire, Vivian?", next = "xhcast", when = { class = { "PRIEST", "MAGE", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "The Warlord speaks well of you.", next = "flustered" },
         { text = "What are you really studying out here, Vivian?", next = "study" },
-        { text = "Why does a Shadowmage want a beer recipe?", next = "thunderbrew", when = { any = { { heardLine = "vivian.h_recipe" }, { questActive = TODO_QUEST("Vivian Lagrave") }, { questActive = TODO_QUEST("Lost Thunderbrew Recipe") } } } },
+        { text = "A Shadowmage wants a beer recipe?", next = "thunderbrew", when = { any = { { heardLine = "vivian.h_recipe" }, { questActive = TODO_QUEST("Vivian Lagrave") }, { questActive = TODO_QUEST("Lost Thunderbrew Recipe") } } } },
         { text = "What's the Darkstone Tablet?", next = "tablet", when = { any = { { heardLine = "vivian.h_tablet" }, { questActive = TODO_QUEST("Vivian Lagrave and the Darkstone Tablet") }, { questActive = TODO_QUEST("The Darkstone Tablet") } } } },
         { text = "You've noticed my craft, I think.", next = "practitioner", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "An orc who studies the arcane. Surprised?", next = "orc_mage", when = { race = "Orc", class = "MAGE" } },
@@ -1257,7 +1257,7 @@ P:NPC {
         { text = "You knew I was coming before I reached the gate.", next = "seen" },
         { text = "Teach me something about the trade.", next = "rogue", when = { class = "ROGUE" } },
         { text = "Grark's in your custody now.", next = "grark_done", when = { questDone = TODO_QUEST("Precarious Predicament") } },
-        { text = "Why do you call spells loud?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Spells are loud?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Something of mine could watch the Spire for you, unseen.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "What loud work do you have, Lexlort?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "I'll be your hands.", next = "END", reply = "Good, then you'll be my hands, and the imp stays in your pocket. Come back when you've something to report.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1531,7 +1531,7 @@ P:NPC {
         { text = "Who rents the room upstairs?", next = "upstairs" },
         { text = "A Darkspear needs no grog to tell a story.", next = "k_troll", when = { race = "Troll" } },
         { text = "Do the grunts really think I'd rob them?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Why would a mage eat your stew instead of conjured bread?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Would a mage really eat your stew over conjured bread?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Did an imp really ruin your stew?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Does anyone hunt for Kargath's pot, Shul'kar?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Do your guests mind a Forsaken paladin at the fire, Shul'kar?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },

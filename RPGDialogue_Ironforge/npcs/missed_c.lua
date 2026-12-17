@@ -71,7 +71,7 @@ P:NPC {
         { text = "Night elves and tauren, working together?", next = "together" },
         { text = "How can I help the Circle?", next = "BUSINESS" },
         { text = "A forge is a strange place for a druid.", next = "forge" },
-        { text = "Why bring this to the dwarves?", next = "dwarves" },
+        { text = "What made you bring this to the dwarves?", next = "dwarves" },
         { text = "I have walked the paths of Moonglade.", next = "ej_druid", when = { class = "DRUID" } },
         { text = "I've never trusted the Circle's tauren.", next = "ej_elf", when = { race = "NightElf" } },
         { text = "How do the dwarves treat you here?", next = "w2_treat" },
@@ -118,7 +118,7 @@ P:NPC {
     forge = {
       lines = {
         { id = "fg_druid", when = { class = "DRUID" }, text = "You feel it too, I think, the weight of so much stone and not one living root in it. I remind myself that fire is also a part of the balance, and that the dwarves at least keep theirs where it belongs." },
-        { id = "fg_default", text = "It is, and I will not pretend the heat and the hammering sit easily with me. But this is where the dwarves pass by, and Gryth Thurden's gryphons beside me are restful company, for they at least remember the sky." },
+        { id = "fg_default", text = "Strange, and I will not pretend the heat and the hammering sit easily with me. But this is where the dwarves pass by, and Gryth Thurden's gryphons beside me are restful company, for they at least remember the sky." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

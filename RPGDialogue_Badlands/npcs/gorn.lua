@@ -60,7 +60,7 @@ P:NPC {
         { text = "Have you tried to reach those two before?", next = "ogres" },
         { text = "What was the Second War like?", next = "war" },
         { text = "My people never fought beside dragons.", next = "xtauren", when = { race = "Tauren" } },
-        { text = "Why free them first? Why not leave them chained?", next = "xcaster", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
+        { text = "Wouldn't it be safer to leave them chained?", next = "xcaster", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
         { text = "What did the black dragons give the Horde?", next = "w9_gift" },
         { text = "I'll leave you to it.", next = "END" },
       },
@@ -109,7 +109,7 @@ P:NPC {
     },
     drakes_risk = {
       lines = {
-        { id = "dk_default", text = "It is, and if you'd rather not, I'll find someone who would. But a chained enemy is an enemy someone else can free, and the black dragonflight has new friends among the Blackrock who'd love to turn those two loose." },
+        { id = "dk_default", text = "Madness, maybe, and if you'd rather not, I'll find someone who would. But a chained enemy is an enemy someone else can free, and the black dragonflight has new friends among the Blackrock who'd love to turn those two loose." },
       },
       choices = {
         { text = "Then we strike first. Better them dead than freed.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -131,7 +131,7 @@ P:NPC {
         { id = "hd_default", text = "They shouldn't, but they will if we old ones sit by the fire and pretend it was someone else. I fought in that war, and I took what the dragons gave, so I'll see the drakes dead and call it settled." },
       },
       choices = {
-        { text = "Settling old debts is a matter of honor.", next = "BACK", reply = "It is, and it's mine to settle before I die. Help me, and you'll carry a share of that honor.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Settling old debts is a matter of honor.", next = "BACK", reply = "Mine to settle before I die. Help me, and you'll carry a share of that honor.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The past is dead. Kill them because they're dangerous.", next = "BACK", reply = "Dead? Not while I still dream of their fire, young one. Kill them for whatever reason suits you, so long as they die.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Ogres for hire were a fair gamble. It just went bad.", next = "BACK", reply = "A gamble, and it cost good soldiers their lives. The old Horde would laugh at me, if any of them were still alive to laugh.", fx = { align = { order = -1 } } },
-        { text = "Next time, send orc soldiers. Discipline wins.", next = "BACK", reply = "You'll get no argument from me. Next time I send orcs, and orcs who remember what those drakes did.", fx = { align = { order = 1 } } },
+        { text = "Next time, send orc soldiers. Discipline wins.", next = "BACK", reply = "No argument from me. Next time I send orcs, and orcs who remember what those drakes did.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde's shame is all of ours now.", next = "BACK", reply = "All of ours? You're kinder than the Horde deserves, tauren. Your people never chose that shame, and still you'd share it.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Your shame is yours. I'm here for the drakes.", next = "BACK", reply = "You'll have the drakes, and I'll have my shame, and we'll both be satisfied. That's fair enough for me.", fx = { align = { honor = -1 } } },
+        { text = "Your shame is yours. I'm here for the drakes.", next = "BACK", reply = "Take the drakes, then, and I'll keep my shame, and we'll both be satisfied. That's fair enough for me.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -192,7 +192,7 @@ P:NPC {
         { id = "xc_default", text = "I have watched warlocks break better chains than these, and the Blackrock keep warlocks. A dead drake stays dead. I'd sooner wake them myself today than find someone else has freed them tomorrow." },
       },
       choices = {
-        { text = "Killing is surer than any binding.", next = "BACK", reply = "It is, and every orc who served the dragons knows it. I'll sleep easier once I've seen their carcasses with my own eyes.", fx = { align = { light = -1 } } },
+        { text = "Killing is surer than any binding.", next = "BACK", reply = "Every orc who served the dragons knows it. I'll sleep easier once I've seen their carcasses with my own eyes.", fx = { align = { light = -1 } } },
         { text = "A prisoner could be redeemed. A corpse can't.", next = "BACK", reply = "Redeemed? Those beasts burned villages for sport. I'll not wait to see if they've grown a conscience.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

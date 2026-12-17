@@ -23,7 +23,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Smoke everywhere, because their camps burn day and night. Your spirits might tell you more than I can see." } },
       choices = {
-        { text = "Then report it to the Marshal, Ariena. He needs to know.", next = "BACK", reply = "I do, every flight, and he nods and writes it down and asks for more. You'd think the smoke would speak for itself by now.", fx = { align = { order = 1 } } },
+        { text = "Then report it to the Marshal, Ariena. He needs to know.", next = "BACK", reply = "Each flight, and he nods and writes it down and asks for more. You'd think the smoke would speak for itself by now.", fx = { align = { order = 1 } } },
         { text = "Let the smoke burn. It's not our problem.", next = "BACK", reply = "It's our problem the moment it blows across the lake, and it always does. Spoken like someone who's never flown through it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my distance from the wounded.", next = "BACK", reply = "Thank you, and they'll thank you too, if they notice at all. Most of them are too far gone to notice anything.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The wounded have bigger worries than me.", next = "BACK", reply = "They do, and you'd not be one of them if you'd seen their faces. Keep it out of sight all the same.", fx = { align = { light = -1 } } },
+        { text = "The wounded have bigger worries than me.", next = "BACK", reply = "You'd not be one of them if you'd seen their faces. Keep it out of sight all the same.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Ariena?", next = "BACK" },
       },
     },
@@ -70,10 +70,10 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "You'll miss the best view in Redridge, which is the whole lake at sunset with the orc smoke going up on the far side. Some of us like to see what we're leaving behind, mage." } },
+      lines = { { id = "xma_default", text = "Teleport and you miss the best view in Redridge, which is the whole lake at sunset with the orc smoke going up on the far side. Some of us like to see what we're leaving behind, mage." } },
       choices = {
         { text = "A spell is quicker, and I keep a schedule.", next = "BACK", reply = "Suit yourself, though you'll never know what you missed. The birds won't mind the lighter load.", fx = { align = { order = 1 } } },
-        { text = "I'll take the gryphon. The view's worth it.", next = "BACK", reply = "It is, every time, and I'll pick you a steady bird. Look east when you clear the ridge.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "I'll take the gryphon. The view's worth it.", next = "BACK", reply = "Never fails, and I'll pick you a steady bird. Look east when you clear the ridge.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Are the gryphons ever afraid?", next = "b" },
       },
     },
@@ -122,7 +122,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. My gryphons are calm around you, which is rare. Do your wind spirits fly with them?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? The birds are getting restless." },
+        { id = "h_again", text = "Mind the birds as you go; they're getting restless." },
         { id = "h_again2", text = "I've a minute before the next mail run." },
       },
       choices = {
@@ -132,7 +132,7 @@ P:NPC {
         { text = "Gryphons must be hard to sneak up on.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I can teleport to Stormwind on my own.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "How many Blackrock have you seen from the air, Ariena?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why won't your gryphons fly low over Stonewatch, Ariena?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "What spooks your gryphons over Stonewatch, Ariena?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "How many wounded have your gryphons carried out, Ariena?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Would you fly a paladin over Stonewatch to scout it?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What do your gryphons see of the hills from up there?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your arrows.", next = "BUSINESS" },
-        { text = "Why can't you keep up?", next = "a" },
+        { text = "Are you falling behind on orders?", next = "a" },
         { text = "The watch must buy most of your arrows.", next = "b" },
         { text = "Do warriors ever buy your arrows, Kimberly?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "How many arrows does the watch go through, Kimberly?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -428,7 +428,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Rifle, every time, because a goretusk's skull will turn an arrow but not a ball of good dwarven lead. Your {pet} doesn't flinch at a gunshot, {class}, I can tell, and that's a well-trained beast." },
       },
       choices = {
-        { text = "I'll measure every grain. Care is half of good shooting.", next = "BACK", reply = "Spoken like a proper marksman. Come to the counter, and I'll find you a rifle that deserves you.", fx = { align = { order = 1 } } },
+        { text = "I'll measure every grain. Care is half of good shooting.", next = "BACK", reply = "Now there's a marksman talking. Come to the counter, and I'll find you a rifle that deserves you.", fx = { align = { order = 1 } } },
         { text = "I'll pack it heavy. More powder, more punch.", next = "BACK", reply = "And then you'll be a one-handed hunter with an unhappy boar. Measure it, friend.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Henry.", next = "BACK" },
       },
@@ -446,7 +446,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Anyone with an honest face and the coin, but I've turned away three men this season who had neither, and one of them asked too many questions about the watch's patrol hours. A gun's a responsibility, and I'll not hand one to the wrong man." } },
       choices = {
-        { text = "Good. A merchant's honour matters as much as his goods.", next = "BACK", reply = "It does, and I'll not sell to men I'd not trust with a spoon. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Good. A merchant's honour matters as much as his goods.", next = "BACK", reply = "I'll not sell to men I'd not trust with a spoon. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Coin is coin, Henry. Let them answer for its use.", next = "BACK", reply = "No, friend. That's how a man ends up selling guns to the Defias, and I won't. That's my line.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Henry.", next = "BACK" },
       },
@@ -475,7 +475,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf, and a shaman too! Dwarven blackpowder is like good ale, you know, so tell me, do your fire spirits approve of it?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? Mind the powder kegs." },
+        { id = "h_again", text = "Mind the powder kegs while you think of it." },
         { id = "h_again2", text = "Quietly, if you would." },
       },
       choices = {

@@ -101,7 +101,7 @@ P:NPC {
         { text = "What do you do out here?", next = "farm" },
         { text = "Let me see if I can slow the poison.", next = "heal", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") }, class = { "PRIEST", "SHAMAN", "DRUID" } } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
-        { text = "Why do you hunt boars for Kor'ghan?", next = "rh_rituals" },
+        { text = "How did you come to hunt boars for Kor'ghan?", next = "rh_rituals" },
         { text = "The farm seems quiet, apart from the scorpids.", next = "rh_quiet" },
         { text = "What will you do, once Kor'ghan's lessons are done?", next = "w2after" },
         { text = "Hold on, Rhinag.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } } },
@@ -114,7 +114,7 @@ P:NPC {
         { id = "s_saved", when = { questDone = TODO_QUEST("Need for a Cure") }, text = "It was bad, mon, the kind where you start saying goodbye to people in your head. The scar still itch when it rain, which be not often here, so I take it." },
       },
       choices = {
-        { text = "Why go without the antidote?", next = "pride" },
+        { text = "You went without the antidote?", next = "pride" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -129,7 +129,7 @@ P:NPC {
       big = true,
       lines = { { id = "l_default", text = "That knowing a thing and respecting it be two different kinds of knowing, mon. I'll study every beast I hunt from now on, even the ones that look easy, especially those." } },
       choices = {
-        { text = "Respect for the prey keeps you alive.", next = "BACK", reply = "It does, mon, and I learn it with a scar to remind me. The beasts be wiser than we think, and the wise hunter knows it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Respect for the prey keeps you alive.", next = "BACK", reply = "I learn it with a scar to remind me, mon. The beasts be wiser than we think, and the wise hunter knows it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Or strike faster next time. Study wastes time.", next = "BACK", reply = "Faster, maybe, but faster be what got me hurt. I'll study the next one, mon, and strike after.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

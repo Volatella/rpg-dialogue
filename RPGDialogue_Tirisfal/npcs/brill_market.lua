@@ -51,7 +51,7 @@ P:NPC {
     prices = {
       lines = { { id = "pr_default", text = "I keep them fair, which looks sharp to people who remember what things cost before the plague. Every spool on that shelf came up a road with Scarlet scouts on it, and the driver wants paying for his nerve as well as his cart." } },
       choices = {
-        { text = "A trader should say plainly when her thread is second quality.", next = "BACK", reply = "I do, and loudly, and people still buy it and then complain to me. There's no pleasing crafters.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A trader should say plainly when her thread is second quality.", next = "BACK", reply = "Plainly and loudly, and people still buy it and then complain to me. There's no pleasing crafters.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the frayed thread at full price. Crafters can't see in this fog.", next = "BACK", reply = "They can't see in the fog, but they see their seams come apart soon enough. I'd hear about it for months.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "And you take your share on top.", next = "prices2" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -110,7 +110,7 @@ P:NPC {
     buyers = {
       lines = { { id = "b_default", text = "The apothecaries, for vials, by the crate, and then the tailors, for thread, and Innkeeper Renee at the tavern, for salt, since she cooks for the living as well as us. Nobody buys dye, which I find depressing; the dead could stand a little colour." } },
       choices = {
-        { text = "Why so many vials?", next = "buyers_vials" },
+        { text = "What does anyone want with so many vials?", next = "buyers_vials" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -223,7 +223,7 @@ P:NPC {
     news2 = {
       lines = { { id = "nw2_default", text = "That Apothecary Johaan has been buying more vials than one man can possibly need, and that Coleman Farthing's girl isn't sleeping, if any of us can be said to. I don't repeat the unkind things, dear, only the things a neighbour ought to know." } },
       choices = {
-        { text = "That's a fine line to walk.", next = "BACK", reply = "It is, and I walk it in sensible shoes." },
+        { text = "That's a fine line to walk.", next = "BACK", reply = "Fine indeed, and I walk it in sensible shoes." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Is there a Mr. Winters?", next = "husband" },
-        { text = "Why keep shop at all, being dead?", next = "why" },
+        { text = "What keeps you minding a shop, being dead?", next = "why" },
         { text = "What do the living buy here?", next = "living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "You send everyone on to the next shop, I hear.", next = "send" },
         { text = "Your husband says you hear everything in Brill.", next = "news", when = { heardLine = "tir_abe.h_default" } },

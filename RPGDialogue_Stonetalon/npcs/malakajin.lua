@@ -54,7 +54,7 @@ P:NPC {
         { id = "x8_hex_1", text = "The goblins in the Windshear Crag, all of them at once, with a curse that makes their saws bloom into flowers. I'd need a master and ten years for that, but a girl can plan. Who would you hex, if you could?" },
       },
       choices = {
-        { text = "Nobody. Curses rebound on those who cast them.", next = "BACK", reply = "Spoken like a shaman, or someone's grandmother. I'll be careful.", fx = { trait = { cautious = 1 } } },
+        { text = "Nobody. Curses rebound on those who cast them.", next = "BACK", reply = "That's a shaman's answer, or someone's grandmother's. I'll be careful.", fx = { trait = { cautious = 1 } } },
         { text = "The Venture Company, starting with the foremen.", next = "BACK", reply = "Ha! Then we're allies, and when I'm a witch doctor, you'll get a discount on the hexes.", fx = { trait = { brave = 1 } } },
         { text = "What would flowering saws even do?", next = "x8_hex2" },
       },
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Let me see what you sell.", next = "BUSINESS" },
         { text = "Who are you hoping will teach you?", next = "master" },
-        { text = "Why sell reagents up here at Sun Rock?", next = "camp" },
+        { text = "How did you end up selling reagents at Sun Rock?", next = "camp" },
         { text = "What's in all those jars?", next = "pots" },
         { text = "You don't think much of shaman, then?", next = "shaman", when = { class = "SHAMAN" } },
         { text = "Where did an orc learn troll magic?", next = "home", when = { race = "Troll" } },
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things shouldn't be caged, Jeeda. Remember that.", next = "BACK", reply = "I'll remember it, and if he ever takes me on, I'll tell him so to his face. An orc knows what a cage is better than anyone.", fx = { align = { light = 1 } } },
-        { text = "Power is learned the hard way. He's right.", next = "BACK", reply = "I tell myself so when I can't sleep. I'll learn it the hard way, then, and try not to think about the crying.", fx = { align = { light = -1 } } },
+        { text = "Power is learned the hard way. He's right.", next = "BACK", reply = "Maybe he is. I'll learn it the hard way, then, and try not to think about the crying.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -251,7 +251,7 @@ P:NPC {
         { id = "dd_fm_default", text = "Witch doctor things, mon, and I don't ask too many questions, because the answers sometimes follow you home. He say the forest of Stonetalon be full of spirits who remember the night elves, and he want to know what they remember. Do you trust that kind of magic?" },
       },
       choices = {
-        { text = "Any magic that helps the Horde is good magic.", next = "BACK", reply = "Spoken like Jin'Zil himself, mon. I just hunt, so I leave the magic to the ones who don't mind the smell.", fx = { align = { light = -1 } } },
+        { text = "Any magic that helps the Horde is good magic.", next = "BACK", reply = "Jin'Zil say the same thing, mon. I just hunt, so I leave the magic to the ones who don't mind the smell.", fx = { align = { light = -1 } } },
         { text = "Some spirits are better left sleeping, I think.", next = "BACK", reply = "Dat be what my mother used to say, and she be a wise woman. I'll tell Jin'Zil, but he won't listen.", fx = { align = { light = 1 } } },
         { text = "Let me take this another way, Xen'Zilla.", next = "BACK" },
       },
@@ -293,7 +293,7 @@ P:NPC {
     spiders = {
       lines = { { id = "sp_default", text = "Same thing we want, mon: the hunt. We kill the stag and hang the meat, and the Deepmoss smell it from the Webwinder and come crawlin' in the dark to steal it." } },
       choices = {
-        { text = "Why not move the racks?", next = "spiders_move" },
+        { text = "Have you tried moving the racks?", next = "spiders_move" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -379,7 +379,7 @@ P:NPC {
     },
     huntress_theirs = {
       lines = {
-        { id = "ht_default", text = "They do, mon, and it make my teeth ache. They tell the Horde to keep out of Ashenvale, and then they sit up on the Peak like a nest of owls while the Venture Company chew the whole valley down below them, and no Sentinel ever come down to stop it." },
+        { id = "ht_default", text = "Yah, mon, and it make my teeth ache. They tell the Horde to keep out of Ashenvale, and then they sit up on the Peak like a nest of owls while the Venture Company chew the whole valley down below them, and no Sentinel ever come down to stop it." },
       },
       choices = {
         { text = "Maybe they're stretched too thin to fight everyone.", next = "BACK", reply = "Could be, mon, could be. Then they should stop actin' like every tree be theirs to guard, if they can't guard half of them." },

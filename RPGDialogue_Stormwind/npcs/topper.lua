@@ -117,7 +117,7 @@ P:NPC {
         { text = "I lost my home in Lordaeron. I know how it goes.", next = "o_lordaeron", when = { origin = "human_lordaeron_refugee" } },
         { text = "I lost my home too. Gnomeregan.", next = "o_gnomeregan", when = { origin = "gnome_gnomeregan_refugee" } },
         { text = "VanCleef is dead, Topper. I saw to it myself.", next = "k_vancleef", when = { cleared = "The Deadmines" } },
-        { text = "Why talk to me? Most here would call the guards.", next = "k_horde", when = { faction = "Horde" } },
+        { text = "You'd talk to me? Most here would call the guards.", next = "k_horde", when = { faction = "Horde" } },
         { text = "You don't flinch at me, Topper. Why not?", next = "k_forsaken", when = { race = "Scourge" } },
         { text = "Do you ever get down to Ironforge, Topper?", next = "k_dwarf", when = { race = "Dwarf", faction = "Alliance" } },
         { text = "There seem to be a lot of gnomes in the city now.", next = "k_gnome", when = { race = "Gnome", faction = "Alliance" } },
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "cn_default", text = "A noble once gave me a whole silver, friend, and made his footman hand it over so he wouldn't have to touch my palm. I've never decided whether to be grateful or insulted, so most days I'm both." } },
       choices = {
         { text = "Charity from a glove is still charity. Be grateful.", next = "BACK", reply = "Oh, I was grateful, friend, grateful as a cat, and twice as quick about pocketing it. It's only the glove I've never forgiven.", fx = { align = { light = 1 } } },
-        { text = "Charity that sneers isn't worth taking.", next = "BACK", reply = "Spoken like someone with supper waiting, friend. A silver's a silver, and I've never yet seen a sneer spoil bread.", fx = { align = { light = -1 } } },
+        { text = "Charity that sneers isn't worth taking.", next = "BACK", reply = "Easy to say with supper waiting, friend. A silver's a silver, and I've never yet seen a sneer spoil bread.", fx = { align = { light = -1 } } },
       },
     },
     coin_adv = {
@@ -387,7 +387,7 @@ P:NPC {
         { text = "I can't believe people pay for armour shining.", next = "lv_shine" },
         { text = "Where do you sleep?", next = "lv_sleep" },
         { text = "Do the guards trouble you?", next = "lv_guards" },
-        { text = "Why not find honest work?", next = "lv_work" },
+        { text = "Have you tried finding honest work?", next = "lv_work" },
         { text = "Tell me one of your stories.", next = "stories" },
         { text = "Let's talk about something else.", next = "hello" },
       },
@@ -428,7 +428,7 @@ P:NPC {
     },
     lv_shine = {
       lines = {
-        { id = "ls_default", text = "They do, friend, if they've a parade, or a lady to visit, or a sergeant who checks. I've a rag, a tin of goose fat and the patience of a saint, and I can get the mud off a breastplate in the time it takes the owner to complain about the price." },
+        { id = "ls_default", text = "You'd be amazed, friend, if they've a parade, or a lady to visit, or a sergeant who checks. I've a rag, a tin of goose fat and the patience of a saint, and I can get the mud off a breastplate in the time it takes the owner to complain about the price." },
         { id = "ls_plate", when = { class = { "WARRIOR", "PALADIN" } }, text = "They do, friend, and you'd be one of my best customers if you stood still. I've a rag, a tin of goose fat and the patience of a saint, and I can see from here you've got three days of road on those greaves." },
       },
       choices = {
@@ -501,7 +501,7 @@ P:NPC {
       big = true,
       lines = { { id = "lgs_default", text = "Oh, I do, friend, I respect it no end, especially the part where they don't do it very hard. A city needs its guards and it needs its beggars, because otherwise who would the guards have to chase?" } },
       choices = {
-        { text = "Order is what keeps this city standing, Topper.", next = "BACK", reply = "It does, and I'd not want them gone, not with what's down in the Stockade. Only I'd like them to remember I'm part of the city too.", fx = { align = { order = 1 } } },
+        { text = "Order is what keeps this city standing, Topper.", next = "BACK", reply = "I'd not want the guards gone, not with what's down in the Stockade. Only I'd like them to remember I'm part of the city too.", fx = { align = { order = 1 } } },
         { text = "A city that chases its poor has its priorities wrong.", next = "BACK", reply = "That's a sentiment I'll drink to, friend, if you're buying. Not that I'd ask, you understand.", fx = { align = { order = -1 } } },
       },
     },
@@ -547,7 +547,7 @@ P:NPC {
       choices = {
         { text = "The kobold and the candle.", next = "s_kobold" },
         { text = "A murloc followed you home?", next = "s_murloc" },
-        { text = "Why did a gnoll want your hat?", next = "s_gnoll" },
+        { text = "A gnoll wanted your hat? How did that happen?", next = "s_gnoll" },
         { text = "You met King Llane?", next = "s_llane" },
         { text = "Have you ever ridden the tram?", next = "s_tram" },
         { text = "That's enough stories for now.", next = "hello" },
@@ -607,7 +607,7 @@ P:NPC {
       lines = { { id = "sl2_default", text = "Tall, friend, and smiling, with a beard like a Westfall hayrick, and kind to a boy with a turnip, which is all I know about kings. Now there's another one off somewhere and a boy on the throne, and I hope somebody's buying that lad turnips." } },
       choices = {
         { text = "King Varian will come home. Stormwind will be whole again.", next = "BACK", reply = "I hope so, friend, truly I do, for the boy's sake as much as anyone's. I'll light a candle for it, if I can find a candle.", fx = { align = { order = 1 }, opinion = { stormwind_mood = "trust_crown" } } },
-        { text = "Kings come and go. The city looks after itself.", next = "BACK", reply = "They do, and the city does, and I suppose I'm part of the looking after. A poor part, but a part.", fx = { align = { order = -1 } } },
+        { text = "Kings come and go. The city looks after itself.", next = "BACK", reply = "And the city does, and I suppose I'm part of the looking after. A poor part, but a part.", fx = { align = { order = -1 } } },
         { text = "What do you hear about the king?", next = "n_king" },
       },
     },
@@ -659,7 +659,7 @@ P:NPC {
       big = true,
       lines = { { id = "das_default", text = "Honest, is it? Honest the way a scale is honest, friend, as long as you don't ask who made the weights. I don't begrudge them, mind, they tip better than the nobles." } },
       choices = {
-        { text = "Fair trade needs rules. They keep the market straight.", next = "BACK", reply = "They do, friend, and they keep my pockets crooked. Still, I'll grant you the auctioneers don't cheat, they just charge for it.", fx = { align = { order = 1 } } },
+        { text = "Fair trade needs rules. They keep the market straight.", next = "BACK", reply = "Straight for them, friend, and crooked for my pockets. Still, I'll grant you the auctioneers don't cheat, they just charge for it.", fx = { align = { order = 1 } } },
         { text = "A market with a toll on every coin is a racket.", next = "BACK", reply = "Said as much myself, friend, though not so loud, because one of them throws me a copper on Fridays.", fx = { align = { order = -1 } } },
       },
     },
@@ -692,7 +692,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise. Some secrets keep the city safe.", next = "BACK", reply = "Wise, aye, and I'll keep my nose out of it, friend. A beggar who sees too much doesn't stay a beggar very long.", fx = { align = { order = 1 } } },
-        { text = "Secrets in this city usually hide rot.", next = "BACK", reply = "They do, friend, they do, but rot's not my business and breathing is. I'll keep my eyes on the cobbles.", fx = { align = { order = -1 } } },
+        { text = "Secrets in this city usually hide rot.", next = "BACK", reply = "Usually, friend, usually, but rot's not my business and breathing is. I'll keep my eyes on the cobbles.", fx = { align = { order = -1 } } },
       },
     },
     d_canal = {
@@ -812,7 +812,7 @@ P:NPC {
       lines = { { id = "nks_default", text = "A good man, yes, and a tired one, friend, and the nobles talk over him in council, or so the footmen tell me when they've had a drink. I'd sooner a tired good man than a rested bad one, but I'd like to see the king home all the same." } },
       choices = {
         { text = "The Crown will hold. Stormwind always holds.", next = "BACK", reply = "It always has, friend, though some years it's held by its fingernails. I'll hope with you.", fx = { align = { order = 1 }, opinion = { stormwind_mood = "trust_crown" } } },
-        { text = "The nobles are running this city into the ground.", next = "BACK", reply = "You'll not get an argument from me, friend, though you might from the guard behind you. Mind your voice in the square.", fx = { align = { order = -1 } } },
+        { text = "The nobles are running this city into the ground.", next = "BACK", reply = "No argument from me, friend, though the guard behind you might have one. Mind your voice in the square.", fx = { align = { order = -1 } } },
       },
     },
     n_westfall = {
@@ -822,7 +822,7 @@ P:NPC {
         { id = "nwf_vc", when = { cleared = "The Deadmines" }, text = "Better than it was, friend, now somebody's gone into the Deadmines and pulled the Brotherhood's head off. The farms are still burned and the harvest's still thin, but the families coming up the road this month say the nights are quieter, and that's a start." },
       },
       choices = {
-        { text = "The Crown has abandoned Westfall. It's shameful.", next = "BACK", reply = "It is, and there's a farmer in me who weeps for it. Somebody ought to tell the Keep, and somebody ought to be you, not me.", fx = { align = { order = -1 }, opinion = { westfall = "abandoned" }, learn = { "westfall", "people_militia" } } },
+        { text = "The Crown has abandoned Westfall. It's shameful.", next = "BACK", reply = "Shameful's the word, and there's a farmer in me who weeps for it. Somebody ought to tell the Keep, and somebody ought to be you, not me.", fx = { align = { order = -1 }, opinion = { westfall = "abandoned" }, learn = { "westfall", "people_militia" } } },
         { text = "The Crown has many fires. Westfall must be patient.", next = "BACK", reply = "Patient? Westfall's been patient till the corn rotted, friend. But I'll grant the Crown's got a great many buckets and only one well.", fx = { align = { order = 1 }, opinion = { westfall = "patience" }, learn = { "westfall", "people_militia" } } },
         { text = "Would you ever go back?", next = "n_goback" },
       },
@@ -884,7 +884,7 @@ P:NPC {
       lines = { { id = "nms_default", text = "Wronged, aye, and then they wronged me, friend, and the farmers next door, so where does the wronging stop? I've thought about it many a night under that bridge, and I've never got further than being cold." } },
       choices = {
         { text = "The nobles started it. The blame is theirs.", next = "BACK", reply = "That's where it started, friend, I'll not argue. I only wish it had ended there instead of at my barn door.", fx = { align = { order = -1 }, opinion = { defias = "masons_wronged" }, learn = { "stonemasons", "defias" } } },
-        { text = "Whatever the cause, the Defias are criminals now.", next = "BACK", reply = "They are, friend, criminals and worse, and they took my land to prove it. But I still remember them as masons buying a round.", fx = { align = { order = 1 }, learn = { "stonemasons", "defias" } } },
+        { text = "Whatever the cause, the Defias are criminals now.", next = "BACK", reply = "Criminals and worse, friend, and they took my land to prove it. But I still remember them as masons buying a round.", fx = { align = { order = 1 }, learn = { "stonemasons", "defias" } } },
       },
     },
     n_masons_knew = {
@@ -1308,8 +1308,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you've a generous face, friend, and I tell everybody that, I'll admit, but with you I happen to mean it. You stop, and you listen, and that's worth more than any copper." },
-      { id = "rg_2", text = "I think you'd have made a fine farmer, friend, and I don't say that lightly. You've got the patience for a slow crop and the back for a hard season." },
+      { id = "rg_1", text = "You've a generous face, friend. I tell everybody that, I'll admit, but with you I happen to mean it. You stop, and you listen, and that's worth more than any copper." },
+      { id = "rg_2", text = "You'd have made a fine farmer, friend, and I don't say that lightly. You've got the patience for a slow crop and the back for a hard season." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've been kinder to an old man on a step than most folk are to their own mothers, friend. I've told the Duchess about you, and she's a cat who doesn't impress easy." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a bit of the Light about you, friend, like the glow off a harvest moon. The priest who blessed my eyes had the same look, and I've never forgotten it." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "You've got a dark edge to you, friend, like a field after the burn. But I've seen good wheat come up out of burnt ground, and I've not given up on you." },
@@ -1344,7 +1344,7 @@ P:NPC {
       { id = "fv_2", text = "If you pass the old farms south of Sentinel Hill, see whether anyone's planted pumpkins on the forty acres. Just look, friend, and tell me, and I'll know whether to laugh or cry." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, friend, and you're the only one I've made since I came to this step who never once paid me to be. That makes you priceless, by a beggar's reckoning." },
+      { id = "fr_1", text = "With all my heart, friend, and you're the only one I've made since I came to this step who never once paid me to be. That makes you priceless, by a beggar's reckoning." },
       { id = "fr_2", text = "Friend? You're near enough family, and I'd give you the dry end of my bridge on a wet night. That's the best I've got, and it's yours." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a blessing, the way the old priest was. You'll be in my prayers, friend, and they're not much, but they're honest." },
     },

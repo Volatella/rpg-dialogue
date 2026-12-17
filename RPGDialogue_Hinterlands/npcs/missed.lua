@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "Parts should be sold as tested, not as hoped.", next = "BACK", reply = "Exactly! I test everything twice, and some things three times, ever since the incident.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the sixty percent model as a hundred percent.", next = "BACK", reply = "It would explode at around sixty-one percent, and then where would my reputation be?", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why camp in the middle of troll country?", next = "why" },
+        { text = "You camp in the middle of troll country? On purpose?", next = "why" },
         { text = "What are you building?", next = "building" },
         { text = "Do the trolls and wolves leave you alone?", next = "safe" },
         { text = "Who is Gigget to you?", next = "y_gigget" },
@@ -398,7 +398,7 @@ P:NPC {
     y_gnomer = {
       lines = { { id = "y_gnomer_d", text = "Just barely, carrying a crate of parts instead of my journals. I've wondered ever since whether I saved the wrong thing. Gigget says the parts kept us fed. My journals had forty years of ideas in them." } },
       choices = {
-        { text = "Ideas can be rebuilt. You chose well.", next = "BACK", reply = "Gigget says the same! I'm starting to believe it.", fx = { align = { light = 1 } } },
+        { text = "Ideas can be rebuilt. You chose well.", next = "BACK", reply = "You really mean that? I'm starting to believe it.", fx = { align = { light = 1 } } },
         { text = "You should go back for the journals.", next = "y_back" },
       },
     },

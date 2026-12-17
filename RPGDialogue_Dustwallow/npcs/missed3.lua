@@ -158,7 +158,7 @@ P:NPC {
       },
     },
     sewing = {
-      lines = { { id = "s_default", text = "I do, more often than I will admit in Orgrimmar. They pay in meat from Ogg'marr's block, and I have learned not to ask what the meat was." } },
+      lines = { { id = "s_default", text = "Who do you think? More often than I will admit in Orgrimmar. They pay in meat from Ogg'marr's block, and I have learned not to ask what the meat was." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     how = {
@@ -426,7 +426,7 @@ P:NPC {
     },
     ythink = {
       lines = {
-        { id = "ykagoro1", text = "I think someone wanted it to look like the Horde. Those who did it left more marks than raiders ever do. A raider wants to be gone, but this one wanted to be seen." },
+        { id = "ykagoro1", text = "Someone wanted it to look like the Horde. Those who did it left more marks than raiders ever do. A raider wants to be gone, but this one wanted to be seen." },
       },
       choices = {
         { text = "Who would want that?", next = "ywho" },
@@ -568,7 +568,7 @@ P:NPC {
       choices = {
         { text = "Every man deserves a chance to clear his name.", next = "BACK", reply = "Thank you. That means more than you know.", fx = { align = { honor = 1 } } },
         { text = "Deserters deserve what they get.", next = "BACK", reply = "Then leave me be, and go tell Theramore where I am.", fx = { align = { honor = -1 } } },
-        { text = "Why did you desert?", next = "why" },
+        { text = "How did a marine end up a deserter?", next = "why" },
         { text = "The men at Lost Point threw you out.", next = "lost_point" },
         { text = "How did your badge end up at the inn?", next = "badge", when = { any = { { questActive = TODO_QUEST("Lieutenant Paval Reethe") }, { questDone = TODO_QUEST("Lieutenant Paval Reethe") } } } },
         { text = "You can't hide out here forever.", next = "forever" },
@@ -639,7 +639,7 @@ P:NPC {
     },
     kt_jaina = {
       big = true,
-      lines = { { id = "ktj_default", text = "I think she's the reason I'm sleeping in a bog. Her father crossed an ocean to avenge Lordaeron, and she let the Warchief's orcs butcher him at her gates, and then she shook hands with the beasts over his body. Every marine who stayed in her colors is a saint or a fool, and I never met a saint." } },
+      lines = { { id = "ktj_default", text = "She's the reason I'm sleeping in a bog. Her father crossed an ocean to avenge Lordaeron, and she let the Warchief's orcs butcher him at her gates, and then she shook hands with the beasts over his body. Every marine who stayed in her colors is a saint or a fool, and I never met a saint." } },
       choices = {
         { text = "She betrayed her father and her people.", next = "BACK", reply = "There, you see it too, and you never even wore the tabard. Say that in Theramore and see how welcome you stay.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "You deserted. Don't blame her for your choices.", next = "BACK", reply = "Easy for you to say with dry boots. Maybe you're right, but it changes nothing out here.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },

@@ -81,7 +81,7 @@ P:NPC {
         { text = "Who should I train with?", next = "trainers", when = { race = "Skyborne" } },
         { text = "What is this village, and who are your people?", next = "village", when = { ["not"] = { race = "Skyborne" } } },
         { text = "Something about me troubles you, I can tell. Speak.", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Why do the Al'Aketh make you wary of priests?", next = "xpriest", when = { class = "PRIEST", ["not"] = { race = "Skyborne" } } },
+        { text = "The Al'Aketh have made you wary of priests?", next = "xpriest", when = { class = "PRIEST", ["not"] = { race = "Skyborne" } } },
         { text = "The Light holds me up. Shall I tell you of it?", next = "xpala", when = { class = "PALADIN" } },
         { text = "Winds be with you, Rorian.", next = "END" },
       },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "rf_default", text = "Especially from them. There are relics lying in the ruins of Ban'aethal right now, I'd wager, and in places the Al'Aketh hold, and each of them is a story that stopped in the middle." },
       },
       choices = {
-        { text = "Then I'll bring back any I find, whatever the danger.", next = "BACK", reply = "Spoken like a true child of Zephras, and I'll hold you to it. Bring them home to us.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then I'll bring back any I find, whatever the danger.", next = "BACK", reply = "Now that's a child of Zephras talking, and I'll hold you to it. Bring them home to us.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "The dead don't need them. The living should keep what they find.", next = "BACK", reply = "They're not trophies, child, they're memory. I'd thought you'd learned better in this grove.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -171,7 +171,7 @@ P:NPC {
           text = "You saw them yourself at the standing stones, so I needn't describe them. We'd been content to watch them from a distance, and they took our patience for weakness." },
       },
       choices = {
-        { text = "Why didn't you act sooner?", next = "cult_wait" },
+        { text = "Did you never think to act sooner?", next = "cult_wait" },
         { text = "A cult like that must have a leader.", next = "cult_lead" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -241,7 +241,7 @@ P:NPC {
           text = "Thendal Village, cousin, for that's what you are, more or less. Our ancestors left Eldre'Thalas in Kalimdor ten thousand years ago, and I'm told you'll understand most of what we say if you listen past the accent." },
       },
       choices = {
-        { text = "Why did your ancestors leave Kalimdor?", next = "village_why" },
+        { text = "Tell me how your ancestors came to leave Kalimdor.", next = "village_why" },
         { text = "Your people can't have seen outsiders in a long while.", next = "village_out" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -283,7 +283,7 @@ P:NPC {
       lines = { { id = "xp_default", text = "Kneel, they say, and the Windlord will save us. The Al'Aketh are the only priesthood we've ever had, but our people put their trust in the spirits and in each other, and anyone who asks us to kneel has a hard road here." },
       },
       choices = {
-        { text = "Then I'll ask no one to kneel. Faith should be free.", next = "BACK", reply = "You'll be welcome here, in time. The winds don't ask anyone to kneel.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then I'll ask no one to kneel. Faith should be free.", next = "BACK", reply = "Then this village will welcome you, in time. The winds don't ask anyone to kneel.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A true faith would steady your people. You need one.", next = "BACK", reply = "Steady, or shackle? We've seen what the Al'Aketh's faith does to frightened people. We'll find our own way.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -380,7 +380,7 @@ P:NPC {
       choices = {
         { text = "What does the Council of Elders do?", next = "council" },
         { text = "The winds must tell you all sorts of things.", next = "winds" },
-        { text = "Why test the young at all?", next = "trial" },
+        { text = "Do the young really need testing?", next = "trial" },
         { text = "Where should I go after Thendal?", next = "shendar", when = { race = "Skyborne" } },
         { text = "How do your people see us outsiders?", next = "outsiders", when = { ["not"] = { race = "Skyborne" } } },
         { text = "We kaldorei remember Eldre'Thalas too.", next = "xnelf", when = { race = "NightElf" } },
@@ -406,7 +406,7 @@ P:NPC {
         { id = "co_default", text = "We govern Zephras, as the elders have since the Shal'nan set down his rule and gave it to a council of the provinces. The people choose who sits on it now, and High Elder Talaanis Shadowsong speaks for all of us in Valanaar." },
       },
       choices = {
-        { text = "Why did the Shal'nan give up his rule?", next = "shalnan" },
+        { text = "What made the Shal'nan give up his rule?", next = "shalnan" },
         { text = "The High Elder seems a careful sort.", next = "talaanis" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -547,7 +547,7 @@ P:NPC {
           text = "Warily, and with some puzzlement, because none of us had ever seen your kind before the skycutters came. The children have been arguing about whether you're very short elves." },
       },
       choices = {
-        { text = "You were right to come out of hiding.", next = "BACK", reply = "I think so too, though I'd not say it on the Council floor. Winds keep you, guest.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "You were right to come out of hiding.", next = "BACK", reply = "It was the right choice, though I'd not say so on the Council floor. Winds keep you, guest.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some of you should have stayed hidden.", next = "BACK", reply = "Some of us agree with you, and they'll say so to your face. I'm not one of them, but I'll not argue.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -747,7 +747,7 @@ P:NPC {
         { id = "ra_default", text = "Keep the grove safe, mostly from things that used to be harmless. The cirrusflies swarm, the ursera come too close, and lately there are grey robes in the ruins south of here, which is not the kind of company I wanted." },
       },
       choices = {
-        { text = "Why have harmless things turned dangerous?", next = "rangers_why" },
+        { text = "How have harmless things turned so dangerous?", next = "rangers_why" },
         { text = "Grey robes?", next = "rangers_cult" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

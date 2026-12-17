@@ -45,7 +45,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you want from me?", next = "price" },
-        { text = "Why runecloth and coal?", next = "cold" },
+        { text = "Runecloth and coal, of all things?", next = "cold" },
         { text = "So forgiveness is for sale?", next = "forgive" },
         { text = "Who's going to be cross about it?", next = "enemies" },
         { text = "I've done nothing to the Cartel.", next = "innocent", when = { reputation = { faction = "Everlook", min = "friendly" } } },
@@ -86,7 +86,7 @@ P:NPC {
     cold = {
       lines = { { id = "co_default", text = "Have you felt this place? Winterspring's cold enough to freeze the gears in your pocket watch, and most of us goblins came up here from Booty Bay and Gadgetzan where it's nice and toasty. We need blankets and we need fires, and you're gonna help." } },
       choices = {
-        { text = "Why not just go back south?", next = "south" },
+        { text = "Wouldn't you rather go back south?", next = "south" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -824,7 +824,7 @@ P:NPC {
         { id = "far_default", text = "Home is ash, and the Scourge walks its streets. I was abroad on a merchant's business when Quel'Thalas fell, and when I learned of it there was nowhere left to return to." },
       },
       choices = {
-        { text = "Why come to Winterspring, of all places?", next = "far_why" },
+        { text = "Of all places, you chose Winterspring?", next = "far_why" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -976,7 +976,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS", when = { faction = "Alliance" } },
-        { text = "Why keep a shop where nobody passes?", next = "shop" },
+        { text = "Does anyone ever come to a shop out here?", next = "shop" },
         { text = "What does Starfall watch for?", next = "watch" },
         { text = "The goblins at Everlook would undercut you.", next = "goblins" },
         { text = "What do crafters ask you for most?", next = "ask", when = { profession = { "Tailoring", "Leatherworking", "Skinning" } } },
@@ -1208,7 +1208,7 @@ P:NPC {
       },
       choices = {
         { text = "Go and see it. Kaldorei have hidden from the world too long.", next = "BACK",
-          reply = "I tell myself so over the kettle, and it's lovely to hear someone else say it. One spring, when Starfall can spare me, I'll take the boat from Auberdine.",
+          reply = "That's my kettle talk, and it's lovely to hear someone else say it. One spring, when Starfall can spare me, I'll take the boat from Auberdine.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { kaldorei_immortality = "freed" } } },
         { text = "The elders have a point. Your place is here, with your people.", next = "BACK",
           reply = "Perhaps it is, and the Sentinels would go hungry without me, which I take very seriously. I'll stay, for now, but I'll keep the wanting.",
@@ -1221,7 +1221,7 @@ P:NPC {
         { id = "wr_default", text = "No, he hasn't, and he'll tell you about the cave and the cubs if you let him, and he's right to grieve it. But Jaron eats at my brazier every evening and toasts my broth as if it were Ironforge ale, and I can't make myself think of him as a fire waiting to happen." },
       },
       choices = {
-        { text = "Grief makes people judge whole races.", next = "BACK", reply = "It does, and I try not to blame him for it. I only bring him a bowl and talk about something else.", fx = { affinity = 1 } },
+        { text = "Grief makes people judge whole races.", next = "BACK", reply = "I try not to blame him for it. I only bring him a bowl and talk about something else.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

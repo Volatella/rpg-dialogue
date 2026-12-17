@@ -157,7 +157,7 @@ P:NPC {
         { id = "tp_hated", when = { reputation = { faction = "Timbermaw Hold", max = "unfriendly" } }, text = "You know that power well, Gorn thinks, since our guards would sooner gut you than let you pass. Change that, and the road opens again." },
       },
       choices = {
-        { text = "Guarding the road is your right. It's your home.", next = "BACK", reply = "It is, and Gorn is glad an outsider sees it. Most only see a toll they wish they did not have to pay.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Guarding the road is your right. It's your home.", next = "BACK", reply = "Gorn is glad an outsider sees it. Most only see a toll they wish they did not have to pay.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Roads should be open to everyone, furbolg or not.", next = "BACK", reply = "Open roads are for those who have nothing to lose, outsider. The Timbermaw have lost enough.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -168,7 +168,7 @@ P:NPC {
         { id = "tr_friend", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } }, text = "You have already begun, and the hold has noticed. Keep on, and in time the shamans will know your name without asking Gorn." },
       },
       choices = {
-        { text = "Why do you need outsiders at all?", next = "trust_ask" },
+        { text = "Do you need outsiders at all?", next = "trust_ask" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -376,7 +376,7 @@ P:NPC {
         { id = "w_default", text = "On the Deadwood themselves, in Deadwood Village and Felpaw, carried by their shamans and their den watchers. The Winterfall ones you'll find in the snow beyond the tunnel, in Winterspring, if you're strong enough to take them." },
       },
       choices = {
-        { text = "Why do they carry them into fights?", next = "carry" },
+        { text = "They carry them into fights, even so?", next = "carry" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -394,7 +394,7 @@ P:NPC {
         { id = "k_default", text = "I read them, and then I bury them in salt, and when the salt turns grey I bury them again in fresh. Nobody has told me whether that works, but nothing has crawled out of the basket yet." },
       },
       choices = {
-        { text = "Why not simply destroy them?", next = "destroy" },
+        { text = "Wouldn't it be safer to destroy them?", next = "destroy" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -569,7 +569,7 @@ P:NPC {
         { id = "l_default", text = "Ask Grazle and Nafien outside the gates; they know which Deadwood need killing and which feathers the elders want to see. Bring enough proof often enough, and the hold will start saying your name kindly." },
       },
       choices = {
-        { text = "Why must it take so long?", next = "loyal_slow" },
+        { text = "Must it take so long?", next = "loyal_slow" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -580,7 +580,7 @@ P:NPC {
       },
       choices = {
         { text = "A wise rule. Trust should be earned slowly.", next = "BACK", reply = "Meilosh is glad you see it, outsider. Come back often, and one day Meilosh will open his packs for you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules like that keep good friends waiting outside.", next = "BACK", reply = "They do, and Meilosh is sorry for it. But a good friend waits, and a false one does not.", fx = { align = { order = -1 } } },
+        { text = "Rules like that keep good friends waiting outside.", next = "BACK", reply = "Meilosh is sorry for it. But a good friend waits, and a false one does not.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -625,7 +625,7 @@ P:NPC {
     hold = {
       lines = { { id = "hd_default", text = "Warm, and dark, and full of the sound of the tribe, which is good. The tunnels run all the way through the mountain to Winterspring, and the furless use them to walk from one to the other without the cold. Meilosh thinks the furless should be more grateful." } },
       choices = {
-        { text = "Why do the Timbermaw let us through at all?", next = "hold2" },
+        { text = "How is it the Timbermaw let us through at all?", next = "hold2" },
         { text = "I'm grateful. It's a long walk otherwise.", next = "hold2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

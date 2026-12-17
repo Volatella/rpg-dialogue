@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "My old masters in Ironforge would say the stone and the fire are titan-made and need no spirits. But I've known shamans who could make a forge sing." } },
       choices = {
-        { text = "A smith's honest work and a shaman's listening go well together.", next = "BACK", reply = "They do, an' I'll admit it aloud, though my old masters would choke on their beards tae hear it.", fx = { align = { honor = 1 } } },
+        { text = "A smith's honest work and a shaman's listening go well together.", next = "BACK", reply = "Aye, an' I'll admit it aloud, though my old masters would choke on their beards tae hear it.", fx = { align = { honor = 1 } } },
         { text = "Titan-made or not, I'll work my own way.", next = "BACK", reply = "That's the dwarf in ye talkin', an' I'll no' argue. Just mind the fire doesnae mind ye.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -158,7 +158,7 @@ P:NPC {
         { text = "Does it trouble you, digging so much iron out of the hills, Therum?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Would you forge for someone the priests mutter about, Therum?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you think a shaman could learn the forge, Therum?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Why do dwarves and humans fight so well together?", next = "xpt_therum", when = { party = { race = "Dwarf" } } },
+        { text = "How did dwarves and humans come to fight so well together?", next = "xpt_therum", when = { party = { race = "Dwarf" } } },
         { text = "I'll mind the sparks.", next = "END" },
       },
     },
@@ -178,7 +178,7 @@ P:NPC {
       lines = { { id = "k_default", text = "Quiet, these days. King Varian's armour sits on its stand where I left it, oiled every week in case he comes home, an' the young king's still too small for a breastplate. I make guards' mail now, an' pray." } },
       choices = {
         { text = "He'll come home, so keep it oiled.", next = "BACK", reply = "Every week, aye, an' I'll keep at it until he walks through that door or I can't lift the cloth.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "The kingdom needs a king who's here.", next = "BACK", reply = "It does, an' it'll have one when the young king's grown. Until then, the armour waits.", fx = { align = { order = -1 } } },
+        { text = "The kingdom needs a king who's here.", next = "BACK", reply = "An' it'll have one when the young king's grown. Until then, the armour waits.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -357,7 +357,7 @@ P:NPC {
         { text = "Do you sell anything for hunters, Kaita?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the Lamb's cellar folk buy from you, Kaita?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do the dwarves of the forge pray much, Kaita?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why do you dislike the Trade District's merchants, Kaita?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What's your quarrel with the Trade District's merchants, Kaita?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does the Deeprun Tram ever carry anything living, Kaita?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Does a mage need anything from a smith's supplier, Kaita?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you think Ironforge accepts shamans, Kaita?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
@@ -452,7 +452,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise, Lilliam. Keep that one on paper.", next = "BACK", reply = "Wise, yes, and probably the reason I still have both eyebrows. It's on paper, firmly.", fx = { align = { order = 1 } } },
-        { text = "Bind it properly and it'll do as it's told.", next = "BACK", reply = "The last gnome said the same, and her workshop's now a crater with very good acoustics. I'll pass.", fx = { align = { order = -1 } } },
+        { text = "Bind it properly and it'll do as it's told.", next = "BACK", reply = "The last gnome who tried that has a crater for a workshop now, with very good acoustics. I'll pass.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Lilliam.", next = "BACK" },
       },
     },
@@ -476,7 +476,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "I think so, mostly, though the mages in the Quarter get terribly offended when I say it. Gnomeregan had arcanists who worked from formulae, and they never set the curtains on fire, or at least not without meaning to." } },
+      lines = { { id = "xmage_default", text = "Mostly, yes, though the mages in the Quarter get terribly offended when I say it. Gnomeregan had arcanists who worked from formulae, and they never set the curtains on fire, or at least not without meaning to." } },
       choices = {
         { text = "Magic needs discipline and formulae, or it goes wrong.", next = "BACK", reply = "Exactly! Formulae are just instructions that don't explode as often. Mostly.", fx = { align = { order = 1 } } },
         { text = "Magic is instinct, and formulae only slow you down.", next = "BACK", reply = "Instinct is just formulae you haven't written down yet! But I'll grant it's faster.", fx = { align = { order = -1 } } },
@@ -724,7 +724,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every miner prays, whether he admits it or no', because there's nothin' like a creakin' tunnel tae make a dwarf religious. I've lost friends tae the deep, an' I'd no' mind someone sayin' a word for them." } },
       choices = {
         { text = "I'll pray for your friends, Gelman, and for every miner below.", next = "BACK", reply = "Thank ye. They'd like that, I think, wherever they are.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A sound tunnel prop does more than any prayer.", next = "BACK", reply = "It does, an' I've built thousands o' them. But I'll still say a wee prayer under every one.", fx = { align = { light = -1 } } },
+        { text = "A sound tunnel prop does more than any prayer.", next = "BACK", reply = "I've built thousands o' them. But I'll still say a wee prayer under every one.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -772,7 +772,7 @@ P:NPC {
         { text = "I expect beasts trouble the mines now and then, Gelman.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Something happened to the miner you knew.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do miners ever ask for prayers, Gelman?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why does Stormwind still need Ironforge's help to rebuild?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Surely Stormwind could rebuild without Ironforge by now?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do you leave anything behind in the mines for the hills, Gelman?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Could magic make mining any easier, Gelman?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you miss Ironforge's stone, Gelman?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },

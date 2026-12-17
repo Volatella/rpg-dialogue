@@ -63,7 +63,7 @@ P:NPC {
       },
       choices = {
         { text = "The Scourge seem to be after something out west.", next = "west" },
-        { text = "Why aren't you out there fighting them yourself?", next = "post" },
+        { text = "You'd not rather be out there fighting them yourself?", next = "post" },
         { text = "Tell me about Agamand Mills.", next = "mills" },
         { text = "I'm told you have a task for a warrior.", next = "ulag", when = { class = "WARRIOR" } },
         { text = "Who was Ulag, before he was a prisoner?", next = "ulag_after", when = { questDone = TODO_QUEST("Ulag the Cleaver") } },
@@ -83,7 +83,7 @@ P:NPC {
     },
     west_road = {
       big = true,
-      lines = { { id = "wr_default", text = "It does, and so does every claw and skull you bring back from it. The Scourge counts its dead and so do we, and I mean for our count to be the bigger one." } },
+      lines = { { id = "wr_default", text = "So does every claw and skull you bring back from it. The Scourge counts its dead and so do we, and I mean for our count to be the bigger one." } },
       choices = {
         { text = "Then I'll keep the count running in our favor.", next = "BACK", reply = "Good, because the Scourge never stops counting, and neither do I. Bring me the tallies and I'll see they go to the Undercity with your name beside them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Counting's for clerks. I'll fight where the fighting's good.", next = "BACK", reply = "Clerks keep Brill standing, so mind how you sneer at them. Fight where you like, but the Deathguard only remember what's written down.", fx = { align = { order = -1 } } },

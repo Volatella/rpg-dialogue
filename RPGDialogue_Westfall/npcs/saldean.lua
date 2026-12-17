@@ -337,7 +337,7 @@ P:NPC {
       },
     },
     farmhand = {
-      lines = { { id = "fa_default", text = "You'll know the soil out here's gone thin, then. Whose fields were you on, before?" } },
+      lines = { { id = "fa_default", text = "Then you know the soil out here's gone thin. Whose fields were you on, before?" } },
       choices = {
         { text = "A farm the Defias hold now.", next = "farmhand_theirs" },
         { text = "I'd rather not say.", next = "BACK" },

@@ -176,7 +176,7 @@ P:NPC {
         { id = "x4_cloth_1", text = "Linen from the Forsaken, who weave it in Brill and sell it cheap, and wool from the tauren herds in Mulgore. The finer stuff, silk and mageweave, comes in by zeppelin, and then the price goes up and so does my temper." },
       },
       choices = {
-        { text = "Why not weave your own?", next = "x4_cloth2" },
+        { text = "Have you never tried weaving your own?", next = "x4_cloth2" },
         { text = "Forsaken linen. That's a strange thought.", next = "x4_cloth2" },
         { text = "I'll leave the weaving to the weavers. Next.", next = "BACK" },
       },
@@ -315,7 +315,7 @@ P:NPC {
         { id = "x4_old_1", text = "That cleaver at the end, with the notched edge, which came out of the Second War on the back of an orc who carried it from Blackrock to the camps. He sold it to me for bread when he was too old to lift it, and I have never been able to sell it on." },
       },
       choices = {
-        { text = "Why has nobody bought it?", next = "x4_old2" },
+        { text = "Nobody's bought it in all this time?", next = "x4_old2" },
         { text = "It should be in a hall, not a rack.", next = "x4_old2" },
         { text = "Old steel has its own stories. Something else.", next = "BACK" },
       },
@@ -603,7 +603,7 @@ P:NPC {
         { id = "x4_korg2_1", text = "Once, with the eyebrow, and he laughed for a full minute before he brought me salve. Now he keeps a jar of it on his counter labelled for Whuut, which everyone who comes into the shop can read." },
       },
       choices = {
-        { text = "That's kindness in disguise.", next = "BACK", reply = "I think so too, though I would never tell him." },
+        { text = "That's kindness in disguise.", next = "BACK", reply = "Shh. I would never tell him." },
         { text = "I'd have taken the jar down.", next = "BACK", reply = "I tried, and he put up a bigger one." },
       },
     },
@@ -654,7 +654,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Yelmak have you doing?", next = "work" },
-        { text = "Why are you always in a hurry?", next = "hurry" },
+        { text = "Are you ever not in a hurry?", next = "hurry" },
         { text = "Something has singed your eyebrow.", next = "eyebrow" },
         { text = "What use is alchemy on the march?", next = "camp" },
         { text = "I brew potions too. What are you learning?", next = "fellow", when = { profession = "Alchemy" } },
@@ -823,7 +823,7 @@ P:NPC {
       },
     },
     pots = {
-      lines = { { id = "pt_default", text = "It is, and it be worth every bucket. An orc who has only ever seen Durotar thinks the whole world is rock and boar, and then he walks in here and stands very quiet for a while." } },
+      lines = { { id = "pt_default", text = "Hard, and it be worth every bucket. An orc who has only ever seen Durotar thinks the whole world is rock and boar, and then he walks in here and stands very quiet for a while." } },
       choices = { { text = "I can believe it. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     remember = {
@@ -879,7 +879,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w2win = {
-      lines = { { id = "w2w_default", text = "I do, every time, and Tamaro says it is a draw, which is how he loses without having to say so. We have been keeping count since the boat out of Lordaeron, and by my tally I am ahead by four hundred and some." } },
+      lines = { { id = "w2w_default", text = "Me, every time, and Tamaro says it is a draw, which is how he loses without having to say so. We have been keeping count since the boat out of Lordaeron, and by my tally I am ahead by four hundred and some." } },
       choices = {
         { text = "And by Tamaro's tally?", next = "w2win2" },
         { text = "Four hundred wins seems a lot of shouting.", next = "w2win2" },
@@ -904,7 +904,7 @@ P:NPC {
       choices = {
         { text = "What are you two arguing about?", next = "argue" },
         { text = "You sound like old friends.", next = "friends" },
-        { text = "Why come up here at all?", next = "upstairs" },
+        { text = "You two come up here often?", next = "upstairs" },
         { text = "Where did you two fight?", next = "xwar" },
         { text = "You'd be bored in the Valley of Honor too.", next = "xbored" },
         { text = "I am a warrior. Ask me who is right.", when = { class = "WARRIOR" }, next = "xjudge" },
@@ -1110,7 +1110,7 @@ P:NPC {
         { id = "xcarry_default", text = "I did, near Blackrock Mountain, with his leg broken and his mouth still working. He has never once thanked me, which is how I know he is grateful." },
       },
       choices = {
-        { text = "Why carry him? The battle was lost.", next = "xwhy" },
+        { text = "You carried him, though the battle was lost?", next = "xwhy" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1196,7 +1196,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll say nothing and leave them to it.", next = "BACK", reply = "That is the kindest thing anyone can do for a goblin's pride." },
-        { text = "Grief makes generous neighbours.", next = "BACK", reply = "It does, here. I have seen it make cruel ones elsewhere." },
+        { text = "Grief makes generous neighbours.", next = "BACK", reply = "Here, anyway. I have seen it make cruel ones elsewhere." },
       },
     },
     x4_week = {

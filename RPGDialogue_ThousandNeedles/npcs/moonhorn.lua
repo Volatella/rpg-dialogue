@@ -45,7 +45,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Galak", min = 20 } }, text = "The Galak scouts don't come as close to the lift as they did. I don't know your name in Freewind yet, but I know your work." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've still got a lift to watch." },
+        { id = "h_again", text = "I've still got a lift to watch, so keep it short." },
         { id = "h_again2", text = "Be quick; the centaur don't wait for us to finish talking." },
       },
       choices = {

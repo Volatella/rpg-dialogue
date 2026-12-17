@@ -53,7 +53,7 @@ P:NPC {
     dd_assassins = {
       lines = { { id = "dd_assassins_default", text = "Three generations of Alterac nobles knifing each other, that's what the Syndicate are, and my men are fishermen's sons in borrowed mail. They see a Southshore patrol coming from a mile off. They didn't see you." } },
       choices = {
-        { text = "Then train your men harder. Southshore deserves real soldiers.", next = "BACK", reply = "It does, and I'll tell Stormwind so again in my next letter, for all the good it does. Thank you for saying it plainly.", fx = { align = { order = 1 } } },
+        { text = "Then train your men harder. Southshore deserves real soldiers.", next = "BACK", reply = "I'll tell Stormwind so again in my next letter, for all the good it does. Thank you for saying it plainly.", fx = { align = { order = 1 } } },
         { text = "Fight knives with knives, Marshal. Hire someone like me.", next = "BACK", reply = "That's not how I like to keep a town, but I'll admit it worked. Keep your knives pointed at Alterac, and we'll get along.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
@@ -116,8 +116,8 @@ P:NPC {
       lines = { { id = "xpt_company_default", text = "I'd send the lot of you at the Mill tomorrow if Magistrate Maleb would sign for it, but he counts coin before he counts graves. Still, a company that holds together does more good on the Hillsbrad road than any order I could write, and the farmers notice." } },
       choices = {
         { text = "Then we'll go to Tarren Mill, whether the Magistrate signs or not.", next = "BACK", reply = "I didn't hear that, and I'll go on not hearing it until you're back. If you come home with the Mill's banner, Maleb can argue with you himself.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "We'll wait for proper orders. A town needs its law.", next = "BACK", reply = "Spoken like someone who's seen what happens to towns without it. Patience, then, though I'm running short of it.", fx = { align = { order = 1 } } },
-        { text = "Why won't the Magistrate sign for it?", next = "xpt_company2" },
+        { text = "We'll wait for proper orders. A town needs its law.", next = "BACK", reply = "Proper orders it is, then, since a town without law goes bad fast. Patience, though I'm running short of it.", fx = { align = { order = 1 } } },
+        { text = "What's stopping the Magistrate from signing?", next = "xpt_company2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -454,7 +454,7 @@ P:NPC {
         { id = "tpe_default", text = "So were the farmers they've killed. I don't hate them, mind, I just don't let them near the horses." },
       },
       choices = {
-        { text = "That's fair.", next = "BACK", reply = "I think so. It's the best I can do for them, and it's more than they've done for us.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's fair.", next = "BACK", reply = "It's the best I can do for them, and it's more than they've done for us.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Someone should try talking to them.", next = "BACK", reply = "Someone has, and he came back in a box. You're welcome to try, but take a spear with you.", fx = { align = { light = 1 }, opinion = { forsaken = "talk" } } },
       },
     },
@@ -565,11 +565,11 @@ P:NPC {
     xwarrior = {
       big = true,
       lines = {
-        { id = "xwa_default", text = "It does, and it's had nobody but me to do it since the war, and I'm a headman, not a sergeant. I've fishermen who hold a spear like an oar, and Stormwind's grandchildren who think a spear is a story." },
+        { id = "xwa_default", text = "Badly, and it's had nobody but me to do it since the war, and I'm a headman, not a sergeant. I've fishermen who hold a spear like an oar, and Stormwind's grandchildren who think a spear is a story." },
       },
       choices = {
         { text = "Then they'll learn the way soldiers learn: by rote.", next = "BACK", reply = "By rote, by bruises and by the Light's own patience. Mine's thinning by the day.", fx = { affinity = 2, align = { order = 1 }, standing = { southshore = 1 } } },
-        { text = "Fishermen with oars fight dirty. Let them.", next = "BACK", reply = "They do, and they'll need to. Dirty or clean, a dead Forsaken's a dead Forsaken.", fx = { affinity = 1, align = { order = -1 }, trait = { witty = 1 } } },
+        { text = "Fishermen with oars fight dirty. Let them.", next = "BACK", reply = "They'll need to. Dirty or clean, a dead Forsaken's a dead Forsaken.", fx = { affinity = 1, align = { order = -1 }, trait = { witty = 1 } } },
         { text = "How many can actually fight?", next = "xwarrior_count" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're good people, {name}, and I've known enough of both kinds to tell. Southshore's better for having you about, and I'll say so to anyone." },
+      { id = "rg_1", text = "You're good people, {name}, and I've known enough of both kinds to tell. Southshore's better for having you about, and I'll say so to anyone." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done right by this town more times than I can count, and never once asked for a parade. That's the sort that built Southshore, back when it was a fishing village and a prayer." },
       { id = "rg_town", when = { fondness = "town" }, text = "The farmers speak well of you, and so do the fishermen, and those two don't agree on the weather. That's good enough for me." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep the peace and you keep your word, and that's the whole of what a marshal asks. I'd pin a badge on you if Stormwind ever sent me any." },
@@ -717,7 +717,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "Stay out of Hillsbrad Fields and leave our farmers alone. That would be a fine start, and likely the only one." },
     },
     spite = {
-      { id = "sp_1", text = "I think you're more trouble than this town can afford, and we've precious little left to spend." },
+      { id = "sp_1", text = "This town can't afford the trouble you bring, and we've precious little left to spend." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think you'd poison the well yourself if Tarren Mill asked you to. Prove me wrong somewhere far from here." },
     },
   },
@@ -989,7 +989,7 @@ P:NPC {
       choices = {
         { text = "Who are the Syndicate?", next = "syndicate" },
         { text = "Your predecessor seems to have left in a hurry.", next = "predecessor" },
-        { text = "Why not go back to Stormwind?", next = "stormwind" },
+        { text = "Have you never thought of going back to Stormwind?", next = "stormwind" },
         { text = "If not the Syndicate, who wrote that letter?", next = "argus", when = { questDone = TODO_QUEST("Further Mysteries") } },
         { text = "I could get inside the Syndicate for you.", next = "rogue", when = { class = "ROGUE" } },
         { text = "My family knew some of the Alterac houses.", next = "noble", when = { origin = "human_minor_noble" } },
@@ -1374,7 +1374,7 @@ P:NPC {
         { id = "mu_default", text = "They're Torn Fins, down on the Western Strand, fish that grew legs and opinions. I've stopped eating fish, and in Southshore that's close to fasting." },
       },
       choices = {
-        { text = "Why not fight them yourself?", next = "fight" },
+        { text = "Couldn't you fight them yourself?", next = "fight" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1805,7 +1805,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A surprising amount, but first, is {pet} trained not to chew paper? I ask because the last hunter's dog ate the third chapter of a treatise on Strom's founding, and I still dream about it." },
       },
       choices = {
-        { text = "That ledger belongs in a proper library, kept and catalogued.", next = "BACK", reply = "It does, and I'll catalogue it myself. Even a noble's vanity tells us something about his kingdom.", fx = { align = { order = 1 } } },
+        { text = "That ledger belongs in a proper library, kept and catalogued.", next = "BACK", reply = "I'll catalogue it myself. Even a noble's vanity tells us something about his kingdom.", fx = { align = { order = 1 } } },
         { text = "A noble's hunting tally isn't worth the ink. Burn it.", next = "BACK", reply = "Burn it? It tells us which forests were thick with stags before the war. Bring it to me, I beg you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1917,7 +1917,7 @@ P:NPC {
         { id = "gr_default", text = "One book above all, the Arm of Gri'lek, which holds old troll lore. The last intact copy anyone knew of sat in Alterac's library." },
       },
       choices = {
-        { text = "Why troll lore?", next = "grilek_why" },
+        { text = "Troll lore? How did you come to that?", next = "grilek_why" },
         { text = "I'll look for it.", next = "BUSINESS", fx = { affinity = 2 } },
       },
     },
@@ -2101,7 +2101,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A fair bit, since Southshore's close enough to the Syndicate's hills that some folk come down to sell what they've found. I don't ask questions, and they don't make trouble, and the lieutenant's too busy with murlocs to notice either way." } },
       choices = {
-        { text = "Not asking questions is a fine policy. I'll follow it.", next = "BACK", reply = "You'll fit in well here. Southshore's always been quiet about what comes up from the hills.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Not asking questions is a fine policy. I'll follow it.", next = "BACK", reply = "Good policy, and it fits Southshore. We've always been quiet about what comes up from the hills.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You should report them. The Magistrate needs to know.", next = "BACK", reply = "Report them? Half of them would end up in Maleb's cells, and I'd lose my best customers. I'll think on it.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, Anderson.", next = "BACK" },
       },
@@ -2155,7 +2155,7 @@ P:NPC {
           text = "The Magistrate's been sleeping with his shutters open again, he tells me, ever since you dealt with those Syndicate cutthroats in the hills. Folk in Southshore notice a thing like that." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The stew's hot and the chairs are dry, mostly." },
+        { id = "h_again", text = "The stew's hot and the chairs are dry, mostly." },
         { id = "h_again2", text = "I'm only wiping the same mug." },
       },
       choices = {
@@ -2163,9 +2163,9 @@ P:NPC {
         { text = "Your common room has a mixed crowd.", next = "regulars" },
         { text = "Any news from the road?", next = "news" },
         { text = "Do you get many quiet customers at the inn, Anderson?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Why not just fix the roof, Anderson?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Couldn't you just fix the roof, Anderson?", next = "xmage", when = { class = "MAGE" } },
         { text = "Who do your customers mourn, Anderson?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why would Bilger hide from a paladin, Anderson?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Bilger hides from a paladin? What's that about, Anderson?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Your inn seems full of soldiers, Anderson.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Your kitchen could use some game, Anderson.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Why do so few of my people stay in Southshore?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },

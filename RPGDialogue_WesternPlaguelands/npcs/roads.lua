@@ -42,7 +42,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "With the right tabard and a little of my work, dearie, the guards at Hearthglen would salute you. It's all in the swagger, for a Crusader walks as if the Light owes him money, and you've the shoulders for it already." } },
       choices = {
         { text = "I'd rather walk in under my own colours and fight.", next = "BACK", reply = "Brave, and the Crusade will love you for it, all the way to the pyre. Your colours, your funeral, dearie.", fx = { align = { honor = 1 } } },
-        { text = "A disguise wins more fights than a charge. I'll take it.", next = "BACK", reply = "It does, and it leaves fewer widows besides. Come back when you're ready, and bring a good swagger.", fx = { align = { honor = -1 } } },
+        { text = "A disguise wins more fights than a charge. I'll take it.", next = "BACK", reply = "Fewer widows too. Come back when you're ready, and bring a good swagger.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Myranda.", next = "BACK" },
       },
     },
@@ -63,7 +63,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "They're honest things, your spirits, and they don't care for anything that wears a face it wasn't born with. But a seeming hurts nobody who isn't fooled by it, and the folk I fool these days wear red tabards and burn villages, so I sleep well enough, dearie, whatever the wind says." } },
       choices = {
         { text = "A lie that stops a zealot is no great sin.", next = "BACK", reply = "None at all, dearie, and I sleep like a babe on it. The zealots can confess it for me.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Deceit is deceit, Myranda, whoever it fools.", next = "BACK", reply = "It is, and I'll not pretend otherwise. But the fools I fool would burn you for less, so I'll keep at it.", fx = { align = { honor = 1 } } },
+        { text = "Deceit is deceit, Myranda, whoever it fools.", next = "BACK", reply = "I'll not pretend otherwise. But the fools I fool would burn you for less, so I'll keep at it.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you, Myranda.", next = "BACK" },
       },
     },
@@ -90,7 +90,7 @@ P:NPC {
         { text = "I serve the Light. Your craft makes my skin crawl.", next = "paladin", when = { class = "PALADIN" } },
         { text = "You seem to know the Crusade very well.", next = "crusade" },
         { text = "How does your illusion work?", next = "illusion" },
-        { text = "Why help anyone against the Crusade?", next = "tirion" },
+        { text = "Does anyone who fights the Crusade earn your help?", next = "tirion" },
         { text = "What do you know of shadow and its prices, Myranda?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Someone must have taught you to work illusions, Myranda.", next = "xmage", when = { class = "MAGE" } },
         { text = "What's the difference between your seemings and a good disguise?", next = "xrogue", when = { class = "ROGUE" } },
@@ -109,7 +109,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A disguise fools the eyes, dearie, and a seeming fools the heart, which is where the Crusade keep their judgement. The priests taught me that, though they'd burn me for saying so, and I find that very funny." } },
       choices = {
-        { text = "Deceiving zealots is fair game.", next = "BACK", reply = "It is, dearie, and the only game I ever learned to win. Come and play.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Deceiving zealots is fair game.", next = "BACK", reply = "The fairest, dearie, and the only game I ever learned to win. Come and play.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Lies catch up with everyone, even yours.", next = "BACK", reply = "Oh, they will, dearie, they always do. But I mean to be a long way off when mine arrives.", fx = { align = { honor = 1 } } },
         { text = "Clever. Something else.", next = "BACK" },
       },
@@ -216,7 +216,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Long enough for some of the townsfolk to get away, though not nearly long enough for all of them. Captain Redpath held the square to the very end, and what became of him afterwards is a sadder story, which I'd rather tell properly or not at all." } },
       choices = {
-        { text = "Holding the square to the last is a warrior's whole duty.", next = "BACK", reply = "It was, and he did it, and it cost him everything. I'll make sure it's written down rightly.", fx = { align = { order = 1 } } },
+        { text = "Holding the square to the last is a warrior's whole duty.", next = "BACK", reply = "He did it, and it cost him everything. I'll make sure it's written down rightly.", fx = { align = { order = 1 } } },
         { text = "Better to fall back and live to fight another day.", next = "BACK", reply = "Perhaps, and some of the townsfolk who lived would agree. But somebody had to hold the square.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Chromie.", next = "BACK" },
       },
@@ -228,7 +228,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "And {pet} knows I'm odd, doesn't it? Beasts always notice, {class}, because they never assume tomorrow will look like today." },
       },
       choices = {
-        { text = "The past deserves the truth, Chromie, however sad it is.", next = "BACK", reply = "It does, and I'm glad you think so. A sad truth is still better than a happy muddle.", fx = { align = { honor = 1 } } },
+        { text = "The past deserves the truth, Chromie, however sad it is.", next = "BACK", reply = "Oh, I'm glad you think so. A sad truth is still better than a happy muddle.", fx = { align = { honor = 1 } } },
         { text = "Some trails are kinder left muddied. Let the past lie.", next = "BACK", reply = "Some trails, perhaps, but not this one. Darrowshire deserves to be remembered properly.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Chromie?", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "He died defending Darrowshire, and that part is simple. What came after is more complicated, because the Scourge took him and made him something else. I'd like to think a man is remembered for the stand he made and not for what was done to him later." } },
       choices = {
         { text = "Then remember the stand. His honour is still his.", next = "BACK", reply = "I hope so, too. The stand was his, whatever came after.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "What he became matters too. Truth over comfort.", next = "BACK", reply = "It does, and I won't pretend otherwise. But the stand came first, and I'd like that remembered too.", fx = { align = { honor = -1 } } },
+        { text = "What he became matters too. Truth over comfort.", next = "BACK", reply = "I won't pretend otherwise. But the stand came first, and I'd like that remembered too.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "There wasn't time, you see, because the town fell in a single night and everyone who could have said the words was busy dying. Some of them still don't know it's over, and a few kind words at the right moment can mean everything to a spirit like that." } },
       choices = {
         { text = "Then I'll say the words for each of them.", next = "BACK", reply = "Thank you. Some of them will hear, I think, and it might be enough.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead have waited this long. The living come first.", next = "BACK", reply = "They do, and I'd never say otherwise. But a few words cost the living very little.", fx = { align = { light = -1 } } },
+        { text = "The dead have waited this long. The living come first.", next = "BACK", reply = "I'd never say otherwise. But a few words cost the living very little.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my bargains in check, Chromie. I promise.", next = "BACK", reply = "Good! I'd very much like your story to end well, and I'm usually right about these things.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My story is mine to write, ending and all.", next = "BACK", reply = "It is, and I'll be interested to see how it goes. Do be careful with the ending.", fx = { align = { light = -1 } } },
+        { text = "My story is mine to write, ending and all.", next = "BACK", reply = "Then I'll be interested to see how it goes. Do be careful with the ending.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Chromie.", next = "BACK" },
       },
     },
@@ -308,7 +308,7 @@ P:NPC {
         { text = "Darrowshire's defenders must have held as long as they could.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "You seem to be tracking something, Chromie.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Should the dead of Darrowshire be left to rest?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why do you care what the ground remembers, Chromie?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What does it matter what the ground remembers, Chromie?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "How do you know what's good for anyone in the long run?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Goodbye, Chromie.", next = "END" },
       },
@@ -328,7 +328,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Do I? How very odd of me, for I'm only a gnome with an interest in history, and history is just time that has stopped wriggling. Darrowshire is the history I care about today, so ask me about that, and I'll pretend you didn't notice anything." } },
       choices = {
         { text = "Some secrets are worth keeping. I'll leave yours.", next = "BACK", reply = "Thank you, that's very kind. They'll come out in their own time, as all things do.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Secrets like that have a way of coming out.", next = "BACK", reply = "They do, eventually, and usually at the most interesting moment. Darrowshire first, though, please.", fx = { align = { honor = -1 } } },
+        { text = "Secrets like that have a way of coming out.", next = "BACK", reply = "Eventually, and usually at the most interesting moment. Darrowshire first, though, please.", fx = { align = { honor = -1 } } },
         { text = "Very well. Something else, then.", next = "BACK" },
       },
     },
@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "Some stories are kinder left unfinished.", next = "BACK", reply = "Some are, but this one has waited long enough for its ending. I'd like Carlin to have it.", fx = { align = { order = -1 } } },
-        { text = "The dead deserve the true account.", next = "BACK", reply = "They do, and that's why I'm here. Bring me the Annals, and we'll give them one.", fx = { align = { order = 1 } } },
+        { text = "The dead deserve the true account.", next = "BACK", reply = "That's why I'm here. Bring me the Annals, and we'll give them one.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = "darrowshire" } },
       },
     },

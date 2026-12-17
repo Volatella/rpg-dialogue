@@ -47,7 +47,7 @@ P:NPC {
         { id = "h_default", text = "Seersa Copperpinch, Smokywood Pastures. I sell the small things, the cookies and the candy and the wrapping paper, and Whulwert beside me sells the big ones." },
         { id = "yh_troll", when = { race = "Troll" }, text = "Happy Winter Veil, mon! Ha, I been practising. A troll customer, finally! You lot love the candy canes. Seersa Copperpinch, Smokywood Pastures, at your service." },
       },
-      again = { { id = "h_again_x", text = "Back for more cookies? I knew it." }, { id = "h_again", text = "Anything else? The bell is getting tired." } },
+      again = { { id = "h_again_x", text = "Back for more cookies? I knew it." }, { id = "h_again", text = "The bell is getting tired, but I'm not. What do you need?" } },
       choices = {
         { text = "Do tauren even keep Winter Veil?", next = "tauren" },
         { text = "You and Whulwert share one cart?", next = "whulwert" },
@@ -190,7 +190,7 @@ P:NPC {
       },
       again = { { id = "h_again_x", text = "Still browsing? Good, good. The prices aren't going anywhere." }, { id = "h_again", text = "Something more, or shall I wrap something for you?" } },
       choices = {
-        { text = "Why are your prices hidden?", next = "prices" },
+        { text = "You don't mark your prices?", next = "prices" },
         { text = "Who buys fine goods in Thunder Bluff?", next = "buyers" },
         { text = "Is Seersa your wife?", next = "x_seersa" },
         { text = "You charge too much for holiday goods.", next = "x_st" },
@@ -349,7 +349,7 @@ P:NPC {
         { text = "You don't like the Horde.", next = "horde" },
         { text = "Tell me about Magatha.", next = "magatha" },
         { text = "What do the Grimtotem want?", next = "x_want" },
-        { text = "Why do you stay, if you dislike it here?", next = "x_stay" },
+        { text = "What keeps you here, if you dislike it?", next = "x_stay" },
         { text = "I'm tauren. Do you hate me?", next = "x_ta", when = { race = "Tauren" } },
         { text = "I'm an orc. Do the Grimtotem hate us?", next = "x_orc", when = { race = "Orc" } },
         { text = "What does a Grimtotem see when he watches these bridges?", next = "w5_bridges" },
@@ -486,7 +486,7 @@ P:NPC {
       },
       again = { { id = "h_again_x", text = "Still here? Then ask. Few visitors linger this close to a Grimtotem." }, { id = "h_again", text = "More questions? Ask. The club is getting sharper either way." } },
       choices = {
-        { text = "Why guard what nobody threatens?", next = "guard" },
+        { text = "Who would threaten Magatha's lodges here?", next = "guard" },
         { text = "Where do the Grimtotem come from?", next = "tribe" },
         { text = "Tell me about Magatha.", next = "x_mag" },
         { text = "Who made that club?", next = "x_club" },
@@ -624,7 +624,7 @@ P:NPC {
         { id = "h_default", text = "The longest day calls for the brightest fires, and the brightest fires call for garlands and treats. I follow the festival wherever the bonfires burn." },
         { id = "yh_scourge", when = { race = "Scourge" }, text = "Happy Midsummer! Oh, a Forsaken. Stand on this side of me, friend. The fire's hottest on the left." },
       },
-      again = { { id = "h_again_x", text = "More questions by the fire? Ask away!" }, { id = "h_again", text = "Anything else? The fire's not going out." } },
+      again = { { id = "h_again_x", text = "More questions by the fire? Ask away!" }, { id = "h_again", text = "The fire's not going out, so stay a while." } },
       choices = {
         { text = "What is the Midsummer festival for?", next = "festival" },
         { text = "Who comes to the fires here?", next = "crowd" },
@@ -692,7 +692,7 @@ P:NPC {
         { id = "xs1", text = "Dangerous? Only if you're careless with it, friend. The fire keeps away the cold and the dark, and on the longest day we thank it for that. Do you see it differently?" },
       },
       choices = {
-        { text = "Fire is a gift. It's worth honouring.", next = "BACK", reply = "Spoken like a true festival-goer!", fx = { align = { light = 1 } } },
+        { text = "Fire is a gift. It's worth honouring.", next = "BACK", reply = "Ha! The flames will be glad to hear it, and so am I!", fx = { align = { light = 1 } } },
         { text = "Fire is a weapon. I use it, I don't worship it.", next = "BACK", reply = "Well, at least you'll keep it lit.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -776,10 +776,10 @@ P:NPC {
         { id = "h_default", text = "I am Rumstag Proudstrider. I gather cloth for the Horde, wool and silk and mageweave and runecloth, and Thunder Bluff remembers every bundle given." },
         { id = "h_q", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool! Set it here, friend, and the tribe will know your name." },
       },
-      again = { { id = "h_again_x", text = "More questions? Ask, and I'll count while I listen." }, { id = "h_again", text = "Anything else? I have counting to do." } },
+      again = { { id = "h_again_x", text = "More questions? Ask, and I'll count while I listen." }, { id = "h_again", text = "I have counting to do, but I can spare a moment." } },
       choices = {
         { text = "What does the Horde do with the cloth?", next = "use" },
-        { text = "Why should I give it away?", next = "why" },
+        { text = "What do I gain by giving it away?", next = "why" },
         { text = "How do you track every bundle?", next = "x_track" },
         { text = "Who else donates?", next = "x_who" },
         { text = "I'm a tailor. What's needed most?", next = "x_tl", when = { profession = "Tailoring" } },
@@ -899,7 +899,7 @@ P:NPC {
       },
       again = { { id = "h_again_x", text = "More questions, brave? Quickly, then." }, { id = "h_again", text = "Time is short, soldier. Anything more?" } },
       choices = {
-        { text = "Why should the tauren fight a war so far from Mulgore?", next = "ta_why" },
+        { text = "Mulgore is a long way from that war, surely?", next = "ta_why" },
         { text = "What war in the south?", next = "war" },
         { text = "What does the war effort need?", next = "supplies" },
         { text = "I'm too green for any war.", next = "green", when = { maxLevel = 30 } },
@@ -942,7 +942,7 @@ P:NPC {
     },
     ta_wh_one = {
       lines = {
-        { id = "tawo_default", narr = "She nods once, firmly.", text = "Spoken like a brave of the Horde. Go to Orgrimmar and see the war effort quartermasters. Tell them Taiga sent you, and that Thunder Bluff will not be shamed." },
+        { id = "tawo_default", narr = "She nods once, firmly.", text = "That is the answer I hoped for. Go to Orgrimmar and see the war effort quartermasters. Tell them Taiga sent you, and that Thunder Bluff will not be shamed." },
       },
       choices = {
         { text = "I'll go.", next = "BACK", fx = { affinity = 1 } },

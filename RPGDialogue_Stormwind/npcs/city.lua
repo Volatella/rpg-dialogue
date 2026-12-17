@@ -385,7 +385,7 @@ P:NPC {
       choices = {
         { text = "I'll tell you what I'd tell a friend.", next = "BACK", reply = "Then we may get along better than my file suggests. Come by when you've a moment to spare.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your agents can keep walking.", next = "BACK", reply = "They will, and they'll learn what they learn. You'd have saved us both the trouble.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
-        { text = "Why does a thin file worry you?", next = "skyfile_thin" },
+        { text = "What's wrong with a thin file?", next = "skyfile_thin" },
       },
     },
     skyfile_thin = {
@@ -457,7 +457,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "Your file is thick, and for once I enjoy reading it. That's about the highest praise I give anyone." },
-      { id = "rg_2", text = "I think you're useful, {name}, and I think you're honest, and I very rarely find both in the same person. I'd sooner keep you alive than recruit you." },
+      { id = "rg_2", text = "Useful and honest, {name}, and I very rarely find both in the same person. I'd sooner keep you alive than recruit you." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done this city favours you never reported, and my people noticed every one of them. You'd be surprised how much I know about the good you do." },
       { id = "rg_honor", when = { alignment = { axis = "honor", max = -30 } }, text = "You know when to tell the truth and when to tell a better story. In my line of work, that's a talent, and you've got it." },
       { id = "rg_honor2", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word even when it costs you, which makes you terrible at my trade and very good company. I find I don't mind." },
@@ -577,7 +577,7 @@ P:NPC {
       lines = { { id = "jec_default", text = "It feels like nothing because it is nothing, done perfectly, and that is the hardest thing in the world to be proud of. The Kirin Tor learned in the Second War that one silenced warlock saved more lives than ten dead orcs, and not one of the mages who did the silencing ever got a statue." } },
       choices = {
         { text = "True mastery of the arcane comes only from years of study.", next = "BACK", reply = "Precisely, and the Sanctum's shelves are full of the proof, should you care to read it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A spell stolen from another's notes burns just as hot.", next = "BACK", reply = "It does, right up until it burns you, because you never learned why it works.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A spell stolen from another's notes burns just as hot.", next = "BACK", reply = "Right up until it burns you, because you never learned why it works.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll practise it until it's instinct.", next = "BACK", reply = "Good, and then practise it some more, because instinct fades if you don't feed it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather have the statue, Magus.", next = "BACK", reply = "Statues are for the ones who die heroically, and I'd much rather you didn't, so practise the counterspell anyway.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Magus.", next = "BACK" },
@@ -587,7 +587,7 @@ P:NPC {
       big = true,
       lines = { { id = "jee_default", text = "It should, because you've just drawn a room's worth of mana into yourself in the space of a few breaths, and the room hasn't forgiven you yet. Sit afterwards if you can, and eat something; Maginor will give you a lecture on the flows, but I'm giving you supper." } },
       choices = {
-        { text = "I'll respect the hollow. It's a warning.", next = "BACK", reply = "It is, and the mages who stop feeling it are the ones I worry about. Keep feeling it.", fx = { align = { order = 1 } } },
+        { text = "I'll respect the hollow. It's a warning.", next = "BACK", reply = "The mages who stop feeling it are the ones I worry about. Keep feeling it.", fx = { align = { order = 1 } } },
         { text = "Hollow or not, I'll use it whenever I'm dry.", next = "BACK", reply = "Then use it, and eat twice as much, and don't come crying to me when your hands shake at forty.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Magus.", next = "BACK" },
       },
@@ -607,7 +607,7 @@ P:NPC {
       },
     },
     je_bramble = {
-      lines = { { id = "jeb_default", text = "You'll have to ask her, because she's never told me, and I suspect it involves standing somewhere foolish in a storm. Take a healing potion with you, and a friend who doesn't mind the smell of singed hair." } },
+      lines = { { id = "jeb_default", text = "Ask her yourself, because she's never told me, and I suspect it involves standing somewhere foolish in a storm. Take a healing potion with you, and a friend who doesn't mind the smell of singed hair." } },
       choices = { { text = "I'd like to talk about something else, Magus.", next = "BACK" } },
     },
     je_wand = {
@@ -750,7 +750,7 @@ P:NPC {
         { text = "Do mages and hunters ever work together, Magus?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do the Sanctum's mages respect the Church, Magus?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should mages answer to anyone, Magus?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why would the Sanctum's wards care what a druid is, Magus?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "What do the Sanctum's wards make of a druid, Magus?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Is shamanism so different from your magic, Jennea?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Counterspell feels like doing nothing at all.", next = "je_counter", when = { class = "MAGE", minLevel = 24 } },
         { text = "Evocation leaves me feeling hollow afterwards.", next = "je_evoc", when = { class = "MAGE", minLevel = 20 } },
@@ -920,7 +920,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Only that power changes hands, and those who bargain with the world one day may find themselves bargaining with something worse the next. I speak from experience, shaman, though not from mine alone." } },
       choices = {
         { text = "Power over demons should be won by discipline, not stolen.", next = "BACK", reply = "Discipline is what keeps the demon on the end of the chain, so yes, I'll grant you that.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A pact is a pact, however you trick your way into it.", next = "BACK", reply = "Spoken like Surena, and look how that ended for everyone who trusted her.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A pact is a pact, however you trick your way into it.", next = "BACK", reply = "Surena thought so too, and look how that ended for everyone who trusted her.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll keep my bargains clean and my spirits honest.", next = "BACK", reply = "Clean bargains are the hardest to keep, shaman. I'll be curious to see how long yours stay that way.", fx = { align = { order = 1 } } },
         { text = "Every bargain has its price. I'll pay mine as I choose.", next = "BACK", reply = "Then we understand each other better than you might like. Come back if the spirits ever stop answering.", fx = { align = { order = -1 } } },
         { text = "Let's leave the spirits out of it.", next = "BACK" },
@@ -1033,7 +1033,7 @@ P:NPC {
         { text = "This place feels like more than a tavern cellar.", next = "lamb" },
         { text = "There are a lot of dwarves and gnomes down here.", next = "khaz" },
         { text = "Did Surena matter to you, Darkbinder?", next = "surena", when = { questDone = TODO_QUEST("Surena Caledon") } },
-        { text = "Why did Surena steal from you?", next = "surena_why", when = { questActive = TODO_QUEST("Surena Caledon") } },
+        { text = "How did Surena come to steal from you?", next = "surena_why", when = { questActive = TODO_QUEST("Surena Caledon") } },
         { text = "Marcot says I'm ready for a voidwalker.", next = "void", when = { class = "WARLOCK", minLevel = 10, maxLevel = 19 } },
         { text = "How dangerous is a succubus to bind, Darkbinder?", next = "succ", when = { class = "WARLOCK", minLevel = 20, maxLevel = 39 } },
         { text = "I hear there's more to learn than the felsteed.", next = "ritual", when = { class = "WARLOCK", minLevel = 50 } },
@@ -1075,7 +1075,7 @@ P:NPC {
     lamb_defias = {
       lines = { { id = "ld_default", text = "They took a few, and they took Surena with them, which I minded rather more. A thief with a stolen grimoire is a danger mostly to himself, but a trained warlock in the Defias's pocket is a danger to all of Westfall." } },
       choices = {
-        { text = "Then the cellar has a debt to the kingdom.", next = "BACK", reply = "It does, and I'm paying it, one quiet student at a time. Don't expect the kingdom to notice.", fx = { align = { order = 1 } } },
+        { text = "Then the cellar has a debt to the kingdom.", next = "BACK", reply = "I'm paying it, one quiet student at a time. Don't expect the kingdom to notice.", fx = { align = { order = 1 } } },
         { text = "Westfall isn't your problem. The books are.", next = "BACK", reply = "You think like a warlock already, and I'm not sure that's a compliment. I'll have them back either way.", fx = { align = { order = -1 } } },
         { text = "I'll leave the Defias to Westfall.", next = "BACK" },
       },
@@ -1251,7 +1251,7 @@ P:NPC {
       },
     },
     church_use = {
-      lines = { { id = "cu_default", text = "It is, and so is a sword, and the Church blesses those. Go home, and we'll both keep doing what we do while the city keeps not asking." } },
+      lines = { { id = "cu_default", text = "So is a sword, and the Church blesses those. Go home, and we'll both keep doing what we do while the city keeps not asking." } },
       choices = { { text = "We'll see. Something else.", next = "BACK" } },
     },
     practise = {
@@ -1370,7 +1370,7 @@ P:NPC {
   nodes = {
     dd_allison_h = {
       lines = {
-        { id = "dd_allison_h_a", text = "You'll hear your own story told back to you before the night's out, and it'll be wrong in three places. The carter swore Hogger stood ten feet tall and spoke Common, which I very much doubt." },
+        { id = "dd_allison_h_a", text = "Your own story will come back to you before the night's out, and it'll be wrong in three places. The carter swore Hogger stood ten feet tall and spoke Common, which I very much doubt." },
       },
       choices = {
         { text = "Let them tell it however they like. It's done.", next = "dd_allison_h2", fx = { align = { honor = 1 } } },
@@ -1405,7 +1405,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They do, quietly, and they tip well and break nothing, unlike the guests who've just got rich at the auction house and want the whole street to know it. I only ask that nothing comes out of a circle on my floorboards, love, because the last time I had the whole room re-scrubbed and it still smelled of sulphur." },
+        { id = "xlock_default", text = "Now and then, quietly, and they tip well and break nothing, unlike the guests who've just got rich at the auction house and want the whole street to know it. I only ask that nothing comes out of a circle on my floorboards, love, because the last time I had the whole room re-scrubbed and it still smelled of sulphur." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, quietly, and they tip well and break nothing, though they usually leave their companions down at the Lamb rather than bringing them up to my bar. I'd ask that yours keeps its distance from the hearth, love, because the last time a room smelled of sulphur I had it scrubbed twice and it still lingered." },
       },
       choices = {
@@ -1436,8 +1436,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The ones from out of town do, waiting on a place in the Sanctum or a word from Dalaran, and they're quiet guests, mostly. They read by candle till all hours, though, and I've lost more candles to the Kirin Tor than to thieves." } },
       choices = {
-        { text = "They should pay for every candle they burn.", next = "BACK", reply = "They do, love, and I put the candles on the bill. It's the snoring at midnight I'd like to charge for.", fx = { align = { honor = 1 } } },
-        { text = "A few candles are a fair price for clever company.", next = "BACK", reply = "They are, love, and I learn the oddest things from them over breakfast. Last week it was the moon's weight.", fx = { align = { honor = -1 } } },
+        { text = "They should pay for every candle they burn.", next = "BACK", reply = "Every one goes on the bill, love. It's the snoring at midnight I'd like to charge for.", fx = { align = { honor = 1 } } },
+        { text = "A few candles are a fair price for clever company.", next = "BACK", reply = "Fair and then some, love, and I learn the oddest things from them over breakfast. Last week it was the moon's weight.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1540,7 +1540,7 @@ P:NPC {
     news = {
       lines = { { id = "n_default", text = "Bankers complain about the nobles, nobles complain about the Regent, and everybody complains about Westfall. It's a normal week." } },
       choices = {
-        { text = "Why does everyone complain about Westfall?", next = "news_westfall" },
+        { text = "Everyone complains about Westfall. What's the trouble there?", next = "news_westfall" },
         { text = "Ha. Thanks.", next = "BACK" },
       },
     },

@@ -48,7 +48,7 @@ P:NPC {
         { id = "h_again2", text = "Keep talkin', I'm listenin' and I'm billin'." },
       },
       choices = {
-        { text = "Why don't you pick a team?", next = "teams" },
+        { text = "You've never picked a team?", next = "teams" },
         { text = "What kind of distraction?", next = "distraction" },
         { text = "What's the deal with Rizzle?", next = "rizzle" },
         { text = "Who's the best racer out here?", next = "racers" },

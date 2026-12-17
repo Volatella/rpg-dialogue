@@ -167,7 +167,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "Much of it they never forgot, since the mind keeps what it used most, and you must have used magic every day of your life. Isabella teaches by the chapel and will help you find the rest, though I'd not hope for names and faces to come back as easily." },
       },
       choices = {
-        { text = "I'll learn what I can, as the Dark Lady wills.", next = "BACK", reply = "Spoken like a proper student, and Isabella will like you for it. Bring her a question about Dalaran and she'll talk till dawn.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll learn what I can, as the Dark Lady wills.", next = "BACK", reply = "Isabella will like you for that. Bring her a question about Dalaran and she'll talk till dawn.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll find my own way through the arcane.", next = "BACK", reply = "Many do, and some of them I end up burying with their spellbooks. Find your way, but find it slowly, if you please.", fx = { align = { order = -1 } } },
         { text = "What happened to all of us, Mordo?", next = "what" },
       },
@@ -180,8 +180,8 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "A fair few, because a mind that has heard the Lich King's voice isn't easily frightened by a demon's, and yours hasn't frightened me yet. Maximillion teaches it here and I bury the ones who fail his lessons, so study hard, and tell your servant I've no interest in its opinion of my graves." },
       },
       choices = {
-        { text = "I'll master it slowly, and keep to the rules.", next = "BACK", reply = "Everyone says so on their first day, but I'll believe you a little more than most. Study hard, and I'll keep my shovel dry.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules are for the ones who end up in your graves, Mordo.", next = "BACK", reply = "The last three said the same, and I buried every one of them. I'll dig your hole a little deeper, just in case.", fx = { align = { order = -1 } } },
+        { text = "I'll master it slowly, and keep to the rules.", next = "BACK", reply = "First-day promises are cheap in Deathknell, but I'll believe yours a little more than most. Study hard, and I'll keep my shovel dry.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Rules are for the ones who end up in your graves, Mordo.", next = "BACK", reply = "I buried the last three who told me that. I'll dig your hole a little deeper, just in case.", fx = { align = { order = -1 } } },
         { text = "What happened to all of us, Mordo?", next = "what" },
       },
     },
@@ -466,7 +466,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Restful, that's what the shadow is: it asks nothing and judges nothing, and after the Light I find that a comfort. Spirits have opinions, and I've had enough of things with opinions about me; your elements may be kinder, but I'd rather not wait to find out." } },
       choices = {
         { text = "The spirits judge fairly. You might be surprised, Sarvis.", next = "BACK", reply = "Surprised is the one thing I'd rather not be again. Still, if they're fair, you'll tell me, and I'll think about it.", fx = { align = { light = 1 } } },
-        { text = "Suits me. I'll take power that asks nothing back.", next = "BACK", reply = "Spoken like a true convert to the shadow. It asks nothing now, mind, but it keeps very good accounts.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Suits me. I'll take power that asks nothing back.", next = "BACK", reply = "Ha. It asks nothing now, mind, but it keeps very good accounts.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -526,7 +526,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're one of the few who walked out of Deathknell and actually made something of it. That's rarer than you'd think, and a good deal rarer than I'd hoped." },
+      { id = "rg_1", text = "Few who walk out of Deathknell ever make something of it, and you did. That's rarer than you'd think, and a good deal rarer than I'd hoped." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You keep turning up alive, or the nearest thing, and doing what's asked of you. In my line of work that's practically sainthood, though I'd never tell the Light so." },
       { id = "rg_scourge", when = { race = "Scourge" }, text = "You climbed out of that grave and kept walking when plenty of others lay back down. I notice that sort of thing, and so does the Dark Lady." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "You've let the shadow in without letting it eat you, which is the whole trick, and most never learn it. I'm almost proud, and I don't say that often." },
@@ -577,7 +577,7 @@ P:NPC {
       { id = "am_values", when = { grudge = "values" }, text = "Do something with your life, whichever one you're on, that's worth the trouble of living it. I'm not asking for much, only that." },
     },
     spite = {
-      { id = "sp1", text = "I think the Scourge would have kept you only for parts, and even then only the smaller ones. The Dark Lady is far less particular, and you should thank her for it." },
+      { id = "sp1", text = "The Scourge would have kept you only for parts, and even then only the smaller ones. The Dark Lady is far less particular, and you should thank her for it." },
       { id = "sp_values", when = { grudge = "values" }, text = "I think you'll die again soon, and badly, and I'll find it very difficult to look surprised." },
     },
     knows = {
@@ -602,7 +602,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "A good question for someone with more patience than I have." } },
     _gated = {
       { id = "gt1", text = "That's a subject I keep for those I've some reason to trust, and you haven't given me one yet. Ask me again when you've done something worth the telling." },
-      { id = "gt2", text = "I think not, though it was charming of you to ask. A shadow priest keeps confidences, and he's choosy about who he shares his own with." },
+      { id = "gt2", text = "Not this time, though it was charming of you to ask. A shadow priest keeps confidences, and he's choosy about who he shares his own with." },
     },
   },
 }
@@ -642,7 +642,7 @@ P:NPC {
         { id = "w3_hardest_1", text = "Not the Crusade, which is only arithmetic: they come, we count them, we kill them. The hard part is the ones who come out of the crypt still belonging to the Lich King, because Bartrand and I have to put them down while the newly risen watch." },
       },
       choices = {
-        { text = "Why let the newly risen watch?", next = "w3_watch" },
+        { text = "The newly risen are allowed to watch?", next = "w3_watch" },
         { text = "That's a grim duty, Executor.", next = "BACK", reply = "It is. I'd give it to someone else if there were anyone else, and there isn't, so I do it." },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -730,7 +730,7 @@ P:NPC {
         { text = "I fought the Crusade near Brill, Executor, as you trained me.", next = "dd_war", when = { questDone = TODO_QUEST("At War With The Scarlet Crusade") } },
       },
       again = {
-        { id = "h_again", text = "Anything else? Keep it brief, because the Crusade won't wait on us." },
+        { id = "h_again", text = "Keep it brief, because the Crusade won't wait on us." },
       },
     },
     warrior = {
@@ -775,7 +775,7 @@ P:NPC {
       choices = {
         { text = "You'll have your count, and nothing more.", next = "BACK", reply = "That's all I ask, and it's more than most bring back. Go quietly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll cut their throats first and count after.", next = "BACK", reply = "Do it and you'll alert the whole farmstead, rogue. Count first, and I'll give you all the throats you want afterward.", fx = { align = { order = -1 } } },
-        { text = "Why do the Crusaders hate us so?", next = "hate" },
+        { text = "What makes the Crusaders hate us so?", next = "hate" },
       },
     },
     xmage = {
@@ -787,7 +787,7 @@ P:NPC {
       choices = {
         { text = "Understood, Executor. Solliden burns on your order.", next = "BACK", reply = "Good, and don't waste your fire on the barns, because the Deathguard may want them later.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll pick my own targets, Executor.", next = "BACK", reply = "Pick them, then, but if you set fire to my scouts, the Society will hear about it. Results, mage, not fireworks.", fx = { align = { order = -1 } } },
-        { text = "Why do the Crusaders hate us so?", next = "hate" },
+        { text = "Do the Crusaders even understand what we are?", next = "hate" },
       },
     },
     xwarlock = {
@@ -845,7 +845,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "A forge hurts the iron too, and nobody calls the blade foolish afterward. The pain is how I know the Light is still there, and I'd sooner burn than feel nothing at all; Sarvis thinks I'm a fool, and perhaps I am." } },
       choices = {
-        { text = "Then burn, Aramis. The Light is worth the pain.", next = "BACK", reply = "It is, and you understand it better than most of the priests in this chapel. Burn with me, then, and let the forge make something of us both.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then burn, Aramis. The Light is worth the pain.", next = "BACK", reply = "You understand it better than most of the priests in this chapel. Burn with me, then, and let the forge make something of us both.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light abandoned us. Let it go and stop burning.", next = "BACK", reply = "Perhaps it did, but I didn't abandon it, and that's all I've got left to give. I'll keep burning, thank you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -898,7 +898,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue. I doubt the Light approves of your trade, but I've learned not to speak for it." },
       },
       choices = {
-        { text = "Why do you hold on to the Light, Aramis, when it hurts?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "The Light hurts you, Aramis. What makes you hold on?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Does the Light ever speak to you, Aramis, as the spirits speak to me?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Your Light and my Earth Mother, Aramis. Are they so different?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why does the Light still answer us?", next = "why" },
@@ -926,7 +926,7 @@ P:NPC {
         { id = "pn_default", text = "No, it doesn't ease, but you learn its shape. In the first month I couldn't lay on hands without falling to my knees; now I fall to one knee, and I count that as progress. The day it stops hurting, I'll worry that I've stopped feeling the Light at all." },
       },
       choices = {
-        { text = "Then I'll bear it, and keep faith.", next = "BACK", reply = "You'll be a stronger paladin than I am, and I'll be glad to see it. Kneel when you must, and stand when you can.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Then I'll bear it, and keep faith.", next = "BACK", reply = "That faith will make a stronger paladin of you than I am, and I'll be glad to see it. Kneel when you must, and stand when you can.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "If it hurts this much, maybe it's telling us to stop.", next = "BACK", reply = "Maybe it is, and maybe it's telling us we're still alive enough to feel it. I've chosen to hear it the second way.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "What helps, when it's worst?", next = "pain_helps" },
       },
@@ -943,7 +943,7 @@ P:NPC {
       },
     },
     crusade = {
-      lines = { { id = "cr_default", text = "They do, and it answers them as it answers us. That's the hardest lesson in this church: the Light doesn't take sides, and it will heal a Crusader who'd burn you as gladly as it heals you. What you do with it is the only thing that's yours." } },
+      lines = { { id = "cr_default", text = "The same Light, and it answers them as it answers us. That's the hardest lesson in this church: the Light doesn't take sides, and it will heal a Crusader who'd burn you as gladly as it heals you. What you do with it is the only thing that's yours." } },
       choices = {
         { text = "Then I'll use it better than they do.", next = "BACK", fx = { affinity = 2 } },
         { text = "A Light that serves both sides is no friend of mine.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -1007,7 +1007,7 @@ P:NPC {
       choices = {
         { text = "Power is power. I'll take whatever answers my call.", next = "BACK", reply = "Power is power, until it asks for something back. Mind what your demons are writing down while you're not watching.", fx = { align = { light = -1 } } },
         { text = "Perhaps I'll crawl back to the Light someday.", next = "BACK", reply = "Then I'll keep the door open for you, warlock, and the Light will burn us both when you come through it. That's what welcome looks like now.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Why does the Light still answer any of us?", next = "why" },
+        { text = "Has anyone worked out what keeps the Light answering us?", next = "why" },
       },
     },
   },

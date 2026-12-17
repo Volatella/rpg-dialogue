@@ -2,6 +2,12 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.126.0 (2026-12-17): Every Tongue Its Own
+
+- Fewer people hide behind someone else's opinion: about 1,300 lines that answered you with "So-and-so says the same", "I tell myself so", "I think you..." or "You'll..." now say it in their own words. Names stay where the person is the joke (a wife, a rival, a grandfather).
+- You stop asking "Why...?" all the time: about 2,500 of your own questions now ask the way a curious person would ("What made you...?", "Surely the taverns would stock it?", "Who named the shop?"), with at most one "Why" left in any list of choices.
+- Fixed 17 questions that led to an answer about something else (Salma, Nataka, Sarok, Stoley, Bink, Smythe and others).
+- Ask a question and you get an answer, not your own words back: about 3,700 replies that opened "It is, and...", "They do, and...", "Spoken like..." or "Anything else?" now answer the way that person would ("Madness, and every soldier in Theramore wears it anyway"). About 20 more answers that misread what you said are fixed along the way.
 ## 0.125.0 (2026-12-17): Small Hours
 - Voice pass: about 2,700 NPC answers that all opened with "Because..." now sound like the person saying them. Dwarves tell you a story, trolls turn it back on you, Forsaken answer dry, goblins talk money, and plenty just state the fact and leave it there. The "if I don't do it, then..." formula is gone too, and about 240 bare "Why do you...?" player questions are worded more naturally.
 - A second voice pass reshaped about 2,200 more answers that still opened the same flat way. Each one now starts somewhere different: an image, a memory, a question back at you, a short verdict, a name.

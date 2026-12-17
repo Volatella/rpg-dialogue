@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "They stood just behind us, and when the line bent they'd step into the gap and pray loud enough to shame us back into place. I don't know what you pray to now, but a voice behind the line still matters, so learn where to stand before you learn what to say." } },
       choices = {
         { text = "I'll stand behind your line and keep it whole.", next = "BACK", reply = "Good. I saw a line hold half a night at Andorhal with one chaplain shouting behind it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll stand where I like. Lines are for soldiers.", next = "BACK", reply = "You'll find yourself standing alone when the Scourge comes, and a lone priest is a short fight.", fx = { align = { order = -1 } } },
+        { text = "I'll stand where I like. Lines are for soldiers.", next = "BACK", reply = "A priest who stands where he likes stands alone when the Scourge comes, and a lone priest is a short fight.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -105,12 +105,12 @@ P:NPC {
         { text = "I fight from behind, Stern. Any advice for that?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "A mage has little need to hold a weapon, Stern.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Is a bow worth less than a sword to you, Dannal?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why bother teaching me the sword, Dannal?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
+        { text = "Is there any point teaching me the sword, Dannal?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "You must have known knights of the Silver Hand, Dannal.", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll go.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Anything else? I have the time; the dead do not need to sleep." },
+        { id = "h_again", text = "I have the time; the dead do not need to sleep." },
         { id = "h_again2", text = "I have heard every question a fresh corpse can think of." },
       },
     },
@@ -176,7 +176,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "No, I think a sword is only a claw we had to make for ourselves. Your kind is born with the weapon and mine had to forge it, and the Scourge kills us both just the same if we stop paying attention." } },
       choices = {
-        { text = "Then we'll pay attention together, and fight as one.", next = "BACK", reply = "Spoken like a soldier, and I'll take that from any shape. Watch my flank and I'll watch yours.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then we'll pay attention together, and fight as one.", next = "BACK", reply = "Together, then, and I'll take that from any shape. Watch my flank and I'll watch yours.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I fight my own way, Dannal, not in anyone's drill.", next = "BACK", reply = "Then fight your way, but fight it where I can see you, because I've no wish to dig another grave.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -188,7 +188,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I served beside men who'd have hanged a cutpurse for lifting a loaf, and now we're all dead together in Deathknell. Take your knives to the Crusade and I'll count it as soldiering." },
       },
       choices = {
-        { text = "A knife in the back ends a fight quickest.", next = "BACK", reply = "It does, and nobody here will argue. Learn to take a hit anyway; that's Stern's advice, and it's free.", fx = { align = { honor = -1 } } },
+        { text = "A knife in the back ends a fight quickest.", next = "BACK", reply = "Nobody here will argue. Learn to take a hit anyway; that's Stern's advice, and it's free.", fx = { align = { honor = -1 } } },
         { text = "I'll learn to face them too, Stern.", next = "BACK", reply = "Good, because a rogue who can face a man as well as stab him is worth two who can't.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What's it like to fight without feeling pain?", next = "pain" },
       },
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "I serve the Dark Lady's will, not only my own.", next = "BACK", reply = "The Dark Lady's will and yours walk the same road for now. Make sure you notice if they ever part.", fx = { align = { order = 1 } } },
-        { text = "I serve my own will, and nobody else's.", next = "BACK", reply = "You'll never kneel again, and that is all the Forgotten Shadow asks of anyone.", fx = { align = { order = -1 } } },
+        { text = "I serve my own will, and nobody else's.", next = "BACK", reply = "Never kneel again, then; that is all the Forgotten Shadow asks of anyone.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
         { text = "Even a dead man's shop should sell bread that isn't rotten.", next = "BACK", reply = "I try, I really do, but the damp gets into everything here, including me. I'll sell you the freshest I've got.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The dead can't taste it. Sell them the mouldy loaves.", next = "BACK", reply = "Ha! They can't taste it, but they can see the green bits, and some of them still have standards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "It was listening. You may owe it that apology.", next = "BACK", reply = "Then perhaps I'll say grace again tonight, and see whether anything answers. Thank you, {class}.", fx = { align = { light = 1 } } },
-        { text = "It owes you one, Joshua. Don't let it forget.", next = "BACK", reply = "It does, and I'll tell it so, if it ever comes near enough to listen.", fx = { align = { light = -1 } } },
+        { text = "It owes you one, Joshua. Don't let it forget.", next = "BACK", reply = "I'll tell it so, if it ever comes near enough to listen.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -513,7 +513,7 @@ P:NPC {
     past_people = {
       lines = { { id = "pp_default", text = "Some of them, and a few of them walk through Deathknell now with the same faces, half rotted. We nod to each other and don't talk about it, because neither of us wants to remember." } },
       choices = {
-        { text = "Some memories are better left buried.", next = "BACK", reply = "They are, and I'm glad you understand. Some faces are best nodded to and left alone.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Some memories are better left buried.", next = "BACK", reply = "I'm glad you understand. Some faces are best nodded to and left alone.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "You should talk to them. Remembering keeps us human.", next = "BACK", reply = "Perhaps I should, and perhaps one day I will. Not today, though, if it's all the same.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -617,7 +617,7 @@ P:NPC {
         { text = "A warlock should master his demon, not trick it into service.", next = "BACK", reply = "Mastery lasts, and tricks wear thin. You have the makings of a proper practitioner.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Trick the demon however you can. Results are all that count.", next = "BACK", reply = "Results today, perhaps, and a very unpleasant surprise tomorrow. Demons keep careful accounts.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "WARLOCK" } },
-        { text = "Why do some warlocks call their spells contracts?", next = "contract", when = { class = "WARLOCK" } },
+        { text = "Some warlocks call their spells contracts?", next = "contract", when = { class = "WARLOCK" } },
         { text = "Teach me to curse a Scarlet properly.", next = "curse", when = { class = "WARLOCK" } },
         { text = "I served the Cult once. Does that trouble you?", next = "cult", when = { class = "WARLOCK", origin = "forsaken_cult_remnant" } },
         { text = "Do you think priests and warlocks are so different, Rupert?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -681,7 +681,7 @@ P:NPC {
 
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I think everything that gives power asks for something back, and the only difference is how politely it asks. My imps want souls and your Light wants you to burn, and I'm not at all certain which of us made the better bargain." } },
+      lines = { { id = "xfpala_default", text = "Everything that gives power asks for something back, and the only difference is how politely it asks. My imps want souls and your Light wants you to burn, and I'm not at all certain which of us made the better bargain." } },
       choices = {
         { text = "The Light asks for faith, not souls. There's no bargain.", next = "BACK", reply = "No bargain, you say, and yet it burns you every time you call it. I'd read that contract more closely, paladin.", fx = { align = { light = 1 } } },
         { text = "Perhaps you're right. Power is power, whoever gives it.", next = "BACK", reply = "Congratulations. You've just learned the first lesson of my trade, and you're not even a warlock. Do come again.", fx = { align = { light = -1 } } },
@@ -729,7 +729,7 @@ P:NPC {
     danger_fail = {
       lines = { { id = "df_default", text = "You become a cautionary tale, and I use your name in my lessons. I already have several names, so please don't add yours to the list." } },
       choices = {
-        { text = "Power is worth the risk.", next = "BACK", reply = "It is, if you're careful, and I'm very careful. Come and learn, and try to stay out of my lessons.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "Power is worth the risk.", next = "BACK", reply = "If you're careful, and I'm very careful. Come and learn, and try to stay out of my lessons.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "No power is worth bargaining with demons.", next = "BACK", reply = "A perfectly sensible choice, and you'll never be a warlock. I'll wish you luck elsewhere.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "Back to safer subjects, then.", next = "BACK" },
       },
@@ -775,7 +775,7 @@ P:NPC {
       choices = {
         { text = "I'll stay out of your rooms, Boch.", next = "BACK", reply = "Splendid, and so will my imp, who has been dying to bite somebody all week.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Locks are only suggestions, Boch.", next = "BACK", reply = "So I've heard, which is why my rooms have a voidwalker instead of a lock. Do test it, if you're curious.", fx = { align = { order = -1 } } },
-        { text = "Why do the Forsaken allow warlocks?", next = "forsaken" },
+        { text = "How is it the Forsaken allow warlocks?", next = "forsaken" },
       },
     },
     xmage = {
@@ -839,7 +839,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Potions, for anyone who can pay, because a potion doesn't care what you believe or how tired the priest is. Still, I've watched a prayer finish what my bottles started, so I'll not quarrel with you too loudly." } },
       choices = {
-        { text = "Prayer reaches what bottles can't. Both have their place.", next = "BACK", reply = "They do, and I'll grant you that a prayer finishes what I can't. Bring me your patients and I'll bring you mine.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Prayer reaches what bottles can't. Both have their place.", next = "BACK", reply = "I'll grant you that a prayer finishes what I can't. Bring me your patients and I'll bring you mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bottles are honest. Prayer is a guess.", next = "BACK", reply = "A guess that sometimes works, and that's more than I'll say for some of my early batches. Still, I'm glad you like bottles.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -861,14 +861,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll pick only what I need, and leave the rest to grow.", next = "BACK", reply = "That's the way to do it, and the patches will thank you next season.", fx = { align = { honor = 1 } } },
-        { text = "I'll strip every patch I find. Herbs grow back.", next = "BACK", reply = "They do, slowly, and the next alchemist after you will curse your name. Leave a little, if you can bear it.", fx = { align = { honor = -1 } } },
+        { text = "I'll strip every patch I find. Herbs grow back.", next = "BACK", reply = "Slowly, and the next alchemist after you will curse your name. Leave a little, if you can bear it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "They do, and they don't ask what's in them, which is how I like it. A minor healing potion is a minor healing potion, whether it's for a warlock, a warrior or a dead man who can't feel his own arm, and the apothecaries make far too much fuss about it." },
+        { id = "xwarlock_default", text = "Plenty of them, and they don't ask what's in them, which is how I like it. A minor healing potion is a minor healing potion, whether it's for a warlock, a warrior or a dead man who can't feel his own arm, and the apothecaries make far too much fuss about it." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they don't ask what's in them, though your demon is sniffing at the stoppers as if it means to find out. A minor healing potion is a minor healing potion whoever it's for, so keep it off my shelf, and I'll make far less fuss than the apothecaries would." },
       },
       choices = {
@@ -903,7 +903,7 @@ P:NPC {
         { text = "Do you trust potions over the Light, Carolai?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Goodbye.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? Quickly, please, before something boils over; I lost an eyebrow to that kettle, and dead brows don't grow back." } },
+      again = { { id = "h_again", text = "Quickly, please, before something boils over; I lost an eyebrow to that kettle, and dead brows don't grow back." } },
     },
     apothecary = {
       lines = { { id = "a_default", text = "The Royal Apothecary Society works on grand projects in the Undercity and won't say what, which is their business. I make potions that close wounds and keep people standing, and I don't need a secret laboratory for that." } },
@@ -932,7 +932,7 @@ P:NPC {
     },
     druid_q = {
       big = true,
-      lines = { { id = "dq_default", text = "I do, and I rinse them twice, and I've never had a draught go wrong for it. The plague in the soil doesn't seem to reach the leaves, though I'd not swear to the roots, so I leave those for Johaan, who seems to want them more than I do." } },
+      lines = { { id = "dq_default", text = "Where else would I pick them? I rinse them twice, and I've never had a draught go wrong for it. The plague in the soil doesn't seem to reach the leaves, though I'd not swear to the roots, so I leave those for Johaan, who seems to want them more than I do." } },
       choices = {
         { text = "Medicine is medicine. Use what the land gives you.", next = "BACK", reply = "That's my view, and Johaan's, and the leaves have never complained. Medicine is medicine, as you say.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd not trust anything grown in plagued earth, Carolai.", next = "BACK", reply = "Then don't drink my draughts, and I'll not be offended, but you'll be the one bleeding on the road.", fx = { align = { light = 1 } } },
@@ -947,7 +947,7 @@ P:NPC {
       },
       choices = {
         { text = "Medicine first, then. A wise rogue heals.", next = "BACK", reply = "A wise rogue indeed, and a rarer one than you'd think. Come back when you've used the first one.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Poison wins fights; salves just clean up after.", next = "BACK", reply = "They do, until somebody's poison wins against you. Then you'll want the salve, and I'll be here.", fx = { align = { honor = -1 } } },
+        { text = "Poison wins fights; salves just clean up after.", next = "BACK", reply = "Until somebody's poison wins against you. Then you'll want the salve, and I'll be here.", fx = { align = { honor = -1 } } },
         { text = "How is alchemy different from the apothecaries?", next = "apothecary" },
       },
     },
@@ -958,7 +958,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "Dalaran's alchemists looked down on village folk who made tinctures without a word of the arcane, and now Dalaran is a half-mended ruin in the hills while my tinctures still work. Make of that what you will." },
       },
       choices = {
-        { text = "Patience is a mage's virtue too, Carolai.", next = "BACK", reply = "It is, and the best ones I knew in Lordaeron could have made fine alchemists. You'll do well, I think.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience is a mage's virtue too, Carolai.", next = "BACK", reply = "The best mages I knew in Lordaeron could have made fine alchemists. You'll do well, I think.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A spell is quicker, and I prefer quick.", next = "BACK", reply = "Quicker, yes, but it's gone when you're gone, and a potion waits for whoever comes next. Think on that.", fx = { align = { order = -1 } } },
         { text = "I'd not expect many herbs to grow here.", next = "herbs" },
       },
@@ -1070,7 +1070,7 @@ P:NPC {
         { text = "My demon took a bite out of me, Neela. It'll regret it.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "How do I patch myself up in a fight, Nurse?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "I'd guess you mend beasts now and then, Nurse.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "Why should a mage learn first aid, Neela?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Should a mage bother with first aid, Neela?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Do you think the Light can mend the dead, Nurse?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Goodbye, Nurse.", next = "END" },
       },
@@ -1175,7 +1175,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you tried?", next = "w3_tried" },
-        { text = "Perhaps he's waiting for the right rider.", next = "BACK", reply = "I tell myself so, and it's a merchant's lie, but it's a comfortable one." },
+        { text = "Perhaps he's waiting for the right rider.", next = "BACK", reply = "That's the line I'd use to sell him, and it's a merchant's lie, but it's a comfortable one." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1211,7 +1211,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Into it, through it and out the other side, because they've nothing left to fear and nothing left to lose. A living horse bolts when the Crusade's arrows fly, but mine just keep walking, which is a comfort when you're the one on top." } },
       choices = {
-        { text = "A mount that never bolts is a soldier's best friend.", next = "BACK", reply = "It is, and you'll not find a steadier one in Lordaeron. Ride it into the Crusade's lines and it'll carry you out again.", fx = { align = { order = 1 } } },
+        { text = "A mount that never bolts is a soldier's best friend.", next = "BACK", reply = "You'll not find a steadier one in Lordaeron. Ride it into the Crusade's lines and it'll carry you out again.", fx = { align = { order = 1 } } },
         { text = "I'd rather a beast with some sense of danger.", next = "BACK", reply = "A living horse, in that case, and you'll have to feed it and calm it and bury it eventually. Mine save you all that.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1267,12 +1267,12 @@ P:NPC {
         { text = "Which of your horses is your favourite?", next = "w3_favourite" },
         { text = "Goodbye.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else? The horses aren't going anywhere, and neither am I; the dead keep very few appointments." } },
+      again = { { id = "h_again", text = "The horses aren't going anywhere, and neither am I; the dead keep very few appointments." } },
     },
     where = {
       lines = { { id = "w_default", text = "The same place we come from, mostly: the plague left plenty of dead horses in Lordaeron, and the Dark Lady's servants know how to raise them. They were warhorses and farm horses once, and now they're ours." } },
       choices = {
-        { text = "That's a good use for the plague's dead.", next = "BACK", reply = "It is, and I've never once heard a horse complain. They're working again, which is what they always wanted.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "That's a good use for the plague's dead.", next = "BACK", reply = "I've never once heard a horse complain. They're working again, which is what they always wanted.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "They should have been left to rest.", next = "BACK", reply = "Perhaps they should, but they're up now, and they seem happy enough to carry someone. I'll not send them back.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1319,7 +1319,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "So I've heard, and your demon is giving my horses a look they don't care for at all. Your steeds vanish when you're done with them, but mine are still here in the morning, so when your summoning fails you on the road to the Bulwark, you'll think of me kindly." },
       },
       choices = {
-        { text = "A beast in the stable is wise, I'll admit.", next = "BACK", reply = "It is, and you'll thank me on the road to the Bulwark. I'll keep one saddled.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A beast in the stable is wise, I'll admit.", next = "BACK", reply = "You'll thank me on the road to the Bulwark. I'll keep one saddled.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll trust my own summoning, Zachariah. It burns brighter.", next = "BACK", reply = "Then I'll wish you a long road and a reliable demon. I'll be here when it fails you.", fx = { align = { order = -1 } } },
         { text = "Where do the horses come from?", next = "where" },
       },

@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Guarding a prison is noble work, however dull.", next = "BACK", reply = "Noble, certainly, in the way a door is noble. I'd find it maddening, but then dragons have longer patience than archmages.", fx = { align = { honor = 1 } } },
         { text = "Power wasted on guard duty is power wasted. They should leave.", next = "BACK", reply = "My thoughts exactly, though I'd never say it to one of them. Dragons take criticism very poorly, and very hotly.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Why did your apprentice go there, Archmage?", next = "xcl_st2" },
+        { text = "What took your apprentice there, Archmage?", next = "xcl_st2" },
       },
     },
     xcl_st2 = {
@@ -308,7 +308,7 @@ P:NPC {
       lines = { { id = "sd_default", text = "Their appetite broke the world, which is a different thing entirely. A knife cuts bread or throats, and nobody blames the knife; I simply intend to be a better cook than they were." } },
       choices = {
         { text = "What do the Kirin Tor think of your work here?", next = "op_kirintor" },
-        { text = "Knowledge is worth the risk.", next = "BACK", reply = "It is, and I've staked my life on it, as you can see from the view. Welcome to the club, {class}.", fx = { affinity = 1, align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Knowledge is worth the risk.", next = "BACK", reply = "I've staked my life on it, as you can see from the view. Welcome to the club, {class}.", fx = { affinity = 1, align = { order = -1 }, trait = { curious = 1 } } },
         { text = "Some doors should stay shut, Archmage.", next = "BACK", reply = "And who would decide which, my dear? Not the Circle, I hope, and certainly not you.", fx = { affinity = -1, align = { order = 1 }, trait = { cautious = 1 } } },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
       },
       choices = {
         { text = "The naga don't look like any beast I know.", next = "naga_what" },
-        { text = "Why not take it yourself?", next = "naga_tower" },
+        { text = "You won't take it yourself?", next = "naga_tower" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -391,7 +391,7 @@ P:NPC {
       },
       choices = {
         { text = "So you fought the Warsong.", next = "past_war" },
-        { text = "Why Azshara, of all places?", next = "past_why" },
+        { text = "Of all places, you chose Azshara?", next = "past_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -466,7 +466,7 @@ P:NPC {
       lines = { { id = "mt_default", text = "Here is one, and the Kirin Tor would have my robes for it: a ward keyed not to the caster but to the place, so it holds after you're gone. The Highborne left them all over this coast, which is why their ruins still bite, and you mustn't use it on your own house, or you'll lock yourself out." } },
       choices = {
         { text = "I'll use it to guard what matters.", next = "BACK", reply = "Sensible. Dull, but sensible, and you'll keep all your fingers.", fx = { align = { order = 1 } } },
-        { text = "I'll use it to keep the Kirin Tor out.", next = "BACK", reply = "Spoken like my own heart. Don't tell them where you learned it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "I'll use it to keep the Kirin Tor out.", next = "BACK", reply = "Ha! A {class} after my own heart. Don't tell them where you learned it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -553,7 +553,7 @@ P:NPC {
       { id = "am_prejud", when = { grudge = "prejudice" }, text = "Admit that the Highborne's knowledge deserves study rather than burial. I won't hold my breath, but I'll listen." },
     },
     spite = {
-      { id = "sp1", text = "I think you're a blunt instrument that has learned to talk. It's a charming trick, but it doesn't make you interesting." },
+      { id = "sp1", text = "What I see is a blunt instrument that has learned to talk. It's a charming trick, but it doesn't make you interesting." },
       { id = "sp_prejud", when = { grudge = "prejudice" }, text = "I think you'd plant a tree over the Well of Eternity and call it wisdom. That is what your Circle does with everything it fears." },
     },
     _gated = {
@@ -695,7 +695,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Several, and my master turned them into something unpleasant and left them for the drakes. I find it tedious to clean up afterwards, so I'd thank you not to add to my work." } },
       choices = {
         { text = "I'm not here to steal. Your master's safe.", next = "BACK", reply = "Good, and I'll take you at your word, since the drakes are full this week. Off you go.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Every ward has a weakness, servant.", next = "BACK", reply = "They do, and my master knows every one of them better than you. Please, spare me the cleaning.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Every ward has a weakness, servant.", next = "BACK", reply = "And my master knows every one of them better than you. Please, spare me the cleaning.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep my hands to myself.", next = "BACK" },
       },
     },
@@ -707,7 +707,7 @@ P:NPC {
       },
       choices = {
         { text = "Some knowledge should stay locked away.", next = "BACK", reply = "Wise, and my master would agree, though he'd never say so. He's not always as reckless as he looks.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'd like to read those tablets myself.", next = "BACK", reply = "You'll have to get past my master, and then past me, and I'm much less pleasant. I'd not try it.", fx = { align = { light = -1 } } },
+        { text = "I'd like to read those tablets myself.", next = "BACK", reply = "Get past my master first, and then past me, and I'm much less pleasant. I'd not try it.", fx = { align = { light = -1 } } },
         { text = "Your master sounds tiresome.", next = "BACK" },
       },
     },
@@ -780,7 +780,7 @@ P:NPC {
         { text = "Your master seems to need a warrior's help, Sanath.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Will your master let my beast into the tower?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What's it like, serving the archmage?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why does the Archmage hate blessings, Sanath?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "The Archmage can't abide blessings, Sanath?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'll leave you to your sulking.", next = "END" },
       },
     },
@@ -801,7 +801,7 @@ P:NPC {
     toll_price = {
       lines = { { id = "tp2_default", text = "Hippogryph feathers, undamaged ones, which is harder than it sounds when the birds object. I counted them every night, and now I count the days since anyone paid me, which is a much sadder number." } },
       choices = {
-        { text = "That's petty, Sanath.", next = "BACK", reply = "It is, and I'll own it proudly. Pettiness is all a servant has left.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "That's petty, Sanath.", next = "BACK", reply = "Petty, and I'll own it proudly. Pettiness is all a servant has left.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "A toll's a toll. You were cheated.", next = "BACK", reply = "I was, and thank you for saying so. Nobody else up here ever does.", fx = { affinity = 1, align = { honor = -1 } } },
       },
     },

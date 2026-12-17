@@ -150,7 +150,7 @@ P:NPC {
     rem_absent = {
       lines = { { id = "ra_default", text = "He once dated a pot shard while standing in the cook fire, and he only noticed when his trousers did. If the golems ever get him, he'll go on describing the craftsmanship of the fist all the way down." } },
       choices = {
-        { text = "Genius is worth a little danger.", next = "BACK", reply = "It is, and he'd say so himself, if he could stop talking about pots long enough. I'd still like him to keep his trousers.", fx = { align = { order = -1 } } },
+        { text = "Genius is worth a little danger.", next = "BACK", reply = "He'd say so himself, if he could stop talking about pots long enough. I'd still like him to keep his trousers.", fx = { align = { order = -1 } } },
         { text = "A leader who ignores danger gets his people killed.", next = "BACK", reply = "Aye, and that's what keeps me up at night. He's a genius, but he's a genius who forgets things, and the golems don't.", fx = { align = { order = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -176,7 +176,7 @@ P:NPC {
       },
     },
     league_waste = {
-      lines = { { id = "lw_default", text = "My father said the same, and he's never once wondered why the oldest halls under Ironforge are cut so straight. You can mine iron anywhere, but you only get one chance to find out who you are." } },
+      lines = { { id = "lw_default", text = "Miners never wonder why the oldest halls under Ironforge are cut so straight. You can mine iron anywhere, but you only get one chance to find out who you are." } },
       choices = {
         { text = "The past should be remembered. Keep digging.", next = "BACK", reply = "Aye, and I will, whatever my father says. The past has more to tell us than he knows.", fx = { align = { order = 1 } } },
         { text = "The past is dead. Leave it buried.", next = "BACK", reply = "Ye sound like my father, and he's wrong, and so are ye, if ye don't mind me saying. There's a golem down at the dig that would argue the point.", fx = { align = { order = -1 } } },
@@ -275,7 +275,7 @@ P:NPC {
         { id = "h_again2", text = "Questions are cheaper than brain stems." },
       },
       choices = {
-        { text = "Why study brain stems, of all things?", next = "stems" },
+        { text = "Brain stems? What do you hope to find?", next = "stems" },
         { text = "Who do you fear will go the same way?", next = "fear" },
         { text = "Have you any family nearby?", next = "argos" },
         { text = "What does the change look like, at the start?", next = "change", when = { questDone = TODO_QUEST("Researching the Corruption") } },
@@ -298,9 +298,9 @@ P:NPC {
       },
     },
     stems_grim = {
-      lines = { { id = "sg_default", text = "It is, and I sleep poorly because of it. But someone in Auberdine must look closely at the ugly things, or one day they'll be at our gates and we'll have no idea what they once were." } },
+      lines = { { id = "sg_default", text = "Grim enough that I sleep poorly because of it. But someone in Auberdine must look closely at the ugly things, or one day they'll be at our gates and we'll have no idea what they once were." } },
       choices = {
-        { text = "Knowing the enemy is worth any cost.", next = "BACK", reply = "It is, and I would pay it again. But I sleep poorly all the same.", fx = { align = { light = -1 } } },
+        { text = "Knowing the enemy is worth any cost.", next = "BACK", reply = "I would pay it again. But I sleep poorly all the same.", fx = { align = { light = -1 } } },
         { text = "Some knowledge stains whoever gathers it. Be careful.", next = "BACK", reply = "I know, and I am careful, as careful as anyone can be. That is why I sleep so poorly.", fx = { align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -480,7 +480,7 @@ P:NPC {
     sl_leave = {
       lines = { { id = "sl_leave_d", text = "One did, an old dwarf with his beard in braids, who came to me with his hat in his hands and asked whether the tower he wished to dig was a grave. I told him it was, and he left it alone, and I have thought better of dwarves ever since. The others ask Gershala, or no one at all." } },
       choices = {
-        { text = "Courtesy goes a long way.", next = "BACK", reply = "It does, and it costs nothing, which is why so few people spend it." },
+        { text = "Courtesy goes a long way.", next = "BACK", reply = "It costs nothing, which is why so few people spend it." },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -521,7 +521,7 @@ P:NPC {
         { id = "x5_book_default", text = "I keep it under my cloak, the names of every traveller I've sent south who would tell me their name. Some come back and I put a mark by them, and some don't, and I leave their names as they are." },
       },
       choices = {
-        { text = "Why not strike out the ones who don't come back?", next = "x5_book2" },
+        { text = "You never strike out the ones who don't return?", next = "x5_book2" },
       },
     },
     x5_book2 = {
@@ -555,7 +555,7 @@ P:NPC {
         { text = "What do you make of the dwarves digging in the old ruins?", next = "sl_dig" },
         { text = "What's wrong in Ashenvale?", next = "ashen" },
         { text = "What's the road south like?", next = "road" },
-        { text = "Why are you here and not with her?", next = "post" },
+        { text = "Shouldn't you be with her instead of here?", next = "post" },
         { text = "I've seen orcs in Ashenvale. They'll never leave.", next = "xorcs", when = { faction = "Alliance", minLevel = 18 } },
         { text = "Cultists in Darkshore, now. The Legion's servants never truly left.", next = "kal_cult", when = { race = "NightElf" } },
         { text = "What do you hear from the travellers you send south?", next = "w_hear" },
@@ -619,7 +619,7 @@ P:NPC {
     xorcs = {
       lines = { { id = "xo_default", text = "Perhaps not, {class}, though the forest is patient and orcs are not. I've heard some of them are only cutting wood to build their new homes, and I've heard others boast of the demigod they killed there, so I can't tell you which kind will stay." } },
       choices = {
-        { text = "An orc with an axe in our forest is an enemy.", next = "BACK", reply = "It is, and I have fought many of them. But some are only cutting wood to keep warm.", fx = { align = { honor = 1 } } },
+        { text = "An orc with an axe in our forest is an enemy.", next = "BACK", reply = "I have fought many of them. But some are only cutting wood to keep warm.", fx = { align = { honor = 1 } } },
         { text = "Some might be bargained with. Worth trying.", next = "BACK", reply = "Perhaps, and I have heard of it, though I have never seen it. I would be glad to be proven wrong.", fx = { align = { honor = -1 } } },
       },
     },
@@ -722,7 +722,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "The tide's an hour off and the gulls are poor conversation, friend." },
-        { id = "h_again", text = "Anything else? I'll be here until the last boat's tied up." },
+        { id = "h_again", text = "I'll be here until the last boat's tied up." },
         { id = "h_again2", text = "Nobody ever asks me anything once they're on deck." },
       },
       choices = {
@@ -755,7 +755,7 @@ P:NPC {
     moonspray = {
       lines = { { id = "mo_default", text = "The Moonspray's ours, light as a leaf and twice as quiet, and she'll set you down at Rut'theran in no time. From there it's a short walk up the hill and through the portal into Darnassus." } },
       choices = {
-        { text = "Why not just fly?", next = "fly" },
+        { text = "Wouldn't flying be quicker?", next = "fly" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -992,13 +992,13 @@ P:NPC {
           text = "Another gnome, so far from the mountain! There's a few of us scattered up this coast now, doing what we can, and I'm very glad you found your way here." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a spring to rewind, but I can talk while I do it." },
+        { id = "h_again", text = "I've a spring to rewind, but I can talk while I do it." },
         { id = "h_again2", text = "Every invention starts with a question!" },
         { id = "h_again3", text = "More? Wonderful, I was running out of things to say to this sprocket." },
       },
       choices = {
         { text = "Teach me engineering.", next = "BUSINESS" },
-        { text = "Why does a gnome live in Auberdine?", next = "why" },
+        { text = "How did a gnome come to live in Auberdine?", next = "why" },
         { text = "What do the elves think of your work?", next = "elves" },
         { text = "Do you know Gelkak Gyromast?", next = "gelkak" },
         { text = "What's engineering actually good for?", next = "what" },

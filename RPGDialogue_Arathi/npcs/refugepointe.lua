@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Ironforge owes Stromgarde. Paying it back is honourable.", next = "BACK", reply = "Aye, an' I'll tell Malin ye said so, though he'll take the credit. Wizards always do.", fx = { align = { honor = 1 } } },
-        { text = "Stromgarde's gone. Take the coin and stop counting debts.", next = "BACK", reply = "Spoken like a sellsword, an' I'd no' blame ye. But I'm a dwarf, an' dwarves keep their ledgers.", fx = { align = { honor = -1 } } },
+        { text = "Stromgarde's gone. Take the coin and stop counting debts.", next = "BACK", reply = "A sellsword's view, an' I'd no' blame ye. But I'm a dwarf, an' dwarves keep their ledgers.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Skuerto.", next = "BACK" },
       },
     },
@@ -123,7 +123,7 @@ P:NPC {
         { text = "Who bound the elementals in those stone circles?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Who was Trelane?", next = "trelane" },
         { text = "What's in the tower?", next = "tower" },
-        { text = "Why are you so prickly?", next = "prickly" },
+        { text = "You're a prickly one, aren't you?", next = "prickly" },
         { text = "You scout like someone who learned young.", next = "scouting" },
         { text = "I'd scout quieter than you, dwarf.", next = "rogue", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "I could carry word to Malin in Stormwind.", next = "priest", when = { race = "Human" } },
@@ -249,7 +249,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The tower's defenses, mostly, for when I read Trelane's notes on them, the bindings sound almost like bargains. If Archmage Malin is right, they're tools, but if you're right, they're something that agreed to help, and I can't decide which frightens me more." } },
       choices = {
-        { text = "Malin's right. Bindings keep power in the proper hands.", next = "BACK", reply = "He says so, and I suppose I should agree. But the notes really do read like promises, don't they?", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Malin's right. Bindings keep power in the proper hands.", next = "BACK", reply = "I suppose I should agree. But the notes really do read like promises, don't they?", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They're bargains, Kryten. Keep yours, or the elements won't.", next = "BACK", reply = "That's exactly what I was afraid of! I'll put it in my notes, carefully, before Malin sees.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -304,7 +304,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Skuerto says hunters make better scouts than dwarves, and then he says he never said it, so I've written it down twice." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've plenty of ink." },
+        { id = "h_again", text = "Take your time. I've plenty of ink." },
         { id = "h_again2", text = "Do go on; I'll take notes, if you don't mind." },
       },
       choices = {
@@ -545,7 +545,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Stuck with me and the finest birds in the Highlands, so you've done well out of it. The flight south over Thandol Span is the best view in Lordaeron, and no mage I've flown has ever said otherwise." } },
       choices = {
-        { text = "Some views are worth the slow road.", next = "BACK", reply = "They are, and you'll see Thandol Span from above. There's nothing like it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some views are worth the slow road.", next = "BACK", reply = "Worth every hour, and you'll see Thandol Span from above. There's nothing like it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Magic will put your birds out of work someday.", next = "BACK", reply = "Maybe someday, but not this year. The birds will outlast your spells, I'd wager.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -641,7 +641,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Shorter than the Captain admits, though she knows, for she counts the same crates I do. The carts come up from the Wetlands when Thandol Span is clear, and the Syndicate have started watching the road, so every cart's a gamble now." } },
       choices = {
         { text = "Ration everyone fairly. Nobody fights well hungry.", next = "BACK", reply = "That's how I do it, and the Captain backs me, even when the sergeants come round asking for double.", fx = { align = { light = 1 } } },
-        { text = "Feed the fighters first. The rest can tighten their belts.", next = "BACK", reply = "The Captain says the same, and I hate it, but she's right. The fighters eat first.", fx = { align = { light = -1 } } },
+        { text = "Feed the fighters first. The rest can tighten their belts.", next = "BACK", reply = "I hate it, but you're right. The fighters eat first.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Vikki.", next = "BACK" },
       },
     },
@@ -695,7 +695,7 @@ P:NPC {
           text = "Captain Nials says you cleared the Syndicate out of Northfold Manor, and I've already noticed fewer supply carts going missing on the north road. I count everything, {class}, and I counted that." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've a tally to finish." },
+        { id = "h_again", text = "Make it quick; I've a tally to finish." },
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },

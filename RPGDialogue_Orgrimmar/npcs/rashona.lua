@@ -64,9 +64,9 @@ P:NPC {
       },
     },
     rs_cities = {
-      lines = { { id = "rs_cities_l", text = "They do, in Thunder Bluff and the Undercity both, and we send each other word of what's needed. The tauren never have enough wool, and the Forsaken never seem to need bandages, which I try not to think about too hard." } },
+      lines = { { id = "rs_cities_l", text = "In Thunder Bluff and the Undercity both, and we send each other word of what's needed. The tauren never have enough wool, and the Forsaken never seem to need bandages, which I try not to think about too hard." } },
       choices = {
-        { text = "Why don't the Forsaken need bandages?", next = "rs_cities2" },
+        { text = "The Forsaken don't need bandages?", next = "rs_cities2" },
         { text = "So the whole Horde shares its cloth.", next = "rs_cities2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

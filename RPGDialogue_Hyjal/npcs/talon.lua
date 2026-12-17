@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "dr_thr_default", text = "Ask, then, and be quick about it, because a druid of the Circle on Hyjal is a druid I mean to put to work as soon as you've finished talking." } },
       again = { { id = "dr_thr_again", text = "I've a ridge to fly, but for a druid I'll make it two questions." } },
       choices = {
-        { text = "Why don't the Talon teach your shape to the rest of us?", next = "d_shape" },
+        { text = "Could the Talon teach your shape to the rest of us?", next = "d_shape" },
         { text = "You don't think much of Nighthaven, do you?", next = "d_moon" },
         { text = "Does the Arch Druid's new tree slow Nordrassil's healing?", next = "d_tree", when = { race = "NightElf" } },
         { text = "Would the Talon ever take a tauren druid?", next = "d_tauren", when = { race = "Tauren" } },
@@ -68,13 +68,13 @@ P:NPC {
       lines = { { id = "dr_ths_default", text = "Some shapes aren't recipes. Nighthaven would have every druid learn every shape like recipes in a book, but Aviana gives this one, not us, and to very few, and the ones who get it spend the rest of their lives looking after her birds." } },
       choices = {
         { text = "Then it should stay with the Talon. Some gifts must be earned.", next = "d_road", reply = "Thank you! Finally somebody from Moonglade who understands that, and you can tell Loganaar I said so.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Every druid ought to be able to learn every shape.", next = "d_road", reply = "Spoken like somebody who's never been bitten by an owl. Ask Aviana yourself, if you can find her shrine; I'd love to watch.", fx = { align = { order = -1 } } },
+        { text = "Every druid ought to be able to learn every shape.", next = "d_road", reply = "Somebody's never been bitten by an owl. Ask Aviana yourself, if you can find her shrine; I'd love to watch.", fx = { align = { order = -1 } } },
         { text = "Back to the Circle.", next = "d_road" },
       },
     },
     d_moon = {
       big = true,
-      lines = { { id = "dr_thm_default", text = "I think Nighthaven's a lovely meadow full of druids who'd rather talk about balance than climb a mountain and do some. The Keeper's wise, I'll give him that, but wisdom doesn't pull up thornbushes or carry wounded owls down a slope." } },
+      lines = { { id = "dr_thm_default", text = "Nighthaven's a lovely meadow full of druids who'd rather talk about balance than climb a mountain and do some. The Keeper's wise, I'll give him that, but wisdom doesn't pull up thornbushes or carry wounded owls down a slope." } },
       choices = {
         { text = "Somebody has to keep the glade. I'll defend Nighthaven.", next = "d_road", reply = "Defend it all you like; I'm not saying it should burn. I'm saying it should send me twelve more druids, and it never does.", fx = { align = { order = 1 } } },
         { text = "You're right. The work is up here, not in a meadow.", next = "d_road", reply = "There, you see? I knew I liked you. Go and find Thylaen, and say I told you you're useful.", fx = { affinity = 1, align = { order = -1 } } },
@@ -165,7 +165,7 @@ P:NPC {
         { text = "I'm of the Circle. How can I help?", next = "xdruid", when = { class = "DRUID" } },
         { text = "This mountain was ours. Why did we leave it?", next = "xnelf", when = { race = "NightElf" } },
         { text = "My people fought here. Do you remember them?", next = "xhuman", when = { race = "Human" } },
-        { text = "Why do you flinch whenever I come near?", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "You flinch whenever I come near. Is it me?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What hunts on these slopes?", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Does the Horde have friends up here?", next = "xhorde", when = { faction = "Horde" } },
         { text = "Archimonde fell on this mountain. Were you here?", next = "kal_arch", when = { race = "NightElf" } },
@@ -362,7 +362,7 @@ P:NPC {
         { id = "sg_default", text = "I trust Azzleby to want his money, which is the same thing as trusting him, near enough. He's never cheated me and never asked what the crates are for, and a few druids I could name have pried harder than that goblin ever has." },
       },
       choices = {
-        { text = "An honest bargain is worth respecting.", next = "BACK", reply = "It is, and Azzleby's earned it, though I'd never tell him so, because then he'd find a way to charge me for the compliment.", fx = { align = { honor = 1 } } },
+        { text = "An honest bargain is worth respecting.", next = "BACK", reply = "Azzleby's earned it, though I'd never tell him so, because then he'd find a way to charge me for the compliment.", fx = { align = { honor = 1 } } },
         { text = "A goblin who asks nothing is hiding something.", next = "BACK", reply = "Maybe, but I've looked, and all I found was a goblin who likes gold more than questions, which is more than I can say for most visitors.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -57,7 +57,7 @@ P:NPC {
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Need somethin' off the high shelf, friend? Say the word an' I'll fetch the ladder." },
       },
       choices = {
-        { text = "A fair price for honest supplies keeps a valley alive.", next = "BACK", reply = "It does, an' every recruit who walks out o' here well fed is a recruit who walks back.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fair price for honest supplies keeps a valley alive.", next = "BACK", reply = "Every recruit who walks out o' here well fed is a recruit who walks back.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the recruits double. They're too green to know better.", next = "BACK", reply = "They're green, aye, but I'm no' a trogg, so I'll keep my prices as they are.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do recruits forget most?", next = "forget" },
         { text = "Pridedrift? I know that name.", next = "kin" },
@@ -96,7 +96,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     refugees = {
-      lines = { { id = "xrefugees_default", text = "They do, an' more every season since Gnomeregan fell. They come up the valley road wi' soot on their faces an' a satchel o' cogs, an' they need everythin' a dwarf recruit needs, only smaller." } },
+      lines = { { id = "xrefugees_default", text = "More every season since Gnomeregan fell. They come up the valley road wi' soot on their faces an' a satchel o' cogs, an' they need everythin' a dwarf recruit needs, only smaller." } },
       choices = {
         { text = "How do they pay?", next = "pay" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -184,7 +184,7 @@ P:NPC {
         { text = "Marryk calls warlocks mages who cheated.", next = "marryk", when = { class = "MAGE" } },
         { text = "What have you got against adventurers?", next = "blame" },
         { text = "The dwarves took your people in.", next = "dwarves" },
-        { text = "Why does a warlock teach out here?", next = "post" },
+        { text = "A warlock teaching out here in Coldridge?", next = "post" },
         { text = "I'll leave you to your opinions.", next = "END" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
         { text = "What do you make of the Frostmane?", next = "frost" },
         { text = "Do you have anything in my size?", next = "small", when = { race = "Gnome" } },
         { text = "What do you do with armour that comes back broken?", next = "w2_broken" },
-        { text = "Why polish mail that's already clean?", next = "q4_polish" },
+        { text = "That mail's already clean. Polishing it again?", next = "q4_polish" },
         { text = "Go on, then. What do my buckles tell you?", next = "q4_buckles" },
         { text = "Let me see what you have.", next = "END" },
       },
@@ -445,7 +445,7 @@ P:NPC {
     taught = {
       lines = { { id = "xtaught_default", text = "Old Durgan Hardplate at the Great Forge, who never once said a kind word about a rivet o' mine. I hated him fer ten years an' I've thanked him every winter since." } },
       choices = {
-        { text = "Why did you leave the Great Forge?", next = "left" },
+        { text = "You left the Great Forge for this?", next = "left" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -523,7 +523,7 @@ P:NPC {
         { id = "q4_grundel2_l", text = "We send the recruits tae each other, that's who's right. I tell them tae buy boots from Grundel, an' he tells them tae buy an axe from me, an' we both pretend tae grumble about it at supper." },
       },
       choices = {
-        { text = "That's a fine arrangement.", next = "BACK", reply = "It is, an' if ye tell him I said so, I'll deny it loudly." },
+        { text = "That's a fine arrangement.", next = "BACK", reply = "Finer than he knows, an' if ye tell him I said so, I'll deny it loudly." },
         { text = "Boots first, then. He's very firm on boots.", next = "BACK", reply = "He's firm on everythin'. That's why his armour's good." },
       },
     },
@@ -688,7 +688,7 @@ P:NPC {
       },
       choices = {
         { text = "Twenty years over a pie?", next = "BACK", reply = "Eh? Aye, a pie. Ye'd understand if ye'd smelled it." },
-        { text = "You two deserve each other.", next = "BACK", reply = "The captain says so too, an' he doesnae mean it kindly either." },
+        { text = "You two deserve each other.", next = "BACK", reply = "Ye're no' the first tae say it, an' ye're no' the first tae mean it unkindly." },
       },
     },
     q4_rifles = {
@@ -895,11 +895,11 @@ P:NPC {
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Still no improvements, mind. What else, wee one?" },
       },
       choices = {
-        { text = "A fair contest needs the same powder in every charge.", next = "BACK", reply = "It does, an' I measure every scoop myself so Angus cannae say otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fair contest needs the same powder in every charge.", next = "BACK", reply = "Which is why I measure every scoop myself, so Angus cannae say otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Slip a little extra powder in your own charge. That's how you win.", next = "BACK", reply = "Aye, an' that's how ye lose an arm, which is why I measure every scoop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What goes into a mortar shell?", next = "shell" },
         { text = "You keep glancing at the spotter.", next = "klemmy" },
-        { text = "Why put up with Angus all these years?", next = "angus" },
+        { text = "How have you put up with Angus all these years?", next = "angus" },
         { text = "Has the camp seen trouble from the pass?", next = "pass" },
         { text = "Which clan are you from, Shorty?", next = "clan", when = { race = "Dwarf" } },
         { text = "What would you do if you weren't on the mortar?", next = "w2_else" },
@@ -1065,7 +1065,7 @@ P:NPC {
     purpose = {
       lines = { { id = "p_default", text = "Oh, I know it fine. It's a practice charge, all smoke an' nae iron, an' it does nothin' worse than sit me down in the snow, but I've had tae give up on keepin' my beard clean." } },
       choices = {
-        { text = "Why put up with it?", next = "why" },
+        { text = "Doesn't their joking ever wear on you?", next = "why" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1096,7 +1096,7 @@ P:NPC {
       lines = { { id = "xreport_default", text = "I've thought on it, every time I pick myself up out o' the snow. The rules say a crew doesnae fire near its own spotter, practice charge or no, but I'm no' sure the rules ken those two like I do. What would ye do?" } },
       choices = {
         { text = "Report them. Rules are there for a reason.", next = "BACK", reply = "Aye, ye're likely right, an' some day a practice charge will be a real one by mistake. I'll think on it, though I'll be unpopular.", fx = { align = { order = 1 } } },
-        { text = "Keep it among the crew. A good crew settles its own.", next = "BACK", reply = "My heart says the same. An' I've a bucket o' snow waitin' fer Shorty's boots, so we'll settle it the old way.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Keep it among the crew. A good crew settles its own.", next = "BACK", reply = "Now that's sense. An' I've a bucket o' snow waitin' fer Shorty's boots, so we'll settle it the old way.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     lately = {
@@ -1107,7 +1107,7 @@ P:NPC {
       },
     },
     glass = {
-      lines = { { id = "xglass_default", text = "It is, an' it's the finest thing I own. A gnome engineer at Kharanos gave it tae me fer carryin' his gear up from the tunnel, an' it sees twice as far as the dwarven one." } },
+      lines = { { id = "xglass_default", text = "Finest thing I own. A gnome engineer at Kharanos gave it tae me fer carryin' his gear up from the tunnel, an' it sees twice as far as the dwarven one." } },
       choices = { { text = "Don't let Shorty know.", next = "BACK", reply = "Shorty knows, an' he says it's only good because a dwarf's lookin' through it. Typical.", fx = { affinity = 1 } } },
     },
   },
@@ -1253,7 +1253,7 @@ P:NPC {
       narr = "He looks at his rifle for a long moment before he answers.",
       lines = { { id = "xwish_default", text = "Aye, an' I've never said that out loud before. But I swore my oath tae the mountaineers, an' a dwarf who leaves his post fer a dream isnae worth the beard on his face. Or is he?" } },
       choices = {
-        { text = "Your post comes first. The League will still be there.", next = "BACK", reply = "I tell myself so, an' it's good tae hear it from somebody else. Perhaps when my years are up.", fx = { align = { order = 1 } } },
+        { text = "Your post comes first. The League will still be there.", next = "BACK", reply = "Right enough, though the League keeps callin'. Perhaps when my years are up.", fx = { align = { order = 1 } } },
         { text = "Life's short. Go and dig, if that's your heart.", next = "BACK", reply = "Ye'll have me packin' my bags, ye will. I'll think on it, I promise, but no' till the pass is quiet.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -1367,7 +1367,7 @@ P:NPC {
         { text = "Distract him mid-aim. A clever shot uses every edge.", next = "BACK", reply = "Ha! I'd never do such a thing, {class}, though I'll admit I whistle a fair bit when he's aimin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Middlecamp says you pull your shots.", next = "pull" },
         { text = "Is the pass really worth a camp?", next = "pass" },
-        { text = "Why did you join the mountaineers?", next = "join" },
+        { text = "What made you join the mountaineers?", next = "join" },
         { text = "What's the best shot you've ever made?", next = "best" },
         { text = "Care to settle who's the better shot?", next = "challenge", when = { class = "HUNTER" } },
         { text = "Gnomes make better rifles than dwarves.", next = "BACK", when = { race = "Gnome" }, reply = "Better? Lighter, an' louder, an' more likely tae go off in yer hands, aye. I'll take Ironforge steel, thank ye." },

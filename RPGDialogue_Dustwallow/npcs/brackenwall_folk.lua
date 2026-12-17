@@ -42,10 +42,10 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Small friend wants more? Logok has more stew, and more bed, and more talk, and Logok will not sit on any of them." } },
       choices = {
-        { text = "The Stonemaul and the Horde are stronger together.", next = "BACK", reply = "Yes! Logok says the same. More friends, more stew.", fx = { align = { order = 1 } } },
+        { text = "The Stonemaul and the Horde are stronger together.", next = "BACK", reply = "Yes! Logok likes friends. More friends, more stew.", fx = { align = { order = 1 } } },
         { text = "The Stonemaul should go back to their own ways.", next = "BACK", reply = "Logok does not like that talk. Pay first.", fx = { align = { order = -1 } } },
         { text = "I'd like to rest here.", next = "BUSINESS" },
-        { text = "Why do they call you Little?", next = "name" },
+        { text = "Little Logok? You're not very little.", next = "name" },
         { text = "What's in the stew?", next = "stew" },
         { text = "How do the Stonemaul feel about the Horde?", next = "horde" },
         { text = "The Theramore spies were watching your inn, Logok?", next = "dd_spies", when = { questDone = TODO_QUEST("Theramore Spies") } },
@@ -194,7 +194,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Shardi. I keep the riders at Brackenwall, and I keep them flying, which in this fog takes more nerve than most warriors ever need." },
         { id = "h_dd_drown", when = { deathCause = "drowning" }, text = "You've drowned in the marsh, I'd bet, because you've still got that bog water in your ears. The riders fly over it for a reason, so let them, and save your lungs for shouting." },
       },
-      again = { { id = "h_again", text = "Anything else? Ask quick; the fog's rolling in off the Wyrmbog, and once it's here I'll be out with the riders." } },
+      again = { { id = "h_again", text = "Ask quick; the fog's rolling in off the Wyrmbog, and once it's here I'll be out with the riders." } },
       choices = {
         { text = "Flying in this fog takes real nerve.", next = "BACK", reply = "It does. Most riders won't do it.", fx = { align = { honor = 1 } } },
         { text = "Fog's nothing. The riders are just soft.", next = "BACK", reply = "Then fly yourself and find out.", fx = { align = { honor = -1 } } },
@@ -222,7 +222,7 @@ P:NPC {
     },
     w7_lost2 = {
       lines = {
-        { id = "w7_lost2_l1", text = "I think he set the courier down safe and went looking for the way home, and the fog took him. He was too old to be flying, and I knew it, and I sent him anyway because he was the steadiest I had." },
+        { id = "w7_lost2_l1", text = "My guess is he set the courier down safe and went looking for the way home, and the fog took him. He was too old to be flying, and I knew it, and I sent him anyway because he was the steadiest I had." },
         { id = "w7_lost2_l2", when = { class = "HUNTER" }, text = "I think he got the courier down safe and lost his way home. You know beasts; a good one will see its rider safe before itself. I keep his saddle on the wall, in case." },
       },
       choices = {

@@ -61,7 +61,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Same thing, near enough: you learn where your quarry feeds, when and on what, and then you wait. The difference is that a tiger can't snap your line, though a big tastyfish surely can. And your {pet} would sit still for a fish, I'd wager, while the young anglers in the Baron's tournament can't manage one cast." },
       },
       choices = {
-        { text = "Fish and beasts both deserve a hunter's respect.", next = "BACK", reply = "They do, and they'll repay it by feeding you for the rest of your days. The ones who forget that end up hungry and wondering why.", fx = { align = { honor = 1 } } },
+        { text = "Fish and beasts both deserve a hunter's respect.", next = "BACK", reply = "Respect them and they'll feed you for the rest of your days. The ones who forget that end up hungry and wondering why.", fx = { align = { honor = 1 } } },
         { text = "Bait, wait and catch. Respect has nothing to do with it.", next = "BACK", reply = "Plenty of hunters think so, and plenty of them go home with empty creels. The sea notices who respects it, kid, mark my words.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -79,7 +79,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every morning, though not in any words your elders would know. I throw back the first fish I catch, because my father did and his father before him, and I haven't drowned yet." } },
       choices = {
-        { text = "That's an old way worth keeping, Heming.", next = "BACK", reply = "It is, and you're the first who's said so without laughing. My father would've liked you, and he didn't like anybody.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's an old way worth keeping, Heming.", next = "BACK", reply = "You're the first who's said so without laughing. My father would've liked you, and he didn't like anybody.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Throwing back a good fish sounds like a wasted supper.", next = "BACK", reply = "Wasted, maybe, but I've eaten every day for sixty years, so the sea must think the deal's fair. Keep your supper and I'll keep my luck.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -177,7 +177,7 @@ P:NPC {
         { id = "to_default", text = "Every Sunday the Baron's men ring the bell, and every angler from here to Ratchet scrambles to land the biggest catch in two hours. Riggle Bassbait runs the thing and hands out the prizes, and I've told him the fish are the real winners, but he only laughs." },
       },
       choices = {
-        { text = "Why don't you enter yourself?", next = "tourney_why" },
+        { text = "You've never entered the contest yourself?", next = "tourney_why" },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -388,10 +388,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Now, what can I sell you, pal? I mean, help you with? It's the same thing, really." },
-        { id = "h_again2", text = "Anything else? I've got time, sparks and sprockets, I've got stock, and stock's money sitting still." },
+        { id = "h_again2", text = "I've got time, sparks and sprockets, I've got stock, and stock's money sitting still." },
       },
       choices = {
-        { text = "Why would a shaman ever need one of your guns?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What would a shaman want with one of your guns?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Who in Stranglethorn is buying the most guns these days?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Guns must sell well in a town like Booty Bay.", next = "buyers" },
         { text = "Where do your guns come from?", next = "source" },
@@ -400,8 +400,8 @@ P:NPC {
         { text = "Would you really sell a gun to a demon, Mazk?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What use is a gun to a warrior, Mazk?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "A gun seems a noisy choice for a hunter, Mazk.", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why would a druid ever buy a gun from you, Mazk?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why would a paladin ever trade {g:his|her} hammer for a gun, Mazk?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Surely a druid has no use for a gun, Mazk?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "A paladin trading {g:his|her} hammer for a gun, Mazk?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Has one of your guns ever blown up on a customer?", next = "w8_boom" },
         { text = "Not today.", next = "END" },
       },
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "Oil and wax, every day, without fail. I'll keep the routine.", next = "BACK", reply = "Your bow will outlast you, and the damp won't get a look in. You'd be surprised how few hunters say that and mean it.", fx = { align = { order = 1 } } },
-        { text = "I'll string it when I need it and trust my aim.", next = "BACK", reply = "You'll be back at my stall within the month asking why it cracked. I'll fix it, but I'll tell you I told you so.", fx = { align = { order = -1 } } },
+        { text = "I'll string it when I need it and trust my aim.", next = "BACK", reply = "Within the month you'll be back at my stall asking why it cracked. I'll fix it, but I'll tell you I told you so.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -507,7 +507,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every good stave has something in it, though I'd call it grain and you'd call it a spirit. Either way it fights you if you cut against it, and that's all I need to know." } },
       choices = {
-        { text = "Work with the grain and respect it. That's the shaman's way too.", next = "BACK", reply = "It is, and I'd guess you know it better than I do. Wood remembers the tree it came from, and it sulks when you forget.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Work with the grain and respect it. That's the shaman's way too.", next = "BACK", reply = "I'd guess you know it better than I do. Wood remembers the tree it came from, and it sulks when you forget.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Wood's just wood. Make it bend however you need.", next = "BACK", reply = "And then it'll snap in your hands, and you'll blame the bowyer. Wood bends the way it wants, friend, or not at all.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -529,7 +529,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "It is, since every bow starts as a living tree and ends as something that sings when you draw it. The goblins call it wood and string, but a mage should understand that the shaping is half the power, and I think you do." } },
+      lines = { { id = "xmage_default", text = "Every bow starts as a living tree and ends as something that sings when you draw it. The goblins call it wood and string, but a mage should understand that the shaping is half the power, and I think you do." } },
       choices = {
         { text = "The craft is the magic. You're right about that.", next = "BACK", reply = "You understand, then, and that's rarer than you'd think. Most mages look at a bow and see only a stick with string on it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's wood and string. Magic is something else entirely.", next = "BACK", reply = "To you, perhaps, and I'll not argue spells with a mage. But draw a good bow sometime and tell me there's nothing in it.", fx = { align = { light = -1 } } },
@@ -581,7 +581,7 @@ P:NPC {
         { text = "You seem to prefer a bow over a gun.", next = "bowgun" },
         { text = "How do you work in this damp?", next = "damp" },
         { text = "Show me your bows.", next = "BUSINESS" },
-        { text = "Why do you prefer bows to guns, Haren?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "You prefer bows to guns, Haren?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Is bowmaking an art to you, Haren?", next = "xmage", when = { class = "MAGE" } },
         { text = "Why stay in a jungle that ruins your work, Haren?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you find it hard to keep faith in Booty Bay?", next = "xapala", when = { class = "PALADIN" } },

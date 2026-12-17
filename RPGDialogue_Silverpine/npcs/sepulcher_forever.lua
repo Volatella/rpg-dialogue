@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "What did you see of the Earthen Ring travellers?", next = "pair" },
         { text = "Tell me about Fenris Isle.", next = "fenris" },
-        { text = "Why don't you care for paladins?", next = "paladins" },
+        { text = "Is it paladins in general you dislike?", next = "paladins" },
         { text = "What threatens the Sepulcher?", next = "threats" },
         { text = "You always draw the night patrol?", next = "night" },
         { text = "Goodbye, Baldren.", next = "END" },
@@ -273,7 +273,7 @@ P:NPC {
         { text = "Why not search the ruins yourself?", next = "ruins", when = { ["not"] = { questDone = TODO_QUEST("A Frightened Request") } } },
         { text = "Was Edward right to keep searching?", next = "worth", when = { questDone = TODO_QUEST("A Frightened Request") } },
         { text = "I found Edward, Tabitha.", next = "found", when = { questDone = TODO_QUEST("A Frightened Request") } },
-        { text = "Why live out here, among the graves?", next = "why" },
+        { text = "Doesn't living among the graves trouble you?", next = "why" },
         { text = "You keep these stones very clean.", next = "w3_stones" },
         { text = "Goodbye, Tabitha.", next = "END" },
       },
@@ -345,7 +345,7 @@ P:NPC {
       },
       choices = {
         { text = "And you? Do you need to find him?", next = "son2" },
-        { text = "Why does Edward feel so guilty?", next = "guilt" },
+        { text = "What does Edward blame himself for?", next = "guilt" },
         { text = "I'm sorry, Tabitha.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -384,7 +384,7 @@ P:NPC {
         { id = "w_default", text = "I've asked myself that every morning since you came back. He never found our boy, and it cost him everything he had left, but I don't think he could have stopped. What do you think, friend?" },
       },
       choices = {
-        { text = "Yes. Hope was what kept him going.", next = "BACK", reply = "I think so too, most days. It kept him going longer than anything else could have.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Yes. Hope was what kept him going.", next = "BACK", reply = "It did. It kept him going longer than anything else could have.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "No. He should have let the dead lie.", next = "BACK", reply = "Perhaps he should have, and perhaps I'd say the same if I were wiser. I can't, though, not about my own boy.", fx = { align = { light = -1 } } },
         { text = "I don't think it's mine to judge.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -453,7 +453,7 @@ P:NPC {
       choices = {
         { text = "What's this diplomatic mess?", next = "mess" },
         { text = "Who were the missing travellers?", next = "pair" },
-        { text = "Why is Bandarion Keep's man in Silverpine?", next = "why" },
+        { text = "What's a man of Bandarion Keep doing in Silverpine?", next = "why" },
         { text = "How will we kill Old Fire-Eye?", next = "fireeye", when = { any = { { questDone = TODO_QUEST("The Debt") }, { questActive = TODO_QUEST("A Moon-Kissed Blade") } } } },
         { text = "Why send me to an ordinary smith?", next = "ott", when = { any = { { questActive = TODO_QUEST("An Underrated Talent") }, { questDone = TODO_QUEST("An Underrated Talent") } } } },
         { text = "A mace, and the Light? Which do you trust more?", next = "mace" },
@@ -568,7 +568,7 @@ P:NPC {
     },
     world = {
       lines = {
-        { id = "wo_default", text = "It is, and that's rather the point. A blade made from ordinary things kills ordinary things, and Old Fire-Eye is anything but ordinary." },
+        { id = "wo_default", text = "That's rather the point. A blade made from ordinary things kills ordinary things, and Old Fire-Eye is anything but ordinary." },
       },
       choices = {
         { text = "Then I'll gather it all.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -581,7 +581,7 @@ P:NPC {
         { id = "o_default", text = "I bought a sword from him once, an ordinary-looking thing, and the smiths in the Undercity swore it came from a famous master. It came from Ott, a plain orc in Tarren Mill whom nobody has ever asked for anything special. I'd like to give him the chance. Wouldn't you?" },
       },
       choices = {
-        { text = "Yes. Talent deserves its chance.", next = "BACK", reply = "It does, and that sword proved it. I'll keep sending him business, whether he grumbles or not.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Yes. Talent deserves its chance.", next = "BACK", reply = "That sword proved it. I'll keep sending him business, whether he grumbles or not.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd rather trust a proven master.", next = "BACK", reply = "Proven masters were all once talents somebody took a chance on. Still, it's your coin.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -664,7 +664,7 @@ P:NPC {
       },
       choices = {
         { text = "What are the shen'dorei?", next = "shendorei", when = { ["not"] = { race = "Skyborne" } } },
-        { text = "Why did you come down to Azeroth?", next = "why" },
+        { text = "What brought your people down to Azeroth?", next = "why" },
         { text = "Who was Banon?", next = "banon" },
         { text = "What happened on the road?", next = "road", when = { any = { { questDone = TODO_QUEST("The Windshaper's Wrath") }, { questActive = TODO_QUEST("The Debt") } } } },
         { text = "What do you make of Azeroth so far?", next = "azeroth" },

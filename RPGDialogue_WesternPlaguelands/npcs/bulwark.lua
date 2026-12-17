@@ -56,7 +56,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind, High Executor.", next = "BACK" } },
     },
     op_argent_dawn_r3 = {
-      lines = { { id = "opad_r3", text = "You'll like them, and I'll not argue with you. Healing the land is slow work, though, and the Bulwark needs fast work this season." } },
+      lines = { { id = "opad_r3", text = "Honour them, then; I'll not argue. Healing the land is slow work, though, and the Bulwark needs fast work this season." } },
       choices = { { text = "Let's speak of something else, High Executor.", next = "BACK" } },
     },
     xpt_forsaken = {
@@ -72,7 +72,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_strat_default", text = "You've done what the Dark Lady's armies couldn't, and Undercity will be calling it policy by supper. Baron Rivendare served Kel'Thuzad in life before he ever served him in death, and I knew men who sat at his table, so I'll not pretend there's anything personal in it, except that there is." } },
       choices = {
-        { text = "The Dark Lady should hear it first. It was her war.", next = "BACK", reply = "It was, and she'll hear it, though I'll make sure the Bulwark's name comes up in the telling.", fx = { align = { order = 1 } } },
+        { text = "The Dark Lady should hear it first. It was her war.", next = "BACK", reply = "She'll hear it, though I'll make sure the Bulwark's name comes up in the telling.", fx = { align = { order = 1 } } },
         { text = "Let Undercity squabble over the credit. The Bulwark knows the truth.", next = "BACK", reply = "The Bulwark does, and the Bulwark doesn't need a parade. Good work, {class}.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You knew men who sat at the Baron's table?", next = "xcl_strat2" },
       },
@@ -221,7 +221,7 @@ P:NPC {
         { id = "p_default", text = "With arithmetic, and not very well. I have one wall and not nearly enough soldiers for two wars. The Crusade would kill every Forsaken and the Scourge would kill everything, so while they're busy killing each other, they aren't killing us." },
       },
       choices = {
-        { text = "Clever.", next = "BACK", reply = "It is, and it keeps my soldiers on the wall instead of in the ground.", fx = { affinity = 2, align = { honor = -1 } } },
+        { text = "Clever.", next = "BACK", reply = "And it keeps my soldiers on the wall instead of in the ground.", fx = { affinity = 2, align = { honor = -1 } } },
         { text = "Waiting for your enemies to kill each other is a coward's game.", next = "BACK", reply = "Coward's game or not, I've two enemies and one wall. Come back when you've a better plan.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "There's no honor in it.", next = "honor" },
       },
@@ -231,7 +231,7 @@ P:NPC {
         { id = "ho_default", text = "Honor, yes, I remember it well enough. I had plenty of it when I was alive and losing, and I've since found I much prefer winning." },
       },
       choices = {
-        { text = "Winning suits you, then. I'll not argue.", next = "BACK", reply = "It does, and you'll find it suits most of us, given a few defeats first.", fx = { align = { honor = 1 } } },
+        { text = "Winning suits you, then. I'll not argue.", next = "BACK", reply = "You'll find it suits most of us, given a few defeats first.", fx = { align = { honor = 1 } } },
         { text = "I'll keep mine, all the same.", next = "BACK", reply = "Keep it, then, and keep it on the wall where it's useful. I'll keep winning.", fx = { align = { honor = 1 }, trait = { stubborn = 1 } } },
       },
     },
@@ -366,7 +366,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're still standing at dawn more often than most, {name}, and that's the only measure that counts on this wall. I've stopped expecting to lose you, which is as warm as I get." },
+      { id = "rg_1", text = "Still standing at dawn more often than most, {name}, and that's the only measure that counts on this wall. I've stopped expecting to lose you, which is as warm as I get." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've gone past the wall for me and come back with what I asked, every time. The Deathguard have started saving you a place on the parapet, and they don't do that for politicians." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You say what you mean and leave the flourishes in the Undercity, where they belong. Out here that's a kindness, and I notice it." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You understand that winning matters more than winning prettily. The Crusade could learn from you, and so could half the Dark Lady's court." },
@@ -418,7 +418,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Earn the wall's trust one night at a time. The Deathguard remember who stood with them." },
     },
     spite = {
-      { id = "sp1", text = "I think you'd run from the first ghoul over the wall and call it a strategic withdrawal. I've seen your kind before, and I've buried what was left of them." },
+      { id = "sp1", text = "First ghoul over the wall, and you'd be gone and calling it a strategic withdrawal. I've seen your kind before, and I've buried what was left of them." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think the Alliance sends people like you to look at our defences, and I think you've seen too much already. Leave by the gate while it's still open." },
     },
     knows = {
@@ -588,7 +588,7 @@ P:NPC {
         { text = "You must have studied what the cauldrons do to beasts.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Should we turn the plague on its makers?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Can the elements help cleanse the cauldrons, priestess?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Why did you turn from the Light, Shadow Priestess?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Did you turn from the Light, Shadow Priestess?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll fetch your samples.", next = "END", fx = { affinity = 1, standing = { bulwark = 1 }, learn = { "plague_cauldrons" } } },
       },
     },
@@ -596,7 +596,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I would rather you fetched them at all; most volunteers come back with excuses. The cauldron guardians watch the front of each pot, so a careful thief who comes in from behind and fills a vial will spare the Bulwark a long week of burying." } },
       choices = {
-        { text = "No glory in sneaking, but it works.", next = "BACK", reply = "It does, and the Society won't ask how you got the vials. Neither will I.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "No glory in sneaking, but it works.", next = "BACK", reply = "And the Society won't ask how you got the vials. Neither will I.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather cut the guardians down in the open.", next = "BACK", reply = "All at once, then, and I'll have to send someone to collect you. Suit yourself.", fx = { align = { honor = 1 } } },
         { text = "Understood. Let's talk of something else.", next = "BACK" },
       },
@@ -629,7 +629,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light may still answer you.", next = "faith", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Reaching works.", next = "BACK", reply = "It does, and nobody here will tell you otherwise. Keep reaching.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "Reaching works.", next = "BACK", reply = "Nobody here will tell you otherwise. Keep reaching.", fx = { affinity = 2, align = { light = -1 } } },
       },
     },
     faith = {
@@ -813,7 +813,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not as such, because the Society frowns on freelance work, and Master Faranell frowns harder. But I'll admit that a few of my failed counter agents would make a splendid coating for a blade, and I've been meaning to find a field test that doesn't involve my knee." } },
       choices = {
-        { text = "Keep your failures on the shelf. The Society knows best.", next = "BACK", reply = "It does, mostly, and Master Faranell more than most. I'll leave them on the shelf, then.", fx = { align = { order = 1 } } },
+        { text = "Keep your failures on the shelf. The Society knows best.", next = "BACK", reply = "Mostly, and Master Faranell more than most. I'll leave them on the shelf, then.", fx = { align = { order = 1 } } },
         { text = "Lend me a failed batch. I'll run your field test.", next = "BACK", reply = "Splendid! Do take notes, and don't tell Master Faranell.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else, Apothecary.", next = "BACK" },
       },
@@ -931,7 +931,7 @@ P:NPC {
         { id = "a_default", text = "Every cauldron brews its own stew, so we find what makes it sing and add a note that sours it, quickener and runecloth and the right bits of the right dead. The quickener spoils in half an hour, though, so you'll have to run.", fx = { learn = { "plague_cauldrons" } } },
       },
       choices = {
-        { text = "Why does it spoil so fast?", next = "agent_quick" },
+        { text = "Does it always spoil so fast?", next = "agent_quick" },
         { text = "Fascinating.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
         { text = "Do you ever trade notes with Chillwind Camp?", next = "op_peace" },
       },
@@ -1034,7 +1034,7 @@ P:NPC {
       lines = { { id = "xcl_scholo_default", text = "Then the house has a chance of being a house again, and I mean to be the one holding its deeds when it is. Kel'Thuzad promised us forever, and I'm the only Barov who saw what forever looked like and walked out, so I think I've earned the keys, don't you?" } },
       choices = {
         { text = "The house should go to your family's victims, not its heirs.", next = "BACK", reply = "The victims? There aren't any left to hold deeds, {class}. I'll hold them, and I'll hold them well.", fx = { align = { honor = 1 } } },
-        { text = "You walked out of there. That's claim enough for me.", next = "BACK", reply = "It is, and I'm glad someone sees it. Find me those deeds and the rest is paperwork.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "You walked out of there. That's claim enough for me.", next = "BACK", reply = "I'm glad someone sees it. Find me those deeds and the rest is paperwork.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Did you see your parents, before you left?", next = "xcl_scholo2" },
       },
     },
@@ -1097,7 +1097,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "To whoever holds the paper, and the paper says Barov. My grandfather bought half these fields from the crown of Lordaeron, and the crown is gone and the fields are rotting, but a deed outlives both, and I mean to hold mine when the plague burns off." } },
       choices = {
         { text = "Paper doesn't own the earth, Barov. It never did.", next = "BACK", reply = "It never did, but the courts think it does, and that's what matters. Let the earth argue with them.", fx = { align = { honor = 1 } } },
-        { text = "Paper's as good a claim as any, I suppose.", next = "BACK", reply = "It is, and the best one going. We'll talk again when you've found them.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Paper's as good a claim as any, I suppose.", next = "BACK", reply = "The best one going. We'll talk again when you've found them.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this another way, Barov.", next = "BACK" },
       },
     },
@@ -1319,7 +1319,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Not with swords, it can't, but swords will clear the way for those who can. I've seen your kind make grass grow where the Scourge had walked, and I'd like to see that done on every field from here to Stratholme." } },
       choices = {
         { text = "Then let's clear the way. The Dawn fights for all.", next = "BACK", reply = "Good. Clear the way, and let your kind follow with the grass.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Swords only make more corpses. Healing comes first.", next = "BACK", reply = "It does, but the swords keep the healers breathing. I'll swing, and you grow.", fx = { align = { light = 1 } } },
+        { text = "Swords only make more corpses. Healing comes first.", next = "BACK", reply = "But the swords keep the healers breathing. I'll swing, and you grow.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1346,7 +1346,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "It was, the first time, at Light's Hope, when a knight in Silver Hand plate put himself between me and a ghoul without being asked. He died, and I carried him to the chapel myself, and after that it wasn't hard anymore, only sad that it took the end of the world to make it so." } },
+      lines = { { id = "xapala_default", text = "The first time, at Light's Hope, when a knight in Silver Hand plate put himself between me and a ghoul without being asked. He died, and I carried him to the chapel myself, and after that it wasn't hard anymore, only sad that it took the end of the world to make it so." } },
       choices = {
         { text = "Then we honour him by standing together now.", next = "BACK", reply = "We do, and I'll tell you his name some evening, so you can carry it too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Old enemies stay enemies. The Dawn won't change that.", next = "BACK", reply = "They did, for me, until that day. Stay a while at the Bulwark and you might find the same.", fx = { align = { honor = -1 } } },
@@ -1496,7 +1496,7 @@ P:NPC {
     },
     pureheart = {
       lines = {
-        { id = "pu_default", text = "I do, and she writes back, mostly about rations and the weather and how many we've each lost that week. It's strange to share a war with someone you'd have fought ten years ago, but I wouldn't trade it." },
+        { id = "pu_default", text = "Every week, and she writes back, mostly about rations and the weather and how many we've each lost that week. It's strange to share a war with someone you'd have fought ten years ago, but I wouldn't trade it." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },

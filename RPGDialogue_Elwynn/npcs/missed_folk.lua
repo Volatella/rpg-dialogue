@@ -45,7 +45,7 @@ P:NPC {
         { text = "Any pact I make, I'll honour to the letter.", next = "BACK", reply = "Wise. The things beyond read their contracts more carefully than any banker.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A clever binder breaks his pacts before the demon can.", next = "BACK", reply = "Many have thought so. Their headstones are in this very graveyard, if you'd like to read them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I need your services.", next = "BUSINESS" },
-        { text = "Why work in a graveyard?", next = "graveyard" },
+        { text = "Isn't a graveyard an odd place to work?", next = "graveyard" },
         { text = "What becomes of a minion you unmake?", next = "unmake" },
         { text = "What you do is an abomination.", next = "abomination" },
         { text = "My imp never stops talking. Is that usual, or should I silence it?", next = "imp", when = { class = "WARLOCK" } },
@@ -246,7 +246,7 @@ P:NPC {
         { text = "A gnome could build you a self-filling milk dish.", next = "dish", when = { race = "Gnome" } },
         { text = "Who comes all this way to buy a kitten?", next = "d6_buyers" },
         { text = "Do the forest wolves ever bother the cats?", next = "d6_wolves" },
-        { text = "Why doesn't the orange one have a name?", next = "e3_names" },
+        { text = "The orange one has no name?", next = "e3_names" },
         { text = "Goodbye, Donni.", next = "END" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
     healthy = {
       big = true,
       lines = {
-        { id = "healthy_1", text = "My sister said the same, and she went to live in Stormwind with a husband who doesn't purr. I've a warm house and a full table and somebody pleased to see me every morning. I'd like to know what she's got that's healthier." },
+        { id = "healthy_1", text = "Healthy, is it? My sister went to live in Stormwind with a husband who doesn't purr. I've a warm house and a full table and somebody pleased to see me every morning. I'd like to know what she's got that's healthier." },
       },
       choices = {
         { text = "If it makes you happy, it's nobody else's business.", next = "BACK", reply = "There, now. I knew you were a sensible one. The tabby said so.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -415,7 +415,7 @@ P:NPC {
         { text = "A tailor learns by stitching, seam after seam, without shortcuts.", next = "BACK", reply = "Just so. Every crooked seam teaches what a straight one cannot.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Glue the hems; nobody looks that closely.", next = "BACK", reply = "Oh, dear me. Somebody always looks, and usually at a wedding.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me tailoring.", next = "BUSINESS" },
-        { text = "Why would a tailor live at a logging camp?", next = "camp" },
+        { text = "A tailor, living at a logging camp?", next = "camp" },
         { text = "What's the first thing a tailor should learn?", next = "learn" },
         { text = "Fine clothes are a waste out here.", next = "waste" },
         { text = "Sam Sarsaparilla sent me about a camp.", next = "camping", when = { questActive = TODO_QUEST("Camping 101: Tailoring") } },
@@ -761,7 +761,7 @@ P:NPC {
         { id = "hello_2", when = { origin = "human_city_guard" }, text = "Quartermaster Hicks, weapons. You've the city guard's training, so you'll know the issue sword. Mine are the same pattern, only I've put a proper edge on them, which the royal armoury never troubles to." },
       },
       again = {
-        { id = "hello_again1", text = "Anything else? Say it short; the rack needs counting." },
+        { id = "hello_again1", text = "Say it short; the rack needs counting." },
         { id = "hello_again2", text = "Keep it short, if you can." },
         { id = "hello_again3", text = "Aye?" },
       },
@@ -944,7 +944,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye, what?" },
       },
       choices = {
-        { text = "Every soldier here deserves armour that actually holds.", next = "BACK", reply = "They do, and I fight for it. Not that it'll help much against what's out there.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every soldier here deserves armour that actually holds.", next = "BACK", reply = "Deserve it and seldom get it, but I fight for it all the same. Not that it'll help much against what's out there.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the dented mail to raw recruits; they won't last anyway.", next = "BACK", reply = "That's the gloomiest thing I've ever heard, and I'm the garrison's gloomiest man. No.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the armour.", next = "BUSINESS" },
         { text = "Is the garrison as stretched as folk say, Quartermaster?", next = "bad" },
@@ -955,7 +955,7 @@ P:NPC {
         { text = "How do you get on with Hicks?", next = "hicks" },
         { text = "What's the worst you've seen come back through that door?", next = "d6_worst" },
         { text = "What do you make of Deputy Rainer?", next = "d6_rainer" },
-        { text = "Why does everyone forget the helm?", next = "e3_helms" },
+        { text = "Does everyone really forget the helm?", next = "e3_helms" },
         { text = "Stay safe, Quartermaster.", next = "END" },
       },
     },
@@ -1168,7 +1168,7 @@ P:NPC {
       },
       choices = {
         { text = "Not being hit is the best armour there is.", next = "BACK", reply = "Ha! I may paint that over my corner, if Hicks will lend me the brush.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "A soldier should stand and take the blow, not dodge it.", next = "BACK", reply = "Hudson says the same. And then he buys my padding for under his mail.", fx = { align = { order = 1 } } },
+        { text = "A soldier should stand and take the blow, not dodge it.", next = "BACK", reply = "Big words. Half the soldiers who tell me that buy my padding for under their mail.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

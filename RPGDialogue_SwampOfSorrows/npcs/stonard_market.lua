@@ -66,7 +66,7 @@ P:NPC {
           text = "Something happened to me, and the grunts won't say what. My hands shake, my mouth tastes of graves, and every time I reach for what I meant to tell you, it slips away like a fish." },
       },
       again = {
-        { id = "h_again", text = "Anything else? These chains don't reach past the post, so I'm all ears, friend." },
+        { id = "h_again", text = "These chains don't reach past the post, so I'm all ears, friend." },
         { id = "h_again2", text = "Talking is the only thing they haven't taken from me." },
       },
       choices = {
@@ -131,7 +131,7 @@ P:NPC {
         { id = "gu_default", text = "Better than I'd treat them, if I'm honest. My guards, Tharlak and Zuul, growl at me or ignore me by turns, but they feed me, and nobody's cut anything off yet, which is more than the stories promised." },
       },
       choices = {
-        { text = "The Horde keeps its prisoners fairly.", next = "BACK", reply = "They do, and I'll admit it surprised me. Don't tell Stormwind I said so.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The Horde keeps its prisoners fairly.", next = "BACK", reply = "Fairly enough, and I'll admit it surprised me. Don't tell Stormwind I said so.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "They should have broken you by now.", next = "BACK", reply = "Broken? Light, don't give them ideas. I'd rather keep my fingers and my secrets both.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "What do the orcs want from you?", next = "guards_want" },
       },

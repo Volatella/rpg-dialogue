@@ -54,7 +54,7 @@ P:NPC {
       choices = { { text = "A good rule to live by.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kg_racks = {
-      lines = { { id = "kg_racks_l", text = "They are, and every one of them has to be turned twice a day or it cracks in this heat. Durotar's sun will cure a hide faster than any tanning pit, but it will ruin one just as quickly if you forget it." } },
+      lines = { { id = "kg_racks_l", text = "Full, and every one of them has to be turned twice a day or it cracks in this heat. Durotar's sun will cure a hide faster than any tanning pit, but it will ruin one just as quickly if you forget it." } },
       choices = {
         { text = "Who takes the hides once they're dry?", next = "kg_racks2" },
         { text = "So the sun does half your work.", next = "kg_racks2" },
@@ -270,7 +270,7 @@ P:NPC {
         { id = "h_forsaken", when = { race = "Scourge" }, text = "A Forsaken with a pick. Your arms won't tire, I suppose, but I've seen your kind's bones, and I'd swing carefully if I were you." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've rocks waiting, and they don't split themselves." },
+        { id = "h_again", text = "I've rocks waiting, and they don't split themselves. Make it quick." },
         { id = "h_again2", text = "Better hammers than your questions have deafened me, recruit, so try me." },
       },
       choices = {
@@ -365,7 +365,7 @@ P:NPC {
   start = "hello",
   nodes = {
     th_everyone = {
-      lines = { { id = "th_everyone_l", text = "I do, because every recruit who steps off Kaltunk's list ends up asking me something sooner or later. Gornek sends the lost ones to me, and I send them on to the trainers, and some of them even come back to thank me." } },
+      lines = { { id = "th_everyone_l", text = "Most of them, because every recruit who steps off Kaltunk's list ends up asking me something sooner or later. Gornek sends the lost ones to me, and I send them on to the trainers, and some of them even come back to thank me." } },
       choices = {
         { text = "Who in the valley should I meet first?", next = "th_everyone2" },
         { text = "That sounds like a busy life.", next = "th_everyone2" },
@@ -446,7 +446,7 @@ P:NPC {
         { id = "hm_default", text = "There are primary trades and secondary ones. You can hold only two primary trades at a time, and if you abandon one you lose what you learned, but cooking, fishing and first aid you can learn all together." },
       },
       choices = {
-        { text = "Why only two?", next = "why_two" },
+        { text = "Only two professions? Couldn't I learn more?", next = "why_two" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -537,7 +537,7 @@ P:NPC {
       choices = { { text = "Your secret's safe.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     zl_valley = {
-      lines = { { id = "zl_valley_l", text = "I do, mon, and the valley needs both. The orcs are good at fighting and bad at picking, and the trolls are the other way round, so when they come to me together, I put them to work side by side and see who learns faster." } },
+      lines = { { id = "zl_valley_l", text = "Both, mon, and the valley needs both. The orcs are good at fighting and bad at picking, and the trolls are the other way round, so when they come to me together, I put them to work side by side and see who learns faster." } },
       choices = {
         { text = "And who usually learns faster?", next = "zl_valley2" },
         { text = "The orcs could learn patience from your people.", next = "zl_valley2" },
@@ -717,7 +717,7 @@ P:NPC {
       choices = {
         { text = "Who is Zalazane?", next = "zalazane" },
         { text = "What do the pendants do?", next = "pendants" },
-        { text = "Why do your eyes keep going to the Echo Isles?", next = "isles" },
+        { text = "Your eyes keep going to the Echo Isles. Do you miss them?", next = "isles" },
         { text = "Tell me about enchanting.", next = "craft" },
         { text = "I'm a Darkspear too. Those are my people over there.", next = "xtroll", when = { race = "Troll" } },
         { text = "I bind magic too. Show me how his works.", next = "xmagic", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
@@ -731,7 +731,7 @@ P:NPC {
           fx = { learn = { "echo_isles" } } },
       },
       choices = {
-        { text = "Why did the Darkspear leave the isles at all?", next = "leave" },
+        { text = "What made the Darkspear leave the isles?", next = "leave" },
         { text = "Can he be stopped?", next = "stop" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1133,14 +1133,14 @@ P:NPC {
       },
     },
     sk_boars3 = {
-      lines = { { id = "sk_boars3_l", text = "It is, and I'd watch for nothing if I had to. Once Morok'ra can fight, the farm gets two guards for the price of one, and I've told them so." } },
+      lines = { { id = "sk_boars3_l", text = "More than fair; I'd watch for nothing if I had to. Once Morok'ra can fight, the farm gets two guards for the price of one, and I've told them so." } },
       choices = {
         { text = "Then they've got a bargain.", next = "BACK" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sk_scorpids = {
-      lines = { { id = "sk_scorpids_l", text = "They do, the venomtails, and they're bolder this season than I've ever seen them. They come for the feed and stay for anyone careless, and Rhinag got stung not long ago and nearly died of it." } },
+      lines = { { id = "sk_scorpids_l", text = "The venomtails, and they're bolder this season than I've ever seen them. They come for the feed and stay for anyone careless, and Rhinag got stung not long ago and nearly died of it." } },
       choices = {
         { text = "Is Rhinag all right now?", next = "sk_scorpids2" },
         { text = "Morok'ra could hunt them one day.", next = "sk_scorpids2" },
@@ -1161,7 +1161,7 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter, so you'll know not to loom over a frightened beast. This is Morok'ra, and once it's strong we'll ride to war together." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Morok'ra needs feeding." },
+        { id = "h_again", text = "Morok'ra needs feeding, so keep it short." },
         { id = "h_again2", text = "Keep your voice low, and I'll tell you what I can." },
       },
       choices = {
@@ -1304,7 +1304,7 @@ P:NPC {
         { id = "k_default", text = "A Kul Tiran fort on the coast south of here, built by Proudmoore's men to keep a boot on Durotar's throat. We stormed it and broke it, and we paid for it in blood, and now the humans have crept back into the ruins and patched the walls." },
       },
       choices = {
-        { text = "Why not take it again?", next = "retake" },
+        { text = "Couldn't the Horde take it back?", next = "retake" },
         { text = "Who holds it now?", next = "holds" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1315,8 +1315,8 @@ P:NPC {
         { id = "rt_default", text = "Gar'Thok says not yet, and Gar'Thok answers to the Warchief. Thrall wants Durotar held and quiet, not a war on every shore, and I understand it even when I don't like it. What would you do?" },
       },
       choices = {
-        { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "I tell myself so every day, though it chafes. The Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
-        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "My heart says the same, and I've had to swallow it. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
+        { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "It chafes, but the Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
+        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "That's the fire I've had to swallow. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1371,7 +1371,7 @@ P:NPC {
         { id = "w_default", text = "An orc who isn't remembered dies twice, my grandfather said. We can't bring the bodies home, so a weapon on the wall says that they fought, and that the Horde hasn't forgotten them." },
       },
       choices = {
-        { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "They do, and that's why I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
+        { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "That's why I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
         { text = "The dead don't care. Weapons belong in living hands.", next = "BACK", reply = "Maybe the dead don't, but the living do. A grunt sees his friend's blade on my wall and knows he won't be forgotten either.", fx = { align = { honor = -1 } } },
         { text = "Where will you hang them?", next = "wall" },
         { text = "Let me take this in another direction.", next = "BACK" },

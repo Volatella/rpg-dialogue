@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "No, because a portal can't see the Charred Vale burning from above, and a hippogryph's rider sees everything on the way. You'd be surprised how much of what the Keeper knows came to him from someone looking down out of the sky." } },
       choices = {
-        { text = "The old ways have a wisdom no spell replaces.", next = "BACK", reply = "They do, and the Keeper would agree with you. Look down as you fly, and you'll learn what the mountain is trying to say.", fx = { align = { order = 1 } } },
+        { text = "The old ways have a wisdom no spell replaces.", next = "BACK", reply = "The Keeper would agree with you. Look down as you fly, and you'll learn what the mountain is trying to say.", fx = { align = { order = 1 } } },
         { text = "Quicker roads will win out sooner or later, Teloren.", next = "BACK", reply = "Perhaps they will, and perhaps I'll be the last of the hippogryph masters. Until then, my birds still see more than any portal.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -156,7 +156,7 @@ P:NPC {
         { text = "I need a flight.", next = "BUSINESS" },
         { text = "What do you see from up here?", next = "see" },
         { text = "Flying in these mountains must be hard.", next = "fly" },
-        { text = "Why keep a post this high?", next = "post" },
+        { text = "What's the good of a post this high up?", next = "post" },
         { text = "Where did you keep birds before the Peak?", next = "darkshore" },
         { text = "Who else keeps watch up here?", next = "peakfolk" },
         { text = "A quiet walker could be of use to you up here.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -234,7 +234,7 @@ P:NPC {
         { id = "dk_default", text = "On the Darkshore coast, flying the sea winds out of Auberdine, which are gentle beside these. I asked to come here when the Keeper sent word that the Peak needed a steady hand, and I haven't regretted it, though I miss the sound of the surf." },
       },
       choices = {
-        { text = "Why leave somewhere gentler for this?", next = "darkshore2" },
+        { text = "Didn't you have somewhere gentler to be?", next = "darkshore2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
         { id = "dk2_default", text = "Stonetalon needs us, and the gentle places do not. The Keeper is old and his druids are few, and someone has to carry word from here to Darnassus before the goblins have cut the whole mountain bare." },
       },
       choices = {
-        { text = "Duty belongs where it's needed most, not where it's easy.", next = "BACK", reply = "Spoken like a Sentinel, and Darnassus could use more like you. The Keeper will be glad of you, even if he only shows it by talking longer.", fx = { align = { order = 1 } } },
+        { text = "Duty belongs where it's needed most, not where it's easy.", next = "BACK", reply = "Darnassus could use more Sentinels like you. The Keeper will be glad of you, even if he only shows it by talking longer.", fx = { align = { order = 1 } } },
         { text = "I'd rather choose my own road than follow a summons.", next = "BACK", reply = "Then choose it, and I'll not think less of you. But the mountain will remember who came when it called.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll pay for my bottle and say thank you.", next = "BACK", reply = "Thank you. You're the first from that end of town who's said it.", fx = { align = { honor = 1 } } },
-        { text = "Renato gives tickets away. I'll take one.", next = "BACK", reply = "You'll be the hundredth, and I'll write it in the tally with the rest.", fx = { align = { honor = -1 } } },
+        { text = "Renato gives tickets away. I'll take one.", next = "BACK", reply = "That makes a hundred, and I'll write it in the tally with the rest.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Suzetta.", next = "BACK" },
       },
     },
@@ -123,7 +123,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, is it? If your spirits can tell me where my brother sends all his free bottles, I'll pour you one myself." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've columns to add." },
+        { id = "h_again", text = "Be quick about it; I've columns to add." },
         { id = "h_again2", text = "Another question? Pour yourself a taste while you think of it." },
       },
       choices = {
@@ -154,7 +154,7 @@ P:NPC {
     tickets_work = {
       lines = { { id = "tw_default", text = "Annoyingly, it does. One in three comes back to buy, which is better than any sign I could hang. Don't tell him I said so, or he'll start giving away casks." } },
       choices = {
-        { text = "Generosity pays. He's right.", next = "BACK", reply = "It does, curse it. Don't tell him you agreed, or he'll give away the cellar.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Generosity pays. He's right.", next = "BACK", reply = "Curse it, he is. Don't tell him you agreed, or he'll give away the cellar.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Charge him for every bottle he gives away.", next = "BACK", reply = "I've tried, and he only gives away more to make up for it. Brothers.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
       },
     },
@@ -162,7 +162,7 @@ P:NPC {
     roberto = {
       lines = { { id = "r_default", text = "Roberto knows more about merlot than any man in the kingdom, and he'll tell you so at length. He sells it by the cask, and taverns as far off as Lakeshire send for it." } },
       choices = {
-        { text = "Why Lakeshire?", next = "roberto_lakeshire" },
+        { text = "What's in Lakeshire?", next = "roberto_lakeshire" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -305,7 +305,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Just the one, dearie, and he came home with a broken nose and a story that got longer every winter. He always said the hardest part of soldiering was standing still while everyone else ran about." } },
       choices = {
-        { text = "Standing your ground is the hardest thing there is.", next = "BACK", reply = "It is, and my Harold knew it. He'd have liked you, I think.", fx = { align = { order = 1 } } },
+        { text = "Standing your ground is the hardest thing there is.", next = "BACK", reply = "My Harold knew that. He'd have liked you, I think.", fx = { align = { order = 1 } } },
         { text = "Better to charge in than stand guarding an empty bridge.", next = "BACK", reply = "Oh, you'd have been the broken nose, dearie, and the story'd be about you.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -317,8 +317,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I grew up on a farm in the north, dearie, and I miss the crickets and nothing else. And who's this, then? {pet}, is it?" },
       },
       choices = {
-        { text = "The wolves only take what they need to live, Emma.", next = "BACK", reply = "They do, and my father never blamed them. He just shot them.", fx = { align = { light = 1 } } },
-        { text = "A wolf that takes sheep should be put down, plain and simple.", next = "BACK", reply = "My father said the same, and he wasn't wrong. Still, I miss the howling some nights.", fx = { align = { light = -1 } } },
+        { text = "The wolves only take what they need to live, Emma.", next = "BACK", reply = "My father never blamed them for it. He just shot them.", fx = { align = { light = 1 } } },
+        { text = "A wolf that takes sheep should be put down, plain and simple.", next = "BACK", reply = "Plain and simple, and my father put down a few himself. Still, I miss the howling some nights.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -400,7 +400,7 @@ P:NPC {
       choices = {
         { text = "Who's the fool in the blue robe?", next = "water_robe" },
         { text = "They ought to carry their own.", next = "BACK", reply = "They ought to, and they never will. That's why I've still got a job.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Every street needs someone to do the work.", next = "BACK", reply = "It does, and I'm it. Nobody thanks the bucket, dearie.", fx = { align = { order = 1 } } },
+        { text = "Every street needs someone to do the work.", next = "BACK", reply = "And I'm the someone. Nobody thanks the bucket, dearie.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -587,7 +587,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Merchants, nobles' stewards and the guard, and not one of them will tell me why. If the House of Nobles knows something's coming, it would be a fine thing if they told the people who'll be wearing the trousers." } },
       choices = {
         { text = "The crown has its reasons. Trust it to warn us in time.", next = "BACK", reply = "I hope so, dear. I'd like to think the crown's listening.", fx = { align = { order = 1 } } },
-        { text = "The nobles hoard what they know. Folk deserve the truth.", next = "BACK", reply = "They do, and they always have. I'll keep my ears open, dear.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The nobles hoard what they know. Folk deserve the truth.", next = "BACK", reply = "Always have, dear. I'll keep my ears open.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -775,7 +775,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Patience, mostly, and how to hold still while something angry thrashes on the end of a line. I've known old Barracks sergeants who said the canals taught them more about timing than the drill yard ever did." } },
       choices = {
-        { text = "Patience wins more fights than strength does.", next = "BACK", reply = "Spoken like one of the old sergeants. Pick up a line, then, and let's see you prove it.", fx = { align = { order = 1 } } },
+        { text = "Patience wins more fights than strength does.", next = "BACK", reply = "The old sergeants used to say that. Pick up a line, then, and let's see you prove it.", fx = { align = { order = 1 } } },
         { text = "Strength wins fights. Patience is for fishermen.", next = "BACK", reply = "Strength catches no fish, friend. I'll wait for you to change your mind.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -945,7 +945,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Begging, polishing, a bit o' carrying, an' now an' then a purse falls into me hand, which ain't the same as takin' it. I'd never cross SI:7's lot, though, because they know every beggar in this city by name." } },
       choices = {
-        { text = "A purse that falls into your hand still belongs to someone.", next = "BACK", reply = "It does, guv, it does, and I always give 'em back, mostly. Honest.", fx = { align = { honor = 1 } } },
+        { text = "A purse that falls into your hand still belongs to someone.", next = "BACK", reply = "Course it does, guv, and I always give 'em back, mostly. Honest.", fx = { align = { honor = 1 } } },
         { text = "If they can't hold their purses, that's their lookout.", next = "BACK", reply = "That's just what I say, guv! Not that I'd ever, of course.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1052,7 +1052,7 @@ P:NPC {
     farm_true = {
       lines = { { id = "ft_default", text = "Both, guv, or neither, or some of each. A man tells the story that gets the coin, and soldiers give for the orcs and farmers give for the army, so I keep both in my pocket." } },
       choices = {
-        { text = "Lying for coin is still lying.", next = "BACK", reply = "It is, guv, but so's an empty stomach. I'll take your word under advisement.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "Lying for coin is still lying.", next = "BACK", reply = "So's an empty stomach, guv. I'll take your word under advisement.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "A hungry man tells the story that feeds him.", next = "BACK", reply = "Exactly, guv! You know the world, you do.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
@@ -1060,7 +1060,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Bless ye, friend, bless ye a hundred times! I'll pay ye back Tuesday, word of a Lawry, though I won't say which Tuesday." } },
       choices = {
         { text = "Keep it, Morris. No need to pay me back.", next = "BACK", reply = "Bless you, guv! I'll name a Tuesday after you.", fx = { affinity = 2, align = { light = 1 }, trait = { generous = 1 } } },
-        { text = "You'll pay me back, or I'll find you.", next = "BACK", reply = "You'll find me, guv, I've no doubt, right here on this bridge. I'll have it, honest.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "You'll pay me back, or I'll find you.", next = "BACK", reply = "No need to look, guv. I'm right here on this bridge every day, and I'll have it, honest.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
     blind = {
@@ -1214,7 +1214,7 @@ P:NPC {
         { text = "I'd bet there are monsters in the sea.", next = "monsters" },
         { text = "Who's Adam, Billy?", next = "adam" },
         { text = "Want to see a real hunter's beast, Billy?", next = "pet", when = { class = "HUNTER", pet = { type = "Beast" } } },
-        { text = "Why do you want to sneak up on Adam?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "What do you want to sneak up on Adam for?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "What if I conjured you a fish, Billy?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do you want to be a warrior someday, Billy?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Shall I bless your fishing line, Billy?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -1342,7 +1342,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Crates of reagents, ink, crystal and things I'm not allowed to write down, which is always a clerk's favourite sort of cargo. Some of it comes stamped with the Kirin Tor's seal, and the crates I worry about come stamped with nothing at all." } },
       choices = {
         { text = "Every crate should be written down, sealed or not.", next = "BACK", reply = "I'd write down every last one, believe me, if the Mage Quarter allowed it, but they send a very polite apprentice to say it doesn't.", fx = { align = { order = 1 } } },
-        { text = "What the Quarter keeps off the ledger is its own business.", next = "BACK", reply = "It is, until it falls off the wagon in front of the guard. Then it's mine.", fx = { align = { order = -1 } } },
+        { text = "What the Quarter keeps off the ledger is its own business.", next = "BACK", reply = "Until it falls off the wagon in front of the guard. Then it's mine.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1406,14 +1406,14 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, eh? If you can talk the sea into carrying our cargo gently, the harbour has work for you. Your safety's your own affair." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The tide doesn't wait for conversation." },
+        { id = "h_again", text = "Make it brief; the tide doesn't wait for conversation." },
         { id = "h_again2", text = "Yes? Quickly, please." },
       },
       choices = {
         { text = "Do you need a hand?", next = "favor", when = { ["not"] = { questDone = TODO_QUEST("Philmor's Favor") } } },
         { text = "What's the Gatehouse?", next = "gatehouse", when = { any = { { questActive = TODO_QUEST("Philmor's Favor") }, { questDone = TODO_QUEST("Philmor's Favor") } } } },
         { text = "I've seen ships here from all along the coast.", next = "ships" },
-        { text = "Why are you short of dockhands?", next = "dockhands" },
+        { text = "Dockhands are hard to come by, then?", next = "dockhands" },
         { text = "I'd wager some of your cargo goes missing.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "The Mage Quarter must keep these docks busy.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Your dockhands seem to be leaving the harbor, Clerk.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

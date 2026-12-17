@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "What is field duty?", next = "duty" },
-        { text = "Why keep the Alliance and Horde apart?", next = "apart" },
+        { text = "Is it wise to keep the Alliance and Horde apart?", next = "apart" },
         { text = "What are the Cenarion badges?", next = "badges" },
         { text = "Who are you fighting, exactly?", next = "enemy" },
         { text = "Where do I get gear for all this?", next = "gear", when = { questDone = TODO_QUEST("Field Duty") } },
@@ -331,7 +331,7 @@ P:NPC {
       },
     },
     coward_end = {
-      lines = { { id = "ce_default", text = "I think a silithid doesn't care how it dies, and neither does a troll god's priest. Save your fair fights for people who'll return the favor, and use the vials on everything else." } },
+      lines = { { id = "ce_default", text = "A silithid doesn't care how it dies, and neither does a troll god's priest. Save your fair fights for people who'll return the favor, and use the vials on everything else." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
@@ -393,7 +393,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
-        { text = "Why set up shop at Valor's Rest?", next = "rest" },
+        { text = "How did you come to set up shop at Valor's Rest?", next = "rest" },
         { text = "What hides does the desert give?", next = "hides" },
         { text = "You don't seem to like it here much.", next = "weary" },
         { text = "Any advice on working silithid plate?", next = "plate", when = { profession = { "Leatherworking", "Skinning" } } },

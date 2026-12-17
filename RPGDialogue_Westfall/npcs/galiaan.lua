@@ -49,7 +49,7 @@ P:NPC {
       },
     },
     op_westfall_1 = {
-      lines = { { id = "op_westfall_r1", text = "Gryan says the same, and he's been right more often than I have. I'll keep my pins in the map, then, and my temper in my pocket." } },
+      lines = { { id = "op_westfall_r1", text = "Maybe so, and I'm tired of waiting anyway. I'll keep my pins in the map, then, and my temper in my pocket." } },
       choices = { { text = "Let me take this another way, scout.", next = "BACK" } },
     },
     op_westfall_2 = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Westfall should keep faith with Stormwind and wait for the king's soldiers.", next = "BACK", reply = "I waited three years, friend, watching that eastern road, and no soldiers ever came down it.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Westfall should look after itself now.", next = "BACK", reply = "Gryan's been saying that since the farms emptied, and I'm coming round to it.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why does a scout guard farmland nobody else will?", next = "druid_talk", when = { class = "DRUID" } },
+        { text = "Nobody else will guard this farmland. What makes you?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "Show me your map.", next = "map" },
         { text = "They all seem to wear red.", next = "bandanas" },
         { text = "Teach me something about scouting.", next = "scouting" },

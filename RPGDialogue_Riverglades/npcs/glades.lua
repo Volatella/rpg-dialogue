@@ -605,7 +605,7 @@ P:NPC {
           fx = { learn = { "twilights_hammer" } } },
       },
       choices = {
-        { text = "Why do ogres follow them at all?", next = "purple_why" },
+        { text = "How do they get ogres to follow them?", next = "purple_why" },
         { text = "They sound mad, not dangerous.", next = "purple_mad" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry about your brother.", next = "self_brother" },
-        { text = "Why not join Bolder'ok? They left the cult too.", next = "self_bolderok" },
+        { text = "Bolder'ok left the cult too. Couldn't you join them?", next = "self_bolderok" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

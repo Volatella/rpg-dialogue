@@ -226,7 +226,7 @@ P:NPC {
         { text = "Where did those harvest golems come from?", next = "gy_golems" },
         { text = "Your fields are sick, Stoutmantle. The soil itself is starving.", next = "druid_talk", when = { class = "DRUID" } },
         { text = "Westfall looks like it's been left to rot.", next = "westfall" },
-        { text = "Why doesn't Stormwind help?", next = "stormwind" },
+        { text = "Won't Stormwind help?", next = "stormwind" },
         { text = "Someone must be leading the Defias.", next = "leader" },
         { text = "How does someone join the militia?", next = "militia" },
         { text = "Tell me about yourself, Commander.", next = "gr_self" },
@@ -258,7 +258,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be stopped?", next = "gy_go_stop" },
-        { text = "Why would goblins sell to the Defias?", next = "gy_go_goblins" },
+        { text = "Goblins selling to the Defias? Have they no scruples?", next = "gy_go_goblins" },
         { text = "Smash every one. Machines have no place on a farm.", next = "gy_go_smash", fx = { align = { order = 1 } } },
         { text = "Take them back and put them to honest work.", next = "gy_go_reclaim", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -318,14 +318,14 @@ P:NPC {
           fx = { learn = { "westfall" } } },
       },
       choices = {
-        { text = "Why pay a city that left them?", next = "tithe" },
+        { text = "They still pay a city that left them?", next = "tithe" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tithe = {
       lines = { { id = "ti_default", text = "Habit and pride, mostly, and some hope that somebody in the Keep reads the ledger and remembers us. I'd have stopped paying years ago, but I'm glad they haven't." } },
       choices = {
-        { text = "That's a stubborn kind of loyalty.", next = "BACK", reply = "It is, and I'll own it gladly. Stubbornness is half of what's kept this hill standing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's a stubborn kind of loyalty.", next = "BACK", reply = "I'll own it gladly. Stubbornness is half of what's kept this hill standing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have stopped paying years ago.", next = "BACK", reply = "Many have, and I don't blame them. But someone has to show the Keep that Westfall hasn't given up on the kingdom.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -355,7 +355,7 @@ P:NPC {
         { text = "Then I won't ask again.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "If you ever want to set it down, I'm a priest.", next = "BACK", when = { class = "PRIEST" },
           fx = { affinity = 2, align = { light = 2 }, trait = { pious = 1 } } },
-        { text = "Some things are better buried than confessed, Commander.", next = "BACK", reply = "They are, and you understand that better than most who come up this hill. Thank you.", when = { class = "PRIEST" }, fx = { align = { light = -2 } } },
+        { text = "Some things are better buried than confessed, Commander.", next = "BACK", reply = "You understand that better than most who come up this hill. Thank you.", when = { class = "PRIEST" }, fx = { align = { light = -2 } } },
         { text = "Silence won't heal it.", next = "BACK", fx = { affinity = -1, trait = { stern = 1 } } },
       },
     },
@@ -674,7 +674,7 @@ P:NPC {
       lines = { { id = "mason_child_l", text = "Your father was wronged, and I'll say so to anyone in Stormwind who'll listen. But some of the men he laid stone beside are out there in red masks, and I've buried farmers they killed, so that's as far as I can go." } },
       choices = {
         { text = "He never wore a mask. He stayed honest.", next = "mason_child2" },
-        { text = "The masks are what the nobles bought with their debts.", next = "BACK", reply = "They are, and that's the bitterest part of it. I'll still fight them, but I'll not forget why they're masked.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "The masks are what the nobles bought with their debts.", next = "BACK", reply = "The bitterest part of it, too. I'll still fight them, but I'll not forget why they're masked.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "A wrong done to you doesn't excuse a farmer's grave.", next = "BACK", reply = "No, it doesn't, and I'm glad you see it. Your father would be proud, I think.", fx = { affinity = 2, align = { order = 1 } } },
       },
     },
@@ -737,7 +737,7 @@ P:NPC {
     },
     gr_uther2 = {
       lines = {
-        { id = "gxu2_default", text = "It is, and it cuts both ways, because it means you've to know who's standing in front of you. So I'll ask you, since you've a soldier's look about you: who is it you fight for, when it comes to it?" },
+        { id = "gxu2_default", text = "It cuts both ways, though, because it means you've to know who's standing in front of you. So I'll ask you, since you've a soldier's look about you: who is it you fight for, when it comes to it?" },
       },
       choices = {
         { text = "My family, Commander. Everything else comes after.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -871,7 +871,7 @@ P:NPC {
       },
       choices = {
         { text = "Put him to work for the farms he robbed.", next = "BACK", reply = "That's close to my own answer, and it does my heart good to hear it. A boy put to honest work is one the Brotherhood doesn't get back.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Hang him by the tower, so the others see it.", next = "BACK", reply = "Some on the hill said the same, and I understand it. But I'll not hang a weeping boy for seed corn, not while I command here.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Hang him by the tower, so the others see it.", next = "BACK", reply = "I understand the anger in that. But I'll not hang a weeping boy for seed corn, not while I command here.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "What did you do with him?", next = "gr_lad2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1003,8 +1003,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the kind of friend Westfall's been praying for, and not getting. You came when nobody made you, and you stayed when it got hard." },
-      { id = "rg_2", text = "I think you'd have made a fine mason, {name}, if the world had let you be one. You put things back together, and that's the whole trade." },
+      { id = "rg_1", text = "Westfall's been praying for a friend like you, and not getting one. You came when nobody made you, and you stayed when it got hard." },
+      { id = "rg_2", text = "You'd have made a fine mason, {name}, if the world had let you be one. You put things back together, and that's the whole trade." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "The farmers know your name now, and they don't learn names easily any more; too many of the folk they knew are gone. That's the best reward I can tell you about." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "I was trained by the Silver Hand, long ago, and I learned to know the Light when I see it in someone. I see it in you, plain as a lamp in a window." },
       { id = "rg_order", when = { alignment = { axis = "order", max = -30 } }, text = "You've no great love for the crown's rules, and in Westfall I can hardly blame you; the crown's rules left us here. Just don't let it turn you into what VanCleef became." },
@@ -1039,7 +1039,7 @@ P:NPC {
       { id = "fv_2", text = "Look in on the Furlbrows and the Saldeans when you pass their farms. They're stubborn folk, and they'd never ask, but a friendly face does them more good than a sack of grain." },
     },
     friendship = {
-      { id = "fr_1", text = "I do, {name}, and I'd put your name on the Militia's roll of honour if we had one. Every farmer on this hill counts you a friend, and so do I." },
+      { id = "fr_1", text = "Count you a friend? {name}, I'd put your name on the Militia's roll of honour if we had one. Every farmer on this hill counts you a friend, and so do I." },
       { id = "fr_2", text = "Aye, a friend, and the best kind, the sort who stands on the wall at night when they could be sleeping somewhere warm. Westfall doesn't forget that, and neither will I." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend and a {g:brother|sister} in the Light, as the Silver Hand would have said it. I've not said that to anyone since I left the order, and I mean it." },
     },
@@ -1058,7 +1058,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Do right by the farmers. When they speak well of you, I'll be glad to hear it, and I'll tell you so." },
     },
     spite = {
-      { id = "sp1", text = "I think you're no better than the Defias, only better armed and with a prettier excuse. Westfall's had its fill of your kind." },
+      { id = "sp1", text = "Strip off the armour and the pretty excuses, and you're no better than the Defias. Westfall's had its fill of your kind." },
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think the fel you carry will turn on you the way it turned on the old Horde. I fought them for this land, and I'd fight you just the same." },
     },
     _gated = {

@@ -195,8 +195,8 @@ P:NPC {
         { id = "fg_default", text = "It did, with demon blood in its veins and warlocks at its ear. The Warchief broke those chains, and we do not answer for what the old Horde did in them, but I won't call it nothing either." },
       },
       choices = {
-        { text = "They have a right to their anger.", next = "BACK", reply = "They do, and I will not deny it. But a right to anger is not a right to our heads.", fx = { align = { honor = 1 } } },
-        { text = "That was their war. This one is ours.", next = "BACK", reply = "Spoken like one who never wore the chains. Perhaps that is a good thing.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "They have a right to their anger.", next = "BACK", reply = "I will not deny it. But a right to anger is not a right to our heads.", fx = { align = { honor = 1 } } },
+        { text = "That was their war. This one is ours.", next = "BACK", reply = "You never wore the chains. Perhaps that is a good thing.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
         { id = "bt_default", text = "They hate the cult more than they love their dinner, and with ogres that's saying something. The Hammer drags them up to its altars when it can catch them, and that's reason enough to finish Krol'dok." },
       },
       choices = {
-        { text = "A shared enemy makes a good ally.", next = "BACK", reply = "It does, for now. When the cult is gone, we will see what the ogres love more.", fx = { align = { order = -1 } } },
+        { text = "A shared enemy makes a good ally.", next = "BACK", reply = "For now. When the cult is gone, we will see what the ogres love more.", fx = { align = { order = -1 } } },
         { text = "Trust is earned in battle, not in grudges.", next = "BACK", reply = "Then let them earn it beside you in the caves. I will watch how they fight.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -402,7 +402,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Turn that thing on the Hammer and keep it turned there. When I see that, I may stop watching your hands." },
     },
     spite = {
-      { id = "sp1", text = "I think the caves would eat you before you reached the first ogre, and I would not waste a grunt to fetch your body." },
+      { id = "sp1", text = "The caves would eat you before you reached the first ogre, and I would not waste a grunt to fetch your body." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think you would have knelt to Gul'dan gladly, and that you are only one bad bargain away from the Hammer. Now get out of my sight." },
     },
     knows = { { id = "tp_knows", text = "I know the caves, the cult and the glades between us and them. Ask about those, and don't waste my time on the rest." } },
@@ -568,7 +568,7 @@ P:NPC {
         { text = "My poisons kill faster than yours.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What do you make of the humans at Farholde?", next = "w9_humans" },
         { text = "What do the tracks around Rog'mar tell you?", next = "x8_track" },
-        { text = "Why does Rog'mar camp so close to the humans?", next = "x8_camp" },
+        { text = "Rog'mar camps so close to the humans. Isn't that risky?", next = "x8_camp" },
         { text = "Good hunting.", next = "END" },
       },
     },
@@ -648,7 +648,7 @@ P:NPC {
       },
       choices = {
         { text = "Getting close takes more nerve.", next = "BACK", reply = "More nerve and more scars, yes, and Tan'jani has both. I prefer to keep my skin.", fx = { align = { order = -1 } } },
-        { text = "Distance is sense. Only fools bleed for nothing.", next = "BACK", reply = "Spoken like a hunter. Tell Tan'jani, and watch him sulk.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Distance is sense. Only fools bleed for nothing.", next = "BACK", reply = "A hunter's answer. Tell Tan'jani, and watch him sulk.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -915,7 +915,7 @@ P:NPC {
         { id = "x8_tan_1", text = "He says that to my face when he wants something sharpened before supper. His spears come back bent because he throws them at rocks for practice, which is foolish, but his arm is good, so I keep making them and he keeps bending them." },
       },
       choices = {
-        { text = "Why not make them sturdier?", next = "x8_tan2" },
+        { text = "Would sturdier spears not serve him better?", next = "x8_tan2" },
         { text = "A good arm deserves a good point.", next = "x8_tan2" },
         { text = "Leave the troll to his rocks. Ask you something else.", next = "BACK" },
       },

@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not much, and I won't start now. This is our farm, and Jordan's coming back to it. If the earth here has a spirit, I'd like to think it's as stubborn as I am." } },
       choices = {
-        { text = "Stand your ground, Daphne. A home is worth keeping.", next = "BACK", reply = "It is, love, and I mean to keep it until Jordan's back to argue about the fence. You've the right sort of stubbornness yourself.", fx = { align = { honor = 1 } } },
+        { text = "Stand your ground, Daphne. A home is worth keeping.", next = "BACK", reply = "I mean to keep it, love, until Jordan's back to argue about the fence. You've the right sort of stubbornness yourself.", fx = { align = { honor = 1 } } },
         { text = "It's only a farm. Go to Stormwind until Jordan returns.", next = "BACK", reply = "And leave the trees to thieves? Not while I've breath, love. Jordan's coming home to this farm, not to a city room.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Stubbornness and seawater, I'd guess, since the wind off the bay keeps the dust from settling on my trees. Jordan planted them the year we married, so I water them by hand even when the well runs low." } },
       choices = {
-        { text = "Stand your ground, Daphne. That orchard is worth defending.", next = "BACK", reply = "It is, every tree of it, and I'll defend it with a pitchfork if I have to. Jordan would do the same for me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Stand your ground, Daphne. That orchard is worth defending.", next = "BACK", reply = "Every tree of it, and I'll defend it with a pitchfork if I have to. Jordan would do the same for me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "No tree is worth your life. Leave if the Defias come.", next = "BACK", reply = "It's not about the trees, love, it's about who planted them. I'll not leave, Defias or no Defias.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "You must be afraid out here.", next = "afraid" },
         { text = "Is there anyone else on the farm with you?", next = "jordan" },
-        { text = "Why would the Defias want your farm?", next = "farm" },
+        { text = "What would the Defias want with your farm?", next = "farm" },
         { text = "You fight them yourself?", next = "fought" },
         { text = "Duthorian Rall sent me to watch over you.", next = "rall", when = { class = "PALADIN", any = { { questActive = TODO_QUEST("The Tome of Valor") }, { questDone = TODO_QUEST("The Tome of Valor") } } } },
         { text = "Where do you pray, all the way out here?", next = "pray", when = { class = "PRIEST" } },
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "That's courage.", next = "BACK", reply = "Maybe, though it feels more like plain habit most days. Thank you for calling it something nicer.", fx = { affinity = 2, align = { light = 1 }, trait = { brave = 1 } } },
-        { text = "I'd let the thieves have the apples before my neck.", next = "BACK", reply = "You'll never know how sweet a Westfall apple tastes after a hard morning. I'll take my chances.", fx = { align = { light = -1 } } },
+        { text = "I'd let the thieves have the apples before my neck.", next = "BACK", reply = "Then you've never tasted a Westfall apple after a hard morning. I'll take my chances.", fx = { align = { light = -1 } } },
         { text = "It sounds like stubbornness.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "What frightens you most?", next = "afraid_most" },
       },

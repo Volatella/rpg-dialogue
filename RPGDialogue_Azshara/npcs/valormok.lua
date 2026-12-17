@@ -107,7 +107,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I think the Horde paid for demon power once, and I never want us paying that price again. But Thrall lets your kind serve, and I follow Thrall, so you'll fight beside us and I'll judge you by what you do here." },
+        { id = "xlock_default", text = "The Horde paid for demon power once, and I never want us paying that price again. But Thrall lets your kind serve, and I follow Thrall, so you'll fight beside us and I'll judge you by what you do here." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think the Horde paid for demon power once, and I never want us paying that price again, and the sight of {pet} at your side reminds me what we paid with. But Thrall lets your kind serve, and I follow Thrall, so you'll fight beside us, and I'll judge you by what you and your creature do here." },
       },
       choices = {
@@ -139,7 +139,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Maybe, if you can heal faster than the elves can kill. I lost most of my warriors to that mage's betrayal, and the ones left need mending more than they need speeches, so if your Earth Mother has any gifts to spare, spend them on my wounded." } },
       choices = {
         { text = "I'll tend your wounded. That comes before any vengeance.", next = "BACK", reply = "Good. My grunts will be grateful, even if they're too proud to say it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Mending is slow. Better to hunt down the elves who did this.", next = "BACK", reply = "It is, and I'll not pretend otherwise. But the living need you more than the dead need vengeance.", fx = { align = { light = -1 } } },
+        { text = "Mending is slow. Better to hunt down the elves who did this.", next = "BACK", reply = "Slow, and I'll not pretend otherwise. But the living need you more than the dead need vengeance.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Ag'tor.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your warriors?", next = "betrayal" },
-        { text = "Why did Belgrom trust an elf?", next = "belgrom" },
+        { text = "How did an elf win Belgrom's trust?", next = "belgrom" },
         { text = "I'm surprised Valormok holds out at all.", next = "camp" },
         { text = "The spirits of your dead deserve rites.", next = "rites", when = { class = { "SHAMAN", "PRIEST" } } },
         { text = "I'm a warrior. Let me answer for your dead.", next = "warrior_ag", when = { ["not"] = { questDone = TODO_QUEST("Betrayed") }, class = "WARRIOR" } },
@@ -232,7 +232,7 @@ P:NPC {
     belgrom_loyal = {
       lines = { { id = "bl_default", text = "Maybe. But if his gamble had paid off, the whole Horde would have gained by it, and I'd have called him wise. A plan isn't foolish until it fails, {class}, and this one failed very loudly." } },
       choices = {
-        { text = "Loyalty to a fool is still loyalty.", next = "BACK", reply = "It is, {class}, and I'll carry it as long as the Warchief does. Fools still have orcs who follow them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Loyalty to a fool is still loyalty.", next = "BACK", reply = "Still loyalty, {class}, and I'll carry it as long as the Warchief does. Fools still have orcs who follow them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A leader who wastes lives deserves none.", next = "BACK", reply = "Maybe, but that's for Thrall to say, not me. I'll keep my axe pointed at the elves.", fx = { align = { order = -1 } } },
       },
     },
@@ -242,7 +242,7 @@ P:NPC {
         text = "Badly, and stubbornly. The satyr of Haldarr are just south of us, the elves' Sentinels watch from their point to the southwest, and the mountains behind us are full of furbolgs who'd sooner kill us than trade." } },
       choices = {
         { text = "Is the war with the elves worth what it costs?", next = "op_ashenvale" },
-        { text = "Why not pull back to Orgrimmar?", next = "camp_why" },
+        { text = "Has anyone thought of pulling back to Orgrimmar?", next = "camp_why" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -255,7 +255,7 @@ P:NPC {
     },
 
     rites = {
-      lines = { { id = "ri_default", text = "They do, and we've had no one to give them. If you'd say the words over the post where their names are cut, I'd count it a kindness, {class}." } },
+      lines = { { id = "ri_default", text = "We've had no one to give them. If you'd say the words over the post where their names are cut, I'd count it a kindness, {class}." } },
       choices = {
         { text = "I'll do it before I leave.", next = "BACK", fx = { affinity = 3, standing = { valormok = 2 } },
           journal = { first = "At Valormok I said the rites over the post where Ag'tor cut the names of his twelve dead warriors.",
@@ -351,7 +351,7 @@ P:NPC {
           text = "Learned your letters from a primer in the internment camps, I'd bet; plenty of us did. Look where it's got you, reading dead elves' homework in a ruined forest, same as me." },
       },
       choices = {
-        { text = "Knowledge shouldn't be sold.", next = "BACK", reply = "Spoken like someone who's never been paid. Read for free, if you like, and I'll sell what you don't.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "Knowledge shouldn't be sold.", next = "BACK", reply = "You've never been paid for it, then. Read for free, if you like, and I'll sell what you don't.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Fair price. Everything's for sale.", next = "BACK", reply = "There's a mage with sense. Pay up, and read all you like.", fx = { align = { order = -1 }, affinity = 2 } },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "I am, and getting there will take enough tablets sold to enough fools, and an orc in Orgrimmar whose memory is shorter than his temper. I said no to the wrong orc, and I've had a long time to regret what it cost me, though never once the no." } },
       choices = {
-        { text = "Standing by your no is worth something.", next = "BACK", reply = "It is, to me, and thank you for saying so. Pride's all Belgrom couldn't take.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Standing by your no is worth something.", next = "BACK", reply = "To me it is, and thank you for saying so. Pride's all Belgrom couldn't take.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You should've said yes. Pride's a poor trade.", next = "BACK", reply = "Maybe, but I'd rather be exiled than kneel to him. Some trades aren't worth the coin.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -458,12 +458,12 @@ P:NPC {
       },
       choices = {
         { text = "That's an abuse of his rank.", next = "exile_rank" },
-        { text = "You did the right thing.", next = "BACK", reply = "I think so too, most days, and I'd do it again. But the edge of the world gets cold at night.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "You did the right thing.", next = "BACK", reply = "Most days I believe it, and I'd do it again. But the edge of the world gets cold at night.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Swallowing your pride would've been smarter.", next = "BACK", reply = "Smarter, maybe, but I'd not have been able to look at myself. I'll take the exile.", fx = { affinity = -2, align = { honor = -1 } } },
       },
     },
     exile_rank = {
-      lines = { { id = "er_default", text = "It is, and everyone knows it, and nobody says it. I'll say it, though, to anyone who'll listen, and the next time he tries it with someone, I hope she has fewer manners than I did." } },
+      lines = { { id = "er_default", text = "Everyone knows it, and nobody says it. I'll say it, though, to anyone who'll listen, and the next time he tries it with someone, I hope she has fewer manners than I did." } },
       choices = {
         { text = "I'll remember his name.", next = "BACK", fx = { affinity = 1, opinion = { belgrom = "contempt" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -626,8 +626,8 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "When Ag'tor asks, I do, but I keep my beasts high and fast. The elves have archers, and a wind rider is a big target, so I'm careful about who I carry." } },
       choices = {
-        { text = "Your caution keeps them alive.", next = "BACK", reply = "It does, and it's kept every one of them alive this season. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Risks are part of war.", next = "BACK", reply = "They are, but they're my beasts' risks, not yours. I'll decide.", fx = { align = { order = -1 } } },
+        { text = "Your caution keeps them alive.", next = "BACK", reply = "Kept every one of them alive this season. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Risks are part of war.", next = "BACK", reply = "My beasts' risks, though, not yours. I'll decide.", fx = { align = { order = -1 } } },
         { text = "I'll keep quiet, then.", next = "BACK" },
       },
     },
@@ -635,7 +635,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The salt gets in their feathers and the naga shriek from the bay all night, and a wind rider wants open plains, not a cursed coast. I don't blame them; I'd sooner be in Durotar myself, but the Horde needs a perch here." } },
       choices = {
-        { text = "The Horde needs the perch. That's reason enough.", next = "BACK", reply = "It does, and I know it. I'll keep them here as long as the Horde needs.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Horde needs the perch. That's reason enough.", next = "BACK", reply = "I know it. I'll keep them here as long as the Horde needs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then fly them somewhere better. Nobody's watching.", next = "BACK", reply = "Somebody's always watching, priest, and I've given my word. They'll stay.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Well enough, but they won't fly low over the old elf ruins, no matter how hard I push them. Something down there frightens them, and I've learned to trust a wind rider's nose more than my own eyes, so we go high, and we go fast." } },
       choices = {
-        { text = "Trust the beasts. They know danger better than we do.", next = "BACK", reply = "I do, and twice now they've refused to fly into weather that would have killed us both.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Trust the beasts. They know danger better than we do.", next = "BACK", reply = "With my life, and twice now they've refused to fly into weather that would have killed us both.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Beasts should be trained past their fear. Push them harder.", next = "BACK", reply = "You can try, druid, and they'll throw you off. Some fear is worth listening to.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Kroum.", next = "BACK" },
       },
@@ -680,7 +680,7 @@ P:NPC {
         { text = "Show me where I can fly.", next = "BUSINESS" },
         { text = "Do your wind riders fear what I carry?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do you ever fly scouts over the elf camps?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Why do your riders hate Azshara so, Kroum?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "What do your riders have against Azshara, Kroum?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do your wind riders ever fly into the fighting, Kroum?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Your wind riders don't seem to mind my beast, Kroum.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Do your wind riders fly well over Azshara?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
@@ -707,7 +707,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you hate it too?", next = "w_before2" },
-        { text = "Why did nobody else come?", next = "w_before2" },
+        { text = "Do you ever wish you were back in the Barrens?", next = "w_before2" },
       },
     },
     w_before2 = {

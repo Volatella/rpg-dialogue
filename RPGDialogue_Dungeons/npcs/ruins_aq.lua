@@ -49,7 +49,7 @@ P:NPC {
     },
     x6_food2 = {
       lines = {
-        { id = "x6_food2_l0", text = "It is, and you learn to stop tasting it. The first thing I will do outside this wall is eat a moonberry and weep, I think, and my soldiers have promised not to tell the Sentinels that their general wept over fruit." },
+        { id = "x6_food2_l0", text = "Grim, and you learn to stop tasting it. The first thing I will do outside this wall is eat a moonberry and weep, I think, and my soldiers have promised not to tell the Sentinels that their general wept over fruit." },
       },
       choices = {
         { text = "I'll not tell them either.", next = "BACK", fx = { affinity = 1 } },
@@ -126,7 +126,7 @@ P:NPC {
     fandral = {
       lines = { { id = "f_default", text = "He sealed the qiraji in, and we were on the wrong side of the stone when it rose. I have had a long time to decide whether to hate him for it, and I find I am too tired to." } },
       choices = {
-        { text = "He made the right choice. The wall saved Kalimdor.", next = "BACK", reply = "Spoken like a soldier, and perhaps you're right. I only wish someone had asked the ones left behind.", fx = { align = { order = 1 } } },
+        { text = "He made the right choice. The wall saved Kalimdor.", next = "BACK", reply = "Perhaps you're right, soldier. I only wish someone had asked the ones left behind.", fx = { align = { order = 1 } } },
         { text = "He abandoned his own people. That's unforgivable.", next = "BACK", reply = "Careful. Those are dangerous words in Darnassus, though I'll not pretend I haven't thought them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "That the earth was always talkin', {g:lad|lass}, an' most of us were too busy hammerin' to listen, which is a fair description o' my whole life. My forge fire's never once said a word to me, but I'll not tell ye it isn't listenin', for it's been in a mood all week." } },
       choices = {
         { text = "Hammer and stone served Ironforge well. I honour them.", next = "BACK", reply = "Hammer an' stone, aye, an' they built a great city. But they were deaf tae the earth, an' that's no' nothing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Ironforge has hammered long enough. It's time we listened.", next = "BACK", reply = "It is, an' I'm glad tae hear ye say it. Maybe one day Ironforge will learn what the earth's been tellin' us.", fx = { align = { order = -1 } } },
+        { text = "Ironforge has hammered long enough. It's time we listened.", next = "BACK", reply = "I'm glad tae hear ye say it. Maybe one day Ironforge will learn what the earth's been tellin' us.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -93,7 +93,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Maces from my forge, for the most part, because the ogres' hides turn a poor blade an' the trolls' bones don't. Stromgarde's men fight for land their grandfathers held, an' I'd like them tae have the best steel I can give them when they go." } },
       choices = {
-        { text = "Fighting for one's home is the most honourable cause there is.", next = "BACK", reply = "It is, an' I'll forge for it till me arms give out. Stromgarde's men have earned it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Fighting for one's home is the most honourable cause there is.", next = "BACK", reply = "I'll forge for it till me arms give out. Stromgarde's men have earned it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honor is a word kings use to send men off to die.", next = "BACK", reply = "Maybe so, but these men chose tae stand. I'll forge them the best I can.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -136,7 +136,7 @@ P:NPC {
         { text = "Show me your maces.", next = "BUSINESS" },
         { text = "I keep hearing of the League of Arathor.", next = "league" },
         { text = "Who are the soldiers fighting out there?", next = "enemies" },
-        { text = "Why does a dwarf care about Arathi?", next = "dwarf" },
+        { text = "I'd have thought a dwarf would leave Arathi to the humans.", next = "dwarf" },
         { text = "Why aren't Stromgarde's soldiers carrying enchanted maces?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "The Syndicate must use rogues of their own.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Is a mace really a priest's weapon, Jannos?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -163,7 +163,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I'll no take a soldier's last silver for a glowin' head on a stick, an' enchanters want gold while Stromgarde's down tae tents an' promises. A good dwarven mace swung hard does the job well enough, an' it doesnae need a spell tae remember how." } },
       choices = {
-        { text = "Simple steel is honest. I respect that.", next = "BACK", reply = "It is, an' I'm proud of it. Steel doesnae lie tae ye, an' it doesnae need a spell renewed every fortnight either.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Simple steel is honest. I respect that.", next = "BACK", reply = "An' I'm proud of it. Steel doesnae lie tae ye, an' it doesnae need a spell renewed every fortnight either.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Without magic, Stromgarde will never retake its keep.", next = "BACK", reply = "Maybe no', but it'll keep its soldiers alive long enough tae try. That's all I can give 'em.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },

@@ -33,7 +33,7 @@ P:Pool {
     { text = "A Blackrock orc is a traitor. No second chances.", next = "END", reply = "Aye. That's the law of Kargath, and it's kept us alive.", fx = { align = { honor = -1 } } },
     { text = "Hold the wall.", next = "END", fx = { standing = { kargath = 1 } } },
     { text = "Strike the Blackrock before they strike you.", next = "END", reply = "Aye, the young grunts say that. The warlord says wait.", fx = { align = { order = -1 } } },
-    { text = "Hold and wait. The wall is what matters.", next = "END", reply = "Spoken like the warlord himself. Good.", fx = { align = { order = 1 } } },
+    { text = "Hold and wait. The wall is what matters.", next = "END", reply = "Good. You think like the warlord himself.", fx = { align = { order = 1 } } },
   },
   topics = {
     uldaman = { { id = "yt_uld", text = "The dwarves dig at Uldaman, to the north. Old titan stone, they say. Troggs pour out of it like ants." } },

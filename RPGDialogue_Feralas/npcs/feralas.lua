@@ -157,7 +157,7 @@ P:NPC {
     },
     op_tyrande_r3 = {
       lines = {
-        { id = "op_tyrande_r3", text = "It is, and she does it anyway, because Malfurion sleeps and someone must. I will not pretend that costs her nothing." },
+        { id = "op_tyrande_r3", text = "She does it anyway, because Malfurion sleeps and someone must. I will not pretend that costs her nothing." },
       },
       choices = {
         { text = "Can we turn to something else, General?", next = "BACK" },
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "Watch, then. I've nothing to hide.", next = "BACK", reply = "Nothing to fear from my archers, in that case. They watch everyone who steps off the boat, and they will watch you the same.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Everyone has something to hide, General.", next = "BACK", reply = "They do, which is exactly why I watch. Few admit it to my face, and I find I like you a little better for it.", fx = { align = { honor = -1 } } },
+        { text = "Everyone has something to hide, General.", next = "BACK", reply = "Which is exactly why I watch. Few admit it to my face, and I find I like you a little better for it.", fx = { align = { honor = -1 } } },
         { text = "Something must still live in the deepest halls.", next = "sky_sh2" },
       },
     },
@@ -596,7 +596,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "Keep your people away from our forests, and keep your axes away from our trees. Then we may speak again." },
     },
     spite = {
-      { id = "sp_1", text = "I think you are a danger to anyone who stands near you, and I will not stand near you." },
+      { id = "sp_1", text = "Danger follows you, and it falls on whoever stands near you. I will not stand near you." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think the Legion would welcome you warmly, and I would rather not live to see it." },
     },
     regard = {
@@ -818,7 +818,7 @@ P:NPC {
       choices = {
         { text = "Do the beasts of Feralas trouble a leatherworker, Pratt?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Show me your goods.", next = "BUSINESS" },
-        { text = "Why did you retire?", next = "retire" },
+        { text = "What made you retire?", next = "retire" },
         { text = "I didn't expect a human among the Sentinels.", next = "human" },
         { text = "Teach me something about leather.", next = "leather", when = { profession = "Leatherworking" } },
         { text = "Does the Light answer a leatherworker?", next = "light", when = { class = "PALADIN" } },
@@ -947,7 +947,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every night, and they lie by the fire in a great warm heap while their riders sleep upstairs. Your {pet} is welcome to join them, if it doesn't mind sharing, and I suspect it's had a wetter day than you have." },
       },
       choices = {
-        { text = "A loyal beast has earned its place by the fire.", next = "BACK", reply = "It has, and the cats know it, and they would tell you so if they could speak.", fx = { align = { light = 1 } } },
+        { text = "A loyal beast has earned its place by the fire.", next = "BACK", reply = "The cats know it, and they would tell you so if they could speak.", fx = { align = { light = 1 } } },
         { text = "Beasts belong outside. A stronghold isn't a kennel.", next = "BACK", reply = "Go and tell the cats, then. I would not like to be the one doing the telling.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -965,7 +965,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Of course, for the kettle at least. My sisters are wary of your kind, and they have their reasons, but I've never met a mage who couldn't be trusted with a cup of tea, and the Sentinels go through it by the barrel." } },
       choices = {
         { text = "Kindness should come first, whatever someone's craft.", next = "BACK", reply = "I have always thought so, and I am glad to hear a guest say it, because my sisters do not always agree.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your sisters are right to be wary.", next = "BACK", reply = "They are, and I do not blame them, but I still keep a cup ready for you.", fx = { align = { light = -1 } } },
+        { text = "Your sisters are right to be wary.", next = "BACK", reply = "I do not blame them, but I still keep a cup ready for you.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1034,7 +1034,7 @@ P:NPC {
         { id = "h_dd_raschal", tags = { "news" }, when = { questDone = TODO_QUEST("The Missing Courier") }, text = "Ginro came down for a cup last night and didn't drink it, and he told me you found what was left of Raschal's boat. The Sentinels have been quieter at the tables since, the way people are when they've lost one of their own." },
         { id = "h_dd_drown", when = { deathCause = "drowning" }, text = "You've drowned at least once, I'd say, by the way you eye the channel. Half the stronghold has swallowed too much of that water crossing from the mainland, so take the boat next time, and leave the swimming to the naga." },
       },
-      again = { { id = "h_again", text = "Anything else? The kettle's on, and the moon won't be up for an hour yet." } },
+      again = { { id = "h_again", text = "Sit a while longer if you like. The kettle's on, and the moon won't be up for an hour yet." } },
       choices = {
         { text = "The Sentinels deserve a warm bed between watches.", next = "BACK", reply = "They do. I see to it, every shift.", fx = { align = { order = 1 } } },
         { text = "The Sentinels should toughen up and sleep in the field.", next = "BACK", reply = "They sleep in the field enough. Here, they rest. As will you, quietly.", fx = { align = { order = -1 } } },
@@ -1049,7 +1049,7 @@ P:NPC {
         { text = "Do many warriors come back from the mainland hurt?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do the Sentinels really bring their cats inside, Shyria?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Will the Sentinels really not sleep with my companion near, Shyria?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why would the Sentinels stare at a dwarf shaman, Shyria?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Do the Sentinels always stare at a dwarf shaman like this?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Ginro took Raschal's loss hard, didn't he?", next = "dd_raschal", when = { questDone = TODO_QUEST("The Missing Courier") } },
         { text = "Thank you.", next = "END" },
       },
@@ -1259,7 +1259,7 @@ P:NPC {
       },
       choices = {
         { text = "The Gordok fought hard for their king. I'll grant them that.", next = "BACK", reply = "They did, I'll give them that, and I respect any warrior who dies for his chief, even an ogre.", fx = { align = { honor = 1 } } },
-        { text = "They're ogres. They deserve whatever comes next.", next = "BACK", reply = "They do, and you've given them a start, so let's finish what you began.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "They're ogres. They deserve whatever comes next.", next = "BACK", reply = "You've given them a start, so let's finish what you began.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Who rules the Gordok now?", next = "xcl_dm2" },
       },
     },
@@ -1335,7 +1335,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever met Shandris?", next = "ro_fe_met" },
-        { text = "Why not make peace with them here?", next = "ro_fe_peace" },
+        { text = "Is there no making peace with them out here?", next = "ro_fe_peace" },
         { text = "Strike first. Elves only respect strength.", next = "ro_fe_strike", fx = { align = { honor = -1 } } },
         { text = "Leave them be while the ogres are the real threat.", next = "ro_fe_leave", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1472,7 +1472,7 @@ P:NPC {
     },
     tauren = {
       lines = {
-        { id = "t_default", text = "It is, and I'm a guest in it, so don't think I forget. Your people have held this ground against the Gordunni longer than I've been here, and I fight beside them because they've earned it." },
+        { id = "t_default", text = "Yours, and I'm a guest in it, so don't think I forget. Your people have held this ground against the Gordunni longer than I've been here, and I fight beside them because they've earned it." },
       },
       choices = { { text = "Then fight on, guest.", next = "BACK", fx = { affinity = 2, standing = { mojache = 1 } } } },
     },
@@ -1551,7 +1551,7 @@ P:NPC {
       { id = "am_enemy", when = { grudge = "enemy" }, text = "You can't, not here. Go back to your elves on the island and leave this camp to people who belong in it." },
     },
     spite = {
-      { id = "sp_1", text = "I think you'd run from an ogre with a club, and I don't waste my words on cowards." },
+      { id = "sp_1", text = "An ogre with a club would send you running, and I don't waste my words on cowards." },
       { id = "sp_enemy", when = { grudge = "enemy" }, text = "I think the night elves sent you to count my braves. Count them, then, and tell them we're more than enough." },
     },
     regard = {
@@ -1735,7 +1735,7 @@ P:NPC {
         { text = "What makes you think the cobalt is magical?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "You want me to steal from the ogres?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "What's so special about the ore the ogres guard, Orwin?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "Why don't you follow the ogre trails yourself, Orwin?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
+        { text = "You'd rather not follow the ogre trails yourself, Orwin?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Does the earth not mind your digging, Orwin?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Am I worth something to somebody, Orwin?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll get you some.", next = "END", fx = { affinity = 1 } },
@@ -1747,7 +1747,7 @@ P:NPC {
         { id = "c_default", text = "Gordunni cobalt, I call it, some kind of mineral the Gordunni dig up near their outpost, my friend, and it glows blue, which is never nothing in my experience. The trouble is they don't leave it lying around; they bury it again, like misers." },
       },
       choices = {
-        { text = "Why would ogres bury it?", next = "cobalt_bury" },
+        { text = "What would ogres want with burying it?", next = "cobalt_bury" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1863,7 +1863,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They're tauren, so they mind quietly and then they get over it. The Light warms you the way a fire warms the rest of us, and I think they understand that better than they'd say." } },
       choices = {
-        { text = "The Light is a warmth to share, Greul.", next = "BACK", reply = "It is, little one, and I think the braves are beginning to feel it, even if they will not say so.", fx = { align = { light = 1 } } },
+        { text = "The Light is a warmth to share, Greul.", next = "BACK", reply = "I think the braves are beginning to feel it, little one, even if they will not say so.", fx = { align = { light = 1 } } },
         { text = "I don't need their understanding, only room by the fire.", next = "BACK", reply = "There is always room by the fire, little one, and the understanding usually comes with the stew.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1885,7 +1885,7 @@ P:NPC {
       },
       choices = {
         { text = "A hunt's only worth telling if it's told true.", next = "BACK", reply = "True, little one, though I have never heard a hunt told true by this fire, and I would miss the stretching.", fx = { align = { honor = 1 } } },
-        { text = "A good story's worth a little stretching.", next = "BACK", reply = "It is, and the braves agree, so they stretch until the bear is the size of a kodo.", fx = { align = { honor = -1 } } },
+        { text = "A good story's worth a little stretching.", next = "BACK", reply = "The braves agree, so they stretch until the bear is the size of a kodo.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2009,7 +2009,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "Travelers ask strange questions all the time, and it's half of why I like the job. Lately a few goblins have been asking about Dire Maul's old treasures, and I told them the ruins aren't for selling." } },
       choices = {
-        { text = "Good. Some places should stay untouched.", next = "BACK", reply = "I think so too, and so do the braves, and I hope the goblins take the hint.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good. Some places should stay untouched.", next = "BACK", reply = "They should, and I hope the goblins take the hint.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The goblins have the right idea, if you ask me.", next = "BACK", reply = "Perhaps, but I have heard what lives in those halls, and I do not think it wants to be sold.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

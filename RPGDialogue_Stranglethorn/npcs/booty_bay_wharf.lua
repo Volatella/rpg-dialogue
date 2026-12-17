@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "What happened to your eyebrows?", next = "brows" },
         { text = "Fireworks seem an odd thing to sell in a pirate town.", next = "buyers" },
-        { text = "Why sell fireworks on a wooden wharf?", next = "safety" },
+        { text = "Fireworks for sale on a wooden wharf? Isn't that risky?", next = "safety" },
         { text = "What's the best thing you've ever lit?", next = "best" },
         { text = "Do you make these yourself?", next = "workshop" },
         { text = "I can make my own blasting powder, Crazk.", next = "xeng", when = { profession = { name = "Engineering", min = 1 } } },
@@ -277,7 +277,7 @@ P:NPC {
         { text = "You know Old Man Heming?", next = "heming" },
         { text = "Who catches all this for you?", next = "boats" },
         { text = "You must have pulled strange things out of the bay.", next = "strange" },
-        { text = "Why 'superior' fisherman?", next = "title" },
+        { text = "What makes you a 'superior' fisherman?", next = "title" },
         { text = "I'd sell you my catch, if the price is right.", next = "xfisher", when = { profession = { name = "Fishing", min = 1 } } },
         { text = "Do you sell fish to cooks?", next = "xcook", when = { profession = { name = "Cooking", min = 1 } } },
         { text = "My people fished this coast long before goblins.", next = "xtroll", when = { race = "Troll" } },
@@ -346,7 +346,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "Not every week, but more than I'd like, and the Cartel charges me for the skiff whether the crew comes back or not. I put a copper in a jar for each crew that's lost, chum, and when it's full the Salty Sailor pours a round for the ones still standin'." } },
       choices = {
         { text = "The Cartel should pay for lost crews, not charge you.", next = "BACK", reply = "You go tell the Cartel that, chum, and let me know how the conversation goes. My jar's got room for one more copper, though.", fx = { align = { order = -1 }, learn = { "steamwheedle" } } },
-        { text = "A contract's a contract. The skiffs cost money.", next = "BACK", reply = "Spoken like a Cartel accountant, pal, and you're right, which is the worst part. I still keep the jar, though, because ledgers don't remember faces.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
+        { text = "A contract's a contract. The skiffs cost money.", next = "BACK", reply = "That's Cartel accountant talk, pal, and you're right, which is the worst part. I still keep the jar, though, because ledgers don't remember faces.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
         { text = "That jar is a good tradition, Wigcik.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
       lines = { { id = "ls_default", text = "First lesson, sweetheart: the fish ain't stupid, they're just hungry, and the trick is to be the most interesting thing they see all day. Second lesson is don't stand where your shadow falls on the water, and the third lesson costs money." } },
       choices = {
         { text = "There must be a third lesson.", next = "lesson_third" },
-        { text = "Why does the shadow matter?", next = "lesson_shadow" },
+        { text = "The fish care about my shadow?", next = "lesson_shadow" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -580,7 +580,7 @@ P:NPC {
       },
     },
     xfisher_book = {
-      lines = { { id = "xfb_default", text = "He says so, sweetheart, though the handwriting in my copy looks an awful lot like Wigcik's, and Wigcik won't say a word about it. Whoever wrote it knew bass, I'll give 'em that." } },
+      lines = { { id = "xfb_default", text = "That's the name on the cover, sweetheart, though the handwriting in my copy looks an awful lot like Wigcik's, and Wigcik won't say a word about it. Whoever wrote it knew bass, I'll give 'em that." } },
       choices = { { text = "Now there's a mystery.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     xsham = {
@@ -657,7 +657,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Eleven mouths to feed before dark, boss, so talk while I scoop." },
         { id = "h_again2", text = "Talk to me. The raptor ain't listenin', but I am." },
-        { id = "h_again3", text = "Anything else? Hand me that bucket while you think about it, boss." },
+        { id = "h_again3", text = "Hand me that bucket while you think about it, boss." },
       },
       choices = {
         { text = "How did you come to keep a stable here?", next = "past" },
@@ -843,7 +843,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "The pad needs ten minutes to cool down anyway, pal, so chat away." },
         { id = "h_again2", text = "You want to ask about the pad, don't you? Everybody does." },
-        { id = "h_again3", text = "Anything else? Stand a little left, pal, the pad's humming." },
+        { id = "h_again3", text = "Stand a little left, pal, the pad's humming." },
       },
       choices = {
         { text = "How does the transporter work?", next = "how" },
@@ -853,7 +853,7 @@ P:NPC {
         { text = "Is there any other engineer in town?", next = "oglethorpe" },
         { text = "I'm an engineer. Show me the wiring.", next = "xeng", when = { profession = { name = "Engineering", min = 1 } } },
         { text = "Gnomish engineering would make that pad safer.", next = "xgnome", when = { race = "Gnome" } },
-        { text = "Why not just ask a mage for a portal?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Couldn't you just ask a mage for a portal?", next = "xmage", when = { class = "MAGE" } },
         { text = "I'll walk, thanks. Goodbye, Scooty.", next = "END" },
       },
     },
@@ -1095,7 +1095,7 @@ P:NPC {
         { id = "h_again2", text = "Take your time, friend. I'm in no hurry. Nobody in my line ever is." },
       },
       choices = {
-        { text = "Why is the cut so steep here?", next = "cut" },
+        { text = "There must be a reason the cut is so steep here.", next = "cut" },
         { text = "Where do your lots come from?", next = "salvage" },
         { text = "You look gloomy, Graves.", next = "gloom" },
         { text = "What's the oddest lot you've ever sold?", next = "d6_odd" },
@@ -1210,7 +1210,7 @@ P:NPC {
       choices = {
         { text = "What's the gossip tonight?", next = "gossip" },
         { text = "Some things must sell better than others in Booty Bay.", next = "sells" },
-        { text = "Why do you work the night shift?", next = "night" },
+        { text = "How did you end up on the night shift?", next = "night" },
         { text = "So the Horde bids in the same house as me?", next = "factions" },
         { text = "You look like you're scared of half of what you know.", next = "scared" },
         { text = "Any hot goods come through that nobody asks about?", next = "hot", when = { class = "ROGUE" } },
@@ -1335,7 +1335,7 @@ P:NPC {
     w8_ar = {
       lines = { { id = "w8_ar_a", text = "Does it, champ! Every time Short John drops that chest in the pit, somebody fights their way to it, and somebody else stabs 'em on the way out, and the winner comes straight to O'reely to sell the prize. Blood on the lot, champ, and the bids go through the roof." } },
       choices = {
-        { text = "Why does blood make the bids go up?", next = "w8_ar2" },
+        { text = "Does a bit of blood really make the bids go up?", next = "w8_ar2" },
         { text = "I'd sooner win the chest than buy it.", next = "w8_ar2" },
         { text = "I've fought in that pit myself.", next = "w8_ar2", when = { class = "WARRIOR" } },
         { text = "Let me take this another way, O'reely.", next = "BACK" },

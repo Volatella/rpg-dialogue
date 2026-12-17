@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Twisted, I'm almost certain, for they were born from Teldrassil like everything else here and something in the soil has gone wrong. Fight them if they come for you, but bring me their seeds as well, and perhaps one day we'll have fewer of them to fight." } },
       choices = {
         { text = "Then I'll fight them only when I must.", next = "BACK", reply = "That is all I ask, paladin, and more mercy than most travellers show. Every timberling saved is a seed I can study.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Twisted or not, they attack travelers, and I'll cut them down.", next = "BACK", reply = "They do, and I cannot ask you to bleed for my studies. Only bring me their seeds when you have done it.", fx = { align = { light = -1 } } },
+        { text = "Twisted or not, they attack travelers, and I'll cut them down.", next = "BACK", reply = "I cannot ask you to bleed for my studies. Only bring me their seeds when you have done it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -67,7 +67,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, and that troubles me more than their tempers, because a plant has no business hunting. Something in the young tree's growth has gone strange, and I can't yet tell whether it's sickness or simply youth." },
+        { id = "xhuntcl_default", text = "Hunting, yes, and that troubles me more than their tempers, because a plant has no business hunting. Something in the young tree's growth has gone strange, and I can't yet tell whether it's sickness or simply youth." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and that troubles me, because a plant has no business hunting. Your {pet} doesn't trust them either, I see, for it has been watching the trees since you came." },
       },
       choices = {
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "The timberlings here seem angry.", next = "timber" },
-        { text = "Why study plants out here, not in Darnassus?", next = "why" },
+        { text = "You'd rather study plants here than in Darnassus?", next = "why" },
         { text = "Tell me about Lake Al'Ameth.", next = "lake" },
         { text = "As a druid, I feel something amiss in the land.", next = "druid", when = { class = "DRUID" } },
         { text = "Something arcane may be twisting your timberlings.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -286,7 +286,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Keep them off the path, if you can, because they've grown bolder every day since I was bitten. Dirania worries that they'll take the next fool who wanders by, and I'd hate to be only the first of many." } },
       choices = {
         { text = "I'll keep the path clear for whoever comes next.", next = "BACK", reply = "Thank you, for there will be a next one, and I would rather it were not me again. The spiders do not forget.", fx = { align = { honor = 1 } } },
-        { text = "Fools who wander near spider caves learn quickly.", next = "BACK", reply = "They do, and I am living proof of it, as you can see. Please, at least keep the path clear for the ones who are not fools.", fx = { align = { honor = -1 } } },
+        { text = "Fools who wander near spider caves learn quickly.", next = "BACK", reply = "As you can see, I am living proof. Please, at least keep the path clear for the ones who are not fools.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Try if you like, and thank you, though I think Dirania is right that it wants the antidote. What I'd really like is for someone of the Circle to tell me why the spiders have grown so large." } },
       choices = {
         { text = "Rest easy, and I'll help Dirania finish the antidote.", next = "BACK", reply = "Thank you, and I will try to rest, though the trees will not stop spinning. Dirania will be so glad of your help.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Wandering near that cave was your own fault, Iverron.", next = "BACK", reply = "It was, and Dirania has already told me so a dozen times. I would rather not hear it from a druid as well.", fx = { align = { honor = -1 } } },
+        { text = "Wandering near that cave was your own fault, Iverron.", next = "BACK", reply = "Dirania has already told me so a dozen times. I would rather not hear it from a druid as well.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "After what they did to you, they had it coming.", next = "BACK", reply = "That's kind of you to say, though I'm not sure the spiders knew they were doing anything wrong. Still, I won't pretend I'm sorry.", fx = { align = { light = -1 } } },
-        { text = "I took no pleasure in it. They're only beasts.", next = "BACK", reply = "Dirania says so too. She told me to hate the venom and not the spider, and I am trying.", fx = { align = { light = 1 } } },
+        { text = "I took no pleasure in it. They're only beasts.", next = "BACK", reply = "Hate the venom, not the spider, Dirania told me. I am trying.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -375,7 +375,7 @@ P:NPC {
       },
       choices = {
         { text = "I've cleared a lot of those spiders out of the cave.", next = "dd_spiders", when = { killed = { name = "Webwood", min = 15 } } },
-        { text = "Why were you near the cave?", next = "cave" },
+        { text = "What were you doing near the cave?", next = "cave" },
         { text = "Who's looking after you?", next = "dirania" },
         { text = "What lives in Shadowglen?", next = "glen" },
         { text = "Let me see the wound. I'm a priest.", next = "priest", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "PRIEST" } },
@@ -406,7 +406,7 @@ P:NPC {
       },
     },
     cave_end = {
-      lines = { { id = "ce_default", text = "I think I'll keep my curiosity on the near side of the path next time. That's the only lesson I'm sure of." } },
+      lines = { { id = "ce_default", text = "Next time I'll keep my curiosity on the near side of the path. That's the only lesson I'm sure of." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     dirania = {
@@ -469,7 +469,7 @@ P:NPC {
       },
     },
     op_r1 = {
-      lines = { { id = "op_r1_default", text = "Spoken like someone who never saw what the Legion would have taken in payment. Still, I understand the ache, because I feel it every morning." } },
+      lines = { { id = "op_r1_default", text = "You never saw what the Legion would have taken in payment. Still, I understand the ache, because I feel it every morning." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
@@ -486,7 +486,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They are, for they keep our history alive. A shaman's spirits might remember older tastes than mine." } },
+      lines = { { id = "xdsham_default", text = "Very much so, for they keep our history alive. A shaman's spirits might remember older tastes than mine." } },
       choices = {
         { text = "Keep them alive, Zarrin. They matter.", next = "BACK", reply = "I will, and my mother would be glad to hear you say it. Every dish here has a story behind it.", fx = { align = { light = 1 } } },
         { text = "Old recipes are old. Try something new.", next = "BACK", reply = "I do try new things, but never in place of the old ones. Some tastes deserve ten thousand years.", fx = { align = { light = -1 } } },
@@ -588,7 +588,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I cook the old kaldorei recipes, one pot at a time, as they were cooked in Ashenvale before the world broke, so would your spirits like a taste?" },
       },
       again = {
-        { id = "h_again", text = "Anything else? Taste this while you think; I fear it wants a pinch more moonroot." },
+        { id = "h_again", text = "Taste this while you think; I fear it wants a pinch more moonroot." },
         { id = "h_again2", text = "I can talk and cook at once, friend, so carry on." },
       },
       choices = {

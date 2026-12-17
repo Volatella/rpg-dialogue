@@ -58,7 +58,7 @@ P:NPC {
     mfp_ask = {
       lines = { { id = "mfp_ask_l", text = "Ya speak like a witch doctor's child, and I mean that kindly. I left a raptor tooth at the foot of the ridge before I climbed, and I asked the fire to lend me a little heat. Maybe that be why I came down missin' only my eyebrows, and not my whole skin." } },
       choices = {
-        { text = "Then the mountain was generous.", next = "BACK", reply = "It was, mon. I don't be askin' it twice.", fx = { affinity = 1 } },
+        { text = "Then the mountain was generous.", next = "BACK", reply = "Generous, mon. I don't be askin' it twice.", fx = { affinity = 1 } },
         { text = "Let's move on to something else.", next = "BACK" },
       },
     },
@@ -83,7 +83,7 @@ P:NPC {
         { text = "Have you made friends with one yet?", next = "friends" },
         { text = "Those are bite scars on your arms.", next = "scars" },
         { text = "How do you survive out here?", next = "survive" },
-        { text = "Why come all this way for ravasaurs?", next = "why" },
+        { text = "Ravasaurs? You came all this way for them?", next = "why" },
         { text = "What do the goblins at the Refuge make of you?", next = "refuge" },
         { text = "Do the Darkspear know you're out here?", next = "w9_tribe" },
         { text = "Good hunting, Mor'vek.", next = "END" },

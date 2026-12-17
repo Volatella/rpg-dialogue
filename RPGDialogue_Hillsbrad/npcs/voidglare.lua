@@ -73,7 +73,7 @@ P:NPC {
       big = true,
       lines = { { id = "mb_default", text = "Not how, for I'm still learning, and I don't hand out half a theory. But here is what I've found: they don't command the elemental at all, they persuade it that the bracer is its own body, and it obeys the bracer as you obey your own hand. Elegant and monstrous, and I wish I'd thought of it first." } },
       choices = {
-        { text = "Monstrous. Some secrets should stay with them.", next = "BACK", reply = "Spoken like a priest. I'll take your squeamishness under advisement and ignore it entirely.", fx = { align = { light = 1 } } },
+        { text = "Monstrous. Some secrets should stay with them.", next = "BACK", reply = "How very priestly of you. I'll take your squeamishness under advisement and ignore it entirely.", fx = { align = { light = 1 } } },
         { text = "Elegant. I want to learn it too.", next = "BACK", reply = "Then fetch me more bracers, and we'll learn it together, though I'll be taking the credit.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me ask you about something else, Magus.", next = "BACK" },
       },
@@ -104,7 +104,7 @@ P:NPC {
         { id = "da_default", text = "Have you any notion what lies under that dome? No other place on Azeroth holds such knowledge of the arcane, and the wizards have hoarded it for years. Archimonde flattened their city like a child's toy, and still they rebuilt it on the Dark Lady's very doorstep." },
       },
       choices = {
-        { text = "Why did they build the dome?", next = "dalaran_dome" },
+        { text = "What was the dome built for?", next = "dalaran_dome" },
         { text = "Let's speak of something else, Magus.", next = "BACK" },
       },
     },
@@ -313,7 +313,7 @@ P:NPC {
           text = "Alliance, in the Mill? I'd keep moving, if I were you, and I'd keep moving quickly." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've bracers to sort." },
+        { id = "h_again", text = "The bracers can sort themselves a moment." },
         { id = "h_again2", text = "I've time, if not much else, since the Magus pays in promises and the odd stale biscuit." },
       },
       choices = {

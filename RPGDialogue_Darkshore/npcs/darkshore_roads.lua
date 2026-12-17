@@ -55,7 +55,7 @@ P:NPC {
         { text = "What was the Tower of Althalaxx, before the warlocks came?", next = "ba_tower" },
         { text = "Who are these warlocks?", next = "cult" },
         { text = "A night elf serving a human paladin?", next = "delgren" },
-        { text = "Why not go back to Auberdine and report?", next = "stay" },
+        { text = "Shouldn't you head back to Auberdine and report?", next = "stay" },
         { text = "What does the Light mean to you?", next = "light" },
         { text = "What did the parchments say?", next = "parchment", when = { questDone = TODO_QUEST("The Tower of Althalaxx") } },
         { text = "What do you do on the long nights of watching?", next = "w_nights" },
@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Althalaxx study?", next = "ba_to_study" },
-        { text = "Why didn't anyone tear it down?", next = "ba_to_down" },
+        { text = "Nobody ever thought to tear it down?", next = "ba_to_down" },
         { text = "Pull it down, stone by stone, once the cult is gone.", next = "ba_to_raze", fx = { align = { order = 1 } } },
         { text = "Cleanse it and keep it. Old places can be redeemed.", next = "ba_to_keep", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -138,8 +138,8 @@ P:NPC {
     delgren_mind = {
       lines = { { id = "dm_default", text = "Some of the elder ones think I've forgotten Elune, and they say so, usually when I'm in earshot. I haven't forgotten her at all, but Delgren speaks to me as an equal, and the elders never once have." } },
       choices = {
-        { text = "Good teachers earn loyalty. You chose well.", next = "BACK", reply = "They do, and I would choose him again a hundred times. He taught me more in one season than my elders did in a century.", fx = { align = { honor = 1 } } },
-        { text = "Your elders have a point. Remember who you are.", next = "BACK", reply = "They do, I suppose, and I have never truly forgotten. But my elders never sat up with me through a fever, and he did.", fx = { align = { honor = -1 } } },
+        { text = "Good teachers earn loyalty. You chose well.", next = "BACK", reply = "I would choose him again a hundred times. He taught me more in one season than my elders did in a century.", fx = { align = { honor = 1 } } },
+        { text = "Your elders have a point. Remember who you are.", next = "BACK", reply = "I suppose, and I have never truly forgotten. But my elders never sat up with me through a fever, and he did.", fx = { align = { honor = -1 } } },
       },
     },
 
@@ -172,7 +172,7 @@ P:NPC {
     light_learn = {
       lines = { { id = "ll_default", text = "Not spells, because he says the Light isn't a trick you learn. He taught me to pray as his order does, for strength and not for victory, and to face what I fear because the Light walks there too. Now I say his words on the tower at night, and the dark doesn't press as close." } },
       choices = {
-        { text = "Strength, not victory. That's a soldier's prayer.", next = "BACK", reply = "It is, and I've been a soldier long enough to know how rare it is. Most of us pray to win, and then blame the goddess when we don't.", fx = { align = { light = 1, honor = 1 } } },
+        { text = "Strength, not victory. That's a soldier's prayer.", next = "BACK", reply = "I've been a soldier long enough to know how rare that prayer is. Most of us pray to win, and then blame the goddess when we don't.", fx = { align = { light = 1, honor = 1 } } },
         { text = "Victory is the only prayer worth answering.", next = "BACK", reply = "Then we'd be praying to different things, {class}, and I suspect yours answers less often. Delgren says the Light never promised anyone a win.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -190,7 +190,7 @@ P:NPC {
       lines = { { id = "ld_default", text = "He said the Light doesn't ask what race you are, only what you're willing to stand for. Then he laughed and said his order would have to write a new rule, because no night elf had ever asked before. I think he was only half joking, and I was already wondering if I'd ask." } },
       choices = {
         { text = "Then ask him. You've earned the right.", next = "BACK", reply = "Perhaps I will, once the tower is quiet. I'd want to be worth his trouble before I put it to him.", fx = { align = { light = 1, order = -1 } } },
-        { text = "Take it slowly. A vow like that is forever.", next = "BACK", reply = "It is, and our forever is longer than his. That's the part that keeps me awake, more than the warlocks do.", fx = { align = { order = 1 } } },
+        { text = "Take it slowly. A vow like that is forever.", next = "BACK", reply = "And our forever is longer than his. That's the part that keeps me awake, more than the warlocks do.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -315,7 +315,7 @@ P:NPC {
       lines = { { id = "pi_default", text = "Some days I do, because plenty of them were only servants and scribes who never chose anything. Other days I remember what Azshara's court did to the rest of us and I can't find much pity at all." } },
       choices = {
         { text = "Servants or not, they shared the blame.", next = "BACK", reply = "Perhaps they did, and the Sentinels would agree with you. Still, I cannot help pitying the scribes.", fx = { align = { light = -1 }, learn = { "highborne" } } },
-        { text = "The dead deserve rest, whatever they did.", next = "BACK", reply = "They do, I suppose, though the ruins will not let them have it. Some nights I hear them weeping from the road.", fx = { align = { light = 1 }, learn = { "highborne" } } },
+        { text = "The dead deserve rest, whatever they did.", next = "BACK", reply = "I suppose, though the ruins will not let them have it. Some nights I hear them weeping from the road.", fx = { align = { light = 1 }, learn = { "highborne" } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -330,8 +330,8 @@ P:NPC {
     spirits_run = {
       lines = { { id = "sr_default", text = "A dead Sentinel guards nothing, {class}, and I've a road to watch. If you think yourself braver, the ruins are just east of here and they'll be glad of the company." } },
       choices = {
-        { text = "Courage means standing your ground.", next = "BACK", reply = "It does, and I will stand mine, but on this road and not in those ruins. Someone has to warn the travellers.", fx = { align = { honor = 1 } } },
-        { text = "You're right. Living to fight again is smarter.", next = "BACK", reply = "It is, and I am glad you understand. My sisters already have too many names to sing at the shrine.", fx = { align = { honor = -1 } } },
+        { text = "Courage means standing your ground.", next = "BACK", reply = "I will stand mine, but on this road and not in those ruins. Someone has to warn the travellers.", fx = { align = { honor = 1 } } },
+        { text = "You're right. Living to fight again is smarter.", next = "BACK", reply = "My sisters already have too many names to sing at the shrine. I am glad you understand.", fx = { align = { honor = -1 } } },
       },
     },
 
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "Who taught you to think so little of them?", next = "young_why" },
         { text = "Children grow up. Give them a few centuries.", next = "BACK", reply = "They don't have a few centuries, which is rather my point. Each generation starts again from nothing and makes the same mistakes a little louder.", fx = { align = { order = 1 } } },
-        { text = "You're right. They break whatever they touch.", next = "BACK", reply = "They do, and then they write a ballad about how sorry they are. Remember that when one of them offers to carry something precious for you.", fx = { align = { order = -1 } } },
+        { text = "You're right. They break whatever they touch.", next = "BACK", reply = "Then they write a ballad about how sorry they are. Remember that when one of them offers to carry something precious for you.", fx = { align = { order = -1 } } },
       },
     },
     young_why = {
@@ -382,7 +382,7 @@ P:NPC {
 
     xyoung = {
       lines = {
-        { id = "xy_default", text = "I do, and I'll not pretend otherwise; to me you look like a child who has wandered into a shrine with mud on its boots. You may be a perfectly good child, but you'll be dead before the moss grows back over your footprints." },
+        { id = "xy_default", text = "I'll not pretend otherwise; to me you look like a child who has wandered into a shrine with mud on its boots. You may be a perfectly good child, but you'll be dead before the moss grows back over your footprints." },
       },
       choices = {
         { text = "Short lives still count. Judge me by what I do.", next = "xyoung_deeds", fx = { affinity = 1, align = { honor = 1 } } },
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "We needed them at Hyjal, and we'll need them again.", next = "BACK", reply = "Perhaps we will, and I'll fight beside them when we do. Needing a thing and admiring it are not the same, though.", fx = { align = { honor = 1 } } },
-        { text = "Let them come and go. Our memory outlasts their mistakes.", next = "BACK", reply = "It does, and that's both our strength and our burden. Someone has to remember what they broke.", fx = { align = { honor = -1 } } },
+        { text = "Let them come and go. Our memory outlasts their mistakes.", next = "BACK", reply = "Both our strength and our burden. Someone has to remember what they broke.", fx = { align = { honor = -1 } } },
         { text = "And the Highborne, Tysha? Were they children too?", next = "xnelf_high" },
       },
     },

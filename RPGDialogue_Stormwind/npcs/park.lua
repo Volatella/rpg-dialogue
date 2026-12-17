@@ -161,7 +161,7 @@ P:NPC {
       choices = {
         { text = "You don't care for mages, do you, Sheldras?", next = "prej", when = { prejudiced = true } },
         { text = "Train me, Sheldras.", next = "BUSINESS", when = { class = "DRUID" } },
-        { text = "Why live in a human city?", next = "city" },
+        { text = "Doesn't a human city feel strange to you?", next = "city" },
         { text = "I'm not sure I understand balance.", next = "balance" },
         { text = "Is there a sacred place for druids, Sheldras?", next = "moonglade" },
         { text = "Your Elune must differ from our Light.", next = "light", when = { class = "PRIEST" } },
@@ -174,7 +174,7 @@ P:NPC {
         { text = "Do you mind a hunter's beast in your Park?", next = "hunter", when = { class = "HUNTER" } },
         { text = "The city's other teachers must seem strange to you.", next = "others" },
         { text = "Humans planted these trees for you, didn't they?", next = "human", when = { race = "Human" } },
-        { text = "Why do the trees shy from the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Is it true the trees shy from the arcane?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Can a warrior find balance, Sheldras?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do you fear what walks at my heel, Sheldras?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Should a paladin's Light ever rest, Sheldras?", next = "xapala", when = { class = "PALADIN" } },
@@ -242,7 +242,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_stone", text = "Not to the forest, though it matters to some in the Enclave, who think a druid taught among stones has learned the lessons backwards. I think a druid raised among walls learns that nature is everywhere, and a druid raised among trees sometimes forgets it." } },
       choices = {
-        { text = "Stone or tree, the balance is the same.", next = "BACK", reply = "It is, and you'll find that the old druids in Moonglade agree with you, even if the young ones in Darnassus don't.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Stone or tree, the balance is the same.", next = "BACK", reply = "The old druids in Moonglade would agree with you, even if the young ones in Darnassus don't.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll go to Darnassus and learn it properly.", next = "BACK", reply = "Go, and give Mathrengyl my greetings. Come back and tell me if the Enclave taught you anything I didn't.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Sheldras?", next = "BACK" },
       },
@@ -435,7 +435,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "It does, which is exactly why I want Dalaran's garden, because mana seeps into the soil and the roots drink it like rain. The Mage Quarter's own window boxes grow stranger every year, and nobody there has noticed but me." } },
+      lines = { { id = "xmage_default", text = "Very much, which is exactly why I want Dalaran's garden, because mana seeps into the soil and the roots drink it like rain. The Mage Quarter's own window boxes grow stranger every year, and nobody there has noticed but me." } },
       choices = {
         { text = "Magic shouldn't seep into living things. It's unnatural.", next = "BACK", reply = "You sound like a Sentinel, and they are not wrong. But the roots do not ask permission, and nor will I.", fx = { align = { light = 1 } } },
         { text = "Stranger is often stronger, Shylamiir. Let it grow.", next = "BACK", reply = "That is exactly what I think, and it is why the Circle frowns at me. Thank you for being on my side.", fx = { align = { light = -1 } } },
@@ -508,7 +508,7 @@ P:NPC {
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { profession = "Herbalism" } },
         { text = "Not much wild can grow in a park like this.", next = "grows" },
-        { text = "Why do you want Dalaran's plants?", next = "dalaran", when = { any = { { questActive = TODO_QUEST("A Green Sample") }, { questDone = TODO_QUEST("A Green Sample") }, { heardLine = "shylamiir.h_sample" } } } },
+        { text = "What do you hope to learn from Dalaran's plants?", next = "dalaran", when = { any = { { questActive = TODO_QUEST("A Green Sample") }, { questDone = TODO_QUEST("A Green Sample") }, { heardLine = "shylamiir.h_sample" } } } },
         { text = "Peacebloom seems fussy about where it grows.", next = "peacebloom", when = { class = "PRIEST" } },
         { text = "I'd think magic changes how your plants grow.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What would a herbalist want from a rogue?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

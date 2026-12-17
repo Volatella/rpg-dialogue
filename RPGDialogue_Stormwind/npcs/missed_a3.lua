@@ -236,7 +236,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, quick, I've got to run after William!" },
       },
       choices = {
-        { text = "Why did he take your doll?", next = "why" },
+        { text = "What made him take your doll?", next = "why" },
         { text = "What will you do when you catch him?", next = "catch" },
         { text = "Tell me about Betsy.", next = "betsy" },
         { text = "Who taught you to run so fast?", next = "x_fast" },
@@ -399,7 +399,7 @@ P:NPC {
     north = {
       lines = { { id = "n_default", text = "Lakeshire is holding with a garrison half the size it needs, and Stonewatch Keep has already fallen to them. Beyond that lie the Burning Steppes and Blackrock Mountain itself, and nobody I've sent that far has brought back a comforting report.", fx = { learn = { "blackrock" } } } },
       choices = {
-        { text = "Why not send more troops?", next = "troops" },
+        { text = "Surely the crown could spare more troops?", next = "troops" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -446,7 +446,7 @@ P:NPC {
     },
     x_stance = {
       lines = {
-        { id = "x_stance_l0", text = "You'll find that sentiment welcome in barracks and unwelcome in the House of Nobles. I serve the crown, and I will not speak against its council in a public square." },
+        { id = "x_stance_l0", text = "That sentiment is welcome in barracks and unwelcome in the House of Nobles. I serve the crown, and I will not speak against its council in a public square." },
       },
       choices = {
         { text = "The nobles are starving the army. Someone must say it.", next = "BACK", reply = "Someone may. Not an officer in uniform, at a city gate.", fx = { align = { order = -1 } } },
@@ -729,7 +729,7 @@ P:NPC {
         { id = "jnh_default", narr = "She pulls up a blade of grass and winds it round her finger.", text = "My mother keeps a candle shop in the Trade District, and she's terribly proud, though she tells everyone I'm training to be a court mage, which I'm not. My father would rather I'd stayed home and learned the wicks, because he says a candle never set fire to anyone's eyebrows. That isn't even true, since he's singed his own twice." },
       },
       choices = {
-        { text = "Why does your mother say court mage?", next = "jn_ho_court" },
+        { text = "Court mage? Is that what your mother calls it?", next = "jn_ho_court" },
         { text = "Do you ever help in the shop?", next = "jn_ho_shop" },
         { text = "Your parents' wishes should count for something.", next = "jn_ho_duty", fx = { align = { order = 1 } } },
         { text = "Your gift is yours. Follow it wherever it leads.", next = "jn_ho_free", fx = { align = { order = -1 } } },
@@ -758,9 +758,9 @@ P:NPC {
       },
     },
     jn_ho_free = {
-      lines = { { id = "jnhf_default", text = "Oh, I like you. Suzanne says the same, only more quietly, in case her own mother hears. I'm going to be the first in our family to make something nobody's made before, and then they'll have to put it in the shop window." } },
+      lines = { { id = "jnhf_default", text = "Oh, I like you. Most people only say that quietly, in case somebody's mother hears. I'm going to be the first in our family to make something nobody's made before, and then they'll have to put it in the shop window." } },
       choices = {
-        { text = "I'd buy a candle from that window.", next = "BACK", reply = "You'll have the first one free, and I'll light it myself, very carefully.", fx = { affinity = 1 } },
+        { text = "I'd buy a candle from that window.", next = "BACK", reply = "The first one's yours for free, then, and I'll light it myself, very carefully.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -788,7 +788,7 @@ P:NPC {
       lines = { { id = "w_default", text = "I say it should let you breathe under water, because think of the canals and the harbor and everything nobody's looked at down there. Lisan wants it to make a person taller, and Suzanne wants whatever we'll get into the least trouble for." } },
       choices = {
         { text = "Alchemists already brew a water-breathing draught.", next = "known", when = { profession = "Alchemy" } },
-        { text = "Why does Lisan want to be taller?", next = "taller" },
+        { text = "Lisan wants to be taller? Whatever for?", next = "taller" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -828,7 +828,7 @@ P:NPC {
     },
     x_name3 = {
       lines = {
-        { id = "x_name3_l0", text = "It is, and I'm going to put her name on it anyway, in big letters, and she'll have to live with it. Don't tell her." },
+        { id = "x_name3_l0", text = "Too generous, and I'm going to put her name on it anyway, in big letters, and she'll have to live with it. Don't tell her." },
       },
       choices = {
         { text = "Your secret's safe. Something else.", next = "BACK", fx = { affinity = 1 } },

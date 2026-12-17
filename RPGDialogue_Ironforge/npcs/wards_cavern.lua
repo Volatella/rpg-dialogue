@@ -96,7 +96,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Now an' again, when a hunter's companion comes back hurt an' the hunter cannae bear tae watch. I'll take any healin' I can get for them, for they didnae choose tae fight, an' they deserve mendin' as much as any dwarf." } },
       choices = {
         { text = "Every creature deserves healing. I'll help when I can.", next = "BACK", reply = "Bless ye, for that's all I ask, an' the beasts will know who healed them long after their hunters have forgotten.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Beasts heal on their own. Save prayers for dwarves.", next = "BACK", reply = "They do, slowly, an' it hurts them all the while, so I'll take a prayer for a wolf if ye've one tae spare, whatever ye think.", fx = { align = { light = -1 } } },
+        { text = "Beasts heal on their own. Save prayers for dwarves.", next = "BACK", reply = "Slowly, an' it hurts them all the while, so I'll take a prayer for a wolf if ye've one tae spare, whatever ye think.", fx = { align = { light = -1 } } },
         { text = "Show me the stables, Ulbrek.", next = "BACK" },
       },
     },
@@ -146,7 +146,7 @@ P:NPC {
         { text = "The animals must miss their hunters.", next = "miss" },
         { text = "Where can I find a ram to ride?", next = "rams" },
         { text = "Do the beasts really remember a mage's fire?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why do the beasts hate what follows me so, Ulbrek?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Do your beasts truly hate what follows me, Ulbrek?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do the beasts here take kindly to warriors, Ulbrek?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "How do you care for the beasts we leave, Ulbrek?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you ever need a priest for the beasts, Ulbrek?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -267,7 +267,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn the crossbow properly, from the start.", next = "BACK", reply = "Splendid, from the start is the only way, and you'll thank me when your powder's damp and mine's not needed at all.", fx = { align = { order = 1 } } },
-        { text = "I'll stick to my rifle. Noise has its uses.", next = "BACK", reply = "It does, I suppose, mostly for telling the trolls exactly where you are, but every hunter to their own taste.", fx = { align = { order = -1 } } },
+        { text = "I'll stick to my rifle. Noise has its uses.", next = "BACK", reply = "Mostly for telling the trolls exactly where you are, but every hunter to their own taste.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -288,7 +288,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn it, and fight beside my servant, not behind it.", next = "BACK", reply = "Splendid, and your servant will thank you for it, assuming they thank anyone, which I doubt, but you'll be alive to wonder.", fx = { align = { honor = 1 } } },
-        { text = "My servant does the fighting. That's what it's for.", next = "BACK", reply = "It is, until the day it isn't there, and then you'll wish you'd spent an afternoon on my range learning the pointy end.", fx = { align = { honor = -1 } } },
+        { text = "My servant does the fighting. That's what it's for.", next = "BACK", reply = "Until the day it isn't there, and then you'll wish you'd spent an afternoon on my range learning the pointy end.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -331,7 +331,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like some weapon training.", next = "BUSINESS" },
-        { text = "Why those weapons in particular?", next = "why" },
+        { text = "How did you settle on those weapons to teach?", next = "why" },
         { text = "Who teaches the other weapons?", next = "others" },
         { text = "A dagger seems a coward's weapon to me.", next = "coward" },
         { text = "Why would a mage want to learn daggers?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -385,7 +385,7 @@ P:NPC {
       },
       choices = {
         { text = "A fight should be won face to face.", next = "BACK", reply = "Face to face is very brave, and very tall, and I'm neither, so I'll leave that to you and keep my daggers where they work best.", fx = { align = { honor = 1 }, affinity = -1 } },
-        { text = "Winning is all that matters.", next = "BACK", reply = "Spoken like one of my best students, and I'll teach you everything I know, so long as you don't use it on anyone in this city.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Winning is all that matters.", next = "BACK", reply = "Oh, you'd be one of my best students, and I'll teach you everything I know, so long as you don't use it on anyone in this city.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Point taken. Something else.", next = "BACK" },
       },
     },
@@ -537,10 +537,10 @@ P:NPC {
         { text = "I learned my trade picking pockets on the canals.", next = "k_canal", when = { origin = "human_canal_pickpocket" } },
         { text = "Why would rogues pay for a mage who keeps secrets?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do your lot and mine share the Forlorn Cavern peacefully?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why should a warrior keep a purse close down here?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Is my purse at risk down here?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "How does a hunter's beast give me away, Ormyr?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your rogues ever need a priest's help, Ormyr?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Why shouldn't a paladin report what you teach down here, Ormyr?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Do the guards know what you teach down here, Ormyr?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Is there honour in a druid's stealth, Ormyr?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Could a rogue and a shaman ever work together, Ormyr?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll be on my way.", next = "END" },
@@ -559,7 +559,7 @@ P:NPC {
         { id = "go_default", text = "Patience, mostly, an' knowing when no' to strike. Any fool can stab a man, but a rogue picks the moment, an' half the time the moment never comes, an' ye walk away an' nobody knew ye were there." },
       },
       choices = {
-        { text = "A blade in the back is still a blade in the back.", next = "BACK", reply = "It is, an' I'll no' pretend otherwise, but it's a blade in the back that didnae have tae be a war, an' that's worth somethin'.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "A blade in the back is still a blade in the back.", next = "BACK", reply = "I'll no' pretend otherwise, but it's a blade in the back that didnae have tae be a war, an' that's worth somethin'.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "The one who strikes first lives longest.", next = "BACK", reply = "Sometimes, aye, but the one who strikes at the right moment lives longest of all, an' that's what I teach in this cavern.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
@@ -631,7 +631,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Every day, an' I've half a mind tae ask ye tae call some up for me. There's an old dwarf tale that the mountain once had rivers runnin' through its halls, before the forges dried them out. I've no idea if it's true, but I'd give my best rod tae fish one." } },
       choices = {
         { text = "A fisherman should throw back the young ones, to keep the waters full.", next = "BACK", reply = "Aye, my grandda taught me that. Keep every fish ye catch an' the lakes o' Dun Morogh would be empty in a generation.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Keep every fish you catch. The lake will always have more.", next = "BACK", reply = "Folk said the same about Loch Modan, an' now the old-timers complain about the size o' the trout.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Keep every fish you catch. The lake will always have more.", next = "BACK", reply = "Loch Modan's fishers believed that, an' now the old-timers there complain about the size o' the trout.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The forges matter more. The rivers can stay outside.", next = "BACK", reply = "Fair enough, an' the forges have earned their place, but I'd still give a great deal tae hear a river runnin' through the Commons.", fx = { align = { order = 1 } } },
         { text = "The mountain should have its rivers back, Grimnur.", next = "BACK", reply = "I'll drink tae the day it does! Though I suspect the King would have a word or two about the forges.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -742,7 +742,7 @@ P:NPC {
         { text = "Where do I learn beyond what you teach?", next = "beyond" },
         { text = "Fishing hardly seems worth learning.", next = "why" },
         { text = "A rogue could learn something from fishing, I'd think.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why would a mage freeze the water to fish?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Is it true mages freeze the water to fish?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do folk in my line of work really fish, Grimnur?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Why would a warrior thank you for fishing lessons?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do hunters really take to fishing easily, Grimnur?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -934,7 +934,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Could you tell me whether fish like a ticking lure? My mechanical ones catch more gnomes than fish." },
       },
       again = {
-        { id = "h_again", text = "Anything else? Ask away, and I'll keep winding this reel; I'm trying to get the drag down to a perfect three turns." },
+        { id = "h_again", text = "Ask away, and I'll keep winding this reel; I'm trying to get the drag down to a perfect three turns." },
         { id = "h_again2", text = "Lures are my favourite, and I'll tell you more about them than you wanted." },
       },
       choices = {
@@ -942,7 +942,7 @@ P:NPC {
         { text = "What do you tinker with?", next = "tinker" },
         { text = "A gnome selling fishing rods is an unusual sight.", next = "how" },
         { text = "What's Grimnur like to work for?", next = "grimnur" },
-        { text = "Why would a rogue need a fishing line that doesn't squeak?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Who buys your quiet fishing lines?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Would an arcane lure really attract more fish?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Why won't you make green-glowing lures, Tansy?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Could your line really hold an ogre, Tansy?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

@@ -154,7 +154,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, and they always have. In Ashenvale the Warsong cut deeper every season, and a hunter who reads the forest can find their scouts before they find us; Shandris Feathermoon would tell you the same, and more sharply." },
+        { id = "xhuntcl_default", text = "They always have. In Ashenvale the Warsong cut deeper every season, and a hunter who reads the forest can find their scouts before they find us; Shandris Feathermoon would tell you the same, and more sharply." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and they always have, for a hunter who reads the forest can find the Warsong scouts before they find us. Your {pet} watches me as the Sentinels' nightsabers do, calmly and missing nothing, so keep it close." },
       },
       choices = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "Magic is a tool, High Priestess. Pride was their sin.", next = "BACK", reply = "Pride was their sin, mage, and magic was the blade it held. I pray you never learn the difference the way they did.", fx = { align = { order = -1 } } },
-        { text = "Your caution is earned. Some power should stay sealed.", next = "BACK", reply = "It is, and I am glad to hear you say so, for some of my own people have forgotten. Guard what you know as carefully as what you do not.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Your caution is earned. Some power should stay sealed.", next = "BACK", reply = "I am glad to hear you say so, for some of my own people have forgotten. Guard what you know as carefully as what you do not.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "What became of the Highborne who survived?", next = "mage_t2" },
       },
     },
@@ -268,7 +268,7 @@ P:NPC {
     },
     dd_ashenvale = {
       lines = {
-        { id = "dda_default", text = "They are, and I know it better than any council in this city. The orcs cut our trees at Warsong, the satyrs foul the groves, and Raene holds Astranaar with fewer Sentinels than she asks for, because I have fewer to send than I would wish." },
+        { id = "dda_default", text = "Harder than any council in this city understands. The orcs cut our trees at Warsong, the satyrs foul the groves, and Raene holds Astranaar with fewer Sentinels than she asks for, because I have fewer to send than I would wish." },
       },
       choices = {
         { text = "Then strike the orcs hard and drive them out.", next = "BACK", reply = "If it comes to war, we will not flinch from it. But I will not spend my daughters' lives where patience may yet serve, and Raene knows that.", fx = { align = { light = -1 } } },
@@ -374,7 +374,7 @@ P:NPC {
         { id = "tys_default", narr = "Something softer passes over her face, and she lowers her glaive a little.", text = "Shandris was an orphan of the Sundering, a child alone in a burning world, and I found her and would not leave her. She is a general now, holding Feathermoon Stronghold off the coast of Feralas, and I am prouder of her than of any battle I have won." },
       },
       choices = {
-        { text = "Why send her so far from Teldrassil?", next = "ty_sh_far" },
+        { text = "What keeps her so far from Teldrassil?", next = "ty_sh_far" },
         { text = "What was she like as a child?", next = "ty_sh_child" },
         { text = "You were right to keep her close to the fight.", next = "ty_sh_fight", fx = { align = { honor = 1 } } },
         { text = "A mother should keep her child out of harm's way.", next = "ty_sh_safe", fx = { align = { honor = -1 } } },
@@ -481,7 +481,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my eyes open.", next = "BACK", reply = "Keep them open, then, and keep your counsel close. There are some in my own city I would not have hear it first.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'll bring it to whoever can use it best, High Priestess.", next = "BACK", reply = "Whoever can use it best may not be whoever loves him most. Come to me first, and let me be the judge of that.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Why trust a stranger with that?", next = "done_trust" },
+        { text = "You'd trust a stranger with that?", next = "done_trust" },
       },
     },
     done_trust = {
@@ -638,7 +638,7 @@ P:NPC {
     barrow_vigil = {
       narr = "Her voice drops low enough that the priestesses tending the moonwell do not turn their heads.",
       lines = {
-        { id = "bv_default", text = "I do, when the Sentinels' reports are done and no one waits on my word. I sit beside him and tell him what his people did that day, and I never tell him that I am tired, because I will not have him wake to hear that I wavered." },
+        { id = "bv_default", text = "When the Sentinels' reports are done and no one waits on my word. I sit beside him and tell him what his people did that day, and I never tell him that I am tired, because I will not have him wake to hear that I wavered." },
         { id = "bv_priest", when = { class = "PRIEST" },
           text = "You have sat beside the sleeping and the dying, priest, so you know the vigil I mean. I keep it at his barrow and tell him what our people did that day, but never that I am tired, because I will not have him wake to hear that I wavered." },
       },
@@ -747,7 +747,7 @@ P:NPC {
       },
       choices = {
         { text = "You did what you believed was right.", next = "ne_old", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "It was a costly mistake, High Priestess.", next = "ne_old", reply = "It was, and I will not hear anyone say it more harshly than I have said it to myself.", fx = { trait = { stern = 1 } } },
+        { text = "It was a costly mistake, High Priestess.", next = "ne_old", reply = "No one will say it more harshly than I have said it to myself.", fx = { trait = { stern = 1 } } },
       },
     },
     ne_sunder = {
@@ -756,7 +756,7 @@ P:NPC {
         { id = "nes_default", text = "For her pride, and for the pride of everyone who loved her and looked away. When Malfurion broke the portal, the Well tore itself apart and the sea came in over everything, and those of us who lived stood on the slopes of Hyjal and watched our whole world go under." },
       },
       choices = {
-        { text = "Then pride is the enemy we must watch for most.", next = "ne_old", reply = "It is, and it has a hundred faces, and one of them is always our own. I am glad you see it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then pride is the enemy we must watch for most.", next = "ne_old", reply = "And it has a hundred faces, and one of them is always our own. I am glad you see it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Azshara's people chose her. They earned the sea.", next = "ne_old", reply = "Some did, and some only kept their heads down because they had children. I buried enough of both to stop judging them.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
         { text = "What did you do, after?", next = "ne_after" },
       },
@@ -874,7 +874,7 @@ P:NPC {
       { id = "am_rival", when = { grudge = "rival" }, text = "Choose where your loyalty lies. My Sentinels will know it when you do." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a sword with no hand to guide it, and swords like that cut whoever stands closest." },
+      { id = "sp1", text = "A sword with no hand to guide it cuts whoever stands closest, and that is what you have become." },
       { id = "sp_prejud", when = { grudge = "prejudice" }, text = "I think that if the Legion returns, you will be standing at its gate and holding it open." },
     },
     _gated = {
@@ -1138,7 +1138,7 @@ P:NPC {
       },
       choices = {
         { text = "You grew it without the dragons' blessing. You're no purer.", next = "mage_f2", fx = { align = { order = -1 }, affinity = -2 } },
-        { text = "Then the tree is the Circle's to tend.", next = "BACK", reply = "It is, and has been since before your people could build a fire. I am glad to hear you say it, mage.", fx = { align = { order = 1 } } },
+        { text = "Then the tree is the Circle's to tend.", next = "BACK", reply = "Since before your people could build a fire. I am glad to hear you say it, mage.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1259,7 +1259,7 @@ P:NPC {
       choices = {
         { text = "The timberlings were sick, Arch Druid. Rellian is right to worry.", next = "dd_tumors", when = { questDone = TODO_QUEST("Tumors") } },
         { text = "You think my magic is dangerous, Arch Druid.", next = "prej", when = { prejudiced = true } },
-        { text = "Why did you grow Teldrassil?", next = "tree" },
+        { text = "Tell me how Teldrassil came to be grown.", next = "tree" },
         { text = "Moonglade seems to go its own way.", next = "moonglade" },
         { text = "How do you and the High Priestess get along?", next = "priestess" },
         { text = "You must have known Malfurion well.", next = "malf" },
@@ -1400,7 +1400,7 @@ P:NPC {
       lines = { { id = "dr_malf", text = "Shan'do Stormrage sleeps in the barrow dens of Moonglade and walks the Dream on business older than this tree, so do not imagine it is my place to wake him. While he sleeps, someone must decide for our people, and the Circle chose me, whatever the Temple whispers." } },
       choices = {
         { text = "The Circle chose well. Someone must lead while he dreams.", next = "BACK", reply = "At last, someone on these terraces who says it plainly. Say it in the Temple, too, if you have the nerve.", fx = { affinity = 2, align = { order = 1 }, opinion = { druids = "balance" } } },
-        { text = "He should be woken. The Circle needs its true teacher.", next = "BACK", reply = "Spoken like the High Priestess, and as foolishly. Do you think Malfurion sleeps for his own comfort?", fx = { affinity = -2, align = { order = -1 }, opinion = { druids = "wary" } } },
+        { text = "He should be woken. The Circle needs its true teacher.", next = "BACK", reply = "You sound like the High Priestess, and as foolish. Do you think Malfurion sleeps for his own comfort?", fx = { affinity = -2, align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "Do you miss him, Arch Druid?", next = "d_malf2" },
       },
     },
@@ -1610,7 +1610,7 @@ P:NPC {
       { id = "am_prejud", when = { grudge = "prejudice" }, text = "Renounce the arcane. You will not, of course, and so we have nothing to discuss." },
     },
     spite = {
-      { id = "sp1", text = "I think you are a short-lived meddler who will be forgotten before my tree has grown another ring." },
+      { id = "sp1", text = "My tree will grow another ring, and by then you will be forgotten, short-lived meddler that you are." },
       { id = "sp_prejud", when = { grudge = "prejudice" }, text = "I think you are the Highborne all over again, and I only hope I am not here to watch your folly ruin another world." },
     },
     _gated = {
@@ -1751,7 +1751,7 @@ P:NPC {
       },
       choices = {
         { text = "Humans must learn restraint with magic before it ruins them.", next = "BACK",
-          reply = "That is my hope, and I fear my people once said the same of ourselves, far too late.",
+          reply = "That is my hope, though my people learned it far too late, and paid with a continent.",
           fx = { align = { light = 1 }, opinion = { humans = "distrust" } } },
         { text = "Humans also stood with you at Hyjal. That matters more.", next = "BACK",
           reply = "It does matter, and I will not forget it. I only wish their courage were matched by their patience.",
@@ -2015,7 +2015,7 @@ P:NPC {
         { text = "Teldrassil doesn't feel like Nordrassil did.", next = "ne_trees", when = { race = "NightElf" } },
         { text = "My companion is no druid's form. Does the Circle mind?", next = "hunt_m", when = { class = "HUNTER", race = "NightElf" } },
         { text = "Thyn'tel wants to burn the Warsong lumber camps.", next = "restraint" },
-        { text = "Why are the Sentinels daughters and the druids sons?", next = "roles" },
+        { text = "How did the Sentinels come to be daughters, the druids sons?", next = "roles" },
         { text = "The old druids look at me oddly, being a woman.", next = "roles_f", when = { class = "DRUID", gender = "female" } },
         { text = "What do you make of humans, Mathrengyl?", next = "hu_view" },
         { text = "Do you think my people are like the Highborne, Mathrengyl?", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "mathrengyl_human_soft" } } },
@@ -2035,7 +2035,7 @@ P:NPC {
       choices = {
         { text = "Wrath, Moonfire and Rejuvenation. Which matters most?", next = "d_basics", when = { maxLevel = 19 } },
         { text = "Tell me about the bear's trial.", next = "d_bear", when = { minLevel = 10, maxLevel = 29 } },
-        { text = "Why must I learn a spell to reach Moonglade?", next = "d_glade", when = { minLevel = 10 } },
+        { text = "Must I really learn a spell to reach Moonglade?", next = "d_glade", when = { minLevel = 10 } },
         { text = "Auberdine's poison. What will it teach me?", next = "d_poison", when = { minLevel = 14, maxLevel = 39 } },
         { text = "The sea lion's shape. Is it truly a trial?", next = "d_sea", when = { minLevel = 16, maxLevel = 39 } },
         { text = "I'm ready for the cat, Mathrengyl.", next = "d_cat", when = { minLevel = 20, maxLevel = 39 } },
@@ -2053,7 +2053,7 @@ P:NPC {
       choices = {
         { text = "Then I'll heal first and strike when I must.", next = "d_road", reply = "Good, and the Sentinels you travel with will bless you for it, even if they never say so aloud.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The forest's anger serves me better than its patience.", next = "d_road", reply = "Then use it, but listen for the moment it stops being the forest's anger and becomes only yours.", fx = { align = { light = -1 } } },
-        { text = "Why does Moonfire belong to Elune and not Cenarius?", next = "d_basics2" },
+        { text = "Moonfire belongs to Elune, not Cenarius?", next = "d_basics2" },
       },
     },
     d_basics2 = {
@@ -2602,7 +2602,7 @@ P:NPC {
           when = { class = "PRIEST", ["not"] = { race = "NightElf" } } },
         { text = "I'm a long way from Gnomeregan, Priestess.", next = "gnome_a", when = { race = "Gnome" } },
         { text = "Is it strange for a rogue to come to the temple?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why are your people so wary of mages?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "What do your people hold against mages?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Can the Temple's pool do anything for a warrior's wounds?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Does Elune watch over hunters, Priestess?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Who comes to the Temple's pool most often, Priestess?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -2621,7 +2621,7 @@ P:NPC {
         { id = "e_default", text = "She is the light that doesn't burn. She doesn't ask us to be strong, only to keep shining a little in the dark. Even a little is enough." },
       },
       choices = {
-        { text = "That's beautiful.", next = "BACK", reply = "It is, little star, and it is yours to keep. Let it shine in you when the dark comes.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "That's beautiful.", next = "BACK", reply = "Yours to keep, little star. Let it shine in you when the dark comes.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Gentle light won't stop an orc's axe, Priestess.", next = "BACK", reply = "No, but it might stop the hand that swings it. Even a little light makes people think again.", fx = { align = { light = -1 } } },
         { text = "Is she only gentle, then?", next = "elune_war" },
       },
@@ -2653,7 +2653,7 @@ P:NPC {
     sathrah = {
       lines = { { id = "sa_default", text = "A great spider, beloved of Elune. She spun silver through the moonlight, and the dew on it healed the sick in this temple. Then she went mad." } },
       choices = {
-        { text = "Why did she go mad?", next = "sathrah_why" },
+        { text = "What drove her mad?", next = "sathrah_why" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2927,7 +2927,7 @@ P:NPC {
     priest_g = {
       lines = { { id = "pg_default", text = "Prayer and study aren't rivals. I pray for the patience to look closely, and then I look." } },
       choices = {
-        { text = "That's a good prayer.", next = "BACK", reply = "It is, and it works more often than not. Patience is the rarest thing in Darnassus, oddly enough.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's a good prayer.", next = "BACK", reply = "It works more often than not. Patience is the rarest thing in Darnassus, oddly enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd rather trust what I can see than pray for it.", next = "BACK", reply = "So would I, most days, and the Temple would not thank me for admitting it. But seeing takes patience, and patience takes prayer.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -3017,7 +3017,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r3 = {
-      lines = { { id = "op_r3_default", text = "You sound like a dwarf I served last spring, who said the same thing and then drank until he forgot it. I'll keep your worry and leave his ale bill where it was." } },
+      lines = { { id = "op_r3_default", text = "A dwarf I served last spring had that very worry, right up until he drank enough to forget it. I'll keep yours and leave his ale bill where it was." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r4 = {
@@ -3029,7 +3029,7 @@ P:NPC {
       lines = { { id = "xpt_saelienne_default", text = "More every season, now that the boats run from Auberdine, and most of them are terrified of the height for their first night and charmed by it by their third. I like having them; a tree this tall gets lonely when only the kaldorei sleep in it." } },
       choices = {
         { text = "Darnassus should stay your people's home. Outsiders can stay in Auberdine.", next = "BACK", reply = "Some would agree, and they mutter it when the boats come in. But the Temple was not built to be hidden from the world.", fx = { align = { order = 1 } } },
-        { text = "Open the city to everyone. It's better for it.", next = "BACK", reply = "It is, I think, and it is better for the guests as well. A city that welcomes no one has nothing to teach.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Open the city to everyone. It's better for it.", next = "BACK", reply = "Better for the guests as well, I think. A city that welcomes no one has nothing to teach.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -3047,7 +3047,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Some, and usually the ones back from Ashenvale or Darkshore, who'd rather sleep than see a priestess about it. I put them in the quiet rooms and keep the tea warm, and if you'd look in on them before you leave, I'd be grateful." } },
       choices = {
         { text = "I'll look in on them before I go.", next = "BACK", reply = "Thank you, and they will be grateful, whether they say so or not. The quiet room is at the end of the hall.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "If they won't see a priestess, that's their choice.", next = "BACK", reply = "It is, and I suppose I must respect it. Still, a priestess sitting at the next table rarely hurts anyone.", fx = { align = { light = -1 } } },
+        { text = "If they won't see a priestess, that's their choice.", next = "BACK", reply = "Their choice, and I suppose I must respect it. Still, a priestess sitting at the next table rarely hurts anyone.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3139,7 +3139,7 @@ P:NPC {
         { id = "ddt2_default", text = "Of course, because it's a city. Someone always says a newcomer is too loud or too quick with a blade, but I pour their juice and let it pass, and I'd advise you to do the same." },
       },
       choices = {
-        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Spoken like a guest I would be glad to keep. Go on, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
+        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Now there's a guest I would be glad to keep. Off you go, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Saelienne.", next = "BACK" },
       },
     },
@@ -3172,7 +3172,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and welcome. Please don't look down from the terrace, for my inn rocks gently with the World Tree, and I suspect your spirits will enjoy it more than your stomach." },
       },
       again = {
-        { id = "h_again", text = "Anything else? There's moonberry juice, if you're staying." },
+        { id = "h_again", text = "There's moonberry juice, if you're staying." },
       },
       choices = {
         { text = "What are they saying about me on the Terrace?", next = "dd_talk", when = { any = { { questDone = TODO_QUEST("The Absent Minded Prospector") }, { questDone = TODO_QUEST("The Branch of Cenarius") } } } },
@@ -3180,7 +3180,7 @@ P:NPC {
         { text = "Make this my home.", next = "BUSINESS" },
         { text = "How do outsiders find Darnassus?", next = "outsiders" },
         { text = "You must hear all the Terrace's talk from here.", next = "talk" },
-        { text = "Why would a rogue want the back window?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "What would a rogue want with the back window?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Are mages often trouble at your inn?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Is it safe to sleep unarmed up here, Saelienne?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "May my companion stay at the inn with me?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },

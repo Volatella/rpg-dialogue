@@ -104,7 +104,7 @@ P:NPC {
     hammer = {
       lines = { { id = "ha_default", text = "A cult that worships the Old Gods, the dark powers that slept beneath the world before any of our peoples walked it. They would wake those powers again, and they care nothing for who drowns when they do." } },
       choices = {
-        { text = "Why have they come to Ashenvale?", next = "hammer2" },
+        { text = "What draws them to Ashenvale?", next = "hammer2" },
         { text = "Cults rise and fall. This one will too.", next = "hammer_doubt" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -257,7 +257,7 @@ P:NPC {
     },
     x5_auber2 = {
       lines = {
-        { id = "x5_auber2_default", text = "It is, and I write as if it were. I don't send news so much as patterns, so that when the commanders read it they know which way the wind has been blowing, even if it has since turned." },
+        { id = "x5_auber2_default", text = "Always a season late, so I write as if it were. I don't send news so much as patterns, so that when the commanders read it they know which way the wind has been blowing, even if it has since turned." },
       },
       choices = {
         { text = "A patient way to fight a war.", next = "BACK", reply = "It's the only kind I'm suited for. Manados does the other kind, and does it well." },
@@ -295,7 +295,7 @@ P:NPC {
       lines = { { id = "th_default", text = "An Argent Guard, and the best scout I have, which is why I sent him into Blackfathom alone. That was my decision, and every day without a report I like it a little less." } },
       choices = {
         { text = "He knew the risks when he went.", next = "thaelrid2" },
-        { text = "Why not send a whole company after him?", next = "company" },
+        { text = "Surely the Dawn could send a whole company after him?", next = "company" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -435,7 +435,7 @@ P:NPC {
       choices = { { text = "From you, that's high praise. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xhunter = {
-      lines = { { id = "xhu_default", text = "They do, and hunters never tell me until the shoulder's worn through. The bowstring saws at the left bracer and the quiver strap at the right shoulder, so I double both for Jocaste's students without being asked. Come back before it frays, not after." } },
+      lines = { { id = "xhu_default", text = "Harder than anyone admits, and hunters never tell me until the shoulder's worn through. The bowstring saws at the left bracer and the quiver strap at the right shoulder, so I double both for Jocaste's students without being asked. Come back before it frays, not after." } },
       choices = { { text = "Before it frays. I'll try. Something else.", next = "BACK" } },
     },
     hello = {
@@ -470,7 +470,7 @@ P:NPC {
         { id = "ve_default", text = "A light vest, stitched so that it moves the way a body moves, with a pale finish that catches the moonlight. It's the first pattern I teach anyone who proves they can make plain goods well, because there's no use teaching fine work to clumsy hands." },
       },
       choices = {
-        { text = "Why make me fill your orders first?", next = "orders" },
+        { text = "You want your orders filled before you'll teach me?", next = "orders" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -485,7 +485,7 @@ P:NPC {
     orders2 = {
       lines = { { id = "o2_default", text = "Call it what you like. Every master on this Terrace learned the same way, carrying someone else's orders until they'd earned their own." } },
       choices = {
-        { text = "That's how a craft should pass down.", next = "BACK", reply = "It is, and it's how it'll pass to whoever you teach one day. Now, gloves first.", fx = { align = { order = 1 } } },
+        { text = "That's how a craft should pass down.", next = "BACK", reply = "And it's how it'll pass to whoever you teach one day. Now, gloves first.", fx = { align = { order = 1 } } },
         { text = "A craft should be shared, not bargained for.", next = "BACK", reply = "A fine thought from someone who isn't behind on eleven orders. Bring the gloves anyway.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -556,7 +556,7 @@ P:NPC {
   start = "hello",
   nodes = {
     terrace = {
-      lines = { { id = "tc_default", text = "I do, and they are my most faithful customers. Lotherias forgets to eat when her orders pile up, so I send a bowl to her bench, and Fyldan beside me sells the salt and spices I send my students to buy. Ainethil the alchemist complains that my smoke gets into her vials, and then asks what is in the pot." } },
+      lines = { { id = "tc_default", text = "Share it? I feed half of it. Lotherias forgets to eat when her orders pile up, so I send a bowl to her bench, and Fyldan beside me sells the salt and spices I send my students to buy. Ainethil the alchemist complains that my smoke gets into her vials, and then asks what is in the pot." } },
       choices = {
         { text = "Good cooking is patient work.", next = "BACK", reply = "It is. The terrace knows.", fx = { align = { order = 1 } } },
         { text = "Cooking is just throwing things in a pot.", next = "BACK", reply = "Then eat raw.", fx = { align = { order = -1 } } },
@@ -568,7 +568,7 @@ P:NPC {
       lines = { { id = "tc2_default", text = "People say to a cook what they would not say to a priestess, because nobody is ashamed in front of a stew. This season the talk is of the young ones leaving for Darkshore and Ashenvale, and how few return. I send them off with a recipe each, so that they will at least eat properly where they are going." } },
       choices = {
         { text = "They should stay and guard their own tree.", next = "BACK", reply = "Some of the elders say so, and I understand it. But a tree that keeps all its seeds grows no forest.", fx = { align = { order = 1 } } },
-        { text = "Let them go. The world needs them out in it.", next = "BACK", reply = "I think so too, though my fire is lonelier for it. Go well, then, and eat before you travel.", fx = { align = { order = -1 } } },
+        { text = "Let them go. The world needs them out in it.", next = "BACK", reply = "Let them go, then, though my fire is lonelier for it. Go well, and eat before you travel.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Talk while I stir. A cook who cannot talk over a pot has not been at it long enough." },
-        { id = "h_again", text = "Anything else? The pot can wait a moment." },
+        { id = "h_again", text = "Pull up close to the fire. The pot can wait a moment." },
         { id = "h_again2", text = "Mind the fire, and ask what you like." },
       },
       choices = {
@@ -620,7 +620,7 @@ P:NPC {
     cuisine = {
       lines = { { id = "cu_default", text = "What the forest gives: moonberries, nightsaber steak if the hunters have been lucky, fish from the lake, and bread baked from the grain that grows by the moonwells. We don't fuss over it the way the humans do, though I'll admit their fussing has its merits." } },
       choices = {
-        { text = "Simple food is the best food.", next = "BACK", reply = "Spoken like someone who's eaten in a great many camps. I'd agree, most days.", fx = { align = { order = 1 } } },
+        { text = "Simple food is the best food.", next = "BACK", reply = "You've eaten in a great many camps, I can tell. I'd agree, most days.", fx = { align = { order = 1 } } },
         { text = "Food should be an adventure. Try something new.", next = "BACK", reply = "Ha! Bring me something new, then, and we'll see whether it's an adventure or a disaster.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -789,7 +789,7 @@ P:NPC {
       choices = { { text = "I'll remember. Something else, shan'do.", next = "BACK" } },
     },
     d_cat = {
-      lines = { { id = "dr_cat", text = "It is, and that is why I asked you to learn the bear first. The cat wants only the next hunt, and a druid who stays in it too long begins to find conversation tiresome and meat very interesting." } },
+      lines = { { id = "dr_cat", text = "Hard to put down, yes, and that is why I asked you to learn the bear first. The cat wants only the next hunt, and a druid who stays in it too long begins to find conversation tiresome and meat very interesting." } },
       choices = {
         { text = "I'll change back each evening, as you taught.", next = "BACK", reply = "Do that and you keep both, the cat and yourself. That is the whole of the lesson.", fx = { affinity = 1 } },
         { text = "Perhaps the cat has the right of it.", next = "BACK", reply = "Perhaps it does, about meat. Come back and tell me so in your own shape, and I will consider it.", fx = { trait = { witty = 1 } } },
@@ -865,7 +865,7 @@ P:NPC {
     },
 
     quiet = {
-      lines = { { id = "qu_default", text = "It is, and that's no accident. Arch Druid Staghelm's tree stands above us, and those who come here come to listen, to the forest and to one another." } },
+      lines = { { id = "qu_default", text = "That's no accident. Arch Druid Staghelm's tree stands above us, and those who come here come to listen, to the forest and to one another." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -913,7 +913,7 @@ P:NPC {
   start = "hello",
   nodes = {
     back = {
-      lines = { { id = "bk_default", text = "I do, more often than I would like. It shows in how they stand to be measured. The ones who fidget and ask how they look are thinking of the tale they will tell, and the ones who ask where the weak points are have understood where they are going." } },
+      lines = { { id = "bk_default", text = "More often than I would like. It shows in how they stand to be measured. The ones who fidget and ask how they look are thinking of the tale they will tell, and the ones who ask where the weak points are have understood where they are going." } },
       choices = {
         { text = "Armor fitted properly saves lives.", next = "BACK", reply = "It does. I see it every day.", fx = { align = { order = 1 } } },
         { text = "Any armor will do in a fight.", next = "BACK", reply = "Any armor will do right up until the strap gives. I have buried customers who believed that.", fx = { align = { order = -1 } } },
@@ -983,7 +983,7 @@ P:NPC {
       lines = { { id = "f2_default", text = "Your straps want tightening at the shoulder, and your bracers have been mended by someone in a hurry. None of it will kill you today, but I'd see to it before the furbolgs or the Horde do." } },
       choices = {
         { text = "I'll see to it. Thank you.", next = "BACK", reply = "Good. I'd rather fit you twice than not at all.", fx = { align = { honor = 1 } } },
-        { text = "It's held this long. It'll hold.", next = "BACK", reply = "Every one of them says so, and then they come back with a hole in them. Suit yourself.", fx = { align = { honor = -1 } } },
+        { text = "It's held this long. It'll hold.", next = "BACK", reply = "Famous last words in this trade, and then they come back with a hole in them. Suit yourself.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1056,7 +1056,7 @@ P:NPC {
   start = "hello",
   nodes = {
     loud = {
-      lines = { { id = "lo_default", text = "It is, in the day, and I asked for somewhere else. But the Sentinels wanted the owls near, for luck, and so I have this corner behind Cylania's racks where the clatter is least. The birds have learned to sleep through Sildanair's recruits, which is more than I have." } },
+      lines = { { id = "lo_default", text = "By day it's a forge with shouting, and I asked for somewhere else. But the Sentinels wanted the owls near, for luck, and so I have this corner behind Cylania's racks where the clatter is least. The birds have learned to sleep through Sildanair's recruits, which is more than I have." } },
       choices = {
         { text = "The owls deserve peace in the day.", next = "BACK", reply = "They do. Thank you.", fx = { align = { light = 1 } } },
         { text = "Owls should be trained to wake at any time.", next = "BACK", reply = "They will remember you said that.", fx = { align = { light = -1 } } },
@@ -1073,7 +1073,7 @@ P:NPC {
       },
     },
     names = {
-      lines = { { id = "na_default", text = "I do, though I would not tell them to a buyer. An owl answers to whatever name is spoken to it gently and often, and it is better that the one it learns is yours. I only keep my names for them until someone else is ready to give a new one." } },
+      lines = { { id = "na_default", text = "Each one, though I would not tell them to a buyer. An owl answers to whatever name is spoken to it gently and often, and it is better that the one it learns is yours. I only keep my names for them until someone else is ready to give a new one." } },
       choices = {
         { text = "It must be hard to let them go.", next = "names2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1098,7 +1098,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Softly, though. The white one has only just tucked her head." },
-        { id = "h_again", text = "Anything else? Softly, please; the young owls are only just asleep." },
+        { id = "h_again", text = "Softly, please; the young owls are only just asleep." },
         { id = "h_again2", text = "Whisper, please; an owl startled at dusk will not settle till dawn." },
       },
       choices = {
@@ -1137,7 +1137,7 @@ P:NPC {
     },
 
     judging = {
-      lines = { { id = "ju_default", text = "They are, and they're quite good at it. That one by the window decided she didn't like a human merchant last spring, and she hasn't stopped glaring at the door since." } },
+      lines = { { id = "ju_default", text = "Judging you, and quite good at it. That one by the window decided she didn't like a human merchant last spring, and she hasn't stopped glaring at the door since." } },
       choices = { { text = "I'll try to pass muster. Something else.", next = "BACK" } },
     },
     w_nest = {
@@ -1204,9 +1204,9 @@ P:NPC {
   start = "hello",
   nodes = {
     gardens = {
-      lines = { { id = "gd_default", text = "It is, and I have good neighbours in it. Astaia teaches fishing just along the bank and pretends not to see where I cast, and Voloren sells the line and hooks to her students. The priestesses pass on their way to the Temple and nod, and nobody is in a hurry." } },
+      lines = { { id = "gd_default", text = "Peaceful, and I have good neighbours in it. Astaia teaches fishing just along the bank and pretends not to see where I cast, and Voloren sells the line and hooks to her students. The priestesses pass on their way to the Temple and nod, and nobody is in a hurry." } },
       choices = {
-        { text = "Honest fish deserve an honest price.", next = "BACK", reply = "They do, and these were swimming at dawn. I will not ask silver for yesterday's catch.", fx = { align = { honor = 1 } } },
+        { text = "Honest fish deserve an honest price.", next = "BACK", reply = "These were swimming at dawn. I will not ask silver for yesterday's catch.", fx = { align = { honor = 1 } } },
         { text = "Yesterday's fish sells as today's.", next = "BACK", reply = "Not from me.", fx = { align = { honor = -1 } } },
         { text = "Do the priestesses buy your fish?", next = "gardens2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1246,7 +1246,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Take your time, friend. I've been watching the same ripple since noon and it can spare me." },
-        { id = "h_again", text = "Anything else? The fish aren't going anywhere." },
+        { id = "h_again", text = "The fish aren't going anywhere, and neither am I. What is it?" },
         { id = "h_again2", text = "Sit with me, friend. The fish will not mind the wait." },
       },
       choices = {
@@ -1273,7 +1273,7 @@ P:NPC {
     },
 
     quiet = {
-      lines = { { id = "qu_default", text = "It is, and I chose it for that. I stood watch on the borders of Ashenvale long ago, and after that I decided I'd rather spend my years watching water than trees." } },
+      lines = { { id = "qu_default", text = "Quiet is why I chose it. I stood watch on the borders of Ashenvale long ago, and after that I decided I'd rather spend my years watching water than trees." } },
       choices = {
         { text = "Did something happen in Ashenvale?", next = "ashenvale" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1300,7 +1300,7 @@ P:NPC {
     },
     w_temple2 = {
       lines = {
-        { id = "w_temple2_default", text = "I think she sets it back in the lake, if you want my guess, because I saw her once at the water's edge with her hands cupped. A soldier learns to notice things, and a fish seller learns to keep quiet about them." },
+        { id = "w_temple2_default", text = "She sets it back in the lake, if you want my guess, because I saw her once at the water's edge with her hands cupped. A soldier learns to notice things, and a fish seller learns to keep quiet about them." },
       },
       choices = {
         { text = "Then I'll keep quiet too.", next = "BACK" },
@@ -1378,7 +1378,7 @@ P:NPC {
     },
     apprentice = {
       lines = {
-        { id = "apprentice_default", text = "I do, and it frightened me badly at first. But Ainethil says the best way to find out what you have not understood is to explain it to someone else. She was right. I discovered in my second lesson that I had been stirring the wrong way for forty years." },
+        { id = "apprentice_default", text = "Strange as it sounds, yes, and it frightened me badly at first. But Ainethil says the best way to find out what you have not understood is to explain it to someone else. She was right. I discovered in my second lesson that I had been stirring the wrong way for forty years." },
       },
       choices = {
         { text = "Does the direction matter?", next = "apprentice2" },
@@ -1533,7 +1533,7 @@ P:NPC {
       },
       choices = {
         { text = "Has the Temple ever asked to read it?", next = "x5_vaean2" },
-        { text = "A ledger for dust. That's very kaldorei.", next = "BACK", reply = "It is, and I would not have it otherwise. Our habits are old because our mistakes were." },
+        { text = "A ledger for dust. That's very kaldorei.", next = "BACK", reply = "Very kaldorei, and I would not have it otherwise. Our habits are old because our mistakes were." },
       },
     },
     x5_vaean2 = {
@@ -1579,7 +1579,7 @@ P:NPC {
         { text = "Enchanting is an ancient art.", next = "BACK", reply = "It is. Some here forget that.", fx = { align = { order = 1 } } },
         { text = "Magic is dangerous. It should be banned.", next = "BACK", reply = "So be it. You will not learn it from me.", fx = { align = { order = -1 } } },
         { text = "Teach me enchanting.", next = "BUSINESS" },
-        { text = "Why would some call this the wrong place?", next = "wrong" },
+        { text = "Is this really the wrong place for enchanting?", next = "wrong" },
         { text = "What line do you hold your students to?", next = "line" },
         { text = "Who shares the terrace with you?", next = "terrace" },
         { text = "Have you ever been tempted past the line?", next = "xench", when = { profession = "Enchanting" } },
@@ -1602,7 +1602,7 @@ P:NPC {
     },
     wrong2 = {
       lines = {
-        { id = "wrong2_default", text = "I do, by leave of the Temple, and I keep my bench where anyone may watch. I would rather be observed than trusted. Trust is what the Highborne asked for." },
+        { id = "wrong2_default", text = "By leave of the Temple, and I keep my bench where anyone may watch. I would rather be observed than trusted. Trust is what the Highborne asked for." },
       },
       choices = {
         { text = "That caution does you credit.", next = "BACK", reply = "It is only memory. But I thank you.", fx = { align = { order = 1 } } },
@@ -1673,7 +1673,7 @@ P:NPC {
         { id = "w_dust_default", text = "Most of it goes into the next enchantment, as it should. What is left over, Vaean records and stores, and once a season a priestess comes from the Temple and counts it with him. It is a slow, humbling ritual, and I think it is good for us." },
       },
       choices = {
-        { text = "Why should the Temple count it?", next = "w_dust2" },
+        { text = "What business has the Temple counting it?", next = "w_dust2" },
         { text = "Counting dust sounds like an insult.", next = "w_dust2" },
       },
     },
@@ -1682,7 +1682,7 @@ P:NPC {
         { id = "w_dust2_default", text = "The Highborne did not count. They told one another it did not matter how much power any of them held. We count because it matters, and a craft that cannot bear being watched should not be practised at all." },
       },
       choices = {
-        { text = "Watchfulness is wisdom.", next = "BACK", fx = { align = { order = 1 } }, reply = "I think so. I have also come to find it restful, which surprised me." },
+        { text = "Watchfulness is wisdom.", next = "BACK", fx = { align = { order = 1 } }, reply = "I have come to find it restful as well, which surprised me." },
         { text = "A craftsman should be trusted.", next = "BACK", fx = { align = { order = -1 } }, reply = "Trust is earned, and our people spent ten thousand years of it in one night." },
         { text = "I understand. Something else.", next = "BACK" },
       },
@@ -1954,7 +1954,7 @@ P:NPC {
         { id = "h_again3", text = "I am only honing, so talk if you like." },
       },
       choices = {
-        { text = "Skinning honors the beast's sacrifice.", next = "BACK", reply = "It does, and a clean cut is how we thank it. The beast gave all it had; we should not waste a strip of it.", fx = { align = { light = 1 } } },
+        { text = "Skinning honors the beast's sacrifice.", next = "BACK", reply = "A clean cut is how we thank it. The beast gave all it had; we should not waste a strip of it.", fx = { align = { light = 1 } } },
         { text = "Skinning is just butchery.", next = "BACK", reply = "Then go to the gardens.", fx = { align = { light = -1 } } },
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "You make students thank the animal.", next = "thanks" },
@@ -1971,7 +1971,7 @@ P:NPC {
     },
     thanks = {
       lines = {
-        { id = "thanks_default", text = "I do, aloud. They feel foolish the first time, which is the purpose. A student who has said thank you to a dead stag in front of six others does not afterward leave half of it to rot. I have never found a quicker cure for carelessness." },
+        { id = "thanks_default", text = "Aloud, every one of them. They feel foolish the first time, which is the purpose. A student who has said thank you to a dead stag in front of six others does not afterward leave half of it to rot. I have never found a quicker cure for carelessness." },
       },
       choices = {
         { text = "Is it only a trick, then?", next = "thanks2" },
@@ -2118,7 +2118,7 @@ P:NPC {
         { id = "h_again3", text = "Something more? Watch the float while you ask." },
       },
       choices = {
-        { text = "Patience is the fisherman's art.", next = "BACK", reply = "It is, and the lake teaches it whether you like it or not. You would make a passable angler, I think.", fx = { align = { order = 1 } } },
+        { text = "Patience is the fisherman's art.", next = "BACK", reply = "The lake teaches it whether you like it or not. You would make a passable angler, I think.", fx = { align = { order = 1 } } },
         { text = "Fishing's too slow.", next = "BACK", reply = "Then fidget elsewhere.", fx = { align = { order = -1 } } },
         { text = "Teach me to fish.", next = "BUSINESS" },
         { text = "Fishing beside the Temple seems bold.", next = "temple" },
@@ -2146,7 +2146,7 @@ P:NPC {
         { id = "temple2_default", text = "Aquinne runs the Temple kitchen, and she objects to nothing that arrives fresh. We have an understanding. I send her what I catch, and she sends her novices to me when they are too anxious to pray. An hour on this bank does them more good than a scolding." },
       },
       choices = {
-        { text = "That's a kind use of a quiet craft.", next = "BACK", reply = "I think so. Half the Sisterhood has learned patience holding one of my poles.", fx = { align = { light = 1 } } },
+        { text = "That's a kind use of a quiet craft.", next = "BACK", reply = "Kind and useful both. Half the Sisterhood has learned patience holding one of my poles.", fx = { align = { light = 1 } } },
         { text = "The novices should be at their prayers.", next = "BACK", reply = "They are. They simply do not know it until the float bobs.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2174,7 +2174,7 @@ P:NPC {
       },
       choices = {
         { text = "You earned your quiet. Keep it.", next = "BACK", reply = "I intend to. But thank you for the permission; some do not give it.", fx = { align = { order = -1 } } },
-        { text = "A Sentinel's skills are needed still.", next = "BACK", reply = "They are, and others have them. What I have now, fewer do, and it is needed also.", fx = { align = { order = 1 } } },
+        { text = "A Sentinel's skills are needed still.", next = "BACK", reply = "Others have them now. What I have, fewer do, and it is needed also.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2247,7 +2247,7 @@ P:NPC {
     tyrande = { { id = "tp_tyrande", text = "The High Priestess gave me leave to fish her lake. She said that stillness was a kind of prayer, and I have tried to deserve it." } },
     background = { { id = "tp_background", text = "I teach fishing in the Temple Gardens. I was something louder once, and I prefer this." } },
     sisterhood_of_elune = { { id = "tp_sisterhood_of_elune", text = "The Sisters lend me their lake and their anxious novices. I return the novices calmer." } },
-    elune = { { id = "tp_elune", text = "I think She is in still water as much as in the moon. I have never said so on the Temple steps." } },
+    elune = { { id = "tp_elune", text = "To me She is in still water as much as in the moon. I have never said so on the Temple steps." } },
     advice = { { id = "tp_advice", text = "Do not try to catch the fish. Try to hold still. It comes to the same thing, and it is better for you." } },
     _none = { { id = "tp_none", text = "I do not know. Sit a while. It may come to one of us." } },
   },
@@ -2492,7 +2492,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Ulthir, and I supply the alchemists of this terrace: Ainethil, young Milla and all their students. I do not brew. Someone must stand still and know where everything is, and I find I have a gift for that." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I am only counting corks." },
+        { id = "h_again", text = "Take your time. I am only counting corks." },
         { id = "h_again2", text = "I know where every answer is shelved, so try me." },
         { id = "h_again3", text = "Something more? Let me put this down." },
       },
@@ -3022,7 +3022,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? I am in no hurry, as you see." },
       },
       choices = {
-        { text = "Good spices make good cooking.", next = "BACK", reply = "They do, and a pinch of the right one forgives a great deal. Mild spice, mind; this is not a dwarven kitchen.", fx = { align = { order = 1 } } },
+        { text = "Good spices make good cooking.", next = "BACK", reply = "A pinch of the right one forgives a great deal. Mild spice, mind; this is not a dwarven kitchen.", fx = { align = { order = 1 } } },
         { text = "Spices are a waste of coin.", next = "BACK", reply = "Then eat bland.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "You've heard all his lessons, I take it.", next = "lessons" },
@@ -3090,7 +3090,7 @@ P:NPC {
     },
     xdwarf = {
       lines = {
-        { id = "xdwarf_default", text = "I think it honest and heavy, and I think it has taught Alegorn a great deal about beer. A dwarf stood here for an afternoon showing him how to braise in ale. The terrace smelled like a tavern for a week, and nobody complained." },
+        { id = "xdwarf_default", text = "Honest and heavy, and it has taught Alegorn a great deal about beer. A dwarf stood here for an afternoon showing him how to braise in ale. The terrace smelled like a tavern for a week, and nobody complained." },
       },
       choices = {
         { text = "You'll be brewing your own before long. Something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -3125,7 +3125,7 @@ P:NPC {
     },
     w_trade = {
       lines = {
-        { id = "w_trade_default", text = "It has, and in my favour, which I did not expect. Outlanders arrive expecting to eat nothing but leaves, and when they find Alegorn's fire they buy salt and pepper by the bag to make our food taste like theirs." },
+        { id = "w_trade_default", text = "In my favour, which I did not expect. Outlanders arrive expecting to eat nothing but leaves, and when they find Alegorn's fire they buy salt and pepper by the bag to make our food taste like theirs." },
       },
       choices = {
         { text = "Do you mind that?", next = "w_trade2" },
@@ -3137,7 +3137,7 @@ P:NPC {
         { id = "w_trade2_default", text = "Not at all. Alegorn minds, and says so, and then he tries their way when he thinks nobody is looking. A cook who stops being curious has stopped being a cook, and I would rather sell to a curious one." },
       },
       choices = {
-        { text = "Curiosity keeps a craft alive.", next = "BACK", fx = { align = { order = -1 } }, reply = "It does, and so does a little argument, which Alegorn supplies freely." },
+        { text = "Curiosity keeps a craft alive.", next = "BACK", fx = { align = { order = -1 } }, reply = "So does a little argument, which Alegorn supplies freely." },
         { text = "Some traditions should be left alone.", next = "BACK", fx = { align = { order = 1 } }, reply = "Alegorn would agree with you before lunch, and disagree by supper." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3212,7 +3212,7 @@ P:NPC {
         { id = "dye_default", text = "The red, unless you have the mordant to go with it and the patience to use it. Without both it will be pink in a month and grey in a season. I say so to every buyer. Half of them buy it anyway, and they come back in a month to tell me I was right." },
       },
       choices = {
-        { text = "Why stock it at all?", next = "dye2" },
+        { text = "Then what keeps it on your shelf?", next = "dye2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3222,7 +3222,7 @@ P:NPC {
       },
       choices = {
         { text = "No. Warn them, then let them choose.", next = "BACK", reply = "That is my view exactly. They are grown elves, most of them.", fx = { align = { order = -1 } } },
-        { text = "Yes. Sell it only to those who can use it.", next = "BACK", reply = "Me'lynn says the same, and perhaps you are both right. I have not the heart to refuse them.", fx = { align = { order = 1 } } },
+        { text = "Yes. Sell it only to those who can use it.", next = "BACK", reply = "Perhaps you are right. I have not the heart to refuse them, all the same.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3366,7 +3366,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Mind the hides on that bench; they are still curing, and they bruise if you lean." },
       },
       choices = {
-        { text = "Everything has its place.", next = "BACK", reply = "It does, and I am glad somebody else thinks so.", fx = { align = { order = 1 } } },
+        { text = "Everything has its place.", next = "BACK", reply = "At last, somebody else who thinks so. I am glad of it.", fx = { align = { order = 1 } } },
         { text = "A little mess never hurt anyone.", next = "BACK", reply = "It hurts me.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "Yours is the only tidy bench here.", next = "tidy" },
@@ -3453,7 +3453,7 @@ P:NPC {
         { id = "w_salt_default", text = "The salt comes up from Auberdine, from pans along the Darkshore coast, and the black dye from the bark of trees in Ashenvale. Lately the Auberdine salt has been late, and it arrives damp, and I have had to dry it on cloths along the bench." },
       },
       choices = {
-        { text = "Why is it late?", next = "w_salt2" },
+        { text = "What's holding it up?", next = "w_salt2" },
         { text = "Damp salt must make the tanners unhappy.", next = "w_salt2" },
       },
     },
@@ -3574,7 +3574,7 @@ P:NPC {
         { id = "h_again3", text = "Weigh your words as you would a hide, and then speak." },
       },
       choices = {
-        { text = "Proper technique takes time.", next = "BACK", reply = "It does, and there is no hurrying it. A hide cured in haste cracks in the first frost.", fx = { align = { order = 1 } } },
+        { text = "Proper technique takes time.", next = "BACK", reply = "There is no hurrying it. A hide cured in haste cracks in the first frost.", fx = { align = { order = 1 } } },
         { text = "Shortcuts work just as well.", next = "BACK", reply = "They do not.", fx = { align = { order = -1 } } },
         { text = "I'd like to train.", next = "BUSINESS" },
         { text = "Why only when the pride has gone?", next = "pride" },
@@ -3603,7 +3603,7 @@ P:NPC {
       },
       choices = {
         { text = "Right. A master's time is for the serious.", next = "BACK", reply = "So I have always held, and the work that leaves this terrace bears it out.", fx = { align = { order = 1 } } },
-        { text = "A little praise might bring them further.", next = "BACK", reply = "Faldron says so, and he may be right, for his way keeps more of them at the bench.", fx = { align = { order = -1 } } },
+        { text = "A little praise might bring them further.", next = "BACK", reply = "Faldron praises his, and his way keeps more of them at the bench, so perhaps you are right.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -3729,14 +3729,14 @@ P:NPC {
         { id = "h_again3", text = "Yes, friend? The scraps are free if you want to practise." },
       },
       choices = {
-        { text = "Encouragement helps a student learn.", next = "BACK", reply = "It does, and I have watched it work for a thousand years.", fx = { align = { light = 1 } } },
+        { text = "Encouragement helps a student learn.", next = "BACK", reply = "I have watched it work for a thousand years.", fx = { align = { light = 1 } } },
         { text = "Students should learn through hardship.", next = "BACK", reply = "Perhaps. But kindness works too.", fx = { align = { light = -1 } } },
         { text = "I'd like to train.", next = "BUSINESS" },
         { text = "You let them ruin as much as they like?", next = "ruin" },
         { text = "Tell me about Darianna.", next = "darianna" },
         { text = "How do you and Telonis divide the teaching?", next = "divide" },
         { text = "What should a beginner make first?", next = "first" },
-        { text = "Why undyed hide for the first year?", next = "xlw", when = { profession = "Leatherworking" } },
+        { text = "Undyed hide for a whole first year?", next = "xlw", when = { profession = "Leatherworking" } },
         { text = "What was the first thing you ever made?", next = "w_first" },
         { text = "What does Telonis think of you?", next = "w_tel" },
         { text = "Thank you, Faldron. Farewell.", next = "END" },
@@ -3744,7 +3744,7 @@ P:NPC {
     },
     ruin = {
       lines = {
-        { id = "ruin_default", text = "I do, and gladly. Leather forgives nothing once it is cut, and so a student must cut wrongly a hundred times before they dare to cut rightly. Saenorion saves me the offcuts. I think he is only pleased to have them off his shelves." },
+        { id = "ruin_default", text = "Gladly, as much as they like. Leather forgives nothing once it is cut, and so a student must cut wrongly a hundred times before they dare to cut rightly. Saenorion saves me the offcuts. I think he is only pleased to have them off his shelves." },
       },
       choices = {
         { text = "Doesn't Telonis object to the waste?", next = "ruin2" },
@@ -3757,7 +3757,7 @@ P:NPC {
       },
       choices = {
         { text = "You're the better teacher for beginners.", next = "BACK", reply = "You are kind to say so. I think they need us both, at different hours.", fx = { align = { order = -1 } } },
-        { text = "His rigor is what makes masters.", next = "BACK", reply = "It is, and I send them to him for exactly that. I only warm them first.", fx = { align = { order = 1 } } },
+        { text = "His rigor is what makes masters.", next = "BACK", reply = "That is exactly why I send them to him. I only warm them first.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3844,8 +3844,8 @@ P:NPC {
         { id = "w_tel2_w1", when = { profession = "Leatherworking" }, text = "You have cut leather of your own, so tell me: who taught you, and were they kind? I collect the answers." },
       },
       choices = {
-        { text = "Gentleness teaches better.", next = "BACK", fx = { align = { order = -1 } }, reply = "I think so too, though I would not say it in front of Telonis." },
-        { text = "Hard teachers make strong crafters.", next = "BACK", fx = { align = { order = 1 } }, reply = "They do, and they make frightened ones as well. I see both kinds." },
+        { text = "Gentleness teaches better.", next = "BACK", fx = { align = { order = -1 } }, reply = "Better, yes, though I would not say so in front of Telonis." },
+        { text = "Hard teachers make strong crafters.", next = "BACK", fx = { align = { order = 1 } }, reply = "Strong ones, and frightened ones as well. I see both kinds." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3897,7 +3897,7 @@ P:NPC {
         { id = "x5_dye_default", text = "With moss from the roots of Teldrassil, boiled for a night and then cooled under moonlight, and you must never stir it with iron or it goes the colour of a puddle. Elynna does the deep colours, and I only do the green, and I am very proud of my green." },
       },
       choices = {
-        { text = "Why under moonlight? Does it matter?", next = "x5_dye2" },
+        { text = "Does dyeing under moonlight really matter?", next = "x5_dye2" },
         { text = "It's a lovely green. I'll say that much.", next = "BACK" },
       },
     },
@@ -4027,7 +4027,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "ca_default", text = "I do, and gladly! A cook can give you a fire, but somebody must still sew the bedroll you lie on and the cloth that keeps the rain off your face, so start with a plain bolt of linen and you will be furnishing a camp of your own before long.", fx = { learn = { "camping" } } } },
+      lines = { { id = "ca_default", text = "Gladly! A cook can give you a fire, but somebody must still sew the bedroll you lie on and the cloth that keeps the rain off your face, so start with a plain bolt of linen and you will be furnishing a camp of your own before long.", fx = { learn = { "camping" } } } },
       choices = { { text = "A bolt of linen first. Something else.", next = "BACK" } },
     },
     w_strange = {
@@ -4177,7 +4177,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "xdruid_default", text = "It does, through Firodren Mooncaller, who teaches the herbalists and reports what is taken. I welcome it. A bench that could have all the herbs it wanted would brew a great deal that should never be brewed, and I had rather be kept short than be trusted too far." },
+        { id = "xdruid_default", text = "Through Firodren Mooncaller, who teaches the herbalists and reports what is taken. I welcome it. A bench that could have all the herbs it wanted would brew a great deal that should never be brewed, and I had rather be kept short than be trusted too far." },
       },
       choices = {
         { text = "The Circle would be glad to hear it. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
@@ -4447,7 +4447,7 @@ P:NPC {
         { text = "A good supplier serves every craft.", next = "BACK", reply = "I do! Thank you.", fx = { align = { order = 1 } } },
         { text = "Specialists are better than generalists.", next = "BACK", reply = "Then find a specialist.", fx = { align = { order = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
-        { text = "Why is there no forge in Darnassus?", next = "forge" },
+        { text = "I'd have thought Darnassus would keep a forge somewhere.", next = "forge" },
         { text = "You know what everyone will run short of.", next = "short" },
         { text = "What do outlanders ask for that you lack?", next = "lack" },
         { text = "Where does a smith work, on this tree?", next = "xsmith", when = { profession = { "Blacksmithing", "Mining", "Engineering" } } },
@@ -4468,7 +4468,7 @@ P:NPC {
     },
     forge2 = {
       lines = {
-        { id = "forge2_default", text = "I do, to the dwarves and humans who arrive expecting an anvil and find a moonwell. They look so lost that I had not the heart to stock none. A hammer cannot harm the tree by lying on my table, as I explained to the druid who came to ask about it." },
+        { id = "forge2_default", text = "To the dwarves and humans who arrive expecting an anvil and find a moonwell. They look so lost that I had not the heart to stock none. A hammer cannot harm the tree by lying on my table, as I explained to the druid who came to ask about it." },
       },
       choices = {
         { text = "Right. A tool on a table harms nobody.", next = "BACK", reply = "So I told him, and he went away thoughtful, which with a druid is nearly agreement.", fx = { align = { order = -1 } } },
@@ -4487,7 +4487,7 @@ P:NPC {
     },
     short2 = {
       lines = {
-        { id = "short2_default", text = "I do, and then I say nothing. If I told them I had seen it coming, they would feel watched. So I am simply delighted, each time, to find that I happen to have exactly what they need. Vaean knows what I am doing, because she does the same." },
+        { id = "short2_default", text = "Months ahead, and then I say nothing. If I told them I had seen it coming, they would feel watched. So I am simply delighted, each time, to find that I happen to have exactly what they need. Vaean knows what I am doing, because she does the same." },
       },
       choices = {
         { text = "Kindly done, and good for business. Something else.", next = "BACK", fx = { trait = { practical = 1 } } },

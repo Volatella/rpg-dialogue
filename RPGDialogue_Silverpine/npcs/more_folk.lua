@@ -106,7 +106,7 @@ P:NPC {
         { text = "Why stay here, if you're finished?", next = "stay" },
         { text = "What's a water sapta?", next = "sapta", when = { class = "SHAMAN" } },
         { text = "A troll, alone among the Forsaken.", next = "forsaken" },
-        { text = "Why do you talk about yourself like that?", next = "name" },
+        { text = "You always speak of yourself by name, Tiev?", next = "name" },
         { text = "Do you miss the Echo Isles, out here?", next = "w3_isles" },
         { text = "The murlocs on this shore keep watching you.", next = "x3_murloc" },
         { text = "Have you seen the great wall to the south?", next = "x3_wall" },
@@ -282,7 +282,7 @@ P:NPC {
       },
       choices = {
         { text = "Nearly, after how long?", next = "d2_pupil3" },
-        { text = "That sounds like praise, from you.", next = "BACK", reply = "It is, and you will not tell him I said so." },
+        { text = "That sounds like praise, from you.", next = "BACK", reply = "Praise, and you will not tell him I said so." },
       },
     },
     d2_pupil3 = {
@@ -647,14 +647,14 @@ P:NPC {
       },
       choices = {
         { text = "A fisherman should own up when his catch is yesterday's.", next = "BACK", reply = "Aye, and I do, which is partly why I sell so little. The hunters' beasts don't mind, but I tell them anyway.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Yesterday's fish looks fresh enough if you keep it wet.", next = "BACK", reply = "It does, right up until someone eats it. I'll keep my small trade small and honest, thanks all the same.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Yesterday's fish looks fresh enough if you keep it wet.", next = "BACK", reply = "Right up until someone eats it. I'll keep my small trade small and honest, thanks all the same.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the catch.", next = "BUSINESS" },
         { text = "That's Fenris Isle out in the mist.", next = "fenris" },
         { text = "This dock has seen better days.", next = "dock" },
         { text = "Who buys fish in a forest of the dead?", next = "buyers" },
         { text = "Does the lake give up anything besides fish?", next = "haul", when = { profession = "Fishing" } },
         { text = "Does anything live in Lordamere besides fish?", next = "d2_deep" },
-        { text = "Why keep your trade so small, Killian?", next = "d2_small" },
+        { text = "Have you never wanted a bigger trade, Killian?", next = "d2_small" },
         { text = "Living fishermen don't last long on this shore, I'd guess.", next = "d2_living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "I'll leave you to your lines.", next = "END" },
       },

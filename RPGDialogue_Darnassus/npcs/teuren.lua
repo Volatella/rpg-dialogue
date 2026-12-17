@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "I'd like a new look.", next = "BUSINESS" },
         { text = "What do the markings mean?", next = "markings" },
-        { text = "Why does Darnassus need a barber?", next = "why" },
+        { text = "I'd not have thought Darnassus needed a barber.", next = "why" },
         { text = "Who sits in your chair?", next = "who" },
         { text = "Would you trim a dwarf's beard?", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "You're staring, Teuren. Is something wrong with my hair?", next = "fl_stare", when = { flirt = true } },
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "The old patterns should be kept as they are.", next = "BACK", reply = "The Sentinels would kiss you for saying so, though they'd never admit it. There is a weight in an old line that a new one has to earn over centuries.", fx = { align = { order = 1 } } },
-        { text = "A face is your own. Change it as you like.", next = "BACK", reply = "Spoken like one of the young ones off the Auberdine boat, and I do not mind it at all. Sit down, and tell me what you want people to see when they look at you.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A face is your own. Change it as you like.", next = "BACK", reply = "The young ones off the Auberdine boat say the same, and I do not mind it at all. Sit down, and tell me what you want people to see when they look at you.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -195,7 +195,7 @@ P:NPC {
         { id = "w_hard_default", text = "A Sentinel captain who wanted her hair cut short for the first time in four thousand years, the night before she left for Ashenvale. She sat in that chair without a word while I worked, and I have never been so afraid of my own scissors." },
       },
       choices = {
-        { text = "Why did she want it cut?", next = "w_hard2" },
+        { text = "What made her want it cut?", next = "w_hard2" },
         { text = "Four thousand years is a long time to grow.", next = "w_hard2" },
       },
     },

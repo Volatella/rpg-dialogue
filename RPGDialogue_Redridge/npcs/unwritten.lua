@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "A merchant should say plainly what his armor can't stop.", next = "BACK", reply = "Aye, and mine can't stop a Blackrock axe, so I say so. Gnoll rocks, though, it handles fine.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Up here, folk fleeing gnolls would buy any rag you called armor.", next = "BACK", reply = "They would, once. Then their families would come up this hill looking for me.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why sell out here, instead of Lakeshire?", next = "why" },
+        { text = "Wouldn't Lakeshire be a safer place to sell?", next = "why" },
         { text = "What's happening at Stonewatch?", next = "stonewatch" },
         { text = "Let me see the leathers.", next = "BUSINESS" },
         { text = "Has a customer ever saved your life?", next = "ysaved" },
@@ -214,7 +214,7 @@ P:NPC {
         { text = "What do you know about the gnolls?", next = "gnolls" },
         { text = "What do you like best about Lakeshire?", next = "lakeshire" },
         { text = "What's the biggest fish you've seen?", next = "xfish" },
-        { text = "Why do you carry a stick?", next = "xstick" },
+        { text = "What's the stick for?", next = "xstick" },
         { text = "Do you have any friends to play with?", next = "xfriends" },
         { text = "I'm a gnome. Am I the littlest adventurer?", next = "BACK", when = { race = "Gnome" }, reply = "You're even littler than my cousin Tommy! But you're out adventuring, so you're the littlest and bravest adventurer." },
         { text = "Who's your mama?", next = "ymama" },
@@ -361,7 +361,7 @@ P:NPC {
       again = { { id = "h_again", text = "Hurry, Hannah's sneaking up on the bridge!" } },
       choices = {
         { text = "I'm a real hero, yes.", next = "hero" },
-        { text = "Why play at gnolls, of all things?", next = "why" },
+        { text = "Gnolls? Of all the games to play?", next = "why" },
         { text = "What does a guard captain do?", next = "xcaptain" },
         { text = "What does your papa do?", next = "xpapa" },
         { text = "What will you be when you grow up?", next = "xgrow" },

@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect the fields. Your village, your rules.", next = "BACK", reply = "Thank you, the farmers will be grateful, and so will I. The gnolls are yours, but the grain is ours.", fx = { align = { order = 1 } } },
-        { text = "Fire is fire, and I'll use it where it works.", next = "BACK", reply = "It is, and it burns grain as well as gnolls. Use it where it works, then, but keep it far from the fields.", fx = { align = { order = -1 } } },
+        { text = "Fire is fire, and I'll use it where it works.", next = "BACK", reply = "Fire burns grain as well as gnolls. Use it where it works, then, but keep it far from the fields.", fx = { align = { order = -1 } } },
         { text = "Why talk, if they won't listen?", next = "talk" },
       },
     },
@@ -234,7 +234,7 @@ P:NPC {
         { text = "How did the tauren come to Mulgore?", next = "coming" },
         { text = "Do you remember the walk, Baine? I still dream of it.", next = "xwalk", when = { origin = "tauren_long_migration" } },
         { text = "What troubles the plains?", next = "troubles" },
-        { text = "Why talk, if they won't listen?", next = "talk" },
+        { text = "Is talking worth it if they won't listen?", next = "talk" },
         { text = "Your father must miss living on the plains.", tag = "Persuade", next = "baine_father",
           check = { pass = { any = { { disposition = { min = 65 } }, { heardLine = "cairne.h_default" }, { race = "Tauren" } } } },
           fail = { next = "baine_father_no", fx = { affinity = -1 } } },
@@ -272,7 +272,7 @@ P:NPC {
       choices = {
         { text = "Could there ever be peace in Ashenvale?", next = "ne_baine_peace" },
         { text = "The Warsong cut sacred trees. The elves have a right to their anger.", next = "BACK",
-          reply = "They do, and the Earth Mother would say so too, though I'd not say it loudly near a Warsong runner. Anger with good reason is still anger, friend, and it still needs somewhere to go.",
+          reply = "The Earth Mother would say so too, though I'd not say it loudly near a Warsong runner. Anger with good reason is still anger, friend, and it still needs somewhere to go.",
           fx = { affinity = 1, align = { honor = 1 }, opinion = { night_elves = "respect" } } },
         { text = "The elves shot first. The Horde needs that timber.", next = "BACK",
           reply = "The Horde needs timber and the elves need their trees, and both are telling the truth, which is the hardest kind of quarrel to settle. I'd only ask that we count the cost before we count the wood.",
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "A shared forest is worth trying for, Baine.", next = "BACK",
-          reply = "I think so too, and I'm glad to hear it from someone who has walked further than I have. Hamuul says the elves count time in centuries, so perhaps we only need to start asking early.",
+          reply = "I'm glad to hear it from someone who has walked further than I have. Hamuul says the elves count time in centuries, so perhaps we only need to start asking early.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { night_elves = "mixed" } } },
         { text = "Wishes don't stop arrows, Baine.", next = "BACK",
           reply = "No, they don't, and I've helped pull enough arrows out of braves to know it. But a wish is where every treaty starts, and I would rather begin there than at the end of a spear.",
@@ -319,7 +319,7 @@ P:NPC {
         { id = "xbr_default", text = "I remember. You struck when I gave the word and stopped when I gave it again, and the stopping is the harder half. My father asks us to strike only when we must, so tell me plainly, as one hunter to another: did we strike enough?" },
       },
       choices = {
-        { text = "We did. Every goblin we spared was our choice, not theirs.", next = "BACK", reply = "I think so too, and I'm glad you said it. Sparing them was our choice, and it may be the one that brings them to talk.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "We did. Every goblin we spared was our choice, not theirs.", next = "BACK", reply = "Ours, and I'm glad you said it. Sparing them was our choice, and it may be the one that brings them to talk.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "No. They came back, so we should have struck harder.", next = "BACK", reply = "Maybe, and I've wondered that on bad nights. But harder would have meant more graves, and I'm not sure they'd have stayed away even then.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'm not sure, Baine. I still think about it.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -327,7 +327,7 @@ P:NPC {
     warrior = {
       big = true,
       lines = {
-        { id = "wa_default", text = "It does, and I've carried a weapon for my people and will again. But a warrior who only knows how to end a quarrel will start a great many of them, and the plains have had enough of that." },
+        { id = "wa_default", text = "I've carried a weapon for my people and will again. But a warrior who only knows how to end a quarrel will start a great many of them, and the plains have had enough of that." },
         { id = "wa_tauren", when = { race = "Tauren" },
           text = "You'll stand with the braves at Bael'dun or against the Palemane one day, and I'll be glad of you. Only remember that the best fight is the one you were strong enough not to need." },
       },
@@ -444,7 +444,7 @@ P:NPC {
     },
     xwalk_orcs = {
       lines = {
-        { id = "xwo_default", text = "I do, and I remember that they were as hungry as we were and fought anyway. That's why I'll hear an orc out in this village even when he's being a fool, because I owe the ones on that road more than patience, and patience is the cheapest thing I can give." },
+        { id = "xwo_default", text = "I remember them all, and that they were as hungry as we were and fought anyway. That's why I'll hear an orc out in this village even when he's being a fool, because I owe the ones on that road more than patience, and patience is the cheapest thing I can give." },
       },
       choices = {
         { text = "Then I'll owe them patience too.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -496,7 +496,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you are someone who listens before you strike, {name}, and that is rarer than courage. My father taught me to value it above all else." },
+      { id = "rg_1", text = "You listen before you strike, {name}, and that is rarer than courage. My father taught me to value it above all else." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have helped Bloodhoof Village when no one asked you to, and the village remembers. So do I, and I will not forget." },
       { id = "rg_3", when = { fondness = "values" }, text = "You are gentle where you can be and fierce where you must be, and that balance is what my father hopes for in me. I see it in you." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "There is a kindness in you that the Earth Mother would smile upon, {name}. My father would say you walk under An'she's light." },
@@ -574,7 +574,7 @@ P:NPC {
       { id = "am_town", when = { grudge = "town" }, text = "Do some good for the village, and the braves will speak for you. That is how a name is mended here." },
     },
     spite = {
-      { id = "sp_1", text = "I think you have a hard heart, and the plains have no use for those. I hope you find a gentler road." },
+      { id = "sp_1", text = "A heart as hard as yours has no place on the plains. I hope you find a gentler road." },
       { id = "sp_wr", when = { grudge = { worst = "wronged" } }, text = "I think you'd have fit in well with the Grimtotem. They also speak to my father without respect." },
     },
   },
@@ -635,10 +635,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "They do, and they ask only that you fight for something worth their watching. The braves who fell to the centaur in the long years of wandering rest easier now that the tauren have a home, and a warrior who guards that home walks with their blessing." } },
+      lines = { { id = "xwarcl_default", text = "Always, and they ask only that you fight for something worth their watching. The braves who fell to the centaur in the long years of wandering rest easier now that the tauren have a home, and a warrior who guards that home walks with their blessing." } },
       choices = {
         { text = "I'll fight to guard this home, as they did.", next = "BACK", reply = "Then they'll walk beside you, and some cold morning out on the plains you'll feel them at your back.", fx = { align = { honor = 1 } } },
-        { text = "The dead can watch. My fight is my own.", next = "BACK", reply = "It is, and they'll watch it all the same. Fight well, and give them something worth their watching.", fx = { align = { honor = -1 } } },
+        { text = "The dead can watch. My fight is my own.", next = "BACK", reply = "Your own, and they'll watch it all the same. Fight well, and give them something worth their watching.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -674,7 +674,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep it far from the village, elder.", next = "BACK", reply = "Thank you, child, and the spirits will be quieter for it. They have long memories, and short tempers for fel.", fx = { align = { light = 1 } } },
-        { text = "The spirits' forgiveness means nothing to me.", next = "BACK", reply = "You'll walk among them and never hear a word. That is a lonely thing, child, and I'd not wish it on anyone.", fx = { align = { light = -1 } } },
+        { text = "The spirits' forgiveness means nothing to me.", next = "BACK", reply = "A soul like that walks among the spirits and never hears a word. That is a lonely thing, child, and I'd not wish it on anyone.", fx = { align = { light = -1 } } },
         { text = "What are the spirits saying lately?", next = "spirits" },
       },
     },
@@ -822,7 +822,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "We wandered for generations without it, and the Earth Mother kept us. But I've watched the sky long enough to know there are many lights in it, and I don't see why yours can't be one of them, even if it does look odd on a Forsaken." } },
       choices = {
-        { text = "There's room for the Light under your sky.", next = "BACK", reply = "I think there is, and the stars agree with me. Shine where you like, and I'll watch you from my rise.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "There's room for the Light under your sky.", next = "BACK", reply = "There is, and the stars agree. Shine where you like, and I'll watch you from my rise.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light is mine alone, not the sky's.", next = "BACK", reply = "Then keep it, and keep it well. Still, it looks a little lonely, all on its own.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -864,7 +864,7 @@ P:NPC {
       choices = {
         { text = "Then the young hunters can have them, and the bruised thumbs.", next = "BACK", reply = "Ha, they'll thank you for that, eventually. Bruised thumbs make for steady hands in the end.", fx = { align = { order = 1 } } },
         { text = "A pest is a pest, and I'll clear them anyway.", next = "BACK", reply = "Clear them, then, but leave a few for the youngsters. They'll need something to practice on.", fx = { align = { order = -1 } } },
-        { text = "Why keep watch on the sky?", next = "sky" },
+        { text = "You keep glancing at the sky. Is something up there?", next = "sky" },
       },
     },
     xdruid = {
@@ -1043,7 +1043,7 @@ P:NPC {
         { id = "xmage_default", text = "You could, but the hide would come back scorched, and I want that hide to hang in Bloodhoof. A hunt is a conversation between the hunter and the hunted, and fire is no kind of conversation at all." },
       },
       choices = {
-        { text = "You're right. The beast deserves an honest hunt.", next = "BACK", reply = "It does, and I'm glad you see it. I've followed that beast for years, and I'd hate to see it end as a pile of ash.", fx = { align = { light = 1 } } },
+        { text = "You're right. The beast deserves an honest hunt.", next = "BACK", reply = "I've followed that beast for years, and I'd hate to see it end as a pile of ash.", fx = { align = { light = 1 } } },
         { text = "Hunting isn't a conversation. It's a kill.", next = "BACK", reply = "For some, perhaps, but not for that beast, and not for me. Leave Mazzranache to me, mage.", fx = { align = { light = -1 } } },
         { text = "How did you get your name?", next = "name" },
       },
@@ -1052,7 +1052,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Help me find it and I'll be glad of you, because no tracker in Bloodhoof has ever seen it twice in the same place. But a druid might also tell me that a beast so old belongs to the plains more than to my skinning knife, and I'm not certain I want to hear that." } },
       choices = {
-        { text = "A beast that old has earned a fair hunt, face to face.", next = "BACK", reply = "It has, and I'd want it no other way. Let it see who has come for it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A beast that old has earned a fair hunt, face to face.", next = "BACK", reply = "I'd want it no other way. Let it see who has come for it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Old or not, it's a danger. Take it however you can.", next = "BACK", reply = "It is a danger, I'll not argue. But I'd still rather meet it honestly than take it like a thief.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1101,7 +1101,7 @@ P:NPC {
         { text = "I'll find it.", next = "END", fx = { affinity = 1, trait = { brave = 1 } } },
       },
       again = {
-        { id = "h_again", text = "Anything else? Speak softly; voices carry out on the grass, and the Earth Mother's beasts have long ears." },
+        { id = "h_again", text = "Speak softly if there's more; voices carry out on the grass, and the Earth Mother's beasts have long ears." },
       },
     },
     w7_hide = {
@@ -1134,10 +1134,10 @@ P:NPC {
     },
     dd_swoop = {
       lines = {
-        { id = "dd_swoop_1", text = "They are, and the calves can graze the slopes again without a swoop dropping on them out of the sun. Harken and I hunt different things, but we both know a hunt is only good if it leaves the plains better than it found them." },
+        { id = "dd_swoop_1", text = "Much quieter, and the calves can graze the slopes again without a swoop dropping on them out of the sun. Harken and I hunt different things, but we both know a hunt is only good if it leaves the plains better than it found them." },
       },
       choices = {
-        { text = "Hunting a bird for its quills is a poor sort of hunt.", next = "BACK", reply = "Spoken like someone who never watched a swoop take a calf's eye. Still, I'd sooner you said it than not, because a hunter should always ask himself that question.", fx = { align = { light = 1 } } },
+        { text = "Hunting a bird for its quills is a poor sort of hunt.", next = "BACK", reply = "You never watched a swoop take a calf's eye, then. Still, I'd sooner you said it than not, because a hunter should always ask himself that question.", fx = { align = { light = 1 } } },
         { text = "The swoops were taking calves. They had it coming.", next = "BACK", reply = "They were, and they did. You think like a herder, and on these plains that's no insult.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Maur.", next = "BACK" },
       },
@@ -1150,7 +1150,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we'll wait for it, and be patient.", next = "BACK", reply = "Patience, aye. Find where it drinks, and I'll bring the jerky.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "I'd rather drive it out and finish it fast.", next = "BACK", reply = "You'll drive it into the hills, and it'll learn another lesson. Go slowly, friend, as I do.", fx = { align = { order = -1 } } },
+        { text = "I'd rather drive it out and finish it fast.", next = "BACK", reply = "Drive it out and it only runs into the hills, and learns another lesson. Go slowly, friend, as I do.", fx = { align = { order = -1 } } },
       },
     },
     name = {
@@ -1263,7 +1263,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave the healing to the Earth Mother.", next = "BACK", reply = "Thank you, and I know how hard that is to hear. Slow is better than wrong, with something this old.", fx = { align = { order = 1 } } },
-        { text = "Slow healing means more poisoned water. Let me try.", next = "BACK", reply = "It does, and every day I wonder if I'm wrong to wait. Try, then, but gently, and stop if the water changes.", fx = { align = { order = -1 } } },
+        { text = "Slow healing means more poisoned water. Let me try.", next = "BACK", reply = "Some days I wonder if I'm wrong to wait. Try, then, but gently, and stop if the water changes.", fx = { align = { order = -1 } } },
         { text = "Who's poisoning the wells?", next = "who" },
       },
     },
@@ -1512,7 +1512,7 @@ P:NPC {
         { text = "The gnolls won't trouble your fields for a while, Ahab.", next = "dd_gnolls", when = { killed = { name = "Palemane", min = 15 } } },
       },
       again = {
-        { id = "h_again", text = "Anything else? Sorry, I keep looking at the lake shore in case he comes back, the way a cow watches for a strayed calf." },
+        { id = "h_again", text = "Sorry, I keep looking at the lake shore in case he comes back, the way a cow watches for a strayed calf. What were you saying?" },
       },
     },
     w7_eat = {
@@ -1778,7 +1778,7 @@ P:NPC {
         { id = "dd_kyle_night", when = { timeOfDay = "night" }, text = "He's asleep by now, and so is Kyle, across the door like a log. Ahab told the whole inn who brought that dog home, and I'll tell you what I told him: a village is only as happy as its saddest farmer, and Bloodhoof is a little happier tonight." },
       },
       choices = {
-        { text = "He should keep that dog on a rope from now on.", next = "BACK", reply = "I said the same, and Ahab looked at me as if I'd asked him to tie up the wind. He'll keep a closer eye on him, though, which is the best we'll get.", fx = { align = { order = 1 } } },
+        { text = "He should keep that dog on a rope from now on.", next = "BACK", reply = "I told Ahab that very thing, and he looked at me as if I'd asked him to tie up the wind. He'll keep a closer eye on him, though, which is the best we'll get.", fx = { align = { order = 1 } } },
         { text = "Let the pup roam. He always finds his way home.", next = "BACK", reply = "With a little help, he does! You're as soft as Ahab is, and I mean that kindly, because the plains could use more of it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Kauth.", next = "BACK" },
       },
@@ -1803,8 +1803,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Old Zarlman blesses everything from the well to my stewpot, and I let him, because it only costs me a bowl. Mull won't touch the stew, but he says the fire burns cleaner since, and I'll take a compliment wherever I find one." } },
       choices = {
-        { text = "Old ways keep a village whole. I'm glad he blesses it.", next = "BACK", reply = "It does, and I'm glad of it too. Zarlman's blessings cost me a bowl, and they've never once let me down.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A good fire needs good wood, not blessings.", next = "BACK", reply = "It does, and I chop it myself, thank you. But I'll take the blessings too, they don't weigh anything.", fx = { align = { order = -1 } } },
+        { text = "Old ways keep a village whole. I'm glad he blesses it.", next = "BACK", reply = "I'm glad of it too. Zarlman's blessings cost me a bowl, and they've never once let me down.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A good fire needs good wood, not blessings.", next = "BACK", reply = "I chop it myself, thank you. But I'll take the blessings too, they don't weigh anything.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1973,7 +1973,7 @@ P:NPC {
     },
     w7_camp3 = {
       lines = {
-        { id = "w7_camp3_l1", text = "They are, especially when they come with clubs. But they were polite about it, for ogres." },
+        { id = "w7_camp3_l1", text = "Especially when they come with clubs. But they were polite about it, for ogres." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1995,8 +1995,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every band had one, and ours sang to the earth each night before we slept, so we'd know where the water hid. Now Mulgore is home and the shamans sit up on the bluffs, and I miss hearing that singing out on the plains." } },
       choices = {
-        { text = "The bluffs keep the songs safe for everyone, and that's worth something.", next = "BACK", reply = "It is, and I'll not say otherwise. Still, I miss them out here, under the open sky.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A shaman belongs on the open road, singing for the people.", next = "BACK", reply = "I think so too, though I'd never say it to the elders. Come and sing for me sometime, if you're a shaman.", fx = { align = { order = -1 } } },
+        { text = "The bluffs keep the songs safe for everyone, and that's worth something.", next = "BACK", reply = "I'll not say otherwise. Still, I miss them out here, under the open sky.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A shaman belongs on the open road, singing for the people.", next = "BACK", reply = "So it does, though I'd never say it to the elders. Come and sing for me sometime, if you're a shaman.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

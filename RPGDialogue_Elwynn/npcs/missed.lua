@@ -70,7 +70,7 @@ P:NPC {
         { id = "yt_human", when = { race = "Human" }, text = "I watched the Goldshire guards change over at sunset, the same as you must have seen a hundred times. They stamp twice and turn, and I practised it behind the inn until Marshal Dughan nodded at me." },
       },
       choices = {
-        { text = "Why do you want to be a guard so badly?", next = "ywhy" },
+        { text = "You really want to be a guard, don't you?", next = "ywhy" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -78,7 +78,7 @@ P:NPC {
       narr = "He loses his count and has to look at his boots to find it again.",
       lines = { { id = "yw_default", text = "My father was in the King's army, and he went away when I was small and didn't come back. Mother says he kept his post right to the end, so I want to keep mine, even if it's only a corner of a game." } },
       choices = {
-        { text = "Then you honour him every step.", next = "BACK", reply = "I think so too, but don't tell the others, please.", fx = { affinity = 1 } },
+        { text = "Then you honour him every step.", next = "BACK", reply = "Every step, I hope. Don't tell the others, please.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -292,7 +292,7 @@ P:NPC {
     },
     q7_join = {
       lines = {
-        { id = "q7_join_l0", text = "It is, now that Bo won't play any more. Would you join the royal guard? You'd have to take the back corner, because all the others are taken." },
+        { id = "q7_join_l0", text = "Thin as a twig, now that Bo won't play any more. Would you join the royal guard? You'd have to take the back corner, because all the others are taken." },
       },
       choices = {
         { text = "I'd be honoured, Majesty.", next = "q7_join2", fx = { trait = { kind = 1 } }, reply = "Then kneel, but not in the puddle, and I'll do the sword part with a stick." },
@@ -502,7 +502,7 @@ P:NPC {
         { id = "h_again2", text = "I don't mind talking, since it's better than counting steps." },
       },
       choices = {
-        { text = "Why not stay behind in Goldshire?", next = "stay" },
+        { text = "Couldn't you stay behind in Goldshire?", next = "stay" },
         { text = "What's the best part of the walk?", next = "best" },
         { text = "You look ready to drop, lad.", next = "drop" },
         { text = "Who are your mother and father?", next = "yfamily" },
@@ -1018,8 +1018,8 @@ P:NPC {
       narr = "He goes suddenly quiet and picks at the edge of the smithy's wall.",
       lines = { { id = "yd_default", text = "My uncle joined them. He was a stonemason in Stormwind, and the nobles never paid the masons what they were owed, so he went to Westfall angry and never came back. Father says he's a thief now, and we aren't to say his name." } },
       choices = {
-        { text = "The nobles wronged him. He had cause.", next = "yuncle", reply = "I think so too, only I can't say it at home.", fx = { align = { order = -1 } } },
-        { text = "Being cheated doesn't make thieving right.", next = "yuncle", reply = "No, I suppose it doesn't. Father says the same.", fx = { align = { order = 1 } } },
+        { text = "The nobles wronged him. He had cause.", next = "yuncle", reply = "So do I, only I can't say it at home.", fx = { align = { order = -1 } } },
+        { text = "Being cheated doesn't make thieving right.", next = "yuncle", reply = "No, I suppose it doesn't, and Father would box my ears for thinking otherwise.", fx = { align = { order = 1 } } },
       },
     },
     yuncle = {
@@ -1176,7 +1176,7 @@ P:NPC {
       },
     },
     yspeed = {
-      lines = { { id = "ysp_default", text = "Joshua says the same, that clever matters more than quick. But clever didn't save the sheep either, did it? I'll keep running, just in case." } },
+      lines = { { id = "ysp_default", text = "Clever matters more than quick, maybe. But clever didn't save the sheep either, did it? I'll keep running, just in case." } },
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     yrogue = {
@@ -1280,7 +1280,7 @@ P:NPC {
         { text = "What have you dug up so far?", next = "dug" },
         { text = "What does Clara say about the cabbages?", next = "clara" },
         { text = "What will you do with the treasure?", next = "treasure" },
-        { text = "Why do you think the treasure is here?", next = "ywhy" },
+        { text = "What makes you think the treasure is here?", next = "ywhy" },
         { text = "Where are your parents, Markus?", next = "yparents" },
         { text = "I'm a miner. Want a tip?", next = "ytip", when = { profession = "Mining" } },
         { text = "That's a very small shovel you've got there.", next = "e3_spoon" },
@@ -1436,7 +1436,7 @@ P:NPC {
         { id = "h_again2", text = "There's time enough, {class}, so don't hurry." },
       },
       choices = {
-        { text = "Why does Northshire need a welcomer?", next = "why" },
+        { text = "Does Northshire really need a welcomer?", next = "why" },
         { text = "What should a newcomer know?", next = "know" },
         { text = "I've seen the name Stilwell before.", next = "name", when = { minLevel = 10 } },
         { text = "Who were you before you came here?", next = "ybefore" },
@@ -1470,7 +1470,7 @@ P:NPC {
     ybefore = {
       lines = { { id = "ybe_default", text = "A schoolteacher's daughter from Goldshire, and then a schoolteacher myself, until the Defias trouble emptied half the classroom. The abbey needed someone to meet the recruits, and Brother Sammuel thought I'd the right sort of voice for it." } },
       choices = {
-        { text = "Why did the classroom empty?", next = "yempty" },
+        { text = "What emptied the classroom?", next = "yempty" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "rw_default", text = "The old tree wants proof you can bring down a demon by yourself, sweet, and I happen to be one. The bow you're dreaming of was grown for hunters, and the ancients don't hand it to just anyone." } },
       choices = {
         { text = "Then I'll prove it on you.", next = "reveal_rules" },
-        { text = "Why play the troll at all?", next = "reveal_mask" },
+        { text = "What do you get out of playing the troll?", next = "reveal_mask" },
       },
     },
     reveal_mask = {

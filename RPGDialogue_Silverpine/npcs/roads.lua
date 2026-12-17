@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "I'm afraid of being torn apart and still awake for it, which is a different thing, and the worgen don't seem to mind which bits they eat. The Dark Lady gave me a second life, and I'd like to keep it in one piece. A priest walking beside me makes the road to the Sepulcher feel a good deal shorter." } },
       choices = {
         { text = "Then I'll walk with you, Erland. Stay close.", next = "BACK", reply = "Close, yes, very close. You're kinder than most who wear the Light around the dead.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your fear is your problem, Erland, not mine.", next = "BACK", reply = "It is, and I'll carry it the way I always have. Quietly, and in front.", fx = { align = { light = -1 } } },
+        { text = "Your fear is your problem, Erland, not mine.", next = "BACK", reply = "Mine, and I'll carry it the way I always have. Quietly, and in front.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "The villagers bar their doors at dusk, and by moonrise the whole of Pyrewood is worgen, howling down the south road. By morning they're farmers again and none the wiser, or so they pretend. I don't know what a priest could do for them, but I've never seen anyone try." } },
       choices = {
         { text = "They're cursed, not damned. Someone should try.", next = "BACK", reply = "They might be, and I've wondered it myself on long nights. But someone else will have to be the one who tries.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Better to burn the village and end it.", next = "BACK", reply = "The Sepulcher's said the same, more than once. I'm not sure yet that they're wrong.", fx = { align = { light = -1 } } },
+        { text = "Better to burn the village and end it.", next = "BACK", reply = "Burning is the Sepulcher's answer to everything. I'm not sure yet that they're wrong.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -334,7 +334,7 @@ P:NPC {
     },
     pyrewood_curse = {
       lines = {
-        { id = "pc_default", text = "I think nobody in Pyrewood has been seen after dark, and that worgen walk out of Pyrewood every night. Draw what lines you like between those two facts; I already have." },
+        { id = "pc_default", text = "Nobody in Pyrewood has been seen after dark, and worgen walk out of Pyrewood every night. Draw what lines you like between those two facts; I already have." },
       },
       choices = {
         { text = "They might be cursed innocents. We should be careful.", next = "BACK", reply = "Careful, yes, and that's why I'm still watching and not burning. But my patience isn't endless.", fx = { align = { light = 1 } } },
@@ -508,7 +508,7 @@ P:NPC {
         { text = "Can I ride a bat out quietly, Karos?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Would your bats bear a demon riding along?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "I doubt your bats can carry a warrior in full mail, Karos.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "Why would a mage need your bats, Karos?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "Would a mage ever need your bats, Karos?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Does anything about a paladin interest you, Karos?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Just passing.", next = "END" },
       },

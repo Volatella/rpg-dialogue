@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They respect what a mage can do, but not that you can't take a punch, and I've told them that's exactly why you need them. Learn to stand behind a shield wall and you'll live long enough to burn whatever's in front of it." } },
       choices = {
         { text = "I'll respect your shield wall, Llane, and stand where I'm told.", next = "BACK", reply = "That's all I'd ask, and you'll live longer for it. My warriors will thank you.", fx = { align = { honor = 1 } } },
-        { text = "Your warriors should be grateful for what I can do.", next = "BACK", reply = "They are, when you're standing behind them, and not before. Earn it first.", fx = { align = { honor = -1 } } },
+        { text = "Your warriors should be grateful for what I can do.", next = "BACK", reply = "Grateful when you're standing behind them, and not before. Earn it first.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "Have you any advice for me, Llane?", next = "advice" },
-        { text = "Why charge in, when I could walk up careful?", next = "charge", when = { class = "WARRIOR", maxLevel = 9 } },
+        { text = "Isn't it better to walk up careful than charge in?", next = "charge", when = { class = "WARRIOR", maxLevel = 9 } },
         { text = "Rend, Thunder Clap, Hamstring. Which matters most?", next = "kit", when = { class = "WARRIOR", minLevel = 4, maxLevel = 14 } },
         { text = "Where do I go when I've outgrown this yard?", next = "goldshire", when = { class = "WARRIOR", minLevel = 8, maxLevel = 19 } },
         { text = "My father fought in the Second War too.", next = "father", when = { class = "WARRIOR", race = "Human" } },
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "What's this test, then?", next = "goldshire_test" },
-        { text = "I'll miss the dents in your floor.", next = "BACK", reply = "You'll add to someone else's floor now. Write if you remember how.", fx = { affinity = 1 } },
+        { text = "I'll miss the dents in your floor.", next = "BACK", reply = "Someone else's floor gets them now. Write if you remember how.", fx = { affinity = 1 } },
         { text = "I'll be on my way, then.", next = "BACK" },
       },
     },
@@ -208,7 +208,7 @@ P:NPC {
       choices = { { text = "Sober it is. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     father = {
-      lines = { { id = "fa_default", text = "You'll have heard what I heard, about orcs that hit like falling trees and a mountain that burned for days. Mine came home from Blackrock Spire and never talked about it but once, and that once is why I teach shields." } },
+      lines = { { id = "fa_default", text = "No doubt you've heard what I heard, about orcs that hit like falling trees and a mountain that burned for days. Mine came home from Blackrock Spire and never talked about it but once, and that once is why I teach shields." } },
       choices = {
         { text = "Mine never came home.", next = "father_lost" },
         { text = "Mine talks about nothing else.", next = "BACK", reply = "Then listen anyway, even the tenth time, because one day you'll want to and he'll be gone.", fx = { trait = { kind = 1 } } },

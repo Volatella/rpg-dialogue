@@ -127,7 +127,7 @@ P:NPC {
       },
     },
     who_forsaken = {
-      lines = { { id = "wf_default", text = "I think they are a people in pain who have not decided what to do with it. Our elders spoke for them before the Warchief, and I hope the day never comes when we are ashamed of having done so.", fx = { learn = { "forsaken" } } } },
+      lines = { { id = "wf_default", text = "They are a people in pain who have not decided what to do with it. Our elders spoke for them before the Warchief, and I hope the day never comes when we are ashamed of having done so.", fx = { learn = { "forsaken" } } } },
       choices = {
         { text = "We have not forgotten that kindness.", next = "BACK", when = { race = "Scourge" }, reply = "Then remember it on the day it is hard to, for that is the only day it will count.", fx = { affinity = 1 } },
         { text = "A careful answer. Something else.", next = "BACK" },

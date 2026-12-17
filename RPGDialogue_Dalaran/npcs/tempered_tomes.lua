@@ -65,7 +65,7 @@ P:NPC {
           text = "Oh! Winds be with you, I suppose. I'm only reading, I promise; La'tanja does all the talking with strangers, and she's just stepped out." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I've lost my page again anyway." },
+        { id = "h_again", text = "Stay, I've lost my page again anyway." },
         { id = "h_again2", text = "I like questions far better than reading alone!" },
       },
       choices = {
@@ -100,7 +100,7 @@ P:NPC {
     },
     isles2 = {
       lines = {
-        { id = "i2_default", text = "It is, and that's why I read so much, I think, because when I'm reading I'm not thinking about it. La'tanja says that's not a method, but it gets me through the afternoons." },
+        { id = "i2_default", text = "Very, and that's why I read so much, I think, because when I'm reading I'm not thinking about it. La'tanja says that's not a method, but it gets me through the afternoons." },
       },
       choices = {
         { text = "Whatever gets you through. That's a method too.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -120,7 +120,7 @@ P:NPC {
     share = {
       big = true,
       lines = {
-        { id = "sh_default", text = "I think so, because their islands are drifting too, and a book doesn't care who reads it. La'tanja says they chose their side and their spirits, and that we owe them nothing after what happened in the highlands." },
+        { id = "sh_default", text = "Yes, because their islands are drifting too, and a book doesn't care who reads it. La'tanja says they chose their side and their spirits, and that we owe them nothing after what happened in the highlands." },
       },
       choices = {
         { text = "Share it. Knowledge belongs to everyone who needs it.", next = "BACK", reply = "That's exactly what I said, nearly word for word, and I'm going to quote you to La'tanja the very next time she gives me that look over her list.", fx = { affinity = 2, align = { light = 1 } } },
@@ -243,7 +243,7 @@ P:NPC {
           text = "A magus. Good, because I have a question about anchoring wards to stone, and the Kirin Tor keep answering it with a smile and a different question." },
       },
       again = {
-        { id = "h_again", text = "Anything else? The list is long, and the afternoon isn't." },
+        { id = "h_again", text = "Briefly; the list is long, and the afternoon isn't." },
         { id = "h_again2", text = "I can listen and read at the same time." },
       },
       choices = {
@@ -478,7 +478,7 @@ P:NPC {
         { id = "ra_default", text = "Ranath Nightstride, in the Linguists Lounge, who was Highborne when the world was young. I've gone to him three times now, and three times he's been very courteous and told me nothing at all." },
       },
       choices = {
-        { text = "Why do you keep going back?", next = "ranath2" },
+        { text = "What keeps drawing you back?", next = "ranath2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

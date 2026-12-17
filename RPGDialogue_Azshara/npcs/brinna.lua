@@ -132,7 +132,7 @@ P:NPC {
       big = true,
       lines = { { id = "kqu_d", text = "Every morning, when the mist comes off the bay and the old terraces show through it like bones. Zin-Azshari lies under that water, and my grandmother told me the Queen was so beautiful that the Highborne wept to look at her, and I think the land still remembers being loved that much, and resents us for being plain." } },
       choices = {
-        { text = "Her beauty was a lie. The land is better plain.", next = "BACK", reply = "I think so too, most days. On the misty ones, I am less sure, and that is why I keep my bowstrings dry.", fx = { align = { light = 1 } } },
+        { text = "Her beauty was a lie. The land is better plain.", next = "BACK", reply = "Most days I agree. On the misty ones, I am less sure, and that is why I keep my bowstrings dry.", fx = { align = { light = 1 } } },
         { text = "We lost something great with her, whatever she became.", next = "BACK", reply = "Say that quietly, here of all places. The Sentinels at Talrendis would not thank you for it.", fx = { align = { light = -1 } } },
       },
     },

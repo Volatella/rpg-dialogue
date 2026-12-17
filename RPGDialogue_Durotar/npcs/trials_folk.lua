@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Who is Hana'zua?", next = "hanazua" },
         { text = "What does it mean, to call earth?", next = "earth" },
-        { text = "Why felstalker hooves?", next = "felstalkers", when = { class = "SHAMAN" } },
+        { text = "Felstalker hooves? Is there something special about them?", next = "felstalkers", when = { class = "SHAMAN" } },
         { text = "What's a sapta?", next = "sapta", when = { class = "SHAMAN" } },
         { text = "How do the trolls fare among orcs here?", next = "trolls" },
         { text = "What does the earth tell you about me?", next = "w2read" },

@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The bank trusts the ledger. In the camps the Silver Hand counted us like stock, and now an orc counts gold for whoever walks in, even a knight of the Light. I'd call that progress, and I write it down." } },
       choices = {
-        { text = "Fair dealing for everyone is the right way.", next = "BACK", reply = "It is, and the ledger agrees with you. A peon's copper and a chieftain's gold go in the same column here.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fair dealing for everyone is the right way.", next = "BACK", reply = "The ledger agrees with you. A peon's copper and a chieftain's gold go in the same column here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your ledger matters less than what I do.", next = "BACK", reply = "Maybe so, but the ledger outlasts us all. I'll write down what you do, too.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Prayer beads, old letters and the odd relic they won't say a word about, mostly. The Forsaken bring things from Lordaeron that still smell of incense, and the trolls bring masks I'd rather not look at twice. I lock it all away the same and ask no questions." } },
       choices = {
-        { text = "A banker who asks no questions keeps an honest trade.", next = "BACK", reply = "It does, and it keeps the customers coming. I lock it all away and forget it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A banker who asks no questions keeps an honest trade.", next = "BACK", reply = "Keeps the customers coming, too. I lock it all away and forget it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some of those relics deserve a few questions.", next = "BACK", reply = "Some do, and I've wondered myself. But a banker who asks questions loses his customers.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I doubt they do, and the orcs who listen to them seem to keep less of it and sleep better for it. In the camps we couldn't own a copper, and now we lock up chests of it, so perhaps the spirits are right to laugh at us." } },
       choices = {
-        { text = "Gold kept in good order serves the Horde well.", next = "BACK", reply = "It does, and I count every vault twice before the lamps go out to keep it that way.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Gold kept in good order serves the Horde well.", next = "BACK", reply = "To keep it that way, I count every vault twice before the lamps go out.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Hoarded gold is just another chain, like the camps.", next = "BACK", reply = "Maybe it is, and I've thought it myself on long nights. But it's a chain we chose, at least.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -114,12 +114,12 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "I think the camps taught us what happens when orcs hand their will to something else, and I won't forget it. But the Warchief lets you serve, so I'll keep your vault as well as anyone's, as long as nothing in it scratches at the door." },
+        { id = "xwarlock_default", text = "The camps taught us what happens when orcs hand their will to something else, and I won't forget it. But the Warchief lets you serve, so I'll keep your vault as well as anyone's, as long as nothing in it scratches at the door." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I think the camps taught us what happens when orcs hand their will to something else, and I see one of those somethings leaning on my counter. The Warchief lets you serve, so I'll keep your vault as well as anyone's, but your servant stays out on the street while I do it." },
       },
       choices = {
         { text = "What I wield serves the Horde, Karus, and nothing else.", next = "BACK", reply = "Your vault is as welcome here as anyone's. I was in the camps too, friend, and I won't forget what that power did to us.", fx = { align = { order = 1 } } },
-        { text = "What I keep in my vault is my own business.", next = "BACK", reply = "It is, as long as it doesn't scratch at the lid at night. The last warlock's box kept my clerks up for a week.", fx = { align = { order = -1 } } },
+        { text = "What I keep in my vault is my own business.", next = "BACK", reply = "Your own, as long as it doesn't scratch at the lid at night. The last warlock's box kept my clerks up for a week.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -171,7 +171,7 @@ P:NPC {
     keep = {
       lines = { { id = "k_default", text = "Less gold than you'd guess. Mostly it's things they can't carry and won't sell: a father's axe, a clan banner from before the camps, letters from a cousin at Hammerfall." } },
       choices = {
-        { text = "Keepsakes are worth guarding.", next = "BACK", reply = "They are, and I guard them as if they were gold, more carefully sometimes. A clan banner can't be earned twice.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Keepsakes are worth guarding.", next = "BACK", reply = "I guard them as if they were gold, more carefully sometimes. A clan banner can't be earned twice.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sentiment is dead weight in a war.", next = "BACK", reply = "Maybe, but a grunt with nothing to come home to doesn't fight as hard. I'll keep them.", fx = { align = { honor = -1 } } },
         { text = "What do you keep here yourself?", next = "keep_own" },
       },
@@ -243,7 +243,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "They list them, and some fool always bids, though I couldn't tell you how many are real. The house takes a deposit and a cut whatever the thing is, and I don't hold with judging a buyer's faith by what he pays for it." } },
       choices = {
         { text = "The house should refuse any relic it can't vouch for.", next = "BACK", reply = "It should, maybe, but then it'd refuse half the list. Bid at your own risk.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A free market sorts out its own fools.", next = "BACK", reply = "It does, and the house takes a cut from every fool on the way out. I've built half this floor on fools.", fx = { align = { order = -1 } } },
+        { text = "A free market sorts out its own fools.", next = "BACK", reply = "The house takes a cut from every fool on the way out. I've built half this floor on fools.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Cheap is a word for buyers, and I don't use it near sellers. Blades out of Ragefire Chasm come through every week, and some are better than anything in the Drag, so watch the lists in the evening and bid before the grunts come off duty." } },
       choices = {
         { text = "I'll earn my weapons in battle, not at auction.", next = "BACK", reply = "Battle's the honest market. Come back with stories as well as weapons, and the grunts at the bank will want to hear every one.", fx = { align = { honor = 1 } } },
-        { text = "Coin buys a good axe without all the bleeding.", next = "BACK", reply = "It does, and the house thanks you for it. Bid before the Drag wakes up, because the good axes go by noon.", fx = { align = { honor = -1 } } },
+        { text = "Coin buys a good axe without all the bleeding.", next = "BACK", reply = "The house thanks you for it. Bid before the Drag wakes up, because the good axes go by noon.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "The deposit is fair. Rules keep the house honest.", next = "BACK", reply = "Tell that to the mage who's been glaring at me all morning, would you? The deposit stays.", fx = { align = { order = 1 } } },
         { text = "Your deposit is robbery with a gavel.", next = "BACK", reply = "Robbery, {g:he|she} says, from a mage who'll sell through the house all the same. Pay the deposit, mage.", fx = { align = { order = -1 } } },
-        { text = "Why do I pay a deposit?", next = "deposit" },
+        { text = "What's the deposit for?", next = "deposit" },
       },
     },
     xdruid = {
@@ -338,7 +338,7 @@ P:NPC {
         { text = "Do shamans ever sell anything through the house?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do herbs fetch a fair price here, Thathung?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Show me what's for sale.", next = "BUSINESS" },
-        { text = "Why do I pay a deposit?", next = "deposit" },
+        { text = "Do I really have to pay a deposit?", next = "deposit" },
         { text = "What sells best in Orgrimmar?", next = "sells" },
         { text = "How is this house different from Booty Bay's?", next = "neutral" },
         { text = "I'd bet stolen goods pass through your auction house.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
@@ -353,7 +353,7 @@ P:NPC {
     deposit = {
       lines = { { id = "d_default", text = "So nobody lists a hundred rusty swords for a fortune and clogs the house for a day. Sell it and you get the deposit back; leave it unsold and the house keeps it for its trouble." } },
       choices = {
-        { text = "That sounds square to me.", next = "BACK", reply = "It is, and you're the first today to say so. Thank you, {class}.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That sounds square to me.", next = "BACK", reply = "You're the first today to say so. Thank you, {class}.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It's a tax on the poor, and you know it.", next = "BACK", reply = "It's a tax on clutter, not on the poor. Sell it, and you get it back.", fx = { align = { order = -1 } } },
         { text = "Who keeps the deposits?", next = "deposit_tax" },
       },
@@ -376,8 +376,8 @@ P:NPC {
     neutral = {
       lines = { { id = "n_default", text = "This house trades only within the Horde. The goblins in Booty Bay and Gadgetzan will sell to anyone, Alliance included, and they take a much bigger cut for the privilege." } },
       choices = {
-        { text = "Trading with the Alliance seems wrong.", next = "BACK", reply = "It does, and the Warchief agrees. Trade within the Horde, and keep the gold here.", fx = { align = { honor = 1 } } },
-        { text = "Gold is gold, whoever's hand it comes from.", next = "BACK", reply = "It is, and the goblins agree with you. Go to Booty Bay if you like, but pay their cut.", fx = { align = { honor = -1 } } },
+        { text = "Trading with the Alliance seems wrong.", next = "BACK", reply = "The Warchief agrees with you. Trade within the Horde, and keep the gold here.", fx = { align = { honor = 1 } } },
+        { text = "Gold is gold, whoever's hand it comes from.", next = "BACK", reply = "Gold is gold to a goblin, too. Go to Booty Bay if you like, but pay their cut.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -464,14 +464,14 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Keep your {pet} close on the roost. The wind riders have never eaten a hunter's beast, but they look at them sometimes, and I don't like the look." },
       },
       choices = {
-        { text = "Patience and trust. That's the only way to tame anything.", next = "BACK", reply = "It is, and the beasts know it better than any rider on this tower. Patience and trust, and they'll carry you through any storm.", fx = { align = { order = 1 } } },
+        { text = "Patience and trust. That's the only way to tame anything.", next = "BACK", reply = "The beasts know it better than any rider on this tower. Patience and trust, and they'll carry you through any storm.", fx = { align = { order = 1 } } },
         { text = "A firm hand works faster than patience, in my experience.", next = "BACK", reply = "The beasts will throw you off the tower, and they'll be right to do it. Patience, friend, because a wind rider has a long memory.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "They do, and they listen better than their riders. Before a storm comes in off the sea every wind rider on this tower goes quiet and tucks its head, and I've learned to cancel the flights when they do, whatever the passengers say." } },
+      lines = { { id = "xhsham_default", text = "Better than their riders do. Before a storm comes in off the sea every wind rider on this tower goes quiet and tucks its head, and I've learned to cancel the flights when they do, whatever the passengers say." } },
       choices = {
         { text = "You're right to keep that rule, Doras.", next = "BACK", reply = "Thank you. Passengers grumble less when they hear it from someone who isn't me, so say it loudly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd fly straight into it. The air spirits wouldn't harm me.", next = "BACK", reply = "Then the beasts will refuse you, and they'll be right. Wait it out.", fx = { align = { order = -1 } } },
@@ -486,7 +486,7 @@ P:NPC {
       choices = {
         { text = "Clever beasts. I'd never try it.", next = "BACK", reply = "Wise of you, because the last one who tried was dropped right back on this tower. Fly with my blessing.", fx = { align = { honor = 1 } } },
         { text = "A good thief would steal the saddle instead.", next = "BACK", reply = "Ha! Then the wind rider would just carry you home with it. Try it, and see.", fx = { align = { honor = -1 } } },
-        { text = "Why can't I fly somewhere new?", next = "roosts" },
+        { text = "How do I fly somewhere new?", next = "roosts" },
       },
     },
     xwarlock = {
@@ -656,7 +656,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every one I register, if I had my way. The Frostwolves kept their shamans when the other clans traded theirs for warlocks, and that is why Drek'Thar still speaks for them while the rest of us had to learn it all again from Thrall." } },
       choices = {
-        { text = "A guild needs an elder to keep it honest.", next = "BACK", reply = "It does, and the Frostwolves knew it. Find one, and keep them close.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A guild needs an elder to keep it honest.", next = "BACK", reply = "The Frostwolves knew that. Find one, and keep them close.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A guild should choose its own way, not copy the old clans.", next = "BACK", reply = "Then choose well, and I'll record it. The old clans made mistakes too.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -688,7 +688,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. Openness keeps the Horde strong.", next = "BACK", reply = "That's why I record them all. We had a hidden master once, in the Shadow Council, and look where it led.", fx = { align = { order = 1 } } },
-        { text = "Some power is best kept in the dark.", next = "BACK", reply = "The Shadow Council said the same thing, and they sold us to demons. I'll be watching you, and so will the Warchief.", fx = { align = { order = -1 } } },
+        { text = "Some power is best kept in the dark.", next = "BACK", reply = "The Shadow Council kept their power in the dark, and they sold us to demons. I'll be watching you, and so will the Warchief.", fx = { align = { order = -1 } } },
         { text = "What were the old clans like?", next = "clans" },
       },
     },
@@ -721,7 +721,7 @@ P:NPC {
       },
       choices = {
         { text = "Then every new clan is a blow against them.", next = "BACK", reply = "That's how I see it, though I'd never say it to a Theramore envoy. Write your name in my ledger, and let them count it.", fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
-        { text = "The clans should serve the Warchief, not old grudges.", next = "BACK", reply = "They do, every one of them, and the Warchief signs the charters himself. But a grudge keeps a clan's name warm on cold nights, and I won't apologize for that.", fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
+        { text = "The clans should serve the Warchief, not old grudges.", next = "BACK", reply = "They serve, every one of them, and the Warchief signs the charters himself. But a grudge keeps a clan's name warm on cold nights, and I won't apologize for that.", fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -769,7 +769,7 @@ P:NPC {
       lines = { { id = "cb_default", text = "Freer, perhaps, and also always at each other's throats. The Warchief's Horde is the first that chose to be one, and a hundred small guilds who chose it fill my book more proudly than one great clan that was forced." } },
       choices = {
         { text = "Old clan names won't hold this city together.", next = "BACK", reply = "They won't, and the Warchief knows it. That's why he lets me sit here with my ink and my rolls.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A people without their clans has lost something.", next = "BACK", reply = "It has, and I grieve it every day. But we chose something new, at least.", fx = { align = { order = -1 } } },
+        { text = "A people without their clans has lost something.", next = "BACK", reply = "I grieve it every day. But we chose something new, at least.", fx = { align = { order = -1 } } },
       },
     },
     peoples_op = {
@@ -784,7 +784,7 @@ P:NPC {
       },
     },
     po_loyal = {
-      lines = { { id = "pol_default", text = "Spoken like a clan elder, and better than some I knew. Write that on your charter and you'll never lack for members." } },
+      lines = { { id = "pol_default", text = "Better said than some clan elders I knew. Write that on your charter and you'll never lack for members." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     po_orcs = {
@@ -877,10 +877,10 @@ P:NPC {
     },
     prej_runthak = {
       big = true,
-      lines = { { id = "prej_runthak_default", text = "I do, and I'll tell you why to your face. I've fought the dead, and the dead don't tire, don't bleed and don't stop when their master falls. You say you've broken free, and maybe you have, but I've seen nothing yet that proves it." } },
+      lines = { { id = "prej_runthak_default", text = "Then I'll tell you why to your face. I've fought the dead, and the dead don't tire, don't bleed and don't stop when their master falls. You say you've broken free, and maybe you have, but I've seen nothing yet that proves it." } },
       choices = {
         { text = "Then judge me by what I do, not by what walks in Lordaeron.", next = "BACK", reply = "I'll judge you by it, then, and I hope I'm proved wrong. Show me.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Your fear is your problem, Overlord, not mine.", next = "BACK", reply = "It is, and I'll carry it. But I fought in the Second War, and I'll be watching you all the same.", fx = { align = { order = -1 }, affinity = -1 } },
+        { text = "Your fear is your problem, Overlord, not mine.", next = "BACK", reply = "Mine to carry, then, and I'll carry it. But I fought in the Second War, and I'll be watching you all the same.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "That's a fair worry. I'll give you time to see otherwise.", next = "prej_runthak_calm", fx = { affinity = 1 } },
         { text = "What did the dead take from you?", next = "prej_runthak_why" },
       },
@@ -897,7 +897,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_runthak_default", text = "Choose one voice to follow when the blades come out, and argue about it afterwards over grog. I've watched brave orcs die because three of them shouted three different orders, and the enemy only needed to hear one of them." } },
       choices = {
-        { text = "One leader, one order. That's how a band survives.", next = "BACK", reply = "It is, and you'll live longer for knowing it. I've buried bands that voted while the arrows fell.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "One leader, one order. That's how a band survives.", next = "BACK", reply = "You'll live longer for knowing it. I've buried bands that voted while the arrows fell.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We decide together. Nobody owns our band.", next = "BACK", reply = "And while you're deciding, the enemy strikes. Pick a leader, or pick a grave.", fx = { align = { order = -1 } } },
         { text = "Thank you, Overlord.", next = "BACK" },
       },
@@ -906,7 +906,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_ony_default", text = "You've done what most warriors in this city only boast about. That beast sat in her swamp in Dustwallow for too long, close enough to Theramore and to our own outposts to be trouble for both. When a dragon's head goes up over the city gates, the recruits stand straighter for a month, and I make sure of it." } },
       choices = {
-        { text = "The glory belongs to the Horde, Overlord, not to me.", next = "BACK", reply = "Spoken like a true warrior, and the Horde will remember it all the same. Lok'tar, and well done.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The glory belongs to the Horde, Overlord, not to me.", next = "BACK", reply = "The Horde will remember it all the same, warrior. Lok'tar, and well done.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I killed her. Let the whole city know my name.", next = "BACK", reply = "They'll know it, don't you worry. I hung that head over the gate myself, and the whole city came out to look.", fx = { align = { honor = -1 } } },
         { text = "She must have threatened Orgrimmar itself.", next = "xcl_ony2" },
       },
@@ -1014,7 +1014,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter, and a beast in my valley. Keep it close near the inn, because the recruits are bored enough to start something with it." },
         { id = "h_cl_ony", tags = { "news" }, when = { cleared = "Onyxia's Lair", faction = "Horde" }, text = "So you've been into Onyxia's lair and come out with your hide on. Every grunt in the Valley of Strength has heard about it, and half of them are lying about having been there with you." },
       },
-      again = { { id = "h_again", text = "Anything else? Make it quick; I'm on my rounds." } },
+      again = { { id = "h_again", text = "Walk with me if there's more. I'm on my rounds." } },
       choices = {
         { text = "I've been fighting the Alliance on the front, Overlord.", next = "dd_honor", when = { honorKills = { min = 100 } } },
         { text = "You watch me closer than anyone else in the valley, Overlord.", next = "prej_runthak", when = { prejudiced = true } },
@@ -1061,7 +1061,7 @@ P:NPC {
       },
     },
     hu_hate = {
-      lines = { { id = "huh_default", text = "You'll do well in the Valley of Strength, but keep it for the battlefield. The Warchief's peace is an order, and I enforce orders." } },
+      lines = { { id = "huh_default", text = "Save that for the Valley of Strength and the battlefield. The Warchief's peace is an order, and I enforce orders." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hu_respect = {
@@ -1160,7 +1160,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "They do, and better than many riders, though I'd not say that in the Valley of Honor. A war wolf learns to snap at the legs of anything that charges and keep its rider in the saddle, so treat yours like a shield-brother and it'll carry you out of fights you had no business walking into." } },
+      lines = { { id = "xwarcl_default", text = "Better than many riders, though I'd not say that in the Valley of Honor. A war wolf learns to snap at the legs of anything that charges and keep its rider in the saddle, so treat yours like a shield-brother and it'll carry you out of fights you had no business walking into." } },
       choices = {
         { text = "A wolf is a shield-brother. I'll treat mine that way.", next = "BACK", reply = "Then it'll keep you in the saddle when nothing else will. I've seen a wolf drag its rider out of a Kolkar camp by the collar.", fx = { align = { honor = 1 } } },
         { text = "A wolf is a mount. I'll ride it till it drops.", next = "BACK", reply = "Then it'll drop somewhere in the Barrens, and you'll walk the rest of the way. Don't come back for another.", fx = { align = { honor = -1 } } },
@@ -1179,7 +1179,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "A wolf raised by my hand knows no other life, and I've never seen one that didn't want to run beside its rider. Still, I'll admit the wild wolves of Durotar look at mine as if they pity them." } },
       choices = {
-        { text = "A wolf's place is beside its rider.", next = "BACK", reply = "It is, and mine are happiest there. The wild wolves can pity all they like.", fx = { align = { order = 1 } } },
+        { text = "A wolf's place is beside its rider.", next = "BACK", reply = "Mine are happiest there. The wild wolves can pity all they like.", fx = { align = { order = 1 } } },
         { text = "Every wolf should know the wild at least once.", next = "BACK", reply = "Maybe, and maybe I'll let one run someday. But mine know where home is.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1232,13 +1232,13 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage. My wolves don't like the smell of burnt air, so keep your hands still while you're in the kennels." },
         { id = "h_frostwolf", when = { origin = "orc_frostwolf" }, text = "A Frostwolf, in my kennels! Look at them, they've all come to the bars, because they smell Alterac snow on you even after all this way. I've never raised a white one, and I'm green with jealousy." },
       },
-      again = { { id = "h_again", text = "Anything else? The wolves are listening, so ask nicely." } },
+      again = { { id = "h_again", text = "The wolves are listening, so ask nicely if there's more." } },
       choices = {
         { text = "Do your wolves let a priest tend their wounds?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "I'd guess wolves have spirits of their own, Ogunaro.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do the wolves mind being raised for war?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Show me your wolves.", next = "BUSINESS" },
-        { text = "Why only orcs?", next = "orcs", when = { ["not"] = { race = "Orc" } } },
+        { text = "Only orcs may buy one?", next = "orcs", when = { ["not"] = { race = "Orc" } } },
         { text = "How do you train a wolf to carry a rider?", next = "train" },
         { text = "Orcs have always ridden wolves, haven't they?", next = "history" },
         { text = "My companion is a wolf too.", next = "hunter", when = { class = "HUNTER", pet = { family = "Wolf" } } },
@@ -1284,7 +1284,7 @@ P:NPC {
       },
       choices = {
         { text = "One wolf, one rider. That's a bond, not a mount.", next = "BACK", reply = "I've heard it said, and it sounds right to me. Maybe I'll try it someday.", fx = { affinity = 1, align = { order = -1 }, learn = { "alterac" } } },
-        { text = "Your way. The Horde needs wolves more than bonds now.", next = "BACK", reply = "It does, and I'll keep raising them for the Horde. But I envy your clan its bonds.", fx = { affinity = 1, align = { order = 1 }, learn = { "alterac" } } },
+        { text = "Your way. The Horde needs wolves more than bonds now.", next = "BACK", reply = "I'll keep raising them for the Horde. But I envy your clan its bonds.", fx = { affinity = 1, align = { order = 1 }, learn = { "alterac" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1340,7 +1340,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "I never called it that, but I suppose it is. After the camps I couldn't sit still without my hands shaking, and a pole and a quiet river were the first things that let them stop, so whatever you'd call that, I'm grateful for it." } },
       choices = {
-        { text = "Peace you find yourself is still a gift worth honouring.", next = "BACK", reply = "It is, and I'm grateful for it every morning I sit here. Not many see it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Peace you find yourself is still a gift worth honouring.", next = "BACK", reply = "I'm grateful for it every morning I sit here. Not many see it that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's only fishing, Lumak. The peace was yours alone.", next = "BACK", reply = "Maybe it is, but I'd not have found it without the river. Fish with me sometime.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1349,7 +1349,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Bellies, friend. An army marches on them, and the Barrens won't feed you unless you know where to look. The Southfury runs past the city full of fish. A grunt who can catch his own supper won't sit by a cold fire waiting for a supply kodo that never comes." } },
       choices = {
-        { text = "A warrior should never be a burden on the supply lines.", next = "BACK", reply = "Spoken like a soldier. Fish, and you'll eat well on the road while the others chew hardtack.", fx = { align = { order = 1 } } },
+        { text = "A warrior should never be a burden on the supply lines.", next = "BACK", reply = "Then fish, soldier, and you'll eat well on the road while the others chew hardtack.", fx = { align = { order = 1 } } },
         { text = "Fishing is peon work. I'll take my rations.", next = "BACK", reply = "Rations run out, and they always run out. Learn anyway; I won't tell anyone.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1381,8 +1381,8 @@ P:NPC {
         { id = "xrogue_default", text = "Patience, aye, though a fish doesn't hold a grudge when you catch it. I learned to fish in the internment camps, from an old orc who said the river was the one thing the humans couldn't lock up, and I've been patient ever since." },
       },
       choices = {
-        { text = "Then let patience bring you peace as well as fish.", next = "BACK", reply = "It has, more than I can say. Some mornings I forget I ever held an axe.", fx = { align = { light = 1 } } },
-        { text = "Patience is a weapon, and I use it like one.", next = "BACK", reply = "It is, and a good one. But the river taught me to use it gently.", fx = { align = { light = -1 } } },
+        { text = "Then let patience bring you peace as well as fish.", next = "BACK", reply = "More than I can say. Some mornings I forget I ever held an axe.", fx = { align = { light = 1 } } },
+        { text = "Patience is a weapon, and I use it like one.", next = "BACK", reply = "A good one, too. But the river taught me to use it gently.", fx = { align = { light = -1 } } },
         { text = "Why did you take up fishing?", next = "why" },
       },
     },
@@ -1413,7 +1413,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I found mine on a river after the camps, and I had more to forget than most. Your demon is staring at my lines like it means to burn them, so send it away for an hour, sit by the water in the Valley of Spirits, and see whether the fish teach you something it can't." },
       },
       choices = {
-        { text = "I'll try it, Lumak. Some quiet would do me good.", next = "BACK", reply = "I think you'll be surprised. Send it away for an hour and see what you hear.", fx = { align = { light = 1 } } },
+        { text = "I'll try it, Lumak. Some quiet would do me good.", next = "BACK", reply = "Send it away for an hour and see what you hear. It may surprise you.", fx = { align = { light = 1 } } },
         { text = "I don't need peace. I need power.", next = "BACK", reply = "I'm sorry for you, then. What I found on the river can't be had any other way.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1432,7 +1432,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Something else? Keep your voice low; voices carry over water." } },
       choices = {
-        { text = "Do you pray out here, Lumak, or just fish?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "Is fishing a kind of prayer for you, Lumak?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do the water spirits help or hinder a fisherman?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You seem to take only what the water can spare, Lumak.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Teach me to fish.", next = "BUSINESS" },
@@ -1554,14 +1554,14 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not in words, but I listen before I swing the pick, and stone tells you when it's angry if you're quiet enough. The shamans say the earth spirits of Durotar are hard and slow to forgive, and every vein I've worked agrees with them." } },
       choices = {
-        { text = "Ask first and dig carefully. That's the right way.", next = "BACK", reply = "It is, and the stone will be kinder to you for it. I've seen what happens to the ones who don't listen.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Ask first and dig carefully. That's the right way.", next = "BACK", reply = "The stone will be kinder to you for it. I've seen what happens to the ones who don't listen.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The ore is there to be taken, so I'll take it.", next = "BACK", reply = "Then the stone will remember, and it doesn't forgive. Dig carefully.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "It does, and I'll not pretend otherwise, because Durotar heals slower than any land I know. But Orgrimmar's walls had to come from somewhere, and better the Horde digs its own stone than begs it from anyone." } },
+      lines = { { id = "xdruid_default", text = "Deep scars, and I'll not pretend otherwise, because Durotar heals slower than any land I know. But Orgrimmar's walls had to come from somewhere, and better the Horde digs its own stone than begs it from anyone." } },
       choices = {
         { text = "The Horde needs walls. The hills can bear the cost.", next = "BACK", reply = "They can, and they have. Every wall you see came out of these hills, and I dug some of it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then dig less, and let the hills heal before the city grows.", next = "BACK", reply = "You sound like a tauren, but maybe you're right. Let them heal.", fx = { align = { order = -1 } } },
@@ -1582,7 +1582,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "It is, because every mage I've met wants a wand and a ring, and the ore for both comes out of a hill somebody had to dig. Start with the copper in the hills around Razor Hill, and don't try to melt the rock with fire, because it's been tried, and it only cracks." },
+        { id = "xmage_default", text = "Every mage I've met wants a wand and a ring, and the ore for both comes out of a hill somebody had to dig. Start with the copper in the hills around Razor Hill, and don't try to melt the rock with fire, because it's been tried, and it only cracks." },
       },
       choices = {
         { text = "I'll learn the trade your way, Makaru.", next = "BACK", reply = "Then we'll start with copper, same as I did, and go from there.", fx = { align = { order = 1 } } },
@@ -1653,7 +1653,7 @@ P:NPC {
       },
     },
     good_hard = {
-      lines = { { id = "gh_default", text = "You'll break more picks than veins. Plenty of young orcs have tried that, and the rock wins every time." } },
+      lines = { { id = "gh_default", text = "Expect to break more picks than veins. Plenty of young orcs have tried that, and the rock wins every time." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     who = {
@@ -1718,7 +1718,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I'd forge it honest, the same as for any grunt. The Silver Hand's hammers came down on my people in the camps, and I've hated the shape since, but a smith judges the arm swinging it. Swing it for the Horde and it's a good hammer." } },
       choices = {
         { text = "It will only ever swing for the Horde.", next = "BACK", reply = "Then it's a good hammer, whatever shape it is, and I'll forge it gladly.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A hammer swings where its owner chooses.", next = "BACK", reply = "It does, and that's why I look at the arm before I take the coin.", fx = { align = { honor = -1 } } },
+        { text = "A hammer swings where its owner chooses.", next = "BACK", reply = "That's why I look at the arm before I take the coin.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1748,7 +1748,7 @@ P:NPC {
       },
       choices = {
         { text = "A clean skinning honours the kill. I'll buy the better knife.", next = "BACK", reply = "The leatherworkers will thank you for every hide. A clean pull with a good knife is the kindest thing you can do for the kill.", fx = { align = { honor = 1 } } },
-        { text = "A torn hide still sells. I'll keep my coin.", next = "BACK", reply = "It does, for less. Buy the better knife next time.", fx = { align = { honor = -1 } } },
+        { text = "A torn hide still sells. I'll keep my coin.", next = "BACK", reply = "For less. Buy the better knife next time.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1756,7 +1756,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "My teacher thought so, and he never lit a forge without a word to the flame first. I'm less sure, but I still do it, because the one morning I forgot, my best blade cracked in the quench and I never found another reason why." } },
       choices = {
-        { text = "The old rites at the forge are worth keeping.", next = "BACK", reply = "They are, and I'll keep doing it. The flame seems to like it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The old rites at the forge are worth keeping.", next = "BACK", reply = "I'll keep doing it. The flame seems to like it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Good steel needs skill, not rituals.", next = "BACK", reply = "Maybe so, but I'll keep speaking to the flame anyway, just in case. A cracked blade is a hard lesson to learn twice.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1788,7 +1788,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Any fighter who walks out of this city should carry something they'd trust their life to, and that goes for you too. Your claws are fine in the open, but you'll be on two legs when you're tired and cornered, and that's when a good mace earns its keep." } },
       choices = {
-        { text = "I'll carry your mace and fight in the open, like a warrior.", next = "BACK", reply = "You'll be glad of it when you're tired and the fight isn't over yet.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll carry your mace and fight in the open, like a warrior.", next = "BACK", reply = "When you're tired and the fight isn't over yet, you'll be glad of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll use whatever wins, claws or steel or a knife in the back.", next = "BACK", reply = "Then carry a mace anyway, for when the claws aren't enough. I'll not judge.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1840,7 +1840,7 @@ P:NPC {
       lines = { { id = "w_default", text = "One the smith would carry himself. A blade made only to sell will break on the first good shield, and someone will die because a smith was lazy, so I don't make those, and I won't teach you to make them either." } },
       choices = {
         { text = "A smith's honour is in the steel.", next = "BACK", reply = "It is. I put my mark on every blade, and I won't put it on anything I'd be ashamed of.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some customers only want something cheap.", next = "BACK", reply = "They do, and I send them down the Drag to the goblins. I've buried two grunts whose cheap blades snapped.", fx = { align = { honor = -1 } } },
+        { text = "Some customers only want something cheap.", next = "BACK", reply = "I send those down the Drag to the goblins. I've buried two grunts whose cheap blades snapped.", fx = { align = { honor = -1 } } },
         { text = "Where do the cheap blades come from, then?", next = "weapon_cheap" },
       },
     },
@@ -2010,11 +2010,11 @@ P:NPC {
         { text = "I'd bet you've tried to bottle lightning, Nogg.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Can your machines live alongside the wild, Nogg?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Teach me engineering.", next = "BUSINESS" },
-        { text = "Why does a goblin work in Orgrimmar?", next = "why" },
+        { text = "A goblin working for the Horde? How's business?", next = "why" },
         { text = "Engineering looks dangerous.", next = "danger" },
         { text = "What can an engineer make?", next = "make" },
         { text = "Your machines or my magic. Which wins, Nogg?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why should a warrior learn engineering, Nogg?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "Does a warrior really need engineering, Nogg?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Can you really improve my aim, Nogg?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Ever tried building a cage for a demon, Nogg? Mine is getting restless.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do you make anything for rogues, Nogg?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
@@ -2033,7 +2033,7 @@ P:NPC {
       lines = { { id = "wt_default", text = "They trust me exactly as much as they trust any goblin, pal, which is to say not at all, but they need me. In my experience that's a much better arrangement than trust, and it bills more reliably." } },
       choices = {
         { text = "I'd rather be trusted.", next = "BACK", reply = "Trust is nice, pal, but it doesn't pay the rent, and need does. Ask any goblin you like.", fx = { align = { honor = 1 } } },
-        { text = "Being needed is safer.", next = "BACK", reply = "It is, pal, and it bills better too. You'd make a fine goblin.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Being needed is safer.", next = "BACK", reply = "Safer, pal, and it bills better too. You'd make a fine goblin.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
     danger = {
@@ -2107,7 +2107,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Of course they do, mon, the loa be beasts as much as anything. My grandmother say every animal got a spirit lookin' after it, and if you treat the beast bad, the spirit remember you long after the beast be gone." } },
       choices = {
-        { text = "Then every beast deserves a priest's care too.", next = "BACK", reply = "They do, mon, and my grandmother on the Echo Isles would have hugged you for sayin' it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then every beast deserves a priest's care too.", next = "BACK", reply = "My grandmother on the Echo Isles would have hugged you for sayin' dat, mon.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast is a beast. Spirits have better things to do.", next = "BACK", reply = "The spirits got plenty of time, mon. Treat the beast well anyway.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2125,7 +2125,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Better than me, mon. A cat will stare all night at a corner of the stable where there be nothin' at all, and the old witch doctors say that be a spirit passin' through, so I leave a little water in that corner and the cat sleep fine." } },
       choices = {
-        { text = "Small kindnesses to the spirits keep everything in balance.", next = "BACK", reply = "They do, mon, and the cat sleep better for it, and so do I. Little kindnesses keep the stable quiet.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Small kindnesses to the spirits keep everything in balance.", next = "BACK", reply = "De cat sleep better for it, mon, and so do I. Little kindnesses keep the stable quiet.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast spooked by nothing needs firmer handling.", next = "BACK", reply = "Firmer handling and it stare at you instead, mon. Leave the water.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2197,14 +2197,14 @@ P:NPC {
         { text = "Do warriors ever leave their mounts with you, Xon'cha?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Could you stable what follows me, Xon'cha?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "The beasts seem to fear mages, Xon'cha.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "Why are the beasts nervous of me, Xon'cha?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "The beasts shy away from me, Xon'cha. What do they sense?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Farewell, Xon'cha.", next = "END" },
       },
     },
     speak = {
       lines = { { id = "s_default", text = "Every day, and they speak back, in their way. A cat tells you with its tail, a bear tells you with its ears, and a wolf tells you everything with its whole body if you be watchin'." } },
       choices = {
-        { text = "Beasts know more than we think.", next = "BACK", reply = "They do, mon. A wolf know a storm comin' a day before the shaman do.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Beasts know more than we think.", next = "BACK", reply = "More than we ever will, mon. A wolf know a storm comin' a day before the shaman do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast only knows what it's trained to.", next = "BACK", reply = "Trained to? No, mon, a beast talks all day if you listen. Watch the ears and the tail next time, and they tell you plenty.", fx = { align = { light = -1 } } },
       },
     },

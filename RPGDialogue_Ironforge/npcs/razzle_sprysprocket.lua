@@ -61,7 +61,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind should have opened its gates to every gnome.", next = "BACK",
-          reply = "I think so too, and I'm going to have it engraved on my machine, very small, where only a gnome can read it.",
+          reply = "Hear, hear! I'm going to have that engraved on my machine, very small, where only a gnome can read it.",
           fx = { align = { light = 1 }, opinion = { humans = "distrust" } } },
         { text = "A kingdom can't take everyone. Stormwind did what it could.", next = "BACK",
           reply = "Perhaps, but they found room for the gnomes who could make them money, and that's the sort of sum even a sugar cake can't sweeten.",

@@ -111,7 +111,7 @@ P:NPC {
       },
       choices = {
         { text = "A hunt for glory is an honourable thing.", next = "BACK", reply = "Moktar would agree, and so do I, most days.", fx = { align = { honor = 1 } } },
-        { text = "Hunt for need. Glory wastes the herds.", next = "BACK", reply = "Spoken like a tauren. Perhaps you are right.", fx = { align = { honor = -1 } } },
+        { text = "Hunt for need. Glory wastes the herds.", next = "BACK", reply = "The herds would thank you for that. Perhaps you are right.", fx = { align = { honor = -1 } } },
       },
     },
     xwar = {
@@ -216,7 +216,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "Nag'zehn. My brother Bor'zehn guards the fire, Tarkreu guards the shadows, and I watch the sky. Between us, nothing reaches Moktar unseen." } },
-      again = { { id = "h_again", text = "Anything else? Low, stranger, low. Sound climbs these cliffs faster than any orc." } },
+      again = { { id = "h_again", text = "Low, stranger, low. Sound climbs these cliffs faster than any orc." } },
       choices = {
         { text = "What comes from the sky?", next = "sky" },
         { text = "Who else hunts the Needles?", next = "others" },
@@ -581,7 +581,7 @@ P:NPC {
     road = {
       lines = { { id = "r_default", text = "Centaur of the Galak clan, and quilboar out of the Barrens thorns. They know a runner carries news, and news is worth killing for." } },
       choices = {
-        { text = "Why not send an escort?", next = "escort" },
+        { text = "Wouldn't an escort be safer?", next = "escort" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -665,7 +665,7 @@ P:NPC {
       },
       choices = {
         { text = "Why is air the hardest element?", next = "air" },
-        { text = "Why live up here alone?", next = "alone" },
+        { text = "Don't you get lonely up here?", next = "alone" },
         { text = "What are the Needles like from up here?", next = "view" },
         { text = "I'm ready for the Call of Air.", next = "call", when = { class = "SHAMAN" } },
         { text = "How did you become a shaman?", next = "ybecame" },
@@ -707,7 +707,7 @@ P:NPC {
       },
     },
     fwind_climb = {
-      lines = { { id = "fwind_climb_d", text = "They do, and that is the first lesson, though they think it is only a path. A shaman who will not climb for the air will not hold it either, so I have never once moved my seat down the mountain to save their legs." } },
+      lines = { { id = "fwind_climb_d", text = "A long way, and that is the first lesson, though they think it is only a path. A shaman who will not climb for the air will not hold it either, so I have never once moved my seat down the mountain to save their legs." } },
       choices = {
         { text = "I made the climb, and I'm still standing.", next = "BACK", reply = "You are, and breathing hard. The wind noticed both." },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -814,7 +814,7 @@ P:NPC {
         { id = "x8_zuzu_2", when = { race = "Gnome" }, text = "Completely, utterly and loudly, as any gnome on this team will tell you! He lifts the whole car by himself, which saves me a jack, and when the goblins offered him a bigger hat, he said no, which is unheard of for an ogre." },
       },
       choices = {
-        { text = "Why did he turn down the hat?", next = "x8_zuzu2" },
+        { text = "He turned down the hat?", next = "x8_zuzu2" },
         { text = "An ogre loyal to gnomes. Now I've seen everything.", next = "x8_zuzu2" },
       },
     },
@@ -851,7 +851,7 @@ P:NPC {
         { id = "w7_zamek_l1", text = "Zamek! Don't say that name too loudly near the hut, he's probably listening. He's a goblin with no team and too many friends, and the last time he came by our garage, I spent an hour chasing what I thought was a fire and was actually a smoke bomb." },
       },
       choices = {
-        { text = "Why would he do that?", next = "w7_zamek2" },
+        { text = "Who would put him up to that?", next = "w7_zamek2" },
         { text = "Sounds like he got you good.", next = "w7_zamek3" },
         { text = "Can we turn to something else, Rizzle?", next = "BACK" },
       },
@@ -1060,7 +1060,7 @@ P:NPC {
         { id = "x_xhow", text = "I invented the timing device myself, a clockwork chronometer accurate to one hundredth of a second, and the race master needed somebody who could read it. The goblins tried to buy one, and I said no, twice, loudly." },
       },
       choices = {
-        { text = "Why not sell it to them?", next = "xsell" },
+        { text = "You won't sell it to them?", next = "xsell" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1467,7 +1467,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Zuzubee shout for gnomes. Gnomes give Zuzubee shiny hat that makes voice big. Zuzubee likes shiny hat very much." } },
       again = { { id = "h_again", text = "More talk? Good, good, Zuzubee likes talk almost as much as Zuzubee likes shiny hat!" } },
       choices = {
-        { text = "Why cheer for the gnomes?", next = "why" },
+        { text = "How did you end up cheering for the gnomes?", next = "why" },
         { text = "Does the hat ever explode?", next = "hat" },
         { text = "Where did you come from?", next = "xfrom" },
         { text = "Who is better, you or Fobeed?", next = "xfob" },
@@ -1668,7 +1668,7 @@ P:NPC {
     },
     xback = {
       lines = {
-        { id = "x_xback", text = "I think so, though the racing has spoiled me a little for indoor engineering. Some of the crew say we should stay out here and build something new." },
+        { id = "x_xback", text = "Probably, though the racing has spoiled me a little for indoor engineering. Some of the crew say we should stay out here and build something new." },
       },
       choices = {
         { text = "Gnomeregan is your home. Go back to it.", next = "BACK", reply = "Yes, yes, you're right, of course you're right. Probably right.", fx = { align = { order = 1 } } },
@@ -1929,7 +1929,7 @@ P:NPC {
         { text = "Do the racers harm the flats?", next = "xraces2" },
         { text = "Have you found any sign of life?", next = "ysign" },
         { text = "What have you learned from the salt?", next = "w7_salt" },
-        { text = "Why won't you sell your seedling to the goblins?", next = "x8_sell" },
+        { text = "You won't sell your seedling to the goblins?", next = "x8_sell" },
         { text = "Have you seen the elder spirit who comes to the flats?", next = "x8_elder" },
         { text = "Good luck with your work.", next = "END" },
       },
@@ -2062,7 +2062,7 @@ P:NPC {
         { id = "x8_quen_1", text = "I know him. A patient child, digging where I told him the shore once ran, and he found something growing there, which I did not expect. I watch him from the old cliffs on the nights I am here, and I find it comforts me more than any offering." },
       },
       choices = {
-        { text = "Why does it comfort you?", next = "x8_quen2" },
+        { text = "It comforts you to watch him?", next = "x8_quen2" },
         { text = "He seems devoted to his work.", next = "x8_quen2" },
         { text = "I'll leave him to his digging. Something else, Elder.", next = "BACK" },
       },
@@ -2077,7 +2077,7 @@ P:NPC {
     },
     x8_moon = {
       lines = {
-        { id = "x8_moon_1", text = "It does, {class}. On water, Elune's light moved and shattered and came together again, and the priestesses read omens in it. On salt it lies still and white, as if the moon had fallen and broken across the ground, and I find it lonely to look at." },
+        { id = "x8_moon_1", text = "Very different, {class}. On water, Elune's light moved and shattered and came together again, and the priestesses read omens in it. On salt it lies still and white, as if the moon had fallen and broken across the ground, and I find it lonely to look at." },
         { id = "x8_moon_2", when = { race = "NightElf" }, text = "It does, child of Elune. On water her light moved and shattered and came together again, and we priestesses read omens in it. On salt it lies still and white, as if the moon had fallen here, and I find it lonely." },
       },
       choices = {
@@ -2133,7 +2133,7 @@ P:NPC {
     },
     w7_sea3 = {
       lines = {
-        { id = "w7_sea3_l1", text = "It is, and yet if you stand very still at night and listen past the goblins, the wind in the needles makes the same sound the waves once did. The land has not forgotten." },
+        { id = "w7_sea3_l1", text = "Hard by day, yet if you stand very still at night and listen past the goblins, the wind in the needles makes the same sound the waves once did. The land has not forgotten." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2156,7 +2156,7 @@ P:NPC {
     festival = {
       lines = { { id = "f_default", text = "It is the turning of the year beneath the moon, when the elders of every people are honoured. In Moonglade the druids keep the great celebration, and Elune lets the old spirits linger near their descendants for a while." } },
       choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "Is it true the elders gather in Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2396,9 +2396,9 @@ P:NPC {
         { id = "h_default", text = "Johnson's the name, though the racing crowd calls me Plucky, which I suppose I've earned. I was apprenticed to Magus Tirth, and I am hiding from him, and a chicken is the last place he would look." },
         { id = "h_q", when = { questActive = TODO_QUEST("Get the Scoop") }, text = "You're asking about the Magus's business? Bawk. Then you'd better hear the whole sorry tale from me first." },
       },
-      again = { { id = "h_again", text = "Anything else? Whisper it, please, and cluck now and then so the goblins think we're discussing grain. Bawk." } },
+      again = { { id = "h_again", text = "Whisper it, please, and cluck now and then so the goblins think we're discussing grain. Bawk." } },
       choices = {
-        { text = "Why hide from your own master?", next = "tirth" },
+        { text = "You're hiding from your own master?", next = "tirth" },
         { text = "Can you turn yourself back?", next = "back" },
         { text = "The racing crowd seems fond of you.", next = "raceway" },
         { text = "I know that polymorph. I could undo it for you.", next = "mage", when = { class = "MAGE" } },

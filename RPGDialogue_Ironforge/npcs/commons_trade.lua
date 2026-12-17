@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every day, friend, wi' false names an' shill bids an' goods that turn tae lead in the bag. I've caught a few o' the Hidden Circle tryin' tae sell back what they stole from the bidders, an' they didnae enjoy what came after." } },
       choices = {
         { text = "A fair market keeps the city honest. I'll respect it.", next = "BACK", reply = "I'll remember ye said so. The house has a long memory, for those who keep it honest an' those who dinnae.", fx = { align = { honor = 1 } } },
-        { text = "A market's a game, Redmuse. Somebody has to win it.", next = "BACK", reply = "It is, an' the house wins it, every time, so play fair or play elsewhere, for I've a list o' names I dinnae let bid.", fx = { align = { honor = -1 } } },
+        { text = "A market's a game, Redmuse. Somebody has to win it.", next = "BACK", reply = "Somebody does, an' it's the house, every time, so play fair or play elsewhere, for I've a list o' names I dinnae let bid.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
         { id = "xmage_default", text = "Enchanted bits, mostly, an' whatever ye've pulled out o' a dungeon that ye cannae use yerself, because the market's hungry for anythin' that glows. The mages who do well here sell steady an' sell cheap, an' the ones who try tae corner a market learn quick that dwarves outlast them." },
       },
       choices = {
-        { text = "Steady and cheap. Sound advice.", next = "BACK", reply = "It is, an' ye'll do well by it, for the mages who listen tae me make a tidy livin', an' the others make a lot o' noise.", fx = { align = { order = 1 } } },
+        { text = "Steady and cheap. Sound advice.", next = "BACK", reply = "Ye'll do well by it, for the mages who listen tae me make a tidy livin', an' the others make a lot o' noise.", fx = { align = { order = 1 } } },
         { text = "I'll corner the market anyway, Redmuse.", next = "BACK", reply = "Ye can try, an' I'll watch wi' interest, but the market's cornered more mages than ye'd think, an' it never gives them back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -148,7 +148,7 @@ P:NPC {
         { text = "Who's the gnome working beside you?", next = "lympkin" },
         { text = "I'm a crafter. What do buyers want from me?", next = "k_craft", when = { profession = { "Blacksmithing", "Engineering", "Alchemy", "Tailoring", "Leatherworking", "Enchanting" } } },
         { text = "People must try to cheat the auction house.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why won't the house sell anything that whispers?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Is it true the house won't sell anything that whispers?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What do warriors buy most at the auction house?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What pelts sell best at the auction house?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Does anyone sell holy relics through the house, Redmuse?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -165,7 +165,7 @@ P:NPC {
         { id = "hw_default", text = "Ye pay a wee deposit tae list, an' ye name a startin' bid an' a buyout if ye like. If it sells, the house takes its cut an' sends ye the rest by post, an' if it doesnae, ye get yer goods back an' the deposit's gone." },
       },
       choices = {
-        { text = "Why keep the deposit if nothing sells?", next = "how_deposit" },
+        { text = "Doesn't keeping the deposit on unsold goods seem harsh?", next = "how_deposit" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -186,7 +186,7 @@ P:NPC {
           text = "Ore, an' ye'll know it better than me, wi' that pick on yer belt. Tin moves faster than copper this season, for the smiths are makin' bronze for the Military Ward." },
       },
       choices = {
-        { text = "Why bronze for the Military Ward?", next = "sells_bronze" },
+        { text = "What does the Military Ward want with so much bronze?", next = "sells_bronze" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -379,7 +379,7 @@ P:NPC {
         { text = "Did Gnomeregan's refugees need much healing when they came here?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you think a paladin could help win Gnomeregan back?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What does a gnomish auctioneer make of druids, then?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why keep your ledgers in gnomish shorthand?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
+        { text = "Your ledgers are in gnomish shorthand. Trouble with thieves?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "What would a gnome make of a dwarf shaman, Lympkin?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Thank you, Lympkin.", next = "END" },
       },
@@ -415,7 +415,7 @@ P:NPC {
     },
     gnomeregan_back = {
       lines = {
-        { id = "gb_default", text = "High Tinker Mekkatorque says so, and I believe him, because the alternative is to stop believing, and I'm not built for that. Until then I keep a column in my ledger for things to buy for the new city." },
+        { id = "gb_default", text = "I believe it, because the alternative is to stop believing, and I'm not built for that. Until then I keep a column in my ledger for things to buy for the new city." },
       },
       choices = {
         { text = "Then I hope that column fills up soon.", next = "BACK", fx = { affinity = 2, learn = { "gnomeregan" } } },
@@ -646,7 +646,7 @@ P:NPC {
         { id = "go_default", text = "The Thunderbrews have a new ale they won't let anyone taste, the Military Ward's buyin' every crate o' bandages I have, an' Redmuse at the auction house says tin's dearer than she's ever seen it." },
       },
       choices = {
-        { text = "Why does the Ward need so many bandages?", next = "gossip_ward" },
+        { text = "Who's using up all the Ward's bandages?", next = "gossip_ward" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -913,7 +913,7 @@ P:NPC {
       choices = {
         { text = "A tabard should only be worn by those who've earned the colors.", next = "BACK", reply = "Exactly so, for a crest's a promise, an' I'll no' stitch one for a liar.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Wear whatever colors open doors. A crest is just cloth.", next = "BACK", reply = "Just cloth? I'll thank ye no' tae say that where my needles can hear ye.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The anvil first. I'm Ironforge before I'm anything else.", next = "BACK", reply = "Spoken like a true {g:son|daughter} o' the mountain, an' I'll put the anvil front an' centre, wi' the elements round it like a crown.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The anvil first. I'm Ironforge before I'm anything else.", next = "BACK", reply = "That's what I hoped tae hear from a {g:son|daughter} o' the mountain! I'll put the anvil front an' centre, wi' the elements round it like a crown.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Put the gryphon on it. The Wildhammers kept the old ways alive.", next = "BACK", reply = "Ha, the old families will choke on their ale, an' I'll love every minute o' it, so a gryphon it is, wings an' all.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1020,7 +1020,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your tabards.", next = "BUSINESS" },
-        { text = "Why do guilds wear tabards at all?", next = "why" },
+        { text = "What's the point of a guild tabard?", next = "why" },
         { text = "What makes a good crest?", next = "crest" },
         { text = "You must be kin to Jondor.", next = "kin" },
         { text = "Do mages often set your tabards alight?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -1042,7 +1042,7 @@ P:NPC {
       },
       choices = {
         { text = "Wearing your colors openly is honest.", next = "BACK", reply = "It is. There's nothin' braver than walkin' about wi' yer friends' colours on yer chest.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Wearing colors makes you a target.", next = "BACK", reply = "It does, I'll no' deny it, but it also tells yer friends where ye are, an' I've always thought that was the better trade.", fx = { align = { honor = -1 } } },
+        { text = "Wearing colors makes you a target.", next = "BACK", reply = "I'll no' deny it, but colours also tell yer friends where ye are, an' I've always thought that was the better trade.", fx = { align = { honor = -1 } } },
       },
     },
 
@@ -1178,7 +1178,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Once, durin' the Second War, when the city feared the Horde might reach the gates, an' my grandmother kept the ledgers by candlelight wi' a Silver Hand dwarf at the door. Nobody came, but she said she never slept so sound in her life." } },
       choices = {
-        { text = "Guarding what others trust you with is honourable work.", next = "BACK", reply = "It is, an' my grandmother would have agreed, for she kept those ledgers safe wi' nothin' but a candle an' a paladin at the door.", fx = { align = { honor = 1 } } },
+        { text = "Guarding what others trust you with is honourable work.", next = "BACK", reply = "My grandmother would have agreed, for she kept those ledgers safe wi' nothin' but a candle an' a paladin at the door.", fx = { align = { honor = 1 } } },
         { text = "Guarding gold is a guard's job. A paladin has better work.", next = "BACK", reply = "Maybe so, but my grandmother would tell ye that paladin saved more than gold that night, an' she'd never forget his name.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Soleil?", next = "BACK" },
       },

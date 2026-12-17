@@ -108,7 +108,7 @@ P:NPC {
     },
     denalan_trust = {
       lines = {
-        { id = "dt_default", text = "I do, though I wish he'd come into the city more often. He forgets to eat when the work is going badly, and lately it always is." },
+        { id = "dt_default", text = "With my life, though I wish he'd come into the city more often. He forgets to eat when the work is going badly, and lately it always is." },
       },
       choices = {
         { text = "I'll check on him when I'm at the lake.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -169,7 +169,7 @@ P:NPC {
         { id = "w_after_default", text = "I plant an acorn in the ashes, once they have cooled, and I mark the place with a white stone. Most of the acorns never come up, because the soil there is too tired. A few do, and I go to see those very often." },
       },
       choices = {
-        { text = "Why plant in the ashes?", next = "w_after2" },
+        { text = "You planted in the ashes?", next = "w_after2" },
         { text = "That's a gentle thing to do.", next = "w_after2" },
       },
     },

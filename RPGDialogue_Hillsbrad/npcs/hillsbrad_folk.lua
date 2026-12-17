@@ -49,7 +49,7 @@ P:NPC {
     x7_found2 = {
       lines = { { id = "x7_found2_l", text = "He didn't; he drove every road in Tirisfal asking after a woman with a crooked front tooth. The others laughed at us, two corpses still pretending to be married, and we let them laugh, because we were the only ones who weren't alone." } },
       choices = {
-        { text = "Then he'll drive every road to get back to you.", next = "BACK", reply = "I hope so. I tell myself so every night, and some nights I believe it.", fx = { affinity = 1 } },
+        { text = "Then he'll drive every road to get back to you.", next = "BACK", reply = "I hope so. Some nights I even believe it.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, Monika.", next = "BACK" },
       },
     },
@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Deathguard thank you?", next = "w3_thank" },
-        { text = "Work keeps the waiting bearable.", next = "BACK", reply = "It does, a little. The needle goes in and out and the road stays empty, and I count stitches instead of days." },
+        { text = "Work keeps the waiting bearable.", next = "BACK", reply = "A little. The needle goes in and out and the road stays empty, and I count stitches instead of days." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
       big = true,
       lines = { { id = "wa_default", text = "Badly, and without sleep, since we don't. The others tell me the dead should let go of the living's habits, and that loving a husband is one of them." } },
       choices = {
-        { text = "Keep the habit. It's what makes you yourself.", next = "BACK", reply = "I think I will, then, whatever the others say. A dead wife who still loves her husband is no stranger than the rest of us.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Keep the habit. It's what makes you yourself.", next = "BACK", reply = "I will, then, whatever the others say. A dead wife who still loves her husband is no stranger than the rest of us.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "They're right. The Forsaken must leave the old life behind.", next = "BACK", reply = "Perhaps they are, and perhaps one day I'll agree with them. Not today, though, and not while he might still be out there.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -223,7 +223,7 @@ P:NPC {
     tm_ap_wolves = {
       lines = { { id = "tm_ap_wolves_d", text = "Not within a stone's throw. I walked a young one past it once, on a short lead, and it lay flat in the road and wouldn't rise until I'd carried it back to the stable. I took that as an answer, and I haven't asked the question twice." } },
       choices = {
-        { text = "Animals know more than we credit.", next = "BACK", reply = "They do, and they've far better manners about it than the Apothecaries.", fx = { affinity = 1 } },
+        { text = "Animals know more than we credit.", next = "BACK", reply = "Much more, and they've far better manners about it than the Apothecaries.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -296,7 +296,7 @@ P:NPC {
     },
     d2_town = {
       lines = {
-        { id = "d2_town_1", text = "It was, and these stalls kept the miller's draught horses when the mill still turned. Southshore's just down the road, and I used to sell them colts every spring, and now their militia shoots at anything that comes from this direction." },
+        { id = "d2_town_1", text = "Human through and through, and these stalls kept the miller's draught horses when the mill still turned. Southshore's just down the road, and I used to sell them colts every spring, and now their militia shoots at anything that comes from this direction." },
       },
       choices = {
         { text = "Does that trouble you?", next = "d2_town2" },
@@ -447,7 +447,7 @@ P:NPC {
         { id = "w3_taught_1", text = "A smith in the internment camps, an old orc called Grukh, who was made to forge chains for the humans and taught me in the hours they didn't watch. My first axe was made from a broken shackle, and I still have it, though it's a poor axe." },
       },
       choices = {
-        { text = "Why keep a poor axe?", next = "w3_axe" },
+        { text = "That axe looks poor. What makes it worth keeping?", next = "w3_axe" },
         { text = "The camps made many orcs strong.", next = "BACK", reply = "They made us angry. Strong we were before. The Warchief turned the anger into something better, and so did Grukh, in his small way." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -527,10 +527,10 @@ P:NPC {
         { id = "h_again", text = "Something more? Ask, then buy an axe." },
       },
       choices = {
-        { text = "A weaponsmith should test every edge before he sells it.", next = "BACK", reply = "I do, on my own thumb, and the scars prove it. An untested edge is a lie.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A weaponsmith should test every edge before he sells it.", next = "BACK", reply = "On my own thumb, and the scars prove it. An untested edge is a lie.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Nobody comes back to complain about a blade that failed them.", next = "BACK", reply = "No, because they're dead, and the Deathguard need every one of them alive. Get out of my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your weapons.", next = "BUSINESS" },
-        { text = "Why is an orc in Tarren Mill?", next = "why" },
+        { text = "What brings an orc to Tarren Mill?", next = "why" },
         { text = "What do you think of the Forsaken?", next = "forsaken" },
         { text = "How do the orcs here find Tarren Mill?", next = "d2_orcs" },
         { text = "Where does your steel come from?", next = "d2_steel" },
@@ -636,7 +636,7 @@ P:NPC {
     dh_ne_read = {
       lines = { { id = "dh_ne_read_d", text = "And then what, love, hang for it? I'll hear what the riders let slip, the same as anyone, but I'll not crack a seal, not even for Southshore. Let the Marshal carry that weight, since he's paid to." } },
       choices = {
-        { text = "Fair enough. It's his burden.", next = "BACK", reply = "It is, and he's welcome to it. I've enough to carry with twelve hungry birds.", fx = { affinity = 1 } },
+        { text = "Fair enough. It's his burden.", next = "BACK", reply = "He's welcome to it. I've enough to carry with twelve hungry birds.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -652,7 +652,7 @@ P:NPC {
     },
     w3_knew = {
       lines = {
-        { id = "w3_knew_1", text = "I think it smelled Alterac on him, the mountain damp and the camp smoke, because the Wildhammer birds hate the Syndicate as much as the dwarves do. I gave that gryphon a whole salmon that night, and I'd give it another." },
+        { id = "w3_knew_1", text = "It must have smelled Alterac on him, the mountain damp and the camp smoke, because the Wildhammer birds hate the Syndicate as much as the dwarves do. I gave that gryphon a whole salmon that night, and I'd give it another." },
       },
       choices = {
         { text = "It earned it. Something else.", next = "BACK" },
@@ -833,7 +833,7 @@ P:NPC {
       },
     },
     x7_fav2 = {
-      lines = { { id = "x7_fav2_l", text = "I think she can't see them well enough to be scared, which is a lesson, maybe. When she does stamp, I know something's out there, and I ring the bell for the militia, and she's been right twice." } },
+      lines = { { id = "x7_fav2_l", text = "She can't see them well enough to be scared, which is a lesson, maybe. When she does stamp, I know something's out there, and I ring the bell for the militia, and she's been right twice." } },
       choices = {
         { text = "Then Bramble's earned her oats.", next = "BACK", reply = "Double oats! I give her double, and don't tell the Magistrate.", fx = { affinity = 1 } },
         { text = "I had something else on my mind, then.", next = "BACK" },
@@ -869,7 +869,7 @@ P:NPC {
     },
     d2_feed2 = {
       lines = {
-        { id = "d2_feed2_1", text = "Everyone says so, but nobody says it loudly, because then they'd have to do something about it. I give the horses a bit less and tell them it's for their figures, and I don't think they believe me." },
+        { id = "d2_feed2_1", text = "It's no secret, but nobody says it loudly, because then they'd have to do something about it. I give the horses a bit less and tell them it's for their figures, and I don't think they believe me." },
       },
       choices = {
         { text = "Horses are smarter than they look.", next = "BACK", reply = "They are! Smarter than me, some days, and they know it too." },
@@ -921,7 +921,7 @@ P:NPC {
           text = "Oh! Oh, you're... you're with the Horde, aren't you? I'm not supposed to... please don't hurt the horses." },
       },
       again = {
-        { id = "h_again", text = "Anything else? I'm not busy, I'm never busy." },
+        { id = "h_again", text = "I'm not busy, I'm never busy." },
       },
       choices = {
         { text = "I'd like to stable a pet.", next = "BUSINESS" },
@@ -996,7 +996,7 @@ P:NPC {
       lines = { { id = "x7_rooms_l", text = "A Kirin Tor mage who stares at the lake all day and tips in silver, two dwarves on their way up to the Stormpike in Alterac, and a man who says he sells wool but has never once mentioned a sheep." } },
       choices = {
         { text = "The wool seller sounds suspicious.", next = "x7_rooms2" },
-        { text = "Why does the mage watch the lake?", next = "x7_rooms2" },
+        { text = "What does the mage watch the lake for?", next = "x7_rooms2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1031,7 +1031,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you two get on?", next = "w3_geton" },
-        { text = "Sounds like you run the place.", next = "BACK", reply = "I do, and Kelly knows it, and I'd thank you not to tell him I said so. He's sensitive about the mug." },
+        { text = "Sounds like you run the place.", next = "BACK", reply = "Someone has to, and Kelly knows it, and I'd thank you not to tell him I said so. He's sensitive about the mug." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1064,7 +1064,7 @@ P:NPC {
     },
     d2_stories = {
       lines = {
-        { id = "d2_stories_1", text = "They do, and I've a jar for the coins I never get. The best one this month was from a lad who swore he saw the Syndicate hauling a boat up onto Sofera's Naze, which is a good way from any water." },
+        { id = "d2_stories_1", text = "Always, and I've a jar for the coins I never get. The best one this month was from a lad who swore he saw the Syndicate hauling a boat up onto Sofera's Naze, which is a good way from any water." },
       },
       choices = {
         { text = "Do you believe him?", next = "d2_stories2" },
@@ -1136,7 +1136,7 @@ P:NPC {
       lines = { { id = "gb_default", text = "Nobody knows, love, and the Marshal won't say. Some want him to march on the Mill tonight, and the rest want to wait and see, and they argue about it over my tables until closing." } },
       choices = {
         { text = "Wait and see. A march could start a war.", next = "BACK", reply = "Try telling them, because they never listen to a barmaid. One wrong step and we'll all be burying sons again.", fx = { align = { order = 1 } } },
-        { text = "March tonight. Waiting is how towns die.", next = "BACK", reply = "You'll get half my tables cheering and the other half shouting, love, so mind you don't say it too loud in here.", fx = { align = { order = -1 } } },
+        { text = "March tonight. Waiting is how towns die.", next = "BACK", reply = "Say that in here and half my tables will cheer and the other half will shout, love, so mind you don't say it too loud.", fx = { align = { order = -1 } } },
       },
     },
     work = {
@@ -1188,7 +1188,7 @@ P:NPC {
     bsm_so_ride = {
       lines = { { id = "bsm_so_ride_d", text = "Half a morning at a hard march, and longer when the road's wet, which in Hillsbrad is most of the year. The Forsaken can do a great deal in half a morning. Last spring we lost two barns and Farmer Getz's best plough horse before the first militiaman came over the hill." } },
       choices = {
-        { text = "Half a morning is far too long.", next = "BACK", reply = "It is, and I've written to Southshore to say so three times this year. Horrace keeps copies, in case anyone ever asks who warned them.", fx = { affinity = 1 } },
+        { text = "Half a morning is far too long.", next = "BACK", reply = "Far too long, and I've written to Southshore to say so three times this year. Horrace keeps copies, in case anyone ever asks who warned them.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1220,7 +1220,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Was there something more? The town doesn't run itself, I'm afraid." } },
       choices = {
-        { text = "Why does the watch never sleep here?", next = "tarren" },
+        { text = "Doesn't the watch here ever sleep?", next = "tarren" },
         { text = "Does Southshore send help when Tarren Mill strikes?", next = "bsm_south" },
         { text = "How did Hillsbrad fare in the war?", next = "war" },
         { text = "A town this close to the Forsaken should arm every farmer.", next = "BACK", reply = "I've thought of it, and I may yet come to it. But a farmer with a pike is a farmer who isn't bringing in the harvest, and we'd starve before they ever reached us.", fx = { align = { order = 1 } } },
@@ -1314,7 +1314,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Horrace Whitesteed, clerk to the magistrate. Every bushel, every deed and every death in Hillsbrad goes through this desk, and I write all of it down." },
       },
-      again = { { id = "h_again", text = "Anything else? I've three more columns to tally before I can sleep." } },
+      again = { { id = "h_again", text = "Three more columns to tally before I can sleep, so be brief." } },
       choices = {
         { text = "Every death? That must be a long list.", next = "deaths" },
         { text = "Who owns the land around Hillsbrad, according to your deeds?", next = "hw_deeds" },

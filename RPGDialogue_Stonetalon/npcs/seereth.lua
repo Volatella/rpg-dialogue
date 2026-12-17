@@ -55,10 +55,10 @@ P:NPC {
     },
     x8_grim = {
       lines = {
-        { id = "x8_grim_1", text = "They do, and they listen well, better than I do. But the Grimtotem hate every outsider, orc or tauren or goblin, and they would sooner the whole mountain burn than share it. I asked one of their shamans for counsel once, and he threw a stone at me." },
+        { id = "x8_grim_1", text = "Better than I do. But the Grimtotem hate every outsider, orc or tauren or goblin, and they would sooner the whole mountain burn than share it. I asked one of their shamans for counsel once, and he threw a stone at me." },
       },
       choices = {
-        { text = "Why do they hate outsiders so?", next = "x8_grim2" },
+        { text = "What do the Grimtotem have against outsiders?", next = "x8_grim2" },
         { text = "A stone is an answer of sorts.", next = "x8_grim2" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
         { text = "What did the spirits say about the ravine, Seereth?", next = "dd_earthen", when = { questDone = TODO_QUEST("Earthen Arise") } },
         { text = "What do the spirits say?", next = "spirits" },
         { text = "The goblins seem to want this whole forest.", next = "venture" },
-        { text = "Why go to the tauren elders?", next = "elders", when = { any = { { questDone = TODO_QUEST("Goblin Invaders") }, { questActive = TODO_QUEST("The Elder Crone") } } } },
+        { text = "The tauren elders would know more than you?", next = "elders", when = { any = { { questDone = TODO_QUEST("Goblin Invaders") }, { questActive = TODO_QUEST("The Elder Crone") } } } },
         { text = "Tell me about your vision.", next = "vision", when = { any = { { questActive = TODO_QUEST("Shredding Machines") }, { questDone = TODO_QUEST("Shredding Machines") } } } },
         { text = "I hear them too, Seereth.", next = "shaman_s", when = { class = "SHAMAN" } },
         { text = "What can I do?", next = "BUSINESS" },
@@ -159,7 +159,7 @@ P:NPC {
         { id = "sa_default", text = "Few shaman, many fights. Someone had to come. I asked for help when I got here, and I'm not ashamed of it; there's no dishonor in knowing your own strength." },
       },
       choices = {
-        { text = "Asking for help is wisdom, not weakness.", next = "BACK", reply = "It is, and I'm glad to hear it said without being taught. My own teacher had to shout it at me for a year.", fx = { align = { order = -1 } } },
+        { text = "Asking for help is wisdom, not weakness.", next = "BACK", reply = "I'm glad to hear it said without being taught. My own teacher had to shout it at me for a year.", fx = { align = { order = -1 } } },
         { text = "Orgrimmar should have sent more. That's their duty.", next = "BACK", reply = "Perhaps they should, but Orgrimmar has a whole Horde to look after. I'd rather do what I can here than wait for help that may not come.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

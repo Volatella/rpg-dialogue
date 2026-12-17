@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Old ones, old ones, from before the Second War, with pages that whisper when you turn them, or so my fellow tells me. I don't read them myself, I only know a fellow who knows a fellow who does." } },
       choices = {
-        { text = "Books that whisper are best left on the shelf, Remy.", next = "BACK", reply = "My fellow says the same, after he turns the page, page. I'll leave them on the shelf.", fx = { align = { light = 1 } } },
+        { text = "Books that whisper are best left on the shelf, Remy.", next = "BACK", reply = "Wise, wise. I'll leave them on the shelf, shelf.", fx = { align = { light = 1 } } },
         { text = "Tell your fellow I'm interested. Whispering books sound useful.", next = "BACK", reply = "I'll tell him, I'll tell him, and he'll be very pleased, pleased! Not a word to the tower, mind.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -162,7 +162,7 @@ P:NPC {
         { id = "gs_default", text = "Ye'd do better askin' the Hearthstoves, for they hear it all over the bar. What I hear is what folk buy, an' lately they're buyin' a lot o' rope for the dam road, which makes me wonder." },
       },
       choices = {
-        { text = "Why rope for the dam road?", next = "gossip_rope" },
+        { text = "Rope for the dam road? What's that for?", next = "gossip_rope" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "The young ones should listen better.", next = "BACK", reply = "They should, but they never do. I give them advice for free an' they leave it on the counter with the change.", fx = { align = { order = 1 } } },
-        { text = "The road teaches better than any shopkeeper.", next = "BACK", reply = "It does, I'll grant ye, but it charges a lot more than I do. I'd rather they learned from me.", fx = { align = { order = -1 } } },
+        { text = "The road teaches better than any shopkeeper.", next = "BACK", reply = "I'll grant ye that, but it charges a lot more than I do. I'd rather they learned from me.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -359,10 +359,10 @@ P:NPC {
     },
     spice = {
       lines = {
-        { id = "sp_default", text = "I do, an' she's never once told me what she does wi' it. I've a guess, but if I said it aloud she'd stop buyin', so I'll keep my guess an' my customer." },
+        { id = "sp_default", text = "Every month, an' she's never once told me what she does wi' it. I've a guess, but if I said it aloud she'd stop buyin', so I'll keep my guess an' my customer." },
       },
       choices = {
-        { text = "A good merchant keeps a secret.", next = "BACK", reply = "It does, an' it keeps a customer too. I'll take my guess tae the grave, or at least tae the next harvest.", fx = { align = { honor = 1 } } },
+        { text = "A good merchant keeps a secret.", next = "BACK", reply = "An' a customer too. I'll take my guess tae the grave, or at least tae the next harvest.", fx = { align = { honor = 1 } } },
         { text = "Tell me your guess anyway.", next = "BACK", reply = "An' lose my best spice buyer? No' a chance, friend. She'd hear it was me by suppertime.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -512,7 +512,7 @@ P:NPC {
         { text = "Let the customer learn about the kick the hard way.", next = "BACK", reply = "Ha! That's how I earned my name, an' I'd no' wish it on anyone else.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your wares.", next = "BUSINESS" },
         { text = "How did you earn the name Blunderblast?", next = "name" },
-        { text = "Why guns, and not bows?", next = "guns" },
+        { text = "Wouldn't a bow serve better in these hills?", next = "guns" },
         { text = "Who's your best customer?", next = "customers" },
         { text = "What's the loudest gun you've made?", next = "vb_loud" },
         { text = "What's Dakk's trouble with the woods?", next = "vb_dakk" },
@@ -683,7 +683,7 @@ P:NPC {
         { text = "A tailor should never pass off another's pattern as their own.", next = "BACK", reply = "Aye, that's right. Every pattern I sell has the maker's name stitched in the corner.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Copy a rival's pattern and sell it as your own.", next = "BACK", reply = "Then ye'll sell it once, an' every tailor in Khaz Modan will know yer name after.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your supplies.", next = "BUSINESS" },
-        { text = "Why 'Flamespinner'?", next = "name" },
+        { text = "Where does the name 'Flamespinner' come from?", next = "name" },
         { text = "Who does tailoring in a mining town?", next = "who" },
         { text = "Who are your neighbours in trade here?", next = "neighbours" },
         { text = "I sew a little. What should I buy first?", next = "tailor", when = { profession = "Tailoring" } },
@@ -699,7 +699,7 @@ P:NPC {
       },
       choices = {
         { text = "A pocket for every tool. Clever design.", next = "rf_apron" },
-        { text = "A practical pattern sells best.", next = "BACK", reply = "It does, though I'd sooner make somethin' bonny now an' then." },
+        { text = "A practical pattern sells best.", next = "BACK", reply = "Best, aye, though I'd sooner make somethin' bonny now an' then." },
       },
     },
     rf_apron = {
@@ -743,7 +743,7 @@ P:NPC {
         { id = "nr_default", text = "I do when I can get the right root, which grows on the far side o' the Wetlands an' costs me dear. Some years I make it, an' some years I sell my last bolt an' tell folk tae wait." },
       },
       choices = {
-        { text = "A family craft is worth keeping alive.", next = "BACK", reply = "It is, an' that's why I keep payin' for the root. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A family craft is worth keeping alive.", next = "BACK", reply = "That's why I keep payin' for the root. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Find a new colour. Times change.", next = "BACK", reply = "A new colour? Ye might as well tell me tae change my name. My mother dyed that red in Ironforge, an' it'll stay red.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -763,7 +763,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell the mountaineers. They'd want to know.", next = "BACK", reply = "They would, an' they'd be hurt, an' they'd keep mendin' badly. I'd rather they kept tryin' an' I kept fixin'.", fx = { align = { honor = 1 } } },
-        { text = "Kindness is worth a crooked seam.", next = "BACK", reply = "It is, an' I'll keep sayin' nothin' about it. The mountaineers have troggs tae worry about, no' my stitches.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
+        { text = "Kindness is worth a crooked seam.", next = "BACK", reply = "So I'll keep sayin' nothin' about it. The mountaineers have troggs tae worry about, no' my stitches.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
         { text = "What's the strangest thing you've mended?", next = "who_strange" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -778,7 +778,7 @@ P:NPC {
     },
     neighbours = {
       lines = { { id = "nb_default", text = "Drac Roughcut has the trade goods in the Stoutlager, an' he an' I split the thread custom wi'out ever havin' discussed it. Yanni Stoutheart sells the general goods, an' Vidra Hearthstove feeds the lot o' us." } },
-      choices = { { text = "It sounds a settled sort of town.", next = "BACK", reply = "It is, an' I'd no' have it otherwise. I've had my fill o' cities.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "It sounds a settled sort of town.", next = "BACK", reply = "Settled as a stone, an' I'd no' have it otherwise. I've had my fill o' cities.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     tailor = {
       lines = { { id = "tl_default", text = "Coarse thread an' a bolt o' linen, an' dinnae let anyone sell ye silk till yer seams lie flat. I've watched young tailors ruin good cloth because they wanted a robe before they could manage a shirt." } },

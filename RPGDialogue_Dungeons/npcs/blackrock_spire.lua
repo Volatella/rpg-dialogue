@@ -101,7 +101,7 @@ P:NPC {
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "What did the black flight do to yours?", next = "ywrong" },
         { text = "How do you move through the Spire unseen?", next = "w8_move" },
-        { text = "Why would one like you trust a mortal like me?", next = "x6_trust" },
+        { text = "What makes you trust a mortal like me?", next = "x6_trust" },
         { text = "Who carved these halls, before the dragons came?", next = "x6_halls" },
         { text = "I'll be on my way.", next = "END" },
       },
@@ -138,7 +138,7 @@ P:NPC {
     blood = {
       lines = { { id = "bl_default", text = "When you hold the unforged seal, take it to the ledge above the Spire where a black drake roosts, and let its blood do the rest. It will not give it willingly, and you should not ask it to." } },
       choices = {
-        { text = "Then the drake dies. It has earned it.", next = "BACK", reply = "It has, many times over. Do not hesitate when the moment comes.", fx = { align = { light = -1 } } },
+        { text = "Then the drake dies. It has earned it.", next = "BACK", reply = "Many times over. Do not hesitate when the moment comes.", fx = { align = { light = -1 } } },
         { text = "I take no joy in killing even a dragon.", next = "BACK", reply = "Good. Keep that, mortal. It is rarer up here than gold.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -276,7 +276,7 @@ P:NPC {
       choices = {
         { text = "What were you doing in Blackrock Spire, anyway?", next = "fk_why" },
         { text = "How long were you in there?", next = "inside" },
-        { text = "Why hunt the Beast at all?", next = "why" },
+        { text = "Is the Beast worth the danger of hunting it?", next = "why" },
         { text = "You smell absolutely dreadful.", next = "smell" },
         { text = "What exactly is the Beast, anyway?", next = "beast" },
         { text = "A hunter knows when prey's too big to take.", next = "hunter", when = { class = "HUNTER" } },

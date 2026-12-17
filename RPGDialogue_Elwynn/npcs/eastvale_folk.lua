@@ -415,7 +415,7 @@ P:NPC {
     },
     vines_opinion = {
       lines = {
-        { id = "vo_default", text = "I do, and I keep it behind my teeth, because a vine-hand who talks about the family doesn't stay a vine-hand." },
+        { id = "vo_default", text = "Plenty of one, and I keep it behind my teeth, because a vine-hand who talks about the family doesn't stay a vine-hand." },
       },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
@@ -426,7 +426,7 @@ P:NPC {
       },
       choices = {
         { text = "That seems a poor deal for you.", next = "water_deal" },
-        { text = "Why not drink from the river?", next = "water_river" },
+        { text = "Isn't the river water good enough?", next = "water_river" },
       },
     },
     water_deal = {

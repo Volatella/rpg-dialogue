@@ -29,7 +29,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If they do, it's a cranky one, because every stone has an opinion about where it sits. A dwarf ought to know that better than me, spirits or no." } },
       choices = {
-        { text = "Set each stone with care, Dmitri. The bridge deserves it.", next = "BACK", reply = "It does, and so do the folk who'll cross it after we're gone. Spoken like a dwarf who's set a few stones in {g:his|her} time.", fx = { align = { order = 1 } } },
+        { text = "Set each stone with care, Dmitri. The bridge deserves it.", next = "BACK", reply = "So do the folk who'll cross it after we're gone. You talk like a dwarf who's set a few stones in {g:his|her} time.", fx = { align = { order = 1 } } },
         { text = "Stones are stones. Lay them faster and finish the bridge.", next = "BACK", reply = "Faster, is it? Lay them fast and you'll lay them twice, friend, once now and once when the first cart puts them in the lake.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Every hour of every day, and we get a guard for about one hour in three. The orcs don't care that it's a bridge for everybody, which I suppose is the trouble with orcs." } },
       choices = {
         { text = "Then I'll stand guard while the crew works.", next = "BACK", reply = "Then this crew will thank you, and so will I, though I'm not one for speeches. The far end is where we need you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Builders should carry their own swords, Dmitri.", next = "BACK", reply = "They do, when they can, but you can't set a stone with a sword in your hand. That's why we ask for guards.", fx = { align = { honor = -1 } } },
+        { text = "Builders should carry their own swords, Dmitri.", next = "BACK", reply = "When we can, but you can't set a stone with a sword in your hand. That's why we ask for guards.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Dmitri.", next = "BACK" },
       },
     },
@@ -161,7 +161,7 @@ P:NPC {
       },
     },
     how_misery = {
-      lines = { { id = "hm_default", text = "It is, but when the last stone goes in and the first cart rolls across, you forget every cold morning. I've walked across bridges I built thirty years ago, and they still feel like mine." } },
+      lines = { { id = "hm_default", text = "Miserable, but when the last stone goes in and the first cart rolls across, you forget every cold morning. I've walked across bridges I built thirty years ago, and they still feel like mine." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     crew = {
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Nothing with horns belongs near your bridge. I'll send it off.", next = "BACK", reply = "Oh, good, that's a relief, and Oslow would thank you twice. I'll stand right behind you while you do it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It answers to me. Best keep your distance.", next = "BACK", reply = "Distance, right, yes, plenty of distance, I'll stay over here by the mortar. Does it at least wave?", fx = { align = { light = -1 } } },
-        { text = "Why do you want adventure so badly?", next = "adventure" },
+        { text = "Don't you ever want adventure?", next = "adventure" },
       },
     },
     xapriest = {

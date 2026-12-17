@@ -314,7 +314,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're one of the few blades through this forest I don't have to count twice. You do the work, you come back, and you report, which is all I've ever asked of anyone." },
+      { id = "rg_1", text = "Few blades through this forest are ones I don't have to count twice, and you're one of them. You do the work, you come back, and you report, which is all I've ever asked of anyone." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've cleared more of my enemies from Silverpine than some of my deathstalkers have. I've put your name in my reports to the Undercity, and I don't do that for many." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You say what you mean and you say it quickly, and in a forest full of enemies, that's worth more than manners." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow a chain of command and you don't need it explained twice. I'd put a squad under you and sleep easy, if I slept." },
@@ -365,7 +365,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Turn your spells on Ambermill and on Arugal's keep, and keep turning them. The Sepulcher judges by what you burn." },
     },
     spite = {
-      { id = "sp1", text = "I think you would make a poor Forsaken, because you would whine about it. Now get out of my sight and into the forest." },
+      { id = "sp1", text = "You would make a poor Forsaken, because you would whine about it. Now get out of my sight and into the forest." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think every mage in this world is one bad idea away from Arugal, and I think you have had several already." },
     },
     humans = { { id = "tp_humans", text = "Humans surround the Sepulcher: Gilneas behind its wall, Dalaran's wizards at Ambermill, and Southshore's militia shooting at my deathstalkers. I trust none of them, and the Kirin Tor least of all." } },
@@ -562,7 +562,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "To understand them, primarily, and to find what makes the curse spread. A curse that passes from one creature to another is very like a plague, druid, and the Society takes a professional interest in anything that spreads." } },
       choices = {
-        { text = "Understanding a curse is the first step to ending it.", next = "BACK", reply = "It is, and the second step is replicating it, which I suspect you'd like less. One step at a time.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Understanding a curse is the first step to ending it.", next = "BACK", reply = "The first, and the second step is replicating it, which I suspect you'd like less. One step at a time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Learn it, then turn it on our enemies.", next = "BACK", reply = "Turn it on our enemies, yes, that's exactly the Society's thinking. You'd fit in nicely downstairs.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -639,7 +639,7 @@ P:NPC {
       },
     },
     op_kirin_tor_r1 = {
-      lines = { { id = "opkt_r1", text = "It does, and I've stopped pretending otherwise, though I'd still rather outwit them than burn them. You may not have the luxury of choosing." } },
+      lines = { { id = "opkt_r1", text = "I've stopped pretending otherwise, though I'd still rather outwit them than burn them. You may not have the luxury of choosing." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_kirin_tor_r2 = {
@@ -777,7 +777,7 @@ P:NPC {
           text = "An apprentice of the Kirin Tor, before? Then you've already learned half of what they teach and none of what they hide. Stay with me a season, and I'll fix that." },
       },
       choices = {
-        { text = "Power should be studied first. Dalaran was right about that.", next = "BACK", reply = "It was, and it's the one thing it was right about. Pity it never studied Arugal.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Power should be studied first. Dalaran was right about that.", next = "BACK", reply = "The one thing it was right about. Pity it never studied Arugal.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Power is for using. Caution is how Dalaran fell.", next = "BACK", reply = "Caution is how Dalaran survived as long as it did, I assure you. Recklessness is how it fell.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "What do they hide?", next = "mage_hide" },
       },
@@ -842,8 +842,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not in the least, and I find I don't mind, which surprises me. The arcane is a lock I picked and your elements are a door somebody opened for you, so I suppose the difference is courtesy, and I was never much good at that." } },
       choices = {
-        { text = "Courtesy keeps the door open, Archmage.", next = "BACK", reply = "It does, and I'm glad you value it. Keep it open, and I'll keep asking questions.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A picked lock opens just the same.", next = "BACK", reply = "It does, and the mages who picked theirs sit in ruins. Mind your lock, shaman.", fx = { align = { honor = -1 } } },
+        { text = "Courtesy keeps the door open, Archmage.", next = "BACK", reply = "Courtesy is rarer than mana in this place. Keep it open, and I'll keep asking questions.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A picked lock opens just the same.", next = "BACK", reply = "The mages who picked theirs sit in ruins. Mind your lock, shaman.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -851,7 +851,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "That you were simple, chiefly, and that nature magic was what a mage practised before he learned to read. Then Arugal called up his wolves and couldn't put them down again, and I'd wager no druid would have made that mistake." } },
       choices = {
-        { text = "Nature's power demands humility. Arugal had none.", next = "BACK", reply = "It does, and Arugal had none, as I've said for years. You're already wiser than he was, which is a low bar, but still.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Nature's power demands humility. Arugal had none.", next = "BACK", reply = "None at all, as I've said for years. You're already wiser than he was, which is a low bar, but still.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Arugal was weak. Power belongs to those who can hold it.", next = "BACK", reply = "Weak, yes, and power certainly held him. You may want to think about that.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -956,7 +956,7 @@ P:NPC {
     ambermill3 = {
       lines = { { id = "am3_default", text = "I trust his resentment, which is deep and has never yet misled me. The Kirin Tor left Dalar in the rubble when their city fell, and a man does not forget who walked past him. I check his readings all the same." } },
       choices = {
-        { text = "You check everyone's, I think.", next = "BACK", reply = "I do, and you should be flattered to be included. I only trouble to check the ones who matter." },
+        { text = "You check everyone's, I think.", next = "BACK", reply = "Everyone's, and you should be flattered to be included. I only trouble to check the ones who matter." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1300,12 +1300,12 @@ P:NPC {
         { text = "I doubt my kind are welcome in your crypt, Bates.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do the spiders really mind the Light, Bates?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I cut timber in Silverpine, Bates, and drank in Pyrewood.", next = "xorig_woods", when = { origin = "forsaken_silverpine_woodsman" } },
-        { text = "Why are you straightening your collar, Bates?", next = "fl", when = { flirt = true, ["not"] = { npcFlagBefore = "bates_fl_rebuff" } } },
+        { text = "Are you straightening your collar, Bates?", next = "fl", when = { flirt = true, ["not"] = { npcFlagBefore = "bates_fl_rebuff" } } },
         { text = "Just a rest, thanks.", next = "END" },
         { text = "What was Nightlash, Bates? The Deathguard wouldn't say.", next = "dd_nightlash", when = { questDone = TODO_QUEST("The Dead Fields") } },
       },
       again = {
-        { id = "h_again", text = "Anything else? The fire's not going anywhere, and neither are the rest of us; we've already made our last journey once." },
+        { id = "h_again", text = "The fire's not going anywhere, and neither are the rest of us; we've already made our last journey once." },
       },
     },
     xorig_woods = {

@@ -187,7 +187,7 @@ P:NPC {
         { id = "da_default", text = "It is! You understand, then. Most of your kind run past this marsh with their heads down and never once look at the light on the water, and I pity them for it." },
       },
       choices = {
-        { text = "The world's worth slowing down for.", next = "BACK", reply = "It is, and you say it as if you mean it, which pleases me more than you would guess. Come back at dusk sometime, when the water turns gold.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "The world's worth slowing down for.", next = "BACK", reply = "You say it as if you mean it, which pleases me more than you would guess. Come back at dusk sometime, when the water turns gold.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Beauty doesn't win wars.", next = "BACK", reply = "No, and it was never meant to, which is rather the point of it. The wars end eventually, and someone ought to remember what they were fought for.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

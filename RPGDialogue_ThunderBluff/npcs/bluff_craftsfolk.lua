@@ -57,7 +57,7 @@ P:NPC {
     },
     x7_steel2 = {
       lines = {
-        { id = "x7_steel2_l", text = "They do, and I do not forget it when I strike. My father carved wood and bone, and I think he would be glad and a little sad to see his son beating out iron that came from the orcs' hills." },
+        { id = "x7_steel2_l", text = "I do not forget it when I strike. My father carved wood and bone, and I think he would be glad and a little sad to see his son beating out iron that came from the orcs' hills." },
         { id = "x7_steel2_m", when = { profession = "Mining" }, text = "Then bring me what you dig, if it is good, and I will tell you honestly whether it is. My father carved wood and bone, and he would laugh to see his son judging ore like an orc." },
       },
       choices = {
@@ -94,7 +94,7 @@ P:NPC {
     w5_last = {
       lines = { { id = "w5_last_l", text = "A young shaman of the Winterhoof, who held a bridge alone against three Grimtotem who came at night with clubs. She did not kill them. She held them until the Bluffwatchers came, and then she sat down, because her leg was broken." } },
       choices = {
-        { text = "Why give a helm for holding, not killing?", next = "w5_last2" },
+        { text = "A helm for holding the bridge, not for killing?", next = "w5_last2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
     helm = {
       lines = { { id = "he_default", text = "In the southwest of the Stonetalon Mountains lies the Charred Vale, once green, now ashen, and the creatures left there are mad with pain. Find a chimaera matriarch, slay her, free her of her misery, and bring me her horn, galvanized by the magic of that place." } },
       choices = {
-        { text = "Why the horn of a suffering beast?", next = "horn" },
+        { text = "Must it be the horn of a suffering beast?", next = "horn" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -265,7 +265,7 @@ P:NPC {
     },
     elders = {
       big = true,
-      lines = { { id = "el_default", text = "I think the Earth Mother gave us the iron, so she must want it used. But I make my apprentices thank the ore before they melt it, all the same, because the old ways cost nothing to keep." } },
+      lines = { { id = "el_default", text = "To my mind, the Earth Mother gave us the iron, so she must want it used. But I make my apprentices thank the ore before they melt it, all the same, because the old ways cost nothing to keep." } },
       choices = {
         { text = "The old ways matter. Keep them.", next = "BACK", reply = "I will, and my apprentices will grumble about it as they always do. A little grumbling never hurt the old ways, so long as the thanks still get said.", fx = { align = { order = 1 } } },
         { text = "New skills keep the people strong. Let them change.", next = "BACK", reply = "Change, yes, but not forgetting, and those are different beasts. A smith who forgets where the iron came from soon forgets who he makes it for.", fx = { align = { order = -1 } } },
@@ -361,7 +361,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do your hides come from?", next = "hides" },
-        { text = "Why does Jahan sell your goods?", next = "jahan" },
+        { text = "How did Jahan come to sell your goods?", next = "jahan" },
         { text = "What is Hewa's Armory?", next = "armory" },
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Any advice for curing hides?", next = "curing", when = { profession = "Leatherworking" } },
@@ -424,7 +424,7 @@ P:NPC {
       choices = { { text = "Thank you, Ahanu.", next = "BACK" } },
     },
     tauren_mother = {
-      lines = { { id = "tm_default", text = "You'll know the smell of the tanning pits in your sleep, as I do. Give her my greetings, and tell her an old leatherworker on the bluff says she raised you well." } },
+      lines = { { id = "tm_default", text = "Then the smell of the tanning pits follows you into your sleep, as it does me. Give her my greetings, and tell her an old leatherworker on the bluff says she raised you well." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     druid = {
@@ -480,7 +480,7 @@ P:NPC {
     x7_kodo = {
       lines = { { id = "x7_kodo_l", text = "That's Old Thunder, and she has pulled more wagons down the Gold Road than any kodo alive, and now she's retired and furious about it. She bites because nobody asks her to haul anything any more." } },
       choices = {
-        { text = "Why not let her haul again?", next = "x7_kodo2" },
+        { text = "Couldn't she haul again, just a little?", next = "x7_kodo2" },
         { text = "I know the feeling. Let me ask something else.", next = "BACK" },
       },
     },

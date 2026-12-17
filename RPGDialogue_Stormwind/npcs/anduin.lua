@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "People are frightened, Your Majesty. Fear makes them cruel.", next = "BACK",
-          reply = "The Archbishop says so, and he says the Light is for frightened people most of all. I'll try to remember it when I'm frightened.",
+          reply = "That's true, isn't it? The Light is for frightened people most of all. I'll try to remember it when I'm frightened.",
           fx = { align = { light = 1 } } },
         { text = "Some refugees bring trouble. People remember that.", next = "BACK",
           reply = "Oh. Lady Prestor says something like that, and I never know what to say back. I suppose I'll have to think of something before I'm grown.",
@@ -292,7 +292,7 @@ P:NPC {
     },
     an_mo_light = {
       lines = {
-        { id = "anml_default", text = "Archbishop Benedictus says so too. I pray for her every night, and for Father. Sometimes I think I can feel somebody listening. I hope it's her." },
+        { id = "anml_default", text = "I'd like to believe that. I pray for her every night, and for Father. Sometimes I think I can feel somebody listening, and I hope it's her." },
       },
       choices = {
         { text = "I'm sure it is.", next = "BACK", fx = { affinity = 1 } },
@@ -523,8 +523,8 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "I think you're the first grown-up in ages who talks to me as if I'll understand the answer. I usually do, you know, if people let me try." },
-      { id = "rg_2", text = "I think you're brave, and not in the way the knights at council say it, all puffed up. You just go and do things, and then you come back and tell me about them." },
+      { id = "rg_1", text = "You talk to me as if I'll understand the answer, and hardly any grown-up does that. I usually do, you know, if people let me try." },
+      { id = "rg_2", text = "You're brave, and not in the way the knights at council say it, all puffed up. You just go and do things, and then you come back and tell me about them." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've been kind to me every time, even when there was nothing to get from it. Bolvar says that's how you know who someone really is, and I think he's right." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "Archbishop Benedictus says some people carry the Light so plainly you can almost see it on them. I think you're one of those, {name}, and I'm not just being polite." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I like you, but sometimes you look at things the way the people in the old stories do, just before they go wrong. Please don't go wrong; I'd hate that." },

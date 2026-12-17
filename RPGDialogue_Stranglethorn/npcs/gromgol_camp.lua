@@ -340,7 +340,7 @@ P:NPC {
       choices = {
         { text = "Is the zeppelin really safe?", next = "safe" },
         { text = "What's the Undercity like to deal with?", next = "undercity" },
-        { text = "Why does a goblin run Horde zeppelins?", next = "cartel" },
+        { text = "How did a goblin end up running Horde zeppelins?", next = "cartel" },
         { text = "How long is the run to Tirisfal?", next = "run" },
         { text = "You and Nez'raz split the towers.", next = "nezraz" },
         { text = "I'd sooner march than fly in that thing.", next = "march", when = { race = "Orc", class = "WARRIOR" } },
@@ -740,7 +740,7 @@ P:NPC {
     who = {
       lines = { { id = "wh_default", text = "Every grunt, every scout back from the Mosh'Ogg mound, and Commander Aggro'gosh himself, who eats standing up so no one thinks he is resting. The Far Seer eats last and least, and I save him the best of the pot, though he never notices." } },
       choices = {
-        { text = "Why does the Far Seer eat so little?", next = "wh_seer" },
+        { text = "The Far Seer barely touches his food. Is something wrong?", next = "wh_seer" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -829,7 +829,7 @@ P:NPC {
       },
     },
     x7_squibby2 = {
-      lines = { { id = "x7_squibby2_l", text = "I think every crate that passes through a goblin's hands comes out a little lighter, the way a river comes out of a mountain a little colder. I count what lands, I write down what is missing, and the commander reads it every month and sighs." } },
+      lines = { { id = "x7_squibby2_l", text = "Every crate that passes through a goblin's hands comes out a little lighter, the way a river comes out of a mountain a little colder. I count what lands, I write down what is missing, and the commander reads it every month and sighs." } },
       choices = {
         { text = "Honest counting is its own victory.", next = "BACK", reply = "It is the only kind of victory a quartermaster gets, so I take it." },
         { text = "I have another question for you, Nerrist.", next = "BACK" },
