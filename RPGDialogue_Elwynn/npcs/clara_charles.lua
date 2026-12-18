@@ -60,7 +60,7 @@ P:NPC {
     d6_westfall = {
       lines = { { id = "d6_westfall_a", text = "Some of them, I'd wager. A good many Westfall folk came through here when their farms failed, hungry and angry, and most went on to the city to find work, but some went into the hedges instead and came out wearing red." } },
       choices = {
-        { text = "I could slip up on them at the well.", next = "d6_westfall2", when = { class = "ROGUE" } },
+        { text = "I could slip up on them at the well.", next = "d6_westfall2_g", when = { class = "ROGUE" } },
         { text = "You sound almost sorry for them.", next = "d6_westfall2" },
         { text = "Hunger doesn't excuse banditry.", next = "d6_westfall2" },
       },
@@ -68,6 +68,14 @@ P:NPC {
     d6_westfall2 = {
       lines = {
         { id = "d6_westfall2_a", text = "I gave bread at this door to a boy from Westfall, two winters ago, and last month I saw his face over a red mask by the well. I don't excuse it, dear, but I know he was hungry once, and I wish someone had given him more than a loaf." },
+      },
+      choices = {
+        { text = "I'll keep it far from the house.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Let's leave that, Clara.", next = "BACK" },
+      },
+    },
+    d6_westfall2_g = {
+      lines = {
         { id = "d6_westfall2_rogue", when = { class = "ROGUE" }, text = "I don't doubt you could, dear, by the way you stand, but not near the house, please. If there's to be blood, let it be down the road where Markus can't see, and let it be quick, because I'll have to walk past that spot every day." },
       },
       choices = {

@@ -600,13 +600,21 @@ P:NPC {
       choices = {
         { text = "Sounds like she's well fed.", next = "w8_eat2" },
         { text = "A wolf needs real meat, Liam.", next = "w8_eat2" },
-        { text = "A hunter feeds a beast what it would hunt.", next = "w8_eat2", when = { class = "HUNTER" } },
+        { text = "A hunter feeds a beast what it would hunt.", next = "w8_eat2_g", when = { class = "HUNTER" } },
         { text = "I have another question for you, Liam.", next = "BACK" },
       },
     },
     w8_eat2 = {
       lines = {
         { id = "w8_eat2_a", text = "Paige says that too, and she gives her the fish heads, which smell awful, and Luna loves them more than me, I think. I'm going to save my pocket money and buy her a whole rabbit, a dead one from the butcher, not one of ours." },
+      },
+      choices = {
+        { text = "Not one of the Baron's family, then.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_eat2_g = {
+      lines = {
         { id = "w8_eat2_hu", when = { class = "HUNTER" }, text = "Like what, like a deer? Luna would be so happy if she had a deer, but I don't think Paige would let me keep one in the kitchen. Maybe you could bring her a little bit, next time, if you hunt something." },
       },
       choices = {
@@ -985,13 +993,21 @@ P:NPC {
       choices = {
         { text = "That smells wonderful.", next = "w8_stove2" },
         { text = "Twelve on one pot? That's thin soup.", next = "w8_stove2" },
-        { text = "I cook. What's the trick to stretching a pot?", next = "w8_stove2", when = { profession = "Cooking" } },
+        { text = "I cook. What's the trick to stretching a pot?", next = "w8_stove2_g", when = { profession = "Cooking" } },
         { text = "Can we turn to something else, Paige?", next = "BACK" },
       },
     },
     w8_stove2 = {
       lines = {
         { id = "w8_stove2_a", text = "It's thin and it's honest, and nobody leaves my table hungry, which is all a cook can promise. In Stromgarde we fed a garrison on less, and the soldiers still sang about it." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_stove2_g = {
+      lines = {
         { id = "w8_stove2_cook", when = { profession = "Cooking" }, text = "Bones first, for an hour, and then the barley, and then the fish at the very end so it doesn't fall apart. A pot stretched slowly tastes richer than a pot stretched in a hurry, and the children always know the difference." },
       },
       choices = {

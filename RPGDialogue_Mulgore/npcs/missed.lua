@@ -49,13 +49,21 @@ P:NPC {
       lines = { { id = "x7_visit_l", text = "The elders of Camp Narache, sometimes, who sit in the shade and say nothing for a whole afternoon. And the druids from the bluff come now and then, and lay their hands on the bones as if listening for something." } },
       choices = {
         { text = "What do the druids hear?", next = "x7_visit2" },
-        { text = "I'd listen too, if you'd let me.", next = "x7_visit2", when = { class = { "DRUID", "SHAMAN" } } },
+        { text = "I'd listen too, if you'd let me.", next = "x7_visit2_g", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     x7_visit2 = {
       lines = {
         { id = "x7_visit2_l", text = "They will not tell a brave, and I do not ask. But they always leave a little sage burning beneath the skull when they go, and the cougars will not sleep there for a day afterward." },
+      },
+      choices = {
+        { text = "The old ones deserve that respect.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_visit2_g = {
+      lines = {
         { id = "x7_visit2_dr", when = { class = { "DRUID", "SHAMAN" } }, text = "Then go and lay your hand on the great skull, and I will keep the cougars away while you do. The druids always leave a little sage burning there when they go, and the cats will not sleep beneath it for a day afterward." },
       },
       choices = {
@@ -401,7 +409,7 @@ P:NPC {
     x7_seer = {
       lines = { { id = "x7_seer_l", text = "At dawn, after each young one passes the Rite of Strength. He stands among the scaffolds and tells the ancestors the calf's name, so that they know who has joined the tribe's defenders." } },
       choices = {
-        { text = "Will he tell them mine?", next = "x7_seer2", when = { race = "Tauren" } },
+        { text = "Will he tell them mine?", next = "x7_seer2_g", when = { race = "Tauren" } },
         { text = "And when a calf fails the Rite?", next = "x7_seer2" },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
@@ -409,6 +417,14 @@ P:NPC {
     x7_seer2 = {
       lines = {
         { id = "x7_seer2_l", text = "Then he says nothing, and comes back the day they pass. The seer is hard, but he has never once let a calf be forgotten up here, and that is why the young fear him and love him both." },
+      },
+      choices = {
+        { text = "That's a fine custom.", next = "BACK" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_seer2_g = {
+      lines = {
         { id = "x7_seer2_t", when = { race = "Tauren" }, text = "He will, if he has not already, and the ancestors will know you by it. The seer is hard, but he has never once let a calf be forgotten up here, and that is why the young fear him and love him both." },
       },
       choices = {
@@ -739,13 +755,21 @@ P:NPC {
       lines = { { id = "x7_harn_l", text = "Every evening, when the stream runs slow, and he swears the fish here are bigger than in Stonebull Lake. He also swears I frighten them by talking, so I keep my voice down when he is casting." } },
       choices = {
         { text = "Are the fish bigger here?", next = "x7_harn2" },
-        { text = "I fish too. Is he worth learning from?", next = "x7_harn2", when = { profession = "Fishing" } },
+        { text = "I fish too. Is he worth learning from?", next = "x7_harn2_g", when = { profession = "Fishing" } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     x7_harn2 = {
       lines = {
         { id = "x7_harn2_l", text = "No, but he catches more of them, because nobody else bothers to fish beneath a bridge. Harn says the shade of the planks draws them in at dusk, and I think he is right, though I would never tell him so." },
+      },
+      choices = {
+        { text = "I'll try my luck under the bridge some evening.", next = "BACK", reply = "Go after Harn has gone home, or he will tell you that you are standing in his spot." },
+        { text = "Let's speak of something else, Cloudmane.", next = "BACK" },
+      },
+    },
+    x7_harn2_g = {
+      lines = {
         { id = "x7_harn2_f", when = { profession = "Fishing" }, text = "He is, if you can bear to be told you are holding the line wrong. Harn says the shade of the planks draws the fish in at dusk, and he has never once been wrong about that, though I would never tell him so." },
       },
       choices = {
@@ -2067,13 +2091,21 @@ P:NPC {
       lines = { { id = "x7_cross_l", text = "The grass. In Mulgore it is green and soft to the hoof, and then over one rise it turns yellow and hard and sharp as a knife. The smell changes too, from rain and herds to dust and something burning far off." } },
       choices = {
         { text = "Do you mind running out there?", next = "x7_cross2" },
-        { text = "I came up that road from Durotar. Worse there.", next = "x7_cross2", when = { race = { "Orc", "Troll" } } },
+        { text = "I came up that road from Durotar. Worse there.", next = "x7_cross2_g", when = { race = { "Orc", "Troll" } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     x7_cross2 = {
       lines = {
         { id = "x7_cross2_l", text = "I mind it less than the heat, and the heat less than the Kolkar. I run in the early morning, fill my skins at the Crossroads, and do not stop until I can smell the rain again." },
+      },
+      choices = {
+        { text = "Mulgore is a gift. I see that now.", next = "BACK", reply = "The Earth Mother's gift, and the Horde's, for helping us keep it.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else, Swiftwind.", next = "BACK" },
+      },
+    },
+    x7_cross2_g = {
+      lines = {
         { id = "x7_cross2_o", when = { race = { "Orc", "Troll" } }, text = "So the orc caravans tell me, and I believe them, for they drink our streams as if they had never seen water. I run in the early morning, fill my skins at the Crossroads, and do not stop until I can smell the rain again." },
       },
       choices = {

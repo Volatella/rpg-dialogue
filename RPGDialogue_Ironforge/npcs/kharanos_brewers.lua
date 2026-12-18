@@ -549,7 +549,7 @@ P:NPC {
     },
     rj_th_old = {
       lines = {
-        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "Fine is all my da's stout ever was, an' he was proud o' it. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
+        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "My da brewed by the old recipes all his life, an' his stout was never more than decent, though he was proud o' it. I don't want decent, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },

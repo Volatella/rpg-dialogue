@@ -35,13 +35,21 @@ P:NPC {
       },
       choices = {
         { text = "Where do the herbs come from?", next = "q4_herbs2" },
-        { text = "I gather those myself out in the hills.", next = "q4_herbs2", when = { profession = "Herbalism" } },
+        { text = "I gather those myself out in the hills.", next = "q4_herbs2_g", when = { profession = "Herbalism" } },
         { text = "Nothing that glows. Wise. Something else?", next = "BACK" },
       },
     },
     q4_herbs2 = {
       lines = {
         { id = "q4_herbs2_l", text = "Herbalists bring them in by the sack, an' my brother sends his weeds, an' Mistress Tally sorts the lot wi' one look. Silverleaf grows thin up here in the cold, so a good bundle fetches more in Ironforge than it would anywhere warmer." },
+      },
+      choices = {
+        { text = "Good to know where the coin is.", next = "BACK", reply = "Aye, an' tell her I sent ye, so she thinks I'm useful." },
+        { text = "Your brother's weeds sound like trouble.", next = "BACK", reply = "Trouble, aye, but now an' then there's a fadeleaf in among the dandelions." },
+      },
+    },
+    q4_herbs2_g = {
+      lines = {
         { id = "q4_herbs2_he", when = { profession = "Herbalism" }, text = "Then ye'll ken silverleaf grows thin in the cold, an' a good bundle fetches more in Ironforge than anywhere warmer. Bring Mistress Tally a clean sack, roots trimmed, an' she'll look at ye like ye're the best thing since the boilin' flask." },
       },
       choices = {
@@ -208,12 +216,20 @@ P:NPC {
       choices = {
         { text = "Once, in Stormwind's Trade District.", next = "q4_purse2" },
         { text = "Never. I keep a close watch.", next = "q4_purse2" },
-        { text = "I've done more lifting than losing, honestly.", next = "q4_purse2", when = { class = "ROGUE" }, fx = { affinity = -1 } },
+        { text = "I've done more lifting than losing, honestly.", next = "q4_purse2_g", when = { class = "ROGUE" }, fx = { affinity = -1 } },
       },
     },
     q4_purse2 = {
       lines = {
         { id = "q4_purse2_l", text = "Then ye'll ken the feelin', or ye've been lucky. Keep yer coin on the side ye watch, an' if ye lose it here, come find me before the thief reaches the tram, for after that he's Stormwind's problem." },
+      },
+      choices = {
+        { text = "I'll watch my coin.", next = "BACK", reply = "Good. An' watch everyone else's too, while ye're at it." },
+        { text = "I'll find you if I need you.", next = "BACK", reply = "Ye'll no' have tae look far. I'm always where the trouble is." },
+      },
+    },
+    q4_purse2_g = {
+      lines = {
         { id = "q4_purse2_rg", when = { class = "ROGUE" }, text = "I'll pretend I didnae hear that, an' ye'll pretend ye've never set foot in my Commons. If ye ever lose yer own purse, mind, come find me before the thief reaches the tram." },
       },
       choices = {

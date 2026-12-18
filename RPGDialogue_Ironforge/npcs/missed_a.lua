@@ -1166,12 +1166,20 @@ P:NPC {
       },
       choices = {
         { text = "What if I can't dry it?", next = "q4_care2" },
-        { text = "I wear plate already.", next = "q4_care2", when = { class = { "WARRIOR", "PALADIN" } } },
+        { text = "I wear plate already.", next = "q4_care2_g", when = { class = { "WARRIOR", "PALADIN" } } },
       },
     },
     q4_care2 = {
       lines = {
         { id = "q4_care2_l", text = "Then sleep in it by the fire, an' let yer own heat dry it, for a cold dwarf is better than a rusty breastplate. Bring it back tae me after a long campaign, an' I'll tell ye where ye were careless, an' ye'll no' like hearin' it." },
+      },
+      choices = {
+        { text = "I'll bring it back.", next = "BACK", reply = "Good. Stand straight when ye do." },
+        { text = "I'll take my chances with the rust.", next = "BACK", reply = "Then take them somewhere I cannae hear it creak." },
+      },
+    },
+    q4_care2_g = {
+      lines = {
         { id = "q4_care2_pl", when = { class = { "WARRIOR", "PALADIN" } }, text = "Then ye'll ken half of it already, an' the other half ye'll learn when somethin' seizes at the elbow in the middle of a fight. Bring it back tae me after a long campaign, an' I'll show ye where ye were careless." },
       },
       choices = {

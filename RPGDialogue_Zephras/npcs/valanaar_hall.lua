@@ -447,13 +447,21 @@ P:NPC {
       choices = {
         { text = "Could you wake it?", next = "w8_miss2" },
         { text = "It's only a machine, surely.", next = "w8_miss2" },
-        { text = "I'm a shaman. There may still be wind in it.", next = "w8_miss2", when = { class = "SHAMAN" } },
+        { text = "I'm a shaman. There may still be wind in it.", next = "w8_miss2_g", when = { class = "SHAMAN" } },
         { text = "I had something else on my mind, Riaani.", next = "BACK" },
       },
     },
     w8_miss2 = {
       lines = {
         { id = "w8_miss2_a", text = "I've tried, three times, and once it hummed for a moment and then went quiet again, which was worse than nothing. It isn't only a machine, whatever the High Order says; there was a little wind in it, and that's what's missing." },
+      },
+      choices = {
+        { text = "Don't give up on it.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_miss2_g = {
+      lines = {
         { id = "w8_miss2_sham", when = { class = "SHAMAN" }, text = "Do you think so? Then come and sit with it one evening, and listen, because if there's a breath left in it, you'll hear it before I would. I'd give a great deal to see it sweep those steps again." },
       },
       choices = {
@@ -816,13 +824,21 @@ P:NPC {
       choices = {
         { text = "You do what you can.", next = "w8_hard2" },
         { text = "Couldn't the Windshapers help?", next = "w8_hard2" },
-        { text = "I'm a priest. Let me help with the refugees.", next = "w8_hard2", when = { class = "PRIEST" } },
+        { text = "I'm a priest. Let me help with the refugees.", next = "w8_hard2_g", when = { class = "PRIEST" } },
         { text = "Let's speak of something else, Melasa.", next = "BACK" },
       },
     },
     w8_hard2 = {
       lines = {
         { id = "w8_hard2_a", text = "What I can is teach, so I teach anyone who'll sit still for an hour, and the next time someone falls on a road, there's a friend beside them who knows what to do. That's the whole of my work, really, making more of me." },
+      },
+      choices = {
+        { text = "Make more of you, then.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_hard2_g = {
+      lines = {
         { id = "w8_hard2_pr", when = { class = "PRIEST" }, text = "Please do, and don't mind if they flinch, because the only priests they ever knew wore grey. Start with the children by the hearth, and then come and teach me how you do it, because I'd love to know." },
       },
       choices = {

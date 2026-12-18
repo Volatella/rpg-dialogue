@@ -170,12 +170,20 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like the same thing.", next = "q4_school2" },
-        { text = "I'm an engineer. Which should I choose?", next = "q4_school2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. Which should I choose?", next = "q4_school2_g", when = { profession = "Engineering" } },
       },
     },
     q4_school2 = {
       lines = {
         { id = "q4_school2_l", text = "It isn't! Well, it is a bit. The goblins in Gadgetzan want results, and we want discoveries, and you have to pick one or the other, because no master will teach you both, which Jemma says is the only sensible rule in the whole profession." },
+      },
+      choices = {
+        { text = "Discoveries over results, then.", next = "BACK", reply = "Exactly! That's the spirit, and the spirit of my left eyebrow." },
+        { text = "I'd rather have results.", next = "BACK", reply = "Then go to Gadgetzan, and bring me back one of their exploding sheep to study." },
+      },
+    },
+    q4_school2_g = {
+      lines = {
         { id = "q4_school2_en", when = { profession = "Engineering" }, text = "Gnomish, if you like surprises and don't mind a few of them being on fire. Go and see Tinkmaster Overspark when you're skilled enough, but remember you can only walk one road, gnomish or goblin, and the other masters will never teach you after." },
       },
       choices = {
@@ -1503,13 +1511,21 @@ P:NPC {
         { id = "q4_scouts_l", text = "Soft boots an' oiled leather that doesnae creak, for a scout who creaks is a scout who's found, an' gloves wi' the fingertips cut so they can feel a bowstring. The hunters want it all in colours that disappear on a snowfield, which is harder than ye'd think." },
       },
       choices = {
-        { text = "I'm a hunter. What would you put me in?", next = "q4_scouts2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. What would you put me in?", next = "q4_scouts2_g", when = { class = "HUNTER" } },
         { text = "How do you dye leather to match snow?", next = "q4_scouts2" },
       },
     },
     q4_scouts2 = {
       lines = {
         { id = "q4_scouts2_l", text = "Ye bleach it in the cold an' rub it wi' chalk, an' even then it's more grey than white, but grey's what snow looks like in the shadows, which is where a scout wants tae be. Mangorn says I'm makin' ghosts, an' I say that's the idea." },
+      },
+      choices = {
+        { text = "Ghosts in grey leather. I like it.", next = "BACK", reply = "Good, then ye'll be my best-dressed ghost." },
+        { text = "I'll take whatever doesn't creak.", next = "BACK", reply = "That's all of it, dear. I'll no' sell leather that creaks." },
+      },
+    },
+    q4_scouts2_g = {
+      lines = {
         { id = "q4_scouts2_hu", when = { class = "HUNTER" }, text = "Grey, dear, chalked an' bleached in the cold, for snow's grey in the shadows where ye'll be lyin'. An' cut the gloves at the fingers, for ye'll want tae feel the string, an' yer beast won't mind what colour ye are." },
       },
       choices = {

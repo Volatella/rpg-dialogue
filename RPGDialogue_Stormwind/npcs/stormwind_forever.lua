@@ -340,7 +340,7 @@ P:NPC {
     },
     xrefugee_after = {
       lines = {
-        { id = "xra_default", text = "That's more honest than most people manage. Ryan never once in his life said he didn't know something, and I've come to think it was the one thing he most needed to say." },
+        { id = "xra_default", text = "Whatever you carry, thank you for answering me plainly instead of changing the subject. I've had my fill of brave faces and kind lies since Ryan went east, and an honest word is rarer than you'd think." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

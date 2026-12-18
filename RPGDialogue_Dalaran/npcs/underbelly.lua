@@ -38,13 +38,21 @@ P:NPC {
       choices = {
         { text = "Glowing rat on a stick?", next = "w8_sew2" },
         { text = "So you're the queen of the sewers.", next = "w8_sew2" },
-        { text = "I'm a rogue. I could sell maps down here too.", next = "w8_sew2", when = { class = "ROGUE" } },
+        { text = "I'm a rogue. I could sell maps down here too.", next = "w8_sew2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Rexxie?", next = "BACK" },
       },
     },
     w8_sew2 = {
       lines = {
         { id = "w8_sew2_a", text = "Arcane leakage, sweetheart, it gets into everything, and the rats are the tastiest part of it, or so I'm told by people braver than me. Queen's a big word, pal, I prefer 'leading independent retailer of the lower city'." },
+      },
+      choices = {
+        { text = "I'll keep that deal in mind.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_sew2_g = {
+      lines = {
         { id = "w8_sew2_rog", when = { class = "ROGUE" }, text = "Sure you could, and you'd be competition, and I'd have to undercut ya, and then we'd both be poor. Tell ya what, sell maps to everybody but my customers, and I'll send ya the ones who can't afford mine." },
       },
       choices = {

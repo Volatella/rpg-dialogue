@@ -35,13 +35,21 @@ P:NPC {
       choices = {
         { text = "Did they recover?", next = "w8_wst2" },
         { text = "Karakul would never let that happen.", next = "BACK", reply = "Karakul's never cooked through a late caravan with no salt. The grunts still call it 'Thultash's revenge,' and don't you go repeating that to him." },
-        { text = "I cook. Crocolisk wants long smoking, not boiling.", next = "w8_wst2", when = { profession = "Cooking" } },
+        { text = "I cook. Crocolisk wants long smoking, not boiling.", next = "w8_wst2_g", when = { profession = "Cooking" } },
         { text = "Let me take this another way, Thultash.", next = "BACK" },
       },
     },
     w8_wst2 = {
       lines = {
         { id = "w8_wst2_a", text = "They did, and they still call it 'Thultash's revenge' when they want to get under my skin. Don't you go repeating that to Karakul, because he'd put it on a sign over the great hall." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_wst2_g = {
+      lines = {
         { id = "w8_wst2_cook", when = { profession = "Cooking" }, text = "Smoking, aye, if you've got dry wood, and in Stonard dry wood is rarer than a sober grunt. You bring me a cord of it and I'll smoke you a tail that'd shut Karakul up for a month." },
       },
       choices = {
@@ -227,13 +235,21 @@ P:NPC {
       choices = {
         { text = "How does Rogvar break so much?", next = "w8_care2" },
         { text = "You could charge a deposit.", next = "BACK", reply = "I could, and the students would pay it in cracked vials. Rogvar's the worst of them, so I keep a low, padded shelf just for him, and he thinks it's a mark of respect." },
-        { text = "I'm an alchemist. Wet hands are the enemy.", next = "w8_care2", when = { profession = "Alchemy" } },
+        { text = "I'm an alchemist. Wet hands are the enemy.", next = "w8_care2_g", when = { profession = "Alchemy" } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w8_care2 = {
       lines = {
         { id = "w8_care2_a", text = "Ever seen an excited orc find his elbows? He doesn't. I keep a separate shelf for him, low down and well padded, and he thinks it's a mark of respect." },
+      },
+      choices = {
+        { text = "I'll mind the shelves.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_care2_g = {
+      lines = {
         { id = "w8_care2_alc", when = { profession = "Alchemy" }, text = "Finally, someone who understands. Dry your hands on the cloth by the door before you touch anything, and I'll sell you the good glass, the kind I don't let Rogvar's students near." },
       },
       choices = {
@@ -441,13 +457,21 @@ P:NPC {
       choices = {
         { text = "Do you still have that hammer?", next = "w8_frg2" },
         { text = "That took courage.", next = "BACK", reply = "It took spite, mostly, and spite makes a fine forge-fire. That hammer hangs over my forge now, ugly and bent, and I'd not trade it for all the gold in Booty Bay." },
-        { text = "I was in the camps too, smith.", next = "w8_frg2", when = { race = "Orc" } },
+        { text = "I was in the camps too, smith.", next = "w8_frg2_g", when = { race = "Orc" } },
         { text = "I'd like to talk about something else, Hartash.", next = "BACK" },
       },
     },
     w8_frg2 = {
       lines = {
         { id = "w8_frg2_a", text = "It hangs over the forge, ugly and bent, and I'd not trade it for the Great Axe and all the gold in Booty Bay. Every blade on this rack was shaped by a hand that remembers being chained, and that's why I make them well." },
+      },
+      choices = {
+        { text = "Lok'tar, Hartash.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_frg2_g = {
+      lines = {
         { id = "w8_frg2_orc", when = { race = "Orc" }, text = "Then you know why I make them well. Take the blade you need, {g:brother|sister}, and if you ever have a hammer of your own from those days, hang it where you'll see it every morning." },
       },
       choices = {
@@ -793,13 +817,21 @@ P:NPC {
       choices = {
         { text = "Will you go back one day?", next = "w8_bar2" },
         { text = "The swamp has its own beauty.", next = "w8_bar2" },
-        { text = "I'm from Mulgore. The sky's even wider there.", next = "w8_bar2", when = { race = "Tauren" } },
+        { text = "I'm from Mulgore. The sky's even wider there.", next = "w8_bar2_g", when = { race = "Tauren" } },
         { text = "Let me take this another way, Thralosh.", next = "BACK" },
       },
     },
     w8_bar2 = {
       lines = {
         { id = "w8_bar2_a", text = "One day, when Grimnal finally admits leather's better than plate, which means never, so I'll probably die here. Beauty, you say? Then you've been drinking with the grunts, and I'll take that as a compliment to Thultash's grog." },
+      },
+      choices = {
+        { text = "May you see a proper sunset soon.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_bar2_g = {
+      lines = {
         { id = "w8_bar2_tau", when = { race = "Tauren" }, text = "So your people keep telling me, and you all get the same faraway look when you say it. Tell me about the sunsets over Thunder Bluff, and I'll pretend I'm standing in the grass instead of the mud." },
       },
       choices = {

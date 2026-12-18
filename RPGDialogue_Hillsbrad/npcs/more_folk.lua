@@ -2115,13 +2115,21 @@ P:NPC {
       lines = { { id = "x7_blade_l", text = "Silvermoon steel, from before. They are the last thing of that city I own. I sharpen them each night whether I have used them or not." } },
       choices = {
         { text = "Even when you have not used them?", next = "x7_blade2" },
-        { text = "I sharpen mine the same way.", next = "x7_blade2", when = { class = "ROGUE" } },
+        { text = "I sharpen mine the same way.", next = "x7_blade2_g", when = { class = "ROGUE" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_blade2 = {
       lines = {
         { id = "x7_blade2_l", text = "A habit is a kind of prayer. My people had many prayers once, and this is the one I kept." },
+      },
+      choices = {
+        { text = "A good prayer to keep.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    x7_blade2_g = {
+      lines = {
         { id = "x7_blade2_r", when = { class = "ROGUE" }, text = "Then you understand. A habit is a kind of prayer, and this is the only one I kept." },
       },
       choices = {
@@ -4006,13 +4014,21 @@ P:NPC {
       lines = { { id = "x7_bow_l", text = "My old trapping bow, restrung with gut, because my fingers can't feel a fine string any more. It's a short bow, meant for marten, and it'll do for a man at forty paces if I've waited long enough to make the shot count." } },
       choices = {
         { text = "Forty paces isn't far.", next = "x7_bow2" },
-        { text = "I shoot too. Forty paces is honest range.", next = "x7_bow2", when = { class = "HUNTER" } },
+        { text = "I shoot too. Forty paces is honest range.", next = "x7_bow2_g", when = { class = "HUNTER" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_bow2 = {
       lines = {
         { id = "x7_bow2_l", text = "It's far enough if they don't know you're there. That's the whole of trapping, and the whole of watching: be where they'll be, before they think to look." },
+      },
+      choices = {
+        { text = "Patience over distance. I'll remember.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
+      },
+    },
+    x7_bow2_g = {
+      lines = {
         { id = "x7_bow2_h", when = { class = "HUNTER" }, text = "It is, and you'll know the rest: be where they'll be, before they think to look. A long shot is a guess, and I've no more patience for guesses than the deer have." },
       },
       choices = {

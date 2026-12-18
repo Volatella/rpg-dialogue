@@ -514,7 +514,7 @@ P:NPC {
     d6_dry = {
       lines = { { id = "d6_dry_a", text = "Oil, an' a wax cloth, an' never leavin' the powder where the dew can find it. Elwynn's a damp wee forest of a mornin', an' I've seen a human hunter's blunderbuss go off sideways for want of a dry flask." } },
       choices = {
-        { text = "Can a warrior make use of a gun?", next = "d6_dry2", when = { class = "WARRIOR" } },
+        { text = "Can a warrior make use of a gun?", next = "d6_dry2_g", when = { class = "WARRIOR" } },
         { text = "What about bows in the damp?", next = "d6_dry2" },
         { text = "Sideways? Was anyone hurt?", next = "d6_dry2" },
       },
@@ -522,6 +522,15 @@ P:NPC {
     d6_dry2 = {
       lines = {
         { id = "d6_dry2_a", text = "A bow's worse, if ye ask me, for the string goes slack an' the wood swells, an' then ye're shootin' at a wolf an' hittin' a fence. The fellow with the blunderbuss lost his eyebrows an' his pride, an' then he bought a bow off me, which I'll admit I didn't argue." },
+      },
+      choices = {
+        { text = "Then I'll take care with my powder.", next = "BACK" },
+        { text = "Where do your arrows come from?", next = "d6_dry3" },
+        { text = "Can we turn to something else, Nordun?", next = "BACK" },
+      },
+    },
+    d6_dry2_g = {
+      lines = {
         { id = "d6_dry2_war", when = { class = "WARRIOR" }, text = "Ye can, an' ye should, for pullin' a beast off yer friends before it reaches 'em. Ye'll not be the best shot in the valley, but a gun doesn't care who's holdin' it, an' a wolf that's been shot comes runnin' at the one who did it." },
       },
       choices = {
@@ -911,7 +920,7 @@ P:NPC {
     d6_abbey = {
       lines = { { id = "d6_abbey_a", text = "Poultices, mostly, for the recruits who come back from the kobold mine with cuts all over them. The priests can heal a wound with the Light, but they say it's kinder to save the Light for the bad ones and use a bit of peacebloom for the rest." } },
       choices = {
-        { text = "I heal with the Light. Why bother with herbs?", next = "d6_abbey2", when = { class = "PRIEST" } },
+        { text = "I heal with the Light. Why bother with herbs?", next = "d6_abbey2_g", when = { class = "PRIEST" } },
         { text = "How do you make a poultice?", next = "d6_abbey2" },
         { text = "So the herbs spare the priests' strength.", next = "sa_spare" },
       },
@@ -925,6 +934,14 @@ P:NPC {
     d6_abbey2 = {
       lines = {
         { id = "d6_abbey2_a", text = "You crush the peacebloom with a little earthroot and a drop of water, and you wrap it in clean linen, and you tell the recruit to stop picking at it. That last part's the hardest, and none of them ever listen." },
+      },
+      choices = {
+        { text = "Do the brothers ever come to you for teaching?", next = "d6_abbey3" },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
+    d6_abbey2_g = {
+      lines = {
         { id = "d6_abbey2_priest", when = { class = "PRIEST" }, text = "You get tired, dear, even if you won't say so. Brother Paxton says a priest who's spent all his Light on scraped knees has nothing left when someone's really hurt, so a bit of peacebloom does for the knees, and you keep yourself for the rest." },
       },
       choices = {
@@ -1071,7 +1088,7 @@ P:NPC {
     d6_sell = {
       lines = { { id = "d6_sell_a", text = "Down to Goldshire in a cart, mostly, to the armourers and the traders at the inn. The rest go to the Abbey, for boots for the recruits, and the brothers pay in bread and blessings, which I've never once complained about." } },
       choices = {
-        { text = "My hides keep tearing at the belly. Why?", next = "d6_sell2", when = { profession = "Skinning" } },
+        { text = "My hides keep tearing at the belly. Why?", next = "d6_sell2_g", when = { profession = "Skinning" } },
         { text = "Do you ever sell in Stormwind?", next = "d6_sell2" },
         { text = "Bread and blessings is a fair price.", next = "sa_bread" },
       },
@@ -1085,6 +1102,14 @@ P:NPC {
     d6_sell2 = {
       lines = {
         { id = "d6_sell2_a", text = "Once a season, when there's enough to make the trip worth it, and the city tanners pay better than Goldshire does. But it's a long walk with a heavy cart and the city's loud, so I don't hurry back." },
+      },
+      choices = {
+        { text = "What do the city tanners want most?", next = "d6_sell3" },
+        { text = "Ask you something else.", next = "BACK" },
+      },
+    },
+    d6_sell2_g = {
+      lines = {
         { id = "d6_sell2_skin", when = { profession = "Skinning" }, text = "You're cutting too deep where the hide's thinnest, that's all. The belly wants a shallow blade and a slow hand, and if you pull while you cut, it'll tear every time, so let the knife do the work." },
       },
       choices = {

@@ -1469,13 +1469,21 @@ P:NPC {
       lines = { { id = "x7_baine_l", text = "He is, and that is the High Chieftain's wish. Cairne sent his son to lead Bloodhoof so he would learn the village before the city, and Baine took it to heart; he knows my mother's weaving and my father's bad knee by name." } },
       choices = {
         { text = "Will he be a good chieftain one day?", next = "x7_baine2" },
-        { text = "I've worked for Baine. He's fair.", next = "x7_baine2", when = { race = "Tauren" } },
+        { text = "I've worked for Baine. He's fair.", next = "x7_baine2_g", when = { race = "Tauren" } },
         { text = "I have another question for you, Hulfnar.", next = "BACK" },
       },
     },
     x7_baine2 = {
       lines = {
         { id = "x7_baine2_l", text = "That is far off, and Cairne is strong yet, may the Earth Mother keep him. But Baine listens before he speaks, and in a tauren that is the first sign of a chieftain." },
+      },
+      choices = {
+        { text = "A chieftain should listen first.", next = "BACK", reply = "He should. Our people waited a long time for one who would." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_baine2_g = {
+      lines = {
         { id = "x7_baine2_t", when = { race = "Tauren" }, text = "He is fair, cousin, and he remembers who helped him, which is the same thing in the end. Cairne is strong yet, may the Earth Mother keep him, but Baine listens before he speaks, and that is the first sign of a chieftain." },
       },
       choices = {

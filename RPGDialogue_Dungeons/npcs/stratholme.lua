@@ -40,13 +40,21 @@ P:NPC {
       choices = {
         { text = "The order still stands in Stormwind.", next = "w8_hand2" },
         { text = "Arthas broke more than a city.", next = "w8_hand2" },
-        { text = "I'm a paladin. The oath still holds me.", next = "w8_hand2", when = { class = "PALADIN" } },
+        { text = "I'm a paladin. The oath still holds me.", next = "w8_hand2_g", when = { class = "PALADIN" } },
         { text = "I had something else on my mind, Aurius.", next = "BACK" },
       },
     },
     w8_hand2 = {
       lines = {
         { id = "w8_hand2_a", text = "So I am told, and I am glad of it, though I could not go back and stand among them. I have taken a smaller oath since, to see the Baron answer for this city, and I mean to keep it before I keep any other." },
+      },
+      choices = {
+        { text = "The Baron will answer.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_hand2_g = {
+      lines = {
         { id = "w8_hand2_pal", when = { class = "PALADIN" }, text = "Then you are my {g:brother|sister} in it, and I am not as alone in this city as I believed. Keep the oath, whatever Stratholme shows you, because I have seen what happens to those who let it go." },
       },
       choices = {

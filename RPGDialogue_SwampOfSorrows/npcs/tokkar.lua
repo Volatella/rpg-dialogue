@@ -37,13 +37,21 @@ P:NPC {
       choices = {
         { text = "So Katar has a soft side.", next = "w8_best2" },
         { text = "Where did you find a claw that size?", next = "w8_best2" },
-        { text = "I smith too. Claw holds an edge?", next = "w8_best2", when = { profession = "Blacksmithing" } },
+        { text = "I smith too. Claw holds an edge?", next = "w8_best2_g", when = { profession = "Blacksmithing" } },
         { text = "Let me ask you about something else, Tok'Kar.", next = "BACK" },
       },
     },
     w8_best2 = {
       lines = {
         { id = "w8_best2_a", text = "Don't let Katar hear I told you that, or you'll be on night patrol till the tide stops. The claw came off a sawtooth that took two grunts and a whole afternoon to kill, and we ate the rest of it for a week." },
+      },
+      choices = {
+        { text = "I'll keep that in mind.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_best2_g = {
+      lines = {
         { id = "w8_best2_bs", when = { profession = "Blacksmithing" }, text = "Better than iron in this wet, because it doesn't rust, only dulls, and you can grind it back on beach stone. It cracks if you strike bone at the wrong angle, though, so it's a weapon for murlocs, not for ogres." },
       },
       choices = {

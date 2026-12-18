@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.54.0 (2026-12-18): Loose Threads
+- Smoothed NPC lines that still answered a different choice.
+
 ## 1.53.0 (2026-12-18): Words Taken to Heart
 - Stances get a lead-in reply so the NPC answers what you said.
 

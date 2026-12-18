@@ -37,13 +37,21 @@ P:NPC {
       choices = {
         { text = "Do you regret it?", next = "w8_spy2" },
         { text = "A clerk with a good memory. Dangerous.", next = "BACK", reply = "Dangerous to me, mostly. I regret it every day, but I've seen things no clerk ever saw, and if I live I'll be very grateful for the dullness." },
-        { text = "I'm a rogue. We've all started in a ditch.", next = "w8_spy2", when = { class = "ROGUE" } },
+        { text = "I'm a rogue. We've all started in a ditch.", next = "w8_spy2_g", when = { class = "ROGUE" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w8_spy2 = {
       lines = {
         { id = "w8_spy2_a", text = "Every day, friend, and twice on the days they feed me swamp water. But I've seen things no clerk ever saw, and if I live through this, I'll go back to copying letters and be very, very grateful for the dullness." },
+      },
+      choices = {
+        { text = "I hope you get your dull life back.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_spy2_g = {
+      lines = {
         { id = "w8_spy2_rog", when = { class = "ROGUE" }, text = "Ha, then you know the life, and you know the ditch is the safe part. It's the talking afterwards that gets you chained to a post in an orc town, so mind who you tell what you've seen." },
       },
       choices = {

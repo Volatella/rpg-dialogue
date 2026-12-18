@@ -37,13 +37,21 @@ P:NPC {
       choices = {
         { text = "Don't they resent it?", next = "w8_drill2" },
         { text = "Discipline keeps soldiers alive.", next = "BACK", reply = "It does, and it keeps them busy, which matters as much. A soldier hating his sergeant isn't lying awake over the friends he left in that compound." },
-        { text = "I'm a warrior. Would you let me drill with them?", next = "w8_drill2", when = { class = "WARRIOR" } },
+        { text = "I'm a warrior. Would you let me drill with them?", next = "w8_drill2_g", when = { class = "WARRIOR" } },
         { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
     w8_drill2 = {
       lines = {
         { id = "w8_drill2_a", text = "Of course they resent it, and they're meant to. A soldier who's busy hating his sergeant isn't lying awake thinking about the friends he left in that compound, and that's worth more to me than their love." },
+      },
+      choices = {
+        { text = "I'll be there at dawn.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_drill2_g = {
+      lines = {
         { id = "w8_drill2_war", when = { class = "WARRIOR" }, text = "Dawn, by the fire, and if you're late I'll treat you like one of mine. The lads could do with a fresh face to knock about, and you look like you'd knock back." },
       },
       choices = {

@@ -36,13 +36,21 @@ P:NPC {
       choices = {
         { text = "What does the panther spirit want?", next = "w8_sp2" },
         { text = "Gossiping trees? You're having me on.", next = "BACK", reply = "Unbagwa never have you on, mon. De trees talk all day, and de old panther spirit up de hill be talkin' loudest of all." },
-        { text = "The loa speak through many beasts, cousin.", next = "w8_sp2", when = { race = "Troll" } },
+        { text = "The loa speak through many beasts, cousin.", next = "w8_sp2_g", when = { race = "Troll" } },
         { text = "I have another question for you, Unbagwa.", next = "BACK" },
       },
     },
     w8_sp2 = {
       lines = {
         { id = "w8_sp2_a", text = "Unbagwa think it want the Gurubashi to stop making its cousins into monsters in that big city, mon. The priests of Zul'Gurub twist the panther loa, and the old spirit up the hill be very, very angry about it, and Unbagwa don't blame it." },
+      },
+      choices = {
+        { text = "Maybe I'll go and see Zul'Gurub one day.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_sp2_g = {
+      lines = {
         { id = "w8_sp2_tr", when = { race = "Troll" }, text = "They do, cousin, they do, and you know it in your bones like Unbagwa. That old panther spirit be angry at the Gurubashi priests for twisting its loa in Zul'Gurub, so if you go there, maybe you bring it some peace." },
       },
       choices = {

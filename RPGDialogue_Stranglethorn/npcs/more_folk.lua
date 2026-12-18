@@ -72,13 +72,21 @@ P:NPC {
       choices = {
         { text = "Which leaves open only at night?", next = "w8_nt2" },
         { text = "You could ask a hunter to guard you.", next = "BACK", reply = "Kragg sends me his students as guards sometimes, and they learn more about stillness kneeling beside me than they ever learn from him." },
-        { text = "I'm a druid. The night jungle doesn't frighten me.", next = "w8_nt2", when = { class = "DRUID" } },
+        { text = "I'm a druid. The night jungle doesn't frighten me.", next = "w8_nt2_g", when = { class = "DRUID" } },
         { text = "Let's speak of something else, Angrun.", next = "BACK" },
       },
     },
     w8_nt2 = {
       lines = {
         { id = "w8_nt2_a", text = "A pale moss on the old troll stones that Kin'weelay wants for his fevers, and I do not ask him what else he wants it for. Kragg sends me his students as guards sometimes, and they learn more about stillness kneeling beside me than they ever learn from him." },
+      },
+      choices = {
+        { text = "I'll keep an eye out for the moss.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_nt2_g = {
+      lines = {
         { id = "w8_nt2_dr", when = { class = "DRUID" }, text = "Then you are either very strong or very foolish, and the jungle will tell me which soon enough. If you walk out there in the dark, druid, bring me the pale moss from the troll stones, because Kin'weelay pays well for it and I am tired of kneeling by torchlight." },
       },
       choices = {
@@ -255,13 +263,21 @@ P:NPC {
       choices = {
         { text = "Do the trolls in camp ever complain about your work?", next = "w8_who2" },
         { text = "So even warriors come back to you in the end.", next = "BACK", reply = "They do, once the Mosh'Ogg have taught them what mail alone is worth. They grumble about the smell of the fat, and then they buy anyway." },
-        { text = "I'm a shaman. Leather suits the spirits better.", next = "w8_who2", when = { class = "SHAMAN" } },
+        { text = "I'm a shaman. Leather suits the spirits better.", next = "w8_who2_g", when = { class = "SHAMAN" } },
         { text = "Can we turn to something else, Hragran?", next = "BACK" },
       },
     },
     w8_who2 = {
       lines = {
         { id = "w8_who2_a", text = "They complain that it smells of crocolisk fat, which it does, and then they buy it anyway. Kin'weelay told me once that orcs make leather like they make war, all at once and too hard, and I have been trying to prove him wrong for a year." },
+      },
+      choices = {
+        { text = "I'll come back when my mail tears.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_who2_g = {
+      lines = {
         { id = "w8_who2_sh", when = { class = "SHAMAN" }, text = "So the shaman tell me, and the spirits must forgive the smell of fat, because the shaman keep buying. Stand still in this wind and you will hear the leather creak, shaman, and then you will know whether I stitched it well." },
       },
       choices = {
@@ -922,13 +938,21 @@ P:NPC {
       choices = {
         { text = "So you wasted good steel.", next = "w8_bst2" },
         { text = "A wolf knows what it wants.", next = "w8_bst2" },
-        { text = "My beast fights better without anything on it.", next = "w8_bst2", when = { class = "HUNTER" } },
+        { text = "My beast fights better without anything on it.", next = "w8_bst2_g", when = { class = "HUNTER" } },
         { text = "I have another question for you, Krakk.", next = "BACK" },
       },
     },
     w8_bst2 = {
       lines = {
         { id = "w8_bst2_a", text = "Not wasted; I cut it down for the commander's raptor saddle, and the raptor bit me for it, and so I am done with beasts. Steel is for orcs, and fur and teeth are for everything else." },
+      },
+      choices = {
+        { text = "Steel for orcs. I'll remember.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_bst2_g = {
+      lines = {
         { id = "w8_bst2_hu", when = { class = "HUNTER" }, text = "As it should, and you are wiser than the hunter who asked me. Keep your beast fed and your own armour good, {class}, because when the beast falls it is you who must stand." },
       },
       choices = {
@@ -956,13 +980,21 @@ P:NPC {
       lines = { { id = "d6_bare_a", text = "They wear bone, paint and their own speed, and they are hard to hit because of it. But I have seen what an axe does to a troll who trusted his speed, and I have never yet seen a troll outrun one that was already falling." } },
       choices = {
         { text = "Would you put mail on a troll?", next = "d6_bare2" },
-        { text = "The Darkspear move better without your iron.", next = "d6_bare2", when = { race = "Troll" } },
+        { text = "The Darkspear move better without your iron.", next = "d6_bare2_g", when = { race = "Troll" } },
         { text = "Enough of trolls. Something else.", next = "BACK" },
       },
     },
     d6_bare2 = {
       lines = {
         { id = "d6_bare2_a", text = "I tried, once, with Kin'weelay, and he laughed until he had to sit down. The Darkspear take a leather jerkin from Brawn and a helm from me, and nothing more, and I have stopped arguing with them about it." },
+      },
+      choices = {
+        { text = "A helm, then. I'll think on it.", next = "BACK" },
+        { text = "Let's speak of something else, armorer.", next = "BACK" },
+      },
+    },
+    d6_bare2_g = {
+      lines = {
         { id = "d6_bare2_troll", when = { race = "Troll" }, text = "Kin'weelay told me the same, and then he laughed until he had to sit down. Take a helm at least, troll, because the Skullsplitter aim for the head, and speed does not help a skull that is already split." },
       },
       choices = {
@@ -1101,13 +1133,21 @@ P:NPC {
       choices = {
         { text = "May I see it?", next = "w8_own2" },
         { text = "A new one would serve you better.", next = "BACK", reply = "A new one would fit better, but it would teach nothing. Every bad seam on this one is a lesson, and I teach from it still." },
-        { text = "I made my first armor after the camps too.", next = "w8_own2", when = { race = "Orc" } },
+        { text = "I made my first armor after the camps too.", next = "w8_own2_g", when = { race = "Orc" } },
         { text = "Let me take this another way, Brawn.", next = "BACK" },
       },
     },
     w8_own2 = {
       lines = {
         { id = "w8_own2_a", text = "Look, then, and say nothing about the stitching on the left shoulder, because I know. Every bad seam on it is a lesson, and I teach from it still, so every student here has learned from my worst work before my best." },
+      },
+      choices = {
+        { text = "I'll remember that lesson.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_own2_g = {
+      lines = {
         { id = "w8_own2_orc", when = { race = "Orc" }, text = "Then you know why I keep it. Wear yours until it falls apart, and when it does, keep a piece of it, so your hands remember what they made when they were no longer in chains." },
       },
       choices = {
@@ -1119,7 +1159,7 @@ P:NPC {
     d6_wet = {
       lines = { { id = "d6_wet_a", text = "It rots in a week if you let it, and the mould gets into the grain and never comes out. I cure everything with Nerrist's salt and hang it over a smoking fire of green wood, and the hides come out smelling like a burned village, but they last." } },
       choices = {
-        { text = "My hides crack when they dry. What am I doing wrong?", next = "d6_wet2", when = { profession = "Leatherworking" } },
+        { text = "My hides crack when they dry. What am I doing wrong?", next = "d6_wet2_g", when = { profession = "Leatherworking" } },
         { text = "Did you learn that smoking trick here?", next = "d6_wet2" },
         { text = "I have another question for you, Brawn.", next = "BACK" },
       },
@@ -1127,6 +1167,14 @@ P:NPC {
     d6_wet2 = {
       lines = {
         { id = "d6_wet2_a", text = "From the Darkspear, and I do not say that often. They rub the inside with the oil of a palm nut before the smoke, so the leather stays soft, and I have not found a better way, though I have looked." },
+      },
+      choices = {
+        { text = "Palm oil and smoke. I'll remember it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    d6_wet2_g = {
+      lines = {
         { id = "d6_wet2_lw", when = { profession = "Leatherworking" }, text = "You are drying them in the sun, like a peon, and the sun here cooks the skin before the inside has dried. Hang them in the shade over smoke, and rub the inside with palm oil the way the Darkspear do, and they will stop cracking." },
       },
       choices = {
@@ -1280,13 +1328,21 @@ P:NPC {
       choices = {
         { text = "Has anything ever come through the floor?", next = "w8_cau2" },
         { text = "Maybe you should move somewhere with fewer neighbours.", next = "BACK", reply = "And leave the best view of the bay? I'll keep my neighbours, friend, and a bucket under the bench for whatever comes through the floor." },
-        { text = "I'm an alchemist too. What's your worst explosion?", next = "w8_cau2", when = { profession = "Alchemy" } },
+        { text = "I'm an alchemist too. What's your worst explosion?", next = "w8_cau2_g", when = { profession = "Alchemy" } },
         { text = "Let's speak of something else, Jaxin.", next = "BACK" },
       },
     },
     w8_cau2 = {
       lines = {
         { id = "w8_cau2_a", text = "Once, a flask of something green, straight through the planks and into a crate of linen, and the linen's still glowing a little. The tailor sold it as 'enchanted' to a mage from Stormwind, so if you ask me, I did him a favour." },
+      },
+      choices = {
+        { text = "Everyone profits in Booty Bay, even from disasters.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_cau2_g = {
+      lines = {
         { id = "w8_cau2_alc", when = { profession = "Alchemy" }, text = "A colleague, so you'll understand this: I mixed a fire oil one degree too warm and it went through the floor, through a crate of linen, and out the other side into the bay. The tailor sold the singed linen as 'enchanted' and made more off it than I did." },
       },
       choices = {
@@ -1298,7 +1354,7 @@ P:NPC {
     d6_herbs = {
       lines = { { id = "d6_herbs_a", text = "Kingsblood, liferoot, Khadgar's whisker if you're lucky, and purple lotus if you're very lucky and a little stupid. The lotus grows round the old troll stones inland, pal, and the trolls who live in those stones don't like visitors with sacks." } },
       choices = {
-        { text = "My potions keep clouding. Any advice?", next = "d6_herbs2", when = { profession = "Alchemy" } },
+        { text = "My potions keep clouding. Any advice?", next = "d6_herbs2_g", when = { profession = "Alchemy" } },
         { text = "Purple lotus sounds worth a few trolls.", next = "d6_herbs2" },
         { text = "Let's speak of something else, Jaxin.", next = "BACK" },
       },
@@ -1306,6 +1362,14 @@ P:NPC {
     d6_herbs2 = {
       lines = {
         { id = "d6_herbs2_a", text = "Worth it to you, maybe, since you're the one gettin' speared, and worth it to me, since I'm the one buyin'. Bring it fresh, though, because lotus starts to brown in a day in this heat, and brown lotus makes a potion that tastes like a boot." },
+      },
+      choices = {
+        { text = "Fresh lotus, boiled water. Got it.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    d6_herbs2_g = {
+      lines = {
         { id = "d6_herbs2_alc", when = { profession = "Alchemy" }, text = "You're usin' the harbor water, ain't ya? Everybody does once, and it's full of salt and worse, and the salt clouds the flask every time. Boil rainwater and let it cool, and that'll cost ya nothin', which is the last free thing you'll get from me." },
       },
       choices = {
@@ -1474,7 +1538,7 @@ P:NPC {
     d6_mith = {
       lines = { { id = "d6_mith_a", text = "It is light enough to fight in and hard enough to trust, and no other metal gives you both. Iron is heavy and honest, truesilver beautiful and difficult. Mithril forgives a good smith and punishes a lazy one, which is exactly what an Order wants." } },
       choices = {
-        { text = "I wear plate every day. What makes mithril better?", next = "d6_mith2", when = { class = "WARRIOR" } },
+        { text = "I wear plate every day. What makes mithril better?", next = "d6_mith2_g", when = { class = "WARRIOR" } },
         { text = "Where does Booty Bay get its mithril?", next = "d6_mith2" },
         { text = "I'd like to talk about something else, McGavan.", next = "BACK" },
       },
@@ -1482,6 +1546,14 @@ P:NPC {
     d6_mith2 = {
       lines = {
         { id = "d6_mith2_a", text = "From miners who come down from the Badlands and the Hinterlands with packs on their backs, and from goblins who buy from those miners and sell to me. The goblins add a third to the price for carrying it, and I pay it, because a smith without ore is only a man with a hammer." },
+      },
+      choices = {
+        { text = "Light and hard both. I see the appeal.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    d6_mith2_g = {
+      lines = {
         { id = "d6_mith2_war", when = { class = "WARRIOR" }, text = "You'll feel it at the end of a long fight, when your arms would drop iron but can still lift mithril. It turns a blade nearly as well as steel twice its weight, and a warrior who isn't tired is a warrior who sees the next blow coming." },
       },
       choices = {
@@ -1633,13 +1705,21 @@ P:NPC {
       choices = {
         { text = "What was his secret?", next = "w8_best2" },
         { text = "Patience beats cleverness on the water.", next = "w8_best2" },
-        { text = "I fish. Think I could beat him?", next = "w8_best2", when = { profession = "Fishing" } },
+        { text = "I fish. Think I could beat him?", next = "w8_best2_g", when = { profession = "Fishing" } },
         { text = "I'd like to talk about something else, Riggle.", next = "BACK" },
       },
     },
     w8_best2 = {
       lines = {
         { id = "w8_best2_a", text = "Jang reckons he never moved his line once, pal, while everybody else was flappin' about and scarin' the schools off. I reckon it was the size of the hands, but Jang's usually right and I'm usually loud, so there you go." },
+      },
+      choices = {
+        { text = "I'll see you on Sunday.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_best2_g = {
+      lines = {
         { id = "w8_best2_fish", when = { profession = "Fishing" }, text = "Beat him? Champ, with that confidence you're halfway there already! Come Sunday, sit still, keep your line quiet and let the others splash, and we'll see who I'm shoutin' about next year." },
       },
       choices = {
@@ -1651,7 +1731,7 @@ P:NPC {
     d6_fish = {
       lines = { { id = "d6_fish_a", text = "Jang buys up the spares at a fair rate, pal, and the taverns fry 'em by the barrel, and for a week after the contest you can't get a meal in this town that wasn't speckled. The winner's forty go on display, then they go in a pot, because the Baron don't waste nothin'." } },
       choices = {
-        { text = "Any tips for an angler entering Sunday?", next = "d6_fish2", when = { profession = "Fishing" } },
+        { text = "Any tips for an angler entering Sunday?", next = "d6_fish2_g", when = { profession = "Fishing" } },
         { text = "Are they actually any good to eat?", next = "d6_fish2" },
         { text = "I had something else on my mind, Riggle.", next = "BACK" },
       },
@@ -1659,6 +1739,14 @@ P:NPC {
     d6_fish2 = {
       lines = {
         { id = "d6_fish2_a", text = "Best fish on the coast, champ, sweet and firm, and that's not the announcer talkin', that's my stomach. A cook who knows the trade grills 'em with a little lime off the jungle trees, and I've seen hard men weep over that plate." },
+      },
+      choices = {
+        { text = "Now I'm hungry. Something else.", next = "BACK" },
+        { text = "I'll remember that on Sunday.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    d6_fish2_g = {
+      lines = {
         { id = "d6_fish2_fish", when = { profession = "Fishing" }, text = "Scout your spot Saturday, keep your line light and your bait fresh, and don't fight the crowd for the big schools, since half of 'em are tangled with the fella next to 'em. A quiet school off a rock nobody likes is worth three crowded ones." },
       },
       choices = {
@@ -1823,13 +1911,21 @@ P:NPC {
       lines = { { id = "d6_capt_a", text = "Three captains, friend, Keelhaul, Stillwater and Fleet Master Firallon over the both of them, and each one thinks the others are stealing from him, which they are. I mend all three captains' coats and I make very sure nobody sees whose I mend first." } },
       choices = {
         { text = "Which of them frightens you most?", next = "d6_capt2" },
-        { text = "I could slip you out past the guards tonight.", next = "d6_capt2", when = { class = "ROGUE" } },
+        { text = "I could slip you out past the guards tonight.", next = "d6_capt2_g", when = { class = "ROGUE" } },
         { text = "Let me ask you about something else, Crosby.", next = "BACK" },
       },
     },
     d6_capt2 = {
       lines = {
         { id = "d6_capt2_a", text = "Firallon, and it isn't close. Keelhaul shouts and Stillwater sulks, but Firallon is polite to me, and a pirate who is polite to his tailor is a pirate who has already decided what to do with him later." },
+      },
+      choices = {
+        { text = "Then I'll see what I can do about their ships.", next = "BACK", fx = { learn = { "bloodsail" } } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    d6_capt2_g = {
+      lines = {
         { id = "d6_capt2_rogue", when = { class = "ROGUE" }, text = "Oh, don't, don't say it so loudly! If you got me out tonight they'd know by dawn, and Fleet Master Firallon would come looking for whoever sold them thread, and I'm the only one who does. Ask me again when their ships are on the bottom of the bay." },
       },
       choices = {
@@ -1983,13 +2079,21 @@ P:NPC {
       choices = {
         { text = "What did you learn about panthers?", next = "w8_nes2" },
         { text = "A quieter rifle sounds useful to me.", next = "BACK", reply = "Useful to you, maybe, but every quiet rifle I've built has either exploded or refused to fire. Panthers were the easier study." },
-        { text = "I could build a silencer for their rifles.", next = "w8_nes2", when = { profession = "Engineering" } },
+        { text = "I could build a silencer for their rifles.", next = "w8_nes2_g", when = { profession = "Engineering" } },
         { text = "I'd like to talk about something else, Knaz.", next = "BACK" },
       },
     },
     w8_nes2 = {
       lines = {
         { id = "w8_nes2_a", text = "That they're ninety percent muscle and ten percent bad temper, and that old Hemet loves them more than most people love their children, which is a strange way to feel about something you shoot. I put it all in a notebook labelled 'Panthers, Social Behaviour of', and it's my most-read volume." },
+      },
+      choices = {
+        { text = "I'll think about it.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_nes2_g = {
+      lines = {
         { id = "w8_nes2_eng", when = { profession = "Engineering" }, text = "A colleague with ambition! I've tried three, and the first one worked, the second one exploded and the third one was so quiet the rifle wouldn't fire at all. If you crack it, bring me the schematic, and I'll put your name on the patent next to mine, slightly smaller." },
       },
       choices = {
@@ -2002,13 +2106,21 @@ P:NPC {
       lines = { { id = "d6_ogre_a", text = "That they're extremely regular, which nobody expects! They wake at noon, they fight each other until supper, and their magi sit in a ring by the stones muttering spells, and I've noted a forty percent rise in muttering whenever anything near the mound catches fire." } },
       choices = {
         { text = "Have you ever tested anything on them?", next = "d6_ogre2" },
-        { text = "Mekkatorque would want you home, not watching ogres.", next = "d6_ogre2", when = { race = "Gnome" } },
+        { text = "Mekkatorque would want you home, not watching ogres.", next = "d6_ogre2_g", when = { race = "Gnome" } },
         { text = "Let's speak of something else, Knaz.", next = "BACK" },
       },
     },
     d6_ogre2 = {
       lines = {
         { id = "d6_ogre2_a", text = "Only accidentally, and I've written each accident up very carefully, so it counts as science. A rocket boot went down the hill on day sixty and an ogre wore the rest of it for a week, and I must say he seemed very proud of it." },
+      },
+      choices = {
+        { text = "An ogre in a rocket boot. Of course.", next = "BACK", fx = { learn = { "mosh_ogg" } } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    d6_ogre2_g = {
+      lines = {
         { id = "d6_ogre2_gnome", when = { race = "Gnome" }, text = "The High Tinker has ten thousand of us to worry about, and one gnome on a hill is a very small percentage of his problem! I send my notes to Tinker Town with Gnaz's caravans, so I'm contributing, only from a safe and scenic distance." },
       },
       choices = {
@@ -2163,13 +2275,21 @@ P:NPC {
       choices = {
         { text = "That sounds like respect, in its way.", next = "w8_feed2" },
         { text = "Maybe the stew really is that bad.", next = "BACK", reply = "Bad? The stew's the only thing in this camp that's never deserted, friend. The lads grumble, and then they hold out their bowls." },
-        { text = "I cook too. Any tricks for jungle meat?", next = "w8_feed2", when = { profession = "Cooking" } },
+        { text = "I cook too. Any tricks for jungle meat?", next = "w8_feed2_g", when = { profession = "Cooking" } },
         { text = "I have another question for you, Corporal.", next = "BACK" },
       },
     },
     w8_feed2 = {
       lines = {
         { id = "w8_feed2_a", text = "Respect's the word, and I'll take it. Out here a cook can't fix the war or bring the lads home, but he can put something hot in their hands at the end of the day, and that's worth a sergeant's grumbling." },
+      },
+      choices = {
+        { text = "Keep the pot warm, Corporal.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_feed2_g = {
+      lines = {
         { id = "w8_feed2_cook", when = { profession = "Cooking" }, text = "Salt it the night before and cook it slow, and if it's raptor, beat it with the flat of a shield first, which the lads enjoy more than they should. Krazek's pot does the slow part on its own, which is why I'd have sold my boots to get it mended." },
       },
       choices = {
@@ -2196,7 +2316,7 @@ P:NPC {
     d6_home = {
       lines = { { id = "d6_home_a", text = "Twice a season, in hard biscuit and orders, so it remembers us that much. Letters go up by the Booty Bay boats when a man has the coin, and they come back slower, and most of the lads have stopped waiting at the gate for them." } },
       choices = {
-        { text = "Does Brother Nimetz look after the men's spirits?", next = "d6_home2", when = { class = "PRIEST" } },
+        { text = "Does Brother Nimetz look after the men's spirits?", next = "d6_home2_g", when = { class = "PRIEST" } },
         { text = "Who keeps the men going, then?", next = "d6_home2" },
         { text = "Let's speak of something else, Corporal.", next = "BACK" },
       },
@@ -2204,6 +2324,14 @@ P:NPC {
     d6_home2 = {
       lines = {
         { id = "d6_home2_a", text = "The lieutenant does, and Sergeant Yohwa, and Brother Nimetz when a man needs more than a kind word. And supper does too, which is why I took it so hard when the pot broke, since a cold camp is a camp that starts thinking about home." },
+      },
+      choices = {
+        { text = "A hot meal is its own kind of prayer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    d6_home2_g = {
+      lines = {
         { id = "d6_home2_priest", when = { class = "PRIEST" }, text = "He does his best, and he's tired, same as the rest of us. He prays with the men who've lost friends to Kurzen's lot, and he blesses my kettle every morning, which I've noticed hasn't stopped me burning the porridge." },
       },
       choices = {

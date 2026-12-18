@@ -220,13 +220,21 @@ P:NPC {
       choices = {
         { text = "Was any of it worth the trouble?", next = "w8_brew2" },
         { text = "I'd drink a hair tonic.", next = "BACK", reply = "Then you'd be in good company. Half the sailors in Menethil have asked me for one." },
-        { text = "I'm an alchemist. Strange grass makes strange potions.", next = "w8_brew2", when = { profession = "Alchemy" } },
+        { text = "I'm an alchemist. Strange grass makes strange potions.", next = "w8_brew2_g", when = { profession = "Alchemy" } },
         { text = "I have another question for you, Ardin.", next = "BACK" },
       },
     },
     w8_brew2 = {
       lines = {
         { id = "w8_brew2_a", text = "Three bushels, which are now mostly squashed, and one very good story for the Deepwater Tavern, if I live to tell it. Caitlin will say the grass was worth it and the danger wasn't, and she'll be right, as usual." },
+      },
+      choices = {
+        { text = "Let's get you home first.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_brew2_g = {
+      lines = {
         { id = "w8_brew2_alc", when = { profession = "Alchemy" }, text = "Exactly what Caitlin said, and then she said it again when I came back with the first sample twitching. Go and talk to her in Menethil, she'd love another alchemist to argue with, and she'll trade you a cutting if you're polite." },
       },
       choices = {
@@ -458,13 +466,21 @@ P:NPC {
       choices = {
         { text = "What have you seen in eleven days?", next = "w8_wat2" },
         { text = "You must be very patient.", next = "w8_wat2" },
-        { text = "The Dark Lady chose well. The living couldn't do this.", next = "w8_wat2", when = { race = "Scourge" } },
+        { text = "The Dark Lady chose well. The living couldn't do this.", next = "w8_wat2_g", when = { race = "Scourge" } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w8_wat2 = {
       lines = {
         { id = "w8_wat2_a", text = "Orcs carrying crates in and nothing carrying crates out, which means they are building something rather than looting. Patience has nothing to do with it; I simply have no reason to be anywhere else until the Dark Lady says so." },
+      },
+      choices = {
+        { text = "Then let's find out what they're building.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_wat2_g = {
+      lines = {
         { id = "w8_wat2_und", when = { race = "Scourge" }, text = "She did, and she knew it when she sent us. Eleven days of orcs carrying crates in and nothing coming out, so they are building, not looting, and that is what I will report when you have cleared the way." },
       },
       choices = {

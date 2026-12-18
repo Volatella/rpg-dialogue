@@ -418,13 +418,21 @@ P:NPC {
       choices = {
         { text = "What did they complain about?", next = "w8_arc2" },
         { text = "A supply ledger? That's precious?", next = "w8_arc2" },
-        { text = "I'm a mage. Old records hide surprising things.", next = "w8_arc2", when = { class = "MAGE" } },
+        { text = "I'm a mage. Old records hide surprising things.", next = "w8_arc2_g", when = { class = "MAGE" } },
         { text = "I had something else on my mind, Dondallion.", next = "BACK" },
       },
     },
     w8_arc2 = {
       lines = {
         { id = "w8_arc2_a", text = "The dried fish, mostly, and the wind, and somebody called Tavael who kept singing at night. It's precious because it's real; the histories tell us we were heroes, but the ledger tells us we were frightened people counting bread, and I find that more comforting." },
+      },
+      choices = {
+        { text = "Frightened people counting bread. I like that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_arc2_g = {
+      lines = {
         { id = "w8_arc2_mage", when = { class = "MAGE" }, text = "They do! There's a margin note on page forty that mentions a ward 'anchored stone to stone', which is exactly how the Kirin Tor anchor Dalaran's walls, so somebody aboard knew the trick long before we ever met a human mage. I've told the Supreme Magister, and he said 'interesting', which from him is a speech." },
       },
       choices = {
@@ -607,13 +615,21 @@ P:NPC {
       choices = {
         { text = "Who tested it?", next = "w8_dng2" },
         { text = "Why make it at all?", next = "w8_dng2" },
-        { text = "I'm an alchemist. Your base is too strong.", next = "w8_dng2", when = { profession = "Alchemy" } },
+        { text = "I'm an alchemist. Your base is too strong.", next = "w8_dng2_g", when = { profession = "Alchemy" } },
         { text = "I have another question for you, Iaadaria.", next = "BACK" },
       },
     },
     w8_dng2 = {
       lines = {
         { id = "w8_dng2_a", text = "I did, and I reorganised the whole workroom twice before I could sleep again. The magisters want it for the ley line studies, and I want to give it to them without anyone going mad, which is proving to be the harder part." },
+      },
+      choices = {
+        { text = "Get some sleep first.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_dng2_g = {
+      lines = {
         { id = "w8_dng2_alc", when = { profession = "Alchemy" }, text = "Too strong? It's half the Highborne measure already. Though if I cut it again with silverleaf instead of water, the leaf might hold the edge off, and I hate that you might be right, so I'll try it tonight." },
       },
       choices = {

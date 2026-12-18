@@ -335,13 +335,21 @@ P:NPC {
       choices = {
         { text = "That sounds exhausting.", next = "w8_rest2" },
         { text = "Can the Old God really reach into dreams?", next = "w8_rest2" },
-        { text = "A druid guards their dreams too.", next = "w8_rest2", when = { class = "DRUID" } },
+        { text = "A druid guards their dreams too.", next = "w8_rest2_g", when = { class = "DRUID" } },
         { text = "I had something else on my mind, Vethsera.", next = "BACK" },
       },
     },
     w8_rest2 = {
       lines = {
         { id = "w8_rest2_a", text = "Wearying, yes, and it is also the reason I am sharp with you, so you may forgive me for it or not as you choose. What sleeps beneath this temple dreams loudly, and some of my kin have heard it, and I will not be one of them." },
+      },
+      choices = {
+        { text = "I'll keep my dreams to myself.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_rest2_g = {
+      lines = {
         { id = "w8_rest2_dr", when = { class = "DRUID" }, text = "Then guard yours fiercely while you are here, druid, and do not walk the Dream within these walls. What sleeps below dreams loudly, and it is hungry for a mind that wanders." },
       },
       choices = {

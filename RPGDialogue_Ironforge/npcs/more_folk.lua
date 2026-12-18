@@ -235,13 +235,21 @@ P:NPC {
       },
       choices = {
         { text = "What's the warning?", next = "q4_calder2" },
-        { text = "I'm one of Calder's students.", next = "q4_calder2", when = { class = "WARLOCK" } },
+        { text = "I'm one of Calder's students.", next = "q4_calder2_g", when = { class = "WARLOCK" } },
         { text = "Business is business. Something else, Gerrig.", next = "BACK" },
       },
     },
     q4_calder2 = {
       lines = {
         { id = "q4_calder2_l", text = "That I'm no' tae sell them anythin' from the back shelves, no matter how they ask. Calder says a student who learns from a book before a teacher learns the wrong lessons first, an' I'll grant him that, though I sell them the candles extra dear for it." },
+      },
+      choices = {
+        { text = "Calder sounds sensible.", next = "BACK", reply = "Sensible for a warlock, which is a low bar, but he clears it." },
+        { text = "I'd ask anyway, given the chance.", next = "BACK", reply = "Aye, they all would. That's why the back shelves have a lock." },
+      },
+    },
+    q4_calder2_g = {
+      lines = {
         { id = "q4_calder2_wl", when = { class = "WARLOCK" }, text = "Then ye'll know the warnin' already: nothin' from the back shelves, however sweetly ye ask. Calder says a student who learns from a book before a teacher learns the wrong lessons first, an' I'll grant him that, so don't bother askin'." },
       },
       choices = {
@@ -394,13 +402,21 @@ P:NPC {
       },
       choices = {
         { text = "What did you learn from the cheese?", next = "q4_method2" },
-        { text = "I've worked with stranger reagents than slime.", next = "q4_method2", when = { profession = "Alchemy" } },
+        { text = "I've worked with stranger reagents than slime.", next = "q4_method2_g", when = { profession = "Alchemy" } },
         { text = "Fascinating, mostly. Something else, Laris.", next = "BACK" },
       },
     },
     q4_method2 = {
       lines = {
         { id = "q4_method2_l", text = "That oozes prefer food that was once alive, which is exactly what my theory predicts, since they're the oldest living things there are! I've written it up for the Explorers' League twice, and they've sent back two very polite notes, which I'm choosing to read as encouragement." },
+      },
+      choices = {
+        { text = "Polite notes are a start.", next = "BACK", reply = "Precisely! The third note will be enthusiastic, I'm sure of it." },
+        { text = "Maybe the League needs better evidence.", next = "BACK", reply = "Then the Un'Goro samples will give it to them, and you'll be in the footnotes!", fx = { affinity = 1 } },
+      },
+    },
+    q4_method2_g = {
+      lines = {
         { id = "q4_method2_al", when = { profession = "Alchemy" }, text = "Then you'll appreciate this: oozes prefer reagents that were once alive, exactly as my theory predicts, and they curdle anything made from ore. I've written it up for the Explorers' League twice, and they've sent back two very polite notes, which I'm reading as encouragement." },
       },
       choices = {

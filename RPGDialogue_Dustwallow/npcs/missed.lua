@@ -811,13 +811,21 @@ P:NPC {
       lines = { { id = "x7_murloc_l", text = "Bother it? The wee green beasties steal my trowels! The Mirefin along the coast come up in the night and carry off anything shiny, and I've lost three good picks and a brass compass this season alone." } },
       choices = {
         { text = "What would a murloc want with a compass?", next = "x7_murloc2" },
-        { text = "I'll keep an eye out for your tools.", next = "x7_murloc2", when = { race = { "Dwarf", "Gnome" } } },
+        { text = "I'll keep an eye out for your tools.", next = "x7_murloc2_g", when = { race = { "Dwarf", "Gnome" } } },
         { text = "Never mind the murlocs.", next = "BACK" },
       },
     },
     x7_murloc2 = {
       lines = {
         { id = "x7_murloc2_l", text = "Heaven knows, but I spied one wearing it round its neck at low tide, pointing at things very proudly. I could nae bring myself to take it back, and now I navigate by the sun like my grandfather did." },
+      },
+      choices = {
+        { text = "Let it keep the compass. It's happy.", next = "BACK", reply = "Aye, that's what I decided. The League will dock my pay, mind." },
+        { text = "Let's speak of something else, Ingo.", next = "BACK" },
+      },
+    },
+    x7_murloc2_g = {
+      lines = {
         { id = "x7_murloc2_d", when = { race = { "Dwarf", "Gnome" } }, text = "Bless ye for it! If ye see a murloc wearing a brass compass round its neck, pointing at things very proudly, that's mine, and ye may tell it so from me. I navigate by the sun now, like my grandfather did." },
       },
       choices = {

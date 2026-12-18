@@ -1441,13 +1441,21 @@ P:NPC {
       choices = {
         { text = "Personally? He came home safe.", next = "w8_fine2" },
         { text = "You must have charged him a fortune.", next = "w8_fine2" },
-        { text = "I'm a tailor too. Gold thread on silk is murder.", next = "w8_fine2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor too. Gold thread on silk is murder.", next = "w8_fine2_g", when = { profession = "Tailoring" } },
         { text = "I had something else on my mind, Xizk.", next = "BACK" },
       },
     },
     w8_fine2 = {
       lines = {
         { id = "w8_fine2_a", text = "Exactly, and he hasn't needed a repair since, so I've made one sale off the finest work of my life! That's the curse of quality, pal, and it's why I sell cheap canvas to sailors by the yard." },
+      },
+      choices = {
+        { text = "The curse of quality. I'll remember that.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_fine2_g = {
+      lines = {
         { id = "w8_fine2_tl", when = { profession = "Tailoring" }, text = "Murder! Finally, somebody who understands! You wax the thread twice and work it by lamplight, sweetheart, and you curse every goblin who ever invented gold, and then you charge double, because you've earned it." },
       },
       choices = {

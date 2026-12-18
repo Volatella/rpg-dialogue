@@ -67,13 +67,21 @@ P:NPC {
       choices = {
         { text = "And the second best?", next = "w8_shot2" },
         { text = "A good shot needs a good gunsmith.", next = "BACK", reply = "Aye, an' a good gunsmith needs a shot who doesnae drop his rifle in the mud." },
-        { text = "I'm a hunter. I could give Roggo a contest.", next = "w8_shot2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I could give Roggo a contest.", next = "w8_shot2_g", when = { class = "HUNTER" } },
         { text = "I had something else on my mind, Ashlan.", next = "BACK" },
       },
     },
     w8_shot2 = {
       lines = {
         { id = "w8_shot2_a", text = "Me, though only at a target that holds still, which a Dark Iron rarely does. I'd sooner make the guns than fire them, an' every one I mend is a few more shots for Roggo, so we're both doin' our bit." },
+      },
+      choices = {
+        { text = "I'll leave Roggo to his count.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_shot2_g = {
+      lines = {
         { id = "w8_shot2_hu", when = { class = "HUNTER" }, text = "Ha! I'd pay tae see that, {g:lad|lass}, if I'd any coin left. Go an' tell him so, an' stand well back when ye do, for Roggo doesnae laugh at much these days." },
       },
       choices = {

@@ -36,13 +36,21 @@ P:NPC {
       choices = {
         { text = "How long should steel settle, then?", next = "w8_bb2" },
         { text = "A goblin must sell to eat, Galvan.", next = "BACK", reply = "Galvan eats too, friend, but steel sold before it settles comes back cracked, with a customer attached. Patience is the cheaper meal." },
-        { text = "I've trained with Brikk. He taught me fair.", next = "w8_bb2", when = { profession = "Blacksmithing" } },
+        { text = "I've trained with Brikk. He taught me fair.", next = "w8_bb2_g", when = { profession = "Blacksmithing" } },
         { text = "I had something else on my mind, Galvan.", next = "BACK" },
       },
     },
     w8_bb2 = {
       lines = {
         { id = "w8_bb2_a", text = "A night, at least, hung where the sea air can't reach it, and longer for mithril, which sulks if you rush her. Galvan once left a breastplate cooling for a week, and the trolls came and went twice, and it was the finest piece he ever made." },
+      },
+      choices = {
+        { text = "Patience at the forge. I'll try it.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_bb2_g = {
+      lines = {
         { id = "w8_bb2_bs", when = { profession = "Blacksmithing" }, text = "Then Brikk taught you the hammer, and Galvan will teach you the waiting, which is the half nobody pays for. Hang your next blade a full night before you sell it, and see if the edge doesn't thank you." },
       },
       choices = {

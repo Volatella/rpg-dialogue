@@ -693,7 +693,7 @@ P:NPC {
     d6_friend = {
       lines = { { id = "d6_friend_a", text = "Pat, because she asks almost as many questions as me, so nobody thinks I'm strange. Geoff's all right too, but he wants to be a knight, and I've told him a ranger would beat a knight because she'd shoot him before he got close." } },
       choices = {
-        { text = "I'm a hunter, and I use a bow too. What did Geoff say?", next = "d6_friend2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter, and I use a bow too. What did Geoff say?", next = "d6_friend2_g", when = { class = "HUNTER" } },
         { text = "What did Geoff say to that?", next = "d6_friend2" },
         { text = "A ranger would win, I think.", next = "d6_friend2" },
       },
@@ -701,6 +701,14 @@ P:NPC {
     d6_friend2 = {
       lines = {
         { id = "d6_friend2_a", text = "He said he'd have a shield, and then I said I'd go round the side, and then Miss Danna said that was enough tactics for one morning. I think I won, though, because he went quiet and looked at his stick." },
+      },
+      choices = {
+        { text = "Rangers win. Tell Geoff I said so.", next = "BACK", fx = { affinity = 1 } },
+        { text = "What else is on your mind?", next = "BACK" },
+      },
+    },
+    d6_friend2_g = {
+      lines = {
         { id = "d6_friend2_hunter", when = { class = "HUNTER" }, text = "You do? Can you hit things a long way off, like the lady at the gate could, and does your animal come with you everywhere? I'm going to tell Geoff a real hunter said rangers win, so please don't say anything different." },
       },
       choices = {
@@ -840,7 +848,7 @@ P:NPC {
     d6_brave = {
       lines = { { id = "d6_brave_a", text = "The guard at the gate by the Valley of Heroes, because he stands there all day even when it rains, and he once caught a pickpocket without even running. He just put his arm out, and the pickpocket ran right into it." } },
       choices = {
-        { text = "Dwarves fight with hammers, lad, not sticks.", next = "d6_brave2", when = { race = "Dwarf" } },
+        { text = "Dwarves fight with hammers, lad, not sticks.", next = "d6_brave2_g", when = { race = "Dwarf" } },
         { text = "That's real bravery, standing in the rain.", next = "d6_brave2" },
         { text = "Catching thieves takes a cool head.", next = "d6_brave2" },
       },
@@ -848,6 +856,14 @@ P:NPC {
     d6_brave2 = {
       lines = {
         { id = "d6_brave2_a", text = "I'll do that when I'm a knight, only with a horse, so I can put my arm out from higher up. Miss Danna says a guard's bravery is the quiet kind, and I said I'd do the loud kind, and she sighed at me." },
+      },
+      choices = {
+        { text = "Quiet bravery counts too, Geoff.", next = "BACK" },
+        { text = "Anything else on your mind?", next = "BACK" },
+      },
+    },
+    d6_brave2_g = {
+      lines = {
         { id = "d6_brave2_dwarf", when = { race = "Dwarf" }, text = "A hammer! Can I hold it, just for a second, and is it really heavy? I'll get a hammer instead of a sword, then, and I'll put my arm out like the gate guard does, and then hit them with the hammer if they don't stop." },
       },
       choices = {

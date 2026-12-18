@@ -41,13 +41,21 @@ P:NPC {
       },
       choices = {
         { text = "You and the Explorers don't get along, then.", next = "q4_league2" },
-        { text = "I've worked a few seams myself.", next = "q4_league2", when = { profession = "Mining" } },
+        { text = "I've worked a few seams myself.", next = "q4_league2_g", when = { profession = "Mining" } },
         { text = "Teacups and seams. Something else, Foreman.", next = "BACK" },
       },
     },
     q4_league2 = {
       lines = {
         { id = "q4_league2_l", text = "We get along fine, so long as they stay out o' my quarry, an' they stay out o' my quarry because I shout. The Explorers think the past is buried treasure, an' I think it's just rock somebody else got tired o' cuttin'." },
+      },
+      choices = {
+        { text = "The past is worth digging for too.", next = "BACK", reply = "Aye, maybe, as long as it's no' diggin' under my benches." },
+        { text = "Rock is rock. You're right.", next = "BACK", reply = "Finally, somebody wi' sense! Ye'd make a fine foreman, given forty years.", fx = { affinity = 1 } },
+      },
+    },
+    q4_league2_g = {
+      lines = {
         { id = "q4_league2_mn", when = { profession = "Mining" }, text = "Have ye, now? Then ye'll know a claim's worth fightin' for, an' ye'll know the Explorers' League would trade a whole copper seam for one carved pebble. We get along fine, so long as they stay out o' my quarry, because I shout." },
       },
       choices = {

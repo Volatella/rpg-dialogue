@@ -319,13 +319,20 @@ P:NPC {
       lines = { { id = "w8_rune_a", text = "*The chains are etched with Dark Iron runes, and where your eyes follow them the elemental's fire shrinks away, as though the marks themselves are cold against it.*" } },
       choices = {
         { text = "Touch one of the runes.", next = "w8_rune2" },
-        { text = "I know these sigils. Dark Iron binding-craft.", next = "w8_rune2", when = { class = "MAGE" } },
+        { text = "I know these sigils. Dark Iron binding-craft.", next = "w8_rune2_g", when = { class = "MAGE" } },
         { text = "Step back from the chains.", next = "BACK" },
       },
     },
     w8_rune2 = {
       lines = {
         { id = "w8_rune2_a", text = "*The iron is bitterly cold under your fingers despite the blaze beside it. The elemental flares, and for a moment the rune dulls, as if your touch has loosened something.*" },
+      },
+      choices = {
+        { text = "Soon you'll be free.", next = "BACK" },
+      },
+    },
+    w8_rune2_g = {
+      lines = {
         { id = "w8_rune2_mage", when = { class = "MAGE" }, text = "*Your eyes trace the binding script, and the elemental watches you do it, its flames held very still. Where you read, the runes dim a little, and the fire leans hungrily toward the weakness you have found.*" },
       },
       choices = {

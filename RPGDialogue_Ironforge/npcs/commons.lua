@@ -632,9 +632,9 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Hit them, mostly, an' hard, but in the Badlands an' no' here, where the Senate would want a form filled out first. Hammertoe died tryin' tae keep them from the Tablet o' Will, an' I'd take it kindly if somebody made them pay for that before I'm too old tae see it." } },
+      lines = { { id = "xapala_default", text = "Hit them, mostly, an' hard, but in the Badlands an' no' here, where the Senate would want a form filled out first. Hammertoe's put his life on the line tae keep them from the Tablet o' Will, an' I'd take it kindly if somebody made them pay for that before I'm too old tae see it." } },
       choices = {
-        { text = "Then they'll answer for Hammertoe, by fair fight and open steel.", next = "BACK", reply = "Aye, they will, an' I'll be glad tae see it, for Hammertoe deserved a fair fight from somebody, an' he didnae get one.", fx = { align = { honor = 1 } } },
+        { text = "Then they'll answer for Hammertoe, by fair fight and open steel.", next = "BACK", reply = "Aye, they will, an' I'll be glad tae see it, for Hammertoe's earned a fair fight from somebody, an' the Shadowforge never gave him one.", fx = { align = { honor = 1 } } },
         { text = "However it's done, they'll pay. Fair fights are for duels.", next = "BACK", reply = "Aye, they will, however it's done, an' I'll no' be askin' how, for Hammertoe deserves whatever justice we can give him.", fx = { align = { honor = -1 } } },
         { text = "Tell me something else, Historian.", next = "BACK" },
       },
@@ -642,11 +642,11 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "I'd buy the truth about where they came from, which is the bit worth havin', an' the League pays fairly for it. Hammertoe died in the Badlands for those tablets, so I've no patience for anyone who digs for coin an' leaves the history behind." },
+        { id = "xrogue_default", text = "I'd buy the truth about where they came from, which is the bit worth havin', an' the League pays fairly for it. Hammertoe's bled in the Badlands for those tablets, so I've no patience for anyone who digs for coin an' leaves the history behind." },
       },
       choices = {
         { text = "Fair. I'll bring the truth with anything I find.", next = "BACK", reply = "Good. The League will pay ye fairly, for the truth's worth more than any tablet.", fx = { align = { honor = 1 } } },
-        { text = "Coin is coin, Historian. History doesn't feed me.", next = "BACK", reply = "It doesnae. But Hammertoe died for this history, so forgive me if I'm particular about where it comes from.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin, Historian. History doesn't feed me.", next = "BACK", reply = "It doesnae. But Hammertoe's bled for this history, so forgive me if I'm particular about where it comes from.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -729,7 +729,7 @@ P:NPC {
       },
       choices = {
         { text = "His work must be finished.", next = "BACK", reply = "Aye, it must, an' I'll see it done, wi' or without him, though I'd much rather it were with him.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "No find is worth a life.", next = "BACK", reply = "No, it isnae, an' I keep tellin' him so, but Hammertoe was never one for listenin', an' I doubt he's started now.", fx = { align = { honor = -1 } } },
+        { text = "No find is worth a life.", next = "BACK", reply = "No, it isnae, an' I told him so a hundred times, but Hammertoe was never one for listenin'.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -745,7 +745,7 @@ P:NPC {
     },
     shadowforge_big = {
       lines = {
-        { id = "sb_default", text = "Ragnaros, if Hammertoe's spirit is tae be believed, an' I've learned tae believe it. A creature o' living fire that sits under Blackrock Mountain an' sends ambassadors, as if he were a king." },
+        { id = "sb_default", text = "Ragnaros, if what Hammertoe found is tae be believed, an' I've learned tae believe him. A creature o' living fire that sits under Blackrock Mountain an' sends ambassadors, as if he were a king." },
       },
       choices = {
         { text = "Then we strike before he grows stronger.", next = "BACK", reply = "Aye, we should, an' I'll say it tae the King, but the King will want tae be sure, an' I cannae blame him for that.", fx = { align = { order = -1 }, trait = { brave = 1 }, learn = { "dark_iron" } } },

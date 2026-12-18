@@ -1062,13 +1062,21 @@ P:NPC {
       lines = { { id = "x7_cage_l", text = "Ogre ironwork, which is to say about forty percent iron and sixty percent enthusiasm. The bars are uneven, the welds are mostly hammering, and the whole thing is held together by the fact that it's too heavy to fall apart." } },
       choices = {
         { text = "So there's a weak point?", next = "x7_cage2" },
-        { text = "I could take a look at it.", next = "x7_cage2", when = { profession = "Engineering" } },
+        { text = "I could take a look at it.", next = "x7_cage2_g", when = { profession = "Engineering" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_cage2 = {
       lines = {
         { id = "x7_cage2_l", text = "The third bar from the left, at the bottom, has a crack I've been widening with a file for a month. I estimate another eleven weeks, unless it rains a lot, in which case rust will do the job for me in six, and I've been praying for rain, which is very unscientific." },
+      },
+      choices = {
+        { text = "Then I hope it rains, Rizz.", next = "BACK", reply = "So do I! Well, I hope for precipitation in the statistical sense." },
+        { text = "I had something else on my mind, then.", next = "BACK" },
+      },
+    },
+    x7_cage2_g = {
+      lines = {
         { id = "x7_cage2_e", when = { profession = "Engineering" }, text = "A fellow engineer! Then look at the third bar from the left, at the bottom, where I've been widening a crack with a file. I estimate eleven weeks, or six if it rains, and if you've any thoughts on accelerating rust I am entirely open to them." },
       },
       choices = {

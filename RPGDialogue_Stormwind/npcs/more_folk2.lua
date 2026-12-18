@@ -1305,13 +1305,21 @@ P:NPC {
       lines = { { id = "d6_broken_a", text = "It goes to the smiths in the Dwarven District with a tag on it, saying whose it was and what broke it. I read every tag before it goes, and ye learn a great deal about a battle from what it did to the plate." } },
       choices = {
         { text = "What have the tags taught you?", next = "d6_broken2" },
-        { text = "I wear plate. What should I look for?", next = "d6_broken2", when = { class = "WARRIOR" } },
+        { text = "I wear plate. What should I look for?", next = "d6_broken2_g", when = { class = "WARRIOR" } },
         { text = "On to other matters, Sergeant Major.", next = "BACK" },
       },
     },
     d6_broken2 = {
       lines = {
         { id = "d6_broken2_a", text = "That Alterac's cold cracks a seam faster than any axe, and that the Frostwolf aim for the knee. I've written to the smiths to say so, and they've thickened the greaves, and fewer knights come back limping than did last winter." },
+      },
+      choices = {
+        { text = "That's knowledge earned the hard way.", next = "BACK" },
+        { text = "Something else I'd ask.", next = "BACK" },
+      },
+    },
+    d6_broken2_g = {
+      lines = {
         { id = "d6_broken2_war", when = { class = "WARRIOR" }, text = "The rivets, {g:lad|lass}, before the plate. Plate fails slow and rivets fail sudden, and a pauldron that comes loose mid-swing will kill ye quicker than any blade, so check them every night, even when ye're tired." },
       },
       choices = {
@@ -1496,7 +1504,7 @@ P:NPC {
     d6_bows = {
       lines = { { id = "d6_bows_a", text = "Exquisite, and impossible to improve, which offends me professionally. The kaldorei grow the wood to the shape they want over decades, so there's no glue and no seam, and every time I've tried to add a sight to one the Sentinels have asked me to stop." } },
       choices = {
-        { text = "I'm a hunter. Which rifle would you choose?", next = "d6_bows2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. Which rifle would you choose?", next = "d6_bows2_g", when = { class = "HUNTER" } },
         { text = "Grown over decades? That's patience.", next = "d6_bows2" },
         { text = "Let's leave the bows there.", next = "BACK" },
       },
@@ -1504,6 +1512,14 @@ P:NPC {
     d6_bows2 = {
       lines = {
         { id = "d6_bows2_a", text = "Patience is the one thing I can't put into a mechanism, which is why my people build rifles instead. A good dwarven barrel with a gnomish sight is the finest thing in this hall, if you ask me, and no Sentinel has ever asked me." },
+      },
+      choices = {
+        { text = "I'll remember the shoulder fitting.", next = "BACK" },
+        { text = "Anything else, Lieutenant?", next = "BACK" },
+      },
+    },
+    d6_bows2_g = {
+      lines = {
         { id = "d6_bows2_hunter", when = { class = "HUNTER" }, text = "A dwarven barrel, a gnomish sight and a stock cut to your own shoulder, and I'd measure that shoulder myself. Ignore anything with engraving on it, because engraving adds weight and the beasts don't care how pretty the gun is." },
       },
       choices = {
@@ -1674,7 +1690,7 @@ P:NPC {
     d6_cloak = {
       lines = { { id = "d6_cloak_a", text = "Wool for the sergeants and something better as you climb, with the lion of Stormwind or the Alliance crest worked in. A cloak's a soldier's blanket, tent and flag, all at once, and the best ones I stock have all three in mind." } },
       choices = {
-        { text = "A cloak's mostly for hiding in, if you ask me.", next = "d6_cloak2", when = { class = "ROGUE" } },
+        { text = "A cloak's mostly for hiding in, if you ask me.", next = "d6_cloak2_g", when = { class = "ROGUE" } },
         { text = "Does an officer's cloak make any difference in a fight?", next = "d6_cloak2" },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -1682,6 +1698,14 @@ P:NPC {
     d6_cloak2 = {
       lines = {
         { id = "d6_cloak2_a", text = "I've watched a whole company straighten up because their knight's cloak was clean. The men behind him see his back, not his face, and a good cloak is the last thing a frightened footman sees going into the fight. You can't buy that with steel." },
+      },
+      choices = {
+        { text = "Clean cloaks and straight backs.", next = "BACK" },
+        { text = "On to something else.", next = "BACK" },
+      },
+    },
+    d6_cloak2_g = {
+      lines = {
         { id = "d6_cloak2_rogue", when = { class = "ROGUE" }, text = "Ha! Mine aren't, I'm afraid, they're meant to be seen, with a crest on the back the size of a dinner plate. Go to Osborne's people in Old Town for the hiding sort, and tell them Biggins sent you, though I doubt they'll admit they know me." },
       },
       choices = {
@@ -1836,7 +1860,7 @@ P:NPC {
     d6_miss = {
       lines = { { id = "d6_miss_a", text = "Every hour, though I have learned to stand still with it. I miss the sound of the leaves above Astranaar at night, and here the only sound at night is the bells, and the bells are very sure of themselves." } },
       choices = {
-        { text = "Ishnu-alah, Sergeant Major. Will you go back to the forest?", next = "d6_miss2", when = { race = "NightElf" } },
+        { text = "Ishnu-alah, Sergeant Major. Will you go back to the forest?", next = "d6_miss2_g", when = { race = "NightElf" } },
         { text = "Will you go back when your service ends?", next = "d6_miss2" },
         { text = "I'll not press you on it.", next = "BACK" },
       },
@@ -1844,6 +1868,14 @@ P:NPC {
     d6_miss2 = {
       lines = {
         { id = "d6_miss2_a", text = "When Tyrande releases me, and not before. The orcs still cut at the edge of the forest, and the Silverwing still answer them, and I would rather be among the trees with a glaive than in this hall with a title." },
+      },
+      choices = {
+        { text = "May Elune bring you home soon.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "Let me ask you about something else, Sergeant Major.", next = "BACK" },
+      },
+    },
+    d6_miss2_g = {
+      lines = {
         { id = "d6_miss2_ne", when = { race = "NightElf" }, text = "Ishnu-alah, {g:brother|sister}, and you are kind to say it. Tell the trees of Ashenvale, when you see them, that one of their Sentinels stands among stone and has not forgotten them." },
       },
       choices = {
@@ -2197,7 +2229,7 @@ P:NPC {
     d6_alterac = {
       lines = { { id = "d6_alterac_a", text = "That it's colder than anywhere they've ever been, and that the Stormpike dwarves and the Frostwolf orcs have been fighting over it so long that the snow itself seems to take sides. One knight told me he lost two toes and won a mine, and he said it like it was a fair trade." } },
       choices = {
-        { text = "I'm from Dun Morogh. Two toes for a mine sounds fair to me.", next = "d6_alterac2", when = { race = "Dwarf" } },
+        { text = "I'm from Dun Morogh. Two toes for a mine sounds fair to me.", next = "d6_alterac2_g", when = { race = "Dwarf" } },
         { text = "Two toes for a mine. Was it a fair trade?", next = "d6_alterac2" },
         { text = "War stories are rarely as grand as they sound.", next = "BACK", reply = "Grand or not, I write them all down. Somebody ought to remember the toes as well as the mine." },
       },
@@ -2205,6 +2237,14 @@ P:NPC {
     d6_alterac2 = {
       lines = {
         { id = "d6_alterac2_a", text = "He thought so, and he's a Knight-Captain now, so the Alliance thought so too. I wrote it in my book under Alterac, between the wolves and the avalanches, and I underlined the toes." },
+      },
+      choices = {
+        { text = "Wet snow is worst. It soaks through everything.", next = "BACK" },
+        { text = "Let's leave Alterac for now.", next = "BACK" },
+      },
+    },
+    d6_alterac2_g = {
+      lines = {
         { id = "d6_alterac2_dwarf", when = { race = "Dwarf" }, text = "Would you? Then tell me what kind of snow is worst, because the officers just say cold, and I'm certain there's more to it than that. Wait, let me get my pencil out, and go slowly." },
       },
       choices = {
@@ -2376,13 +2416,21 @@ P:NPC {
       lines = { { id = "d6_partners_a", text = "Four of them, and every one moved on to something better, which is the point of training a man. One went to Sentinel Hill in Westfall, one to the barracks as an instructor, and one married a baker in Goldshire and never looked back, which I count as a success too." } },
       choices = {
         { text = "And the fourth?", next = "d6_partners2" },
-        { text = "Any advice for a paladin on the road?", next = "d6_partners2", when = { class = "PALADIN" } },
+        { text = "Any advice for a paladin on the road?", next = "d6_partners2_g", when = { class = "PALADIN" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     d6_partners2 = {
       lines = {
         { id = "d6_partners2_a", text = "The fourth went to Lakeshire when the orcs came down out of the Burning Steppes, and he didn't come back. Quine's the fifth, and I'll see that he outlives me, if I have to stand in front of him to do it." },
+      },
+      choices = {
+        { text = "I'm sorry about your partner.", next = "BACK" },
+        { text = "Something else I'd ask.", next = "BACK" },
+      },
+    },
+    d6_partners2_g = {
+      lines = {
         { id = "d6_partners2_pal", when = { class = "PALADIN" }, text = "Same as I gave all four, friend: sleep when you can, eat when you can, and never trust a road that's quiet in Duskwood. The Light will mind your soul, but your feet are your own affair, so keep your boots dry." },
       },
       choices = {
@@ -2910,7 +2958,7 @@ P:NPC {
     d6_house = {
       lines = { { id = "d6_house_a", text = "A dark ale brewed for us out in Goldshire, which the footmen call Pig's Revenge, for reasons that become clear on the morning after. The officers drink something finer, and then they come back down to the dark ale by midnight, every one of them." } },
       choices = {
-        { text = "Got anything from Thunderbrew?", next = "d6_house2", when = { race = "Dwarf" } },
+        { text = "Got anything from Thunderbrew?", next = "d6_house2_g", when = { race = "Dwarf" } },
         { text = "They always come back to the cheap stuff?", next = "d6_house2" },
         { text = "I'll take your word on the ale.", next = "BACK", reply = "Wise, friend. Pig's Revenge is an ale best respected from a distance." },
       },
@@ -2918,6 +2966,14 @@ P:NPC {
     d6_house2 = {
       lines = {
         { id = "d6_house2_a", text = "Every knight-captain was a recruit once, friend, drinking dark ale before anybody saluted him. After a hard week he wants to be twenty again for an hour, and the dark ale's the cheapest way I know to sell him that." },
+      },
+      choices = {
+        { text = "A sound bit of business, Reese.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
+      },
+    },
+    d6_house2_g = {
+      lines = {
         { id = "d6_house2_dwarf", when = { race = "Dwarf" }, text = "A keg, sometimes, when the Ironforge carts come through, and it never lasts past the second night. Dashel drinks half of it himself and calls it keeping the peace, and I've never once found the nerve to argue with him." },
       },
       choices = {
@@ -4196,7 +4252,7 @@ P:NPC {
     d6_orphans = {
       lines = { { id = "d6_orphans_a", text = "Matron Nightingale keeps it, and she keeps more children every year than the year before. The wars took the parents and the Plague took the cousins, and the little ones come in from Westfall and Lordaeron both with nothing but a name." } },
       choices = {
-        { text = "Do the priests help her?", next = "d6_orphans2", when = { class = "PRIEST" } },
+        { text = "Do the priests help her?", next = "d6_orphans2_g", when = { class = "PRIEST" } },
         { text = "What becomes of them when they're grown?", next = "d6_orphans2" },
         { text = "Hard to hear. Let's move on.", next = "BACK" },
       },
@@ -4204,6 +4260,14 @@ P:NPC {
     d6_orphans2 = {
       lines = {
         { id = "d6_orphans2_a", text = "Apprenticeships, when the matron can find them, and the barracks, when she can't. I've taken two boys into the back room to learn the hafting trade, and one of them is better at it than I am, which I'm told is how it should be." },
+      },
+      choices = {
+        { text = "That's the Light's work, plainly done.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    d6_orphans2_g = {
+      lines = {
         { id = "d6_orphans2_priest", when = { class = "PRIEST" }, text = "The novices carry meals over twice a day, and Brother Cassius sits with the sick ones, but there are never enough hands. If you've an hour after your prayers, friend, the matron would rather have you than a sermon." },
       },
       choices = {
@@ -4911,13 +4975,21 @@ P:NPC {
       lines = { { id = "d6_shaw_a", text = "He thinks it's adequate, which from Master Shaw is a parade. He's never once told me what a vial was used for, and I've never once asked, and that silence is the most honest arrangement I've had with any man." } },
       choices = {
         { text = "Doesn't the not knowing trouble you?", next = "d6_shaw2" },
-        { text = "I'm one of his. Doesn't the not knowing trouble you?", next = "d6_shaw2", when = { class = "ROGUE" } },
+        { text = "I'm one of his. Doesn't the not knowing trouble you?", next = "d6_shaw2_g", when = { class = "ROGUE" } },
         { text = "Let's leave Master Shaw be.", next = "BACK" },
       },
     },
     d6_shaw2 = {
       lines = {
         { id = "d6_shaw2_a", text = "Some nights, when the heralds cry a death in the square and I wonder. Then I remember the Defias who poisoned a well in Westfall, and I decide I'd rather know the crown has a worse vial than they do." },
+      },
+      choices = {
+        { text = "A cold comfort, but a comfort.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "I had something else on my mind, Sloan.", next = "BACK" },
+      },
+    },
+    d6_shaw2_g = {
+      lines = {
         { id = "d6_shaw2_rogue", when = { class = "ROGUE" }, text = "Good, then you'll last. The ones who ask are the ones Osborne has to retrain, and the ones who tell are the ones I never see again, and I'd like to go on seeing you." },
       },
       choices = {

@@ -482,13 +482,21 @@ P:NPC {
       choices = {
         { text = "Couldn't you trade with Nesingwary's camp instead?", next = "w8_bb2" },
         { text = "The goblins are bleeding you dry.", next = "BACK", reply = "Dry as a Badlands creek, friend, but they're the only ones with a ship. We trade with Hemet's men a little, for powder and the odd pelt." },
-        { text = "I'm a priest. I could spare some bandages and prayers.", next = "w8_bb2", when = { class = "PRIEST" } },
+        { text = "I'm a priest. I could spare some bandages and prayers.", next = "w8_bb2_g", when = { class = "PRIEST" } },
         { text = "Let me ask you about something else, Corporal.", next = "BACK" },
       },
     },
     w8_bb2 = {
       lines = {
         { id = "w8_bb2_a", text = "We do, a little, for powder and the odd tiger pelt, but Hemet's men are hunters and not quartermasters. Barnil Stonepot will trade us shot for a good story, and I've told him every story I know twice." },
+      },
+      choices = {
+        { text = "I'll see what I can do.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_bb2_g = {
+      lines = {
         { id = "w8_bb2_pr", when = { class = "PRIEST" }, text = "Light bless you, {class}, and Brother Nimetz will bless you twice. Take what you can spare to his cots by the fire, because the prayers we've got and the bandages we haven't." },
       },
       choices = {

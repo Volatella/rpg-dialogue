@@ -37,13 +37,21 @@ P:NPC {
       lines = { { id = "x7_moon_l", text = "Once, when Turak Runetotem sent me to the Great Bear Spirit, as he sends every young druid of the tribes. The night elves there were polite to me the way you are polite to a calf that has wandered into your tent." } },
       choices = {
         { text = "What did the Bear Spirit teach you?", next = "x7_moon2" },
-        { text = "I knelt before the Great Bear Spirit too.", next = "x7_moon2", when = { class = "DRUID" } },
+        { text = "I knelt before the Great Bear Spirit too.", next = "x7_moon2_g", when = { class = "DRUID" } },
         { text = "Let's leave Moonglade to the night elves.", next = "BACK" },
       },
     },
     x7_moon2 = {
       lines = {
         { id = "x7_moon2_l", text = "That a bear's strength is in its patience, not its claws, and that the heart has to be as steady as the body. I think of that when the dream gets loud, though I don't always manage it." },
+      },
+      choices = {
+        { text = "Patience never came easily to me either.", next = "BACK", reply = "Then we'll both keep practising. Hamuul says he's been at it for a hundred winters and still hasn't finished.", fx = { affinity = 1 } },
+        { text = "Tell me about something else, Nara.", next = "BACK" },
+      },
+    },
+    x7_moon2_g = {
+      lines = {
         { id = "x7_moon2_dr", when = { class = "DRUID" }, text = "Then you heard it too, that the heart must be as steady as the body. I think of it when the dream gets loud, and I hope you will, out in the Barrens." },
       },
       choices = {

@@ -51,13 +51,21 @@ P:NPC {
       lines = { { id = "x7_steel_l", text = "We were not, and many of us still are not. The orcs taught us to dig and smelt, and Brek Stonehoof teaches mining now on the High Rise, but most of my iron still comes up the Gold Road from Durotar." } },
       choices = {
         { text = "Then the orcs keep your forge alive.", next = "x7_steel2" },
-        { text = "I dig my own ore, as it happens.", next = "x7_steel2", when = { profession = "Mining" } },
+        { text = "I dig my own ore, as it happens.", next = "x7_steel2_g", when = { profession = "Mining" } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     x7_steel2 = {
       lines = {
         { id = "x7_steel2_l", text = "I do not forget it when I strike. My father carved wood and bone, and I think he would be glad and a little sad to see his son beating out iron that came from the orcs' hills." },
+      },
+      choices = {
+        { text = "He'd be proud of what you make.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let us speak of other things.", next = "BACK" },
+      },
+    },
+    x7_steel2_g = {
+      lines = {
         { id = "x7_steel2_m", when = { profession = "Mining" }, text = "Then bring me what you dig, if it is good, and I will tell you honestly whether it is. My father carved wood and bone, and he would laugh to see his son judging ore like an orc." },
       },
       choices = {

@@ -79,13 +79,21 @@ P:NPC {
       choices = {
         { text = "That's a heavy reason to carry.", next = "BACK", reply = "It is, and my soldiers carry it with me. On the hard days I take the watch myself and let them sleep." },
         { text = "Do they ever want to give up?", next = "w8_keep2" },
-        { text = "I'm a Sentinel's kin. We'll fight beside you.", next = "w8_keep2", when = { race = "NightElf" } },
+        { text = "I'm a Sentinel's kin. We'll fight beside you.", next = "w8_keep2_g", when = { race = "NightElf" } },
         { text = "I have another question for you, General.", next = "BACK" },
       },
     },
     w8_keep2 = {
       lines = {
         { id = "w8_keep2_a", text = "Some days, and on those days I take the watch myself and let them sleep. A general who asks more of his soldiers than he gives is no general, and I have had a thousand years to learn that." },
+      },
+      choices = {
+        { text = "We'll finish this, General.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_keep2_g = {
+      lines = {
         { id = "w8_keep2_ne", when = { race = "NightElf" }, text = "Then you honour the dead of the Wall, {g:brother|sister}, and my soldiers will see it. Stand with my elite on the next push, and let them see that the world above has not forgotten them." },
       },
       choices = {

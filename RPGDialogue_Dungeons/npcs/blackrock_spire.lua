@@ -250,13 +250,21 @@ P:NPC {
       choices = {
         { text = "And after the month?", next = "w8_hide2" },
         { text = "You'll be back at it in a week.", next = "w8_hide2" },
-        { text = "I skin too. Any advice for big game?", next = "w8_hide2", when = { profession = "Skinning" } },
+        { text = "I skin too. Any advice for big game?", next = "w8_hide2_g", when = { profession = "Skinning" } },
         { text = "I had something else on my mind, Finkle.", next = "BACK" },
       },
     },
     w8_hide2 = {
       lines = {
         { id = "w8_hide2_a", text = "After the month, I'll be back in the mountains looking for something even bigger, because I'm a fool and I know it. A skinner who's been swallowed once has very little left to fear, which is either wisdom or madness." },
+      },
+      choices = {
+        { text = "Wisdom or madness. I'll call it both.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_hide2_g = {
+      lines = {
         { id = "w8_hide2_sk", when = { profession = "Skinning" }, text = "Make sure it's dead, my friend, properly dead, not mostly dead and sleeping off its supper. Cut from the belly up, never the back down, and if it hiccups, run." },
       },
       choices = {

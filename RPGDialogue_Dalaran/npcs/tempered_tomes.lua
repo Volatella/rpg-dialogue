@@ -38,13 +38,21 @@ P:NPC {
       choices = {
         { text = "There are sheep in Elwynn, near Stormwind.", next = "w8_best2" },
         { text = "La'tanja has a point.", next = "w8_best2" },
-        { text = "I grew up near farms like that.", next = "w8_best2", when = { race = "Human" } },
+        { text = "I grew up near farms like that.", next = "w8_best2_g", when = { race = "Human" } },
         { text = "Can we turn to something else, Kae'la?", next = "BACK" },
       },
     },
     w8_best2 = {
       lines = {
         { id = "w8_best2_a", text = "Then I'll go to Elwynn, and I'll stand in a field, and I'll look at a sheep, and it will be the best day I've had on Azeroth! La'tanja can come too, if she promises not to bring the list." },
+      },
+      choices = {
+        { text = "They do say baa.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_best2_g = {
+      lines = {
         { id = "w8_best2_hu", when = { race = "Human" }, text = "Did you really? Do the sheep say 'baa' the way the book says, or is that just a human joke? Oh, tell me it's true, I'll be so pleased." },
       },
       choices = {

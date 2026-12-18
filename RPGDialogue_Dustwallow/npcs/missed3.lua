@@ -384,13 +384,21 @@ P:NPC {
       lines = { { id = "x7_game_l", text = "Crocolisks in the deep water, raptors in the Bloodfen to the north, and the Darkfang spiders in the trees, which you will not see until one is on your back. The swamp hides everything except what it wants you to find." } },
       choices = {
         { text = "Which is the most dangerous?", next = "x7_game2" },
-        { text = "I've hunted Bloodfen raptors myself.", next = "x7_game2", when = { class = "HUNTER" } },
+        { text = "I've hunted Bloodfen raptors myself.", next = "x7_game2_g", when = { class = "HUNTER" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_game2 = {
       lines = {
         { id = "x7_game2_l", text = "The raptors, because they hunt in packs and they track as well as I do. If you go to the Bloodfen, walk in the water where you can, and never sleep where the reeds are tall." },
+      },
+      choices = {
+        { text = "Water and short reeds. I'll remember.", next = "BACK" },
+        { text = "I have another question for you, Kagoro.", next = "BACK" },
+      },
+    },
+    x7_game2_g = {
+      lines = {
         { id = "x7_game2_h", when = { class = "HUNTER" }, text = "Then you know they hunt in packs and track as well as we do. Walk in the water when you go back, and never sleep where the reeds are tall; I have seen good hunters forget that once." },
       },
       choices = {

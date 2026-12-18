@@ -279,13 +279,21 @@ P:NPC {
       choices = {
         { text = "How did she tear her ear?", next = "w8_fav2" },
         { text = "She sounds like a fine beast.", next = "BACK", reply = "She is, and she's earned her cough. A black drake came at her over the Burning Steppes once, and she stung it and brought her rider home." },
-        { text = "I'm a hunter. Let me look at her cough.", next = "w8_fav2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. Let me look at her cough.", next = "w8_fav2_g", when = { class = "HUNTER" } },
         { text = "I'd like to talk about something else, Breyk.", next = "BACK" },
       },
     },
     w8_fav2 = {
       lines = {
         { id = "w8_fav2_a", text = "A black drake over the Burning Steppes, years back, came at her from the clouds, and she turned and stung it and brought her rider home bleeding. She's earned her cough and her bad temper both, and I'd not hear a word against her." },
+      },
+      choices = {
+        { text = "Give her my respects.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_fav2_g = {
+      lines = {
         { id = "w8_fav2_hu", when = { class = "HUNTER" }, text = "Would you? She'll snap at you, mind, because she snaps at everyone but me. If you can get her to breathe some steam off a pot of Rogvar's fever draught, she settles for a day, and I'd be grateful for the help." },
       },
       choices = {

@@ -2224,7 +2224,7 @@ P:NPC {
 
     xdwarf = {
       lines = {
-        { id = "xd_default", text = "The finest, an' I'll say so to anyone, so long as you'll tell your cousins in Ironforge to sell me a few. Which clan's gunsmiths do you swear by, then?" },
+        { id = "xd_default", text = "The finest, and I'll say so to anyone, so long as you'll ask your cousins in Ironforge to sell me a few. Which clan's gunsmiths do you swear by, then?" },
       },
       choices = {
         { text = "Bronzebeard's own. There's none finer.", next = "BACK", fx = { affinity = 1 } },

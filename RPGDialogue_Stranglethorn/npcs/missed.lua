@@ -31,13 +31,21 @@ P:NPC {
       lines = { { id = "x7_tasty_l", text = "Nobody knows, pal, and that's the beauty of it! They only bite one afternoon a week, in this water, and anything that's rare and only shows up on a schedule sells itself; I just stand here and take the margin." } },
       choices = {
         { text = "Have you ever eaten one?", next = "x7_tasty2" },
-        { text = "I've fished for them myself.", next = "x7_tasty2", when = { profession = "Fishing" } },
+        { text = "I've fished for them myself.", next = "x7_tasty2_g", when = { profession = "Fishing" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_tasty2 = {
       lines = {
         { id = "x7_tasty2_l", text = "Once, and honestly, sweetheart, it tastes like fish. Don't tell anybody I said that, because the whole contest runs on folks believing it's the best thing they'll ever put in their mouths." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK", reply = "It better be, pal. That secret's worth more than the fish." },
+        { text = "Can we turn to something else, Jang?", next = "BACK" },
+      },
+    },
+    x7_tasty2_g = {
+      lines = {
         { id = "x7_tasty2_f", when = { profession = "Fishing" }, text = "Then you know it's mostly luck and stubbornness, pal, and I respect both. I ate one once, and honestly it tastes like fish, but don't tell anybody, because the whole contest runs on folks believing otherwise." },
       },
       choices = {

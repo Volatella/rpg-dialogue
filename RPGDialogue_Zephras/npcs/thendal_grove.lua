@@ -93,13 +93,21 @@ P:NPC {
       choices = {
         { text = "Could it be one of the old spirits?", next = "w8_lis2" },
         { text = "Maybe it's only the wind.", next = "w8_lis2" },
-        { text = "I'm a shaman. Let me listen with you.", next = "w8_lis2", when = { class = "SHAMAN" } },
+        { text = "I'm a shaman. Let me listen with you.", next = "w8_lis2_g", when = { class = "SHAMAN" } },
         { text = "I'd like to talk about something else, Yala.", next = "BACK" },
       },
     },
     w8_lis2 = {
       lines = {
         { id = "w8_lis2_a", text = "I've told Rorian, and he wrote it down and told me to keep listening, which is what he says about everything. I'd like it to be a spirit, and I'm afraid it's something the Al'Aketh have woken instead." },
+      },
+      choices = {
+        { text = "Keep listening, Yala.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_lis2_g = {
+      lines = {
         { id = "w8_lis2_sham", when = { class = "SHAMAN" }, text = "Would you? Stand here, where the third stone leans, and close your eyes. If you hear the deep breath, tell me whether it sounds glad or angry, because I've never been able to tell." },
       },
       choices = {
@@ -448,13 +456,21 @@ P:NPC {
       choices = {
         { text = "Seven isn't many for a whole grove.", next = "w8_rng2" },
         { text = "Do you blame the ones who left?", next = "w8_rng2" },
-        { text = "I'm a hunter. I'll walk a watch with you.", next = "w8_rng2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I'll walk a watch with you.", next = "w8_rng2_g", when = { class = "HUNTER" } },
         { text = "Let's speak of something else, Valreaa.", next = "BACK" },
       },
     },
     w8_rng2 = {
       lines = {
         { id = "w8_rng2_a", text = "It isn't, and we know every path because we have to. I don't blame anyone for going below the clouds, but I'd be lying if I said I didn't count the empty bunks some nights." },
+      },
+      choices = {
+        { text = "The grove is well guarded, even so.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_rng2_g = {
+      lines = {
         { id = "w8_rng2_hu", when = { class = "HUNTER" }, text = "Then take the southwest path at dusk, where the ursera come closest, and keep your companion upwind. If you do, I'll count eight on the roster tonight, and that'll be the first time in a season." },
       },
       choices = {

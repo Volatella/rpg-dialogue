@@ -399,13 +399,21 @@ P:NPC {
       choices = {
         { text = "Where did the cannon end up?", next = "w8_hv2" },
         { text = "Sounds like the mule did most of the work.", next = "BACK", reply = "The mule did the pulling, but I did the swearing, and that's the harder job." },
-        { text = "A dwarf's angle is always the right one.", next = "w8_hv2", when = { race = "Dwarf" } },
+        { text = "A dwarf's angle is always the right one.", next = "w8_hv2_g", when = { race = "Dwarf" } },
         { text = "Let's speak of something else, Thomas.", next = "BACK" },
       },
     },
     w8_hv2 = {
       lines = {
         { id = "w8_hv2_a", text = "On the keep wall, pointing at the bay, and it's never once been fired, because nobody's sure it won't blow up. Captain Stoutfist calls it a deterrent, and I call it the heaviest thing I ever carried for nothing." },
+      },
+      choices = {
+        { text = "A deterrent's still useful.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_hv2_g = {
+      lines = {
         { id = "w8_hv2_dw", when = { race = "Dwarf" }, text = "That's what they said too, both of them, about two different angles! It's on the keep wall now and it's never been fired, so we'll never know which of them was right, and that suits me fine." },
       },
       choices = {
@@ -563,13 +571,21 @@ P:NPC {
       choices = {
         { text = "Will you go back to the mines one day?", next = "w8_mine2" },
         { text = "Guarding the pass matters more than ore.", next = "w8_mine2" },
-        { text = "I mine too. The copper in Loch Modan is good.", next = "w8_mine2", when = { profession = "Mining" } },
+        { text = "I mine too. The copper in Loch Modan is good.", next = "w8_mine2_g", when = { profession = "Mining" } },
         { text = "I had something else on my mind, Thar.", next = "BACK" },
       },
     },
     w8_mine2 = {
       lines = {
         { id = "w8_mine2_a", text = "When the Dragonmaw are gone from these hills, aye, an' no' a day before. A dwarf can dig anywhere, but there's only one road tae Loch Modan, an' somebody has tae stand in it." },
+      },
+      choices = {
+        { text = "I'll swing one for you.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_mine2_g = {
+      lines = {
         { id = "w8_mine2_mn", when = { profession = "Mining" }, text = "Good, an' better the deeper ye go, though the troggs have the deepest seams now, curse them. Swing a pick for me when ye're there, {g:lad|lass}, an' I'll stand here an' keep the road open for ye." },
       },
       choices = {

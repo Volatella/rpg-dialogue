@@ -1009,14 +1009,22 @@ P:NPC {
         { id = "q4_why_l", text = "I'll ask it, an' I'll listen tae the answer, for that's the first lesson I give every recruit before I teach them a single prayer. Why the Light, {g:lad|lass}? What brought ye tae it?" },
       },
       choices = {
-        { text = "To protect those who can't protect themselves.", next = "q4_why2", when = { class = "PALADIN" }, fx = { affinity = 1 } },
-        { text = "My family has always served it.", next = "q4_why2", when = { class = "PALADIN" } },
+        { text = "To protect those who can't protect themselves.", next = "q4_why2_g", when = { class = "PALADIN" }, fx = { affinity = 1 } },
+        { text = "My family has always served it.", next = "q4_why2_g", when = { class = "PALADIN" } },
         { text = "I'm no paladin, but I'd hear your answer.", next = "q4_why2" },
       },
     },
     q4_why2 = {
       lines = {
         { id = "q4_why2_l", text = "Mine was a human knight in a pass in the Second War, standin' in front o' wounded dwarves he didnae know an' shinin' like the sun. I didnae understand the Light that day, an' I'm no' sure I do now, but I knew I wanted tae stand where he stood." },
+      },
+      choices = {
+        { text = "That's a fine reason.", next = "BACK", reply = "It's the only one I've ever needed, an' it fits in a sentence, which is rare for me." },
+        { text = "That was shorter than I expected.", next = "BACK", reply = "Ha! Dinnae tell Thran. He'll think I'm ill." },
+      },
+    },
+    q4_why2_g = {
+      lines = {
         { id = "q4_why2_pa", when = { class = "PALADIN" }, text = "A good answer, an' the Light will test it, so hold it close. Mine was a human knight in a pass in the Second War, standin' in front o' wounded dwarves he didnae know. I didnae understand the Light that day, but I knew I wanted tae stand where he stood." },
       },
       choices = {
@@ -5956,13 +5964,21 @@ P:NPC {
         { id = "q4_sell_l", text = "Sell them tae the leatherworkers, salted. Fimble pays fair for a clean hide, an' the auction hall pays daft for a rare one. Never throw one away." },
       },
       choices = {
-        { text = "I skin, but I don't work leather.", next = "q4_sell2", when = { profession = "Skinning" } },
+        { text = "I skin, but I don't work leather.", next = "q4_sell2_g", when = { profession = "Skinning" } },
         { text = "Not even the poorest hide gets thrown away?", next = "q4_sell2" },
       },
     },
     q4_sell2 = {
       lines = {
         { id = "q4_sell2_l", text = "Somebody, somewhere, wants that hide for boots, an' it's no' yer place tae decide they don't. Sell it, then. A beast gave it, an' wastin' it's worse than leavin' the beast alive." },
+      },
+      choices = {
+        { text = "I'll sell every one.", next = "BACK", reply = "Good." },
+        { text = "That's a hard rule.", next = "BACK", reply = "It's a simple one. Simple isnae the same as easy." },
+      },
+    },
+    q4_sell2_g = {
+      lines = {
         { id = "q4_sell2_sk", when = { profession = "Skinning" }, text = "Then ye're half a trade. Fine. Salt them, sell them tae Fimble or the hall, an' let the leatherworkers do the rest. A beast gave it. Wastin' it's worse than leavin' the beast alive." },
       },
       choices = {

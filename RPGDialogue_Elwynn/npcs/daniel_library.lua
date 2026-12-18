@@ -54,7 +54,7 @@ P:NPC {
     d6_life = {
       lines = { { id = "d6_life_a", text = "Bells, mostly, for prayers and meals and lessons, so you always know what you're late for. Marshal McBride runs the recruits in the yard, Brother Sammuel teaches the paladins, and I run between all of them with messages nobody else wants to carry." } },
       choices = {
-        { text = "Do the priests here teach you as well?", next = "d6_life2", when = { class = "PRIEST" } },
+        { text = "Do the priests here teach you as well?", next = "d6_life2_g", when = { class = "PRIEST" } },
         { text = "Do you ever want to be a recruit yourself?", next = "d6_life2" },
         { text = "It sounds like a busy little world.", next = "sa_busy" },
       },
@@ -68,6 +68,14 @@ P:NPC {
     d6_life2 = {
       lines = {
         { id = "d6_life2_a", text = "I tried, once, for a week, and Marshal McBride sent me back to the library with a note that just said 'not this one.' I didn't mind, honestly, because a sword is heavy and a book is not, and I'm better at knowing where things are than hitting them." },
+      },
+      choices = {
+        { text = "Knowing where things are is a gift too.", next = "BACK" },
+        { text = "Ask you something else, then.", next = "BACK" },
+      },
+    },
+    d6_life2_g = {
+      lines = {
         { id = "d6_life2_priest", when = { class = "PRIEST" }, text = "Sometimes, when Priestess Anetta has a spare hour, she lets me sit in on the prayers. I don't think I'll ever take the robes, though, because I'd spend every service wondering whether the hymnals were shelved right." },
       },
       choices = {

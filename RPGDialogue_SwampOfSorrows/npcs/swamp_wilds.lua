@@ -202,7 +202,7 @@ P:NPC {
     },
     caught_lesson = {
       lines = {
-        { id = "cl_default", text = "Maybe so, friend. I trade this and that, whatever sells, with anybody who pays honest coin, and next time I'll hire a guard, I swear it, though I said the same last time too." },
+        { id = "cl_default", text = "Cheap or unlucky, friend, I'm the one the murlocs caught. As for my trade, it's this and that, whatever sells, with anybody who pays honest coin, and next time I'll hire a guard, I swear it, though I said the same last time too." },
       },
       choices = {
         { text = "Even goblins?", next = "op_goblins" },

@@ -90,13 +90,21 @@ P:NPC {
       choices = {
         { text = "What does Thysta do about the damp?", next = "w8_wr2" },
         { text = "A wyvern is no harder than a raptor, surely.", next = "BACK", reply = "A raptor bites and is done with it, but a wyvern remembers who was rough with it for a long time. Ask Thysta, if you doubt me." },
-        { text = "My people raise kodo. These beasts are strange to me.", next = "w8_wr2", when = { race = "Tauren" } },
+        { text = "My people raise kodo. These beasts are strange to me.", next = "w8_wr2_g", when = { race = "Tauren" } },
         { text = "I had something else on my mind, Durik.", next = "BACK" },
       },
     },
     w8_wr2 = {
       lines = {
         { id = "w8_wr2_a", text = "She rubs their wings with oil and sings to them in the evenings, which the grunts laugh at until they hear it. I keep to my raptors, because a raptor bites and is done with it, but a wyvern remembers who was rough with it for a long time." },
+      },
+      choices = {
+        { text = "I'll be careful at the tower.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_wr2_g = {
+      lines = {
         { id = "w8_wr2_tau", when = { race = "Tauren" }, text = "Strange to me too, and I have kept beasts all my life. A kodo is slow and kind and forgives, and nothing in this jungle forgives, so go gently with all of them, and gentlest with Thysta's wyverns." },
       },
       choices = {
@@ -124,13 +132,21 @@ P:NPC {
       lines = { { id = "d6_zep_a", text = "Badly, every one of them. A wolf paces the deck from Tirisfal to this coast and howls at the clouds, and Squibby charges the owner extra for the noise, which I think is the only joke a goblin has ever told me." } },
       choices = {
         { text = "Do the Forsaken bring beasts down on that line?", next = "d6_zep2" },
-        { text = "I keep a bat. Will you see to it?", next = "d6_zep2", when = { race = "Scourge" } },
+        { text = "I keep a bat. Will you see to it?", next = "d6_zep2_g", when = { race = "Scourge" } },
         { text = "A wolf should run, not fly. Something else.", next = "BACK" },
       },
     },
     d6_zep2 = {
       lines = {
         { id = "d6_zep2_a", text = "Bats and spiders, mostly, and the grunts are always surprised that they are alive and warm. A beast does not care if its master's heart beats, only that it is fed, and some of the dead feed theirs better than the living do." },
+      },
+      choices = {
+        { text = "You're fairer to the Forsaken than most orcs.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    d6_zep2_g = {
+      lines = {
         { id = "d6_zep2_scourge", when = { race = "Scourge" }, text = "I will, and I will not flinch at your hands when you pass me the leash. A bat does not care if its master's heart beats, only that it is fed, and yours looks well fed, so you have done that much right." },
       },
       choices = {
@@ -316,13 +332,21 @@ P:NPC {
       choices = {
         { text = "What was in the crates?", next = "w8_crg2" },
         { text = "You fly for the Apothecaries? That's a risk.", next = "w8_crg2" },
-        { text = "The Apothecaries pay well for discretion, goblin.", next = "w8_crg2", when = { race = "Scourge" } },
+        { text = "The Apothecaries pay well for discretion, goblin.", next = "w8_crg2_g", when = { race = "Scourge" } },
         { text = "Let's speak of something else, Squibby.", next = "BACK" },
       },
     },
     w8_crg2 = {
       lines = {
         { id = "w8_crg2_a", text = "I don't ask, pal, and that's not cowardice, that's a business model. The Forsaken pay on time and the crates never leak, mostly, and the one that did ate a hole clean through the deck, so now we've got a little window to look at the swamp through." },
+      },
+      choices = {
+        { text = "I'll keep clear of the cargo hold.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_crg2_g = {
+      lines = {
         { id = "w8_crg2_und", when = { race = "Scourge" }, text = "They do, friend, they do, and I'm very discreet, ask anybody, actually don't ask anybody. The crates go up, the coin comes down, and nobody on my ship opens a lid, because the one fella who tried still has a funny green tint." },
       },
       choices = {
@@ -478,13 +502,21 @@ P:NPC {
       choices = {
         { text = "Does Mudduk ever catch you at it?", next = "w8_rust2" },
         { text = "A good warrior oils their own blade.", next = "BACK", reply = "He does, with Mudduk's fat, which is why Mudduk shouts every night. We are old men of the Horde, and shouting is how we say hello." },
-        { text = "I smith too. Fat or oil, which is better?", next = "w8_rust2", when = { profession = "Blacksmithing" } },
+        { text = "I smith too. Fat or oil, which is better?", next = "w8_rust2_g", when = { profession = "Blacksmithing" } },
         { text = "I had something else on my mind, Vharr.", next = "BACK" },
       },
     },
     w8_rust2 = {
       lines = {
         { id = "w8_rust2_a", text = "Every night, and every night he shouts, and every night I take it anyway. We are old men of the Horde, both of us, and shouting is how we say we are glad the other one is still alive." },
+      },
+      choices = {
+        { text = "I'll oil my weapon before I sleep tonight.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_rust2_g = {
+      lines = {
         { id = "w8_rust2_bs", when = { profession = "Blacksmithing" }, text = "Fat, here, because the goblins' oil thins in this heat and runs off by midnight. In Orgrimmar I would say oil, but Orgrimmar is dry and honest, and this jungle is neither." },
       },
       choices = {
@@ -682,13 +714,21 @@ P:NPC {
       choices = {
         { text = "Could you get scorpid on the zeppelin?", next = "w8_dur2" },
         { text = "Raptor is good enough for any orc.", next = "BACK", reply = "Good enough to fill a belly, yes, but not to remind a grunt of home. I tried bringing scorpid south once, and the goblin on the zeppelin lost them over the Badlands." },
-        { text = "My mother cooked scorpid every harvest festival.", next = "w8_dur2", when = { race = "Orc" } },
+        { text = "My mother cooked scorpid every harvest festival.", next = "w8_dur2_g", when = { race = "Orc" } },
         { text = "Let's speak of something else, Mudduk.", next = "BACK" },
       },
     },
     w8_dur2 = {
       lines = {
         { id = "w8_dur2_a", text = "I tried once, and the goblin on the ship let them out over the Badlands, or so he says, and I think he ate them. Now I ask the grunts coming south to bring me a sack of cactus apples, and one in three remembers, and I feed that one first." },
+      },
+      choices = {
+        { text = "I'll remember the cactus apples.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_dur2_g = {
+      lines = {
         { id = "w8_dur2_orc", when = { race = "Orc" }, text = "Then you know! Bring me a scorpid from home the next time you come south, and I will cook it the way your mother did, and the whole fire will be jealous of you." },
       },
       choices = {
@@ -866,13 +906,21 @@ P:NPC {
       choices = {
         { text = "Why would a monkey want salt?", next = "w8_thf2" },
         { text = "Set a trap, and the problem's solved.", next = "BACK", reply = "I tried a trap once and caught a grunt, which settled who was taking the dried meat, but not who was taking the salt." },
-        { text = "The jungle monkeys are clever, mon. Don't fight them.", next = "w8_thf2", when = { race = "Troll" } },
+        { text = "The jungle monkeys are clever, mon. Don't fight them.", next = "w8_thf2_g", when = { race = "Troll" } },
         { text = "I'd like to talk about something else, Nerrist.", next = "BACK" },
       },
     },
     w8_thf2 = {
       lines = {
         { id = "w8_thf2_a", text = "The same reason the raptors lick the stones by the river, I think, because the jungle sweats it out of everything that lives here. I tried a trap once and caught a grunt, which settled the question of who was taking the dried meat." },
+      },
+      choices = {
+        { text = "You caught a grunt? What did you do?", next = "BACK", reply = "I counted what he owed and took it out of his rations for a month, and now he carries my crates for nothing and thinks it was his idea." },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_thf2_g = {
+      lines = {
         { id = "w8_thf2_tr", when = { race = "Troll" }, text = "Your people say that, and the Darkspear in camp leave a little salt out for them on purpose. I think it is foolishness, but my crates have been safer since they started, so I count it and say nothing." },
       },
       choices = {

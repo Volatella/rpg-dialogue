@@ -520,13 +520,21 @@ P:NPC {
       choices = {
         { text = "Would you ever sell it?", next = "w8_fine2" },
         { text = "It sounds beautiful.", next = "w8_fine2" },
-        { text = "I work leather. Could I see the stitching?", next = "w8_fine2", when = { profession = "Leatherworking" } },
+        { text = "I work leather. Could I see the stitching?", next = "w8_fine2_g", when = { profession = "Leatherworking" } },
         { text = "I have another question for you, Masat.", next = "BACK" },
       },
     },
     w8_fine2 = {
       lines = {
         { id = "w8_fine2_a", text = "Every stitch of it, I remember making. The patterns of the old home are going from me, but this one I will keep, until I forget even that." },
+      },
+      choices = {
+        { text = "Keep it, Masat.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_fine2_g = {
+      lines = {
         { id = "w8_fine2_lw", when = { profession = "Leatherworking" }, text = "Look, then, but gently, and see how the scales overlap from the bottom, like a roof. My teacher taught me that, the one whose name I have lost, and I think she would be glad someone else has seen it." },
       },
       choices = {

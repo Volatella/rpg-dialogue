@@ -496,13 +496,21 @@ P:NPC {
       choices = {
         { text = "How do you break them of it?", next = "w8_hab2" },
         { text = "That sounds like an old soldier's lesson.", next = "BACK", reply = "It is, and I learned it the hard way so they won't have to." },
-        { text = "I'm a warrior. I watch the hips, not the shoulders.", next = "w8_hab2", when = { class = "WARRIOR" } },
+        { text = "I'm a warrior. I watch the hips, not the shoulders.", next = "w8_hab2_g", when = { class = "WARRIOR" } },
         { text = "Let me take this another way, Blademaster.", next = "BACK" },
       },
     },
     w8_hab2 = {
       lines = {
         { id = "w8_hab2_a", text = "With a wooden blade on the knuckles every time their eyes drop, and by the end of the first week their eyes stop dropping. It's not kind, but it's kinder than what a cultist will do to them on the road." },
+      },
+      choices = {
+        { text = "I'll keep my eyes up.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_hab2_g = {
+      lines = {
         { id = "w8_hab2_war", when = { class = "WARRIOR" }, text = "Hips, then, if you'd rather, and against a Skyborne who fights on a ledge you might even be right. Come to the drill yard tomorrow and prove it, and if you're right I'll teach it that way myself." },
       },
       choices = {
@@ -871,13 +879,21 @@ P:NPC {
       choices = {
         { text = "That's a fine tradition.", next = "BACK", reply = "It's a small thing, but not one of them has ever asked me to leave the feather off." },
         { text = "Do the refugees buy from you?", next = "w8_buy2" },
-        { text = "I smith. Your balance is unlike anything below.", next = "w8_buy2", when = { profession = "Blacksmithing" } },
+        { text = "I smith. Your balance is unlike anything below.", next = "w8_buy2_g", when = { profession = "Blacksmithing" } },
         { text = "I had something else on my mind, Destin.", next = "BACK" },
       },
     },
     w8_buy2 = {
       lines = {
         { id = "w8_buy2_a", text = "The refugees mostly bring me blades to sell, the last thing of value they carried off the fallen places, and I give them more than they're worth, because what else would I do. Fevrath calls me soft, and then he does the same with shields." },
+      },
+      choices = {
+        { text = "Keep carving those feathers.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_buy2_g = {
+      lines = {
         { id = "w8_buy2_bs", when = { profession = "Blacksmithing" }, text = "So I've been told, and I'd love to see what a smith from below would make of it. Hold one at the third finger, not the first, and you'll feel why Luminarian set the weight so far forward." },
       },
       choices = {
@@ -1551,7 +1567,7 @@ P:NPC {
       choices = {
         { text = "Thank you for staying.", next = "speak2", fx = { affinity = 1 } },
         { text = "We're sorry. All of us.", next = "speak2", fx = { trait = { kind = 1 } } },
-        { text = "Spirit of the air, be at peace here.", next = "speak2", when = { class = "SHAMAN" }, fx = { trait = { pious = 1 } } },
+        { text = "Spirit of the air, be at peace here.", next = "speak2_g", when = { class = "SHAMAN" }, fx = { trait = { pious = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1559,6 +1575,12 @@ P:NPC {
       narr = "For a moment the leaves around you stir, though there is no breeze at all.",
       lines = {
         { id = "s2_default", text = "Did you see that? It moved! It never moves for Haal. I think it liked you, and I'm going to tell Grandmother the moment I get down." },
+      },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
+    },
+    speak2_g = {
+      narr = "For a moment the leaves around you stir, though there is no breeze at all.",
+      lines = {
         { id = "s2_shaman", when = { class = "SHAMAN" }, text = "It came closer! You must be a real Windshaper. Is it lonely? Please tell me it isn't lonely." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },

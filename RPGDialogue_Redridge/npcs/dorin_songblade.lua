@@ -55,7 +55,7 @@ P:NPC {
     d6_dwarf = {
       lines = { { id = "d6_dwarf_a", text = "They're good folk, an' they think I'm shorter than I am, which I've stopped correctin'. The ale's thin an' the stone's soft, but they pay on time an' they don't ask why I talk tae the forge, so I've no real complaint." } },
       choices = {
-        { text = "Do ye ever think of going home to Ironforge?", next = "d6_dwarf2", when = { race = "Dwarf" } },
+        { text = "Do ye ever think of going home to Ironforge?", next = "d6_dwarf2_g", when = { race = "Dwarf" } },
         { text = "Do they treat you as one of their own?", next = "d6_dwarf2" },
         { text = "You talk to the forge?", next = "sa_forge" },
       },
@@ -69,6 +69,14 @@ P:NPC {
     d6_dwarf2 = {
       lines = {
         { id = "d6_dwarf2_a", text = "Aye, they do, near enough, an' when the orcs came down the ridge last spring the whole town stood behind my shop wi' pitchforks. Ye don't forget that, an' I'll shoe their horses an' fit their sons' helms till my beard's white for it." },
+      },
+      choices = {
+        { text = "Lakeshire's lucky to have you.", next = "d6_dwarf3" },
+        { text = "Another matter, Dorin.", next = "BACK" },
+      },
+    },
+    d6_dwarf2_g = {
+      lines = {
         { id = "d6_dwarf2_dw", when = { race = "Dwarf" }, text = "Every night, {g:lad|lass}, an' every mornin' I wake up an' there's a guard needs his greaves. Ironforge has a hundred smiths an' Lakeshire has me, an' if I left, these lads would be fightin' orcs in their mothers' pots." },
       },
       choices = {

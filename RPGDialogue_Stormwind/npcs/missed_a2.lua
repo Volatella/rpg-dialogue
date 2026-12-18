@@ -230,7 +230,7 @@ P:NPC {
     d6_scary = {
       lines = { { id = "d6_scary_a", text = "The cellar under the Slaughtered Lamb, in the Mage Quarter, because there are warlocks down there who talk to demons, and my cousin says you can smell the brimstone from the street. Roman dared me to go in once and I would have, except my shoe came untied." } },
       choices = {
-        { text = "I'm a warlock, actually.", next = "d6_scary2", when = { class = "WARLOCK" } },
+        { text = "I'm a warlock, actually.", next = "d6_scary2_g", when = { class = "WARLOCK" } },
         { text = "Your shoe came untied. Of course it did.", next = "d6_scary2" },
         { text = "Wise to keep out of there.", next = "d6_scary2" },
       },
@@ -238,6 +238,14 @@ P:NPC {
     d6_scary2 = {
       lines = {
         { id = "d6_scary2_a", text = "It did, honestly, and by the time I tied it a guard was looking at us. Next time I'll go in, or at least I'll go as far as the stairs and look down, and then I'll tell everybody I saw an imp, which I probably will." },
+      },
+      choices = {
+        { text = "Stay on the right side of that door, Justin.", next = "BACK" },
+        { text = "Any other stories?", next = "BACK" },
+      },
+    },
+    d6_scary2_g = {
+      lines = {
         { id = "d6_scary2_wl", when = { class = "WARLOCK" }, text = "You are not! Are you? Have you got an imp, is it here, can it hear me, and does it really eat candles like my cousin says? Don't tell Roman I asked, he'll say I was scared, and I'm not, I'm only standing a bit further back now." },
       },
       choices = {

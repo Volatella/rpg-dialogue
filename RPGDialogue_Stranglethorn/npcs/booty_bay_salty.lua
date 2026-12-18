@@ -840,13 +840,21 @@ P:NPC {
       choices = {
         { text = "Who collects the venom for you?", next = "w8_ing2" },
         { text = "Name it anyway.", next = "w8_ing2" },
-        { text = "I gather herbs. Would you buy from me?", next = "w8_ing2", when = { profession = "Herbalism" } },
+        { text = "I gather herbs. Would you buy from me?", next = "w8_ing2_g", when = { profession = "Herbalism" } },
         { text = "Can we turn to something else, Garrett?", next = "BACK" },
       },
     },
     w8_ing2 = {
       lines = {
         { id = "w8_ing2_a", text = "A troll from the Bloodscalp lands who walks into town twice a season with a sealed jar and walks out with my coin, and that's all I know of him, and all I want to. A poisoner who's too curious about his suppliers ends up a customer of his own trade." },
+      },
+      choices = {
+        { text = "I'll think on it.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_ing2_g = {
+      lines = {
         { id = "w8_ing2_herb", when = { profession = "Herbalism" }, text = "I'd buy, if you bring me the right leaves, and fadeleaf most of all, which grows in the shade near the old troll ruins. Bring it fresh and wrapped in wet cloth, and I'll pay you fairly, by the standards of this counter." },
       },
       choices = {

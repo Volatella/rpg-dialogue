@@ -2,6 +2,11 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.129.0 (2026-12-18): Loose Threads
+
+- When a plain question and a class-, race- or profession-only question shared one answer, a player who fit the gate got the gated answer to the plain question too (a hunter asking Clyde who buys black leather heard about their beast's hide). The 218 gated questions now have their own answer node.
+- Smoothed a handful of NPC lines that still answered a different choice (Abigail Lawson, Master Vornal, Faith Duggins, Galen, Rejold and others). Karnik no longer calls Hammertoe dead before you've learned it. Lina Stover drops her stray dwarven brogue.
+
 ## 0.128.0 (2026-12-18): Words Taken to Heart
 
 - About 200 stances now get a short lead-in reply before the NPC's answer, so the NPC reacts to what you said instead of answering a neighbouring question (Ormer Ironbraid, Thrall, Mor'zul, Kaga, Bellowfiz and many more). Only Lua data inside existing files changed, so /reload is enough.

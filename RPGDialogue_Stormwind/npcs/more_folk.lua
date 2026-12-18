@@ -85,7 +85,7 @@ P:NPC {
     },
     order_side = {
       lines = {
-        { id = "os_default", text = "Ha! Say that within earshot of a weaponsmith and you'll get a lecture you'll not forget. I've said my piece on it over many an ale, and I'll stand by it." },
+        { id = "os_default", text = "Ha! Say either one in a room with both trades in it and you'll start a brawl before the ale arrives. I've said my piece on it over many a tankard, and I'll stand by it." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -533,7 +533,7 @@ P:NPC {
     d6_refugee = {
       lines = { { id = "d6_refugee_a", text = "Crowded, friend, and cold in winter. Families from Westfall who lost their farms share rooms with families from Lordaeron who lost their whole kingdom, and they've each a reason to think the other has it easier." } },
       choices = {
-        { text = "The Cathedral's infirmary needs more than bandages, then.", next = "d6_refugee2", when = { class = "PALADIN" } },
+        { text = "The Cathedral's infirmary needs more than bandages, then.", next = "d6_refugee2_g", when = { class = "PALADIN" } },
         { text = "Does the crown do anything for them?", next = "d6_refugee2" },
         { text = "A hard place to be poor. Something else.", next = "BACK" },
       },
@@ -541,6 +541,14 @@ P:NPC {
     d6_refugee2 = {
       lines = {
         { id = "d6_refugee2_a", text = "The crown sends me, and the blankets, and a soup kitchen the priests run on the Cathedral steps. It isn't enough, and I don't say it is, but a blanket in winter is the difference between a cough and a funeral." },
+      },
+      choices = {
+        { text = "I'll bring what cloth I can.", next = "BACK" },
+        { text = "Let's leave it there for now.", next = "BACK" },
+      },
+    },
+    d6_refugee2_g = {
+      lines = {
         { id = "d6_refugee2_pal", when = { class = "PALADIN" }, text = "It does, and the Silver Hand's brothers help where they can, carrying soup and sitting with the sick. If you've a day to spare, the priests on the Cathedral steps would be glad of a pair of hands that can lift a pot and say a blessing." },
       },
       choices = {
@@ -836,13 +844,21 @@ P:NPC {
       lines = { { id = "d6_readers_a", text = "Clerics from the Cathedral, tutors for noble children, and the occasional mage who's been sent across from the Sanctum to look something up and resents the walk. The nobles themselves come rarely, and they borrow far more than they return." } },
       choices = {
         { text = "Are there any nobles who do return books?", next = "d6_readers2" },
-        { text = "Does the Sanctum ever borrow from you?", next = "d6_readers2", when = { class = "MAGE" } },
+        { text = "Does the Sanctum ever borrow from you?", next = "d6_readers2_g", when = { class = "MAGE" } },
         { text = "Let's move on.", next = "BACK" },
       },
     },
     d6_readers2 = {
       lines = {
         { id = "d6_readers2_a", text = "One, I'll grant, and it surprised me. Lady Prestor takes the genealogies of the old houses, the ones of Stormwind and Lordaeron both, and she returns every one on the day it's due, which is more than the young King's tutors manage." },
+      },
+      choices = {
+        { text = "Interesting reading for a court lady.", next = "BACK", fx = { learn = { "prestor" } } },
+        { text = "I have another question for you, then.", next = "BACK" },
+      },
+    },
+    d6_readers2_g = {
+      lines = {
         { id = "d6_readers2_mage", when = { class = "MAGE" }, text = "They do, and they return our histories with notes in the margins about where the histories are wrong. I've asked them to write on a separate page, and they've asked me whether I'd prefer the history to stay wrong, and so we go on." },
       },
       choices = {

@@ -200,13 +200,21 @@ P:NPC {
       choices = {
         { text = "That's a cook's victory, either way.", next = "BACK", reply = "A victory, sure, friend, and it's the reason I'm tied to a post in a field of dead pigs. Every recipe's got a price." },
         { text = "Shark-fin soup? What's the secret?", next = "w8_meal2" },
-        { text = "I cook too. I'd love that recipe.", next = "w8_meal2", when = { profession = "Cooking" } },
+        { text = "I cook too. I'd love that recipe.", next = "w8_meal2_g", when = { profession = "Cooking" } },
         { text = "Can we turn to something else, Henry?", next = "BACK" },
       },
     },
     w8_meal2 = {
       lines = {
         { id = "w8_meal2_a", text = "A splash of rum and a fistful of goldthorn, which is the real reason I'm tied to a post in a field of dead pigs. Every recipe's got a price, friend, and that one's cost me more than most." },
+      },
+      choices = {
+        { text = "Let's get you out of here first.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_meal2_g = {
+      lines = {
         { id = "w8_meal2_cook", when = { profession = "Cooking" }, text = "Untie me and it's yours, friend, every pinch and splash of it! Rum, goldthorn and a slow simmer, and never, ever add salt until the end, which is what every galley cook gets wrong." },
       },
       choices = {

@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Zephras Isle |cff8a8a8a1.31.0|r
+## Title: RPG Dialogue: Zephras Isle |cff8a8a8a1.32.0|r
 ## Notes: The Skyborne's home: the High Elder, Thendal Village, Valanaar, the two orders and the Peacekeepers.
 ## Author: RPG Dialogue
-## Version: 1.31.0
+## Version: 1.32.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.zephras

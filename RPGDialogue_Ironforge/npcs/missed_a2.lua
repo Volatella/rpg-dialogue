@@ -566,7 +566,7 @@ P:NPC {
         { id = "q4_wear_l", text = "Hunters, who want tae move, an' young paladins from the Mystic Ward who havenae earned their plate yet, an' a good few mountaineers who'd rather swim the Loch than sink in it. Mail's for folk who walk a long way before they fight." },
       },
       choices = {
-        { text = "I'll wear mail until I'm ready for plate.", next = "q4_wear2", when = { class = "PALADIN" } },
+        { text = "I'll wear mail until I'm ready for plate.", next = "q4_wear2_g", when = { class = "PALADIN" } },
         { text = "Do the paladins ever come back for more mail?", next = "q4_wear2" },
         { text = "I'd rather move than sink. Something else?", next = "BACK" },
       },
@@ -574,6 +574,14 @@ P:NPC {
     q4_wear2 = {
       lines = {
         { id = "q4_wear2_l", text = "Some do, an' that pleases me more than I'd say. Once they've worn plate a season, a few come back an' tell me they miss sleepin' in their armour, an' I tell them that's what mail was for all along." },
+      },
+      choices = {
+        { text = "Plate does sound uncomfortable to sleep in.", next = "BACK", reply = "Like sleepin' in a stove, they tell me. Wi' the lid on." },
+        { text = "I'll remember where to come back to.", next = "BACK", reply = "Good. The wall will still have a shirt on it.", fx = { affinity = 1 } },
+      },
+    },
+    q4_wear2_g = {
+      lines = {
         { id = "q4_wear2_pa", when = { class = "PALADIN" }, text = "Then wear it well, an' when the day comes ye go across the shop tae Olthran, dinnae tell him I said ye'd miss the mail, for he'll never let me forget it. A few paladins come back, ye ken, missin' a good night's sleep." },
       },
       choices = {

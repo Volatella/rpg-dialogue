@@ -756,7 +756,7 @@ P:NPC {
     d6_tally = {
       lines = { { id = "d6_tally_a", text = "The dwarves are ahead on metal, as you'd expect, and we're ahead on linen, and nobody's ahead on enough. The Horde's collecting in Orgrimmar too, I'm told, and I'll not have it said that orcs fed their army better than Stormwind did." } },
       choices = {
-        { text = "I mine. How much ore do you need?", next = "d6_tally2", when = { profession = "Mining" } },
+        { text = "I mine. How much ore do you need?", next = "d6_tally2_g", when = { profession = "Mining" } },
         { text = "A race against the Horde, then.", next = "d6_tally2" },
         { text = "Let me take this another way, Sergeant.", next = "BACK" },
       },
@@ -764,6 +764,14 @@ P:NPC {
     d6_tally2 = {
       lines = {
         { id = "d6_tally2_a", text = "A race we'll win, if every adventurer who passes this gate brings me one stack of something useful. Count it in crates and not in glory, soldier, because nobody remembers the glory of a man who starved on the march." },
+      },
+      choices = {
+        { text = "You'll have my stack, Sergeant.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Understood. Anything else?", next = "BACK" },
+      },
+    },
+    d6_tally2_g = {
+      lines = {
         { id = "d6_tally2_mine", when = { profession = "Mining" }, text = "More than you've got, and that's not a complaint. Copper and iron are what the collectors want most, bar after bar, so take what you dig to Ironforge and tell them Maclure sent you." },
       },
       choices = {
@@ -1962,7 +1970,7 @@ P:NPC {
     d6_guards = {
       lines = { { id = "d6_guards_a", text = "They know, and they look the other way, because someone above them told them to. The city learned in two wars what fel can do, and there are men in the Keep who'd rather have it studied under a tavern than learned from orcs on a battlefield." } },
       choices = {
-        { text = "The Sanctum would call this reckless.", next = "d6_guards2", when = { class = "MAGE" } },
+        { text = "The Sanctum would call this reckless.", next = "d6_guards2_g", when = { class = "MAGE" } },
         { text = "So the crown tolerates you.", next = "d6_guards2" },
         { text = "That's enough on the guards.", next = "BACK" },
       },
@@ -1970,6 +1978,14 @@ P:NPC {
     d6_guards2 = {
       lines = {
         { id = "d6_guards2_a", text = "Tolerates, yes, the way a man tolerates a dog he isn't sure of, with one hand near a stick. I don't mind, because a crown that watches us is a crown that knows we're useful, and usefulness is the only protection anyone down here has." },
+      },
+      choices = {
+        { text = "Fair point, and a cold one.", next = "BACK", fx = { learn = { "dalaran" } } },
+        { text = "I had something else on my mind, Porena.", next = "BACK" },
+      },
+    },
+    d6_guards2_g = {
+      lines = {
         { id = "d6_guards2_mage", when = { class = "MAGE" }, text = "The Sanctum calls everything reckless that it didn't think of first. Your Kirin Tor once let a man named Kel'Thuzad study necromancy in their own towers, so forgive me if I don't take my lectures on caution from mages." },
       },
       choices = {

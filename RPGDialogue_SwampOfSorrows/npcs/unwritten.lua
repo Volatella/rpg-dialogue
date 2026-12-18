@@ -242,13 +242,21 @@ P:NPC {
       choices = {
         { text = "How many strings do you carry?", next = "w8_str2" },
         { text = "You could use a gun instead.", next = "BACK", reply = "A gun is loud, and loud frightens the frogs, and if the frogs are frightened the grunts eat bread. They'd grumble less about the bread than about me, but still." },
-        { text = "I'm a hunter. I carry three spares.", next = "w8_str2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I carry three spares.", next = "w8_str2_g", when = { class = "HUNTER" } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w8_str2 = {
       lines = {
         { id = "w8_str2_a", text = "Four, and I use them all in a bad season. A gun is loud, and loud frightens the frogs, and if the frogs are frightened, the grunts eat bread, and they grumble less about the bread than they would about me." },
+      },
+      choices = {
+        { text = "Good advice.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_str2_g = {
+      lines = {
         { id = "w8_str2_hu", when = { class = "HUNTER" }, text = "Then you are wiser than most who come through here, and you will need all three. Keep them in your shirt, against your skin, where it is warm, and they will last you longer." },
       },
       choices = {
@@ -420,13 +428,21 @@ P:NPC {
       choices = {
         { text = "Does it help?", next = "w8_ask2" },
         { text = "A small gift for a sick spirit.", next = "w8_ask2" },
-        { text = "I pour water for the spirits too.", next = "w8_ask2", when = { class = "SHAMAN" } },
+        { text = "I pour water for the spirits too.", next = "w8_ask2_g", when = { class = "SHAMAN" } },
         { text = "Let me take this another way, shaman.", next = "BACK" },
       },
     },
     w8_ask2 = {
       lines = {
         { id = "w8_ask2_a", text = "It helps the spirits a little, and it helps me a great deal. A shaman who forgets to give stops being heard, and in this swamp, I would very much like to keep being heard." },
+      },
+      choices = {
+        { text = "May the waters heal.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_ask2_g = {
+      lines = {
         { id = "w8_ask2_sham", when = { class = "SHAMAN" }, text = "Then come with me one dawn, and we will pour together. Two bowls are louder than one, and the water here needs to know that more than one of us still remembers it." },
       },
       choices = {

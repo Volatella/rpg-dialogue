@@ -69,13 +69,21 @@ P:NPC {
       choices = {
         { text = "That must sting.", next = "w8_find2" },
         { text = "What did the tablet say?", next = "w8_find2" },
-        { text = "I'm a gnome. I'd love to see the titan-marks here.", next = "w8_find2", when = { race = "Gnome" } },
+        { text = "I'm a gnome. I'd love to see the titan-marks here.", next = "w8_find2_g", when = { race = "Gnome" } },
         { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     w8_find2 = {
       lines = {
         { id = "w8_find2_a", text = "It stings, aye, an' that's why I want the valley, {g:lad|lass}, for whatever's down in Alterac will have my name on it an' nobody else's. They're still arguin' over what the tablet says, an' I'll wager it's somethin' borin' like 'mind the step'." },
+      },
+      choices = {
+        { text = "May you find your name in the valley.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_find2_g = {
+      lines = {
         { id = "w8_find2_gn", when = { race = "Gnome" }, text = "Then ye'll help me read them, if we ever get down there, for yer folk are cleverer wi' the old symbols than half the League. Bring a lantern an' a notebook, an' dinnae let the Frostwolves see ye comin'." },
       },
       choices = {
@@ -235,13 +243,21 @@ P:NPC {
       choices = {
         { text = "What was his name?", next = "w8_hard2" },
         { text = "You held, Sergeant. That's what counts.", next = "BACK", reply = "Aye, we held, an' I'd trade the bunker back for my corporal any night o' the week." },
-        { text = "I've held that bunker myself.", next = "w8_hard2", when = { race = "Dwarf" } },
+        { text = "I've held that bunker myself.", next = "w8_hard2_g", when = { race = "Dwarf" } },
         { text = "Let me ask you about something else, Sergeant.", next = "BACK" },
       },
     },
     w8_hard2 = {
       lines = {
         { id = "w8_hard2_a", text = "Brennik, an' he was a stubborn wee dwarf wi' a laugh like a rockfall. The spirit healers brought him back, but he'd seen too much that night, an' he went home tae Ironforge an' I didnae blame him." },
+      },
+      choices = {
+        { text = "For the Stormpike, Sergeant.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_hard2_g = {
+      lines = {
         { id = "w8_hard2_dw", when = { race = "Dwarf" }, text = "Have ye now? Then ye'll ken why the Stormpike drink tae it every night we keep it. Hold it again for me, soldier, an' I'll write yer name next tae the ones who held it before." },
       },
       choices = {
@@ -412,13 +428,21 @@ P:NPC {
       choices = {
         { text = "With your teeth? Truly?", next = "w8_name2" },
         { text = "A name earned in blood is a proud one.", next = "BACK", reply = "The proudest kind, and the only kind the Frostwolves give." },
-        { text = "Lok'tar. My clan gives names the same way.", next = "w8_name2", when = { race = "Orc" } },
+        { text = "Lok'tar. My clan gives names the same way.", next = "w8_name2_g", when = { race = "Orc" } },
         { text = "I had something else on my mind, Corporal.", next = "BACK" },
       },
     },
     w8_name2 = {
       lines = {
         { id = "w8_name2_a", text = "Truly, and the dwarf lived, and he still has the mark on his ear, I think. Go and earn your own name in this valley, and I will be the first to shout it at the fire." },
+      },
+      choices = {
+        { text = "I'll earn one.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_name2_g = {
+      lines = {
         { id = "w8_name2_orc", when = { race = "Orc" }, text = "Then you understand. Fight well at the towers, warrior, and when you have done something worth a name, the Frostwolves will give you one, and you will carry it home to Durotar." },
       },
       choices = {
@@ -621,13 +645,21 @@ P:NPC {
       choices = {
         { text = "Could you use a fire spell?", next = "w8_cold2" },
         { text = "How do you keep warm, then?", next = "w8_cold2" },
-        { text = "I'm a night elf too. The cold bites us hard.", next = "w8_cold2", when = { race = "NightElf" } },
+        { text = "I'm a night elf too. The cold bites us hard.", next = "w8_cold2_g", when = { race = "NightElf" } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     w8_cold2 = {
       lines = {
         { id = "w8_cold2_a", text = "Fire in a supply tent full of powder is the sort of idea only a mage would have, so no. I have taken to drinking the dwarves' ale for its warmth, which they find extremely funny and I find surprisingly effective." },
+      },
+      choices = {
+        { text = "To the dwarves' ale, then.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_cold2_g = {
+      lines = {
         { id = "w8_cold2_ne", when = { race = "NightElf" }, text = "Then you understand me better than any dwarf here. Wool beneath leather, and leather beneath fur, and never take off your gloves to count a ledger, {g:brother|sister}, because the fingers do not come back." },
       },
       choices = {
@@ -946,13 +978,21 @@ P:NPC {
       choices = {
         { text = "Did the dwarf get his ale back?", next = "w8_worst2" },
         { text = "That's not 'perfectly safe'.", next = "BACK", reply = "Perfectly safe for people, pal. Nobody said nothin' about mugs." },
-        { text = "I'm an engineer. That's a field-boundary fault.", next = "w8_worst2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. That's a field-boundary fault.", next = "w8_worst2_g", when = { profession = "Engineering" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w8_worst2 = {
       lines = {
         { id = "w8_worst2_a", text = "Eventually, pal, and it was still full, which he said was the real miracle of the season. Smokywood had me put up a sign, No Drinks On The Pad, which nobody reads, so mostly I just shout it." },
+      },
+      choices = {
+        { text = "No drinks on the pad. Got it.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_worst2_g = {
+      lines = {
         { id = "w8_worst2_eng", when = { profession = "Engineering" }, text = "Field boundary, sure, sure, that's what I wrote in the report too, pal, word for word. Don't go tellin' Smokywood you fixed it, though, 'cause then they'll want to know why I didn't." },
       },
       choices = {

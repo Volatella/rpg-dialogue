@@ -90,7 +90,7 @@ P:NPC {
       },
     },
     ap_die = {
-      lines = { { id = "apd_default", text = "Maybe so. Gadrin teach two boys with the spark, and one of them be Vol'jin and the other be Zalazane, so you tell me if teachin' everybody be so wise. Vornal would rather the knowledge die than see it walk off to the Echo Isles in a hexed troll's pocket." } },
+      lines = { { id = "apd_default", text = "Hear dis before you judge, mon. Gadrin teach two boys with the spark, and one of them be Vol'jin and the other be Zalazane, so you tell me if teachin' everybody be so wise. Vornal would rather the knowledge die than see it walk off to the Echo Isles in a hexed troll's pocket." } },
       choices = {
         { text = "Zalazane learned from Gadrin?", next = "ap_zal", fx = { learn = { "echo_isles" } } },
         { text = "I have another question for you, Master.", next = "BACK" },

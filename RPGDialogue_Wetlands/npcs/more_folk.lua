@@ -645,13 +645,21 @@ P:NPC {
       choices = {
         { text = "What do the herbalists in Darnassus make of your notes?", next = "w8_sail2" },
         { text = "You've grown fond of this damp place.", next = "BACK", reply = "I have, more than I expected. A marsh that floods and forgets has its own kind of wisdom." },
-        { text = "I sail that route myself, brother.", next = "w8_sail2", when = { race = "NightElf" } },
+        { text = "I sail that route myself, brother.", next = "w8_sail2_g", when = { race = "NightElf" } },
         { text = "I have another question for you, Dewin.", next = "BACK" },
       },
     },
     w8_sail2 = {
       lines = {
         { id = "w8_sail2_a", text = "They are polite, and a little puzzled, as if I had written to them of a strange cousin. A marsh that floods and forgets is not a forest that remembers, but I think there is wisdom in both, and I mean to keep writing until they agree." },
+      },
+      choices = {
+        { text = "Elune keep you, Dewin.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_sail2_g = {
+      lines = {
         { id = "w8_sail2_ne", when = { race = "NightElf" }, text = "Then you know how the Bravery rolls past the Thandol shallows, and how small Menethil looks from the deck. Carry my greetings to Auberdine when you next cross, and tell them the young races grow kingsblood well." },
       },
       choices = {
@@ -966,13 +974,21 @@ P:NPC {
       choices = {
         { text = "That's a lot of stitching.", next = "w8_mend2" },
         { text = "The sailors couldn't mend their own sail?", next = "w8_mend2" },
-        { text = "I'm a tailor. What stitch did you use?", next = "w8_mend2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor. What stitch did you use?", next = "w8_mend2_g", when = { profession = "Tailoring" } },
         { text = "I have another question for you, Jennabink.", next = "BACK" },
       },
     },
     w8_mend2 = {
       lines = {
         { id = "w8_mend2_a", text = "Four thousand and six stitches, I counted, because I count when I'm nervous and I was very nervous. The sailors could have mended it, but slowly and badly, and the captain wanted it done quickly and well, which is exactly what gnomes are for." },
+      },
+      choices = {
+        { text = "Four thousand and six. Impressive.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_mend2_g = {
+      lines = {
         { id = "w8_mend2_tl", when = { profession = "Tailoring" }, text = "A doubled flat seam, waxed twice, with a herringbone at the stress points, and I tested a scrap of it to destruction first, obviously. Four thousand and six stitches, and I'd do it again tomorrow, though my fingers would complain." },
       },
       choices = {
@@ -1125,13 +1141,21 @@ P:NPC {
       choices = {
         { text = "Do the raptors learn to avoid them?", next = "w8_bell2" },
         { text = "A turtle? That's not much of an alarm.", next = "BACK", reply = "The turtle wasn't the alarm, it set it off, and it was very surprised. The bells are for raptors." },
-        { text = "I'm an engineer. A spring trigger would be quieter.", next = "w8_bell2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. A spring trigger would be quieter.", next = "w8_bell2_g", when = { profession = "Engineering" } },
         { text = "Let's speak of something else, Fradd.", next = "BACK" },
       },
     },
     w8_bell2 = {
       lines = {
         { id = "w8_bell2_a", text = "Within a week, which is fascinating and slightly alarming, so I move the wires every third night and they're back to being surprised. Wenna says I care more about the raptors' learning curve than my own safety, and she's correct, but I think it all evens out." },
+      },
+      choices = {
+        { text = "Keep the bells ringing, Fradd.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_bell2_g = {
+      lines = {
         { id = "w8_bell2_eng", when = { profession = "Engineering" }, text = "Quieter, yes, but the whole point is noise, colleague, and a spring rusts in this damp in a fortnight, which I've measured. Bells don't rust, they just go green and keep ringing, and frankly I find them very reassuring." },
       },
       choices = {
@@ -1441,13 +1465,21 @@ P:NPC {
       choices = {
         { text = "Did he come back?", next = "w8_bad2" },
         { text = "You gave a refund? I'm amazed.", next = "BACK", reply = "Once, and never again. He came back and bought six more, so I'm callin' it an investment." },
-        { text = "I brew. That's a mislabelled bottle, Kixxle.", next = "w8_bad2", when = { profession = "Alchemy" } },
+        { text = "I brew. That's a mislabelled bottle, Kixxle.", next = "w8_bad2_g", when = { profession = "Alchemy" } },
         { text = "I'd like to talk about something else, Kixxle.", next = "BACK" },
       },
     },
     w8_bad2 = {
       lines = {
         { id = "w8_bad2_a", text = "He did, and bought six of the same, 'cause he said it was the most interestin' afternoon he'd had since the Span fell. Out here, friend, a satisfied customer and a survivin' customer are about the same thing, and I'm happy with either." },
+      },
+      choices = {
+        { text = "Your secret's safe, for now.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_bad2_g = {
+      lines = {
         { id = "w8_bad2_alc", when = { profession = "Alchemy" }, text = "Okay, okay, so it was a labellin' issue, I admit it, colleague to colleague, and the kid who writes my labels has since been retrained. Don't spread it around, pal, I got a reputation as the only potion seller for ten miles to protect." },
       },
       choices = {
@@ -1757,13 +1789,21 @@ P:NPC {
       choices = {
         { text = "Karl Boran, the hunter?", next = "w8_arch2" },
         { text = "Forty paces in fog? I doubt it.", next = "BACK", reply = "So did I, until I saw the arrow. He swears it was thirty, which is how I know it was forty." },
-        { text = "I'm a hunter. I could match that shot.", next = "w8_arch2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I could match that shot.", next = "w8_arch2_g", when = { class = "HUNTER" } },
         { text = "Let's speak of something else, Edwina.", next = "BACK" },
       },
     },
     w8_arch2 = {
       lines = {
         { id = "w8_arch2_a", text = "The very same, and he swears it was thirty, which is how I know it was forty, because a good archer always shaves the number. Naela says it was luck, and I say she would, since he wasn't using one of hers." },
+      },
+      choices = {
+        { text = "I'll see what I can do.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_arch2_g = {
+      lines = {
         { id = "w8_arch2_hu", when = { class = "HUNTER" }, text = "Then buy a heavy bow and prove it, {class}, and if you do, I'll make sure the Deepwater hears your name before Karl's. A hunter who can shoot in this fog is worth more to this town than a dozen guards." },
       },
       choices = {
@@ -1914,13 +1954,21 @@ P:NPC {
       choices = {
         { text = "What went wrong with the spells?", next = "w8_cast2" },
         { text = "A good merchant is worth more than a bad mage.", next = "BACK", reply = "My old master would agree with you, loudly. He still gets a box of candles from me every winter." },
-        { text = "I'm a mage. I'd say you chose wisely.", next = "w8_cast2", when = { class = "MAGE" } },
+        { text = "I'm a mage. I'd say you chose wisely.", next = "w8_cast2_g", when = { class = "MAGE" } },
         { text = "Let's speak of something else, Falkan.", next = "BACK" },
       },
     },
     w8_cast2 = {
       lines = {
         { id = "w8_cast2_a", text = "I set my master's eyebrows alight in my second lesson, and his beard in my fourth, and by the sixth he suggested that I might find my true calling in the shop downstairs. He was right, and I still send him a box of his favourite candles every winter by way of apology." },
+      },
+      choices = {
+        { text = "I'll keep my eyebrows clear of you.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_cast2_g = {
+      lines = {
         { id = "w8_cast2_mage", when = { class = "MAGE" }, text = "That is kind of you, and I suspect my old master would agree with you, loudly. Do stock up before your crossing, for the arcane is a hungry art and Theramore's prices are worse than mine, though I would never say so in front of a Kul Tiran." },
       },
       choices = {
@@ -2073,13 +2121,21 @@ P:NPC {
       choices = {
         { text = "Do they break that rule often?", next = "w8_crew2" },
         { text = "A fair rule. Discipline keeps a ship afloat.", next = "BACK", reply = "It does, though my crew break it weekly and Helbrek sends me the bill." },
-        { text = "I'm from Kul Tiras stock. You run a tight ship.", next = "w8_crew2", when = { race = "Human" } },
+        { text = "I'm from Kul Tiras stock. You run a tight ship.", next = "w8_crew2_g", when = { race = "Human" } },
         { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
     },
     w8_crew2 = {
       lines = {
         { id = "w8_crew2_a", text = "Weekly, and Helbrek sends me the bill, and I take it out of their grog. They grumble and they pay and they do it again, and that's how I know they're still sailors and not yet soldiers stuck on a dock." },
+      },
+      choices = {
+        { text = "Fair winds when they come.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_crew2_g = {
+      lines = {
         { id = "w8_crew2_hu", when = { race = "Human" }, text = "I was trained by men who sailed under Admiral Proudmoore, so I'd hope so. The crew grumble about it weekly, and they'll grumble a good deal more when we're finally sent to sea, but they'll be ready." },
       },
       choices = {
@@ -2524,13 +2580,21 @@ P:NPC {
       choices = {
         { text = "I'll remember the pump, then.", next = "w8_best2" },
         { text = "So the floodgate wasn't your only work?", next = "w8_best2" },
-        { text = "I'm an engineer. The quiet work is the real work.", next = "w8_best2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. The quiet work is the real work.", next = "w8_best2_g", when = { profession = "Engineering" } },
         { text = "Can we turn to something else, Hargin?", next = "BACK" },
       },
     },
     w8_best2 = {
       lines = {
         { id = "w8_best2_a", text = "Bless ye! Tell Junder, for he thinks I've only ever built the one thing an' got stuck behind it. I've forty years o' pumps an' braces an' sluices in that mountain, an' one gate, an' it's the gate they'll carve on my stone." },
+      },
+      choices = {
+        { text = "Here's to the pump.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_best2_g = {
+      lines = {
         { id = "w8_best2_eng", when = { profession = "Engineering" }, text = "Ye understand! Sit down, sit down, an' I'll draw ye the valve on this napkin, an' ye'll see why it's never once stuck in thirty years. Helbrek will charge me for the napkin, but it's worth it for a listener who knows what a valve is." },
       },
       choices = {
@@ -3126,7 +3190,7 @@ P:NPC {
       choices = {
         { text = "What did Ardin find?", next = "w8_pot2" },
         { text = "A wet dog? That's a selling point?", next = "sa_dog" },
-        { text = "I'm an alchemist. I'd love that recipe.", next = "w8_pot2", when = { profession = "Alchemy" } },
+        { text = "I'm an alchemist. I'd love that recipe.", next = "w8_pot2_g", when = { profession = "Alchemy" } },
         { text = "Let's speak of something else, Caitlin.", next = "BACK" },
       },
     },
@@ -3137,6 +3201,14 @@ P:NPC {
     w8_pot2 = {
       lines = {
         { id = "w8_pot2_a", text = "A little grey root with a red tip that only grows where the marsh meets the salt, and he won't tell me where, the wretch, because he says it's the only thing he has over me. I let him think so, because it makes him happy and the salve sells." },
+      },
+      choices = {
+        { text = "I'll do my best to bring him home.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_pot2_g = {
+      lines = {
         { id = "w8_pot2_alc", when = { profession = "Alchemy" }, text = "Everyone would, and I'd give it to you, but I don't know the last part myself, because Ardin gathers the root and won't say where. Bring him home safe and I'll make him tell us both, and that's a promise between alchemists." },
       },
       choices = {

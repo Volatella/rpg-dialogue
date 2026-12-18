@@ -468,13 +468,21 @@ P:NPC {
       choices = {
         { text = "Who was Harlan?", next = "w8_tr2" },
         { text = "A ghost who laughs. That's a surprise.", next = "BACK", reply = "Is it? We have outlived most of what made us solemn, mortal, so we laugh rather often." },
-        { text = "I'm a mage. Can you show me the script?", next = "w8_tr2", when = { class = "MAGE" } },
+        { text = "I'm a mage. Can you show me the script?", next = "w8_tr2_g", when = { class = "MAGE" } },
         { text = "Let's speak of something else, Ranath.", next = "BACK" },
       },
     },
     w8_tr2 = {
       lines = {
         { id = "w8_tr2_a", text = "Nobody knows, and nobody ever will, and that is the best kind of mystery, because it cannot disappoint. The dead laugh more than you would think, mortal; we have outlived most of the things that made us solemn." },
+      },
+      choices = {
+        { text = "Poor Harlan.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_tr2_g = {
+      lines = {
         { id = "w8_tr2_mage", when = { class = "MAGE" }, text = "Look, but do not touch, and do not try to read it aloud, because the grammar has teeth. See how the second hand presses harder on the stone? Whoever wrote 'unless you are Harlan' meant it very much." },
       },
       choices = {

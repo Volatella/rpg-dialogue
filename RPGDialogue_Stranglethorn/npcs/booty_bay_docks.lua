@@ -274,13 +274,21 @@ P:NPC {
       choices = {
         { text = "Why would he buy two more?", next = "w8_boom2" },
         { text = "You should be ashamed to sell faulty guns.", next = "BACK", reply = "Ashamed, chum? He came back the next week and bought two more, so the market's spoken, and the market's never wrong." },
-        { text = "I build guns myself. Bad powder, or a cracked barrel?", next = "w8_boom2", when = { profession = "Engineering" } },
+        { text = "I build guns myself. Bad powder, or a cracked barrel?", next = "w8_boom2_g", when = { profession = "Engineering" } },
         { text = "Let's speak of something else, Mazk.", next = "BACK" },
       },
     },
     w8_boom2 = {
       lines = {
         { id = "w8_boom2_a", text = "He said the one that blew up was the loudest gun he'd ever owned, chum, and a dwarf respects loud. I gave him a fresh set of eyebrows on the house, which is to say I sold him a hat, and we parted friends." },
+      },
+      choices = {
+        { text = "I'll check my barrels twice.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_boom2_g = {
+      lines = {
         { id = "w8_boom2_eng", when = { profession = "Engineering" }, text = "Cracked barrel, between you and me, from a batch I bought cheap off a fella who swore it was Ironforge steel. Don't tell anybody, pal, but the whole batch went back in the bay, and I've been buyin' honest ever since, mostly." },
       },
       choices = {

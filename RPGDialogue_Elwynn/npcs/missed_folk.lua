@@ -194,13 +194,21 @@ P:NPC {
       lines = { { id = "d6_buyers_a", text = "All sorts, dear, and the cats decide which of them goes home happy. A lady from Stormwind came last month in a carriage and the tabby wouldn't come out from under the stove for her, and the next day a farmer's girl from Goldshire took him home in her apron." } },
       choices = {
         { text = "The cats choose their owners, then.", next = "d6_buyers2" },
-        { text = "My beast would like to meet your cats.", next = "d6_buyers2", when = { class = "HUNTER" } },
+        { text = "My beast would like to meet your cats.", next = "d6_buyers2_g", when = { class = "HUNTER" } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
     d6_buyers2 = {
       lines = {
         { id = "d6_buyers2_a", text = "Of course they do, dear, they always have, and anyone who thinks otherwise has never owned one. I only take the coin and pour the tea, and I write down where each one has gone, so I can send a card at midwinter." },
+      },
+      choices = {
+        { text = "A card at midwinter. That's sweet.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you, Donni.", next = "BACK" },
+      },
+    },
+    d6_buyers2_g = {
+      lines = {
         { id = "d6_buyers2_hunter", when = { class = "HUNTER" }, text = "Oh, no, dear, please leave it outside the gate, there's a good hunter. The bombay would never forgive me, and the old ginger would go up the chimney and not come down till spring, and I'd have to talk him down with sardines again." },
       },
       choices = {
@@ -385,7 +393,7 @@ P:NPC {
     d6_finest = {
       lines = { { id = "d6_finest_a", text = "A christening gown for a logger's daughter, in plain white linen with a single row of tiny stitches at the hem. It took me a fortnight, because I unpicked it twice, and the logger cried when he saw it, which is the only review I've ever kept." } },
       choices = {
-        { text = "Can you line my robes against the cold?", next = "d6_finest2", when = { class = "MAGE" } },
+        { text = "Can you line my robes against the cold?", next = "d6_finest2_g", when = { class = "MAGE" } },
         { text = "Why unpick it twice?", next = "d6_finest2" },
         { text = "Plain work done perfectly. I see.", next = "sa_plain" },
       },
@@ -399,6 +407,14 @@ P:NPC {
     d6_finest2 = {
       lines = {
         { id = "d6_finest2_a", text = "The first time, a stitch was crooked, and the second, the stitches were even but I was not happy, and that is reason enough. A child wears a christening gown for an hour and a family keeps it for a hundred years, so it ought to be worth keeping." },
+      },
+      choices = {
+        { text = "That's a craftsman's answer.", next = "BACK" },
+        { text = "Something else I'd ask.", next = "BACK" },
+      },
+    },
+    d6_finest2_g = {
+      lines = {
         { id = "d6_finest2_mage", when = { class = "MAGE" }, text = "I can, with a layer of wool between the silk and the lining, and I can do it without spoiling the drape, which your Stormwind tailors never manage. Mages always come to me shivering and insisting they aren't, so you'll forgive me for having anticipated you." },
       },
       choices = {
@@ -554,7 +570,7 @@ P:NPC {
     d6_catch = {
       lines = { { id = "d6_catch_a", text = "The Lion's Pride, every morning, for the stew and the fried plates, and Innkeeper Farley haggles like his own money's at stake, which it is. The rest goes to travellers, and to anyone cooking over a campfire who doesn't fancy another night of boar." } },
       choices = {
-        { text = "What's the best way to cook longjaw snapper?", next = "d6_catch2", when = { profession = "Cooking" } },
+        { text = "What's the best way to cook longjaw snapper?", next = "d6_catch2_g", when = { profession = "Cooking" } },
         { text = "Does Farley pay you fairly?", next = "d6_catch2" },
         { text = "Boar every night does wear thin.", next = "sa_boar" },
       },
@@ -568,6 +584,14 @@ P:NPC {
     d6_catch2 = {
       lines = {
         { id = "d6_catch2_a", text = "Fair enough, and on time, which matters more than a copper either way. He's never once short-changed me, and he's never once said a kind word about my fish, and I've decided those two things are related." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK" },
+        { text = "Let's speak of something else, Jason.", next = "BACK" },
+      },
+    },
+    d6_catch2_g = {
+      lines = {
         { id = "d6_catch2_cook", when = { profession = "Cooking" }, text = "Slow, over a low fire, with the skin on, so it doesn't fall apart on you. Longjaw's an ugly fish and a sweet one, and a bit of salt and a squeeze of something sour is all it wants; don't drown it in sauce like the inn does." },
       },
       choices = {
@@ -752,13 +776,21 @@ P:NPC {
       lines = { { id = "d6_order_a", text = "Oil every blade on the first of the week, count every blade at the end of each day. A sword that's missing is a sword in a gnoll's hand, and I'd sooner be the one who notices." } },
       choices = {
         { text = "Have any gone missing?", next = "d6_order2" },
-        { text = "Do you stock anything for a dwarf's hand?", next = "d6_order2", when = { race = "Dwarf" } },
+        { text = "Do you stock anything for a dwarf's hand?", next = "d6_order2_g", when = { race = "Dwarf" } },
         { text = "Let's leave it there.", next = "BACK" },
       },
     },
     d6_order2 = {
       lines = {
         { id = "d6_order2_a", text = "Two, since spring. One turned up in the river, and the other turned up in Hogger's camp, and the guard who'd signed for it is cleaning the stables until midsummer." },
+      },
+      choices = {
+        { text = "The stables seem a fair punishment.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    d6_order2_g = {
+      lines = {
         { id = "d6_order2_dwarf", when = { race = "Dwarf" }, text = "Axes and hammers, Ironforge pattern, three on the left rack. They were sent for a dwarven company that never came, and they're the best steel in this room." },
       },
       choices = {
@@ -915,13 +947,21 @@ P:NPC {
       lines = { { id = "d6_worst_a", text = "A young guard with his shield split clean in two by a gnoll's axe, and not a scratch on him, because he'd strapped it properly. I keep the halves on the wall behind the counter, and the recruits laugh at them until I tell them why they're there." } },
       choices = {
         { text = "That's a lesson worth hanging up.", next = "d6_worst2" },
-        { text = "I'm a paladin. Would you fit my shield properly?", next = "d6_worst2", when = { class = "PALADIN" } },
+        { text = "I'm a paladin. Would you fit my shield properly?", next = "d6_worst2_g", when = { class = "PALADIN" } },
         { text = "On to something else.", next = "BACK" },
       },
     },
     d6_worst2 = {
       lines = {
         { id = "d6_worst2_a", text = "It's the only cheerful thing in this room, if you ask me, and nobody does. The lad's still on the road, and he comes in every month to look at those halves and touch the wood, and I don't say a word when he does." },
+      },
+      choices = {
+        { text = "You're more cheerful than you let on.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let's speak of something else, Hudson.", next = "BACK" },
+      },
+    },
+    d6_worst2_g = {
+      lines = {
         { id = "d6_worst2_pal", when = { class = "PALADIN" }, text = "I would, and I'll do it now, and I'll do it again next month when you've let the straps go slack. Paladins lean into a blow instead of away from it, so you'll want the upper strap tighter than most, or you'll be wearing the shield on your elbow by the second gnoll." },
       },
       choices = {
@@ -1091,7 +1131,7 @@ P:NPC {
     d6_bargain = {
       lines = { { id = "d6_bargain_a", text = "Gently, friend, and with a pot of tea on, because a hunter who's been in the woods for a week wants to sit down more than he wants to haggle. I pay a fair rate for clean hides and a poor one for butchered ones, and I tell them why, every time." } },
       choices = {
-        { text = "Soft-soled boots? I'll take a pair of those.", next = "d6_bargain2", when = { class = "ROGUE" } },
+        { text = "Soft-soled boots? I'll take a pair of those.", next = "d6_bargain2_g", when = { class = "ROGUE" } },
         { text = "Do they listen to you?", next = "d6_bargain2" },
         { text = "Tea and honesty. A good method.", next = "BACK", reply = "It works on the good ones, and they come back with better hides. The others try Goldshire first and come back to me anyway, a little humbler." },
       },
@@ -1099,6 +1139,14 @@ P:NPC {
     d6_bargain2 = {
       lines = {
         { id = "d6_bargain2_a", text = "The good ones do, and they come back with better hides the next time. The others go to Goldshire and get less for the same hide, and then they come back to me anyway, a little humbler, and I pour them a second cup." },
+      },
+      choices = {
+        { text = "You're a patient merchant, Veldan.", next = "BACK" },
+        { text = "Let me take this another way, friend.", next = "BACK" },
+      },
+    },
+    d6_bargain2_g = {
+      lines = {
         { id = "d6_bargain2_rogue", when = { class = "ROGUE" }, text = "I thought you might, by the way you came in without my hearing the door. Doubled sole, boar leather, waxed at the seams, and I'll not ask what you need them quiet for, because the scouts never tell me either." },
       },
       choices = {

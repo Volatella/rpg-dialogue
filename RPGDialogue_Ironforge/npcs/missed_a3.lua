@@ -522,14 +522,22 @@ P:NPC {
       },
       choices = {
         { text = "I fought troggs at Gol'Bolar Quarry.", next = "q4_tale2", fx = { affinity = 1 } },
-        { text = "I came up from Stormwind on the tram.", next = "q4_tale2", when = { race = "Human" } },
-        { text = "I came from Darnassus, across the sea.", next = "q4_tale2", when = { race = "NightElf" } },
+        { text = "I came up from Stormwind on the tram.", next = "q4_tale2_g", when = { race = "Human" } },
+        { text = "I came from Darnassus, across the sea.", next = "q4_tale2_g", when = { race = "NightElf" } },
         { text = "I'd rather not say where I've been.", next = "q4_tale2" },
       },
     },
     q4_tale2 = {
       lines = {
         { id = "q4_tale2_l", text = "Ha! I'll make it bigger in the tellin', mind, for a tale grows a wee bit every time it crosses this bar. By next week ye'll have fought a hundred of them wi' one hand an' a mug in the other." },
+      },
+      choices = {
+        { text = "Make it two hands and no mug.", next = "BACK", reply = "Nae mug? Nobody in Ironforge would believe that part." },
+        { text = "Tell it true, Gwenna, or not at all.", next = "BACK", reply = "True it is, then, mostly. I'll only add the weather." },
+      },
+    },
+    q4_tale2_g = {
+      lines = {
         { id = "q4_tale2_ne", when = { race = "NightElf" }, text = "Across the sea, an' up through the Wetlands, an' all the way here tae a dwarf tavern! Yer folk always look at the ceilin' when they come in, as if they're missin' the trees, an' I'll be tellin' that one for weeks." },
       },
       choices = {
@@ -667,13 +675,21 @@ P:NPC {
       },
       choices = {
         { text = "By the weight? How?", next = "q4_makers2" },
-        { text = "I've made a wand or two myself.", next = "q4_makers2", when = { profession = "Enchanting" } },
+        { text = "I've made a wand or two myself.", next = "q4_makers2_g", when = { profession = "Enchanting" } },
         { text = "I'll trust the weight. Something else.", next = "BACK" },
       },
     },
     q4_makers2 = {
       lines = {
         { id = "q4_makers2_l", text = "A sound wand sits heavier at the tip than it ought, for that's where the power gathers. A bad one's even all along, like a stick, because that's all it is. Thirty years o' holdin' them an' never once castin' wi' one teaches ye things a mage never notices." },
+      },
+      choices = {
+        { text = "A good shopkeeper knows his stock.", next = "BACK", reply = "Aye, an' a good wand seller knows nae tae point it at himself." },
+        { text = "I'll never hold a wand the same way.", next = "BACK" },
+      },
+    },
+    q4_makers2_g = {
+      lines = {
         { id = "q4_makers2_en", when = { profession = "Enchanting" }, text = "Then ye'll have felt it yerself, when the binding takes: the tip goes heavy, for that's where the power gathers. A bad one's even all along, like a stick, an' if ye bring me a sound one, I'll weigh it like any other." },
       },
       choices = {

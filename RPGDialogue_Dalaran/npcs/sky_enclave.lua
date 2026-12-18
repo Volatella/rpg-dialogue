@@ -270,13 +270,21 @@ P:NPC {
       choices = {
         { text = "Do any of them stay in Stormwind?", next = "w8_who2" },
         { text = "Do their families miss them?", next = "w8_who2" },
-        { text = "I'm Skyborne too. What's the trick to Stormwind?", next = "w8_who2", when = { race = "Skyborne" } },
+        { text = "I'm Skyborne too. What's the trick to Stormwind?", next = "w8_who2_g", when = { race = "Skyborne" } },
         { text = "Can we turn to something else, Denaaris?", next = "BACK" },
       },
     },
     w8_who2 = {
       lines = {
         { id = "w8_who2_a", text = "One did, a girl who fell in love with the canals and now apprentices with a boatwright. Her mother writes to me to ask how she is, as if I could see her from here, and I write back that the winds are kind, which I hope is true." },
+      },
+      choices = {
+        { text = "Winds be with her.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_who2_g = {
+      lines = {
         { id = "w8_who2_sky", when = { race = "Skyborne" }, text = "Keep your feet on the cobbles, {g:kinsman|kinswoman}, and your purse in your hand, and don't look up at the walls too long or the humans will think you're lost. Everyone does it once, and I did it twice." },
       },
       choices = {
@@ -636,13 +644,21 @@ P:NPC {
       choices = {
         { text = "Does it harm them?", next = "w8_grow2" },
         { text = "Do you keep a close eye on them?", next = "w8_grow2" },
-        { text = "I'm an herbalist. Can I see the silverleaf?", next = "w8_grow2", when = { profession = "Herbalism" } },
+        { text = "I'm an herbalist. Can I see the silverleaf?", next = "w8_grow2_g", when = { profession = "Herbalism" } },
         { text = "Let me ask you about something else, Alfina.", next = "BACK" },
       },
     },
     w8_grow2 = {
       lines = {
         { id = "w8_grow2_a", text = "Not yet, but I watch them the way a Sentinel watches a tree line. If the city ever draws too hard on the land, my seedlings will tell me first, and I'll tell the Kirin Tor whether they want to hear it or not." },
+      },
+      choices = {
+        { text = "Keep watching them.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_grow2_g = {
+      lines = {
         { id = "w8_grow2_herb", when = { profession = "Herbalism" }, text = "Look, but don't pick, because I've only three and they sulk when they're handled. See how the leaves curl toward the Citadel? Every plant in this city leans the same way, and I don't like what it tells me." },
       },
       choices = {

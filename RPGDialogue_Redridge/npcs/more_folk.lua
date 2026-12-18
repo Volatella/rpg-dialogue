@@ -861,7 +861,7 @@ P:NPC {
     d6_help = {
       lines = { { id = "d6_help_a", text = "That it's coming, {class}, which is what they've said every week since the bridge went. Magistrate Solomon writes a letter a day to the city, and the couriers carry them off over my head, and the answers come back thinner than the letters." } },
       choices = {
-        { text = "Do the priests here keep the town's spirits up?", next = "d6_help2", when = { class = "PRIEST" } },
+        { text = "Do the priests here keep the town's spirits up?", next = "d6_help2_g", when = { class = "PRIEST" } },
         { text = "Do you think it'll ever come?", next = "d6_help2" },
         { text = "Stormwind has a lot of towns to answer.", next = "BACK", reply = "It has, and every one of them thinks its letter ought to be answered first. Lakeshire's no different." },
       },
@@ -869,6 +869,14 @@ P:NPC {
     d6_help2 = {
       lines = {
         { id = "d6_help2_a", text = "Some of it will, a few soldiers and a wagon of grain, and the rest we'll do ourselves. Lakeshire's been holding on its own for a long while now, and I've stopped looking up at the gryphons hoping they'll be carrying an army." },
+      },
+      choices = {
+        { text = "Then the town's lucky to have you.", next = "BACK", fx = { learn = { "magistrate_solomon" } } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    d6_help2_g = {
+      lines = {
         { id = "d6_help2_priest", when = { class = "PRIEST" }, text = "There's only the one chapel, and the folk who go there pray for the bridge and the boys at Stonewatch in the same breath. Sit with them a while if you can spare it; a fresh face from the city is worth more to them than another sermon." },
       },
       choices = {
@@ -1037,7 +1045,7 @@ P:NPC {
     d6_runout = {
       lines = { { id = "d6_runout_a", text = "Thread, always thread, because every soldier in town tears something every day and nobody thinks to buy it until it's gone. After that it's nails and lamp oil, and then it's patience, which I don't stock." } },
       choices = {
-        { text = "I need flux. Have you any left?", next = "d6_runout2", when = { profession = "Blacksmithing" } },
+        { text = "I need flux. Have you any left?", next = "d6_runout2_g", when = { profession = "Blacksmithing" } },
         { text = "What do folk do when the thread's gone?", next = "d6_runout2" },
         { text = "Patience should come by gryphon too.", next = "BACK", reply = "If it did, I'd sell it by the pound and retire to Goldshire." },
       },
@@ -1045,6 +1053,14 @@ P:NPC {
     d6_runout2 = {
       lines = {
         { id = "d6_runout2_a", text = "They unpick old clothes for the thread and mend the new ones with it, and Franklin at the inn charges them a copper to show them how. I don't begrudge him, since a town that can mend its own coats is a town that doesn't freeze." },
+      },
+      choices = {
+        { text = "A town that mends its own coats. I like that.", next = "BACK" },
+        { text = "Let me take this another way, Amy.", next = "BACK" },
+      },
+    },
+    d6_runout2_g = {
+      lines = {
         { id = "d6_runout2_bs", when = { profession = "Blacksmithing" }, text = "Two sacks, and Verner Osgood's had his eye on both of them since Tuesday, so you'd best be quick and polite. I'll sell to whoever's at the counter first, and Verner's slow on the stairs, but don't tell him I said so." },
       },
       choices = {
@@ -1214,13 +1230,21 @@ P:NPC {
       lines = { { id = "d6_shop_a", text = "Small and bright, with a window onto the water and a bell over the door that rang like a chapel. I had the finest linen in Redridge on the shelves, and fishermen's wives came in to finger it and buy a spool of thread, which kept me humble." } },
       choices = {
         { text = "Do you miss it?", next = "d6_shop2" },
-        { text = "I'm a tailor too. How did you lose it?", next = "d6_shop2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor too. How did you lose it?", next = "d6_shop2_g", when = { profession = "Tailoring" } },
         { text = "Can we turn to something else, Franklin?", next = "BACK" },
       },
     },
     d6_shop2 = {
       lines = {
         { id = "d6_shop2_a", text = "The bell, mostly, and the light in the afternoons. But the inn's warmer, and Brianna's fire is better than mine ever was, and I sell twice what I sold by the lake, so I've decided not to be sentimental about it." },
+      },
+      choices = {
+        { text = "The inn suits you, I think.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    d6_shop2_g = {
+      lines = {
         { id = "d6_shop2_tail", when = { profession = "Tailoring" }, text = "Not to fire or gnolls, friend, only to the roads closing, which is a duller way to lose a shop. When the bolts stopped coming and the customers stopped walking that far, I carried what was left up to the inn, and I've never had better light to sew by." },
       },
       choices = {
@@ -1389,7 +1413,7 @@ P:NPC {
     d6_best = {
       lines = { { id = "d6_best_a", text = "Boar shoulder rubbed with salt and pepper and a little sage, cooked so slow it falls off the bone. Sherman says the sage spoils it, and he says it with his mouth full every single time, dear." } },
       choices = {
-        { text = "Got anything with real heat in it?", next = "d6_best2", when = { race = "Dwarf" } },
+        { text = "Got anything with real heat in it?", next = "d6_best2_g", when = { race = "Dwarf" } },
         { text = "Does Sherman ever admit you're right?", next = "d6_best2" },
         { text = "That sounds worth the wait.", next = "BACK", reply = "It is, dear, and it's on tonight if you've the patience to sit for it." },
       },
@@ -1397,6 +1421,14 @@ P:NPC {
     d6_best2 = {
       lines = {
         { id = "d6_best2_a", text = "Never, and I'd be worried if he did. Femmels don't admit things, we just keep eating, and that's how I know I've won." },
+      },
+      choices = {
+        { text = "I'll take the red pepper, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gloria.", next = "BACK" },
+      },
+    },
+    d6_best2_g = {
+      lines = {
         { id = "d6_best2_dwarf", when = { race = "Dwarf" }, text = "Oh, a dwarf, I should have known! I've a jar of red pepper from the south that I keep for your kind and for nobody else, because the last human who tried it cried in front of the whole taproom." },
       },
       choices = {
@@ -1565,7 +1597,7 @@ P:NPC {
     d6_dye = {
       lines = { { id = "d6_dye_a", text = "Oak galls and iron filings, steeped in vinegar for a month, and it takes a hide as black as a worg's back. Wilma swears it's the iron that does it, and I swear it's the waiting, and we've never settled it." } },
       choices = {
-        { text = "My beast's hide is darker than any dye.", next = "d6_dye2", when = { class = "HUNTER" } },
+        { text = "My beast's hide is darker than any dye.", next = "d6_dye2_g", when = { class = "HUNTER" } },
         { text = "Who buys black leather, anyway?", next = "d6_dye2" },
         { text = "A month's a long time to wait for colour.", next = "BACK", reply = "It is, and that's why the black ones sell, because nobody else can be bothered to wait." },
       },
@@ -1573,6 +1605,14 @@ P:NPC {
     d6_dye2 = {
       lines = {
         { id = "d6_dye2_a", text = "Soldiers want boots that look clean even when they aren't, and this hides the stains. The guard buys it by the jar, and Dorin Songblade wants it for the straps on his plate, so it never sits on the shelf long." },
+      },
+      choices = {
+        { text = "Practical leather for a practical town.", next = "BACK" },
+        { text = "Can we turn to something else, Clyde?", next = "BACK" },
+      },
+    },
+    d6_dye2_g = {
+      lines = {
         { id = "d6_dye2_hunter", when = { class = "HUNTER" }, text = "It is, and it's a handsome beast, and I'll ask you kindly to keep it off my drying racks. The last hunter's cat ate half a boar hide before Wilma chased it out, and she's not forgiven the cat or the hunter." },
       },
       choices = {

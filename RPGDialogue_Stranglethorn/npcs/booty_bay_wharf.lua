@@ -1020,13 +1020,21 @@ P:NPC {
       choices = {
         { text = "Who would buy a drowned man's boots?", next = "w8_un2" },
         { text = "That's a grim way to stock a shop.", next = "BACK", reply = "Grim, maybe, but the sea never gives back what it takes, friend, so somebody may as well put it to use." },
-        { text = "Every lot sells eventually. That's the Cartel way.", next = "w8_un2", when = { race = "Goblin" } },
+        { text = "Every lot sells eventually. That's the Cartel way.", next = "w8_un2_g", when = { race = "Goblin" } },
         { text = "Let's speak of something else, Graves.", next = "BACK" },
       },
     },
     w8_un2 = {
       lines = {
         { id = "w8_un2_a", text = "New arrivals off the Ratchet boat, mostly, who came south with nothing and mean to go up the jungle road tomorrow. I sell them the boots and I don't tell them where they came from, friend, and some of them come back to sell them to me again." },
+      },
+      choices = {
+        { text = "And some of them don't come back at all.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_un2_g = {
+      lines = {
         { id = "w8_un2_gob", when = { race = "Goblin" }, text = "You know the house well, friend. Everything sells, and everything comes back, and the Cartel takes a cut each way, which is as close to a religion as this bay has." },
       },
       choices = {
@@ -1181,13 +1189,21 @@ P:NPC {
       choices = {
         { text = "Why would Seahorn want their charts?", next = "w8_sea2" },
         { text = "You'll get yourself killed talking like that.", next = "BACK", reply = "Maybe, chief, but every sailor on these docks already knows it, so I'm hardly spilling secrets." },
-        { text = "A rogue could fetch those charts cheaper.", next = "w8_sea2", when = { class = "ROGUE" } },
+        { text = "A rogue could fetch those charts cheaper.", next = "w8_sea2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Kresky?", next = "BACK" },
       },
     },
     w8_sea2 = {
       lines = {
         { id = "w8_sea2_a", text = "'Cause the Bloodsail want the Baron dead and the bay for themselves, chief, everybody knows it, and Seahorn means to hit 'em first. If you're lookin' for work and you don't mind pirates shootin' at ya, he's up the tower near the Baron, and he pays real coin." },
+      },
+      choices = {
+        { text = "I'll go and see Seahorn.", next = "BACK" },
+        { text = "Your secret's safe. Something else.", next = "BACK" },
+      },
+    },
+    w8_sea2_g = {
+      lines = {
         { id = "w8_sea2_rogue", when = { class = "ROGUE" }, text = "Cheaper, sure, and quieter, and then I lose my cut, chief, so let's pretend you didn't say that. But if you're the sort who slips aboard a Bloodsail ship at night, Seahorn up the tower would love to meet you, and I never said a word." },
       },
       choices = {
@@ -1337,13 +1353,21 @@ P:NPC {
       choices = {
         { text = "Does a bit of blood really make the bids go up?", next = "w8_ar2" },
         { text = "I'd sooner win the chest than buy it.", next = "BACK", reply = "Then win it, champ, and bring it here still bleedin', because a chest with a story sells for twice the price." },
-        { text = "I've fought in that pit myself.", next = "w8_ar2", when = { class = "WARRIOR" } },
+        { text = "I've fought in that pit myself.", next = "w8_ar2_g", when = { class = "WARRIOR" } },
         { text = "Let me take this another way, O'reely.", next = "BACK" },
       },
     },
     w8_ar2 = {
       lines = {
         { id = "w8_ar2_a", text = "'Cause it's a story, champ, and a story's worth more than steel any day. Grandpa O'reely used to say a sword's just a sword until somebody died for it, and then it's an heirloom, and heirlooms sell at a premium." },
+      },
+      choices = {
+        { text = "Your grandfather sounds like quite a goblin.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_ar2_g = {
+      lines = {
         { id = "w8_ar2_war", when = { class = "WARRIOR" }, text = "Have you, champ! Then next time you come out of that pit with the chest, come straight here, still bleedin' if you can manage it, and I'll tell the whole room how you won it. That's worth a few extra bids, I promise ya." },
       },
       choices = {

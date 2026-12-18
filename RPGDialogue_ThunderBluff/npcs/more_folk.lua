@@ -2351,13 +2351,21 @@ P:NPC {
       lines = { { id = "x7_next_l", text = "Far, if they want the rest of it. Balai Lok'Wein sells the expert's manual at Brackenwall Village in Dustwallow Marsh, and Doctor Gregory Victor at Hammerfall in the Arathi Highlands teaches triage to those who have learned enough to deserve it." } },
       choices = {
         { text = "Hammerfall is a long way from Mulgore.", next = "x7_next2" },
-        { text = "I've rolled enough linen to be ready for that.", next = "x7_next2", when = { profession = { name = "First Aid", min = 150 } } },
+        { text = "I've rolled enough linen to be ready for that.", next = "x7_next2_g", when = { profession = { name = "First Aid", min = 150 } } },
         { text = "I had something else on my mind, Pand.", next = "BACK" },
       },
     },
     x7_next2 = {
       lines = {
         { id = "x7_next2_l", text = "That is the point; the doctor tests you on wounds from a real battlefield, and the Arathi have no shortage of those. Go when your hands are steady, not when your pride says you are ready, because the two are seldom the same day." },
+      },
+      choices = {
+        { text = "I'll go when my hands are ready, not before.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Enough of far places. Something else.", next = "BACK" },
+      },
+    },
+    x7_next2_g = {
+      lines = {
         { id = "x7_next2_fa", when = { profession = { name = "First Aid", min = 150 } }, text = "Then your hands have earned it, and I will not keep you. The doctor is a Forsaken and does not waste words on praise, so if he says nothing at all, you have done well." },
       },
       choices = {
@@ -8341,13 +8349,21 @@ P:NPC {
       lines = { { id = "x7_rite_l", text = "Every one of them, the morning before they ride down to Bloodhoof for the Rite of Strength. They sit very straight and pretend not to be frightened, and I braid a single cord of plains grass into the mane for luck." } },
       choices = {
         { text = "Does the cord do anything?", next = "x7_rite2" },
-        { text = "I remember my own rites in Mulgore.", next = "x7_rite2", when = { race = "Tauren" } },
+        { text = "I remember my own rites in Mulgore.", next = "x7_rite2_g", when = { race = "Tauren" } },
         { text = "Let's leave the rites there.", next = "BACK" },
       },
     },
     x7_rite2 = {
       lines = {
         { id = "x7_rite2_l", text = "It reminds them that they are coming home, and a brave who means to come home is a little more careful with the quilboar. Baine Bloodhoof sat in my chair before his own rite, and he was the only one who asked for no cord at all." },
+      },
+      choices = {
+        { text = "Luck is for those who need it.", next = "BACK", reply = "Baine said much the same. I braided one into his mane anyway, very small, and never told him." },
+        { text = "A kind thing you do for them. Something else.", next = "BACK" },
+      },
+    },
+    x7_rite2_g = {
+      lines = {
         { id = "x7_rite2_t", when = { race = "Tauren" }, text = "Then you'll know how long that morning feels. Baine Bloodhoof sat in my chair before his own rite, and he was the only one who asked for no cord at all, because he said he'd come home whether he was lucky or not." },
       },
       choices = {
@@ -8642,13 +8658,21 @@ P:NPC {
       lines = { { id = "x7_night_l", text = "Often. The bluff is quiet at night, and Mu'sha lights the lifts better than any lamp. I hear the kodo lowing down in Mulgore and the wind in the tent poles, and I do not mind it." } },
       choices = {
         { text = "Do you ever sleep standing?", next = "x7_night2" },
-        { text = "I don't sleep either. Nights are long.", next = "x7_night2", when = { race = "Scourge" } },
+        { text = "I don't sleep either. Nights are long.", next = "x7_night2_g", when = { race = "Scourge" } },
         { text = "Let us speak of something else.", next = "BACK" },
       },
     },
     x7_night2 = {
       lines = {
         { id = "x7_night2_l", text = "No, though my grandfather was said to. In the dark hours I count the lights in the lodges, and when the last one goes out, I know the bluff is safe until morning." },
+      },
+      choices = {
+        { text = "Counting lights is a good way to keep watch.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
+      },
+    },
+    x7_night2_g = {
+      lines = {
         { id = "x7_night2_s", when = { race = "Scourge" }, text = "Then we keep the same hours, you and I. I count the lights in the lodges, and when the last one goes out I know the bluff is safe; perhaps you count something too." },
       },
       choices = {

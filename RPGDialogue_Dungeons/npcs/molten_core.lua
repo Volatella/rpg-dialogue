@@ -37,13 +37,21 @@ P:NPC {
       choices = {
         { text = "Do you hate us for it?", next = "w8_house2" },
         { text = "You're a servant, nothing more.", next = "BACK", reply = "A servant, yes, mortal, and I serve the greatest flame in this world, which is more than any of you can say of your little kings." },
-        { text = "I'm a shaman. Fire should not serve only rage.", next = "w8_house2", when = { class = "SHAMAN" } },
+        { text = "I'm a shaman. Fire should not serve only rage.", next = "w8_house2_g", when = { class = "SHAMAN" } },
         { text = "Can we turn to something else, Executus?", next = "BACK" },
       },
     },
     w8_house2 = {
       lines = {
         { id = "w8_house2_a", text = "Hate is a small, cold word for what burns in me, mortal. I am a servant, yes, and I serve the greatest flame in this world, which is more than any of you can say of your little kings." },
+      },
+      choices = {
+        { text = "We'll see who learns what.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_house2_g = {
+      lines = {
         { id = "w8_house2_sham", when = { class = "SHAMAN" }, text = "Rage? You mistake the nature of fire, spirit-talker, as all your kind do. Fire does not serve rage; it is the end of everything, and my master is its lord, and you will learn that when he rises." },
       },
       choices = {

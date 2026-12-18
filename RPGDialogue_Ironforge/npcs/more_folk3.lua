@@ -60,7 +60,7 @@ P:NPC {
         { id = "q4_adv_l", text = "Blastin' powder an' bolts for their own contraptions, if they're engineers, an' if they're no', they want somethin' tae throw at troggs, which I'll no' sell tae anyone who looks like they'd light it indoors. Ye'd be surprised how many look like that." },
       },
       choices = {
-        { text = "I'm an engineer. Powder and bolts, please.", next = "q4_adv2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. Powder and bolts, please.", next = "q4_adv2_g", when = { profession = "Engineering" } },
         { text = "And do I look like I'd light it indoors?", next = "q4_adv2" },
         { text = "Not tonight, thanks. Another question.", next = "BACK" },
       },
@@ -68,6 +68,14 @@ P:NPC {
     q4_adv2 = {
       lines = {
         { id = "q4_adv2_l", text = "Ye look like ye'd light it near the door, which is close enough tae make me nervous. Every engineer starts wi' rough powder an' a handful o' copper bolts, an' if ye keep yer fingers past the first month, Bronk'll teach ye the rest." },
+      },
+      choices = {
+        { text = "I'll mind the door.", next = "BACK", reply = "Mind the roof as well. It's the Depot's, an' Beldin counts the beams." },
+        { text = "Ten fingers, Loslor. I'll keep them.", next = "BACK", reply = "That's the spirit. Count them every mornin'.", fx = { affinity = 1 } },
+      },
+    },
+    q4_adv2_g = {
+      lines = {
         { id = "q4_adv2_en", when = { profession = "Engineering" }, text = "A real engineer, good. Then ye'll ken the rough powder's for practice an' the coarse for when ye mean it, an' if ye need copper bolts by the handful, I've a barrel o' them Bronk's students havenae blown up yet." },
       },
       choices = {

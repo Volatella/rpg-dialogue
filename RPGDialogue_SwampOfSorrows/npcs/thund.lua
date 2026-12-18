@@ -36,13 +36,21 @@ P:NPC {
       choices = {
         { text = "Will you sing it for me?", next = "w8_mul2" },
         { text = "This swamp must feel far from home.", next = "BACK", reply = "Far as the sky, friend. But when the swamp is quiet I can still hear my mother's tune, and that brings Mulgore a little closer." },
-        { text = "The grass still grows high in Mulgore, Thund.", next = "w8_mul2", when = { race = "Tauren" } },
+        { text = "The grass still grows high in Mulgore, Thund.", next = "w8_mul2_g", when = { race = "Tauren" } },
         { text = "Let's speak of something else, Corporal.", next = "BACK" },
       },
     },
     w8_mul2 = {
       lines = {
         { id = "w8_mul2_a", text = "A dead tauren's voice is a poor thing, but I will hum it, softly, so the captain doesn't wake. There, that is the whole of it, and now it is a little bit yours as well." },
+      },
+      choices = {
+        { text = "Rest easy, Thund.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_mul2_g = {
+      lines = {
         { id = "w8_mul2_tau", when = { race = "Tauren" }, text = "Does it? Then the Earth Mother keeps her promises, even to those of us who walked away. Run through it for me when you're home, and I'll feel it somehow, I think." },
       },
       choices = {

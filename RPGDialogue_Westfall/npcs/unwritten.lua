@@ -336,13 +336,21 @@ P:NPC {
       lines = { { id = "d6_grind_a", text = "Whatever the farmers can save from the fields, which is mostly barley and a little wheat, and some weeks only acorns. We grind the acorns too, and the bread's bitter, but it's bread, and nobody on this hill has complained of it to my face." } },
       choices = {
         { text = "Does the hill have enough to eat?", next = "d6_grind2" },
-        { text = "Do the priests on the hill help the hungry?", next = "d6_grind2", when = { class = "PRIEST" } },
+        { text = "Do the priests on the hill help the hungry?", next = "d6_grind2_g", when = { class = "PRIEST" } },
         { text = "On to something else.", next = "BACK" },
       },
     },
     d6_grind2 = {
       lines = {
         { id = "d6_grind2_a", text = "Not enough, not yet, but nobody's starved since the militia started sharing out the flour. Salma Saldean feeds half the hill out of her own kitchen, and she'll feed you too if you look hungry, so don't look hungry unless you mean it." },
+      },
+      choices = {
+        { text = "Then I'll not take bread I don't need.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this another way, Deni.", next = "BACK" },
+      },
+    },
+    d6_grind2_g = {
+      lines = {
         { id = "d6_grind2_priest", when = { class = "PRIEST" }, text = "They pray with us, and they help carry the sacks, which matters more. If you've a blessing to spare, give it to the bread on the morning bake, because there are folk on this hill who'll eat nothing else that day." },
       },
       choices = {
@@ -645,7 +653,7 @@ P:NPC {
     d6_sky = {
       lines = { { id = "d6_sky_a", text = "Stars like grass seed scattered over a black field, child, and the moon, Mu'sha, rising over the plains. I counted the nights by her face, and I told my tribe when the herds would move and when the rains would come." } },
       choices = {
-        { text = "The Earth Mother's eyes watch us. How do the stars speak to you?", next = "d6_sky2", when = { race = "Tauren" } },
+        { text = "The Earth Mother's eyes watch us. How do the stars speak to you?", next = "d6_sky2_g", when = { race = "Tauren" } },
         { text = "How did the stars tell you that?", next = "d6_sky2" },
         { text = "A star-watcher for her tribe. A fine calling.", next = "BACK", reply = "A quiet one, little one, and a lonely one, but the stars have never lied to me." },
       },
@@ -653,6 +661,14 @@ P:NPC {
     d6_sky2 = {
       lines = {
         { id = "d6_sky2_a", text = "The same way a hunter reads tracks, little one, by watching long enough that the patterns begin to speak. When the brightest star stood above the eastern ridge, the kodo grew restless, and when it sank, they walked, and I walked with them." },
+      },
+      choices = {
+        { text = "Do the stars look the same here?", next = "d6_sky3" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
+      },
+    },
+    d6_sky2_g = {
+      lines = {
         { id = "d6_sky2_tauren", when = { race = "Tauren" }, text = "They do, child of the herd, and An'she and Mu'sha see you even here, so far from Mulgore. It warms my old spirit to hear you say it in a land of stone towers, for the Earth Mother is not forgotten wherever one of us walks." },
       },
       choices = {

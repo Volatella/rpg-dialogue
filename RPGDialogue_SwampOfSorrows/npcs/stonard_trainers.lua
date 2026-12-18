@@ -699,13 +699,21 @@ P:NPC {
       choices = {
         { text = "That's real work for the Horde.", next = "BACK", reply = "It is, though nobody thanks an alchemist for a fever that didn't happen. Thrall asked me to understand what grows here, and every root in it is a cure waiting for somebody patient." },
         { text = "Does it taste as bad as it sounds?", next = "w8_prd2" },
-        { text = "I brew too. How do you stop the blindweed curdling?", next = "w8_prd2", when = { profession = "Alchemy" } },
+        { text = "I brew too. How do you stop the blindweed curdling?", next = "w8_prd2_g", when = { profession = "Alchemy" } },
         { text = "Let me ask you about something else, Rogvar.", next = "BACK" },
       },
     },
     w8_prd2 = {
       lines = {
         { id = "w8_prd2_a", text = "Worse, and that's how they know it's working! Thrall asked me to understand what grows here, and I've come to love this stinking swamp for it, because every root in it is a cure waiting for somebody patient." },
+      },
+      choices = {
+        { text = "Keep brewing, Rogvar.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_prd2_g = {
+      lines = {
         { id = "w8_prd2_alc", when = { profession = "Alchemy" }, text = "Cool it in the jar before you add the Sungrass, never after, and stir the other way round, which I swear makes a difference and can't prove. Come and try it at my bench, and we'll see whose hands are steadier." },
       },
       choices = {

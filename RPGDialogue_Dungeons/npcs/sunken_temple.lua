@@ -70,13 +70,21 @@ P:NPC {
       choices = {
         { text = "What troubles their sleep?", next = "w8_grn2" },
         { text = "Keep singing to them, Elder.", next = "BACK", reply = "I will, child, for a song is the only thing I have left to give them." },
-        { text = "I know some of those songs, Elder.", next = "w8_grn2", when = { race = "NightElf" } },
+        { text = "I know some of those songs, Elder.", next = "w8_grn2_g", when = { race = "NightElf" } },
         { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w8_grn2 = {
       lines = {
         { id = "w8_grn2_a", text = "Something in the Dream, child, a shadow I feel only at the edges, like cold water under warm. I do not know its name, and I will keep singing, because a song is the only thing I have left to give them." },
+      },
+      choices = {
+        { text = "May Elune keep them.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_grn2_g = {
+      lines = {
         { id = "w8_grn2_ne", when = { race = "NightElf" }, text = "Then sing with me, child, softly, for two voices carry further than one in these drowned halls. Perhaps the dragons will remember a little more of the waking world if they hear it from the young as well as the old." },
       },
       choices = {

@@ -188,7 +188,7 @@ P:NPC {
     d6_flower = {
       lines = { { id = "d6_flower_a", text = "Dandelions, because when they're old you can blow on them and make a wish, and I've made a hundred wishes. Erin says that's too many and they'll get used up, but I don't think wishes work like that." } },
       choices = {
-        { text = "I can turn into a bear, you know.", next = "d6_flower2", when = { class = "DRUID" } },
+        { text = "I can turn into a bear, you know.", next = "d6_flower2_g", when = { class = "DRUID" } },
         { text = "What do you wish for?", next = "d6_flower2" },
         { text = "Wishes don't get used up.", next = "BACK", reply = "That's what I told Erin! Now I'm going to tell her a grown-up said so too." },
       },
@@ -196,6 +196,14 @@ P:NPC {
     d6_flower2 = {
       lines = {
         { id = "d6_flower2_a", text = "That the bridge gets fixed, so Mama's cousin can come and visit, and that the gnolls go away, and a pony. The pony's the one I wish for most, but don't tell Mama, because she says ponies eat too much." },
+      },
+      choices = {
+        { text = "I hope your wishes come true.", next = "BACK" },
+        { text = "What else would you like to tell me?", next = "BACK" },
+      },
+    },
+    d6_flower2_g = {
+      lines = {
         { id = "d6_flower2_druid", when = { class = "DRUID" }, text = "You can not! Can you? Do it, do it now, please, and then I'll wish on a dandelion that you'll stay a bear forever so I can ride you to the docks. No, wait, you'd better not stay a bear, because then you couldn't talk to me." },
       },
       choices = {
@@ -488,7 +496,7 @@ P:NPC {
     d6_erin = {
       lines = { { id = "d6_erin_a", text = "Very bossy, but a good bossy, like Marshal Marris. She makes us line up and say yes sir, and then she charges at me with a broom, and I have to fall down and say I'm defeated." } },
       choices = {
-        { text = "I'm a warrior. I'd make you captain.", next = "d6_erin2", when = { class = "WARRIOR" } },
+        { text = "I'm a warrior. I'd make you captain.", next = "d6_erin2_g", when = { class = "WARRIOR" } },
         { text = "Do you ever win, as the gnoll?", next = "d6_erin2" },
         { text = "That's a lot of falling down.", next = "BACK", reply = "It is, and my knees are all bruised, but the gnoll always has to fall down. That's the rules." },
       },
@@ -496,6 +504,14 @@ P:NPC {
     d6_erin2 = {
       lines = {
         { id = "d6_erin2_a", text = "Once, when Erin tripped over the broom, and I didn't know what to do, so I just stood there growling. Then her mama called her in, so I don't know if it counts." },
+      },
+      choices = {
+        { text = "It counts, Hannah.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Ask me something else.", next = "BACK" },
+      },
+    },
+    d6_erin2_g = {
+      lines = {
         { id = "d6_erin2_war", when = { class = "WARRIOR" }, text = "Really? A real warrior said so? Then I'm going to tell Erin, and she'll have to be the gnoll for once, and I'll charge at her with the broom like you would. Do warriors shout something when they charge?" },
       },
       choices = {

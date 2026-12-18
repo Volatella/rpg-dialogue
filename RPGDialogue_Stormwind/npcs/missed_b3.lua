@@ -395,7 +395,7 @@ P:NPC {
     d6_grow = {
       lines = { { id = "d6_grow_a", text = "A scholar in the Royal Library, so I can read everything, or a priest, so I can find out what the Light really is. Miss Danna says I can be both, because the priests read all the time, but nobody's told me what the Light feels like yet." } },
       choices = {
-        { text = "I'm a paladin. Ask me what the Light feels like.", next = "d6_grow2", when = { class = "PALADIN" } },
+        { text = "I'm a paladin. Ask me what the Light feels like.", next = "d6_grow2_g", when = { class = "PALADIN" } },
         { text = "Some say it feels like warmth.", next = "d6_grow2" },
         { text = "You'll find out one day.", next = "d6_grow2" },
       },
@@ -403,6 +403,14 @@ P:NPC {
     d6_grow2 = {
       lines = {
         { id = "d6_grow2_a", text = "Everybody says so, and it's either true or they're all copying each other. When I'm a priest I'll write it down properly, so the next girl who asks gets a real answer." },
+      },
+      choices = {
+        { text = "Write it down well, Pat.", next = "BACK" },
+        { text = "What else would you like to ask?", next = "BACK" },
+      },
+    },
+    d6_grow2_g = {
+      lines = {
         { id = "d6_grow2_pal", when = { class = "PALADIN" }, text = "Really? Is it warm, or bright, or is it like when you know the answer before the teacher finishes asking? Say it slowly so I can remember it for my report, because a real paladin's worth more than three statues." },
       },
       choices = {

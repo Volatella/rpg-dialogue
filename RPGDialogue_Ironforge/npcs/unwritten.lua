@@ -1124,12 +1124,20 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone tried a filter?", next = "q4_air2" },
-        { text = "I could help design the seals.", next = "q4_air2", when = { profession = "Engineering" } },
+        { text = "I could help design the seals.", next = "q4_air2_g", when = { profession = "Engineering" } },
       },
     },
     q4_air2 = {
       lines = {
         { id = "q4_air2_l", text = "Ozzie Togglevolt has a compound that soaks it up, they tell me, but it only works in a jar so far. I've drawn eleven filters, and seven of them would work if radiation had the decency to be bigger, so I keep drawing." },
+      },
+      choices = {
+        { text = "Number twelve will be the one.", next = "BACK", reply = "I said that about six, but thank you.", fx = { affinity = 1 } },
+        { text = "Maybe the city's beyond saving.", next = "BACK", reply = "Maybe. But someone has to draw the filter, in case it isn't." },
+      },
+    },
+    q4_air2_g = {
+      lines = {
         { id = "q4_air2_en", when = { profession = "Engineering" }, text = "Would you? Then you'll know the problem, which is that the seals must hold against both pressure and fallout. I've drawn eleven designs, seven of which would work if radiation were larger, and I'd welcome a fresh pair of eyes on number twelve." },
       },
       choices = {
@@ -1890,13 +1898,21 @@ P:NPC {
         { id = "q4_fish_l", text = "One fish per soldier per day, plus eleven percent for the gnomes, who are always peckish: I've calculated it! A soldier in a desert marches on his stomach twice as hard. Spotted yellowtail, roast raptor and baked salmon, by the crate, cooked and salted to keep in the heat." },
       },
       choices = {
-        { text = "I can cook. What's needed most?", next = "q4_fish2", when = { profession = "Cooking" } },
+        { text = "I can cook. What's needed most?", next = "q4_fish2_g", when = { profession = "Cooking" } },
         { text = "Eleven percent for the gnomes?", next = "q4_fish2" },
       },
     },
     q4_fish2 = {
       lines = {
         { id = "q4_fish2_l", text = "Salmon, at present, as the Alterac rivers are slow this season and the board's showing a worrying shortfall. The eleven percent is a well-documented figure, I assure you, based on careful observation of the mess tent and one very embarrassing incident with a pie." },
+      },
+      choices = {
+        { text = "I'll bring what I can.", next = "BACK", reply = "Excellent. I'll prepare a fresh column.", fx = { affinity = 1 } },
+        { text = "What happened with the pie?", next = "BACK", reply = "Classified. The pie has been entered as a loss." },
+      },
+    },
+    q4_fish2_g = {
+      lines = {
         { id = "q4_fish2_ck", when = { profession = "Cooking" }, text = "Salmon, at present, baked if you can manage it, as the board's showing a worrying shortfall and the dwarves keep eating the samples. Bring them to the Military Ward, and I'll add them to the tally myself, twice." },
       },
       choices = {
@@ -2204,12 +2220,20 @@ P:NPC {
       },
       choices = {
         { text = "You sell snowballs. In Dun Morogh.", next = "q4_sells2" },
-        { text = "I'd buy the spices, for cooking.", next = "q4_sells2", when = { profession = "Cooking" } },
+        { text = "I'd buy the spices, for cooking.", next = "q4_sells2_g", when = { profession = "Cooking" } },
       },
     },
     q4_sells2 = {
       lines = {
         { id = "q4_sells2_l", text = "Premium snowballs, friend, packed by professionals, guaranteed to hold together all the way to somebody's ear. The dwarves buy them by the dozen an' throw them at each other in the Commons, an' then they buy more, an' that's what I call a renewable resource." },
+      },
+      choices = {
+        { text = "That's shameless, Wulmort.", next = "BACK", reply = "Shameless is a strong word. I prefer seasonal." },
+        { text = "I'll take a dozen.", next = "BACK", reply = "Atta pal! Aim for the guards, they love it. Probably.", fx = { affinity = 1 } },
+      },
+    },
+    q4_sells2_g = {
+      lines = {
         { id = "q4_sells2_ck", when = { profession = "Cooking" }, text = "A cook! Now you're talkin', sweetheart, the holiday spices go in the gingerbread an' the cider both, an' I'll sell you the recipe for the cookies too, at a festive price. Then you won't need me, which is bad for business, so don't tell anybody." },
       },
       choices = {
@@ -2675,13 +2699,21 @@ P:NPC {
         { id = "q4_brewers_l", text = "The army's alchemists, gathered from every city, and here in Ironforge a gnome named Tally Berryfizz, who measures more precisely than anyone I have met in three thousand years. She brews the healing draughts, and the elixirs of strength go to the dwarves, who insist on tasting every batch." },
       },
       choices = {
-        { text = "I brew potions myself.", next = "q4_brewers2", when = { profession = "Alchemy" } },
+        { text = "I brew potions myself.", next = "q4_brewers2_g", when = { profession = "Alchemy" } },
         { text = "High praise, from someone so old.", next = "q4_brewers2" },
       },
     },
     q4_brewers2 = {
       lines = {
         { id = "q4_brewers2_l", text = "It is meant to be. The young races rush, but the best of them rush precisely, and that is a skill my people forget we never had. When this war is done, I mean to sit in her shop for a season and learn what she knows." },
+      },
+      choices = {
+        { text = "That would be something to see.", next = "BACK", reply = "An elf learning from a gnome. Perhaps the war will change more than we know." },
+        { text = "I'll bring you what I find.", next = "BACK", reply = "Thank you. Handle it gently.", fx = { affinity = 1 } },
+      },
+    },
+    q4_brewers2_g = {
+      lines = {
         { id = "q4_brewers2_al", when = { profession = "Alchemy" }, text = "Then you will know how rare a steady hand is. If you have lotus to spare, bring it to me rather than the auction house, for the army needs it more than any buyer, and I will show you how the oil should look when it is pressed." },
       },
       choices = {
@@ -4253,12 +4285,20 @@ P:NPC {
       },
       choices = {
         { text = "What happens after the salt?", next = "q4_cure2" },
-        { text = "I skin, but I've never cured a hide.", next = "q4_cure2", when = { profession = "Skinning" } },
+        { text = "I skin, but I've never cured a hide.", next = "q4_cure2_g", when = { profession = "Skinning" } },
       },
     },
     q4_cure2 = {
       lines = {
         { id = "q4_cure2_l", text = "Scrape it, soak it, an' tan it, which is a week's work an' a smell that'll follow ye home. Leatherworkers do that part, an' they'll pay ye more for a hide ye've salted right than one ye've just thrown in a sack, so salt it, whatever else ye do." },
+      },
+      choices = {
+        { text = "Salt first. Got it.", next = "BACK", reply = "Good. An' wash yer hands after, or ye'll taste it for days." },
+        { text = "I'll leave the smell to the tanners.", next = "BACK", reply = "Wise. Balthus says the smell's the only thing his wife never got used to." },
+      },
+    },
+    q4_cure2_g = {
+      lines = {
         { id = "q4_cure2_sk", when = { profession = "Skinning" }, text = "Then start salting, today, for a skinner who salts gets a better price from every leatherworker in the city. Scrapin' an' tannin' is their trade, an' a week's smelly work, but a clean salted hide's half their job done for them." },
       },
       choices = {
@@ -4437,13 +4477,21 @@ P:NPC {
         { id = "q4_catch_l", text = "Fishers of the south coast, mostly, and my sisters at Feathermoon Stronghold off the shore of Feralas, who cast their nets between watches. The fish come north in salted barrels by ship and wagon, and every barrel smells a little more of the sea than the one before." },
       },
       choices = {
-        { text = "I fish. Could I bring some myself?", next = "q4_catch2", when = { profession = "Fishing" } },
+        { text = "I fish. Could I bring some myself?", next = "q4_catch2_g", when = { profession = "Fishing" } },
         { text = "A long way for a fish to travel.", next = "q4_catch2" },
       },
     },
     q4_catch2 = {
       lines = {
         { id = "q4_catch2_l", text = "Farther than most soldiers, and it reminds me that this war reaches from the southern sea to the northern mountains, and that a fisher on Feathermoon is part of it as much as any warrior. That is why I do not mind counting, mostly." },
+      },
+      choices = {
+        { text = "Every hand matters.", next = "BACK", reply = "Every hand, and every net. Even yours." },
+        { text = "I'll keep that in mind.", next = "BACK" },
+      },
+    },
+    q4_catch2_g = {
+      lines = {
         { id = "q4_catch2_fi", when = { profession = "Fishing" }, text = "Gladly, and cook it before you bring it, for raw fish travels badly and my nose has suffered enough. The yellowtail run off the coasts of Feralas and Tanaris, and a patient fisher there feeds more soldiers than any single blade." },
       },
       choices = {

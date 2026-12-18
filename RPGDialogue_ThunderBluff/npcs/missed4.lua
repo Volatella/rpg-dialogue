@@ -940,13 +940,22 @@ P:NPC {
       lines = { { id = "x7_hunt_l", text = "I do not give it up; I only wait my turn. When my days on the walkways are done, I go down to the Rolling Plains after swoops and plainstriders, and I come back up smelling of grass and very glad of the wind again." } },
       choices = {
         { text = "What makes a good hunt for you?", next = "x7_hunt2" },
-        { text = "I hunt the Rolling Plains too.", next = "x7_hunt2", when = { class = "HUNTER" } },
+        { text = "I hunt the Rolling Plains too.", next = "x7_hunt2_g", when = { class = "HUNTER" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_hunt2 = {
       lines = {
         { id = "x7_hunt2_l", text = "One that ends quickly and wastes nothing. I take the swoop's feathers to the fletchers and the meat to my mother's fire, and I leave the bones for the coyotes, because they have hunted there longer than I have." },
+      },
+      choices = {
+        { text = "A hunt should waste nothing.", next = "BACK", reply = "That is the Sagewind way, and the Earth Mother's too, I think.", fx = { align = { light = 1 } } },
+        { text = "A hunter takes what he needs and leaves the rest.", next = "BACK", reply = "Taking only what you need is not the same as using all that you take, but perhaps you have not lived lean winters.", fx = { align = { light = -1 } } },
+        { text = "Let's speak of something else, then.", next = "BACK" },
+      },
+    },
+    x7_hunt2_g = {
+      lines = {
         { id = "x7_hunt2_h", when = { class = "HUNTER" }, text = "Then you know the swoops always circle twice before they drop, and that the second circle is when you loose. I take the feathers to the fletchers and the meat to my mother's fire, and the bones I leave for the coyotes." },
       },
       choices = {

@@ -4144,13 +4144,21 @@ P:NPC {
       choices = {
         { text = "What does a sailor want from a pair of boots?", next = "w8_pir2" },
         { text = "Sea water must ruin good leather.", next = "w8_pir2" },
-        { text = "I work leather myself. How do you seal it against salt?", next = "w8_pir2", when = { profession = "Leatherworking" } },
+        { text = "I work leather myself. How do you seal it against salt?", next = "w8_pir2_g", when = { profession = "Leatherworking" } },
         { text = "Can we turn to something else, Drizzlik?", next = "BACK" },
       },
     },
     w8_pir2 = {
       lines = {
         { id = "w8_pir2_a", text = "Grip on a wet deck and no squeak in the rigging, chum, and salt's the enemy of both. I rub every pair with crocolisk oil three times over, which costs me a fortune in oil and costs you a fortune in boots, and that's what I call a healthy economy." },
+      },
+      choices = {
+        { text = "Three coats of oil. I'll remember that.", next = "BACK" },
+        { text = "Enough leather talk. Something else.", next = "BACK" },
+      },
+    },
+    w8_pir2_g = {
+      lines = {
         { id = "w8_pir2_lw", when = { profession = "Leatherworking" }, text = "A colleague, and asking for trade secrets, the nerve! Fine, fine, it's crocolisk oil, three coats, rubbed in warm, and if you tell anybody in Ratchet I'll deny it and charge you for the slander." },
       },
       choices = {

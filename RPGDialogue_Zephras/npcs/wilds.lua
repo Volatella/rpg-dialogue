@@ -243,13 +243,21 @@ P:NPC {
       choices = {
         { text = "You still could, one day.", next = "w8_sew2" },
         { text = "You chose grey over gold.", next = "w8_sew2" },
-        { text = "I'm a tailor. Show me your feather stitch.", next = "w8_sew2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor. Show me your feather stitch.", next = "w8_sew2_g", when = { profession = "Tailoring" } },
         { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     w8_sew2 = {
       lines = {
         { id = "w8_sew2_a", text = "I chose to live, and grey was the colour of living that season, and I've regretted the colour every day since. If the Al'Aketh ever fall apart, I'll go back to Falaath and sew the first wedding cloak for free, and that's a promise." },
+      },
+      choices = {
+        { text = "I hope you sew that cloak.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_sew2_g = {
+      lines = {
         { id = "w8_sew2_tl", when = { profession = "Tailoring" }, text = "A colleague, out here! Look, the needle goes under two threads and over one, and you turn the feather a quarter with each pass, so it catches the wind when the bride walks. Nobody in the cult has ever once asked me about it." },
       },
       choices = {
@@ -754,13 +762,21 @@ P:NPC {
       choices = {
         { text = "Flutterflies? Isn't that cruel?", next = "w8_bait2" },
         { text = "Sweet bait for sky fish. Makes sense.", next = "BACK", reply = "It does, and the fish agree, which is all that matters on a line." },
-        { text = "I fish below. We use worms.", next = "w8_bait2", when = { profession = "Fishing" } },
+        { text = "I fish below. We use worms.", next = "w8_bait2_g", when = { profession = "Fishing" } },
         { text = "Can we turn to something else, Baelann?", next = "BACK" },
       },
     },
     w8_bait2 = {
       lines = {
         { id = "w8_bait2_a", text = "The ones I use are already dead, from the cold mornings, so I call it tidy. Sit by me with a line and stormapple dough, and if you can keep quiet for an hour, you'll go home with supper." },
+      },
+      choices = {
+        { text = "I'll sit quietly, then.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_bait2_g = {
+      lines = {
         { id = "w8_bait2_fish", when = { profession = "Fishing" }, text = "Worms! I've heard of them but never seen one, and I'd like to know whether they'd work up here. Bring me a jar of them one day, and we'll find out together whether a sky fish has any taste." },
       },
       choices = {
@@ -903,13 +919,21 @@ P:NPC {
       choices = {
         { text = "So it's slower, but more thoughtful.", next = "w8_inv2" },
         { text = "Does it ever blow the fire out?", next = "w8_inv2" },
-        { text = "I'm an engineer. Add a second sail for gusts.", next = "w8_inv2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. Add a second sail for gusts.", next = "w8_inv2_g", when = { profession = "Engineering" } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w8_inv2 = {
       lines = {
         { id = "w8_inv2_a", text = "Exactly, you understand completely! It blew the fire out twice, and once it blew the kettle off the hook and into the stream, but the tea that day was very cold and very refreshing, so I count it as a feature." },
+      },
+      choices = {
+        { text = "Enjoy your tea.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_inv2_g = {
+      lines = {
         { id = "w8_inv2_eng", when = { profession = "Engineering" }, text = "A second sail! Feathered, on a counter-pivot, so a gust spins it the other way and evens out the draught, oh, that's lovely, that's very lovely. I'll have to pretend I thought of it, of course, but I'll think of you fondly while I pretend." },
       },
       choices = {

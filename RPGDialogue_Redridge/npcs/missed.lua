@@ -178,7 +178,7 @@ P:NPC {
     d6_learn = {
       lines = { { id = "d6_learn_a", text = "On the lakeshore, shooting at bottles Kimberly set on the dock posts, and she'd make me fetch every arrow that went in the water. I learned to hit the bottle fast, because the lake's cold in spring." } },
       choices = {
-        { text = "I'm a hunter. What's your longest shot?", next = "d6_learn2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. What's your longest shot?", next = "d6_learn2_g", when = { class = "HUNTER" } },
         { text = "Does the watch train its own archers?", next = "d6_learn2" },
         { text = "Cold water's a good teacher.", next = "BACK", reply = "It is, and I've not let an arrow fall short since, for fear of fetching it." },
       },
@@ -186,6 +186,14 @@ P:NPC {
     d6_learn2 = {
       lines = {
         { id = "d6_learn2_a", text = "Not enough of them, and that's the trouble. Most of the watch are farmers with swords, and I've put a bow in the hands of six this season, and four of them can hit a gnoll now, which is four more than before." },
+      },
+      choices = {
+        { text = "Four more archers is no small thing.", next = "BACK" },
+        { text = "I have another question for you, guard.", next = "BACK" },
+      },
+    },
+    d6_learn2_g = {
+      lines = {
         { id = "d6_learn2_hunter", when = { class = "HUNTER" }, text = "Two hundred paces, from the west wall to a gnoll on the far ridge, with the wind behind me. It's the only shot I've ever boasted about, so I'll thank you to remember it and not ask me to repeat it." },
       },
       choices = {

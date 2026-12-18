@@ -598,13 +598,21 @@ P:NPC {
       choices = {
         { text = "Could I help gather apples?", next = "w8_dish2" },
         { text = "Smaller tarts still taste of home.", next = "w8_dish2" },
-        { text = "I cook. What's the secret to the crust?", next = "w8_dish2", when = { profession = "Cooking" } },
+        { text = "I cook. What's the secret to the crust?", next = "w8_dish2_g", when = { profession = "Cooking" } },
         { text = "I had something else on my mind, Nyalah.", next = "BACK" },
       },
     },
     w8_dish2 = {
       lines = {
         { id = "w8_dish2_a", text = "If you're passing Windfield Orchard, Aamelia would be glad of the hands, and I'd be glad of the apples, so that's two of us in your debt. Small tarts or large, the young ones eat them on the day they come of age, and that's what matters." },
+      },
+      choices = {
+        { text = "I'll remember the salt.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_dish2_g = {
+      lines = {
         { id = "w8_dish2_cook", when = { profession = "Cooking" }, text = "Cold butter, cold hands, and a pinch of salt in the honey, which my grandmother swore by and nobody believes until they taste it. Try it below the clouds, with whatever apples they have there, and write and tell me if it works." },
       },
       choices = {

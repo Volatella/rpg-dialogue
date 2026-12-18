@@ -341,13 +341,21 @@ P:NPC {
       choices = {
         { text = "Does the puddle work?", next = "w8_stk2" },
         { text = "Selling glowing parts seems risky.", next = "w8_stk2" },
-        { text = "I'm an engineer. Your gauge needs recalibrating.", next = "w8_stk2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. Your gauge needs recalibrating.", next = "w8_stk2_g", when = { profession = "Engineering" } },
         { text = "I have another question for you, Tink.", next = "BACK" },
       },
     },
     w8_stk2 = {
       lines = {
         { id = "w8_stk2_a", text = "Statistically, the puddle reduces glow by about forty percent, which is not nothing! The rest of the glow is technically a feature, because you can find your spanner in the dark." },
+      },
+      choices = {
+        { text = "Keep your spanners glowing, Tink.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_stk2_g = {
+      lines = {
         { id = "w8_stk2_eng", when = { profession = "Engineering" }, text = "Oh, it absolutely does, it's reading eight percent low since a trogg sat on it, and I can't get the needle off the pin without a jeweller's screwdriver. If you've got one, I'll trade you a whole crate of the non-glowing sprockets for five minutes with it." },
       },
       choices = {
@@ -491,13 +499,21 @@ P:NPC {
       choices = {
         { text = "Does it hurt?", next = "w8_safe2" },
         { text = "You should go up to Ironforge and rest.", next = "BACK", reply = "I'll go up to Ironforge when the holdouts stop needing stitches, and they show no sign of stopping." },
-        { text = "I'm a priest. Let me look at your hands.", next = "w8_safe2", when = { class = "PRIEST" } },
+        { text = "I'm a priest. Let me look at your hands.", next = "w8_safe2_g", when = { class = "PRIEST" } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w8_safe2 = {
       lines = {
         { id = "w8_safe2_a", text = "Only when I think about it, so I try not to, which is very nearly a medical technique. I'll go up to Ironforge when the holdouts stop needing stitches, and they show no sign of stopping." },
+      },
+      choices = {
+        { text = "Take care of yourself, too.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_safe2_g = {
+      lines = {
         { id = "w8_safe2_pr", when = { class = "PRIEST" }, text = "Would you? That's kind, and I'll admit it tingles less when somebody prays over it, though I don't know if it's the Light or just the company. Thank you, truly, and now go and look at the holdouts by the airlock, because they need it more than I do." },
       },
       choices = {

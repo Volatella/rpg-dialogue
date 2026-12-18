@@ -201,13 +201,21 @@ P:NPC {
         { id = "q4_plate_l", text = "When they're strong enough tae carry it an' wise enough tae know when tae stand still, which is later than they think. They come over from Dolkin's side o' the shop lookin' proud, an' they leave mine walkin' like a ram that's been shod for the first time." },
       },
       choices = {
-        { text = "I'm ready for plate, I think.", next = "q4_plate2", when = { class = { "PALADIN", "WARRIOR" } } },
+        { text = "I'm ready for plate, I think.", next = "q4_plate2_g", when = { class = { "PALADIN", "WARRIOR" } } },
         { text = "Is plate really so hard to get used to?", next = "q4_plate2" },
       },
     },
     q4_plate2 = {
       lines = {
         { id = "q4_plate2_l", text = "A week o' sore shoulders, an' then ye forget it's there, an' then one day an axe comes down on ye an' ye remember why ye bought it. Walk the Commons in it for a day before ye fight in it, an' come back tae me if anythin' pinches." },
+      },
+      choices = {
+        { text = "A week of sore shoulders. Fair.", next = "BACK", reply = "Fair, an' cheap, compared tae the alternative." },
+        { text = "I'll walk it in first.", next = "BACK", reply = "Good. The recruits who don't are the ones who fall over in the Hall of Arms." },
+      },
+    },
+    q4_plate2_g = {
+      lines = {
         { id = "q4_plate2_pl", when = { class = { "PALADIN", "WARRIOR" } }, text = "Then knock on this breastplate an' listen, for that's what ye'll be wearin'. Walk the Commons in it a day before ye fight in it, expect sore shoulders for a week, an' come back tae me if anythin' pinches, {class}." },
       },
       choices = {

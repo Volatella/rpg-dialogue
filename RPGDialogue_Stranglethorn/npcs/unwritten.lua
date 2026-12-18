@@ -66,13 +66,21 @@ P:NPC {
       choices = {
         { text = "Where did you get a Gurubashi priest's finger?", next = "w8_bone2" },
         { text = "Bones fall where they fall. That's chance.", next = "BACK", reply = "Chance is a word for what you cannot see yet, friend, and I have spent a long life seein' it a little sooner dan most." },
-        { text = "The spirits speak to me as well, elder.", next = "w8_bone2", when = { class = "SHAMAN" } },
+        { text = "The spirits speak to me as well, elder.", next = "w8_bone2_g", when = { class = "SHAMAN" } },
         { text = "Can we turn to something else, Al'tabim?", next = "BACK" },
       },
     },
     w8_bone2 = {
       lines = {
         { id = "w8_bone2_a", text = "From de priest, after he had no more use for it, and I will say no more dan dat. Chance is a word for what you cannot see yet, friend, and I have spent a long life seein' it a little sooner dan most." },
+      },
+      choices = {
+        { text = "I'll listen closely near the city.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_bone2_g = {
+      lines = {
         { id = "w8_bone2_sham", when = { class = "SHAMAN" }, text = "Den you know de spirits speak in weather and wind more often dan in words. Listen to dem near Zul'Gurub, shaman, because dey are frightened dere, and a frightened spirit tells de truth." },
       },
       choices = {
@@ -224,13 +232,21 @@ P:NPC {
       choices = {
         { text = "All that risk, for one bijou?", next = "w8_buy2" },
         { text = "You sound almost sorry for them.", next = "w8_buy2" },
-        { text = "Some of those relics were Darkspear once.", next = "w8_buy2", when = { race = "Troll" } },
+        { text = "Some of those relics were Darkspear once.", next = "w8_buy2_g", when = { race = "Troll" } },
         { text = "Let's speak of something else, Falthir.", next = "BACK" },
       },
     },
     w8_buy2 = {
       lines = {
         { id = "w8_buy2_a", text = "A priest's bijou holds a little of what he bargained with de loa. Without it, he is only a troll with a knife and a bad dream. Sorry? A little, yes. Dey were my people's cousins once, before Hakkar ate deir hearts." },
+      },
+      choices = {
+        { text = "I'll bring you what I find in the city.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_buy2_g = {
+      lines = {
         { id = "w8_buy2_tr", when = { race = "Troll" }, text = "Some were, before de Gurubashi broke and de tribes scattered, and my fingers know a Darkspear carving from a Gurubashi one. If one comes to me, I will put it aside for your Vol'jin, and dat is a promise from a blind old man." },
       },
       choices = {
@@ -378,13 +394,21 @@ P:NPC {
       lines = { { id = "d6_eye_a", text = "Of course I did, mon, it is my work. I see de boots first, because boots tell me how far you walked to get here, and de hands second, because hands tell me what you do when you arrive." } },
       choices = {
         { text = "And what did you see in mine?", next = "d6_eye2" },
-        { text = "The spirits on this isle feel restless.", next = "d6_eye2", when = { class = "SHAMAN" } },
+        { text = "The spirits on this isle feel restless.", next = "d6_eye2_g", when = { class = "SHAMAN" } },
         { text = "I'd like to talk about something else, Rin'wosho.", next = "BACK" },
       },
     },
     d6_eye2 = {
       lines = {
         { id = "d6_eye2_a", text = "Mud from de jungle and calluses from the blade, so you are no tourist from the goblin port. Dat is a good start, and the tribe likes a good start, but the chests open for what you do in the city, not for what I see on de beach." },
+      },
+      choices = {
+        { text = "Then I'll give you more to see.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    d6_eye2_g = {
+      lines = {
         { id = "d6_eye2_sham", when = { class = "SHAMAN" }, text = "Dey are restless because de loa across de water are chained, and every spirit near Zul'Gurub can feel it. De headshrinkers sleep badly, and so do I, and dat is why de Zandalar pay well for every priest who falls." },
       },
       choices = {
@@ -543,13 +567,21 @@ P:NPC {
       lines = { { id = "d6_spear_a", text = "No, it is not, and you have good eyes for noticing. De Gurubashi make deir spears to throw from de trees, and de Zandalar make ours to stand behind on a beach and not move, because dat is what an enforcer does." } },
       choices = {
         { text = "Could I buy a spear like that?", next = "d6_spear2" },
-        { text = "I'd spar with you, if you'll allow it.", next = "d6_spear2", when = { class = "WARRIOR" } },
+        { text = "I'd spar with you, if you'll allow it.", next = "d6_spear2_g", when = { class = "WARRIOR" } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d6_spear2 = {
       lines = {
         { id = "d6_spear2_a", text = "No. De tribe's weapons are not sold; dey are given, and Rin'wosho gives dem only to de ones who have bled for us in Zul'Gurub. Bring him enough of Hakkar's servants and he may hand you something better dan my spear." },
+      },
+      choices = {
+        { text = "I'll take that as a challenge.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    d6_spear2_g = {
+      lines = {
         { id = "d6_spear2_war", when = { class = "WARRIOR" }, text = "You would lose, and I would enjoy it, but I do not leave dis beach while I am on watch. Go into de city and fight de berserkers instead, and come back and tell me about it, and den we will see who should spar with whom." },
       },
       choices = {
@@ -663,13 +695,21 @@ P:NPC {
       choices = {
         { text = "Does he ever answer?", next = "w8_belt2" },
         { text = "I'd rather not hear the questions.", next = "BACK", reply = "Den cover your ears, stranger, because he only answers in whispers, at night, when de fire is low." },
-        { text = "A priest of the Light would call this an abomination.", next = "w8_belt2", when = { class = "PRIEST" } },
+        { text = "A priest of the Light would call this an abomination.", next = "w8_belt2_g", when = { class = "PRIEST" } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w8_belt2 = {
       lines = {
         { id = "w8_belt2_a", text = "In whispers, at night, when de fire is low and nobody else is listenin'. He told me de bat priestess keeps her pets in de high temple, so dere, stranger, a shrunken head has helped you already." },
+      },
+      choices = {
+        { text = "I'll remember the bat priestess.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_belt2_g = {
+      lines = {
         { id = "w8_belt2_pr", when = { class = "PRIEST" }, text = "Your Light burns de dead, priest, and I keep mine talkin', and I do not think either of us is so very holy. But dis little one told me de bat priestess keeps her pets in de high temple, so maybe my way has its uses." },
       },
       choices = {
@@ -682,13 +722,21 @@ P:NPC {
       lines = { { id = "d6_ward_a", text = "Bone charms buried along de tide line, and hexes tied to de trees where de spies come ashore. You walked past three of dem on your way in, stranger, and dey did not care for you, but dey let you pass." } },
       choices = {
         { text = "What happens to a spy who crosses one?", next = "d6_ward2" },
-        { text = "My magic comes from demons. Does that offend your wards?", next = "d6_ward2", when = { class = "WARLOCK" } },
+        { text = "My magic comes from demons. Does that offend your wards?", next = "d6_ward2_g", when = { class = "WARLOCK" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d6_ward2 = {
       lines = {
         { id = "d6_ward2_a", text = "He becomes a frog, mostly, and de frog hops back into de jungle very confused. A frog cannot carry a poisoned blade, and it cannot tell de priests what it saw, and in a day or two it remembers it was a troll, which is de funny part." },
+      },
+      choices = {
+        { text = "A frog. That's almost merciful.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    d6_ward2_g = {
+      lines = {
         { id = "d6_ward2_wl", when = { class = "WARLOCK" }, text = "De wards noticed, and dey muttered about it all de way up de beach. Demons are not loa, and dey do not keep bargains, and I would watch dat imp of yours more closely dan you watch me." },
       },
       choices = {
@@ -833,13 +881,21 @@ P:NPC {
       lines = { { id = "d6_arena_a", text = "Gurubashi trolls, kid, back when they had an empire and too much free time. They built it for blood sport and they left it for us, and now the Booty Bay bookies run the odds and I run the show, which is the best kind of inheritance." } },
       choices = {
         { text = "How do the bookies make their odds?", next = "d6_arena2" },
-        { text = "I could just steal the chest before you drop it.", next = "d6_arena2", when = { class = "ROGUE" } },
+        { text = "I could just steal the chest before you drop it.", next = "d6_arena2_g", when = { class = "ROGUE" } },
         { text = "Let me ask you about something else, Short John.", next = "BACK" },
       },
     },
     d6_arena2 = {
       lines = {
         { id = "d6_arena2_a", text = "They watch who's hangin' round the walls an hour before the drop, pal, and they count the swords and the robes and the ugly faces. A full house of rogues pays one way and a pack of warriors pays another, and the house always wins, because the house is a goblin." },
+      },
+      choices = {
+        { text = "The house always wins. Of course it does.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    d6_arena2_g = {
+      lines = {
         { id = "d6_arena2_rogue", when = { class = "ROGUE" }, text = "Ha! Plenty have tried, sweetheart, and the chest ain't where you think it is till it hits the sand. You want it, you go down there like everybody else and you take it off the last fella standin', and the crowd'll love ya for it." },
       },
       choices = {
@@ -966,13 +1022,21 @@ P:NPC {
       choices = {
         { text = "What changed them?", next = "w8_bs2" },
         { text = "You drank with pirates? I'm not surprised.", next = "BACK", reply = "Aye, matey, back when a Bloodsail captain would share a bottle before he searched your hold. Those days are long gone." },
-        { text = "Kul Tiras would hang every one of them.", next = "w8_bs2", when = { race = "Human" } },
+        { text = "Kul Tiras would hang every one of them.", next = "w8_bs2_g", when = { race = "Human" } },
         { text = "I have another question for you, MacKinley.", next = "BACK" },
       },
     },
     w8_bs2 = {
       lines = {
         { id = "w8_bs2_a", text = "Greed and the Baron's tolls, matey, and a new crop of captains who'd sooner burn a ship than search it. That's what poor Shaky ran into, and I'll not pretend I don't understand why he jumps at every creak." },
+      },
+      choices = {
+        { text = "You're softer on Shaky than you let on.", next = "BACK", reply = "Soft? Never say that where the docks can hear ye, matey. A debt's a debt, and I'll have my coin, but I'll have it from a living man." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_bs2_g = {
+      lines = {
         { id = "w8_bs2_hu", when = { race = "Human" }, text = "Aye, and they'd hang me alongside 'em for some of the company I kept, so I'll stay in Booty Bay where the rope's cheaper. That's what poor Shaky ran into out there, the new Bloodsail, and I understand why he jumps at every creak." },
       },
       choices = {
@@ -985,13 +1049,21 @@ P:NPC {
       lines = { { id = "d6_scare_a", text = "The man can't abide anything from the jungle, so bring me a sack of giblets from the gorillas up in Mistvale, matey. I'll leave it on his doorstep with a note, and he'll come to me with his purse open before the flies have finished." } },
       choices = {
         { text = "That's a cruel joke on a frightened man.", next = "d6_scare2" },
-        { text = "I could collect from Shaky myself, for a cut.", next = "d6_scare2", when = { class = "ROGUE" } },
+        { text = "I could collect from Shaky myself, for a cut.", next = "d6_scare2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Sea Wolf?", next = "BACK" },
       },
     },
     d6_scare2 = {
       lines = {
         { id = "d6_scare2_a", text = "Cruel would be breakin' his fingers, which is what some in this port would do. A sack of giblets breaks nothin' but his nerve, and his nerve was broken long before I met him, so I'm only remindin' him where he left it." },
+      },
+      choices = {
+        { text = "Fine. Gorillas it is.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    d6_scare2_g = {
+      lines = {
         { id = "d6_scare2_rogue", when = { class = "ROGUE" }, text = "Ha! Ye'd take a cut and then he'd owe ye too, and he'd tremble on the docks for two of us instead of one. No, the giblets will do, and you'll keep yer cut of nothin', since I like ye well enough not to cheat ye." },
       },
       choices = {
@@ -1257,13 +1329,21 @@ P:NPC {
       choices = {
         { text = "Does it grieve you to see the forest cut?", next = "w8_old2" },
         { text = "The trees grow back, Elder.", next = "w8_old2" },
-        { text = "The druids would mourn what's been lost here.", next = "w8_old2", when = { class = "DRUID" } },
+        { text = "The druids would mourn what's been lost here.", next = "w8_old2_g", when = { class = "DRUID" } },
         { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w8_old2 = {
       lines = {
         { id = "w8_old2_a", text = "A spirit grieves gently, child, or it would never leave the grave at all. The trees do grow back, as you say, and the Venture Company's camps will rot in the rain long before the jungle forgets them." },
+      },
+      choices = {
+        { text = "I'll carry your words, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_old2_g = {
+      lines = {
         { id = "w8_old2_dr", when = { class = "DRUID" }, text = "They would, and some of them do, in the groves where the old ways are kept. Carry this jungle's grief to Moonglade, druid, and let the Cenarion Circle know that the goblins' saws have reached even here." },
       },
       choices = {
@@ -1283,13 +1363,21 @@ P:NPC {
       lines = { { id = "d6_war_a", text = "Long ago, before the Well was destroyed and the world was broken, the troll empires were mighty, and my people were young and proud. We fought them, and we drove them back, and I did not think then that I would one day keep watch over their city for the sake of the world." } },
       choices = {
         { text = "What changed your mind about them?", next = "d6_war2" },
-        { text = "The Dream feels troubled near this city.", next = "d6_war2", when = { class = "DRUID" } },
+        { text = "The Dream feels troubled near this city.", next = "d6_war2_g", when = { class = "DRUID" } },
         { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     d6_war2 = {
       lines = {
         { id = "d6_war2_a", text = "Ten thousand years, young one, and the Sundering, and my own people's folly at the Well. A kaldorei who remembers the Highborne cannot look at the Gurubashi calling up a god and feel only contempt, for we did much the same, and paid for it." },
+      },
+      choices = {
+        { text = "Even the kaldorei have their regrets.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    d6_war2_g = {
+      lines = {
         { id = "d6_war2_druid", when = { class = "DRUID" }, text = "It is troubled, and you are wise to feel it. A blood god stirs within those walls, and the Dream does not rest easily when something feeds on the living so close by, so walk lightly in your sleep while you are in this jungle." },
       },
       choices = {
@@ -1452,13 +1540,21 @@ P:NPC {
       choices = {
         { text = "What else does he talk about?", next = "w8_gob2" },
         { text = "A goblin would charge the sky for rain.", next = "BACK", reply = "Most would, little one, but this one has never tried to sell me anything, which is restful. I think he is the only goblin in Booty Bay who hasn't." },
-        { text = "My people would never sit on a goblin's roof.", next = "w8_gob2", when = { race = "Tauren" } },
+        { text = "My people would never sit on a goblin's roof.", next = "w8_gob2_g", when = { race = "Tauren" } },
         { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
     w8_gob2 = {
       lines = {
         { id = "w8_gob2_a", text = "His mother, his debts, and a ship he means to buy one day, and he never once asks about me, which is restful. I think he is the only goblin in Booty Bay who has never tried to sell me anything, and I will miss him when the moon turns." },
+      },
+      choices = {
+        { text = "May the Earth Mother watch over him.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_gob2_g = {
+      lines = {
         { id = "w8_gob2_tau", when = { race = "Tauren" }, text = "I would not have, either, when I had hooves that touched the ground. But a spirit may sit where it likes, little one, and the Earth Mother has a sense of humour, or she would not have made goblins." },
       },
       choices = {
@@ -1478,13 +1574,21 @@ P:NPC {
       lines = { { id = "d6_sea_a", text = "It moves like a great herd that never stops to graze, little one, coming in and going out all day and all night. I watched it for an hour before I understood that it was not going anywhere, and that it was content with that." } },
       choices = {
         { text = "Would you have sailed it, in life?", next = "d6_sea2" },
-        { text = "The Earth Mother's waters run deep here, Elder.", next = "d6_sea2", when = { race = "Tauren" } },
+        { text = "The Earth Mother's waters run deep here, Elder.", next = "d6_sea2_g", when = { race = "Tauren" } },
         { text = "I had something else on my mind, Elder.", next = "BACK" },
       },
     },
     d6_sea2 = {
       lines = {
         { id = "d6_sea2_a", text = "A kodo does not swim, and a tauren on a boat is a very worried tauren, so no, I would not. But I am glad to have seen it now, for my grandfather told me of the sea and I did not believe him, and I would like to tell him he was right." },
+      },
+      choices = {
+        { text = "Then I'm glad you came back to see it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    d6_sea2_g = {
+      lines = {
         { id = "d6_sea2_tauren", when = { race = "Tauren" }, text = "They do, and the goblins sail on them as if the Earth Mother owed them the passage. I am glad one of the herd has come so far to see it, child, for in my day we would have thought the edge of the world was in the Barrens." },
       },
       choices = {
@@ -1677,13 +1781,21 @@ P:NPC {
       choices = {
         { text = "Does the paint make the armor stronger?", next = "w8_paint2" },
         { text = "It sounds like superstition to me.", next = "BACK", reply = "Call it what you like, friend. A hunter who knows de spirit is watchin' walks quieter and kills cleaner, and dat be all de magic Se'Jib needs." },
-        { text = "My grandmother painted her hides that way on the Echo Isles.", next = "w8_paint2", when = { race = "Troll" } },
+        { text = "My grandmother painted her hides that way on the Echo Isles.", next = "w8_paint2_g", when = { race = "Troll" } },
         { text = "Let me take this another way, Se'Jib.", next = "BACK" },
       },
     },
     w8_paint2 = {
       lines = {
         { id = "w8_paint2_a", text = "Not de leather, no, de one who wears it. A hunter who knows de spirit is watchin' walks quieter and kills cleaner, and dat be all de magic Se'Jib needs." },
+      },
+      choices = {
+        { text = "I'll find you a tiger worth painting.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_paint2_g = {
+      lines = {
         { id = "w8_paint2_tr", when = { race = "Troll" }, text = "Den she taught you right, and you should not forget it in de cities of de orcs. Se'Jib will paint your marks for you one day, if you bring him a tiger worth de paint." },
       },
       choices = {
@@ -2118,13 +2230,21 @@ P:NPC {
       choices = {
         { text = "How do you get the faire to work with you?", next = "w8_tok2" },
         { text = "Overpriced trinkets for tired heroes.", next = "BACK", reply = "Overpriced, friend? Every trinket on this shelf came off a Darkmoon wagon, and the faire never sells cheap, so neither do I." },
-        { text = "A rogue appreciates a trinket that fits in a pocket.", next = "w8_tok2", when = { class = "ROGUE" } },
+        { text = "A rogue appreciates a trinket that fits in a pocket.", next = "w8_tok2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Landro?", next = "BACK" },
       },
     },
     w8_tok2 = {
       lines = {
         { id = "w8_tok2_a", text = "Carefully, and with a handshake I've never once broken, friend. Silas Darkmoon's people know Landro pays on time, and in this line of work, a goblin who pays on time is rarer than anything on my shelf." },
+      },
+      choices = {
+        { text = "I'll keep that in mind.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_tok2_g = {
+      lines = {
         { id = "w8_tok2_rog", when = { class = "ROGUE" }, text = "Oh, you'll like my stock, then, though the boys will be watching your hands the whole time, no offence. The best things I sell fit in a pocket, friend, and I'd rather they went into yours by way of my counter." },
       },
       choices = {
@@ -2272,13 +2392,21 @@ P:NPC {
       choices = {
         { text = "How do you tell a scout from a monkey?", next = "w8_wt2" },
         { text = "You sound like you need more sleep.", next = "BACK", reply = "Sleep's for the ones who went off with the colonel, friend. Corporal Sethman says I'm jumpy, and jumpy men are still alive in this camp." },
-        { text = "I stood night watches in the Second War too.", next = "w8_wt2", when = { race = "Dwarf" } },
+        { text = "I stood night watches in the Second War too.", next = "w8_wt2_g", when = { race = "Dwarf" } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     w8_wt2 = {
       lines = {
         { id = "w8_wt2_a", text = "A monkey throws things at you, and a scout doesn't, that's the only rule I trust. Corporal Sethman says I'm jumpy, and maybe I am, but jumpy men are still alive in this camp and calm ones went off with the colonel." },
+      },
+      choices = {
+        { text = "Stay jumpy, then.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_wt2_g = {
+      lines = {
         { id = "w8_wt2_dw", when = { race = "Dwarf" }, text = "Then you'll know the trick of it better than me, and I'd welcome it. Our lads came south green and learned watching from the trolls the hard way, and Corporal Sethman says I'm still jumpy, which I'll take over calm and dead." },
       },
       choices = {
@@ -2418,13 +2546,21 @@ P:NPC {
       choices = {
         { text = "Did the ship catch fire?", next = "w8_buy2" },
         { text = "Fireworks on a wooden ship sounds insane.", next = "w8_buy2" },
-        { text = "A gnome would add a timer to that rocket.", next = "w8_buy2", when = { race = "Gnome" } },
+        { text = "A gnome would add a timer to that rocket.", next = "w8_buy2_g", when = { race = "Gnome" } },
         { text = "I'd like to talk about something else, Ziggle.", next = "BACK" },
       },
     },
     w8_buy2 = {
       lines = {
         { id = "w8_buy2_a", text = "Only the sails, pal, and only a little, and they had the sails off and in the water before the flames got to the rum. They paid me for the show and the Baron fined them for the sails, so everybody profited except the sailmaker, who also profited later." },
+      },
+      choices = {
+        { text = "Everyone profits except the sailmaker.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_buy2_g = {
+      lines = {
         { id = "w8_buy2_gn", when = { race = "Gnome" }, text = "A timer, sure, and a little gauge, and a second timer to watch the first one, and the thing would cost twice as much and go off at exactly the right moment, which is boring. The crowd pays for the risk, pal, not the precision." },
       },
       choices = {

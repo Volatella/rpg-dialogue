@@ -240,7 +240,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     apoth_after = {
-      lines = { { id = "aa_default", text = "Maybe. You're welcome to ask the apothecaries yourself, but bring a better reason than curiosity, because they don't care for it." } },
+      lines = { { id = "aa_default", text = "Either way, the casks keep their own counsel. You're welcome to ask the apothecaries yourself, but bring a better reason than curiosity, because they don't care for it." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
@@ -676,7 +676,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     name_after = {
-      lines = { { id = "nf_default", text = "Well, you're entitled to your view, and so is Rakkamar, though his is wrong. Go and tell him what you think, if you like; it'll do him good to talk." } },
+      lines = { { id = "nf_default", text = "Whatever you'd say, Rakkamar would argue the other side, since arguing is all he enjoys now. Go and tell him what you think, if you like; it'll do him good to talk." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 

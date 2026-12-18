@@ -188,13 +188,21 @@ P:NPC {
       choices = {
         { text = "The trolls didn't search your boots?", next = "w8_boot2" },
         { text = "Walking around on powder seems unwise.", next = "w8_boot2" },
-        { text = "I'm an engineer. Show me that charge.", next = "w8_boot2", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. Show me that charge.", next = "w8_boot2_g", when = { profession = "Engineering" } },
         { text = "Let me take this another way, Weegli.", next = "BACK" },
       },
     },
     w8_boot2 = {
       lines = {
         { id = "w8_boot2_a", text = "They tried, but I told 'em it was a goblin foot ointment and they backed right off, 'cause nobody wants to touch goblin foot ointment. Unwise, sure, but every goblin in Gadgetzan walks around on somethin' that could go bang, and most of us still got toes." },
+      },
+      choices = {
+        { text = "Keep your toes, Weegli.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_boot2_g = {
+      lines = {
         { id = "w8_boot2_eng", when = { profession = "Engineering" }, text = "Ooh, a colleague! See this? Double-wrapped, short fuse, and a little cap I filed out of a troll's tooth, so it won't spark till I want it to. Don't tell Sarge I showed you, he thinks the boot's only full of socks." },
       },
       choices = {

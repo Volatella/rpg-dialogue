@@ -34,13 +34,21 @@ P:NPC {
       },
       choices = {
         { text = "A spanner before I'm allowed dynamite?", next = "q4_first2" },
-        { text = "I've made all that already, Bronk.", next = "q4_first2", when = { profession = "Engineering" } },
+        { text = "I've made all that already, Bronk.", next = "q4_first2_g", when = { profession = "Engineering" } },
         { text = "Powder, bolts, spanner. Got it. Something else.", next = "BACK" },
       },
     },
     q4_first2 = {
       lines = {
         { id = "q4_first2_l", text = "The ones who skip straight tae the dynamite are the ones Steelgrill sends me the repair bill for. A dwarf who's made his own tool respects his work, an' a dwarf who respects his work doesnae light fuses for fun. Well, no' often." },
+      },
+      choices = {
+        { text = "Respect first, explosions later.", next = "BACK", reply = "Aye, that's the order. Write it on yer bench." },
+        { text = "I'm in it for the explosions, honestly.", next = "BACK", reply = "Ha! So was I. Just dinnae tell Beldin." },
+      },
+    },
+    q4_first2_g = {
+      lines = {
         { id = "q4_first2_en", when = { profession = "Engineering" }, text = "Have ye now? Then ye'll know a dwarf who's made his own spanner respects his work, an' doesnae light fuses for fun, mostly. Come back when ye're ready for somethin' wi' a bit more bang, an' we'll see what ye've learned." },
       },
       choices = {
@@ -969,12 +977,20 @@ P:NPC {
       },
       choices = {
         { text = "What do the smallfish taste like?", next = "q4_fish2" },
-        { text = "I fish myself. Any advice for here?", next = "q4_fish2", when = { profession = "Fishing" } },
+        { text = "I fish myself. Any advice for here?", next = "q4_fish2_g", when = { profession = "Fishing" } },
       },
     },
     q4_fish2 = {
       lines = {
         { id = "q4_fish2_l", text = "Like snow an' butter, if ye cook them right off the hook. They're the fish every Dun Morogh bairn learns on, an' I've taught more young dwarves tae land one than I've had hot dinners, which Gretta says is why I'm so thin." },
+      },
+      choices = {
+        { text = "I'll try it at dusk.", next = "BACK", reply = "Softly, mind, an' dinnae stamp yer feet. They hear ye." },
+        { text = "Snow and butter. I'm hungry now.", next = "BACK", reply = "Then sit, an' wait. The lake feeds them that wait." },
+      },
+    },
+    q4_fish2_g = {
+      lines = {
         { id = "q4_fish2_fi", when = { profession = "Fishing" }, text = "Fish the deep holes near the shelf at dusk, when the snappers come up, an' keep yer line short, for the cold makes it stiff. The smallfish ye can catch anywhere, but a fisher who's learned on Iceflow can fish any water in the world." },
       },
       choices = {

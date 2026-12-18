@@ -533,12 +533,20 @@ P:NPC {
       },
       choices = {
         { text = "Where do I get a good whetstone?", next = "q4_edge2" },
-        { text = "I make my own sharpening stones.", next = "q4_edge2", when = { profession = "Blacksmithing" } },
+        { text = "I make my own sharpening stones.", next = "q4_edge2_g", when = { profession = "Blacksmithing" } },
       },
     },
     q4_edge2 = {
       lines = {
         { id = "q4_edge2_l", text = "Any smith worth his apron can make ye a rough stone from a bit o' river rock, an' it'll do for the valley. Later ye'll want finer, but by then ye'll know what yer blade likes, an' a blade does have likes, whatever the gnomes say." },
+      },
+      choices = {
+        { text = "Short strokes, light hand. Got it.", next = "BACK", reply = "Good, an' never on a wet stone in the cold. It'll crack, an' so will yer temper." },
+        { text = "My blade likes troggs, mostly.", next = "BACK", reply = "Ha! Then it's a good dwarven blade, an' it's in good hands." },
+      },
+    },
+    q4_edge2_g = {
+      lines = {
         { id = "q4_edge2_bs", when = { profession = "Blacksmithing" }, text = "Do ye now? Then ye'll ken a rough stone does for the valley, an' a finer one later, an' ye'll ken a blade has its likes, whatever the gnomes say. Bring me one o' yours sometime, an' I'll try it on my own thumb." },
       },
       choices = {
@@ -853,7 +861,7 @@ P:NPC {
         { id = "q4_load_l", text = "Ye want tae load her? Ha! Well, ye've a braver heart than most. Tell me first: have ye ever handled black powder, or are ye the sort who lights a fuse an' then looks for the instructions?" },
       },
       choices = {
-        { text = "I'm an engineer. I've handled plenty of powder.", next = "q4_load2", when = { profession = "Engineering" }, fx = { affinity = 1 } },
+        { text = "I'm an engineer. I've handled plenty of powder.", next = "q4_load2_g", when = { profession = "Engineering" }, fx = { affinity = 1 } },
         { text = "Never, but I'm willing to learn.", next = "q4_load2" },
         { text = "I'm more the fuse-first sort, honestly.", next = "q4_load2", fx = { affinity = -1 } },
       },
@@ -861,6 +869,14 @@ P:NPC {
     q4_load2 = {
       lines = {
         { id = "q4_load2_l", text = "Then here's how it goes: powder in, wad on top, shell after, gentle as ye'd lay a babe in a cradle, an' never stand in front o' the tube once the fuse is cut. That's the whole lesson, an' it's taken me thirty years tae learn the last part properly." },
+      },
+      choices = {
+        { text = "I'll leave it to you, I think.", next = "BACK", reply = "Wise. Ye'd be surprised how many folk change their minds after the lesson." },
+        { text = "Never stand in front. Understood.", next = "BACK", reply = "Good. That's more than Angus ever learned." },
+      },
+    },
+    q4_load2_g = {
+      lines = {
         { id = "q4_load2_en", when = { profession = "Engineering" }, text = "An engineer, grand! Then ye'll know the order: powder, wad, shell, gentle as a babe in a cradle, an' never in front o' the tube once the fuse is cut. Ye'd be surprised how many engineers forget that last part, for they're too busy lookin' at the shell." },
       },
       choices = {
@@ -1165,13 +1181,21 @@ P:NPC {
         { id = "q4_hunt_l", text = "Shimmer Ridge for the rams an' the leopards, if ye've a steady hand, an' the slopes round Iceflow Lake for boar. Stay clear o' the Frostmane camps on the ridge, for the trolls hunt the same game an' they dinnae like sharin'." },
       },
       choices = {
-        { text = "I'm a hunter. What would you take with you?", next = "q4_hunt2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. What would you take with you?", next = "q4_hunt2_g", when = { class = "HUNTER" } },
         { text = "Is the leopard worth the risk?", next = "q4_hunt2" },
       },
     },
     q4_hunt2 = {
       lines = {
         { id = "q4_hunt2_l", text = "A snow leopard's hide is worth more than a month's pay, an' it'll take yer arm off for the trouble. Go up early, wi' the sun behind ye, an' take the shot before she knows ye're there, for a leopard ye've only wounded is a leopard that'll find ye." },
+      },
+      choices = {
+        { text = "Clean or not at all. I'll remember.", next = "BACK", reply = "Good. Grandmother would approve." },
+        { text = "I'll stick to boar, I think.", next = "BACK", reply = "No shame in that. Boar ribs taste better anyway." },
+      },
+    },
+    q4_hunt2_g = {
+      lines = {
         { id = "q4_hunt2_hu", when = { class = "HUNTER" }, text = "Then ye'll know already: go up early wi' the sun behind ye, an' let yer beast keep the trolls' wolves busy while ye take the shot. A snow leopard ye've only wounded is one that'll find ye, so take her clean or no' at all." },
       },
       choices = {

@@ -39,13 +39,21 @@ P:NPC {
       choices = {
         { text = "That's a librarian's answer.", next = "w8_fire2" },
         { text = "Can a ghost even carry a book?", next = "w8_fire2" },
-        { text = "I'm a mage. I'd save the spellbooks.", next = "w8_fire2", when = { class = "MAGE" } },
+        { text = "I'm a mage. I'd save the spellbooks.", next = "w8_fire2_g", when = { class = "MAGE" } },
         { text = "Let me take this another way, Lorekeeper.", next = "BACK" },
       },
     },
     w8_fire2 = {
       lines = {
         { id = "w8_fire2_a", text = "It is the only answer I have, and the ogres would use the catalogue to light the fire in any case. A ghost cannot carry a book, no, which is why I am so tiresome about where the living put them down." },
+      },
+      choices = {
+        { text = "I'll mind where I put books down.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_fire2_g = {
+      lines = {
         { id = "w8_fire2_mage", when = { class = "MAGE" }, text = "Of course you would, and that is why your kind should never be left alone in a burning library. The spells will be rewritten by the next fool who thinks himself clever; the catalogue tells you which fool wrote them first." },
       },
       choices = {
@@ -558,13 +566,21 @@ P:NPC {
       choices = {
         { text = "Can the volumes be rewritten?", next = "w8_dmg2" },
         { text = "Ogres don't know any better.", next = "BACK", reply = "Ignorance is not an excuse, outsider; it is merely an explanation, and a poor one. The books burn all the same." },
-        { text = "A rogue might steal back what ogres took.", next = "w8_dmg2", when = { class = "ROGUE" } },
+        { text = "A rogue might steal back what ogres took.", next = "w8_dmg2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Lorekeeper?", next = "BACK" },
       },
     },
     w8_dmg2 = {
       lines = {
         { id = "w8_dmg2_a", text = "From memory, perhaps, if anyone still remembers, and most of those who did are now bound to the pylons. Ignorance is not an excuse, outsider; it is merely an explanation, and a poor one." },
+      },
+      choices = {
+        { text = "I'll look for your missing books.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_dmg2_g = {
+      lines = {
         { id = "w8_dmg2_rog", when = { class = "ROGUE" }, text = "Steal, recover, retrieve, the word matters less to me than the book in my hands. Bring me what the ogres have taken, and I will not ask how your fingers came by it." },
       },
       choices = {
@@ -861,13 +877,21 @@ P:NPC {
       choices = {
         { text = "Where should it be filed?", next = "w8_cat2" },
         { text = "A Highborne with a pet bear?", next = "sa_bear" },
-        { text = "I'm a hunter. I'd like to read about that bear.", next = "w8_cat2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I'd like to read about that bear.", next = "w8_cat2_g", when = { class = "HUNTER" } },
         { text = "Let me take this another way, Lorekeeper.", next = "BACK" },
       },
     },
     w8_cat2 = {
       lines = {
         { id = "w8_cat2_a", text = "Under friendship, if the Shen'dralar had such a shelf, which they do not. I have started one, quietly, behind the warlock texts where Lydros will not look, and it has three books on it so far." },
+      },
+      choices = {
+        { text = "A shelf for friendship. I like that.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w8_cat2_g = {
+      lines = {
         { id = "w8_cat2_hu", when = { class = "HUNTER" }, text = "Then you will be the first reader it has had in ten thousand years, and the bear would have liked you, I think. Bring back The Greatest Race of Hunters and I will let you read the journal as well, as a small extra kindness." },
       },
       choices = {
@@ -1320,13 +1344,21 @@ P:NPC {
       choices = {
         { text = "That sounds dangerous.", next = "w8_chm2" },
         { text = "Why not take the books somewhere safer?", next = "w8_chm2" },
-        { text = "I'm an enchanter. Show me one of these old charms.", next = "w8_chm2", when = { profession = "Enchanting" } },
+        { text = "I'm an enchanter. Show me one of these old charms.", next = "w8_chm2_g", when = { profession = "Enchanting" } },
         { text = "Let me ask you about something else, Falrin.", next = "BACK" },
       },
     },
     w8_chm2 = {
       lines = {
         { id = "w8_chm2_a", text = "Of course it is dangerous, which is why the books are still here and not in some tidy library in Stormwind. The Shen'dralar would not let me take one page out of this hall, and the ogres would eat me on the way, so I read here, and I swear a great deal." },
+      },
+      choices = {
+        { text = "I'll leave you to your swearing.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_chm2_g = {
+      lines = {
         { id = "w8_chm2_ench", when = { profession = "Enchanting" }, text = "Hmph, an enchanter who wants to learn rather than buy, that's rare enough to earn a look. See this? A binding rune worked into the weave itself, not laid over it, and it'll hold through fire that would strip any modern enchantment bare. Don't try it at home." },
       },
       choices = {

@@ -38,7 +38,7 @@ P:NPC {
     d6_gold = {
       lines = { { id = "d6_gold_a", text = "Busy, which is the trouble. Marshal Dughan has more bills posted on his board than he's got men to answer them, and every adventurer who passes through the Lion's Pride wants to be paid in coin and glory both." } },
       choices = {
-        { text = "In Ironforge we'd have carried you home by now.", next = "d6_gold2", when = { race = "Dwarf" } },
+        { text = "In Ironforge we'd have carried you home by now.", next = "d6_gold2_g", when = { race = "Dwarf" } },
         { text = "What's the Marshal like to serve under?", next = "d6_gold2" },
         { text = "I'll let you rest. Something else.", next = "BACK" },
       },
@@ -46,6 +46,14 @@ P:NPC {
     d6_gold2 = {
       lines = {
         { id = "d6_gold2_a", text = "Fair and tired, and he's been tired since the army sailed north. He'll give you a straight answer and a hard job, and he'll remember your name after, which is more than most officers bother with." },
+      },
+      choices = {
+        { text = "Dughan sounds like a good man to know.", next = "BACK" },
+        { text = "Ask you something else, then.", next = "BACK" },
+      },
+    },
+    d6_gold2_g = {
+      lines = {
         { id = "d6_gold2_dwarf", when = { race = "Dwarf" }, text = "Aye, I've heard dwarves carry their wounded whether they like it or not, and then sit on them till they heal. We do things differently in Stormwind; we lie in the grass and complain, and it works about as well." },
       },
       choices = {

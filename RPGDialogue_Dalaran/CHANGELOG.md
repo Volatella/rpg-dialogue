@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.29.0 (2026-12-18): Loose Threads
+- Gated questions get their own answer instead of hijacking the plain one.
+
 ## 1.28.0 (2026-12-17): Answers That Fit
 - Questions that shared someone else's answer now get one that fits.
 

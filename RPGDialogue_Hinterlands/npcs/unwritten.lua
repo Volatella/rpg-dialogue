@@ -315,15 +315,23 @@ P:NPC {
         { id = "q4_kin_l", text = "Every people got a drum, mon, even de ones who forget it. De orcs got war drums dat shake de ground, an' de tauren got drums dat sound like de herd runnin', so tell me, what your people beat on?" },
       },
       choices = {
-        { text = "Orcish war drums, sounding for the charge.", next = "q4_kin2", when = { race = "Orc" }, fx = { affinity = 1 } },
-        { text = "Our drums follow the heartbeat of the Earth Mother.", next = "q4_kin2", when = { race = "Tauren" }, fx = { affinity = 1 } },
-        { text = "The Forsaken keep no drums. We prefer silence.", next = "q4_kin2", when = { race = "Scourge" } },
+        { text = "Orcish war drums, sounding for the charge.", next = "q4_kin2_g", when = { race = "Orc" }, fx = { affinity = 1 } },
+        { text = "Our drums follow the heartbeat of the Earth Mother.", next = "q4_kin2_g", when = { race = "Tauren" }, fx = { affinity = 1 } },
+        { text = "The Forsaken keep no drums. We prefer silence.", next = "q4_kin2_g", when = { race = "Scourge" } },
         { text = "My people never had much rhythm, I'm afraid.", next = "q4_kin2" },
       },
     },
     q4_kin2 = {
       lines = {
         { id = "q4_kin2_l", text = "Den listen to dis one, mon, it be de beat for de fishers comin' home, slow an' rollin' like de tide. When de boats be late, I play it faster, an' everybody in de village know to go down to de water an' look." },
+      },
+      choices = {
+        { text = "That's a better watch than any horn.", next = "BACK", reply = "Ya, mon, a horn only scream, but a drum can tell you how worried to be." },
+        { text = "Play on. I've another question, though.", next = "BACK" },
+      },
+    },
+    q4_kin2_g = {
+      lines = {
         { id = "q4_kin2_ud", when = { race = "Scourge" }, text = "Silence be a drum too, mon, if you listen right, but listen to dis one anyway, it be de beat for de fishers comin' home. When de boats be late, I play it faster, an' de whole village go down to de water to look." },
       },
       choices = {

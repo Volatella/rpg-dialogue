@@ -1717,7 +1717,7 @@ P:NPC {
     d6_help = {
       lines = { { id = "d6_help_a", text = "The innkeeper, who lends me this table, and Sprite Jumpsprocket, who sells me powder and asks too many questions. The farmers help most of all, though they don't know it, because they bring me jars of water from wells I'd never find alone." } },
       choices = {
-        { text = "The druids could cleanse this land. Do the farmers trust you?", next = "d6_help2", when = { class = "DRUID" } },
+        { text = "The druids could cleanse this land. Do the farmers trust you?", next = "d6_help2_g", when = { class = "DRUID" } },
         { text = "Do the farmers trust you?", next = "d6_help2" },
         { text = "A gnome with too many questions sounds right.", next = "BACK", reply = "Too many by half, and every one of them useful, which is the annoying part." },
       },
@@ -1725,6 +1725,14 @@ P:NPC {
     d6_help2 = {
       lines = {
         { id = "d6_help2_a", text = "Some do, now, since the paladins' prayers didn't help their children and my advice about the wells did. Others think I'm a witch with glass jars, and I can't blame them, since that's more or less what I look like from a field away." },
+      },
+      choices = {
+        { text = "What do you tell the ones who don't trust you?", next = "d6_help3" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
+      },
+    },
+    d6_help2_g = {
+      lines = {
         { id = "d6_help2_druid", when = { class = "DRUID" }, text = "In time, perhaps, but not while the poison is still flowing; you'd be washing a wound with the knife still in it. Help me find the source first, and then bring your circle, and the land will remember both of us kindly." },
       },
       choices = {

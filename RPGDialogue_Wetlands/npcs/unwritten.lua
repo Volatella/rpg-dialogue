@@ -72,13 +72,21 @@ P:NPC {
       choices = {
         { text = "Have you ever been caught by one?", next = "w8_trap2" },
         { text = "Traps seem cruel to the beast.", next = "BACK", reply = "Crueler than an arrow, maybe, but kinder than starvin'. An' I check them every dawn." },
-        { text = "I'm a hunter. I'd rather track them than trap them.", next = "w8_trap2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I'd rather track them than trap them.", next = "w8_trap2_g", when = { class = "HUNTER" } },
         { text = "Let me take this another way, Einar.", next = "BACK" },
       },
     },
     w8_trap2 = {
       lines = {
         { id = "w8_trap2_a", text = "My own trap, once, when I was tired an' foolish, an' I sat in the reeds a full day till a gnoll trader came by an' freed me for a price. Sida laughed for a week when she heard, an' that was back when we were still speakin'." },
+      },
+      choices = {
+        { text = "Maybe go and speak to Sida.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_trap2_g = {
+      lines = {
         { id = "w8_trap2_hu", when = { class = "HUNTER" }, text = "So would I, when I was young an' had the knees for it. A trap doesnae tire an' doesnae miss, {g:lad|lass}, an' an old hunter learns tae let the river do the stalkin' for him." },
       },
       choices = {
@@ -608,13 +616,21 @@ P:NPC {
       choices = {
         { text = "Were we the first, in any way?", next = "w8_seen2" },
         { text = "That's a humbling thought.", next = "BACK", reply = "Humility suits the young, small one. The stones have seen many peoples come and go." },
-        { text = "My people came from the stone, the League believes.", next = "w8_seen2", when = { race = "Dwarf" } },
+        { text = "My people came from the stone, the League believes.", next = "w8_seen2_g", when = { race = "Dwarf" } },
         { text = "Let me ask you about something else, Aman.", next = "BACK" },
       },
     },
     w8_seen2 = {
       lines = {
         { id = "w8_seen2_a", text = "You were the first to ask me, small one, and that is a kind of first. The stones do not often hear a question, and they will remember yours a little longer than they remember most things." },
+      },
+      choices = {
+        { text = "Thank you, Aman.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_seen2_g = {
+      lines = {
         { id = "w8_seen2_dw", when = { race = "Dwarf" }, text = "The League digs well, and it will find what it finds, child of the mountain. I will say only that the stone is not surprised by you, and that should comfort you more than any answer." },
       },
       choices = {

@@ -42,13 +42,21 @@ P:NPC {
       choices = {
         { text = "Who's the dwarf working for?", next = "w8_dng2" },
         { text = "And where do you rank, Slim?", next = "w8_dng2" },
-        { text = "A rogue would sit by the fire too.", next = "w8_dng2", when = { class = "ROGUE" } },
+        { text = "A rogue would sit by the fire too.", next = "w8_dng2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Slim?", next = "BACK" },
       },
     },
     w8_dng2 = {
       lines = {
         { id = "w8_dng2_a", text = "I've no idea, friend, and that's what makes him dangerous. Me, I'm the least dangerous man in the room, which is a reputation I've worked very hard for and intend to keep." },
+      },
+      choices = {
+        { text = "I'll keep an eye on the dwarf.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_dng2_g = {
+      lines = {
         { id = "w8_dng2_rog", when = { class = "ROGUE" }, text = "Exactly, which is why I sit by the door and you're sitting with me. Between the two of us we've covered both exits, friend, and that's the closest thing to friendship our trade allows." },
       },
       choices = {
@@ -263,13 +271,21 @@ P:NPC {
       choices = {
         { text = "Pliers? That sounds painful.", next = "w8_wst2" },
         { text = "He's lucky you were here.", next = "BACK", reply = "He is, though he didn't say so at the time. He said a great many other things instead." },
-        { text = "I'm a gnome too. What did you adjust on the pliers?", next = "w8_wst2", when = { race = "Gnome" } },
+        { text = "I'm a gnome too. What did you adjust on the pliers?", next = "w8_wst2_g", when = { race = "Gnome" } },
         { text = "Let me ask you about something else, Fremal.", next = "BACK" },
       },
     },
     w8_wst2 = {
       lines = {
         { id = "w8_wst2_a", text = "Extremely, but only for four seconds, which I timed, and a bandage done properly takes the rest of the pain away in a day. People think healing is gentle, but sometimes it's just very quick violence followed by very careful linen." },
+      },
+      choices = {
+        { text = "Quick violence, careful linen. Noted.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_wst2_g = {
+      lines = {
         { id = "w8_wst2_gn", when = { race = "Gnome" }, text = "The jaw angle, twelve degrees, and a little ratchet so they wouldn't slip, which nobody here appreciated at all! You'd have appreciated it, I can tell, so come by later and I'll show you the drawings." },
       },
       choices = {
@@ -470,13 +486,21 @@ P:NPC {
       choices = {
         { text = "Why does waiting matter?", next = "w8_tch2" },
         { text = "It does sound a little foolish.", next = "w8_tch2" },
-        { text = "I've done it the druid's way since I was young.", next = "w8_tch2", when = { class = "DRUID" } },
+        { text = "I've done it the druid's way since I was young.", next = "w8_tch2_g", when = { class = "DRUID" } },
         { text = "I have another question for you, Telurinon.", next = "BACK" },
       },
     },
     w8_tch2 = {
       lines = {
         { id = "w8_tch2_a", text = "A hasty hand takes all three and returns next season to an empty bank. Wait a moment, and you see the root, the seed head and the young shoot beside it, and you take the one that can be spared." },
+      },
+      choices = {
+        { text = "I'll practice the waiting.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w8_tch2_g = {
+      lines = {
         { id = "w8_tch2_dr", when = { class = "DRUID" }, text = "Then you have little to learn from me, and much to remind my other students of. Come and kneel beside them one morning, druid, and they will believe you sooner than they believe an old elf." },
       },
       choices = {
@@ -855,13 +879,21 @@ P:NPC {
       choices = {
         { text = "A murloc tried to sell you fish?", next = "w8_mrl2" },
         { text = "Gulls worse than murlocs?", next = "w8_mrl2" },
-        { text = "I fish. Do the murlocs scare off the bass?", next = "w8_mrl2", when = { profession = "Fishing" } },
+        { text = "I fish. Do the murlocs scare off the bass?", next = "w8_mrl2_g", when = { profession = "Fishing" } },
         { text = "Let me take this another way, Stuart.", next = "BACK" },
       },
     },
     w8_mrl2 = {
       lines = {
         { id = "w8_mrl2_a", text = "It held it out and waved it, and I'll swear it looked hopeful, but I wasn't paying a murloc for my own snapper. The gulls just take it and laugh, and you can't hit a gull with a club, I've tried more than I'd like to admit." },
+      },
+      choices = {
+        { text = "I'll mind the gulls.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_mrl2_g = {
+      lines = {
         { id = "w8_mrl2_fish", when = { profession = "Fishing" }, text = "They scare off everything near the Bluegill shore, which is why the best bass are off this dock at dawn, before they wake. Cast long and quiet, and if you hear gurgling, reel in and walk away." },
       },
       choices = {
@@ -1050,13 +1082,21 @@ P:NPC {
       choices = {
         { text = "Do they listen to you?", next = "w8_mtn2" },
         { text = "A strap's a small thing to fuss over.", next = "BACK", reply = "A small thing till yer breastplate falls off in front o' a Dragonmaw axe. Then it's the only thing in the world." },
-        { text = "I'm a warrior. My straps take a beating too.", next = "w8_mtn2", when = { class = "WARRIOR" } },
+        { text = "I'm a warrior. My straps take a beating too.", next = "w8_mtn2_g", when = { class = "WARRIOR" } },
         { text = "Let's speak of something else, Brahnmar.", next = "BACK" },
       },
     },
     w8_mtn2 = {
       lines = {
         { id = "w8_mtn2_a", text = "No' a word, but they come back, so somethin' sticks. A strap's a small thing till yer breastplate falls off in front o' a Dragonmaw axe, an' then it's the only thing in the world." },
+      },
+      choices = {
+        { text = "I'll take better care of my straps.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_mtn2_g = {
+      lines = {
         { id = "w8_mtn2_war", when = { class = "WARRIOR" }, text = "I can see that from here, an' it's a disgrace. Off wi' it an' onto the bench, for I'll no' have a warrior walk out o' my shop wi' a buckle that's held on by hope." },
       },
       choices = {

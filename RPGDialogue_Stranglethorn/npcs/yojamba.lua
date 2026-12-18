@@ -326,13 +326,21 @@ P:NPC {
       lines = { { id = "d6_molthor_a", text = "Molthor is de Hand of Rastakhan, and I am his servitor, so on dis isle de Hand commands. But de Hand is soft with prisoners and slow with heads, and when de king reads my report he will know who did de work." } },
       choices = {
         { text = "You and Molthor don't agree much.", next = "d6_molthor2" },
-        { text = "I am Darkspear. The Zandalar are my elders too.", next = "d6_molthor2", when = { race = "Troll" } },
+        { text = "I am Darkspear. The Zandalar are my elders too.", next = "d6_molthor2_g", when = { race = "Troll" } },
         { text = "Let me ask you about something else, Exzhal.", next = "BACK" },
       },
     },
     d6_molthor2 = {
       lines = {
         { id = "d6_molthor2_a", text = "We agree dat Hakkar must fall, and dat is enough for an army. Molthor wants de outsiders to love us, and I want dem to fear us a little, and between de two of us dey come back with heads, so de king is served either way." },
+      },
+      choices = {
+        { text = "Then I'll earn it.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    d6_molthor2_g = {
+      lines = {
         { id = "d6_molthor2_troll", when = { race = "Troll" }, text = "Elders, yes, and elders expect respect, young Darkspear. Molthor would tell you dat your tribe is welcome here, and he would mean it, and I would tell you dat welcome is earned one priest's head at a time." },
       },
       choices = {
@@ -568,13 +576,21 @@ P:NPC {
       lines = { { id = "d6_fall_a", text = "It fell when its priests called up Hakkar and de god began to eat its own people. The Atal'ai who served him were driven out, and the tribes who were left could not forgive each other, so the empire broke into Skullsplitter, Bloodscalp and the rest, all fightin' over de stones." } },
       choices = {
         { text = "And the Darkspear?", next = "d6_fall2" },
-        { text = "My people were driven out in that breaking.", next = "d6_fall2", when = { race = "Troll" } },
+        { text = "My people were driven out in that breaking.", next = "d6_fall2_g", when = { race = "Troll" } },
         { text = "I have another question for you, Vinchaxa.", next = "BACK" },
       },
     },
     d6_fall2 = {
       lines = {
         { id = "d6_fall2_a", text = "Driven off by de bigger tribes, and dey went to de islands and found a new road with de orcs. Some of my people call dat shameful, and I call it wise, for de Darkspear are still alive and free, which is more dan de Gurubashi can say." },
+      },
+      choices = {
+        { text = "The Darkspear chose better.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    d6_fall2_g = {
+      lines = {
         { id = "d6_fall2_troll", when = { race = "Troll" }, text = "Driven out, yes, and you went to de islands and found de orcs, and you are still alive and free. De Gurubashi who stayed are now kneeling to Hakkar, so tell me, young Darkspear, which tribe chose better?" },
       },
       choices = {
@@ -698,13 +714,21 @@ P:NPC {
       choices = {
         { text = "You burn their bones? That's grim.", next = "w8_forge2" },
         { text = "Then the enemy forges your armor for you.", next = "w8_forge2" },
-        { text = "A paladin wonders if such steel is cursed.", next = "w8_forge2", when = { class = "PALADIN" } },
+        { text = "A paladin wonders if such steel is cursed.", next = "w8_forge2_g", when = { class = "PALADIN" } },
         { text = "I'd like to talk about something else, Jin'rokh.", next = "BACK" },
       },
     },
     w8_forge2 = {
       lines = {
         { id = "w8_forge2_a", text = "Grim is a soft word for war, and de Gurubashi used our gods first. Every breastplate from my forge has a little of Hakkar's stolen strength turned against him, and Jin'rokh likes dat very much." },
+      },
+      choices = {
+        { text = "Then forge me something worth wearing.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    w8_forge2_g = {
+      lines = {
         { id = "w8_forge2_pal", when = { class = "PALADIN" }, text = "Cursed to Hakkar, maybe, but not to you, Light-warrior. De mojo in my steel hates de Blood God more dan you do, and it will be glad to sit on your shoulders while you crack his priests." },
       },
       choices = {
@@ -724,13 +748,21 @@ P:NPC {
       lines = { { id = "d6_fought_a", text = "At the gates and a little past dem, with the first party Molthor sent. De Gurubashi berserkers do not stop when they should be dead, and that is the first lesson of dat city, so hit them twice and den once more." } },
       choices = {
         { text = "What should a warrior fear most in there?", next = "d6_fought2" },
-        { text = "I've fought Bloodscalp and Skullsplitter already.", next = "d6_fought2", when = { class = "WARRIOR" } },
+        { text = "I've fought Bloodscalp and Skullsplitter already.", next = "d6_fought2_g", when = { class = "WARRIOR" } },
         { text = "Let me ask you about something else, Jin'rokh.", next = "BACK" },
       },
     },
     d6_fought2 = {
       lines = {
         { id = "d6_fought2_a", text = "Bloodlord Mandokir, de Gurubashi's champion, who rides a great raptor named Ohgan. He watches de fight and picks one to kill, and when he kills, he grows stronger, so do not stand where he is looking." },
+      },
+      choices = {
+        { text = "What happens if he kills one of us?", next = "d6_fought3" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    d6_fought2_g = {
+      lines = {
         { id = "d6_fought2_war", when = { class = "WARRIOR" }, text = "Den you know dey are fast and dey are many, and dat is good. But in de city you meet Bloodlord Mandokir, who rides a great raptor named Ohgan and grows stronger with every kill, and he is not a jungle tribe; he is de whole empire's champion." },
       },
       choices = {

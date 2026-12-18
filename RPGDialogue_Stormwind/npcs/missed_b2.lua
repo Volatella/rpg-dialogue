@@ -201,7 +201,7 @@ P:NPC {
     d6_hard = {
       lines = { { id = "d6_hard_a", text = "Buttonholes, which sounds like nothing until you've done forty of them and Mistress Larson has unpicked thirty-nine. The stitches have to be tight and even and all the same size, and my hands get bored halfway round and start doing it wrong on their own." } },
       choices = {
-        { text = "I'm a tailor too. Why did she leave the fortieth?", next = "d6_hard2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor too. Why did she leave the fortieth?", next = "d6_hard2_g", when = { profession = "Tailoring" } },
         { text = "Why did she leave the fortieth?", next = "d6_hard2" },
         { text = "Let's leave buttonholes there.", next = "BACK" },
       },
@@ -209,6 +209,14 @@ P:NPC {
     d6_hard2 = {
       lines = {
         { id = "d6_hard2_a", text = "She said it was the only one that would survive a winter, and then she sewed it onto her own coat. I didn't know what to say, so I said nothing, and I've thought about it every day since, which is annoying." },
+      },
+      choices = {
+        { text = "She's proud of you, Thurman.", next = "d6_hard3" },
+        { text = "Ask me something else.", next = "BACK" },
+      },
+    },
+    d6_hard2_g = {
+      lines = {
         { id = "d6_hard2_tail", when = { profession = "Tailoring" }, text = "Does it? You're not just saying that, like my mother does? If someone who actually makes things says it gets better, then maybe I'll stop counting how many are left and start counting how many were good." },
       },
       choices = {

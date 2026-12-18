@@ -42,13 +42,21 @@ P:NPC {
       choices = {
         { text = "Could the Brotherhood build its own forge?", next = "w8_frg2" },
         { text = "Why risk coming down here to trade?", next = "w8_frg2" },
-        { text = "I'm a blacksmith. What makes Dark Iron fire different?", next = "w8_frg2", when = { profession = "Blacksmithing" } },
+        { text = "I'm a blacksmith. What makes Dark Iron fire different?", next = "w8_frg2_g", when = { profession = "Blacksmithing" } },
         { text = "I'd like to talk about something else, Lokhtos.", next = "BACK" },
       },
     },
     w8_frg2 = {
       lines = {
         { id = "w8_frg2_a", text = "We have one, up in the Searing Gorge, an' it burns well enough for most work. But the dark iron wants the deep fire, an' so we come down here tae trade, an' every Brother who does it knows he might no' climb back up." },
+      },
+      choices = {
+        { text = "I'll bring you what I find.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_frg2_g = {
+      lines = {
         { id = "w8_frg2_bs", when = { profession = "Blacksmithing" }, text = "It's fed from below, from the Firelord's own vein, an' it doesnae cool like a coal fire does. Bring me cores from his hall an' I'll show ye what a Brotherhood smith can do wi' that heat, if ye've the stomach tae learn it." },
       },
       choices = {
@@ -282,13 +290,21 @@ P:NPC {
       choices = {
         { text = "She's probably still there.", next = "w8_if2" },
         { text = "The forge still rings, Kharan.", next = "w8_if2" },
-        { text = "I drank at the Stonefire last month.", next = "w8_if2", when = { race = "Dwarf" } },
+        { text = "I drank at the Stonefire last month.", next = "w8_if2_g", when = { race = "Dwarf" } },
         { text = "I have another question for you, Kharan.", next = "BACK" },
       },
     },
     w8_if2 = {
       lines = {
         { id = "w8_if2_a", text = "If she is, tell her Kharan owes her the difference, an' he'll pay it in person one day. A dwarf can sit in a cell a long time on the thought o' one good mug, {g:lad|lass}, an' I've been sittin' on mine for a long while." },
+      },
+      choices = {
+        { text = "You'll drink there again.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_if2_g = {
+      lines = {
         { id = "w8_if2_dw", when = { race = "Dwarf" }, text = "Did ye now? Then ye've drunk my share an' I'll forgive ye for it, if ye get me back there tae drink yours. Tell me the forge still sounds the same, an' I'll believe ye." },
       },
       choices = {
@@ -457,13 +473,21 @@ P:NPC {
       choices = {
         { text = "Do the others in the cells drill with you?", next = "w8_str2" },
         { text = "That's real discipline, Marshal.", next = "BACK", reply = "It's all a man has in a cell, friend. Tobias drills with me when I shout through the wall, and that's discipline enough for two." },
-        { text = "I'm a warrior. Stormwind trains its soldiers well.", next = "w8_str2", when = { class = "WARRIOR" } },
+        { text = "I'm a warrior. Stormwind trains its soldiers well.", next = "w8_str2_g", when = { class = "WARRIOR" } },
         { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
     },
     w8_str2 = {
       lines = {
         { id = "w8_str2_a", text = "Tobias does, when I shout at him through the wall, and the orc Gor'shak keeps time by roaring, which I've come to find almost companionable. We are strange allies in this place, and I mean to bring every one of them out with me." },
+      },
+      choices = {
+        { text = "We'll bring them all out.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w8_str2_g = {
+      lines = {
         { id = "w8_str2_war", when = { class = "WARRIOR" }, text = "It does, and it shows on you. Stand beside me when that door opens, soldier, and we'll show the Dark Irons what a Stormwind shield wall looks like, even if it's only two shields wide." },
       },
       choices = {

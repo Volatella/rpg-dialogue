@@ -78,13 +78,21 @@ P:NPC {
       choices = {
         { text = "Will the hunter come back?", next = "w8_trbl2" },
         { text = "Poor beast.", next = "BACK", reply = "Poor beast indeed. I feed him as though his hunter will come back, because a beast knows when you've given up on its master." },
-        { text = "I'm a hunter. Would he come with me?", next = "w8_trbl2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. Would he come with me?", next = "w8_trbl2_g", when = { class = "HUNTER" } },
         { text = "I had something else on my mind, Hekkru.", next = "BACK" },
       },
     },
     w8_trbl2 = {
       lines = {
         { id = "w8_trbl2_a", text = "I've stopped expecting it, but I feed the wolf as though he will, because a beast knows when you've given up on its master. If nobody comes by the next new moon, I'll send him north with the riders to Kargath, where at least it's dry." },
+      },
+      choices = {
+        { text = "I hope his master returns.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_trbl2_g = {
+      lines = {
         { id = "w8_trbl2_hu", when = { class = "HUNTER" }, text = "He'd go with nobody, I think, not while he's still waiting. But sit by his pen a while, hunter, and talk to him, because he's lonely, and a beast that's lonely gets sick in this swamp." },
       },
       choices = {
@@ -427,13 +435,21 @@ P:NPC {
       choices = {
         { text = "Was it Greshka's doing?", next = "w8_odd2" },
         { text = "Some questions aren't worth asking.", next = "w8_odd2" },
-        { text = "I'm a tailor. Forty yards of silk is a fortune.", next = "w8_odd2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor. Forty yards of silk is a fortune.", next = "w8_odd2_g", when = { profession = "Tailoring" } },
         { text = "I'd like to talk about something else, Banalash.", next = "BACK" },
       },
     },
     w8_odd2 = {
       lines = {
         { id = "w8_odd2_a", text = "I don't name names, as I've said, but the ledger says the coin was warm and smelled of brimstone. A trader learns which questions cost money and which cost more than money, and I never ask the second kind." },
+      },
+      choices = {
+        { text = "I'll stay out of it.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    w8_odd2_g = {
+      lines = {
         { id = "w8_odd2_tl", when = { profession = "Tailoring" }, text = "It was, and I'd have charged double if I'd known what it was for. Next time a buyer wants silk by the forty yards, I'll send them to you, and you can find out what the purple was." },
       },
       choices = {
