@@ -260,7 +260,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the glade, and you came bearing harpy belts, I hope! My Sentinels speak of you as one of our own now." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Keep low and watch the branches, and don't expect me to watch them for you this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you return. Keep low and watch the branches, and don't expect me to watch them for you this time." },
     { id = "g_hello", text = "Keep low and watch the branches. The harpies like to drop on you from above." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the glade. Did you bring harpy belts, or only bruises?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Enchanted Glade") },
@@ -528,7 +528,7 @@ P:NPC {
       lines = {
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "There is a stillness on you that the living don't usually carry, child, the kind that comes from walking back from the spirit healer too many times. Elune is patient, but you should learn to be careful." },
         { id = "h_default", key = true,
-          text = "I am Laurna Morninglight, and I teach the priests of Elune who come down from Shadowglen. I'd rather be out on the roads with the Sentinels, but someone must train the next of us, and the Sisterhood chose me." },
+          text = "I am Laurna Morninglight, and I teach the priests of Elune who come down from Shadowglen. I'd rather be out on the roads with the Sentinels, but the Sisterhood chose me to train the next of us, and I do not refuse the Sisterhood." },
         { id = "h_favor", when = { questActive = TODO_QUEST("In Favor of Elune") },
           text = "Shanda sent you. Good; then you're ready for your first real work, and for the garments that go with it." },
         { id = "h_garments", tags = { "news" }, when = { questActive = TODO_QUEST("Garments of the Moon") },
@@ -664,7 +664,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good; you're the only one who'll listen when I talk about Syurna, and I've three new things to tell you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to laugh at me about Syurna, I'd rather you laughed somewhere else." },
     { id = "g_hello", text = "Ah, a visitor. Forgive me, I was thinking about Syurna, which I'm told I do too often." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Have you been to Darnassus? Did you see Syurna?" },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Have you been to Darnassus? Did you see Syurna?" },
     { id = "g_rose", when = { questDone = TODO_QUEST("The Apple Falls") },
       text = "You gave her the rose? What did she say? No, don't tell me, I can see it on your face, and it's all right." },
   },
@@ -975,7 +975,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, wonderful, sit down and tell me everything you've seen, and I'll find you a book to match it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, wonderful, it's you! Sit down and tell me everything you've seen, and I'll find you a book to match it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the library? Please don't touch the stacks, and if you're borrowing, I'll want it back exactly as you found it." },
     { id = "g_hello", text = "Oh, hello! Careful with that stack, it's in order, though I admit it doesn't look it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Have you been somewhere interesting? Tell me everything." },
@@ -1134,7 +1134,7 @@ P:NPC {
     feralas_stance = {
       lines = { { id = "fs_default", text = "Easy to say when it isn't your only copy. But you're right, I suppose, and Troyas will look after it, or I'll hear about it." } },
       choices = {
-        { text = "Knowledge shared grows; knowledge locked away just dies.", next = "BACK", reply = "You are right, though it still pains me to lend it. Troyas had better take good care of it.", fx = { align = { light = 1 } } },
+        { text = "Knowledge shared grows; knowledge locked away just dies.", next = "BACK", reply = "True, though it still pains me to lend it. Troyas had better take good care of it.", fx = { align = { light = 1 } } },
         { text = "Keep it safe. Borrowers rarely return things.", next = "BACK", reply = "Rarely indeed, and I will remind Troyas of that in every letter. Still, knowledge locked away does no one any good either.", fx = { align = { light = -1 } } },
       },
     },

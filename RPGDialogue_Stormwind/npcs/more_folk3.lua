@@ -286,7 +286,7 @@ P:NPC {
     guilt = {
       big = true,
       lines = {
-        { id = "guilt_1", text = "I've turned that one over, at night, more than ye'd think. I'll nae forge for a man I think a murderer, and I've sent a few from that door. But the orcs are nae coming with harsh words, {g:lad|lass}. Someone has to make the answer." },
+        { id = "guilt_1", text = "I've turned that one over, at night, more than ye'd think. I'll nae forge for a man I think a murderer, and I've sent a few from that door. But the orcs are nae coming with harsh words, {g:lad|lass}. An' I'd sooner the answer came off my anvil than some careless smith's." },
       },
       choices = {
         { text = "A sword in a defender's hand is a good work.", next = "BACK", reply = "Aye. That's the only reason I can sleep, and it's reason enough.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -580,10 +580,10 @@ P:NPC {
     third = "{name} met Sprite Jumpsprocket, a gnome journeyman engineer in Stormwind's Dwarven District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, with every finger still attached, which raises my retention rate to ninety-two percent, so welcome!" },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, splendid, it's you, with every finger still attached, which raises my retention rate to ninety-two percent, so welcome!" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Step around the blue wire, please, and keep your lesson as brief as possible." },
     { id = "g_default", text = "Hello, hello! Don't step on the blue wire, it's live, or it was a minute ago, and I haven't checked since." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back, and you've all your fingers! That's a ninety percent retention rate among my pupils this month." },
+    { id = "g_2", when = { metBefore = true }, text = "Hello again, and you've all your fingers! That's a ninety percent retention rate among my pupils this month." },
     { id = "g_3", when = { race = "Gnome" }, text = "Oh, a gnome! Come in, come in, mind the dwarf-sized step, and tell me which level you lived on." },
   },
   notice = {
@@ -1237,7 +1237,7 @@ P:NPC {
       },
       choices = {
         { text = "It's no shame to cheat death.", next = "BACK", reply = "None, and I've done it more times than I'll admit to Ulfir.", fx = { align = { honor = -1 } } },
-        { text = "Leaving my friends to take the blow sits ill.", next = "BACK", reply = "It should, and that's why ye get up quick. A hunter who plays dead and stays down isnae a hunter.", fx = { align = { honor = 1 } } },
+        { text = "Leaving my friends to take the blow sits ill.", next = "BACK", reply = "It should, so ye get up quick. A hunter who plays dead and stays down isnae a hunter.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1728,7 +1728,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. Your companions remember you fondly, and so, I find, do I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will tend your beasts, as is my duty, though I wonder if they would rather I kept them." },
     { id = "g_default", text = "Greetings. I can help you recover a lost companion, or keep one safe until you return." },
-    { id = "g_2", when = { metBefore = true }, text = "You are back. Your beasts knew your step before I did." },
+    { id = "g_2", when = { metBefore = true }, text = "So, you have come home to them. Your beasts knew your step before I did." },
     { id = "g_3", when = { class = "HUNTER" }, text = "Greetings, hunter. Bring your companion into the shade, and let me see how you have kept it." },
   },
   notice = {
@@ -2262,7 +2262,7 @@ P:NPC {
     rumors = { { id = "tp_rumors", text = "The Keep ordered a hundred white lilies and wouldn't say for whom. There's been no funeral cried, so I've kept them in water and wondered." } },
     background = { { id = "tp_background", text = "My mother grew roses for the old Cathedral, before the war. I saved her cuttings in a wet sack when the city fell, and every rose I sell comes down from those." } },
     advice = { { id = "tp_advice", text = "Cut the stems under water, at a slant. And tell them who the flowers are for, because I think it matters." } },
-    _none = { { id = "tp_none", text = "I'm afraid I wouldn't know. I spend my days with things that don't gossip." } },
+    _none = { { id = "tp_none", text = "That I wouldn't know. I spend my days with things that don't gossip." } },
   },
 }
 
@@ -3170,7 +3170,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_1", text = "Jenn Langston! Reese keeps the taps at the Pig and Whistle and Elly runs the floor. I run everywhere else. There are casks to order and bills to chase, and somebody has to tell the barracks when the good stout's come in." },
+        { id = "hello_1", text = "Jenn Langston! Reese keeps the taps at the Pig and Whistle and Elly runs the floor. I run everywhere else. There are casks to order and bills to chase, and the barracks would riot if I forgot to tell them when the good stout's come in." },
       },
       again = {
         { id = "hello_again1", text = "Was there more, then?" },
@@ -3505,7 +3505,7 @@ P:NPC {
     third = "{name} met Caledra Dawnbreeze, a high elf tracker waiting in the Petitioner's Chamber of Stormwind Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and I am still waiting, but it is good to see someone in this hall who understands." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friendly face. I am still waiting, but it is good to see someone in this hall who understands." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still here, I see. The line is behind me, and I have no wish to share my waiting with you." },
     { id = "g_default", text = "Good day. If you are waiting to be heard, the line begins behind me, and it has not moved since the spring." },
     { id = "g_2", when = { metBefore = true }, text = "You are back, and I am still here. You may draw your own conclusions about the court." },
@@ -4059,7 +4059,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Is there more, citizen? Say it plainly." },
-        { id = "hello_again2", text = "I'm listening, citizen." },
+        { id = "hello_again2", text = "Go on, citizen." },
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {

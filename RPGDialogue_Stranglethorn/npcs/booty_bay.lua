@@ -1529,7 +1529,7 @@ P:NPC {
   start = "hello",
   nodes = {
     prej = {
-      lines = { { id = "prej_default", text = "A problem? Pal, it's a whole ledger! Your people build a thing and then just tell everyone how it works, for free, and that's no way to run a market, and somebody has to say it." } },
+      lines = { { id = "prej_default", text = "A problem? Pal, it's a whole ledger! Your people build a thing and then just tell everyone how it works, for free, and that's no way to run a market, and I'll say it to anybody who stands still long enough." } },
       choices = {
         { text = "Sharing knowledge helps everyone. Your ledger's the problem.", next = "BACK", reply = "My ledger's the problem? Pal, my ledger's the only thing keepin' this town afloat! But fine, maybe your people share, and maybe I'll learn something.", fx = { align = { honor = 1 } } },
         { text = "A good secret's worth gold. I see your point.", next = "BACK", reply = "See? See? You get it, pal! A good secret's worth more than all the winches in Ratchet.", fx = { align = { honor = -1 } } },
@@ -1857,7 +1857,7 @@ P:NPC {
       },
     },
     bandages = {
-      lines = { { id = "bd_default", text = "Somebody has to sell the bandages, chum, so it might as well be somebody who knows where you're bleeding and what it'll cost." } },
+      lines = { { id = "bd_default", text = "Bandages sell themselves in this town, chum, but it helps to know where you're bleeding and what it'll cost." } },
       choices = { { text = "That's grim, Krazek.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     word_kurzen = {
@@ -2583,7 +2583,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Anyone with a warrant in Stormwind, which is a good third of the room on a busy night, and they all tip like they're buying silence, which they are. They behave themselves here because the Bruisers would throw them off the docks if they didn't, but they still won't sit with their backs to you." } },
       choices = {
         { text = "Wanted men belong in Stormwind's cells. I'll remember their faces.", next = "BACK", reply = "Not in my tavern, friend. Remember their faces all you like, so long as you don't act on them here.", fx = { align = { order = 1 } } },
-        { text = "Booty Bay isn't Stormwind. Let them drink in peace.", next = "BACK", reply = "Exactly, friend, and that's why they come here. Booty Bay's the best drink in the South Seas.", fx = { align = { order = -1 } } },
+        { text = "Booty Bay isn't Stormwind. Let them drink in peace.", next = "BACK", reply = "Exactly, friend, and they come here for it. Booty Bay's the best drink in the South Seas.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2787,7 +2787,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd trade almost anything, and having your demon stand there grinning at me makes that thought a good deal worse. Sprogger would chase it off with a ladle if he were here, and for once I think I'd let him." },
       },
       choices = {
-        { text = "Sprogger is right. Some prices are too high.", next = "BACK", reply = "Maybe he is, and that's why I haven't asked you yet. Some prices are too high, even for revenge.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Sprogger is right. Some prices are too high.", next = "BACK", reply = "Maybe he is. You'll notice I haven't asked you yet. Some prices are too high, even for revenge.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Vengeance is worth any price. I'll help.", next = "BACK", reply = "You'd do it? Friend, I'd almost be afraid of you. Almost.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -3174,7 +3174,7 @@ P:NPC {
       lines = {
         { id = "cf_default", text = "All right, all right, don't tell him! The truth is, it isn't the debt that scares me most; it's that if MacKinley dealt me a hand tomorrow I'd sit down and play it, and I know I would, and so does he." },
         { id = "cf_rogue", when = { class = "ROGUE" },
-          text = "Don't, please, I know your sort, you'd really do it! The truth is I'd play him again tomorrow if he dealt me in, and he knows it, and that's why he's never in any hurry to collect." },
+          text = "Don't, please, I know your sort, you'd really do it! The truth is I'd play him again tomorrow if he dealt me in, and he knows it, so he's never in any hurry to collect." },
       },
       choices = {
         { text = "Then stay away from the tables.", next = "BACK", fx = { affinity = 1 } },
@@ -3622,7 +3622,7 @@ P:NPC {
     },
     c_after_more = {
       lines = {
-        { id = "cam_default", text = "Give up? They'll find another fleet master by the end of the month, and he'll have a grudge and a beard just like the last one. That's why I keep watching the horizon, and why I'll be needing you again." },
+        { id = "cam_default", text = "Give up? They'll find another fleet master by the end of the month, and he'll have a grudge and a beard just like the last one. I'll be watching the horizon, and I'll be needing you again." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
@@ -3982,7 +3982,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Oh, the yellow fruit the gorillas fight over, and the bitter red berry the trolls chew before battle, which I'd only try once. Most of all I'd find the cask of port I lost, but no druid's told me which root grows into that." } },
       choices = {
-        { text = "Drink less and grieve less, Slim. The port's gone for good.", next = "BACK", reply = "Gone for good, aye, and that's why I drink, friend. Grieving's thirsty work.", fx = { align = { order = 1 } } },
+        { text = "Drink less and grieve less, Slim. The port's gone for good.", next = "BACK", reply = "Gone for good, aye, and so here's to it, friend. Grieving's thirsty work.", fx = { align = { order = 1 } } },
         { text = "A good drink is nature's gift. Enjoy it while you can.", next = "BACK", reply = "Now there's a druid after my own heart! Nature's gift, and I'll enjoy every drop.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -4210,7 +4210,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Raptor hide, cured slow and oiled twice, and a few trade secrets I'll be taking to my grave, unless somebody makes me a very good offer. Most leatherworkers rush the curing, and that's why their armor squeaks like a Bloodsail parrot." } },
+      lines = { { id = "xrogue_default", text = "Raptor hide, cured slow and oiled twice, and a few trade secrets I'll be taking to my grave, unless somebody makes me a very good offer. Most leatherworkers rush the curing, and you can hear it in their armor, which squeaks like a Bloodsail parrot." } },
       choices = {
         { text = "Good work deserves good pay. I'll pay your price.", next = "BACK", reply = "Good, pal, and the oil'll keep you quiet in the shadows. Honest money for honest work, that's rare in this town.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take the trick and skip the price.", next = "BACK", reply = "Nice try, pal, but the trick costs extra, and it's not for sale. Some secrets I'm takin' with me.", fx = { align = { order = -1 } } },
@@ -4334,7 +4334,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit down, I'll cook you somethin', because I'm a cook, well, I was, and I'm still good at it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you! Sit down, I'll cook you somethin', because I'm a cook, well, I was, and I'm still good at it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I'm busy cookin', or thinkin' about cookin', so I've no time for talk today, sorry." },
     { id = "g_cook", text = "You hungry? I can cook, I'm a cook. Well, I was a cook, on a ship, two ships actually." },
   },
@@ -4549,7 +4549,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It took one of our bosuns, who once held a gangplank against four Bloodsail by himself, and laid him out shaking for a fortnight. The fever doesn't care how hard you hit, pal, so get your medicine before you go swinging at trolls." } },
       choices = {
-        { text = "Strength isn't everything. A warrior should know their limits.", next = "BACK", reply = "You're right, buddy, and the fever proved it on him first. A warrior who knows his limits lives to fight again.", fx = { align = { order = 1 } } },
+        { text = "Strength isn't everything. A warrior should know their limits.", next = "BACK", reply = "Ain't that the truth, buddy, and the fever proved it on him first. A warrior who knows his limits lives to fight again.", fx = { align = { order = 1 } } },
         { text = "I'll fight through any fever. Pain's no reason to stop.", next = "BACK", reply = "Through any fever? Buddy, that's what the bosun said, and look where it got him. Lie down when the shakes come.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

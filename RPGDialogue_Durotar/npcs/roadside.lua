@@ -343,7 +343,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. Good. The Burning Blade at Skull Rock serve demons, and I'd like to see what your Light does to them." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You won't change Skull Rock with prayers, priest, but you can keep my scouts alive while they count the cultists, which is more use than most." },
         { id = "h_default", key = true,
-          text = "I'm Margoz, and I watch Skull Rock for the Horde. The Burning Blade have dug themselves into that cave like ticks, and someone has to count them." },
+          text = "I'm Margoz, and I watch Skull Rock for the Horde. The Burning Blade have dug themselves into that cave like ticks, and I have counted every one that went in or came out since the thaw." },
         { id = "h_op_demons", when = { opinion = { topic = "demons", stance = "useful" } },
           text = "You're the one going about saying demons are only tools. Every cultist in Skull Rock said the same thing once, so I'll keep one eye on you and one on the rock." },
         { id = "h_skull", when = { questActive = TODO_QUEST("Skull Rock") },

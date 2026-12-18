@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "The Crossroads needs people who hold the wall, no questions.", next = "BACK", reply = "Harder to find than you'd think, too. Your friend knew that, and so do you, it seems, so you're welcome on my wall.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Better to ride out and hunt them than wait at the wall.", next = "BACK", reply = "Ride out and you leave a gap behind you, and the Kolkar always find the gap. Hunt them if you like, but someone has to hold the wall while you're gone.", fx = { align = { order = -1 } } },
+        { text = "Better to ride out and hunt them than wait at the wall.", next = "BACK", reply = "Ride out and you leave a gap behind you, and the Kolkar always find the gap. Hunt them if you like, but I'll be the one holding the wall while you're gone, and I'll not thank you for it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Thork.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
         { id = "h_supplies", when = { questActive = TODO_QUEST("Supplies for the Crossroads") },
           text = "The raiders took our supplies. Bring back whatever you can find, because every crate is another week we hold." },
         { id = "h_mankrik", when = { heardLine = "mankrik.h_default" },
-          text = "So Mankrik told you his story. I'm sorry for his loss, but I won't send soldiers to die for a man who can't see past his anger. Someone has to say no." },
+          text = "So Mankrik told you his story. I'm sorry for his loss, but I won't send soldiers to die for a man who can't see past his anger. Saying no is the worst part of this post, and I say it anyway." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman at the Crossroads. Good, because the Barrens are dry as bone, and if you can find water where my scouts can't, you're worth three grunts on my wall." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid at the Crossroads. The Barrens are drying out faster every season, and if your kind can tell me why, you'll do more good than a dozen grunts on my wall." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Sharp eyes, I hope, hunter, because the Barrens is all open ground, and I need someone who can see the Kolkar coming before they reach my wall." },
@@ -349,7 +349,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still standing, and not a scratch I can see! I knew you were made of tougher stuff than most; the Barrens hasn't bested you yet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. I'd hoped the Barrens might teach you some manners, but I see it's been too busy to bother." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are you? I'd hoped the Barrens might teach you some manners, but I see it's been too busy to bother." },
     { id = "g_road", text = "You're new here. Good; the Barrens eats the timid, and you don't look timid to me. Now prove it." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back. Most do, the first few times, and then the Barrens gets serious." },
     { id = "g_away", when = { away = 14 }, text = "Well, look who's back after {away}! I had a bet going on whether the Barrens would keep you, and I've just lost it." },
@@ -542,7 +542,7 @@ P:NPC {
       },
     },
     hu_strider = {
-      lines = { { id = "hus_default", text = "Harmless until there are three hundred of them stripping the grass the kodo need and kicking over the caravans' water. The Barrens feeds everything on it or nothing, so somebody has to keep the count down, and plainstrider is good eating besides." } },
+      lines = { { id = "hus_default", text = "Harmless until there are three hundred of them stripping the grass the kodo need and kicking over the caravans' water. The Barrens feeds everything on it or nothing, so I keep the count down, and plainstrider is good eating besides." } },
       choices = {
         { text = "Keeping the balance is a hunter's duty.", next = "hunter", reply = "The tauren say it prettier than I do. Bring me the beaks.", fx = { align = { order = 1 } } },
         { text = "I hunt for meat and coin, not balance.", next = "hunter", reply = "Meat and coin will do. The balance gets kept anyway, and I'm not fussy about reasons.", fx = { align = { order = -1 } } },
@@ -639,7 +639,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. Few of them do once they learn what I'm asking. Sit, if you want, and watch the horizon with me a while." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've no word of Olgra or the pigs who took her, then move aside; I'm watching the road and you're in my way." },
     { id = "g_horizon", text = "Hm? Who are you? Stand aside, I'm watching the horizon, and if they come I want to see them first." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Did you see the pigs out there? Did you see any sign of her?" },
+    { id = "g_back", when = { metBefore = true }, text = "Well? Did you see the pigs out there? Did you see any sign of her?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Lost in Battle") }, text = "She's found, and I know where she lies now. It isn't enough, but it's something." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've stood on this wall every hour of it, because what else is there for me to do?" },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word is you made someone down there back off without lifting a weapon. I used to be able to do that, before I stopped caring who backed down." },
@@ -856,7 +856,7 @@ P:NPC {
     },
     wall_away = {
       lines = {
-        { id = "wa_default", text = "Leave me to it, if you're done. Someone has to watch for the pigs, and I'm the one with a reason to." },
+        { id = "wa_default", text = "Leave me to it, if you're done. I watch for the pigs now, and I have my own reasons for watching closely." },
       },
       choices = { { text = "...", next = "END" } },
     },

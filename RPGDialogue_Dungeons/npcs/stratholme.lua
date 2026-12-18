@@ -66,7 +66,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Aurius. I served the Silver Hand before Arthas broke it, and I came back to Stratholme because the man who rules its dead, Baron Rivendare, still sits on the throne of my city." },
-        { id = "h_paladin", when = { class = "PALADIN" }, text = "Light be with you. Aurius, once of the Silver Hand. I take it you are here for the same reason I am: someone must answer for this city." },
+        { id = "h_paladin", when = { class = "PALADIN" }, text = "Light be with you. Aurius, once of the Silver Hand. I take it you are here for the same reason I am: this city's dead are owed an answer." },
       },
       again = {
         { id = "h_again", text = "Whatever you must know, I'll tell you. Then go carefully." },
@@ -216,7 +216,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back for me! I'll never be able to thank you enough, and I'll never stop trying." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. I'm sorry, but I've been afraid so long that I hardly know whom to trust any more." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm sorry, but I've been afraid so long that I hardly know whom to trust any more." },
     { id = "g_default", text = "You're alive. Please tell me you're real, and not another of his tricks." },
     { id = "g_plea", when = { questActive = TODO_QUEST("Dead Man's Plea") }, text = "Anthion sent you? Then some part of him is still out there looking for me. Light bless him, I thought I'd never hear his name again." },
   },

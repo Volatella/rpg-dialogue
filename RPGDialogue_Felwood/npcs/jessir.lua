@@ -317,6 +317,6 @@ P:NPC {
     elune = { { id = "tp_elune", text = "I pray to Elune for Arko'narin every night, and for Trey, and a little for myself. She hasn't said no yet." } },
     satyrs = { { id = "tp_satyrs", text = "Shadow Hold is full of satyrs, and they took my friends. I'm not brave, but I'm not leaving them there." } },
     scourge = { { id = "tp_scourge", text = "Trey fought the dead in the human lands before he came here, and he doesn't talk about it. He only goes very quiet." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I can't think about much besides Jaedenar just now, Elune forgive me. Ask Greta Mosshoof at the sanctuary; she knows this forest far better than I do." } },
+    _none = { { id = "tp_none", text = "My thoughts won't leave Jaedenar just now, Elune forgive me. Ask Greta Mosshoof at the sanctuary; she knows this forest far better than I do." } },
   },
 }

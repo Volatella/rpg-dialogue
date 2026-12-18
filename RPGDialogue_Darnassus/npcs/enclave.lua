@@ -170,7 +170,7 @@ P:NPC {
     },
     dirt = {
       lines = {
-        { id = "di_default", text = "Moving it from there to here, and occasionally back again. The druids want the ground around the Enclave just so, and somebody has to do it, apparently forever." },
+        { id = "di_default", text = "Moving it from there to here, and occasionally back again. The druids want the ground around the Enclave just so, and I have been doing it so long that I have named the wheelbarrow." },
       },
       choices = {
         { text = "Honest work is nothing to be ashamed of.", next = "BACK", reply = "There, you see, and it is honest work done by a visionary, which makes it doubly honourable. I am glad you understand.", fx = { align = { order = 1 }, affinity = -1 } },
@@ -265,7 +265,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you wiped your boots. That puts you ahead of most of my students, so come in and say what you need." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "So you return, and you wiped your boots. That puts you ahead of most of my students, so come in and say what you need." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're standing in my light again. If there's something you want, say it; otherwise, step aside." },
     { id = "g_cold", text = "You're standing in my light. Was there something?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Young rogue. Wipe your boots; the last one tracked Ashenvale mud across my floor and swore he'd never been here." },
@@ -701,7 +701,7 @@ P:NPC {
         { id = "ba_default", text = "Take only what you need, and never kill for the pleasure of it. The forest feeds the hunter as long as the hunter remembers that she belongs to the forest, and not the other way around." },
       },
       choices = {
-        { text = "The wild should be left to itself.", next = "BACK", reply = "Left to itself, it would be in balance, yes, if it were not for us. That is why someone has to stand between.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The wild should be left to itself.", next = "BACK", reply = "Left to itself, it would be in balance, yes, if it were not for us. So a hunter stands between, and I would not trade the work.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Someone has to keep the wild in order.", next = "BACK", reply = "Order and balance are not the same thing, friend, and the druids still argue it. A hunter only keeps the scales from tipping.", fx = { align = { order = 1 } } },
         { text = "And those who break the balance on purpose?", next = "balance2" },
       },
@@ -997,7 +997,7 @@ P:NPC {
     },
     forms2 = {
       lines = {
-        { id = "fm2_default", text = "You're not the first, and that's why Mathrengyl tests the heart and not only the body. Come back to yourself every evening, even when it would be easier to stay four-footed, and you'll be fine." },
+        { id = "fm2_default", text = "You're not the first to ask. Mathrengyl tests the heart and not only the body for that very worry. Come back to yourself every evening, even when it would be easier to stay four-footed, and you'll be fine." },
       },
       choices = { { text = "I'll remember that. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
@@ -1158,7 +1158,7 @@ P:NPC {
     },
     ne_barrow = {
       lines = {
-        { id = "nbr_default", text = "Someone must walk the Emerald Dream and keep it whole, for it is the world as Cenarius dreamed it, before we spoiled it. Malfurion taught the first of us to sleep for centuries and wake when the waking world has need, and in the barrow dens beneath Moonglade and Hyjal they sleep still." },
+        { id = "nbr_default", text = "The sleepers of our order walk the Emerald Dream and guard it, for it is the world as Cenarius dreamed it, before we spoiled it. Malfurion taught the first of us to sleep for centuries and wake when the waking world has need, and in the barrow dens beneath Moonglade and Hyjal they sleep still." },
       },
       choices = {
         { text = "Would you take that sleep yourself?", next = "ne_barrow2" },

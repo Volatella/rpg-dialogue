@@ -111,7 +111,7 @@ P:NPC {
     },
 
     si7 = {
-      lines = { { id = "si_default", text = "Stormwind likes to know what's moving on its borders, and in the Plaguelands everything's moving. The Scourge, the Crusade, the Forsaken: somebody has to keep count, and the Dawn's too busy fighting to write it all down." } },
+      lines = { { id = "si_default", text = "Stormwind likes to know what's moving on its borders, and in the Plaguelands everything's moving. The Scourge, the Crusade, the Forsaken: I keep the count for the King, since the Dawn's too busy fighting to write it all down." } },
       choices = {
         { text = "Does Stormwind trust the Argent Dawn?", next = "si7_dawn" },
         { text = "I'd like to talk about something else.", next = "BACK" },

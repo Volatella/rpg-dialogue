@@ -366,7 +366,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know what's on the list and what isn't, and a fair amount about the isles. Ask quickly." } },
-    background = { { id = "tp_bg", text = "I was a ward-keeper's apprentice in Valanaar, and I watched the pylon by our house go dark. That's why I'm here, and that's all of it." } },
+    background = { { id = "tp_bg", text = "I was a ward-keeper's apprentice in Valanaar, and I watched the pylon by our house go dark. It brought me here, and there is no more to it than that." } },
     advice = { { id = "tp_ad", text = "Keep a list and cross things off it, because the world falls apart much slower when you do." } },
     two_orders = { { id = "tp_orders", text = "We sought the arcane and they sought the spirits who abandoned us, and now they sit with the Horde in Mulgore. That's the short version, and the long one is worse." } },
     _none = { { id = "tp_none", text = "That isn't on the list. Ask Kae'la; she reads everything that isn't." } },
@@ -552,6 +552,6 @@ P:NPC {
     background = { { id = "tp_bg", text = "A scholar of the High Order, and my grandmother's granddaughter. The rest I'm still reading about." } },
     advice = { { id = "tp_ad", text = "Learn where you come from before someone else tells you. They'll always tell it worse." } },
     highborne = { { id = "tp_hb", text = "Brilliant, proud, and very nearly the end of the world. I'm trying to decide how much of that I inherited." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's further from home than my books go." } },
+    _none = { { id = "tp_none", text = "That lies further from home than my books go." } },
   },
 }

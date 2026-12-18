@@ -460,7 +460,7 @@ P:NPC {
       },
       choices = {
         { text = "No. Living to fight again is wise.", next = "BACK", reply = "I needed to hear that, because I've been asking myself that every hour I've hung up here. The Earth Mother didn't make me to die in a field for nothing, and I'd like to prove it once I'm down.", fx = { align = { honor = -1 } } },
-        { text = "A tauren should face the beasts, whatever the odds.", next = "BACK", reply = "You're right, and I knew it when I started climbing, which is the worst part. When I'm on the ground again, I'll face them properly, though perhaps not all at once.", fx = { align = { honor = 1 } } },
+        { text = "A tauren should face the beasts, whatever the odds.", next = "BACK", reply = "True, and I knew it when I started climbing, which is the worst part. When I'm on the ground again, I'll face them properly, though perhaps not all at once.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -764,7 +764,7 @@ P:NPC {
     w5_drivers2 = {
       lines = { { id = "w5_drivers2_l", text = "I make them something small. A faint warmth in the bell's metal, a stone that glows a little at dusk. It does nothing against arrows. But Okamache says the drivers who carry them sit straighter and watch the hills, and perhaps that is worth more than any rune." } },
       choices = {
-        { text = "Tell them the truth. False comfort gets drivers killed.", next = "BACK", reply = "You are right, and I have told them. They buy the charms regardless, and I cannot decide whether that is wisdom or folly.", fx = { align = { honor = 1 } } },
+        { text = "Tell them the truth. False comfort gets drivers killed.", next = "BACK", reply = "So I believe, and I have told them. They buy the charms regardless, and I cannot decide whether that is wisdom or folly.", fx = { align = { honor = 1 } } },
         { text = "If it makes them braver, let them believe.", next = "BACK", reply = "I tell myself so on the nights the wind will not speak to me.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1150,7 +1150,7 @@ P:NPC {
       big = true,
       lines = { { id = "cs_default", text = "He does, and I've chewed on that for years. Some grunts call it wisdom, and some call it weakness. Which is it, to you?" } },
       choices = {
-        { text = "Wisdom. Endless war is how we got the demon blood.", next = "BACK", reply = "Hm. You speak like a shaman. Maybe you're right, and maybe that's why he's Warchief and I'm not.", fx = { align = { order = 1 } } },
+        { text = "Wisdom. Endless war is how we got the demon blood.", next = "BACK", reply = "Hm. You speak like a shaman. Thrall would say the same, and he carries the Doomhammer while I carry a spear, so I'll not argue.", fx = { align = { order = 1 } } },
         { text = "Weakness. The humans haven't earned peace.", next = "BACK", reply = "My blood boils at it too. But I follow the Warchief, so I'll keep my hammer for raptors.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

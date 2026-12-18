@@ -460,7 +460,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The birds have been preening since they heard your boots on the hill, and I'll admit I'm not far behind them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! The birds have been preening since they heard your boots on the hill, and I'll admit I'm not far behind them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The birds are fed and cross, and so am I, so tell me where you're bound and let's be done with it." },
     { id = "g_fly", text = "Need a ride? The birds are fed and cross, which is the best time to fly, since they'll get you there quicker just to be rid of you." },
     { id = "g_back", when = { metBefore = true }, text = "Landed well, did you? Good, because the birds talk about the bad ones." },
@@ -970,7 +970,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "Quieter, aye, and a sight shorter, which means you've got to be close enough to smell the Defias before you use it. I make bows so the militia lads never need to get that close." } },
       choices = {
         { text = "Close is where the work gets done, William.", next = "BACK", reply = "It might be, for your trade. I'll stick to keeping the lads at a distance.", fx = { align = { honor = -1 } } },
-        { text = "Distance is honest. The militia need bows.", next = "BACK", reply = "Exactly, and that's why I make them. Good to hear you agree.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Distance is honest. The militia need bows.", next = "BACK", reply = "Exactly, and I make every one of them to that principle. Good to hear you agree.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What's the best wood for a bow?", next = "best" },
       },
     },
@@ -1004,7 +1004,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "From the windbreaks the old farmers planted, mostly, and only the trees that are already dying, because I'll not fell a sound one when there are so few left. It makes for knotty staves, and I charge for the patience they take." } },
       choices = {
-        { text = "Only the dying trees. That's a fair bargain with the land.", next = "BACK", reply = "I'm glad someone sees it that way. The staves are knotty, but they're honest.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Only the dying trees. That's a fair bargain with the land.", next = "BACK", reply = "Good to hear someone sees it that way. The staves are knotty, but they're honest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Cut the sound ones. The militia needs bows now, not later.", next = "BACK", reply = "Now, then, and nothing left later, and then where are we? I'll keep to the dying ones.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

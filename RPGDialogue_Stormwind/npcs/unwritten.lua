@@ -537,7 +537,7 @@ P:NPC {
         { id = "h_again2", text = "Mind yer elbow, for that's Westfall under it an' I've only just sorted the flags." },
       },
       choices = {
-        { text = "A good map shows the truth, even when the news is bad.", next = "BACK", reply = "Aye, an' that's why I move the flags honestly, even when it pains me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good map shows the truth, even when the news is bad.", next = "BACK", reply = "Aye. I move the flags honestly, even when it pains me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Move the flags a wee bit to cheer the generals.", next = "BACK", reply = "An' send good soldiers tae die where the map lied? Nae, {g:lad|lass}, never.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What does the map show today?", next = "today" },
         { text = "A dwarf keeping a human kingdom's maps?", next = "dwarf" },
@@ -1446,7 +1446,7 @@ P:NPC {
         { id = "yswemmithuesmails3", text = "The tinkers say some gnomes are still below, turned strange by the radiation. I've half a mind to go back and look, but it would mean leaving the orphans without their sweets." },
       },
       choices = {
-        { text = "Go and look. You owe him that.", next = "BACK", reply = "You're right, I suppose. I'll ask the tinkers if there's a way to go safely.", fx = { align = { light = 1 } } },
+        { text = "Go and look. You owe him that.", next = "BACK", reply = "Maybe I do, at that. I'll ask the tinkers if there's a way to go safely.", fx = { align = { light = 1 } } },
         { text = "Stay. The orphans need you here.", next = "BACK", reply = "I tell myself the same. Thank you for saying it aloud.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

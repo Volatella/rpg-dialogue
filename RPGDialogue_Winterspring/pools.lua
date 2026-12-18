@@ -75,7 +75,7 @@ P:Pool {
     },
     cold_why = {
       lines = {
-        { id = "cw_default", text = "Business, pal, and plenty of it. Every trapper, miner and lost adventurer in Winterspring ends up here sooner or later, needing everything, and the Cartel sells them all of it. Somebody has to stand at the gate, even if his nose falls off doing it." },
+        { id = "cw_default", text = "Business, pal, and plenty of it. Every trapper, miner and lost adventurer in Winterspring ends up here sooner or later, needing everything, and the Cartel sells them all of it. The Cartel pays me to stand at the gate, and pays well, even if my nose falls off doing it." },
       },
       choices = {
         { text = "Money keeps you warm, I suppose.", next = "BACK", fx = { trait = { greedy = 1 } } },

@@ -467,7 +467,7 @@ P:NPC {
   topics = {
     great_forge = { { id = "tp_forge", text = "It never goes out, nae even at night. I've tried to see the bottom of it and singed my eyebrows off." } },
     background = { { id = "tp_bg", text = "I'm Rotgath Stonebeard's son, and I've been at the Great Forge since I could carry a coal scuttle." } },
-    _none = { { id = "tp_none", text = "I'm sorry, but I dinnae know, for I mostly know nails an' the hammers that drive them." } },
+    _none = { { id = "tp_none", text = "Ach, I dinnae know, for I mostly know nails an' the hammers that drive them." } },
   },
 }
 
@@ -1105,7 +1105,7 @@ P:NPC {
       choices = { { text = "I'll buy the boots first. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     dwarf = {
-      lines = { { id = "d_default", text = "So folk tell me, and usually while they're buyin' somethin'. We've mages and priests in Ironforge like any city, and now half of Gnomeregan besides, and somebody has to dress them who knows what a mountain winter is." } },
+      lines = { { id = "d_default", text = "So folk tell me, and usually while they're buyin' somethin'. We've mages and priests in Ironforge like any city, and now half of Gnomeregan besides, and they'd freeze in their pretty robes without a tailor who knows what a mountain winter is." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xi_maeva = {

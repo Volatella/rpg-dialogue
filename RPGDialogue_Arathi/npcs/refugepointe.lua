@@ -391,7 +391,7 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "Archmage Malin studied in Dalaran, like every mage worth the name, and he says it was the loveliest city in the north before Archimonde burned it. I hope to see it rebuilt someday, though I'd miss Skuerto's grumbling." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor are the greatest mages in the world, and I'm only an apprentice. Archmage Malin says I've potential, and I'm trying very hard to believe him." } },
     stromgarde = { { id = "tp_stromgarde", text = "Stromgarde was magnificent once, so Archmage Malin tells me, with libraries to rival Dalaran's. I'd like to see them, if the ogres haven't burned them yet." } },
-    _none = { { id = "tp_none", text = "I'm afraid that isn't in my notes. Skuerto might know, if you catch him in a good mood." } },
+    _none = { { id = "tp_none", text = "That isn't in my notes, sorry. Skuerto might know, if you catch him in a good mood." } },
   },
 }
 

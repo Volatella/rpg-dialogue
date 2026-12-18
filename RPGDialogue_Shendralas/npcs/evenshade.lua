@@ -519,7 +519,7 @@ P:NPC {
         { id = "ap_default", text = "You have seen what my Prince became, and what he feeds upon. I do not know whether to thank you or to mourn him, and I suspect I will do both before the night is out." },
       },
       choices = {
-        { text = "He doomed your people. Don't mourn him.", next = "BACK", reply = "You are right, and I know it, but I knew him when he was young and brilliant, and that boy is harder to stop mourning than the Prince.", fx = { align = { light = 1 } } },
+        { text = "He doomed your people. Don't mourn him.", next = "BACK", reply = "Your words are just, and I know it, but I knew him when he was young and brilliant, and that boy is harder to stop mourning than the Prince.", fx = { align = { light = 1 } } },
         { text = "Mourn him. He was still your Prince.", next = "BACK", reply = "I think I needed someone to say that aloud, because I could never have said it myself without feeling a traitor.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

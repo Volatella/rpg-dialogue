@@ -130,7 +130,7 @@ P:NPC {
         { id = "h_ticket_done", tags = { "news" }, when = { questDone = TODO_QUEST("Wine Shop Advert") },
           text = "So, you tried it? Don't tell me, I can see it on your face. That's the face of a customer for life, friend." },
         { id = "h_night", when = { timeOfDay = "night" },
-          text = "The square's quiet at this hour, so I'm shouting for the night watch. They never buy, but somebody has to keep the habit up." },
+          text = "The square's quiet at this hour, so I'm shouting for the night watch. They never buy, but my voice goes rusty if I rest it." },
         { id = "h_priest", when = { class = "PRIEST" },
           text = "The Cathedral's own, in my square! Wine and the Light have kept company a long time, and I'd hate to come between them." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
@@ -896,7 +896,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hear ye, hear ye, a true hero returns! Well met, friend, for I've news to share, and you're the first I wanted to tell." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've news from near and far, but I'll not be shouting your name up and down the street, I'm afraid." },
     { id = "g_news", text = "Well met, hero! I've news from near and far, and a throat that's ready to tell it." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Come for fresh news, or come to make some? Either suits me." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, good traveller! Come for fresh news, or come to make some? Either suits me." },
   },
 
   notice = {
@@ -928,7 +928,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Only when the Cathedral tells me to, and it's always a warning, though I've never had the subject of one stand at my elbow while I practised. Half the heroes back from Blackrock are your sort, between you and me, but I'd still rather you led your {pet} on before the crowd thinks I've summoned it for the show." },
       },
       choices = {
-        { text = "Then cry the warnings, Goodman. The city needs them.", next = "BACK", reply = "I will, friend, every one. Nobody tips for them, but somebody has to cry them.", fx = { align = { order = 1 } } },
+        { text = "Then cry the warnings, Goodman. The city needs them.", next = "BACK", reply = "I will, friend, every one. Nobody tips for them, but my father cried them before me, and I'll not be the one who stops.", fx = { align = { order = 1 } } },
         { text = "Cry my name with the heroes, Goodman.", next = "BACK", reply = "With pleasure, friend, once you've done something worth crying. Go on, then!", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Goodman?", next = "BACK" },
       },
@@ -983,7 +983,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "The refugees from Lordaeron keep coming, and the Cathedral's asking for help at the kitchens and the hospice, and nobody's crying it but me. Good news sells better, but someone has to shout the other kind too." } },
+      lines = { { id = "xapriest_default", text = "The refugees from Lordaeron keep coming, and the Cathedral's asking for help at the kitchens and the hospice, and nobody's crying it but me. Good news sells better, but bad news left unshouted only gets worse." } },
       choices = {
         { text = "Then I'll go to the kitchens. The refugees need us.", next = "BACK", reply = "Bless you, friend. The kitchens are just past the Cathedral steps.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Stormwind has enough hungry mouths of its own, Crier.", next = "BACK", reply = "Enough and more, friend, but the refugees are hungrier. I'll keep crying it.", fx = { align = { light = -1 } } },
@@ -1101,7 +1101,7 @@ P:NPC {
     believe = {
       lines = { { id = "b_default", text = "I believe every notice that comes with a seal on it, and I'm careful about the ones that don't. A crier who spreads rumours is no better than a gossip with a loud voice." } },
       choices = {
-        { text = "The crown's word is good enough for me.", next = "BACK", reply = "It's good enough for me too, friend. That's why I cry it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The crown's word is good enough for me.", next = "BACK", reply = "It's good enough for me too, friend. I cry it with a clear conscience.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A seal on a lie is still a lie.", next = "BACK", reply = "I'd not cry it, friend. A crier's only as good as his seals.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -670,7 +670,7 @@ P:NPC {
         { id = "q4_frostmane2_tr", when = { race = "Troll" }, text = "He'd food in his hands already, an' ye'll ken better than I do that a hunter wi' a full belly can wait. That's what frightens me about the Frostmane: they're no' mad beasts, they choose when tae come." },
       },
       choices = {
-        { text = "Then the village is right to keep watch.", next = "BACK", reply = "Aye, an' that's why I'm out here an' no' in Keeg's tavern." },
+        { text = "Then the village is right to keep watch.", next = "BACK", reply = "Aye, an' Keeg's tavern will have tae manage wi'out me till it's done." },
         { text = "Maybe they'd rather leave you alone.", next = "BACK", reply = "Maybe. I'll no' bet the village on it." },
       },
     },

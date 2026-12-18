@@ -917,7 +917,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Eat something, {class}, because I've watched healers faint on an empty stomach, and it's no way to save anybody." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Sit, eat, and don't tell me about your battles, because I've heard enough stories to last me." },
         { id = "h_default", text = "Stephen Ryback. I cook for the Pig and Whistle and teach anybody who wants to learn, which isn't many, because most folk would rather eat than learn to." },
-        { id = "h_back", when = { metBefore = true }, text = "You're back. Did the last lesson take, or did you burn it?" },
+        { id = "h_back", when = { metBefore = true }, text = "Back for seconds, are you? Did the last lesson take, or did you burn it?" },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've got quick hands, and a cook notices hands. If they're as quick with a knife on an onion, I could make something of you." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -1072,7 +1072,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The sensible ones do, and they wear leather straps on their mail, and leather grips on their swords, and leather boots on their feet. Half a warrior's kit comes through a tanner's hands, though nobody ever thanks us for it." } },
       choices = {
         { text = "Then thank you, Simon. Good leather has saved me before.", next = "BACK", reply = "You're welcome. That's the best thanks a tanner ever gets.", fx = { align = { honor = 1 } } },
-        { text = "Nobody thanks the tanner. That's the trade.", next = "BACK", reply = "No, they don't, and that's why I'm glad when someone does.", fx = { align = { honor = -1 } } },
+        { text = "Nobody thanks the tanner. That's the trade.", next = "BACK", reply = "No, they don't. Mind, if you ever feel like starting, I'll not stop you.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

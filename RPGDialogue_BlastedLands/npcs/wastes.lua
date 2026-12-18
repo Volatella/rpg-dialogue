@@ -91,7 +91,7 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "Someone must remember what was here before. Every root and stone tells me something. Bring me what you find, and I will tell you what it once was, before the Portal took it." } },
+      lines = { { id = "dt_default", text = "I remember what was here before, though few others do. Every root and stone tells me something. Bring me what you find, and I will tell you what it once was, before the Portal took it." } },
       choices = {
         { text = "Thank you. Let me ask something else.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -805,7 +805,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Patience, chiefly, because a basilisk can sit still for days and lose none of its sharpness, and I'd like to know how. If I can bottle that, a mage could study through the night without a single wandering thought." } },
       choices = {
         { text = "A mind should earn its sharpness, not drink it.", next = "BACK", reply = "A fair point, and my brother would scoff at it. But I've earned my sharpness the hard way, and I'd like a little help now.", fx = { align = { order = 1 } } },
-        { text = "Any shortcut to a sharper mind is worth taking.", next = "BACK", reply = "Exactly, and that's why I'm out here rather than in a library. The books in Dalaran never once offered to make me cleverer; they only asked me to be patient.", fx = { align = { order = -1 } } },
+        { text = "Any shortcut to a sharper mind is worth taking.", next = "BACK", reply = "Exactly. Give me a ravasaur's blood over a library any day. The books in Dalaran never once offered to make me cleverer; they only asked me to be patient.", fx = { align = { order = -1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },

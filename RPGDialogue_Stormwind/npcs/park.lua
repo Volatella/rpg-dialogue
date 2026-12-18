@@ -252,7 +252,7 @@ P:NPC {
       choices = { { text = "I'll settle for gardening. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     city = {
-      lines = { { id = "c_default", text = "The Alliance is a long word for a short friendship, and someone must stand in it and listen. The humans need to see that we're not ghosts in the trees, and I need to remember that walls aren't only prisons." } },
+      lines = { { id = "c_default", text = "The Alliance is a long word for a short friendship, and I have made it my work to stand in it and listen. The humans need to see that we're not ghosts in the trees, and I need to remember that walls aren't only prisons." } },
       choices = {
         { text = "Are you welcome here?", next = "city_welcome" },
         { text = "Let me take this in another direction.", next = "BACK" },

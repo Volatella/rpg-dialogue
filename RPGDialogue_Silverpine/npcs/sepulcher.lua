@@ -782,7 +782,7 @@ P:NPC {
         { text = "You knew the Weaver, Dalar? Tell me about him.", next = "dd_weaver", when = { questDone = TODO_QUEST("The Weaver") } },
       },
       again = {
-        { id = "h_again", text = "I'm glad of a mind to talk to, so don't waste it." },
+        { id = "h_again", text = "A mind to talk to is a rare thing here, so don't waste it." },
       },
     },
     mage = {
@@ -1017,7 +1017,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Very little, I'm afraid, because a watcher must go unnoticed and you could not go unnoticed in a fog. But someone has to deal with what my watchers find, and that, I suspect, is where you come in." } },
+      lines = { { id = "xwarcl_default", text = "Very little, I'm afraid, because a watcher must go unnoticed and you could not go unnoticed in a fog. But what my watchers find still needs dealing with, and that, I suspect, is where you come in." } },
       choices = {
         { text = "Then show me what they find, and I'll deal with it.", next = "BACK", reply = "Good. I'll send them out tonight, and you'll make a great deal of noise wherever they point.", fx = { align = { order = 1 } } },
         { text = "I find my own fights. I don't need your watchers.", next = "BACK", reply = "Then find them, and we'll see who finds them first.", fx = { align = { order = -1 } } },

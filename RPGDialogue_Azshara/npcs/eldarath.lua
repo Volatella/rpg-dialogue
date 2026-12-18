@@ -620,7 +620,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "Druid, eh? You'll be the one to ask, then: does it sting, wearing dragonscale when you can turn into a bear and grow your own hide?" },
       },
       again = { { id = "h_again", text = "I've a hide soaking, so make it quick." },
-                { id = "h_again2", text = "I'm listening, and so's the dragon whelp up on the ridge, probably." } },
+                { id = "h_again2", text = "Out with it, then; the dragon whelp up on the ridge is listening too, probably." } },
       choices = {
         { text = "Hunting dragons takes caution as much as courage.", next = "BACK", reply = "That's the best lesson I teach, and few learn it before their funeral.", fx = { align = { order = 1 } } },
         { text = "Fortune favors the reckless, not the careful.", next = "BACK", reply = "Fortune favors the reckless right into the dragon's mouth. I'll write your name down.", fx = { align = { order = -1 } } },

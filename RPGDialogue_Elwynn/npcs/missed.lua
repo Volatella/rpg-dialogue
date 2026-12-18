@@ -840,7 +840,7 @@ P:NPC {
       choices = { { text = "Stay well away from him. Something else.", next = "BACK" } },
     },
     friendly = {
-      lines = { { id = "f_default", text = "Somebody has to be, because Aaron's counting and Cameron's being grand and John's cross about his feet. If nobody waved, people would think we were a very strange lot of children." } },
+      lines = { { id = "f_default", text = "I'm the waver, because Aaron's counting and Cameron's being grand and John's cross about his feet. If nobody waved, people would think we were a very strange lot of children." } },
       choices = { { text = "Nobody could think that. Something else.", next = "BACK" } },
     },
     ysecret = {
@@ -1262,7 +1262,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! I dug up a real treasure in the cabbages, and you're the only one I'll show." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'm not playing with you today, and you have to stay out of the cabbages." },
     { id = "g_default", text = "Mind the cabbages! Well, mind the ones that are left, because I've had to move a few." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! I played at being you all week, and I beat four gnolls, but they were fence posts really." },
+    { id = "g_back", when = { metBefore = true }, text = "It's you again! I played at being you all week, and I beat four gnolls, but they were fence posts really." },
   },
   notice = {
     { id = "n_miner", cat = "kit", when = { profession = "Mining" },

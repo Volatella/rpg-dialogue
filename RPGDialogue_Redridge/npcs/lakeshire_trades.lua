@@ -115,7 +115,7 @@ P:NPC {
         { id = "h_cond", when = { race = "Dwarf" }, text = "A dwarf! Your kin taught mine to fly these beasts, so you'll find no complaints from me about Wildhammer manners." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "My birds will carry you, warrior, and I'll tell you now, from the air I've seen the Blackrock gathering near Stonewatch, and there's a lot of them." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You hunt, so you'll know a frightened animal when you see one, and you'll understand why my gryphons won't fly low over Stonewatch." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I'm glad to see a priest. I fly the wounded out, so I'd be grateful if you'd see to them before they go up." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, thank the Light. I fly the wounded out, so I'd be grateful if you'd see to them before they go up." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "My birds will carry you, plate and all, though they'll complain the whole way." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "My birds have gone still for you, druid, which they only do for folk who smell of the forest, so I'd say they like you." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "My gryphons don't love the smell of brimstone, and you're thick with it. Be gentle when you mount, and keep your hands out of their feathers." },
@@ -330,7 +330,7 @@ P:NPC {
     a2 = {
       lines = { { id = "a2_default", text = "I've started buying feathers off anyone who'll shoot me a bird, and I don't ask too closely where the bird came from. The watch doesn't complain about the colour." } },
       choices = {
-        { text = "Ask where they come from. Stolen feathers are still stolen.", next = "BACK", reply = "You're right, and I'll ask, though I'll not like the answers. The watch might complain after all.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Ask where they come from. Stolen feathers are still stolen.", next = "BACK", reply = "Fair enough, and I'll ask, though I'll not like the answers. The watch might complain after all.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The watch needs arrows. Take what you can get.", next = "BACK", reply = "I've been telling myself so every time I take a feather. Thank you for saying it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -453,7 +453,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Every shot sends the birds up and the deer running, so a hunter with a rifle gets one clean chance before the whole valley knows he's there. That's why the good ones learn to shoot once and shoot true, and I teach that with every gun I sell." } },
+      lines = { { id = "xdruid_default", text = "Every shot sends the birds up and the deer running, so a hunter with a rifle gets one clean chance before the whole valley knows he's there. The good ones learn to shoot once and shoot true, and I teach that with every gun I sell." } },
       choices = {
         { text = "One clean shot is the hunter's duty. I respect that.", next = "BACK", reply = "I'll teach it no other way. A good rifle should be respected.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fire as often as you like. The beasts will learn.", next = "BACK", reply = "They will, and they'll learn to run before you fire. One shot, friend, or none.", fx = { align = { honor = -1 } } },
@@ -521,6 +521,6 @@ P:NPC {
     thandol_span = { { id = "tp_thandol_span", text = "If the Dark Irons have knocked a hole in the Thandol Span, then my powder from Ironforge has to come the long way round. That's money and days, and the watch needs shot now." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "A goblin from Gadgetzan sold me a rifle once that fired backwards about as often as forwards. I keep it behind the counter as a warning to the curious." } },
     background = { { id = "tp_bg", text = "I learned the trade from a dwarf in Stormwind's Dwarven District, and I still owe him for the lessons." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's not a thing you can load or fire, so I wouldn't know." } },
+    _none = { { id = "tp_none", text = "If it's not a thing you can load or fire, I wouldn't know about it." } },
   },
 }

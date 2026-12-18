@@ -596,7 +596,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a soldier took a loaf and I let him, for he'd come back from Corin's Crossing with no company left. Nobody steals here, not really, they only take what they need, and I try to have enough." } },
       choices = {
-        { text = "Mercy before rules. You did right.", next = "BACK", reply = "I'm glad you think so. He sat in that corner and ate it without a word, and I'd do the same again, and I'd hope anyone would.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Mercy before rules. You did right.", next = "BACK", reply = "Bless you for saying so. He sat in that corner and ate it without a word, and I'd do the same again, and I'd hope anyone would.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let one take, and they all take. Be careful.", next = "BACK", reply = "I'll be careful, love, but I'd rather have empty shelves than hungry soldiers.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind, Jessica.", next = "BACK" },
       },

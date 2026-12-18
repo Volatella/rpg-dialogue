@@ -608,8 +608,8 @@ P:NPC {
 
   topics = {
     _none = { { id = "tp_none", text = "Couldn't say. Ask Sethman, he writes everything down." } },
-    kurzen = { { id = "tp_kurzen", text = "He changed, and men went into his compound and came out wrong. That's why we left." } },
-    doren = { { id = "tp_doren", text = "He never promises what he can't give. That's why we stay." } },
+    kurzen = { { id = "tp_kurzen", text = "He changed, and men went into his compound and came out wrong. We left after that." } },
+    doren = { { id = "tp_doren", text = "He never promises what he can't give, and a man can follow that." } },
     advice = { { id = "tp_ad", text = "Keep your powder dry and your boots on. The river leeches don't sleep." } },
   },
 }

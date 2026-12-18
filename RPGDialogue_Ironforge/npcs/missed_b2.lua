@@ -398,7 +398,7 @@ P:NPC {
     },
     w2_miss_friend = {
       lines = {
-        { id = "w2_miss_friend_l0", text = "No. That's why I practise. You'll forgive me if I don't talk about it further, and if I go back to counting spins." },
+        { id = "w2_miss_friend_l0", text = "No. I practise instead. I'd rather not talk about it further, if it's all the same, and I'll go back to counting spins." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

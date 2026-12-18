@@ -172,7 +172,7 @@ P:NPC {
       },
     },
     umi_laugh = {
-      lines = { { id = "ul_default", text = "Somebody has to keep her humble, darling, and it might as well be me. If she ever builds something that works, I'll be the first to clap, from a safe distance." } },
+      lines = { { id = "ul_default", text = "Keeping her humble is my favourite hobby, darling. If she ever builds something that works, I'll be the first to clap, from a safe distance." } },
       choices = {
         { text = "Mocking a friend's work isn't kind.", next = "BACK", reply = "Unkind? Darling, it's the kindest thing I do all day, because nobody else tells her the truth. She'd be insufferable without me.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Friends tease. She'll get you back.", next = "BACK", reply = "Oh, I know she will, darling, and I'll scream, and the whole town will laugh. That's what friends are for, isn't it?", fx = { affinity = 1, align = { honor = -1 } } },
@@ -691,7 +691,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Scourge took Darrowshire, I'm told, and my family with it. I don't know what happened to them, and I'm afraid to know." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme was a day's ride from home, and we used to go to market there. I can't imagine it as it is now, and I don't want to." } },
     everlook = { { id = "tp_everlook", text = "Everlook is the farthest I could get from Lordaeron without falling into the sea. It's cold here, but nobody asks about the plague." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Gregor might; he hears more than I do." } },
+    _none = { { id = "tp_none", text = "I couldn't say. Gregor might; he hears more than I do." } },
   },
 }
 
@@ -1336,7 +1336,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "Somebody has to stand at the end of the road, and the Horde needs a road to Everlook. The goblins keep the peace here, but a wind rider gets word back to Orgrimmar before the Alliance's birds reach Darnassus." } },
+      lines = { { id = "xhcast_default", text = "The Horde needs a road to Everlook, and I am the end of it. The goblins keep the peace here, but a wind rider gets word back to Orgrimmar before the Alliance's birds reach Darnassus." } },
       choices = {
         { text = "Then I'll honour that duty, and carry word if asked.", next = "BACK", reply = "A better Horde than half the ones I fly. Bring word to Orgrimmar as fast as the beast can carry you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Duty's for orcs, Yugrek. I fly where I please.", next = "BACK", reply = "You fly where my beasts take you, priest, and they go where they're told. Duty's what keeps you in the air.", fx = { align = { order = -1 } } },

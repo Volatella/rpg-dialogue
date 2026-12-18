@@ -380,7 +380,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Artorius, at your service, and they call me the Amiable, which I think is very kind of them. I walk the high road between the springs and Everlook and wish good morning to everyone I meet, for there is so little kindness in the world, and somebody must spread it about." },
+        { id = "h_default", key = true, text = "Artorius, at your service, and they call me the Amiable, which I think is very kind of them. I walk the high road between the springs and Everlook and wish good morning to everyone I meet, for there is so little kindness in the world, and I do so love to spread it about." },
         { id = "h_hunter_stave", when = { class = "HUNTER", questActive = TODO_QUEST("Stave of the Ancients") }, text = "You have been talking to trees, I think, old dead trees in Felwood who remember things they ought to have forgotten. Never mind, friend, never mind; let us be civil for a little while longer, since we are both so far from home." },
       },
       again = {

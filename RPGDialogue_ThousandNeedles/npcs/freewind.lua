@@ -810,7 +810,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, wonderful, I've been dying to tell you about the egg, and you're the only one who listens." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Earth Mother be thanked, it's you! I've been dying to tell you about the egg, and you're the only one who listens." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. I suppose you haven't seen an egg either, have you? No, of course not." },
     { id = "g_egg", text = "You haven't seen an egg, have you, a very large one? No? Ah, well, it was worth asking." },
     { id = "g_back", when = { metBefore = true }, text = "There you are! I've been waiting to tell somebody, anybody, really." },
@@ -1024,7 +1024,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If the spirits would only tell me which pinnacle, I'd stop asking travelers, though I'd probably keep asking anyway! The wind serpents nest high on the Needles, and the wind goes everywhere, so it must have passed the egg at some point." } },
       choices = {
-        { text = "The spirits deserve respect, not questions about eggs.", next = "BACK", reply = "You are right, and I know it, and I try to ask politely, but they never seem to answer an egg question.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The spirits deserve respect, not questions about eggs.", next = "BACK", reply = "True, true, and I try to ask politely, but they never seem to answer an egg question.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Ask them anyway. Curiosity is a gift from the Earth Mother too.", next = "BACK", reply = "Very well, I will ask, and if the wind laughs at me, I will write that down too, because it might be important.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

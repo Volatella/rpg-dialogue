@@ -468,7 +468,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "A hedger and ditcher outside the capital, with a wife who baked. Then the plague, and now this." } },
     advice = { { id = "tp_ad", text = "Keep hold of the people you love, whatever shape they're in. That's all I know." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I wouldn't know about things like that. I only know the Trade Quarter floor, and it's cold." } },
+    _none = { { id = "tp_none", text = "Oh, I wouldn't know about things like that. I only know the Trade Quarter floor, and it's cold." } },
   },
 }
 

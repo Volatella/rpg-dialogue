@@ -43,7 +43,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "We do, for the Hinterlands are wild an' we mean tae keep them that way. Ironforge would have tunnels under every hill if it could, an' a Wildhammer wants sky an' trees over his head; that's why we left in the first place." } },
+      lines = { { id = "xdruid_default", text = "We do, for the Hinterlands are wild an' we mean tae keep them that way. Ironforge would have tunnels under every hill if it could, an' a Wildhammer wants sky an' trees over his head, so we packed up an' left long ago." } },
       choices = {
         { text = "Then keep Ironforge out. The Hinterlands should stay wild.", next = "BACK", reply = "Aye, an' we will, as long as there's a Wildhammer wi' a hammer tae throw. The sky's no' for tunnellin'.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Ironforge is kin. Work with them, not against them.", next = "BACK", reply = "Kin, aye, an' I'll no' say otherwise in front o' strangers. But kin can still keep their shovels off our hills.", fx = { align = { order = 1 } } },

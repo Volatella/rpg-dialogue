@@ -61,7 +61,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Tide's turning, and I want my lines out before it does." },
-        { id = "h_again2", text = "I'm listening. Fish won't mind." },
+        { id = "h_again2", text = "Go on, then. Fish won't mind." },
         { id = "h_again_warlock", when = { class = "WARLOCK" }, text = "Something else? Quickly, if you please, and keep your hands where I can see them." },
       },
       choices = {

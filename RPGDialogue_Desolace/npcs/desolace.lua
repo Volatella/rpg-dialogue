@@ -540,7 +540,7 @@ P:NPC {
         { id = "xcl_mara_default", text = "Zaetar's spirit is free, then, after all those ages bound in the stone beside the one who loved him. My sisters and I have watched over that place since we came down from Stonetalon, and I will tell you plainly that I did not expect to see the day the Circle could set down that grief." },
       },
       choices = {
-        { text = "The Circle should guard Maraudon now, so nothing takes her place.", next = "BACK", reply = "You are right, and I have already asked Moonglade to send keepers, though they are slow to answer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Circle should guard Maraudon now, so nothing takes her place.", next = "BACK", reply = "Agreed, and I have already asked Moonglade to send keepers, though they are slow to answer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the place be. The Circle can't wall off every cave.", next = "BACK", reply = "Perhaps not, but this one held a princess of the earth, and I would not leave it empty for long.", fx = { align = { order = -1 } } },
         { text = "What becomes of the centaur, now that she's gone?", next = "xcl_mara2" },
       },
@@ -1528,7 +1528,7 @@ P:NPC {
     },
     tk_po_save = {
       lines = {
-        { id = "tkps_default", text = "The Warchief thinks so too, and that's why he sent a soldier and not an executioner. If one of them ever walks down out of those hills with his weapon reversed, I'll give him water and hear him out. None has yet." },
+        { id = "tkps_default", text = "The Warchief thinks so too; he sent a soldier, not an executioner. If one of them ever walks down out of those hills with his weapon reversed, I'll give him water and hear him out. None has yet." },
       },
       choices = {
         { text = "Maybe one will.", next = "BACK", fx = { affinity = 1 } },
@@ -1738,7 +1738,7 @@ P:NPC {
     burning_blade = { { id = "tp_blade", text = "The Blade are orcs who still kneel to the old fire. In Durotar they hide in caves and here they hide behind satyrs, but I find them either way.", next = "blade" } },
     background = { { id = "tp_ba", text = "I'm a soldier sent by Keldran to clear demons out of Desolace. I'll tell you more about myself when the job is done, which means not soon." } },
     advice = { { id = "tp_ad", text = "Hit a satyr before it speaks. Whatever it says, you'll wish you hadn't heard it." } },
-    burning_legion = { { id = "tp_burning_legion", text = "The Burning Blade still sell themselves to demons, after everything the Legion did to our people. I hunt them because someone must answer for that shame." } },
+    burning_legion = { { id = "tp_burning_legion", text = "The Burning Blade still sell themselves to demons, after everything the Legion did to our people. Their shame is ours too, and I will not wear it quietly, so I hunt them." } },
     thrall = { { id = "tp_thrall", text = "The Warchief broke the demon blood's hold on us and gave us back our souls. Every Burning Blade warlock spits on that gift, and every one I kill spits a little less." } },
     satyrs = { { id = "tp_satyrs", text = "The satyrs of Desolace serve the same masters as the Burning Blade, and they fight like cornered rats. I do not care what they were before." } },
     centaur = { { id = "tp_centaur", text = "The centaur clans fight each other more than they fight us, and I am content to let them. My blade is for demon-lovers first." } },
@@ -1797,7 +1797,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you look well! Sit down, friend, the fish are biting and I've saved you a good spot." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and looking well! Sit down, friend, the fish are biting and I've saved you a good spot." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Sit if you must, but please don't scare the fish; they're the only good company out here." },
     { id = "g_post", text = "Desolace isn't such a bad place, once you stop expecting the Earth Mother to grow anything in it. Sit down." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome home, little one! Are the centaur still out there? They always are." },

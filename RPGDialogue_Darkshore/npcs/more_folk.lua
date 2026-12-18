@@ -459,7 +459,7 @@ P:NPC {
       },
       choices = {
         { text = "Go. The world won't wait for you any longer.", next = "BACK", reply = "You said it better than I ever have. Perhaps the next boat, then, if Kyndri will mind my stall.", fx = { align = { order = -1 } } },
-        { text = "Your elders remember the Sundering. Listen to them.", next = "BACK", reply = "I do listen, I promise, but they remember the Sundering so hard there's no room left for anything else. Somebody has to remember Stormwind.", fx = { align = { order = 1 } } },
+        { text = "Your elders remember the Sundering. Listen to them.", next = "BACK", reply = "I do listen, I promise, but they remember the Sundering so hard there's no room left for anything else. I mean to be the one who remembers Stormwind.", fx = { align = { order = 1 } } },
         { text = "What would you see first?", next = "sail_first" },
       },
     },
@@ -879,10 +879,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Splendid, splendid, I've seventeen new readings and three of them are completely impossible, so come and help me make sense of them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! Splendid, splendid, I've seventeen new readings and three of them are completely impossible, so come and help me make sense of them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Mind the buzzboxes, please, because the last time you were here, two of them stopped humming altogether." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Buzzbox 525") } }, text = "Oh! Hello, hello, you're just the right height, I mean the right sort, for a field assistant. Have you got a minute and a strong stomach?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Splendid. Did the buzzbox hum at you, or click? It matters enormously which." },
+    { id = "g_back", when = { metBefore = true }, text = "Aha, there you are! Did the buzzbox hum at you, or click? It matters enormously which." },
     { id = "g_active", when = { questActive = TODO_QUEST("Buzzbox 827") }, text = "Six crawler legs into Buzzbox 827, on the shore south of the dock. Press the green stud, not the red. Definitely not the red." },
     { id = "g_done", when = { questDone = TODO_QUEST("Buzzbox 525") }, text = "Four boxes, four samples, and all the transmissions came through with only eleven percent static! That is a personal best." },
   },
@@ -2344,7 +2344,7 @@ P:NPC {
         { id = "dyes_default", text = "The plain ones, from bark and shore-moss, yes. The fine colours are Shaldyn's, and I would not presume. She makes a silver from a flower that grows at Ameth'Aran, and she can no longer gather it for the spirits there. I have been keeping my last jar of it against the day she asks." },
       },
       choices = {
-        { text = "Give it to her now. Don't wait to be asked.", next = "BACK", reply = "You are right. I have been saving it like a miser, and for whom? I shall take it to her this evening.", fx = { align = { light = 1 } } },
+        { text = "Give it to her now. Don't wait to be asked.", next = "BACK", reply = "Yes. I have been saving it like a miser, and for whom? I shall take it to her this evening.", fx = { align = { light = 1 } } },
         { text = "Hold it. Scarce things should be kept.", next = "BACK", reply = "That was my thought. Though each day I keep it, I feel a little less sure.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2418,7 +2418,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you have a companion, let it come forward. I will see to it. Not to you." },
     { id = "g_hello", text = "Welcome. If you have a companion with you, let it come forward on its own; I like to be introduced properly." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Hello, {pet}. You have had a long walk, I can see it in how you stand. Come and have some water." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Your companion has been well, and has eaten better than you have, I would guess." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome again. Your companion has been well, and has eaten better than you have, I would guess." },
   },
 
   notice = {

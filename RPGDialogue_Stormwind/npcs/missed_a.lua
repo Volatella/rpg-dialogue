@@ -561,7 +561,7 @@ P:NPC {
     },
     x_danath3 = {
       lines = {
-        { id = "x_danath3_l0", text = "Enough that I stopped learning their names, and that's the part I'm least proud of. Aedis remembers every one, and that's why I let him do the talking." },
+        { id = "x_danath3_l0", text = "Enough that I stopped learning their names, and that's the part I'm least proud of. Aedis remembers every one, so I let him do the talking." },
       },
       choices = {
         { text = "He remembers for both of you. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -819,10 +819,10 @@ P:NPC {
     third = "{name} met Geoff, one of Miss Danna's pupils, who would rather be a knight.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Tell me what you fought this time, and don't leave out the blood." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you again! Tell me what you fought this time, and don't leave out the blood." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I don't want to hold your weapon any more, so you can keep walking." },
     { id = "g_default", text = "Hey! Is that a real weapon? Can I hold it? Miss Danna's not looking." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Did you fight anything since I saw you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, hero! Did you fight anything since I saw you?" },
   },
   notice = {
     { id = "n_knight", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },

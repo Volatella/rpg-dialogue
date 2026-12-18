@@ -652,7 +652,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come, friend, sit. I saved some melon juice for you, and the bread is fresh." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bread and water. Pay, please, and go." },
     { id = "g_default", text = "Come, eat something. The forest is long and the road is longer, and neither of them feeds you." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and thinner, I think. Sit, little one, and eat." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, little one, you have come back thinner, I think. Sit, and eat." },
   },
   notice = {
     { id = "n_hunger", cat = "hunger", when = { durability = { max = 0.25 } },
@@ -1458,7 +1458,7 @@ P:NPC {
         { id = "ravenwind_flames_default", text = "They are not fire as a hearth knows it. Each is a small working of the builders' craft, bound to its stone, and the Stave of Equinex was made to gather them, as a key is made for one lock." },
       },
       choices = {
-        { text = "So someone must walk through the harpies to fetch it.", next = "ravenwind_walk", reply = "Someone must, and I am a poor hand with a bow. I do not ask it lightly of anyone." },
+        { text = "So someone must walk through the harpies to fetch it.", next = "ravenwind_walk", reply = "It is the only road, and I am a poor hand with a bow. I do not ask it lightly of anyone." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1547,7 +1547,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Scholar Runethorn. For ten years I have followed the trail of Telmius Dreamseeker, an elf who fled the fall of his homeland with relics older than he was, and that trail ends somewhere in the ruins the ogres call Dire Maul." },
-        { id = "hello_2", when = { questBefore = TODO_QUEST("Elven Legends") }, text = "I believe that Telmius sought refuge in Eldre'Thalas, among the Highborne who lingered there. Someone must go into those halls and find what became of him, and the ogres will not let a scholar past the door." },
+        { id = "hello_2", when = { questBefore = TODO_QUEST("Elven Legends") }, text = "I believe that Telmius sought refuge in Eldre'Thalas, among the Highborne who lingered there. I would give a great deal to know what became of him in those halls, but the ogres will not let a scholar past the door." },
         { id = "hello_3", when = { questActive = TODO_QUEST("Elven Legends") }, text = "Search the halls for any sign of him: a journal, a pack, his bones if it comes to that. I need to know where the trail ends, even if the ending is a poor one." },
         { id = "hello_4", when = { questDone = TODO_QUEST("Elven Legends") }, text = "His remains, and nothing of what he carried. Then somebody reached him before we did, and I have a new question to lose ten years over." },
       },
@@ -2280,7 +2280,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_default", key = true, text = "I am Mardrack, and I bake for the stronghold. The Sentinels would live on dried fruit and duty if they were left to themselves, and so somebody must see that they eat a proper meal." },
+        { id = "hello_default", key = true, text = "I am Mardrack, and I bake for the stronghold. The Sentinels would live on dried fruit and duty if they were left to themselves, and I've no intention of watching them waste away on it." },
         { id = "hello_2", when = { race = "NightElf" }, text = "Ishnu-alah, {g:brother|sister}. I bake with rice flour and moonberries, in the old way, and it will taste of home to you." },
       },
       again = {
@@ -2485,7 +2485,7 @@ P:NPC {
     mojache_ogres = {
       lines = { { id = "mojache_ogres_d", text = "The Gordunni come out of the hills to the north and west, and they are bolder every season since they took the outer courts of the old elven city. Krueg sends the young ones after their camps, and some of them bring back ogre hide, which is thick and foul and very nearly unworkable." } },
       choices = {
-        { text = "Very nearly is not quite never.", next = "BACK", reply = "You are right, and you know your leather. I have made a belt of it once, and I will not make another." },
+        { text = "Very nearly is not quite never.", next = "BACK", reply = "Well said, and you know your leather. I have made a belt of it once, and I will not make another." },
         { text = "Let us speak of other things.", next = "BACK" },
       },
     },
@@ -2606,7 +2606,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Earth Mother's blessings, you've come back. I've a bow set aside, the best I've made this season." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows left, rifles right. Buy or don't." },
     { id = "g_default", text = "Bows on the left, rifles on the right. The arrows are fresh, and the powder is dry, which was not easy." },
-    { id = "g_2", when = { metBefore = true }, text = "You are back. Did the string hold? Good; I thought that it would." },
+    { id = "g_2", when = { metBefore = true }, text = "Ah, you return. Did the string hold? Good; I thought that it would." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "HUNTER" },

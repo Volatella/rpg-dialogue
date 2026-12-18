@@ -53,7 +53,7 @@ P:NPC {
     },
     x3_work = {
       lines = {
-        { id = "x3_work_1", text = "I keep my father's accounts, since he pays strangers to do his killing and someone must see the coin goes where it ought. Renee lets us keep the back table in exchange for my reckoning her ledgers too, and I'm better at sums now than I ever was alive, perhaps because nothing distracts me." },
+        { id = "x3_work_1", text = "I keep my father's accounts, since he pays strangers to do his killing and I like to see the coin goes where it ought. Renee lets us keep the back table in exchange for my reckoning her ledgers too, and I'm better at sums now than I ever was alive, perhaps because nothing distracts me." },
       },
       choices = {
         { text = "Do the accounts ever trouble you?", next = "x3_work2" },
@@ -450,7 +450,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am the caretaker here, and this crypt is in my care. You were the Lich King's once, as every corpse in these Glades was, but His grip on you is broken, and whatever the living think of you, you can choose your road, which no ghoul ever will." },
         { id = "h_living", when = { race = { "Orc", "Troll", "Tauren" } },
-          text = "One of the living, walking among our graves. You'll forgive me if I don't ask whose dead you've come to see." },
+          text = "One of the living, walking among our graves. I'll not ask whose dead you've come to see; I'd rather not know." },
       },
       again = {
         { id = "h_again", text = "The ground is quiet for once, so the caretaker can talk." },
@@ -501,7 +501,7 @@ P:NPC {
     others = {
       lines = { { id = "o_default", text = "Undertaker Mordo stitches up what the earth gives back, and Shadow Priest Sarvis tells the newly risen what they are. The Shadow Grave beside me is busier than my crypt, and I'm content to let it be." } },
       choices = {
-        { text = "You don't mind being left out?", next = "BACK", reply = "Somebody has to stand still while everyone else is busy. I find I'm good at it." },
+        { text = "You don't mind being left out?", next = "BACK", reply = "Standing still while everyone else is busy suits me. I find I'm good at it." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they go quietly?", next = "d2_wander2" },
-        { text = "That's kinder work than I'd expect from you.", next = "BACK", reply = "Somebody has to walk them out, and they don't argue with me. The ones from Agamand are the worst." },
+        { text = "That's kinder work than I'd expect from you.", next = "BACK", reply = "I walk them out because they don't argue with me. The ones from Agamand are the worst." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1012,7 +1012,7 @@ P:NPC {
     view2 = {
       lines = { { id = "v2_default", text = "The newly risen, mostly, blinking and holding their jaws on with one hand. Now and then a darkhound follows one in from the fields, and once a Scarlet scout rode right up to the first houses before Linnea put an arrow through his horse." } },
       choices = {
-        { text = "And what did you do?", next = "BACK", reply = "I shouted, and I shouted very well. Somebody has to raise the alarm, and it may as well be the one who was already looking that way." },
+        { text = "And what did you do?", next = "BACK", reply = "I shouted, and I shouted very well. Raising the alarm is a talent, and I happened to be looking the right way." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3095,7 +3095,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "On the shore again, are you? Mind your shadow on the water, and stay on your own side, if you please." },
     { id = "g_default", text = "Mind your shadow on the water, friend. Come round this side and I'll gladly talk." },
     { id = "g_fisher", when = { profession = "Fishing" }, text = "There's a rod on your back that's seen some water. Sit down and tell me what they're biting on where you come from." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. They've been rising since first light, so you've picked a good day for it." },
+    { id = "g_back", when = { metBefore = true }, text = "Another visit, then. They've been rising since first light, so you've picked a good day for it." },
     { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: Fishing") }, text = "Somebody's told you that a camp wants a fisherman, have they? They're right, and I'll show you why, if you can sit quiet a while." },
   },
 
@@ -3981,7 +3981,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Flying again, are we? Bags checked, weapons checked, and no complaints, because I'm not filing another one on your account." },
     { id = "g_default", text = "Grom'gol Base Camp, Stranglethorn Vale, this side of the tower, friend. Check your bags, check your weapons, and check 'em again, 'cause I don't turn the ship around for a forgotten sword." },
     { id = "g_green", when = { maxLevel = 25 }, text = "Whoa, whoa, hold up, pal. You know where this ship goes, right? I'm askin' because I got a clipboard full of folks who didn't, and none of 'em filed a complaint, if ya take my meanin'." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back from the jungle in one piece! I'm markin' that down, friend, it does wonders for my figures." },
+    { id = "g_back", when = { metBefore = true }, text = "Whaddaya know, back from the jungle in one piece! I'm markin' that down, friend, it does wonders for my figures." },
   },
 
   notice = {

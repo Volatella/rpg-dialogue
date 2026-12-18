@@ -80,7 +80,7 @@ P:NPC {
       },
     },
     curly_why = {
-      lines = { { id = "cw_default", text = "Somebody has to hold the other end of the saw, and nobody else will. He'd do the same for me." } },
+      lines = { { id = "cw_default", text = "I hold the other end of the saw because he asked, and he's never asked anyone else. He'd do the same for me." } },
       choices = { { text = "That's a good reason.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     raids = {
@@ -207,7 +207,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit it's good to see you. Pick up a saw if you like; I'll even pay you for it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who it is, and I'll admit it's good to see you. Pick up a saw if you like; I'll even pay you for it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the mill? I've timber stacked to the eaves and no time for idle hands, so either work or move along." },
     { id = "g_default", text = "If you're buying timber, talk. If you're just standing around, there's an axe over there." },
     { id = "g_back", when = { metBefore = true }, text = "Standing about again, eh? Pick up a saw or pick a direction." },
@@ -389,7 +389,7 @@ P:NPC {
         { id = "xdr_default", text = "When I can, and I can't often. Farholde needs walls more than the glades need saplings, and I'll plant when the war's done, if anyone ever tells me when that is." },
       },
       choices = {
-        { text = "Plant now. The glades won't wait for peace.", next = "BACK", reply = "You're right, and I know it. I'll plant a few saplings this spring, whatever the keep says.", fx = { align = { light = 1 } } },
+        { text = "Plant now. The glades won't wait for peace.", next = "BACK", reply = "Aye, I know it. I'll plant a few saplings this spring, whatever the keep says.", fx = { align = { light = 1 } } },
         { text = "Walls first. Saplings can wait.", next = "BACK", reply = "Right, and Farholde agrees. The glades can wait a season.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -190,7 +190,7 @@ P:NPC {
     third = "{name} met Frostwolf Ambassador Rokhstrom, who recruits in Orgrimmar for the Frostwolf clan's war in Alterac Valley.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and I am glad to see you. The Frostwolves remember who answers the call, {class}, and I have told them your name." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, and well met again. The Frostwolves remember who answers the call, {class}, and I have told them your name." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are still here, I see. The Frostwolves have need of fighters, not loiterers, so either go to Alterac or step out of my way." },
     { id = "g_default", text = "Hold a moment, {class}. The Frostwolf clan has need of fighters, and you look as though you could stand a little cold." },
     { id = "g_back", when = { metBefore = true }, text = "You are still in Orgrimmar, I see. The valley has not grown any warmer while you waited, and the dwarves have not grown any fewer." },

@@ -221,7 +221,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. I'm glad; the road's been quiet, and a friendly face makes it quieter in the good way." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still walking, I see. I'm glad; the road's been quiet, and a friendly face makes it quieter in the good way." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet, you. Keep your voice down, because I'm listening to the road, and I'd rather listen to it than to you." },
     { id = "g_default", text = "Keep your voice down; I'm listening to the road. What is it?" },
     { id = "g_duties", when = { questActive = TODO_QUEST("Forsaken Duties") }, text = "Magistrate Sevren sent you for a report, did he? He'll have one, and it's not a cheerful one." },
@@ -349,7 +349,7 @@ P:NPC {
       big = true,
       lines = { { id = "bb_default", text = "I've asked, and the answer was that the Crusade burns farms and we don't, which I'll grant is a fine thing to say. It would still save me a great many patrols." } },
       choices = {
-        { text = "Burn it. Saving patrols matters more.", next = "BACK", reply = "I'd say the same after a long enough night, and I'll admit it tempts me. But somebody has to decide what makes us different from the Crusade, and it may as well be the farm.", fx = { align = { light = -1 } } },
+        { text = "Burn it. Saving patrols matters more.", next = "BACK", reply = "I'd say the same after a long enough night, and I'll admit it tempts me. But the farm is where we decide what makes us different from the Crusade.", fx = { align = { light = -1 } } },
         { text = "Leave it standing. We're not the Crusade.", next = "BACK", reply = "There's that answer again, and it sounds better from someone who's walked the road. Very well, it stands, and I'll keep patrolling past it until my feet fall off.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
       },
     },
     post_scourge = {
-      lines = { { id = "psc_default", text = "As near as I can tell, and that's why I stand here now. Every horror that comes down this road is somebody who didn't get lucky the way I did, and I'd like to be the one who ends it for them, rather than the Crusade." } },
+      lines = { { id = "psc_default", text = "As near as I can tell, and I've stood here ever since. Every horror that comes down this road is somebody who didn't get lucky the way I did, and I'd like to be the one who ends it for them, rather than the Crusade." } },
       choices = {
         { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 2 } },
         { text = "I had something else on my mind.", next = "BACK" },

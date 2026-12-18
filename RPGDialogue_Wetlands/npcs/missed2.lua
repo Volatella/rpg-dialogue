@@ -449,7 +449,7 @@ P:NPC {
       },
     },
     ends = {
-      lines = { { id = "e_default", text = "It doesn't, and that's why I'll never be out of a job. Murphy West in the cellar thinks he's the clever one for staying dry, but nobody ever paid a man extra for sitting on a barrel." } },
+      lines = { { id = "e_default", text = "It doesn't, and I'll never want for work as long as it rains. Murphy West in the cellar thinks he's the clever one for staying dry, but nobody ever paid a man extra for sitting on a barrel." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tarrel = {

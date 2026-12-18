@@ -355,7 +355,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The lads still talk about those broadswords, and I've not had a single complaint since." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! The lads still talk about those broadswords, and I've not had a single complaint since." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought weapons, set them down, and if you've brought complaints, join the queue." },
     { id = "g_default", text = "If you've brought weapons, you're my new favorite. If you've brought complaints, join the queue." },
     { id = "g_arms", when = { questDone = TODO_QUEST("Arms for the Field") }, text = "My lads haven't said a word about dull blades since your broadswords came in. It's been lovely." },
@@ -523,7 +523,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you've earned a word from me. Few of my soldiers fight as well as you do, warrior." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar! You've earned a word from me. Few of my soldiers fight as well as you do, warrior." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The dwarves haven't stopped, so neither do we, and neither should you be standing here." },
     { id = "g_default", text = "You're here. Good. There's no time to waste making small talk." },
     { id = "g_back", when = { metBefore = true }, text = "The dwarves haven't stopped, so neither do we." },

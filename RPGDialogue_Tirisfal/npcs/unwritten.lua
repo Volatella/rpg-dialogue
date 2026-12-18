@@ -885,7 +885,7 @@ P:NPC {
     schooling = { { id = "ytp_school", text = "I taught letters in Brill once. Some habits outlast the body." } },
     brill = { { id = "xtp_br", text = "Our town. It was a human town once, and now it's a better one, or at least a quieter one." } },
     scarlet = { { id = "xtp_sc", text = "The Scarlet Crusade burn our kind on sight. Stay off the roads near the monastery." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Try the town hall; they keep records of everything." } },
+    _none = { { id = "tp_none", text = "I couldn't tell you. Try the town hall; they keep records of everything." } },
   },
 }
 

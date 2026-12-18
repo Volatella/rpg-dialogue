@@ -246,7 +246,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Some can, if you believe the tauren, and I've seen one kneel by a dry wash and dig until his hands came up wet. But I've also sold water to three shamans this week, so I'll keep stocking it." } },
       choices = {
-        { text = "Water should be shared freely in a land this dry.", next = "BACK", reply = "In a fair world it would be, but someone has to haul it here. I'll keep my prices low, and that's the best I can do.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Water should be shared freely in a land this dry.", next = "BACK", reply = "In a fair world it would be, but water this far from the river comes here on my back. I'll keep my prices low, and that's the best I can do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Water this scarce is worth whatever you can charge.", next = "BACK", reply = "Not by me, it isn't, and I'd have the whole Crossroads after me if I tried. A fair price and a full skin, that's my trade.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -256,7 +256,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Faster every season, so I sell more waterskins every month. The Lushwater Oasis used to reach the rocks on its western side, and now you can walk all the way round it before your skin's half full." } },
       choices = {
         { text = "Ration the water and guard it. That's the only way through.", next = "BACK", reply = "Ration it, aye, and guard it from the Kolkar. That's how the Crossroads has lasted this long.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Water belongs to all. Nobody should be guarding an oasis.", next = "BACK", reply = "In a kinder land, maybe, but the Kolkar don't share. Somebody has to stand by the water, or nobody drinks.", fx = { align = { order = -1 } } },
+        { text = "Water belongs to all. Nobody should be guarding an oasis.", next = "BACK", reply = "In a kinder land, maybe, but the Kolkar don't share. I'd rather stand by the water with a spear than watch the camp go thirsty.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -720,7 +720,7 @@ P:NPC {
   },
   topics = {
     _none = { { id = "tp_none", text = "I couldn't tell you, grunt, so ask Thork or Sergra; they run this place." } },
-    centaur = { { id = "tp_centaur", text = "Centaur are fast, but an arrow is faster, and a bullet's faster still. That's why I sell both, and I'll tell you which to buy." } },
+    centaur = { { id = "tp_centaur", text = "Centaur are fast, but an arrow is faster, and a bullet's faster still. So I sell both, and I'll tell you which to buy." } },
     quilboar = { { id = "tp_quilboar", text = "A quilboar charge is all tusks and noise, and you'll have time for two shots if you keep your nerve. Most don't keep their nerve, which is why Barg sells bandages next door." } },
     ratchet = { { id = "tp_ratchet", text = "The goblins make good guns and charge like they're made of gold. Mine are plainer, and they shoot where you point them." } },
     second_war = { { id = "tp_second_war", text = "The old Horde didn't trust guns, and we lost to dwarves who did. I learned that lesson on a battlefield, and I've been selling it ever since." } },
@@ -797,7 +797,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They are digging into old earth, older than the tauren, and the herders say the ground there groans at night. The dwarves dig for treasure and the quilboar dig for their god, and between them the land south of Taurajo has no peace." } },
       choices = {
-        { text = "The land deserves defending from both of them.", next = "BACK", reply = "I'm glad to hear someone say so. Go carefully, because both of them dig deep, and neither one likes strangers.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The land deserves defending from both of them.", next = "BACK", reply = "Well spoken, and few say it. Go carefully, because both of them dig deep, and neither one likes strangers.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the dwarves and quilboar weaken each other first.", next = "BACK", reply = "A cold plan, but perhaps a wise one. Let them bleed each other, and the land may heal faster.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -974,7 +974,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I like the wind riders, and they like the sea air. The Horde needs a roost by the sea, and the goblins want our coin more than they want us gone. I don't like their prices or their smoke." } },
       choices = {
-        { text = "The Horde's needs come first. Your duty is here.", next = "BACK", reply = "First and always, and that's why I'm still here. The smoke is a small price for the sea air.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Horde's needs come first. Your duty is here.", next = "BACK", reply = "First and always. I've had chances to leave, and I've let every one of them sail. The smoke is a small price for the sea air.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No roost is worth breathing goblin smoke. Move it.", next = "BACK", reply = "Move it where, the middle of the ocean? The Horde needs a roost here, and I'll stay until it doesn't.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1050,7 +1050,7 @@ P:NPC {
       choices = { { text = "And yet you stay?", next = "ratchet_why" } },
     },
     ratchet_why = {
-      lines = { { id = "rw_default", text = "Somebody has to keep a roost by the sea, and it may as well be me. The goblins pay on time, I'll give them that. More than some orcs do." } },
+      lines = { { id = "rw_default", text = "I like a roost by the sea; the wyverns fly better with salt in the air. The goblins pay on time, I'll give them that. More than some orcs do." } },
       choices = {
         { text = "Goblins keep their deals. That counts for something.", next = "BACK", reply = "More than I like to admit. They pay on time, and that's more than most.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I wouldn't trust a goblin's deal.", next = "BACK", reply = "Neither would I, at first, but they've kept every one with me. Still, keep your eyes open, because they're goblins.", fx = { affinity = 1, align = { order = -1 } } },

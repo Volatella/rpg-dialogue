@@ -547,7 +547,7 @@ P:NPC {
     },
     legion_gods = {
       lines = {
-        { id = "lg_default", text = "Some did, in our own ways, and some had already died in the first war and could not. I watched, and I remembered, and that is what ravens are for; someone must remember accurately, because the songs never do." },
+        { id = "lg_default", text = "Some did, in our own ways, and some had already died in the first war and could not. I watched, and I remembered, and that is what ravens are for. I keep the true account, because the songs never do." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

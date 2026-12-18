@@ -86,7 +86,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Nobody thinks of needles until a cloak tears. The Circle asked, and soldiers and druids need them too, so someone has to keep the small things coming." } },
+      lines = { { id = "w_default", text = "Nobody thinks of needles until a cloak tears. The Circle asked, and soldiers and druids need them too, and I've always liked being the one who remembers the small things." } },
       choices = { { text = "Small things matter.", next = "BACK", fx = { affinity = 1 } } },
     },
     low = {
@@ -140,6 +140,6 @@ P:NPC {
     silithid_hives = { { id = "tp_silithid_hives", text = "The hunters come back from the hives needing thread for their armor, and I'm always about to run out. It's the bugs' fault, mostly." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "My supplies come from Gadgetzan, on a goblin wagon, when the goblin remembers. He has never once remembered on time." } },
     booty_bay = { { id = "tp_booty_bay", text = "The goblin who supplies me claims he's from Booty Bay, and I believe him, because he lies like a pirate." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know, and I'm too worried about my salt to guess. Ask the Commander, and Elune keep you." } },
+    _none = { { id = "tp_none", text = "Forgive me, I don't know, and I'm too worried about my salt to guess. Ask the Commander, and Elune keep you." } },
   },
 }

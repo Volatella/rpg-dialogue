@@ -557,7 +557,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The light's good, so make use of it." },
-        { id = "h_again2", text = "I'm listening, but keep your voice down; game hears further than you'd think." },
+        { id = "h_again2", text = "Speak, but keep your voice down; game hears further than you'd think." },
       },
       choices = {
         { text = "What do you hunt out here?", next = "hunt" },
@@ -895,7 +895,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the fire's still hot. Come stand by it; I don't offer that to many." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The fire's still hot, and you're here to share it. Come stand by it; I don't offer that to many." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the forge? I've iron on the fire and no patience to spare, so out with it." },
     { id = "g_default", text = "Mind the sparks. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "Back, are you? The fire's still hot, so talk." },

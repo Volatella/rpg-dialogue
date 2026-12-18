@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and Arathor is glad of it. Stand with us, friend, as you've always done." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Arathor is glad of your return. Stand with us, friend, as you've always done." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "On your feet still, I see. Keep your blade up near the hall, and keep your words short, because I'm on watch." },
     { id = "dp_rep_la", when = { rep = { faction = "League of Arathor", min = "Honored" } }, text = "The League honours you, and Arathor remembers its friends. Stand with us." },
     { id = "g_default", text = "Keep your blade up near the hall, {class}. The Defilers like to test the road from the Stables when they think we're all out at the flags." },
@@ -957,7 +957,7 @@ P:NPC {
     },
     xrival = {
       narr = "He glances across the basin toward the League's distant forge smoke.",
-      lines = { { id = "xri_default", text = "Competent, for a man who still sleeps, and very proud of his balance. He'll never understand that a dead man's blade doesn't need it, and that's why I'll outlast him." } },
+      lines = { { id = "xri_default", text = "Competent, for a man who still sleeps, and very proud of his balance. He'll never understand that a dead man's blade doesn't need it, and someday I'll be oiling my blade beside his grave." } },
       choices = {
         { text = "He fights for his home. Respect that.", next = "BACK", reply = "I fought for my home once, and look where it got me.", fx = { align = { honor = 1 } } },
         { text = "Balance won't save him from your steel.", next = "BACK", reply = "No, it won't. You understand the craft better than he does.", fx = { align = { honor = -1 } } },

@@ -498,7 +498,7 @@ P:Thread {
     {
       id = "b3_arbington", npc = "arbington",
       when = { questDone = TODO_QUEST("Return to Chillwind Camp"), thread = { id = "plague_cauldrons", notBeat = "b3_arbington" } },
-      text = "Your sample is the foulest thing I've ever had in a bottle, and I've had some very foul things in bottles. The counter agent will hold a day or two, and then someone has to carry it out to the cauldron again, which I'm afraid is the entire plan.",
+      text = "Your sample is the foulest thing I've ever had in a bottle, and I've had some very foul things in bottles. The counter agent will hold a day or two, and then you'll carry it out to the cauldron again, which I'm afraid is the entire plan.",
       fx = { thread = { id = "plague_cauldrons", beat = "b3_arbington", state = "unfolding" } },
     },
     {

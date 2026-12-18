@@ -17,8 +17,8 @@ P:NPC {
     third = "{name} met Watcher Blomberg of the Night Watch at the Duskwood crossroads.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll mark you down as still alive with real pleasure, {class}. It's a short list, and you're on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. I'll mark you down, {class}, because that's my job, not because I'm glad." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still breathing, I see, and I'll mark you down as alive with real pleasure, {class}. It's a short list, and you're on it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I'll mark you down, {class}, because that's my job, not because I'm glad." },
     { id = "g_default", text = "Halt, {class}. State your business, and then move along, because this crossing isn't a place to rest." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Good, I'll mark you down as still alive." },
   },
@@ -76,7 +76,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, then; I'm on watch." },
       },
       choices = {
-        { text = "Every missing name in the tally deserves a proper search.", next = "BACK", reply = "That's why I keep it, so somebody knows where to start looking. Most of the searches end at a grave, but at least they end.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every missing name in the tally deserves a proper search.", next = "BACK", reply = "I keep it so somebody knows where to start looking. Most of the searches end at a grave, but at least they end.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strike the missing off quickly; searching just loses more men.", next = "BACK", reply = "That's sense, of a sort, and the Commander says it too. I still keep their names a week longer than I should.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How many don't come back?", next = "tally" },
         { text = "What's the worst thing on these roads?", next = "worst" },
@@ -748,7 +748,7 @@ P:NPC {
       choices = { { text = "Wise words for a new watcher. Something else.", next = "BACK" } },
     },
     bold = {
-      lines = { { id = "b_default", text = "Careful, careful, everyone tells me. I'll be careful, I promise, but somebody has to walk toward the trouble instead of away." } },
+      lines = { { id = "b_default", text = "Careful, careful, everyone tells me. I'll be careful, I promise, but trouble never got any smaller from being walked away from." } },
       choices = { { text = "Then walk carefully. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xghouls = {
@@ -805,8 +805,8 @@ P:NPC {
     third = "{name} met Watcher Gelwin of the Night Watch on the road north of the Rotting Orchard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back on this road, and I don't mind admitting I feel a good deal better with you on it, {class}." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back on this road. Fine, {class}, but if Stitches comes, I won't be counting on you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you on this road again, and I don't mind admitting I feel a good deal better with you on it, {class}." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "On this road again, are you? Fine, {class}, but if Stitches comes, I won't be counting on you." },
     { id = "g_default", text = "Keep your blade loose, {class}. This stretch of road is where the abomination walks." },
     { id = "g_back", when = { metBefore = true }, text = "Back on this road? Then you're braver than me, and I'm paid to be here." },
   },
@@ -1343,7 +1343,7 @@ P:NPC {
       },
     },
     regret = {
-      lines = { { id = "r_default", text = "Some days, when the howling's close. But my family's here now, and someone has to stand between them and the woods, so I'd rather it was me." } },
+      lines = { { id = "r_default", text = "Some days, when the howling's close. But my family's here now, and I'll stand between them and the woods before I let anyone else do it." } },
       choices = {
         { text = "Then you should take them back to Elwynn.", next = "BACK", reply = "And leave the town to fall? No, friend, we stay. Darkshire's ours now.", fx = { align = { order = -1 } } },
         { text = "A man stands where his duty puts him.", next = "BACK", reply = "Aye, that's what my father said, and I mean to live up to it.", fx = { align = { order = 1 } } },
@@ -1448,8 +1448,8 @@ P:NPC {
     third = "{name} met Watcher Thayer of the Night Watch on the road north of the Rotting Orchard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you've the look of someone who'd stand with me when it comes. That's more than the rest of this line." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. If that thing comes, stay out of my way, {class}; I'll not need your help." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and you've the look of someone who'd stand with me when it comes. That's more than the rest of this line." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If that thing comes, stay out of my way, {class}; I'll not need your help." },
     { id = "g_default", text = "Another blade on the road. Good, {class}, stand with me if that thing comes." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Still waiting for the abomination, are you? So am I." },
   },
@@ -1764,7 +1764,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Deathstalker Zraedus. I watch over this camp, and over Faustin, who requires more watching than the camp does." } },
       again = {
         { id = "h_again", text = "More questions? Ask them softly, living or dead, and keep below the treeline while you do." },
-        { id = "h_again2", text = "I'm listening, and so are the trees." },
+        { id = "h_again2", text = "Speak low. I hear you, and so do the trees." },
       },
       choices = {
         { text = "Who are you hiding from?", next = "hiding" },

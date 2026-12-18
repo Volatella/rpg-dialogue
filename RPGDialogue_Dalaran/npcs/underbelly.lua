@@ -82,7 +82,7 @@ P:NPC {
     },
     rex_pipe3 = {
       lines = {
-        { id = "rex_pipe3_1", text = "Nope, and that's why I charge for the map, pal, a real reasonable fee, with a discount for anybody who promises not to tell the Kirin Tor where they got it. The boot, by the way, if you see it, it's a size four and it owes me money." },
+        { id = "rex_pipe3_1", text = "Nope, so I charge for the map, pal, a real reasonable fee, with a discount for anybody who promises not to tell the Kirin Tor where they got it. The boot, by the way, if you see it, it's a size four and it owes me money." },
       },
       choices = {
         { text = "I'll keep an eye out. Something else.", next = "BACK" },

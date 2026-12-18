@@ -210,7 +210,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You're back, and still in one piece. Good. My wind riders like you, and they don't like many people." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Back in one piece, I see. Good. My wind riders like you, and they don't like many people." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You. Say where you want to go and get on the beast. I've got no time for talk." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I drank the demon's blood with the rest of my clan, and I spent years in the camps paying for it. Take your green fire away from my wind riders." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've flown with me enough times that the riders don't snap at you now. I still won't smile at you, but I'll fly you." },
@@ -573,6 +573,6 @@ P:NPC {
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw buy bread off me sometimes, through a go-between. They pay in honey, and I don't complain." } },
     everlook = { { id = "tp_everlook", text = "Everlook's goblins pass through on their way south and buy everything I've got. I don't like the prices I charge them, but I like the money." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids here say the Dream remembers Felwood green. I'd settle for remembering what clean water tastes like." } },
-    _none = { { id = "tp_none", text = "I'm sorry, friend, but I don't know anything about that. Walk with the Earth Mother all the same." } },
+    _none = { { id = "tp_none", text = "The Earth Mother hasn't told me that one, friend. Walk with her all the same." } },
   },
 }

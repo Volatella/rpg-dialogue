@@ -417,7 +417,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Perhaps, though we were busy quarrelling over Kel'Thuzad's books while Uther's knights were busy marching. If the two orders had trusted each other sooner, the plague might have been stopped before it reached Andorhal, and I think on that more often than an archmage should." } },
       choices = {
-        { text = "Then trust each other now, Archmage, while there's still time.", next = "BACK", reply = "You're right, and I've said much the same to Lord Uther's successors, with very little result. Perhaps hearing it from someone else will help.", fx = { align = { order = 1 } } },
+        { text = "Then trust each other now, Archmage, while there's still time.", next = "BACK", reply = "Quite so, and I've said much the same to Lord Uther's successors, with very little result. Perhaps hearing it from someone else will help.", fx = { align = { order = 1 } } },
         { text = "Councils fail. People stop plagues, not orders.", next = "BACK", reply = "A blunt way of putting it, and not an entirely wrong one. The people who stopped it were not, I'll admit, sitting on councils.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -807,7 +807,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Something to close a wound and something to dull the pain, and for the Deathguards, something to stop the rot spreading faster than the wound. A warrior who carries three of my vials into Hillsbrad Fields comes back, and one who carries none comes back on a cart." } },
       choices = {
         { text = "Mend the wounded first. A victory means nothing if no one lives.", next = "BACK", reply = "Exactly the idea, and the dead are much easier to mend when they come back with all their parts. Take three and come home.", fx = { align = { light = 1 } } },
-        { text = "Save the draughts and brew more poison for the humans instead.", next = "BACK", reply = "Lydon has poison enough for the whole of Hillsbrad, I promise you. Someone has to keep our own soldiers standing.", fx = { align = { light = -1 } } },
+        { text = "Save the draughts and brew more poison for the humans instead.", next = "BACK", reply = "Lydon has poison enough for the whole of Hillsbrad, I promise you. I'd rather keep our own soldiers standing.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Hinott.", next = "BACK" },
       },
     },

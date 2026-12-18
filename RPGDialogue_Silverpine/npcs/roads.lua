@@ -355,7 +355,7 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "Alone is the job, warrior, and I'm good at it. Shadowfang Keep sits on that ridge full of horrors, and somebody has to count them so the Sepulcher knows when to worry." } },
+      lines = { { id = "xhwar_default", text = "Alone is the job, warrior, and I'm good at it. Shadowfang Keep sits on that ridge full of horrors, and I count them, so the Sepulcher knows when to start worrying." } },
       choices = {
         { text = "Then I'll stand with you a while.", next = "BACK", reply = "The ridge is a long, quiet watch, and company makes it shorter. Stay as long as you like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better you than me. I'd rather go where the fighting is.", next = "BACK", reply = "As you like. Go and find your fight, and I'll keep my eyes on the ridge.", fx = { align = { order = -1 } } },

@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Hmph. Pull up a stump, then, if you must, since you are better company than most who stand in my light." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrm, you. Say what you want and stand back, {class}, because I've no intention of stopping my hammer for you." },
     { id = "g_default", text = "Hmph. Another one come to stand in my light. Say what you want, {class}, and do not expect me to stop hammering for it." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, are you? The plate is no closer to finished for your asking." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again, are you? The plate is no closer to finished for your asking." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Old Ways") }, text = "The armorsmith returns. Your work was not shameful, and that is as much praise as you will get out of me today." },
   },
   notice = {
@@ -213,7 +213,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_smith", when = { profession = "Blacksmithing" }, text = "Kelgruk Bloodaxe. If you have chosen the weaponsmith's road, then I have a thing or two to show you once Borgosh has had his say, and I will take less time about it." },
-        { id = "h_default", text = "I am Kelgruk Bloodaxe, and I make weapons, as my name ought to tell you. Somebody has to forge the hundred plain axes the Horde needs today, and I do not mind that it is me." },
+        { id = "h_default", text = "I am Kelgruk Bloodaxe, and I make weapons, as my name ought to tell you. The heroes want one fine blade, but the Horde needs a hundred plain axes today, and I forge those without complaint." },
       },
       again = {
         { id = "h_again", text = "Something more? I can talk through one more heat." },
@@ -646,7 +646,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in, friend. You've the shoulders for my finest work, and I'll fit it properly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, {class}, and stand where I can see you. Then don't move until I'm done." },
     { id = "g_default", text = "Come in, {class}, and stand where I can see the width of your shoulders. A harness is cut to the wearer or it is worthless." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Turn around and let me see how the straps are wearing on you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in the Valley, then. Turn around and let me see how the straps are wearing on you." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },

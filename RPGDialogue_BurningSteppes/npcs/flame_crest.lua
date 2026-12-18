@@ -1059,7 +1059,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "He's paying it now, a little every month, through his cousin in Booty Bay, with interest compounded. The Screwspigots never forget a debt, friend, and that's why we're still in business while everybody else in Flame Crest is on their third shop." } },
+      lines = { { id = "xmage_default", text = "He's paying it now, a little every month, through his cousin in Booty Bay, with interest compounded. The Screwspigots never forget a debt, friend. Everybody else in Flame Crest is on their third shop, and we're still on our first." } },
       choices = {
         { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "Every last copper, pal, and that mage is learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He blew up a crate. Call it a lesson and move on.", next = "BACK", reply = "A lesson, pal? It was a very expensive crate. The Screwspigots don't do free lessons.", fx = { align = { honor = -1 } } },

@@ -790,7 +790,7 @@ P:NPC {
     },
     yfield = {
       lines = {
-        { id = "ydarmoonshadow2", text = "Every day. But someone must make sure the army that marches has food and bandages. A battle can be lost in a supply line long before the first arrow flies." },
+        { id = "ydarmoonshadow2", text = "Every day. But an army that marches without food and bandages does not march far. A battle can be lost in a supply line long before the first arrow flies." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -949,7 +949,7 @@ P:NPC {
         { id = "ydarselgorm4", text = "The Twilight's Hammer, the satyrs, the corrupted furbolgs. Some say the Dawn should stay in Lordaeron and fight only the Scourge. Some say darkness anywhere is our concern." },
       },
       choices = {
-        { text = "Darkness anywhere is our concern. Stay vigilant.", next = "BACK", reply = "That's why I'm here. Thank you for understanding.", fx = { align = { light = 1 } } },
+        { text = "Darkness anywhere is our concern. Stay vigilant.", next = "BACK", reply = "I came to Darnassus for no other reason. Thank you for understanding.", fx = { align = { light = 1 } } },
         { text = "The Scourge is enough. Focus your strength.", next = "BACK", reply = "Perhaps. But the Scourge didn't come from nowhere.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2010,7 +2010,7 @@ P:NPC {
     },
     x_fire = {
       lines = {
-        { id = "xf1", text = "It's frowned on, and that's why I sell them only in Moonglade and only to light the sky. The Sentinels watch me closely, and I watch my rockets even more closely." },
+        { id = "xf1", text = "It's frowned on, so I sell them only in Moonglade and only to light the sky. The Sentinels watch me closely, and I watch my rockets even more closely." },
       },
       choices = {
         { text = "Wise of you. Something else.", next = "BACK" },

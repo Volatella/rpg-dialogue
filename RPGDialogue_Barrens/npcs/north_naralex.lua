@@ -154,7 +154,7 @@ P:NPC {
   topics = {
     naralex = { { id = "tp_nar", text = "Naralex is our teacher, a night elf of the Cenarion Circle, asleep in the caverns below and dreaming badly.", next = "naralex" } },
     wailing_caverns = { { id = "tp_wc", text = "The caverns lie below us, wet and winding and full of things that used to be gentle." } },
-    _none = { { id = "tp_none", text = "I'm sorry, but my thoughts are with the caverns. I can't help you with that." } },
+    _none = { { id = "tp_none", text = "Forgive me, but my thoughts are with the caverns. I can't help you with that." } },
   },
 }
 
@@ -226,8 +226,8 @@ P:NPC {
       lines = { { id = "sp_default", text = "It already has. The oases to the south are going bad, and the tauren druids at the Crossroads are seeing the same sickness in the water there, so the caverns aren't keeping their secret to themselves." } },
       choices = {
         { text = "Which druid at the Crossroads?", next = "spread2" },
-        { text = "Then the caverns must be cleansed, whatever it costs.", next = "BACK", reply = "Whatever it costs is a heavy price to promise in those caves, but someone must pay it. The Barrens can't wait for the sickness to reach every pool and spring.", fx = { align = { order = -1 }, learn = { "oases" } } },
-        { text = "Study first. Rushing in made all this worse.", next = "BACK", reply = "You may be right, and that's why I want these hides, so we stop guessing. Naralex rushed toward a cure, and look what his haste has woken.", fx = { align = { order = 1 }, learn = { "oases" } } },
+        { text = "Then the caverns must be cleansed, whatever it costs.", next = "BACK", reply = "Whatever it costs is a heavy price to promise in those caves, and I'll pay my share of it. The Barrens can't wait for the sickness to reach every pool and spring.", fx = { align = { order = -1 }, learn = { "oases" } } },
+        { text = "Study first. Rushing in made all this worse.", next = "BACK", reply = "You may be right. I want these hides so we can stop guessing. Naralex rushed toward a cure, and look what his haste has woken.", fx = { align = { order = 1 }, learn = { "oases" } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "oases" } } },
       },
     },

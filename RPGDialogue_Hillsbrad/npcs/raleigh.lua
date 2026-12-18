@@ -321,7 +321,7 @@ P:NPC {
       },
     },
     left_right = {
-      lines = { { id = "lr_default", text = "Leaving was right, but staying quiet afterward wasn't, and that's why I tell the truth to everyone Anton sends me. Most of them go home, and some go north with a different reason." } },
+      lines = { { id = "lr_default", text = "Leaving was right, but staying quiet afterward wasn't, so now I tell the truth to everyone Anton sends me. Most of them go home, and some go north with a different reason." } },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
         { text = "You still haven't forgiven yourself, have you?", tag = "Persuade", next = "stayed",

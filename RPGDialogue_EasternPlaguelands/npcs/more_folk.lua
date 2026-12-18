@@ -289,7 +289,7 @@ P:NPC {
     },
 
     w9_books2 = {
-      lines = { { id = "w9_books2_d", text = "A cold night, a fire wanting kindling, and these pages within reach: I would not see it happen. The lodge has no use for scripture now, only arrows, but someone must remember what our ancestors wrote, {class}, even if no one asks to hear it." } },
+      lines = { { id = "w9_books2_d", text = "A cold night, a fire wanting kindling, and these pages within reach: I would not see it happen. The lodge has no use for scripture now, only arrows, but my mother taught me to read these letters, {class}, and I will keep them even if no one asks to hear them." } },
       choices = {
         { text = "Then I'm glad you keep them.", next = "BACK", reply = "It is a small thing, but it is mine to keep, and I am glad of your kind words." },
         { text = "I had something else on my mind.", next = "BACK" },

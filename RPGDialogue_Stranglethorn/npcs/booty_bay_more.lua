@@ -346,7 +346,7 @@ P:NPC {
     },
     road = {
       lines = {
-        { id = "r_default", text = "Trolls in the hills, raptors in the grass and Bloodsail on the beaches. That's why people fly, pal, and why I've more customers than riders on a busy day, which is a fine problem to have." },
+        { id = "r_default", text = "Trolls in the hills, raptors in the grass and Bloodsail on the beaches. People would rather fly, pal, and I've more customers than riders on a busy day, which is a fine problem to have." },
       },
       choices = {
         { text = "Grom'gol can't keep the road clear?", next = "road_gromgol" },
@@ -905,7 +905,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Good customers and better advertisements, frankly, because when a paladin walks out of here swinging one of my hammers, every sailor on the pier wants one. I don't hold with sermons, but I've never met one of you who didn't pay what was owed." } },
       choices = {
-        { text = "We pay what we owe because our word means something.", next = "BACK", reply = "And that's why I like paladins as customers. Your word is as good as your coin, and both pay.", fx = { align = { honor = 1 } } },
+        { text = "We pay what we owe because our word means something.", next = "BACK", reply = "I've always liked paladins as customers. Your word is as good as your coin, and both pay.", fx = { align = { honor = 1 } } },
         { text = "Paying debts is just good sense. Honor has little to do with it.", next = "BACK", reply = "Good sense or honor, it pays the same, and I'm not picky. Come back when your hammer needs replacing.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1060,7 +1060,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "The Bloodsail keep a few sea witches, or so the sailors say, and that's why their ships always find a fog bank when the Blackwater come looking. I sell fake sea witch hats too, pal, in a lovely black felt, two for the price of slightly more than one." } },
+      lines = { { id = "xhcast_default", text = "The Bloodsail keep a few sea witches, or so the sailors say, and their ships always find a fog bank when the Blackwater come looking, funny that. I sell fake sea witch hats too, pal, in a lovely black felt, two for the price of slightly more than one." } },
       choices = {
         { text = "I'd fight them face to face, fog or no fog.", next = "BACK", reply = "Brave, buddy, and a little foolish, because you can't fight what you can't see. Bring a lantern at least.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fog's a clever trick. I'd use it myself.", next = "BACK", reply = "Clever, pal, and I'd pay to see it done. Just don't let the Baron catch you fogging his harbour.", fx = { align = { honor = -1 } } },

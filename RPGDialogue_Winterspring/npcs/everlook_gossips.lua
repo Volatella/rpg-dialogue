@@ -128,7 +128,7 @@ P:NPC {
         { id = "fd_default", text = "Dangerous? Maybe, though she seemed mostly interested in the forest, and in what it does to things. Felwood's poison, pal, and she's got a gleam about it like a goblin looking at an unclaimed mine, and I'm still not sure if that's science or madness." },
       },
       choices = {
-        { text = "Someone has to study the poison. Good for her.", next = "BACK", reply = "I told my cousin the same, pal, because somebody's got to know what's in that muck before it crawls up here. Better a curious scholar than a surprised town.", fx = { align = { order = -1 } } },
+        { text = "Someone has to study the poison. Good for her.", next = "BACK", reply = "I told my cousin the same, pal. I want to know what's in that muck before it crawls up here. Better a curious scholar than a surprised town.", fx = { align = { order = -1 } } },
         { text = "Some things shouldn't be meddled with.", next = "BACK", reply = "You sound like my mother, and she was right about most things, except the rocket. Still, I'd keep clear of anyone who smiles at a poisoned forest like that.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

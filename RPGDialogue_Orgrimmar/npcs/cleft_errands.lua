@@ -151,7 +151,7 @@ P:NPC {
       },
     },
     name2 = {
-      lines = { { id = "n2_default", text = "He ran to warn a village that the warband was coming, which is a different thing from running away, though nobody wanted to hear it at the time. I suppose that's why I carry messages now, since it runs in the family." } },
+      lines = { { id = "n2_default", text = "He ran to warn a village that the warband was coming, which is a different thing from running away, though nobody wanted to hear it at the time. I carry messages now, so I suppose it runs in the family." } },
       choices = { { text = "That's a better story than the name.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     cleft = {
@@ -164,7 +164,7 @@ P:NPC {
       lines = { { id = "oh_default", text = "I miss the feeling of it, the drums and ten thousand voices, and I'd be lying if I said otherwise. I don't miss what fed it, though, because I remember the green in our blood and what we did with it." } },
       choices = {
         { text = "We were strong then. We should be strong again.", next = "BACK", reply = "We were strong, and we were slaves to it. Strength again, aye, but not that way.", fx = { align = { order = -1 } } },
-        { text = "Thrall's Horde is better, even if it's quieter.", next = "BACK", reply = "I'm glad to hear it from a young one. Quieter, aye, but it's ours, and no demon holds the leash.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Thrall's Horde is better, even if it's quieter.", next = "BACK", reply = "Those are words I like, from a young one. Quieter, aye, but it's ours, and no demon holds the leash.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go when I'm ready.", next = "BACK", reply = "Good. Go quietly, and come back with names, not trophies.", fx = { trait = { brave = 1 } } },
-        { text = "That sounds like a death trap.", next = "BACK", reply = "It is. That's why I send the careful ones, and only when they're ready.", fx = { trait = { cautious = 1 } } },
+        { text = "That sounds like a death trap.", next = "BACK", reply = "It is. I send the careful ones, and only when they're ready.", fx = { trait = { cautious = 1 } } },
       },
     },
     x4_ward = {
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why work so close to them?", next = "w2locks2" },
-        { text = "Some doors should stay shut.", next = "BACK", reply = "And someone has to stand beside them to keep them that way. That someone is me." },
+        { text = "Some doors should stay shut.", next = "BACK", reply = "And they stay shut a good deal better with me standing beside them." },
         { text = "I have another question for you, Keldran.", next = "BACK" },
       },
     },
@@ -469,7 +469,7 @@ P:NPC {
     },
     thrall = {
       big = true,
-      lines = { { id = "th_default", text = "I serve the Horde, and the Warchief leads it, so I do as I'm told. But he is too subtle, too slow to unleash what we are, and somebody has to keep the old edge sharp for the day he needs it." } },
+      lines = { { id = "th_default", text = "I serve the Horde, and the Warchief leads it, so I do as I'm told. But he is too subtle, too slow to unleash what we are, and I keep the old edge sharp for the day he needs it." } },
       choices = {
         { text = "The Warchief's word is law. Remember that.", next = "BACK", reply = "I obey it. But a sharp edge is still a sharp edge, and I'll keep mine ready.", fx = { align = { order = 1 } } },
         { text = "Someone should keep the edge sharp. You're right.", next = "BACK", reply = "I knew you had it in you, recruit. We'll keep it sharp together, and the Warchief can thank us later.", fx = { affinity = 1, align = { order = -1 } } },

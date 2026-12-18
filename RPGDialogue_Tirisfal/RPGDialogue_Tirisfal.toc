@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Tirisfal Glades |cff8a8a8a1.47.0|r
+## Title: RPG Dialogue: Tirisfal Glades |cff8a8a8a1.48.0|r
 ## Notes: Deathknell and Brill: the newly risen, a shadow priest who laughs at death, a paladin who kept the Light, an apothecary's new plague, and a mill hand who hasn't forgiven his employers.
 ## Author: RPG Dialogue
-## Version: 1.47.0
+## Version: 1.48.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.tirisfal

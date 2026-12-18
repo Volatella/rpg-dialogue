@@ -107,7 +107,7 @@ P:NPC {
     },
     relic_lost = {
       lines = {
-        { id = "rl_default", text = "They come back, mostly, because we go and fetch them. When one of us falls, the relic is recovered and returned to the High Elder's keeping, and then it's given to another child, so a lost one is a hole in the line that somebody has to mend." },
+        { id = "rl_default", text = "They come back, mostly, because we go and fetch them. When one of us falls, the relic is recovered and returned to the High Elder's keeping, and then it's given to another child, so a lost one is a hole in the line, and we mend it." },
       },
       choices = {
         { text = "Even from those who fell far from home?", next = "relic_far" },
@@ -716,7 +716,7 @@ P:NPC {
     },
     halaan = {
       lines = {
-        { id = "ha_default", key = true, text = "Oh, nothing at all, and that's the trouble! He stares at the anchor pylon all day as if it's going to say something, the stuffy old wretch. Somebody has to keep him from turning into a statue, and the job didn't pay, so I volunteered." },
+        { id = "ha_default", key = true, text = "Oh, nothing at all, and that's the trouble! He stares at the anchor pylon all day as if it's going to say something, the stuffy old wretch. I keep him from turning into a statue; the job didn't pay, so naturally I volunteered." },
       },
       choices = {
         { text = "What's he looking at?", next = "halaan_pylon" },

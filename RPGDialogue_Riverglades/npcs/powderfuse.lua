@@ -431,7 +431,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You'll get a room, honey, because your coin spends like anyone's, but I'm charging the full rate and then some." },
     { id = "g_default", text = "Another explorer! Come in, come in, honey, and mind the smell, because it's the sea, mostly, and the sea doesn't pay for cleaning." },
     { id = "g_home", when = { homeInn = { "Powderfuse Port" } }, text = "Your room's ready, explorer! I aired it out, but the air came back in, so it smells like fish again, and I'm not knocking anything off for that." },
-    { id = "g_away", when = { away = 14 }, text = "You're back after {away}, explorer, and right on time, because I aired your room this mornin' and only the fish smell came back, which is half the rent's worth of fresh air." },
+    { id = "g_away", when = { away = 14 }, text = "Well, if it ain't my favourite explorer, back after {away} and right on time, because I aired your room this mornin' and only the fish smell came back, which is half the rent's worth of fresh air." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word off the boat is somebody caught you in a fib, explorer, and in this port a rumour gets round faster than one of Captain Argo's sea-monster stories, so I'd lie low a while and keep your tab paid." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Somebody sat at the bar tonight grinning about somethin' you'd said, explorer, and good moods sell stew, so come in and say something nice to me too, honey, it's good for business." },
   },

@@ -477,7 +477,7 @@ P:NPC {
       lines = { { id = "h_default", text = "My shop's the first one off the dock, so I see every face that comes to Theramore. Most are lost, a few are trouble, and some just need a spool of thread." } },
       again = { { id = "h_again", text = "Directions, thread, a dry corner to stand in; I've a little of all three." } },
       choices = {
-        { text = "A friendly face makes a new town easier.", next = "BACK", reply = "It does. That's why I'm here.", fx = { align = { light = 1 } } },
+        { text = "A friendly face makes a new town easier.", next = "BACK", reply = "It does, and I've smiled at every new face off the boats for six years.", fx = { align = { light = 1 } } },
         { text = "Newcomers can find their own way.", next = "BACK", reply = "They can. Most get lost.", fx = { align = { light = -1 } } },
         { text = "Where should a newcomer go first?", next = "where" },
         { text = "What kind of trouble comes off the boat?", next = "trouble" },
@@ -997,7 +997,7 @@ P:NPC {
       },
     },
     vimes = {
-      lines = { { id = "v_default", text = "In the keep, behind a desk he hates. He'd rather be on the walls, and so would I, but someone has to read the reports." } },
+      lines = { { id = "v_default", text = "In the keep, behind a desk he hates. He'd rather be on the walls, and so would I, but the Lady wants every report read twice, and we're the ones she trusts with them." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xrota = {
@@ -1643,7 +1643,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you! I'm so glad. I've learned a new bandage; can I show you?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. Hello. You're not bleeding, are you? Good. Please go." },
     { id = "g_default", text = "Oh, hello! You're not bleeding, are you? I mean, I could help if you were, I've been practising all week." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and still in one piece, which is the best kind of patient there is." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, good, still in one piece, which is the best kind of patient there is." },
   },
   notice = {
     { id = "n_hurt", cat = "kit", when = { health = { max = 0.5 } }, text = "Light above, you're hurt! Sit down, keep the pressure on it, and please don't faint until I've found my scissors." },

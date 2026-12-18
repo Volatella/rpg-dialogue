@@ -477,7 +477,7 @@ P:NPC {
       { id = "fr_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep to your duty when nobody's watching, which is what the Warchief asked of us when he broke open the camps. That's a friend I want at my back." },
     },
     never_told = {
-      { id = "nt_1", text = "My grandfather drank the demon's blood with the rest of them, and he died raving for more of it while I watched. I swore nothing would ever own me the way that blood owned him, and that's why I'm as hard as I am." },
+      { id = "nt_1", text = "My grandfather drank the demon's blood with the rest of them, and he died raving for more of it while I watched. I swore nothing would ever own me the way that blood owned him, and I have been hard as iron ever since." },
       { id = "nt_2", text = "When the Warchief gave me this command, I thought he'd made a mistake. I've spent every day since making sure he never has to find out whether he did." },
     },
     grievance = {

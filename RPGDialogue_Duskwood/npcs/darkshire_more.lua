@@ -16,10 +16,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece. Come in from the dark, friend, for I've crossed you off my worry list, and I'm glad of it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Come in from the dark, if you must, though I'll confess I'm not sure what you'll bring in with you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in one piece, thank the Light. Come in from the dark, friend, for I've crossed you off my worry list, and I'm glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, it's you again. Come in from the dark, if you must, though I'll confess I'm not sure what you'll bring in with you." },
     { id = "g_default", text = "These are bad days for Duskwood, {class}, and they don't seem to end. Is there news from the road?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and in one piece. I'll cross you off the list of people I worry about, for today." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, whole and walking. I'll cross you off the list of people I worry about, for today." },
     { id = "g_sven", when = { questActive = TODO_QUEST("Deliveries to Sven") }, text = "Sven Yorgen's crate won't carry itself, and his people won't eat until it gets there." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Come in from the dark. The Watch's lamps only reach so far, and the woods know exactly how far." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I kept your name on my list of people to worry about the whole time. I'm glad to cross it off." },
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "The Commander's right. The town comes first.", next = "BACK", reply = "I know it, and I hate it all the same. I'll go myself if nobody else will.", fx = { align = { order = 1 } } },
-        { text = "Arithmetic is how Raven Hill was left to rot.", next = "BACK", reply = "I've said so to the Commander, more politely. Somebody has to go and look.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Arithmetic is how Raven Hill was left to rot.", next = "BACK", reply = "I've said so to the Commander, more politely. I'd go and look myself, if the Commander gave me leave.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -293,7 +293,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've carried my crates without losing one, and I'm glad to see you. Come in, friend; the caravan's late, but you're not." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you're here about the caravan, it's late. If you're here to make it later, you can walk back the way you came." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "The last time I saw a felhound, it was eating one of my drivers on the road to Nethergarde. You'll forgive me if I don't shake your hand." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "The last time I saw a felhound, it was eating one of my drivers on the road to Nethergarde. I'll keep my hand to myself." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Nethergarde stands where it stands to keep your sort of friends on the far side of the Portal. If you've business, say it." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've carried my crates without losing one, which is more than I expected. I still don't like what walks with you." },
     { id = "g_default", text = "If you're here about the caravan, it's late. If you're not, it's still late." },
@@ -406,7 +406,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quickly; there's a wagon with a broken axle out front." },
-        { id = "h_again2", text = "I'm listening. I can listen and count crates." },
+        { id = "h_again2", text = "Speak up, then. I can listen and count crates." },
       },
       choices = {
         { text = "What's so urgent about this crate?", next = "crate" },
@@ -624,7 +624,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It keeps them warm, and some nights warm is the same as standing. The Commander would rather I didn't sell it to them, but she's never once sent a bottle back." } },
       choices = {
         { text = "A watcher on duty should be sober, Hann.", next = "BACK", reply = "They should be, and they're not, and I'll not be the one to tell them. Sorry, paladin.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them drink. They've earned it, out there.", next = "BACK", reply = "They have, and I'll keep pouring. Somebody has to keep them warm.", fx = { align = { order = -1 } } },
+        { text = "Let them drink. They've earned it, out there.", next = "BACK", reply = "They have, and I'll keep pouring. A warm mug's the least this town owes them.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Hann.", next = "BACK" },
       },
     },
@@ -747,7 +747,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Grandmother turned up a card this morning and said a friend was coming, and for once I think she was right." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! Grandmother turned up a card this morning and said a friend was coming, and for once I think she was right." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Grandmother says to be civil to everyone who comes through the door, so I'm being civil, and that's all." },
     { id = "g_default", text = "Reagents, powders, candles and seeds. If it's for a spell, I've likely got it, and if it's for a curse, ask my grandmother." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Good, because the candles don't buy themselves, and Grandmother keeps telling me business will pick up." },
@@ -827,7 +827,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Constantly, and I don't blame them, but Gran's never cursed a soul, whatever people say. She reads cards and frightens people into staying indoors, and in Duskwood, frightening people indoors is a mercy." } },
       choices = {
         { text = "The Church should look into her trade, all the same.", next = "BACK", reply = "Let them look, then, and they'll find an old woman with cards. She'll make them stay indoors too.", fx = { align = { order = 1 } } },
-        { text = "Her cards are her own business, Alyssa.", next = "BACK", reply = "I'm glad someone says it. She means no harm.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Her cards are her own business, Alyssa.", next = "BACK", reply = "Thank you for saying it. She means no harm.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else, Alyssa.", next = "BACK" },
       },
     },
@@ -1041,7 +1041,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "We have a few, and good ones, though most of my folk would rather tinker with a problem than pray over it. I've been praying over a cracked bronze tube all week, for what it's worth, and the crack's grown two millimetres." } },
       choices = {
         { text = "Prayer and tinkering can work together, Herble.", next = "BACK", reply = "I keep hoping so, and the tube keeps disagreeing. Thank you, though.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep tinkering. Prayer won't fix a cracked tube.", next = "BACK", reply = "You're right, and I'll keep at it. Prayer and a wrench, maybe.", fx = { align = { light = -1 } } },
+        { text = "Keep tinkering. Prayer won't fix a cracked tube.", next = "BACK", reply = "Sound engineering, that, and I'll keep at it. Prayer and a wrench, maybe.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Herble.", next = "BACK" },
       },
     },
@@ -1193,7 +1193,7 @@ P:NPC {
     { id = "n_soldier", cat = "soldier", when = { tabard = true },
       text = "You're wearing colours! Are you from Stormwind, and has Stormwind finally sent soldiers, or is it only you?" },
     { id = "n_weary", cat = "weary", when = { deathsHere = { min = 1 } },
-      text = "You've been out there and come back looking worse. That's what happens, and that's why I stay in." },
+      text = "You've been out there and come back looking worse. I stay in, and I look exactly as I did yesterday." },
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { aura = { 20707, 20762, 20763, 20764, 20765 } },
       text = "Someone's tied your soul to a stone so you can come back if you fall, and out here, where the dead get up on their own, I'm not sure that comforts me. Mind you come back as yourself, if it comes to it." },
   },
@@ -1270,7 +1270,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Would it? The Watch keeps telling me lamps don't scare ghouls, and Stormwind keeps sending no guards at all. If you can do what they won't, then at least somebody in this town will have tried." } },
       choices = {
         { text = "You should petition the watch properly for an escort.", next = "BACK", reply = "I have, again and again, and the Watch has no men. I'll ask again.", fx = { align = { order = 1 } } },
-        { text = "Forget the guards, Farrin. Waiting is killing you.", next = "BACK", reply = "You're right, and I'm still afraid. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Forget the guards, Farrin. Waiting is killing you.", next = "BACK", reply = "I know it, and I'm still afraid. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Who should be guarding the graves?", next = "guards" },
       },
     },
@@ -1288,7 +1288,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I've asked myself that every night since you walked in, and the answer keeps changing. With you beside me, perhaps, but I'd want to go in daylight, if Duskwood still has any." } },
       choices = {
         { text = "In daylight, then. I'll come back for you.", next = "BACK", reply = "Then I'll wait, and I'll have my good coat brushed. He always liked that coat.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If you won't walk alone, you'll never really walk.", next = "BACK", reply = "You're right, and I hate that you're right. I'll try.", fx = { align = { honor = -1 } } },
+        { text = "If you won't walk alone, you'll never really walk.", next = "BACK", reply = "That's the truth, and I hate that it's the truth. I'll try.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Farrin?", next = "BACK" },
       },
     },

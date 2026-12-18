@@ -645,7 +645,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I'm sure of it, though I'm a priestess and not a shaman, so I feel it as Elune's light and you'll feel it as something else. The ground around each altar stays a little warmer, and the wild things gather there even when they're dangerous to us. Whatever lives in these hills remembers that the altars once meant something." } },
       choices = {
-        { text = "Sacred places deserve protecting, whoever raised them.", next = "BACK", reply = "I'm glad to hear a shaman say it. Elune's places and the spirits' places aren't so far apart, I think.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Sacred places deserve protecting, whoever raised them.", next = "BACK", reply = "It heartens me to hear a shaman say it. Elune's places and the spirits' places aren't so far apart, I think.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Elune's altars are no concern of the Horde's.", next = "BACK", reply = "Perhaps not, but the dark that put them out doesn't care whose altars they are. I'd be glad of your help either way.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -655,13 +655,13 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Ghosts of the Highborne, I'm told, and creatures drawn to the old magic that still clings there. Elune's light will hold them back, I'm sure of it, but a friend with fire in their hands would be a comfort all the same." } },
       choices = {
         { text = "Elune's light and my fire will see you through.", next = "BACK", reply = "I'll feel safer with both. Between us we'll light every torch before the ghosts know we've come.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You're braver than you are wise, priestess.", next = "BACK", reply = "Maybe I am, but someone has to light them, and I'd rather it was me than no one. You're welcome to come and keep me wise.", fx = { align = { light = -1 } } },
+        { text = "You're braver than you are wise, priestess.", next = "BACK", reply = "Maybe I am, but Elune's fires have been dark too long for my liking. You're welcome to come and keep me wise.", fx = { align = { light = -1 } } },
         { text = "I'll be ready.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Someone must relight them, and I am the one standing here. The altars of Elune were dark too long. I'd rather go with a friend who watches the trees, but I'll go alone if I must, and I think you know that." } },
+      lines = { { id = "xrogue_default", text = "I mean to relight them, and I am the one standing here. The altars of Elune were dark too long. I'd rather go with a friend who watches the trees, but I'll go alone if I must, and I think you know that." } },
       choices = {
         { text = "I'll watch your back. You shouldn't go alone.", next = "BACK", reply = "Oh, thank you, I hoped you would say that! Watch the trees, and I'll watch the altars, and Elune will watch us both.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your courage will get you killed.", next = "BACK", reply = "It might, and I know it, but I'd rather die lighting a torch than live in the dark. Elune did not send me up this mountain to hide in a cave.", fx = { affinity = -1, align = { honor = -1 } } },

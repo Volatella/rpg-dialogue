@@ -335,7 +335,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ho, friend! Come look, come look! You're the best audience I've had all day!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ho there. Come look, but slowly. And don't touch. Please, don't touch." },
     { id = "g_default", text = "Ho there, {class}! Come and look, but slowly, because the small ones startle and then I spend an hour finding them." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back! Good, they have grown since you saw them, or at least I tell myself they have." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, welcome back! They have grown since you saw them, or at least I tell myself they have." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },

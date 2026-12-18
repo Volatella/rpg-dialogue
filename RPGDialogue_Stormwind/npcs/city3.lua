@@ -174,7 +174,7 @@ P:NPC {
     },
     house = {
       lines = {
-        { id = "ho_default", text = "Money, mostly. The kingdom spends like a king while the King isn't here, and someone has to say no, which I find I'm very good at." },
+        { id = "ho_default", text = "Money, mostly. The kingdom spends like a king while the King isn't here, and I find I'm very good at saying no." },
       },
       choices = {
         { text = "To whom?", next = "whom" },
@@ -252,7 +252,7 @@ P:NPC {
     bolvar = { { id = "tp_bolvar", text = "The Highlord is a soldier, and soldiers are not trained for the subtleties of a council chamber. He means well, I'm sure, but he relies on wiser heads than his own, and wisely." } },
     stonemasons = { { id = "tp_stonemasons", text = "The Stonemasons' Guild made demands the treasury couldn't meet, and the House of Nobles made the only sensible decision. That they chose to turn to banditry is their own affair, not mine." } },
     syndicate = { { id = "tp_syndicate", text = "I've heard the name Syndicate, but I've no dealings with Alterac's fallen houses, I assure you. Those who claim otherwise are slanderers with their own agendas." } },
-    varian = { { id = "tp_varian", text = "We all pray for King Varian's return, of course, and I pray as fervently as anyone. Still, the kingdom must be governed in the meantime, and someone must make the difficult decisions." } },
+    varian = { { id = "tp_varian", text = "We all pray for King Varian's return, of course, and I pray as fervently as anyone. Still, the kingdom must be governed in the meantime, and the difficult decisions do not make themselves." } },
     the_stockade = { { id = "tp_the_stockade", text = "The Stockade's troubles are the city guard's affair, not the House of Nobles'. I'd advise anyone thinking of interfering to let the guards handle it, for their own safety." } },
     knows = {
       { id = "tp_knows", text = "A lord of the House hears all manner of things, and repeats very little to strangers. Still, I might indulge you on one or two of these." },

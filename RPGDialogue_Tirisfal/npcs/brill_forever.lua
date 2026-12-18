@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good; I've been wondering how you've fared, and I'm glad to see the Light hasn't burned you through yet." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still standing, I see! Good; I've been wondering how you've fared, and I'm glad to see the Light hasn't burned you through yet." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At my door again. Speak, if you need something; I'll listen, but I'll not pretend to be glad of it today." },
     { id = "g_default", text = "The Light shines for everyone, even here. What can I do for you?" },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "Welcome, paladin. Have you come to train, or only to stand somewhere you're not stared at?" },

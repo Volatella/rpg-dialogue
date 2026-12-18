@@ -160,7 +160,7 @@ P:NPC {
       big = true,
       lines = { { id = "bs_default", text = "Maybe, but I'm a grunt, not a counsellor. Belgrom says hunt, so I hunt, and if he's wrong, the Warchief can tell him so." } },
       choices = {
-        { text = "A soldier follows orders. That's how the Horde holds together.", next = "BACK", reply = "That's right, and that's why the Horde still stands, while the Alliance argues about every order they're given.", fx = { align = { order = 1 } } },
+        { text = "A soldier follows orders. That's how the Horde holds together.", next = "BACK", reply = "That's right. The Horde still stands, while the Alliance argues about every order they're given.", fx = { align = { order = 1 } } },
         { text = "A soldier should know why he kills.", next = "BACK", reply = "I know why. The Grimtotem killed our people, and that's reason enough for any grunt who's buried a friend.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -310,7 +310,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "That depends on who sends the faster adventurer, I suppose. I would gladly share what we find with Runethorn, but the Horde would rather I didn't, and the Horde feeds me." } },
       choices = {
         { text = "Knowledge belongs to everyone. Share it.", next = "BACK", reply = "That is my own heart speaking, and I am glad to hear it from you, though I must still answer to the Horde.", fx = { align = { order = -1 } } },
-        { text = "Keep it for the Horde. That's your duty.", next = "BACK", reply = "You are right, and I will keep it, though the scholar in me will grieve every page I do not share.", fx = { align = { order = 1 } } },
+        { text = "Keep it for the Horde. That's your duty.", next = "BACK", reply = "So the Horde would say, and I will keep it, though the scholar in me will grieve every page I do not share.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

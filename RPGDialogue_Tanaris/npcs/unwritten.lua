@@ -156,7 +156,7 @@ P:NPC {
     third = "{name} met Andi Lynn, a gnome in Gadgetzan with a grudge against the Dunemaul ogres.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I crossed another line off my tally this morning, and I'd bet a silver you had something to do with it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite ogre-hunter! I crossed another line off my tally this morning, and I'd bet a silver you had something to do with it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here to work, the Dunemaul are still out there, and if you're not, I'm busy." },
     { id = "g_default", text = "You look like someone who can swing something heavy, and I have just the place for you to swing it. Have you heard of the Dunemaul?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Dunemaul Compound") }, text = "You took the fight to the Dunemaul, and the road's been quieter for it. I crossed three lines off my tally!" },
@@ -506,7 +506,7 @@ P:NPC {
         { id = "y_y_secret", text = "Should I tell Narain everything, the truth about what I am and what my kin do? Or let him go on thinking I'm a mermaid who sings?" },
       },
       choices = {
-        { text = "Tell him the truth. Love needs honesty.", next = "BACK", reply = "You're right. I'll find the words. They won't rhyme, but I'll find them.", fx = { align = { order = 1 } } },
+        { text = "Tell him the truth. Love needs honesty.", next = "BACK", reply = "Yes, the truth, then. I'll find the words. They won't rhyme, but I'll find them.", fx = { align = { order = 1 } } },
         { text = "Let him keep the dream. It's kinder.", next = "BACK", reply = "Perhaps. A dream is a lovely thing to give someone. I'll keep singing.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

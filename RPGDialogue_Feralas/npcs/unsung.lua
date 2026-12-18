@@ -424,7 +424,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "Goblin traders from Booty Bay sometimes sail in with dyes, and I buy them because I must, and I count my change three times because I must." } },
     elune = { { id = "tp_elune", text = "I keep a moonstone on the counter for Elune's blessing on trade. The Sentinels tease me about it, and then they touch it on the way out." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "A Faire with fortune-tellers and games, you say? I would want to see their ledgers before I believed they made a fair copper." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know, friend. Ask Shandris's people; the Sentinels hear everything, and forget very little." } },
+    _none = { { id = "tp_none", text = "That I cannot say, friend. Ask Shandris's people; the Sentinels hear everything, and forget very little." } },
   },
 }
 

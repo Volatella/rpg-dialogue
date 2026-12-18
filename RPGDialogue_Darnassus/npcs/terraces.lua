@@ -336,7 +336,7 @@ P:NPC {
     sentinels = { { id = "tp_sentinels", text = "We are the walls of Darnassus and the eyes of Ashenvale. Every one of us is needed, and every one we lose is felt." } },
     warsong = { { id = "tp_warsong", text = "Orcs who cut our forest and call it lumber. We answer them in Ashenvale, every season." } },
     thrall = {
-      { id = "tp_thrall", text = "Thrall's orcs fought at Hyjal, and I fought beside them. That's why I don't hate them, and it's also why I know how dangerous they are." },
+      { id = "tp_thrall", text = "Thrall's orcs fought at Hyjal, and I fought beside them. I cannot hate them after that, and I know better than most how dangerous they are." },
       { id = "tp_thrall2", when = { faction = "Horde" }, text = "Your warchief stood at Hyjal, and I respected him there. Tell him his Warsong are making that harder every season." },
     },
     centaur = { { id = "tp_centaur", text = "The centaur are a southern problem, but my patrols have met them on the edge of the Barrens. They don't give ground, so neither do we." } },
@@ -370,7 +370,7 @@ P:NPC {
     { id = "n_dwarf", cat = "class", when = { race = "Dwarf", class = "WARRIOR" },
       text = "A dwarf on the Warrior's Terrace, square as a doorstep. My students will learn something just from trying to knock you over." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest on the Warrior's Terrace. Good; we break things here, and somebody has to mend them." },
+      text = "A priest on the Warrior's Terrace. Good; we break things here, and our last mender left in a huff." },
     { id = "n_green", cat = "greenness", when = { class = "WARRIOR", maxLevel = 15 },
       text = "You're young in the art yet, and it shows in your feet, so plant them, and the rest will follow in its time." },
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
@@ -731,7 +731,7 @@ P:NPC {
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "mathiel_human_soft" }, priority = 10,
       text = "My human friend! I've been telling the Terrace about you, and only one of my sisters has rolled her eyes." },
     { id = "g_smith", text = "Come in, come in! Mind the coals; they bite harder than they look." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Your gear holding up? Let me look at the edges." },
+    { id = "g_back", when = { metBefore = true }, text = "There's a familiar face! Your gear holding up? Let me look at the edges." },
   },
 
   notice = {
@@ -1415,7 +1415,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and help Tharnariun with his bears.", next = "BACK", reply = "A hero gone to Darkshore! I will tell the Terrace so, and Tharnariun will be glad of the help.", fx = { align = { honor = 1 } } },
-        { text = "Mad bears are more trouble than they're worth.", next = "BACK", reply = "Perhaps, but someone has to help them, and Tharnariun cannot do it alone. Think on it, hunter.", fx = { align = { honor = -1 } } },
+        { text = "Mad bears are more trouble than they're worth.", next = "BACK", reply = "Perhaps, but they were not born mad, and Tharnariun cannot heal them alone. Think on it, hunter.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -1875,7 +1875,7 @@ P:NPC {
         { id = "xmage_default", text = "Every day, though I know the druids would frown at any spell for it. I wait for the boats from Auberdine and the hippogryphs, and I've learned to love the waiting a little, even if I'd trade it in an instant." },
       },
       choices = {
-        { text = "Waiting makes his letters precious. I'd keep it that way.", next = "BACK", reply = "You are right, and I would not want it any other way. Every letter is a treasure.", fx = { align = { order = 1 } } },
+        { text = "Waiting makes his letters precious. I'd keep it that way.", next = "BACK", reply = "So I tell myself, and I would not want it any other way. Every letter is a treasure.", fx = { align = { order = 1 } } },
         { text = "If magic brings him nearer, the druids can frown.", next = "BACK", reply = "Perhaps they can, but I would rather not anger them. They might stop looking for him altogether.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2141,7 +2141,7 @@ P:NPC {
         { id = "xmage_default", text = "No, not really, because Telonis says leather that's hurried cracks in the cold, and I believe everything Telonis says. But I'd love to make a mage's satchel one day, with a pocket for every reagent and a little charm stitched on it for luck." },
       },
       choices = {
-        { text = "Take your time. Good work can't be rushed.", next = "BACK", reply = "You are right, and Telonis would agree with you. I will be patient.", fx = { align = { order = 1 } } },
+        { text = "Take your time. Good work can't be rushed.", next = "BACK", reply = "Telonis would say exactly that, so I will be patient.", fx = { align = { order = 1 } } },
         { text = "Rules are made for breaking. Try it.", next = "BACK", reply = "Oh, I could never, Telonis would be so cross with me. But it does sound exciting.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -2199,7 +2199,7 @@ P:NPC {
     },
     future = {
       lines = {
-        { id = "fu_default", text = "I don't know! The Sentinels need bowstrings and bracers as much as they need archers, and somebody has to make them. But if they asked me to pick up a glaive, I suppose I would." },
+        { id = "fu_default", text = "I don't know! The Sentinels need bowstrings and bracers as much as they need archers, and my fingers are quicker with thread than with a bow. But if they asked me to pick up a glaive, I suppose I would." },
       },
       choices = {
         { text = "Stay with the craft. It matters too.", next = "BACK", reply = "You may be right, I think. The Sentinels need bracers as much as anyone.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },

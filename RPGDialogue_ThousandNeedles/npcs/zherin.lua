@@ -104,7 +104,7 @@ P:NPC {
     },
     w7_plains2 = {
       lines = {
-        { id = "w7_plains2_l1", text = "Kodo. The pay buys my mother a new kodo every two seasons. And somebody has to stop the basilisks from being flattened, and the goblins certainly will not. The beasts out here were here first, and I think of myself as their guard as much as the track's." },
+        { id = "w7_plains2_l1", text = "Kodo. The pay buys my mother a new kodo every two seasons. And the goblins would flatten every basilisk on the plain if I let them. The beasts out here were here first, and I think of myself as their guard as much as the track's." },
         { id = "w7_plains2_l2", when = { race = "Tauren" }, text = "You know why, I think: the herd back home eats well because I'm out here. And the beasts on the flats deserve someone who cares if they live, which the goblins do not, and the Earth Mother would not forgive me for leaving them to it." },
       },
       choices = {

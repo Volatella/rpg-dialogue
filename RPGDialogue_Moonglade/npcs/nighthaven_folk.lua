@@ -384,7 +384,7 @@ P:NPC {
       { id = "tp_cairne", text = "I've had tauren elders come for the festival who've known Cairne Bloodhoof since he was a calf. The stories they tell would curl your ears." },
       { id = "tp_cairne2", when = { race = "Tauren" }, text = "Your Cairne sends an elder every year, and the old bull always eats the most cakes. Tell Cairne we'd be delighted to see him in person." },
     },
-    _none = { { id = "tp_none", text = "I'm afraid I think of little but the festival at this time of year. Ask Rabine; he keeps the rest of Nighthaven." } },
+    _none = { { id = "tp_none", text = "At this time of year I think of little but the festival. Ask Rabine; he keeps the rest of Nighthaven." } },
   },
 }
 

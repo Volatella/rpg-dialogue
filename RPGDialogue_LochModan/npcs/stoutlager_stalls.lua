@@ -743,7 +743,7 @@ P:NPC {
         { id = "nr_default", text = "I do when I can get the right root, which grows on the far side o' the Wetlands an' costs me dear. Some years I make it, an' some years I sell my last bolt an' tell folk tae wait." },
       },
       choices = {
-        { text = "A family craft is worth keeping alive.", next = "BACK", reply = "That's why I keep payin' for the root. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A family craft is worth keeping alive.", next = "BACK", reply = "I keep payin' for the root, dear as it's got. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Find a new colour. Times change.", next = "BACK", reply = "A new colour? Ye might as well tell me tae change my name. My mother dyed that red in Ironforge, an' it'll stay red.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

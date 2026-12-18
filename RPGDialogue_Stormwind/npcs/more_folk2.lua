@@ -42,7 +42,7 @@ P:NPC {
       again = {
         { id = "h_x_again1", text = "Aye? Go on, the beasts are fed and I've time." },
         { id = "h_again", text = "Anything else, {g:lad|lass}? I've a boar out back that wants its supper." },
-        { id = "h_again2", text = "I'm listening, and so's the boar." },
+        { id = "h_again2", text = "Out with it, then. I'm listening, and so's the boar." },
       },
       choices = {
         { text = "A beast's trust is earned slowly, with food and patience.", next = "BACK", reply = "Aye, that it is, an' a beast that trusts ye will fight like ten.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1155,7 +1155,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     see = {
-      lines = { { id = "s_default", text = "Soldiers coming and going, and SI:7's lot slipping in and out where they think nobody sees. I see, but I don't say, and that's why nobody bothers me." } },
+      lines = { { id = "s_default", text = "Soldiers coming and going, and SI:7's lot slipping in and out where they think nobody sees. I see, but I don't say, and nobody bothers an old man who doesn't say." } },
       choices = { { text = "Then you'll not say I was here. Something else.", next = "BACK" } },
     },
     job = {
@@ -1354,7 +1354,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye? Ask it, then." },
       },
       choices = {
-        { text = "Rank should be won on the battlefield, not bought with gold.", next = "BACK", reply = "Aye, an' that's why I check every insignia that comes through that door.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Rank should be won on the battlefield, not bought with gold.", next = "BACK", reply = "Aye. I check every insignia that comes through that door, twice.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A forged insignia gets you the same armour as a real one.", next = "BACK", reply = "It'll get ye a cell in the Stockade, an' a word from me tae the Marshal besides.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the armour.", next = "BUSINESS" },
         { text = "Who decides what an officer may wear?", next = "decides" },
@@ -1725,7 +1725,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes, yes, ask away!" },
       },
       choices = {
-        { text = "An insignia means nothing unless the soldier truly earned it.", next = "BACK", reply = "Exactly, and that's why I polish every one as if it were my own.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An insignia means nothing unless the soldier truly earned it.", next = "BACK", reply = "Exactly. I polish every one as if it were my own.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Wear a higher insignia than you've earned; nobody checks.", next = "BACK", reply = "Ha! So does the Sergeant Major, my friend, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "What counts as an accessory?", next = "counts" },
@@ -3986,7 +3986,7 @@ P:NPC {
         { id = "talked_1", text = "Talked into it? Mate, I tell them what it pays, what it costs, and where they'll sleep, and I've never lied about any of the three. The ones I sign up know what they're signing." },
       },
       choices = {
-        { text = "An honest call to arms is a service to the realm.", next = "BACK", reply = "Somebody has to stand on the wall, and it's better they chose it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "An honest call to arms is a service to the realm.", next = "BACK", reply = "The wall gets manned one way or another, and I'd rather by volunteers than the press-gang.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A recruiter's honesty is still a sales pitch.", next = "BACK", reply = "Maybe so. But I marched before I recruited, and I'd not sell anyone a road I haven't walked.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -4400,10 +4400,10 @@ P:NPC {
     third = "{name} met Erika Tate, who sells cooking supplies at the Pig and Whistle Tavern in Stormwind's Old Town.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and nobody's been poisoned, so you must be cooking it right. Take what you need from the slate." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, and nobody's been poisoned, so you must be cooking it right. Take what you need from the slate." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The price is on the slate, and the slate doesn't haggle, so pay and be off." },
     { id = "g_default", text = "Afternoon. Spices, flour, salt and oil, all at the price on the slate. The slate doesn't argue, and neither do I." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back, so the last lot can't have poisoned anyone. What do you need?" },
+    { id = "g_2", when = { metBefore = true }, text = "Back again? Then the last lot can't have poisoned anyone. What do you need?" },
     { id = "g_3", when = { timeOfDay = "night" }, text = "The kitchen's still hot and so am I, so buy quickly or sit down and eat." },
   },
   notice = {
@@ -4426,7 +4426,7 @@ P:NPC {
         { id = "hello_again3", text = "Well?" },
       },
       choices = {
-        { text = "A fixed price on the slate is fair to everyone who buys.", next = "BACK", reply = "That's why I keep it, friend, and nobody in the tavern can say I've cheated them.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fixed price on the slate is fair to everyone who buys.", next = "BACK", reply = "Written in chalk and never rubbed out, friend, and nobody in the tavern can say I've cheated them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Change the slate when a rich customer walks in.", next = "BACK", reply = "And the slate's a liar, and so am I, and the Langstons would throw me out on my ear.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the cooking supplies.", next = "BUSINESS" },
         { text = "They say you never haggle.", next = "haggle" },

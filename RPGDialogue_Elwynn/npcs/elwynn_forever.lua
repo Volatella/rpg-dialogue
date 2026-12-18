@@ -109,7 +109,7 @@ P:NPC {
 
     experiments = {
       lines = {
-        { id = "ex_default", text = "The Master's apprentices practise polymorphing each other, and then something goes wrong, and then there's a sheep in the library who used to be called Edmund. Somebody has to clean up after the sheep, and when I'm in trouble, that somebody is me." },
+        { id = "ex_default", text = "The Master's apprentices practise polymorphing each other, and then something goes wrong, and then there's a sheep in the library who used to be called Edmund. Cleaning up after the sheep is the Master's favourite punishment, and I am in trouble rather a lot." },
       },
       choices = {
         { text = "That's a cruel punishment.", next = "experiments_cruel" },
@@ -696,7 +696,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've a seam waiting, kobolds permitting, so let's have it." },
-        { id = "h_again2", text = "I'm listening, though I'm watching the tunnel too." },
+        { id = "h_again2", text = "Talk away, though I'm watching the tunnel too." },
       },
       choices = {
         { text = "What's the trouble with the kobolds?", next = "kobolds" },
@@ -1150,7 +1150,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "I'm Riley Peltskinner. The Peltskinners have been skinning and tanning in this valley longer than anyone remembers, and Eagan's the one you'll hear about, but somebody has to teach the young ones." },
+        { id = "h_default", key = true, text = "I'm Riley Peltskinner. The Peltskinners have been skinning and tanning in this valley longer than anyone remembers, and Eagan's the one you'll hear about, but I'm the one with the patience to teach the young ones." },
         { id = "h_wolves", when = { questDone = TODO_QUEST("Wolves Across the Border") },
           text = "Eagan says you cleared out a good few of those wolves for him. That's meat for his table and hides for mine, so I'm grateful too." },
       },
@@ -1346,7 +1346,7 @@ P:NPC {
     dwarf = {
       lines = {
         { id = "dw_default", text = "Stormwind's always been short o' good hunters, an' Ironforge has more than it can feed. So when the Abbey asked, a few of us came down from the mountain to teach, an' I drew Northshire." },
-        { id = "dw_human", when = { race = "Human" }, text = "Your folk were never much for huntin' with beasts. Swords an' horses an' knights, aye, but not a bow an' a bear at yer side. That's changin', an' somebody has to teach ye." },
+        { id = "dw_human", when = { race = "Human" }, text = "Your folk were never much for huntin' with beasts. Swords an' horses an' knights, aye, but not a bow an' a bear at yer side. That's changin', an' I'd sooner teach ye meself than leave it to some fool who'll get ye mauled." },
       },
       choices = {
         { text = "Do you miss the mountain?", next = "dwarf_miss" },

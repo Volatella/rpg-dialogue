@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You're back. Good. I've a string set aside that's better than anything on my rack, and you may have it at cost." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Elune guided you back, then. Good. I've a string set aside that's better than anything on my rack, and you may have it at cost." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows and arrows, for the price on the tag. I don't haggle, and I don't chat." },
     { id = "g_default", text = "Bows, arrows, strings, as the Sentinels have carried since the War of the Ancients. If you need something else, you've come to the wrong tree." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Let me see how you're holding that bow; I'll know where you've been." },

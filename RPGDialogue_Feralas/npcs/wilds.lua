@@ -537,7 +537,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "I am a daughter of Elune who has spent her life in these forests. Feathermoon guards the coast, but somebody must guard the creatures, and that duty fell to me." } },
+      lines = { { id = "b2_1_l", text = "I am a daughter of Elune who has spent her life in these forests. Feathermoon guards the coast, but the creatures have no wall to stand behind, so I became theirs." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -620,7 +620,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Perhaps, in time, but not while the ogres squat in Eldre'Thalas and the naga dig along the coast. The Circle teaches patience, and I'm afraid I have less of it than I should." } },
       choices = {
-        { text = "Be patient. The forest has outlasted worse than ogres.", next = "BACK", reply = "You are right, and I know it, and still I find my hand on my bow every time I look east.", fx = { align = { order = 1 } } },
+        { text = "Be patient. The forest has outlasted worse than ogres.", next = "BACK", reply = "Wisely said, and I know it, and still I find my hand on my bow every time I look east.", fx = { align = { order = 1 } } },
         { text = "Patience lets the rot spread. Strike now.", next = "BACK", reply = "Perhaps it does, and I want to strike as much as you do, but the Circle would have my oath if I acted alone.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -782,7 +782,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the fire burns brighter for it. Come, sit close, and let the rain pass us by." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. My trust is earned by blades, not by words, and you have not earned much of it yet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. My trust is earned by blades, not by words, and you have not earned much of it yet." },
     { id = "g_main", text = "The Earth Mother walks with you, stranger. Come, sit near the fire; the rain will not reach you here." },
     { id = "g_back", when = { metBefore = true }, text = "You are back. The winds told me you would be." },
   },

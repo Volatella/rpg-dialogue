@@ -112,7 +112,7 @@ P:NPC {
       big = true,
       lines = { { id = "te_default", text = "Trade is a good thing, and I would not end it. But no bargain is worth a mountain that hates us, and the goblins of the Venture Company answer to no one but their own purses." } },
       choices = {
-        { text = "The land comes before any bargain.", next = "BACK", reply = "I'm glad to hear a young voice say it. The mountain remembers every tree, and it will remember who spoke for them.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The land comes before any bargain.", next = "BACK", reply = "It does an old seer good to hear a young voice say it. The mountain remembers every tree, and it will remember who spoke for them.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Horde needs what the goblins bring. Be practical.", next = "BACK", reply = "Practical is what the goblins call it, too, right before the hills burn. I'll not forbid trade, but I'll not forget the cost.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Far Seer.", next = "BACK" },
       },

@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Over a drink they do, when I've got drink, and now that I don't, they mostly sit and stare at the wall. A barkeep hears confession whether he wants to or not, and lately it's been the kind that doesn't fit in a mug." } },
       choices = {
         { text = "Then I'll sit with them a while and listen.", next = "BACK", reply = "That'd be a kindness, and it'd give me a rest from being the only one who listens. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Soldiers should keep their troubles to themselves.", next = "BACK", reply = "Easy said, but they're boys from farms, not stone. Somebody has to hear it.", fx = { align = { light = -1 } } },
+        { text = "Soldiers should keep their troubles to themselves.", next = "BACK", reply = "Easy said, but they're boys from farms, not stone. An innkeeper's ear is cheaper than a priest's, and I pour while I listen.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Daniels?", next = "BACK" },
       },
     },

@@ -111,7 +111,7 @@ P:NPC {
     },
 
     stormwind = {
-      lines = { { id = "sw2_default", text = "Look around the Park: soldiers, envoys, and a few of them called to the moon. Priests find their calling wherever they happen to be standing, and someone must teach them, and remind the humans that the moon has priests as well as the sun." } },
+      lines = { { id = "sw2_default", text = "Look around the Park: soldiers, envoys, and a few of them called to the moon. Priests find their calling wherever they happen to be standing, and I teach the ones who find it here, and remind the humans that the moon has priests as well as the sun." } },
       choices = {
         { text = "Do the Cathedral's priests accept you?", next = "laurena" },
         { text = "The city must feel cramped after Teldrassil.", next = "stormwind_walls" },
@@ -620,10 +620,10 @@ P:NPC {
     },
     kelly_choice = {
       big = true,
-      lines = { { id = "kc_default", text = "That's the question I ask myself every night, and I never like the answer. Father left the business to the three of us, and somebody has to stay and keep it, and Kristy's already chosen not to." } },
+      lines = { { id = "kc_default", text = "That's the question I ask myself every night, and I never like the answer. Father left the business to the three of us, and Kristy's already chosen not to stay, so the keys sit in my apron." } },
       choices = {
         { text = "Family comes first. Kelly should stay and do her share.", next = "BACK", reply = "Every day I tell her so, though she never listens, and she gets a look in her eye whenever Shailiea comes by. Thank you, anyway.", fx = { align = { order = 1 } } },
-        { text = "Let her go. Nobody should live out someone else's duty.", next = "BACK", reply = "You sound just like her, and maybe you're both right. But someone has to keep the shop when Kristy's in Feralas and Kelly's dreaming.", fx = { align = { order = -1 } } },
+        { text = "Let her go. Nobody should live out someone else's duty.", next = "BACK", reply = "You sound just like her, and maybe you're both right. But who keeps the shop, then, when Kristy's in Feralas and Kelly's dreaming?", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

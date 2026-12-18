@@ -186,7 +186,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Let me show you the finest cloth, friend, the kind I keep for those who appreciate it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Cloth, padded and plain. Let me see your measurements. And keep your hands off the silk." },
     { id = "g_default", text = "Cloth, padded and plain, for those who cast instead of block. Let me see what you're wearing, and I'll be honest about it." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and you're still wearing my padding, I see. Good; it suits you better than it suited the last owner." },
+    { id = "g_back", when = { metBefore = true }, text = "Still wearing my padding, I see. Good; it suits you better than it suited the last owner." },
   },
 
   notice = {
@@ -632,7 +632,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", text = "I study what grows on the peak for the Cenarion Circle, and what has stopped growing in the valleys below. The goblins of the Venture Company are cutting Stonetalon to the bone, and someone must remember what it was." } },
+      lines = { { id = "h_default", text = "I study what grows on the peak for the Cenarion Circle, and what has stopped growing in the valleys below. The goblins of the Venture Company are cutting Stonetalon to the bone, and I mean to set down what it was before there is nothing left to compare." } },
       again = { { id = "h_again", text = "If you wish to talk more, the roots will keep." }, { id = "h_again2", text = "Is there more you would know of the peak?" } },
       choices = {
         { text = "What are the goblins doing to the mountains?", next = "goblins" },
@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "Plant. Growth outlasts any war.", next = "BACK", reply = "Yes. That is the old wisdom, and I trust it.", fx = { align = { light = 1 } } },
-        { text = "Fight. The goblins won't stop for seedlings.", next = "BACK", reply = "Perhaps you are right. But someone must still plant after.", fx = { align = { light = -1 } } },
+        { text = "Fight. The goblins won't stop for seedlings.", next = "BACK", reply = "Perhaps you are right. But when the fighting is over, the ground will still want seed.", fx = { align = { light = -1 } } },
       },
     },
     ydruid = {
@@ -795,7 +795,7 @@ P:NPC {
       lines = { { id = "l_default", text = "I give them a gentle end and return them to the earth, as Cenarius would have it. It is the hardest part of the work, and the part I never grow used to." } },
       choices = {
         { text = "A merciful end is still a mercy.", next = "BACK", reply = "So I tell myself, and on most days I believe it.", fx = { align = { order = 1 } } },
-        { text = "You should fight the ones who did this instead.", next = "BACK", reply = "Others of the Circle fight. Someone must stay and mend.", fx = { align = { order = -1 } } },
+        { text = "You should fight the ones who did this instead.", next = "BACK", reply = "Others of the Circle fight. My hands were made for mending.", fx = { align = { order = -1 } } },
       },
     },
     tired = {

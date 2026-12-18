@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Knot Thimblejack, a goblin tailor held prisoner by the Gordok ogres in Dire Maul.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, pal, and still unflattened! See, I told ya, stick with Knot and you'll go far, and so will I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, lookit you, pal, still unflattened! See, I told ya, stick with Knot and you'll go far, and so will I." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep it down, pal, and don't go messin' with my materials, because I need every scrap." },
     { id = "g_default", text = "Psst, over here, and keep it down! You ain't an ogre, which makes you my new best friend, pal, so listen up, because I got a proposition." },
     { id = "g_suit", when = { questActive = TODO_QUEST("The Gordok Ogre Suit") }, text = "You got my materials? Hand 'em over, and don't forget the tannin, because without the tannin all I can make ya is a real big sack." },
@@ -35,7 +35,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     gt_cartel = {
-      lines = { { id = "gt_cartel_l", text = "Pay? They'd sooner write me off as a bad debt and sell my shop. That's why I'm doin' business with you instead, because a rescuer costs less than a ransom." } },
+      lines = { { id = "gt_cartel_l", text = "Pay? They'd sooner write me off as a bad debt and sell my shop. Which leaves me doin' business with you, pal, 'cause a rescuer costs less than a ransom." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
@@ -215,7 +215,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", text = "This is Mizzle, called the Crafty, because Mizzle is the only Gordok who never wanted to be king. Kings come and kings get smashed, but somebody must remember the rules and count the tribute, and that somebody keeps his head." } },
+      lines = { { id = "h_default", text = "This is Mizzle, called the Crafty, because Mizzle is the only Gordok who never wanted to be king. Kings come and kings get smashed, but Mizzle remembers the rules and counts the tribute, and Mizzle keeps his head." } },
       again = {
         { id = "h_again", text = "Does the king want to know more?" },
         { id = "h_again2", text = "Mizzle knows everything in this place, king." },

@@ -332,7 +332,7 @@ P:NPC {
     },
     work_answer = {
       big = true,
-      lines = { { id = "wa_default", text = "Then I'll know somethin' nobody else in Ironforge knows, an' that's worth more tae me than gold. Ye'll forgive me if I don't say what I'd do with it." } },
+      lines = { { id = "wa_default", text = "Then I'll know somethin' nobody else in Ironforge knows, an' that's worth more tae me than gold. What I'd do with it stays between me an' my pillow." } },
       choices = {
         { text = "Share what you learn with the Library.", next = "BACK", reply = "Share it wi' those dusty old beards? Maybe, if they ask nicely, which they never do.", fx = { align = { order = 1 } } },
         { text = "Keep it to yourself. Secrets are worth more hoarded.", next = "BACK", reply = "Ye think like a shopkeeper. Ye'd do well down here.", fx = { align = { order = -1 } } },
@@ -382,10 +382,10 @@ P:NPC {
     third = "{name} met Laris Geardawdle, a gnome scholar in the Ironforge Library with a passionate theory about the origin of oozes.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Wonderful, wonderful, you're the only person who's ever brought me an ooze in a jar that was actually sealed." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Wonderful, wonderful, you're the only person who's ever brought me an ooze in a jar that was actually sealed." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the jars, please, and please don't touch the green one, because I remember very clearly what happened last time." },
     { id = "g_hi", text = "Oh, hello, hello! Mind the jars, they're labelled but not sealed, which is a problem I've been meaning to solve." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Have you seen any oozes since we spoke? Any colour, any consistency, I'm not fussy." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Have you seen any oozes since we spoke? Any colour, any consistency, I'm not fussy." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Little Slime Goes a Long Way") }, text = "Have you been to Un'Goro yet? The slimes there are the purest I've read about, and I simply must have samples!" },
   },
   notice = {
@@ -435,8 +435,8 @@ P:NPC {
     },
     q4_peers2 = {
       lines = {
-        { id = "q4_peers2_l", text = "Oh, it is, it is, and I'd never say otherwise, but somebody has to keep asking the big questions while everyone else fixes the leak. When they take the city back, they'll want to know why the oozes down there grew so big, and I'll be ready with the answer." },
-        { id = "q4_peers2_gn", when = { race = "Gnome" }, text = "Oh, it is, and you'll know that better than any dwarf, but somebody has to keep asking the big questions while the rest of us fix the leak. When we take the city back, we'll want to know why the oozes grew so big down there, and I'll have the answer." },
+        { id = "q4_peers2_l", text = "Oh, it is, it is, and I'd never say otherwise, but I'd rather ask the big questions while everyone else fixes the leak. When they take the city back, they'll want to know why the oozes down there grew so big, and I'll be ready with the answer." },
+        { id = "q4_peers2_gn", when = { race = "Gnome" }, text = "Oh, it is, and you'll know that better than any dwarf, but I'd rather chase the big questions while the rest of us fix the leak. When we take the city back, we'll want to know why the oozes grew so big down there, and I'll have the answer." },
       },
       choices = {
         { text = "Then keep asking, Laris.", next = "BACK", reply = "I shall, loudly, and with diagrams." },
@@ -582,7 +582,7 @@ P:NPC {
     },
     w2_mistake_listen = {
       lines = {
-        { id = "w2_mistake_listen_l0", text = "The ones who've lost a friend do. The rest learn it the hard way, or they dinnae learn it at all. That's why I send them tae Vejrek: a frost troll teaches the lesson quicker than I can." },
+        { id = "w2_mistake_listen_l0", text = "The ones who've lost a friend do. The rest learn it the hard way, or they dinnae learn it at all. I send them tae Vejrek for it: a frost troll teaches the lesson quicker than I can." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },

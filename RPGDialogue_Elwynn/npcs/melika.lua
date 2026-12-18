@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Not since he moved in, because he says the common room's too loud for thinking, and Farley says that's what a common room is for. I take it up and he forgets to eat it, so I suppose I'm feeding the rats as well." } },
       choices = {
         { text = "I'll take his supper up and see he eats it.", next = "BACK", reply = "Would you? He'd be grateful, though he'd never say it. Take the bread and the cheese both.", fx = { align = { honor = 1 } } },
-        { text = "If he won't come down, let him go hungry.", next = "BACK", reply = "I've thought of it, believe me, but Farley would never let me. Somebody has to keep him alive.", fx = { align = { honor = -1 } } },
+        { text = "If he won't come down, let him go hungry.", next = "BACK", reply = "I've thought of it, believe me, but Farley would never let me. Besides, I've grown used to the old goat.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

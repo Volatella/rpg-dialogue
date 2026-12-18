@@ -473,7 +473,7 @@ P:NPC {
     },
 
     seeking = {
-      lines = { { id = "se_default", text = "Young Darkspear priests, mon, who wander off with the Horde and forget their tribe have teachings for them too. When they reach a certain strength, Ur'kyo want to see them, and somebody must say so." } },
+      lines = { { id = "se_default", text = "Young Darkspear priests, mon, who wander off with the Horde and forget their tribe have teachings for them too. When they reach a certain strength, Ur'kyo want to see them, and I be the one who tells them, mon." } },
       choices = {
         { text = "What does Ur'kyo teach?", next = "se_teach" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

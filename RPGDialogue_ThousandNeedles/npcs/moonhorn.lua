@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_lift", text = "You came up the lift? Good, then you've seen the drop. Stay away from the edge, traveller; the Earth Mother made the canyon deep for a reason." },
     { id = "g_active", when = { questActive = TODO_QUEST("Message to Freewind Post") }, text = "Freewind Post, to the southeast. Give the message to Cliffwatcher Longhorn, and no one else." },
     { id = "g_done", when = { questDone = TODO_QUEST("Message to Freewind Post") }, text = "Longhorn has my message, then. Good. I can watch the lift without worrying about the road." },
-    { id = "g_away", when = { away = 14 }, text = "You're back, after {away}! The lift's kept running, and the centaur have kept raiding, so not much has changed." },
+    { id = "g_away", when = { away = 14 }, text = "It has been {away}, friend! The lift's kept running, and the centaur have kept raiding, so not much has changed." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You're stronger than when you carried my message. The centaur would think twice about you now." },
   },
 

@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "w9_names_d", text = "I cut a mark into the axe's haft for each one, and I say the name aloud as I cut it. The haft has been replaced twice, and I kept the old ones, wrapped in hide, under my bed." } },
       choices = {
         { text = "Why keep them?", next = "w9_names2" },
-        { text = "That's a heavy burden.", next = "BACK", reply = "It is the executioner's burden, {class}, and I carry it gladly. Someone must speak their names." },
+        { text = "That's a heavy burden.", next = "BACK", reply = "It is the executioner's burden, {class}, and I carry it gladly. Their names deserve to be spoken aloud, and mine is the voice that still remembers them all." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

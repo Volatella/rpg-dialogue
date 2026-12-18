@@ -486,7 +486,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Stand here beside me and help me shout; Tyler's dropping his left again." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand somewhere else and shout your own advice, if you've any." },
     { id = "g_default", text = "Stand here if you want to see, but don't block me, because I've been shouting at Tyler's footwork all day and I'm not finished." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back for the next bout! Good, you've missed nothing but a ghoul, and it didn't last." },
+    { id = "g_back", when = { metBefore = true }, text = "Just in time for the next bout! Good, you've missed nothing but a ghoul, and it didn't last." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -639,7 +639,7 @@ P:NPC {
     third = "{name} met Mattie Alred, who walks the rings of the Undercity with Edrick Killian.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and your feet are learning the stones too. Fall in; Edrick's already round the corner." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and your feet are learning the stones too. Fall in; Edrick's already round the corner." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Walk on, then. Edrick and I go our own way round, and it isn't yours." },
     { id = "g_default", text = "Walk with us if you want to talk, because Edrick won't stop and I'd sooner not lose him at the next bridge." },
     { id = "g_back", when = { metBefore = true }, text = "There you are again. We've been round the ring twice since we saw you last, by my count." },

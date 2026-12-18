@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Business is business.", next = "BACK", reply = "They keep tellin' me so, chum, and I keep buyin' Jansen's bars instead. Some business is just bad business with a smile on it.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "Stolen ore is stolen, whatever the price.", next = "BACK", reply = "Stolen's a strong word in this port, pal, but I won't argue with you. That's why my steel comes off the boats.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "Stolen ore is stolen, whatever the price.", next = "BACK", reply = "Stolen's a strong word in this port, pal, but I won't argue with you. My steel comes off the boats, and I've the dockets to show it.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -233,10 +233,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, pal, and you've been skinnin', I can smell it! My favourite kind of customer, the productive kind." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, you've been skinnin', I can smell it! My favourite kind of customer, the productive kind." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Salt, thread and dye, prices posted, pal, and no friendly advice included, not for you." },
     { id = "g_shop", text = "Thread, salt, dyes and patterns, all the things a leatherworker needs and can't find in the jungle, pal, priced for people who can't find them. What are you after?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Still skinning things, I hope; it's good for business, and business is good for me." },
+    { id = "g_back", when = { metBefore = true }, text = "Well, well, my best customer! Still skinning things, I hope; it's good for business, and business is good for me." },
   },
 
   notice = {
@@ -361,7 +361,7 @@ P:NPC {
     },
     heat = {
       lines = {
-        { id = "he_default", text = "Badly, unless you salt it and oil it and keep it out of the damp, which in Stranglethorn means never. That's why I sell so much salt, and why I get rich selling it twice to the same people." },
+        { id = "he_default", text = "Badly, unless you salt it and oil it and keep it out of the damp, which in Stranglethorn means never. I sell a mountain of salt, and get rich selling it twice to the same people." },
       },
       choices = {
         { text = "Twice?", next = "heat_twice" },
@@ -669,7 +669,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Not to me, but every repair in this town starts with my iron, and I can tell a good warrior from the state of their gear. The careful ones come in with a scratch or two, and the reckless ones come in with half a breastplate." } },
       choices = {
         { text = "Iron should be sold by honest weight, not by the eye.", next = "BACK", reply = "Every bar on the scale, in front of the buyer. The goblins here would catch me otherwise, but I'd do it regardless.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Goblins short everybody, so short them back.", next = "BACK", reply = "It's tempting, in this town, but I'd not last a week. I'm the honest human with the coal, and that's why they buy from me.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Goblins short everybody, so short them back.", next = "BACK", reply = "It's tempting, in this town, but I'd not last a week. I'm the honest human with the coal, and the goblins buy from me because they can't quite believe it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A warrior looks after their gear before it fails them.", next = "BACK", reply = "You'd be surprised how few do, friend. Look after it and it'll look after you, that's what my old master said.", fx = { align = { order = 1 } } },
         { text = "Armor's meant to take a beating. That's its whole job.", next = "BACK", reply = "Aye, but the beating has to stop somewhere, and that's at my iron. Bring it in before it's too late.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -728,7 +728,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every day, though I don't say it to the goblins, because they'd think I was angling for more pay. I came south when the work up north dried up, and I still say a prayer for home whenever a ship brings word from Stormwind." } },
       choices = {
         { text = "Keep praying for home. The Light hears it.", next = "BACK", reply = "I will, friend. Maybe one day the Light will send a ship with my name on it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers won't buy passage. Save your coin instead.", next = "BACK", reply = "You're right, and I'm saving every copper. But a prayer costs nothing, and I can spare that.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't buy passage. Save your coin instead.", next = "BACK", reply = "Aye, and I'm saving every copper. But a prayer costs nothing, and I can spare that.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -850,7 +850,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Keep your iron dry and your coal drier. The jungle ruins both." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a goblin town, and I'm just a man selling coal, but it pays. I came for the work and never left, and I don't regret it." } },
     second_war = { { id = "tp_second_war", text = "I was a boy in Stormwind during the Second War, carrying coal for the forges that made the swords. I've been doing it ever since." } },
-    stonemasons = { { id = "tp_stonemasons", text = "My father was a Stonemason, and he helped rebuild Stormwind after the war, and they never paid him what they owed. That's why I came south." } },
+    stonemasons = { { id = "tp_stonemasons", text = "My father was a Stonemason, and he helped rebuild Stormwind after the war, and they never paid him what they owed. So I came south, where at least the goblins pay on time." } },
     defias = { { id = "tp_defias", text = "The Defias are what happens when a city doesn't pay its debts, and I understand them better than I'd like. I don't hold with what they do, but I know why they do it." } },
     _none = { { id = "tp_none", text = "I couldn't tell you, friend. I know iron and coal, and that's about the end of it." } },
   },
@@ -1034,7 +1034,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I kept the Cartel's books in Gadgetzan before they sent me here, at a raise of two silver a month. The ledgers are the same, but the customers carry more knives." } },
     advice = { { id = "tp_ad", text = "Leave your spare coin with us before you go into the jungle, friend. The trolls never bother robbing a vault, and the interest is better than anything a troll will give you." } },
-    booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's full of pirates and their money, pal, and somebody has to keep track of it. I'm the somebody, and I don't sleep much." } },
+    booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's full of pirates and their money, pal, and I keep track of every copper of it. I don't sleep much." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "I kept the books in Gadgetzan before they sent me here, and the sand got into everything, even the ledgers. Booty Bay's wetter, but at least the ink dries." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel's the only bank I'd trust, pal, because I've seen the books. Every copper's counted twice, and everyone's watched three times." } },
     bloodsail = { { id = "tp_bloodsail", text = "The Bloodsail have tried to rob the vault twice, and I've counted the cost both times. They didn't get anything, but the repairs were murder." } },
@@ -1269,10 +1269,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and that axe is still on your belt. Good; you're one of the few hunters here with sense enough to carry one." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "That axe is still on your belt, I see. Good; you're one of the few hunters here with sense enough to carry one." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. The axes are on the rack, and you know which end to hold, so help yourself." },
     { id = "g_camp", text = "Axes for clearing brush and axes for clearing raptors, take your pick. Mind the edges; they're sharp." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back in one piece. Good; the axe did its job, then." },
+    { id = "g_back", when = { metBefore = true }, text = "Whole and walking, I see. Good; the axe did its job, then." },
   },
 
   notice = {
@@ -1731,7 +1731,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Twice, and the storm won both times, though the second time I kept my eyebrows. I think engineers and shamans want the same thing, which is lightning that does what it's told, only you ask nicely and I use copper wire." } },
       choices = {
-        { text = "Ask nicely, Gnaz. The elements deserve that respect.", next = "BACK", reply = "You're right, pal, and I'll try it next storm. Maybe the elements like good manners.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Ask nicely, Gnaz. The elements deserve that respect.", next = "BACK", reply = "Huh, ya know, that ain't bad, pal, and I'll try it next storm. Maybe the elements like good manners.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If copper wire works, there's no need to ask the spirits.", next = "BACK", reply = "Ha! I thought so too the first time, pal, and the storm disagreed. Copper and politeness, that's my new plan.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -502,7 +502,7 @@ P:NPC {
     camps = {
       lines = { { id = "cp_default", text = "Aye, in Lordaeron, not three days' ride from this wall. I was a whelp behind a human fence, and now I sell thread to dead humans on the same soil. The spirits have a hard sense of humour, {class}." } },
       choices = {
-        { text = "Thrall broke those fences.", next = "BACK", reply = "He did, and I'd follow him into worse than this. That's why I'm still standing here.", fx = { affinity = 1 } },
+        { text = "Thrall broke those fences.", next = "BACK", reply = "He did, and I'd follow him into worse than this. I'm still standing here on the strength of that alone.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

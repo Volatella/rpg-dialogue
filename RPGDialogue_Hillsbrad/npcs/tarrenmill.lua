@@ -654,7 +654,7 @@ P:NPC {
     },
     opn_plague_r = {
       lines = {
-        { id = "opn_plague_r_default", text = "Nobody does. That's why they keep me out here with the birds." },
+        { id = "opn_plague_r_default", text = "Nobody does. They keep me out here with the birds and pretend not to hear the bubbling." },
       },
       choices = {
         { text = "I had something else on my mind, Lydon.", next = "BACK" },
@@ -1034,7 +1034,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Some do, some don't, and some pretend not to so the others won't see. I still light the fire for the living who pass through, and for a few of ours who like to sit by it and remember." } },
       choices = {
-        { text = "Keep the fire lit. Memory is worth keeping.", next = "BACK", reply = "I will, then, for as long as I've wood to burn. Someone has to remember, and it may as well be me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep the fire lit. Memory is worth keeping.", next = "BACK", reply = "I will, then, for as long as I've wood to burn. The dead deserve a light in the window, and I've the window.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead don't need fires. Waste of wood.", next = "BACK", reply = "Waste it may be, but it's my wood and my fire. You're welcome to sit somewhere colder if it offends you.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1148,7 +1148,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Don't sit by the window after dark. Southshore's scouts like windows." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are whatever's left of Lordaeron once you take away the breathing, and my inn serves both kinds. The chairs are very comfortable, though none of my regulars can tell." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady rules from the Undercity, and Tarren Mill is her front against Southshore. She's never visited my inn, and I'd not expect her to." } },
-    scourge = { { id = "tp_scourge", text = "The Scourge come down from the north sometimes, and we put them back in the ground. It's a dry business, but someone has to do it." } },
+    scourge = { { id = "tp_scourge", text = "The Scourge come down from the north sometimes, and we put them back in the ground. It's a dry business, but Tarren Mill was always good at burying things." } },
     _none = { { id = "tp_none", text = "Ask the High Executor, or better, don't; she doesn't like questions." } },
   },
 }

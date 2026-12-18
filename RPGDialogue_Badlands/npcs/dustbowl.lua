@@ -415,7 +415,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Someone has to stand near the rock elementals while I take readings, and they agitate rather easily. The last time I tried it myself I spent an afternoon flattened under a boulder, and the readings were dreadful." } },
+      lines = { { id = "xwarcl_default", text = "I need a steady pair of hands standing near the rock elementals while I take readings, and they agitate rather easily. The last time I tried it myself I spent an afternoon flattened under a boulder, and the readings were dreadful." } },
       choices = {
         { text = "I'll stand guard, but only if you follow safe procedure.", next = "BACK", reply = "Safe procedure! Yes, of course, absolutely, I'll write it down. Lucien will be thrilled.", fx = { align = { order = 1 } } },
         { text = "Forget procedure. I'll smash them and you can measure the pieces.", next = "BACK", reply = "Smash them? That would rather ruin the data! Though I suppose the pieces would be measurable. No, no, procedure.", fx = { align = { order = -1 } } },

@@ -227,7 +227,7 @@ P:Views { topic = "southwind", views = {
   } },
   { id = "doomed", text = "Building a village on the edge of the sands was asking for it.", fx = { align = { light = -1 }, opinion = { southwind = "doubt" }, trait = { skeptical = 1 } }, replies = {
     { id = "a", text = "Asking for it? They were guarding the rest of us, {class}, and they paid for it with everything.", fx = { affinity = -1 } },
-    { id = "b", text = "Maybe, but somebody has to stand at the edge, or the edge just comes closer." },
+    { id = "b", text = "Maybe, but step back from the edge, and the edge comes to you." },
   } },
 } }
 

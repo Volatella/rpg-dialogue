@@ -899,7 +899,7 @@ P:NPC {
     { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "You're lost, friend, and I'd suggest you go and be lost somewhere with more light in it." },
     { id = "g_back", when = { metBefore = true, class = "WARLOCK" }, text = "Still whole, I see, and still yourself. You'd be surprised how few students manage both." },
     { id = "g_surena_resolved", when = { class = "WARLOCK", thread = { id = "lock_surena", state = "resolved" } }, text = "There you are. Tell me what you refused this week, before you ask me for anything new." },
-    { id = "g_surena_soured", when = { class = "WARLOCK", thread = { id = "lock_surena", state = "soured" } }, text = "You're back. Close the door, and keep whatever you came to say about the past to yourself." },
+    { id = "g_surena_soured", when = { class = "WARLOCK", thread = { id = "lock_surena", state = "soured" } }, text = "You again. Close the door, and keep whatever you came to say about the past to yourself." },
   },
 
   notice = {

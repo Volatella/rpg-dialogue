@@ -33,7 +33,7 @@ P:Views { topic = "_any", views = {
   } },
   { id = "go", text = "Sounds like something I ought to see for myself.", fx = { trait = { brave = 1 } }, replies = {
     { id = "a", text = "I thought you might say that. Go carefully, {class}, and come back and tell me if I had it right." },
-    { id = "b", text = "Of course you should, since your sort always does. Somebody has to walk out there and come back with the truth of it, and it may as well be you." },
+    { id = "b", text = "Of course you should, since your sort always does. The truth of it lies out there, and you've the boots for it." },
     { id = "c", when = { maxLevel = 15 }, text = "Give it a few more seasons first. There's no shame in growing into a thing before you walk into it." },
   } },
 } }
@@ -71,7 +71,7 @@ P:Views { topic = "trade", views = {
   } },
   { id = "dull", text = "Sounds dull. I'd go mad doing that every day.", fx = { align = { order = -1 }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "Dull pays, {class}, and dull doesn't leave you dead in a ditch, so ask me which of us sleeps better.", fx = { affinity = -1 } },
-    { id = "b", text = "Somebody has to do it, or you'd have nothing to buy on your way out to your adventures." },
+    { id = "b", text = "Laugh if you like, but without shopkeepers you'd have nothing to buy on your way out to your adventures." },
   } },
 } }
 

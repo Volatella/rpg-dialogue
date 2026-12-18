@@ -974,7 +974,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Forgive me, shaman. The Temple sent me to tend Auberdine's people, and instead I tend the dead creatures the sea casts up, so I am slow to trust any voice but Elune's." },
       },
       again = {
-        { id = "h_again", text = "I'm listening, though I keep one eye on the tide." },
+        { id = "h_again", text = "Ask away, though I keep one eye on the tide." },
         { id = "h_again2", text = "The poor creatures aren't going anywhere." },
       },
       choices = {
@@ -1038,7 +1038,7 @@ P:NPC {
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom was Elune's temple once, and the Twilight's Hammer pray in it now. I'm told the moonlight doesn't reach the inner halls anymore, and I believe it." } },
     holy_light = { { id = "tp_holy_light", text = "The human priests call it the Light, and I've worked beside them and found their healing true. They pray louder than we do, I'll say that." } },
     scourge = { { id = "tp_scourge", text = "The human ships bring word of the plague in their north, and some of the sailors still have the cough. I've treated three, and none of them would tell me where they'd been." } },
-    _none = { { id = "tp_none", text = "I'm sorry. I only know the shore, and lately not even that; the sea has grown stranger than it was in all my years here." } },
+    _none = { { id = "tp_none", text = "That I couldn't tell you. I only know the shore, and lately not even that; the sea has grown stranger than it was in all my years here." } },
   },
 }
 

@@ -257,7 +257,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They can smell a lie as well as I can hear one. Come and scratch the kodo's ears if you like, and I'll think better of rogues for it." } },
       choices = {
-        { text = "Animals are better company than most people.", next = "BACK", reply = "You are right, I think, and the kodo would agree, so come and scratch his ears, and we will both be in good company.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Animals are better company than most people.", next = "BACK", reply = "I think so too, and the kodo would agree, so come and scratch his ears, and we will both be in good company.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't have time for beasts.", next = "BACK", reply = "Then the beasts will not have time for you either, and that is a lonely way to walk the plains.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -367,7 +367,7 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made every beast, and she made them to be loved. I love every one that comes through my stables, and they know it." } },
     centaur = { { id = "tp_centaur", text = "The centaur ride their own bodies, and they don't need stables. I find that a little sad, though I wouldn't say so to a centaur." } },
     cairne = { { id = "tp_cairne", text = "Cairne has a kodo that he's ridden for twenty years, and he still calls it by name. That's the kind of chieftain I trust." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Ask me about the animals, though, and I'll tell you everything, from the kodo calves to the wind riders." } },
+    _none = { { id = "tp_none", text = "That I can't tell you. Ask me about the animals, though, and I'll tell you everything, from the kodo calves to the wind riders." } },
   },
 }
 
@@ -453,13 +453,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The flats were dead long before the first engine came, friend, all salt and sun and nothing growing. We spill a little oil now and then, but the sun bakes it off by noon, and nobody's complained except the gnomes." } },
       choices = {
         { text = "Dead land is fair use. Race on.", next = "BACK", reply = "That's my view too, mostly, though I've drawn up a little cleaning schedule, just in case the druids come back.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Clean up your spills. Dead land still deserves care.", next = "BACK", reply = "You're right, of course, and I'll add it to my list, which is long, but I promise it's in there near the top.", fx = { align = { light = 1 } } },
+        { text = "Clean up your spills. Dead land still deserves care.", next = "BACK", reply = "Sure, sure, and I'll add it to my list, which is long, but I promise it's in there near the top.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "All the time, and that's why the parts sell! A crash means a new axle, and a new axle means coin for Jinky, though I'll admit I flinch every time one of them comes off the track in a ball of fire." } },
+      lines = { { id = "xapala_default", text = "All the time, and bless 'em for it, because the parts sell! A crash means a new axle, and a new axle means coin for Jinky, though I'll admit I flinch every time one of them comes off the track in a ball of fire." } },
       choices = {
         { text = "Profiting from crashes isn't right, Jinky.", next = "BACK", reply = "I know, I know, and I flinch every time, but the axles have to come from somewhere, and I'd rather they came from me.", fx = { align = { light = 1 } } },
         { text = "Crashes are part of the sport. Sell the axles.", next = "BACK", reply = "Exactly, and I'll keep a spare on the shelf for you too, just in case you ever take a turn too fast.", fx = { align = { light = -1 } } },

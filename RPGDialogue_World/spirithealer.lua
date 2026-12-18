@@ -818,7 +818,7 @@ P:Pool {
     },
     song = {
       lines = {
-        { id = "so_default", text = "No, it is not, and so I keep the record. Someone must remember that every ending was real, even the ones you walked away from." },
+        { id = "so_default", text = "No, it is not, and so I keep the record. Every ending was real, even the ones you walked away from, and I will not let them be forgotten." },
         { id = "so_default2", text = "You are right, and I am glad you are right. If it were only a song, I could stop listening." },
       },
       choices = { { text = "Return me to life.", next = "BUSINESS" }, { text = "Back to my questions.", next = "ask" } },
@@ -1903,7 +1903,7 @@ P:Pool {
         { id = "qo_afraid", priority = 10, when = { npcFlag = "q_afraid" },
           text = "Forever frightens me more. The dark past the mist might be anything, but forever is only more of the same." },
         { id = "qo_count", priority = 10, when = { npcFlag = "q_count" },
-          text = "It would count, because I would remember it. That is the entire reason I keep the file: someone has to be the one who remembers." },
+          text = "It would count, because I would remember it. That is the entire reason I keep the file, and it is reason enough for me." },
         { id = "qo_owed", priority = 10, when = { npcFlag = "q_owed" },
           text = "The dead owe the living their absence. It is the hardest gift to give, and the most necessary. Ask the Forsaken; they forgot to give it." },
         { id = "qo_default",

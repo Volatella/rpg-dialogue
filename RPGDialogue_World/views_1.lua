@@ -92,7 +92,7 @@ P:Views { topic = "the_collector", views = {
   } },
   { id = "careful", text = "I'd rather not end up on the wrong side of whoever he answers to.", fx = { align = { honor = -1 }, opinion = { the_collector = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "Wise. Men who collect gold for thieves answer to worse men, and those men keep lists." },
-    { id = "b", text = "Nobody wants that, but somebody has to cut the purse strings, or the Defias will keep paying for torches." },
+    { id = "b", text = "Nobody wants that, but cut the purse strings and the Defias stop buying torches." },
   } },
   { id = "follow", text = "Follow the gold and you'll find whoever's really behind the Defias.", fx = { opinion = { the_collector = "curious" }, trait = { curious = 1 } }, replies = {
     { id = "a", text = "That's the clever way to look at it. Bandits don't pay for much, so someone's buying something big with all that dust.", fx = { affinity = 1 } },
@@ -126,7 +126,7 @@ P:Views { topic = "northshire_abbey", views = {
   } },
   { id = "soft", text = "It's a nursery for recruits. Real fighting happens elsewhere.", fx = { opinion = { northshire_abbey = "doubt" }, align = { light = -1 }, trait = { proud = 1 } }, replies = {
     { id = "a", text = "Everyone starts somewhere, {class}, and I'd wager you did too. The Abbey's trained more heroes than you've met.", fx = { affinity = -1 } },
-    { id = "b", text = "Somebody has to teach the young ones which end of the sword to hold, {class}, and better it's done in Northshire than in a ditch in Westfall." },
+    { id = "b", text = "I've seen what a farm boy does with a sword nobody taught him to hold, {class}, and better he learns in Northshire than in a ditch in Westfall." },
   } },
 } }
 
@@ -152,7 +152,7 @@ P:Views { topic = "maybell_tommy", views = {
   } },
   { id = "parents", text = "They should respect their parents' wishes. The feud isn't theirs to break.", fx = { opinion = { maybell_tommy = "disapprove" }, align = { order = 1 }, trait = { stern = 1 } }, replies = {
     { id = "a", text = "Old-fashioned of you, but there are those who'd agree. The farms have run on family for generations." },
-    { id = "b", text = "And keep the feud going another generation? Somebody has to be the one who stops it.", fx = { affinity = -1 } },
+    { id = "b", text = "And keep the feud going another generation? A feud ends the day one side gets tired of burying cousins, and I'm tired.", fx = { affinity = -1 } },
   } },
   { id = "sweet", text = "Secret notes and moonlit meetings sound like something out of a ballad.", fx = { opinion = { maybell_tommy = "admire" }, trait = { witty = 1 } }, replies = {
     { id = "a", text = "Like a ballad, aye, and that's what worries me, because most ballads end badly. I hope theirs is the other kind." },
@@ -491,7 +491,7 @@ P:Views { topic = "night_watch", views = {
     { id = "b", text = "Brave, aye, and badly outnumbered, and most of them have buried someone they used to patrol with." },
   } },
   { id = "useless", text = "Waiting behind lamps won't win anything. Somebody has to hunt the evil down.", fx = { opinion = { night_watch = "doubt" }, align = { order = -1 }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "Calor and the Carevins say as much in Darkshire. Maybe you're right, but someone has to keep the lamps lit while the hunters hunt.", fx = { affinity = -1 } },
+    { id = "a", text = "Calor and the Carevins say as much in Darkshire. Maybe you're right, but a hunter needs a lit window to come home to.", fx = { affinity = -1 } },
     { id = "b", text = "Hunting's fine, if you come back. The Watch is still here every morning, which is more than the hunters can say." },
   } },
   { id = "join", text = "They need more blades. I'll stand a watch with them.", fx = { opinion = { night_watch = "support" }, align = { order = 1 }, trait = { generous = 1 } }, replies = {

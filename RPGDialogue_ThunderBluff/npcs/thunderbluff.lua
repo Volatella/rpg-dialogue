@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "xpt_cairne_default", text = "I believe so, though I've lost sleep over it. The Earth Mother teaches that all things return to her in time, and the Forsaken were torn out of that circle by the Scourge, so perhaps the kindest thing we can do is give them somewhere to stand until they find their own way back." } },
       choices = {
         { text = "They deserve a place among us. I'd trust mine with my life.", next = "BACK", reply = "Then they are fortunate in you, and so is the Horde. Bring them to my fire one evening; I would hear their stories myself.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead belong in the earth, Chieftain, not in the Horde.", next = "BACK", reply = "Many of my own elders would agree, and I do not scorn them for it. But the earth did not take them back, and until it does, someone must give them ground to stand on.", fx = { align = { light = -1 } } },
+        { text = "The dead belong in the earth, Chieftain, not in the Horde.", next = "BACK", reply = "Many of my own elders would agree, and I do not scorn them for it. But the earth did not take them back, and until it does, I will give them ground to stand on.", fx = { align = { light = -1 } } },
         { text = "Your elders must still oppose them.", next = "xpt_cairne2" },
         { text = "Can we turn to something else, Chieftain?", next = "BACK" },
       },
@@ -2641,7 +2641,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Fur and rain, every night. The druids come in wearing the one and the shamans smelling of the other, and they always sit together and argue. I named the place after them so they'd feel at home. Now they argue over who gets top billing." } },
       choices = {
-        { text = "Arguing over stew is better than arguing with spears.", next = "BACK", reply = "That's why I keep them fed. A full belly makes for a soft argument, or so I've found.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Arguing over stew is better than arguing with spears.", next = "BACK", reply = "Then let them eat and argue. A full belly makes for a soft argument, or so I've found.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them quarrel properly. A little blood sharpens both sides.", next = "BACK", reply = "Not in my inn, they won't, whatever the old ways say. Blood stains the floor, and I've only just had it scrubbed.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

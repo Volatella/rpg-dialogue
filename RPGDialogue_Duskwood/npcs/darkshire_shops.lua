@@ -180,7 +180,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "st_default", text = "Somebody has to sell the candles, dear, and my husband's buried here, and I'll not leave him to the dark. I talk to him on the way to market, and he's a better listener now than he ever was." } },
+      lines = { { id = "st_default", text = "Darkshire still needs candles, dear, and my husband's buried here, and I'll not leave him to the dark. I talk to him on the way to market, and he's a better listener now than he ever was." } },
       choices = {
         { text = "I'm sorry for your loss.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -225,7 +225,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Mostly it is, because the wagons don't come and folk don't buy. Your spirits won't bring the sun back, I'd guess." } },
       choices = {
         { text = "A tradesman's word should hold, even when the trade is dying.", next = "BACK", reply = "That's all I've left, the word and the shelves. When the last craftsman leaves Darkshire, I'll at least have kept faith with him.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "When a town's dying, take what profit you can and leave.", next = "BACK", reply = "Plenty did, and I watched their wagons go west. Somebody has to stay and sell thread to the ones who can't leave, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "When a town's dying, take what profit you can and leave.", next = "BACK", reply = "Plenty did, and I watched their wagons go west. I'd rather sell thread to the ones who can't leave, friend, than chase the ones who could.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Keep counting, Gunder. A tidy shelf is something to hold on to.", next = "BACK", reply = "It helps, mostly, so long as the count comes out the same as yesterday.", fx = { align = { order = 1 } } },
         { text = "Stop counting. Close the shop and leave.", next = "BACK", reply = "And go where, exactly? Stormwind's full, and Darkshire still needs thread. I'll stay.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -340,7 +340,7 @@ P:NPC {
     },
     crafts_stay = {
       big = true,
-      lines = { { id = "cs_default", text = "Somebody has to keep the last crafters supplied, or they'd leave too. Some days I call that duty. Other days I think I'm just too stubborn to admit the town's dying." } },
+      lines = { { id = "cs_default", text = "Bare shelves would send the last crafters packing too. Some days I call that duty. Other days I think I'm just too stubborn to admit the town's dying." } },
       choices = {
         { text = "That's duty. The town needs you.", next = "BACK", reply = "On the good days I believe it. Thank you for saying it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Then go. No one owes a dying town their life.", next = "BACK", reply = "You're probably right, and I'll stay anyway. Stubborn, as I said.", fx = { align = { honor = -1 } } },
@@ -990,7 +990,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Everything frightens me, so please don't take it personally, but yes, a little, because it looks at the window the same way the thing outside does. Danielle says I fret too much, and maybe I do, but I keep the books and somebody has to count what could go wrong." },
+        { id = "xlock_default", text = "Everything frightens me, so please don't take it personally, but yes, a little, because it looks at the window the same way the thing outside does. Danielle says I fret too much, and maybe I do, but I keep the books and counting what could go wrong is simply what a bookkeeper does." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Everything frightens me, so please don't take it personally, but yes, and more now it's in the shop, because it keeps looking at the window the same way the thing outside does. Danielle says I fret too much, and maybe I do, but I've counted three ways this could go wrong already." },
       },
       choices = {

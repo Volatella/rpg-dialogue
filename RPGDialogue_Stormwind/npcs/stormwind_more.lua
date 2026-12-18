@@ -149,7 +149,7 @@ P:NPC {
         { id = "hc_default", text = "Someone ought to know how such things are done. The Horde had warlocks, and the Scourge has necromancers. The Crown doesn't thank us, but it doesn't send the guard down these stairs either, and we keep our end of that silence." },
       },
       choices = {
-        { text = "The city's right. Better to know the enemy's tools.", next = "BACK", reply = "Right, though it would sooner not say so, and somebody has to read the enemy's books.", fx = { align = { order = 1 } } },
+        { text = "The city's right. Better to know the enemy's tools.", next = "BACK", reply = "Right, though it would sooner not say so, and I've read more of the enemy's books than this city cares to know.", fx = { align = { order = 1 } } },
         { text = "A coven shouldn't need the Crown's blessing.", next = "BACK", reply = "It doesn't, and it never asked. The Crown's tolerance is a convenience, not a requirement.", fx = { align = { order = -1 } } },
         { text = "Let's leave the Crown out of it.", next = "BACK" },
       },
@@ -657,7 +657,7 @@ P:NPC {
       },
       choices = {
         { text = "There's no comparison. We restore; you steal.", next = "BACK", reply = "You restore and we harvest, and both of us decide what happens after a death. I'd think about that, if I were you.", fx = { align = { light = 1 } } },
-        { text = "Fair. The line is thinner than we admit.", next = "BACK", reply = "I'm glad a priest can admit it, because most of your brothers on the steps won't.", fx = { align = { light = -1 } } },
+        { text = "Fair. The line is thinner than we admit.", next = "BACK", reply = "Well, well, a priest who'll admit it. Most of your brothers on the steps won't.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -2784,7 +2784,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Got a minute? I've a rocket here that whistles in three notes." },
         { id = "h_again2", text = "Anything more? I love to talk shop." },
-        { id = "h_again3", text = "I'm listening, and nothing's lit." },
+        { id = "h_again3", text = "Fire away, so to speak, since nothing's lit." },
       },
       choices = {
         { text = "A fireworks seller should always warn the buyer about the danger.", next = "BACK", reply = "Absolutely, which is why there's a warning label on everything, even the sparklers.", fx = { align = { honor = 1 } } }, -- dp_stance

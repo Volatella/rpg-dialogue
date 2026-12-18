@@ -218,7 +218,7 @@ P:NPC {
       },
     },
     tribe = {
-      lines = { { id = "t_default", text = "Ha! You should see a Ragetotem calf wrestle before it can even walk. Somebody has to fight, and we're good at it, and the ones who survive their cousins grow up very hard to knock over." } },
+      lines = { { id = "t_default", text = "Ha! You should see a Ragetotem calf wrestle before it can even walk. We fight because we're good at it, and the ones who survive their cousins grow up very hard to knock over." } },
       choices = {
         { text = "Who are Ker and Torm to you?", next = "cousins" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -640,7 +640,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I'm Kary Thunderhorn, and I teach tracking, along with whatever else a hunter needs. Holt's the archer and Urek's the storyteller, so somebody has to be the one who actually knows where the beast went." },
+        { id = "h_default", key = true, text = "I'm Kary Thunderhorn, and I teach tracking, along with whatever else a hunter needs. Holt's the archer and Urek's the storyteller, so I'm the one who actually knows where the beast went." },
         { id = "h_nothunt", when = { ["not"] = { class = "HUNTER" } }, text = "You're no hunter, but you walk like someone who's been followed recently. Watch your back on the plains." },
       },
       again = { { id = "h_again", text = "The tracks won't wait for us. Be quick; An'she's going down and they go with her." } },
@@ -668,7 +668,7 @@ P:NPC {
       lines = { { id = "tp_default", text = "Easier than beasts, because people lie with their mouths and never with their feet. I don't do it for anyone who asks, though, because a tracker who hunts people for coin is a different kind of hunter." } },
       choices = {
         { text = "Some people deserve to be hunted down.", next = "BACK", reply = "Then let the law of the Horde decide who they are, not your bow alone. Once you start choosing your own quarry among people, it gets easier every time.", fx = { align = { light = -1 } } },
-        { text = "You're right. Keep the skill for beasts.", next = "BACK", reply = "I'm glad you see it, because not every young hunter does. The beasts never lie to you, and that's a better trail to spend your life on.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right. Keep the skill for beasts.", next = "BACK", reply = "That's a true hunter's answer, and not every young hunter gives it. The beasts never lie to you, and that's a better trail to spend your life on.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     urek = {
@@ -1360,7 +1360,7 @@ P:NPC {
       big = true,
       lines = { { id = "gr3_default", text = "I told Kary, and she said goblins spill oil wherever they go, which is true. But I'm afraid if I keep quiet it'll spread, and if I say too much the elders will think I'm a calf crying wolf. What would you do?" } },
       choices = {
-        { text = "Go to the elders. Better to be laughed at than silent.", next = "BACK", reply = "You're right. I'll take a handful of the dead grass with me so they can see it, and then they can laugh all they like.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Go to the elders. Better to be laughed at than silent.", next = "BACK", reply = "Better laughed at than silent, yes. I'll take a handful of the dead grass with me so they can see it, and then they can laugh all they like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait on elders. Pull up their stakes yourself.", next = "BACK", reply = "Me? Against goblins with saws? Well, maybe I could pull up one or two stakes at night.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

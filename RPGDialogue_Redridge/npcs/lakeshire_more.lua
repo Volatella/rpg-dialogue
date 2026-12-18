@@ -370,7 +370,7 @@ P:NPC {
 
     teach = {
       lines = {
-        { id = "t_default", text = "Locks, mostly. Not every young thief has hands as quick as mine, so somebody has to show them how a tumbler thinks before they're sent anywhere that matters." },
+        { id = "t_default", text = "Locks, mostly. Not every young thief has hands as quick as mine, and I enjoy showing them how a tumbler thinks before they're sent anywhere that matters." },
       },
       choices = {
         { text = "How does a tumbler think?", next = "teach_tumbler" },
@@ -1173,7 +1173,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'll keep sorting while you ask." },
-        { id = "h_again2", text = "I'm listening; the leaves don't mind." },
+        { id = "h_again2", text = "Ask away; the leaves don't mind." },
       },
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },

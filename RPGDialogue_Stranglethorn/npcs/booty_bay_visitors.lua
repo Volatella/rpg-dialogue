@@ -808,7 +808,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Ruzzgot?", next = "BACK" } },
     },
     raptors = {
-      lines = { { id = "rp_default", text = "Do they ever, partner! A raptor pack will chase a mule for a mile, and the mule knows it, so it bolts, and then I've got a crate of Gadgetzan whiskey rollin' off into the brush. That's why my wagons carry fireworks from Crazk Sparks, because nothin' scatters a pack like a rocket up the backside." } },
+      lines = { { id = "rp_default", text = "Do they ever, partner! A raptor pack will chase a mule for a mile, and the mule knows it, so it bolts, and then I've got a crate of Gadgetzan whiskey rollin' off into the brush. These days my wagons carry fireworks from Crazk Sparks, because nothin' scatters a pack like a rocket up the backside." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 

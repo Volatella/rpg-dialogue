@@ -636,7 +636,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, welcome, friend. Touch the notes if you like. You're careful." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah, welcome. Please don't touch the notes. Any of them." },
     { id = "g_hi", text = "Ah, welcome. Please don't touch the notes, they're in an order." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. I've been rereading something you might find useful." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, my visitor again. I've been rereading something you might find useful." },
   },
 
   notice = {
@@ -1375,7 +1375,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Father Cobb, and I keep the priests' lessons here with Miles and Malakai. I had a little parish in Lordaeron once, before the plague came through, and I suppose I still think of my students as a congregation." },
         { id = "h_notpriest", when = { ["not"] = { class = "PRIEST" } }, text = "You're not a priest, but that's no matter. Everyone needs a quiet word now and then, and I've plenty to spare." },
       },
-      again = { { id = "h_again_x", text = "I'm listening, child, as well as I'm able." }, { id = "h_again", text = "Anything more, child? I've nowhere else to be, and no one left in Lordaeron waiting for me." } },
+      again = { { id = "h_again_x", text = "Speak, child, and I'll hear you as well as I'm able." }, { id = "h_again", text = "Anything more, child? I've nowhere else to be, and no one left in Lordaeron waiting for me." } },
       choices = {
         { text = "Teach me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "Tell me about your parish.", next = "parish" },
@@ -1770,7 +1770,7 @@ P:NPC {
       choices = { { text = "Perhaps it means he's still alive. Something else.", next = "BACK" } },
     },
     shaman = {
-      lines = { { id = "sh_default", text = "Once, as a calf, I begged the elders to test me. The spirits did not answer, and I was angry for a whole season, until I learned that someone has to carry water to the ones who listen." } },
+      lines = { { id = "sh_default", text = "Once, as a calf, I begged the elders to test me. The spirits did not answer, and I was angry for a whole season, until I learned that carrying water to the ones who listen is its own kind of hearing." } },
       choices = {
         { text = "That's a humble way to see it.", next = "BACK", reply = "Only the true way, friend. A herd needs every kind of tauren." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

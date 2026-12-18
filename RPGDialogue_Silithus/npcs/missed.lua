@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Arcanist Nozzlespring, who handles explosives for the Ironforge Brigade outside Hive'Zora.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and with the correct number of limbs! Splendid, because I've a new tunnel plotted and I'd value your help." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Correct number of limbs, I count! Splendid, because I've a new tunnel plotted and I'd value your help." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please step around the crates and not over them, and please be quick about it." },
     { id = "g_default", text = "Oh, splendid, a new arrival! Please step around the crates and not over them, since about forty percent of what's in this camp is explosive and I've rather lost track of which forty." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Ironforge Brigade Needs Explosives!") }, text = "Is that my powder? Do say it's my powder, because I've a tunnel plotted out to the inch and nothing whatever to put in it." },
@@ -81,7 +81,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes, what else? I can talk and measure powder, as long as I don't do it near a candle." },
-        { id = "h_again2", text = "I'm listening with at least one ear." },
+        { id = "h_again2", text = "Go on, I've at least one ear free." },
       },
       choices = {
         { text = "How do you collapse a hive tunnel?", next = "collapse" },
@@ -165,7 +165,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "Gnomeregan trained, Ironforge housed, and Silithus posted. I go where the interesting problems are, and where the Brigade sends me." } },
     silithid = { { id = "tp_sil", text = "Burrowing insects in hives of resin and sand. I am working on bringing the hives down, one junction at a time." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's outside my field, and my field is fairly specifically things that explode." } },
+    _none = { { id = "tp_none", text = "That's outside my field, and my field is fairly specifically things that explode." } },
   },
 }
 

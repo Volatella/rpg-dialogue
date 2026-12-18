@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "Somebody has to stop Kurzen before his madness spreads any further, and he is here. I didn't choose this jungle. I won't leave it until that's done." } },
+      lines = { { id = "dt_default", text = "Kurzen's madness will spread unless he is stopped, and he is here. I didn't choose this jungle. I won't leave it until that's done." } },
       choices = {
         { text = "Thank you. Let me ask something else.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "You did the right thing.", next = "left_stormwind", reply = "I hope so, and I hope Stormwind sees it the same way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Stormwind will call it desertion.", next = "left_stormwind", reply = "It might, and that's why I've tried to tell the city our side of it.", fx = { affinity = -1, align = { order = 2 } } },
+        { text = "Stormwind will call it desertion.", next = "left_stormwind", reply = "It might, so I've tried to tell the city our side of it.", fx = { affinity = -1, align = { order = 2 } } },
         { text = "Does Stormwind even know?", next = "left_stormwind", fx = { trait = { curious = 1 } } },
       },
     },
@@ -679,7 +679,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "It took the discipline out of them first, which in a soldier is the most frightening thing to watch, and then it took their loyalty. Good men who had drilled together for years turned on each other almost overnight, and I am still trying to understand why." } },
       choices = {
         { text = "Discipline is a soldier's armor. Without it, anything gets in.", next = "BACK", reply = "You've put it better than I could. Once the armor cracks, the jungle gets in and the madness follows.", fx = { align = { order = 1 } } },
-        { text = "Discipline only holds so long. Every soldier breaks eventually.", next = "BACK", reply = "I've seen enough of them break to know you're right. That's why I keep trying to find what breaks them first.", fx = { align = { order = -1 } } },
+        { text = "Discipline only holds so long. Every soldier breaks eventually.", next = "BACK", reply = "I've seen enough of them break to know you're right. I keep trying to find what breaks them first, before the jungle does.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -912,7 +912,7 @@ P:NPC {
     zul_gurub = { { id = "tp_zul_gurub", text = "The trolls' blood magic has a smell to it, and I've caught it on the wind from the north. I'd study it if I dared, but I'd rather keep my soul." } },
     new_plague = { { id = "tp_new_plague", text = "I've read the reports from the north about the plague in Lordaeron, and I've wondered if something like it got into Kurzen's men. I pray it didn't, because I don't know how to cure that." } },
     scourge = { { id = "tp_scourge", text = "The Scourge are the dead raised by the plague, and the north is lost to them. I've seen enough death out here to know I don't want to see it walk." } },
-    _none = { { id = "tp_none", text = "I'm afraid I've no answer. I'll add it to my list of questions; it's a long list." } },
+    _none = { { id = "tp_none", text = "The Light hasn't given me that answer yet. I'll add it to my list of questions; it's a long list." } },
   },
 }
 
@@ -928,7 +928,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Good; keep your voice down, but I'm glad of you, since you're one of the few I trust in this part of the jungle." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Good; keep your voice down, but I'm glad of you, since you're one of the few I trust in this part of the jungle." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down. This jungle has ears, and I'd rather they heard nothing from you today." },
     { id = "g_careful", text = "Keep your voice down. This part of the jungle has ears, and some of them belong to Kurzen." },
   },

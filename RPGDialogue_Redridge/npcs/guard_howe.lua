@@ -24,7 +24,7 @@ P:NPC {
       text = "You came back. I've counted the Blackrock torches on the ridge since we spoke, as I always do, but I've thought about other things too, which isn't like me at all." },
     { id = "g_flirt_no", when = { npcFlagBefore = "guard_howe_flirt_no" }, priority = 8, once = true,
       text = "Back to business, then, and that suits me well enough. I'm better at orcs than at talking, as you saw." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. How many Blackrock have you put down since we spoke?" },
+    { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see. How many Blackrock have you put down since we spoke?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Blackrock Bounty") }, text = "Return once you've slain fifteen of their champions. Not before." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. They raided twice while you were away, and I counted every torch." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You're a different fighter than the one who first stopped at this bridge. The Blackrock will learn that too." },

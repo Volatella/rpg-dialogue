@@ -43,7 +43,7 @@ P:NPC {
         { id = "h_sw", when = { zone = "Stormwind City" },
           text = "Stormwind is a city of stone and smoke, and I confess it took me some weeks to sleep here. Your people built all this out of quarried rock, which is more than the orcs bother to do, so perhaps you'll understand why I've come to ask for help with my forest." },
         { id = "h_if", when = { zone = "Ironforge" },
-          text = "There's not a single living tree inside this mountain, and the forge-heat sits on me like a fever. Still, the dwarves fight like the mountain itself when they're roused, and that's why the Sentinels sent me down here among them." },
+          text = "There's not a single living tree inside this mountain, and the forge-heat sits on me like a fever. Still, the dwarves fight like the mountain itself when they're roused, and the Sentinels sent me down here to learn how they do it." },
         { id = "h_dn", when = { zone = "Darnassus" },
           text = "It's a strange thing to stand among the boughs of Teldrassil and speak of trees dying. Ashenvale was our home long before this one, and the orcs are cutting into the heart of it while we sit safe across the sea." },
         { id = "h_druid", when = { class = "DRUID" },
@@ -220,7 +220,7 @@ P:NPC {
       },
     },
     k_nelf = {
-      lines = { { id = "kn_default", text = "Come to Silverwing Hold, and bring others with you. The forest won't ask it of you, because the forest never asks, but your ancestors planted those groves and somebody has to stand between them and the axes." } },
+      lines = { { id = "kn_default", text = "Come to Silverwing Hold, and bring others with you. The forest won't ask it of you, because the forest never asks, but your ancestors planted those groves and I would rather die among them than read of their felling in a letter." } },
       choices = {
         { text = "Then I'll stand there. Ishnu-alah, Sentinel.", next = "BACK", fx = { affinity = 2 } },
         { text = "We lost a world once. We can't lose this one too.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
@@ -289,9 +289,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, {g:brother|sister}! You came back, and the Outriders are glad of it, and so am I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Fight for the mill or move along, because I have no time for talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Fight for the mill or move along, because I have no time for talk." },
     { id = "g_default", text = "Lok'tar, {g:brother|sister}! The Warsong Outriders need fighters in the Gulch, and you look like you could swing an axe." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Have you come to fight for the mill, or only to talk? Either way, stand here a moment, for the Horde needs both." },
+    { id = "g_back", when = { metBefore = true }, text = "Lok'tar. Have you come to fight for the mill, or only to talk? Either way, stand here a moment, for the Horde needs both." },
     { id = "g_marks", when = { carrying = { 20558, min = 3 } }, text = "I smell the Gulch on you, and you're carrying the marks to prove it. Hand them over, and the Outriders will know you've stood at the mill." },
     { id = "g_mark", when = { carrying = 20558 }, text = "One mark from the Gulch, I see. Win two more and bring them to me, and the clan will remember you." },
     { id = "g_honored", when = { reputation = { faction = "Warsong Outriders", min = "honored" } }, text = "The Outriders say your name around the fires at the mill now. That's no small thing, because Warsong orcs don't praise easily." },
@@ -398,7 +398,7 @@ P:NPC {
       lines = { { id = "ws_default", text = "They say it, and maybe they believe it, but they have a whole forest and we have a desert. Thrall teaches us to respect the land, and the Warsong do try, in our way, but no orc child ever grew up warm on respect. Which matters more, do you think?" } },
       choices = {
         { text = "The Horde's survival comes first. Cut what you need.", next = "BACK", reply = "I will not argue with you, {g:brother|sister}. Our children must grow up warm, and the elves can share their forest or watch us take it.", fx = { opinion = { ashenvale = "necessary" }, align = { order = 1 }, learn = { "ashenvale" } } },
-        { text = "A forest is not ours to tame. Take less, or nothing.", next = "BACK", reply = "You speak like a shaman, and perhaps that is no bad thing. But respect will not keep our children warm through a Durotar winter, and someone must swing the axe.", fx = { opinion = { ashenvale = "wrong" }, align = { order = -1 }, learn = { "ashenvale" } } },
+        { text = "A forest is not ours to tame. Take less, or nothing.", next = "BACK", reply = "You speak like a shaman, and perhaps that is no bad thing. But respect will not keep our children warm through a Durotar winter, and I have seen what a cold night does to a child with no fire.", fx = { opinion = { ashenvale = "wrong" }, align = { order = -1 }, learn = { "ashenvale" } } },
         { text = "I'll have to think about that.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },

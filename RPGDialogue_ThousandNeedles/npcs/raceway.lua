@@ -339,7 +339,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Wonderful, wonderful, I've recalibrated the whole engine twice since you left, and I'd love your opinion!" },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Wonderful, wonderful, I've recalibrated the whole engine twice since you left, and I'd love your opinion!" },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please stand very still and don't touch anything, because I don't trust you near the fuel lines." },
     { id = "o_gn_soft", when = { gossip = { topic = "gnomes", stance = "soft" } }, text = "Pozzik has been telling everyone at the track that you think gnomes have no nerve. I have plenty of nerve! Stand still and I'll show you." },
     { id = "g_track", text = "Mind the track, and the fuel lines, and the nitro... actually, just stand very still!" },
@@ -416,7 +416,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Salty venom burns hot and clean, very efficient! I need dozens of tails a week, though, and I'll admit the scorpids are starting to look at me funny." } },
       choices = {
-        { text = "Take fewer tails. The flats need their scorpids.", next = "BACK", reply = "You're right, and I've been rationing, really I have, though the engine's very fond of them and so am I.", fx = { align = { light = 1 } } },
+        { text = "Take fewer tails. The flats need their scorpids.", next = "BACK", reply = "I know, I know, and I've been rationing, really I have, though the engine's very fond of them and so am I.", fx = { align = { light = 1 } } },
         { text = "There are plenty of scorpids. Keep racing.", next = "BACK", reply = "Wonderful, then I'll keep my order in, though I have noticed the scorpids following me home lately.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -838,7 +838,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never drink anythin' at a racetrack ye didnae pour yerself. Trust me on that one." } },
     mirage_raceway = { { id = "tp_raceway", text = "Two crews, one track, an' a crowd that'll bet on anything. Paradise." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's got the best bookies in Kalimdor, and I know them all by name. I'd tell you which ones to trust, but then I'd have to charge you." } },
-    steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel likes a sure thing, and so do I. That's why I bet on both teams, and I always come out ahead." } },
+    steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel likes a sure thing, and so do I. I bet on both teams, and I always come out ahead." } },
     magni = { { id = "tp_magni", text = "King Magni is a fine dwarf, and he runs a fine city. I left it because the bets were too small." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The gnomes lost their city, and now they've got nothing to do but race. I bet on them sometimes, when the odds are good." } },
     _none = { { id = "tp_none", text = "That one's not for sale, an' the trouble is, I don't have it." } },

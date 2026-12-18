@@ -566,7 +566,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A little, aye, for Lordaeron fell with a lot of whispering in cellars first, and that thing beside you looks like it came up out of one of them. Still, you're paying for your stew, which is more than some of the soldiers manage, so it can stay, as long as it stays by the door." },
       },
       choices = {
-        { text = "I'll never be one of those cultists, Vincent.", next = "BACK", reply = "I'm glad to hear it, and I believe you, mostly. Just keep the whispering out of my common room.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll never be one of those cultists, Vincent.", next = "BACK", reply = "That's a relief, and I believe you, mostly. Just keep the whispering out of my common room.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. The cult just used it badly.", next = "BACK", reply = "Badly, yes, and Lordaeron paid for it. I'd not test whether you'd use it any better.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Vincent.", next = "BACK" },
       },
@@ -1630,7 +1630,7 @@ P:NPC {
       choices = {
         { text = "A horse breeder should tell you every fault in the animal.", next = "BACK", reply = "I always do, friend. A horse is a companion for life, and nobody deserves a surprise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Every horse is perfect until the buyer finds out otherwise.", next = "BACK", reply = "Not in my stables. My name rides with every horse I sell, and I'll keep it clean.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Steady hands and a calm voice. That's honest work.", next = "BACK", reply = "I'm glad you see it. A horse can tell a nervous rider from across the yard, and I've had plenty.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Steady hands and a calm voice. That's honest work.", next = "BACK", reply = "That's the whole trick of it. A horse can tell a nervous rider from across the yard, and I've had plenty.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Horses like whoever feeds them. Nothing more to it.", next = "BACK", reply = "Feed them, aye, and much more besides. A horse is cleverer than you'd think, and it remembers more than its supper.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1660,7 +1660,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The best, usually, for you'll feed the beast before yourself. {pet} will have to get used to running beside a horse, mind, which some of them never do." },
       },
       choices = {
-        { text = "A beast comes first. I'll care for it well.", next = "BACK", reply = "That's why I sell to hunters. You lot never ride a horse into a bog for a shortcut.", fx = { align = { honor = 1 } } },
+        { text = "A beast comes first. I'll care for it well.", next = "BACK", reply = "I'd sell to hunters before anyone. You lot never ride a horse into a bog for a shortcut.", fx = { align = { honor = 1 } } },
         { text = "I'll feed it, but I'll ride it as hard as I need.", next = "BACK", reply = "As hard as you need, aye, but no harder. A horse ridden to death is a horse that doesn't carry you home.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -224,7 +224,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Mend what can be mended, and remember what can't. The dwarves dig at Bael'dun and the goblins dig at their mine, and neither asks the earth's leave, so someone must ask its pardon for them, and someone must make them stop." } },
+      lines = { { id = "xhsham_default", text = "Mend what can be mended, and remember what can't. The dwarves dig at Bael'dun and the goblins dig at their mine, and neither asks the earth's leave, so I ask its pardon for them, and I am still deciding how to make them stop." } },
       choices = {
         { text = "I would ask its pardon first, and help it heal.", next = "BACK", reply = "The earth will thank you, and so will I. If the dwarves had asked even once, we might not be standing here.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I would make them stop, and let the earth have them.", next = "BACK", reply = "That's the harder way, and maybe the needed one. Make them stop, then, but let the earth decide what's left of them.", fx = { align = { light = -1 } } },

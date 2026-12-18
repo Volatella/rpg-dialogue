@@ -206,7 +206,7 @@ P:NPC {
     third = "{name} met Scout Bloodfist, the orc who sends Horde recruits from Cenarion Hold to the Orgrimmar Legion's camp.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and Kirika will be glad. Lok'tar, warrior; you carry well and you fight better." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and Kirika will be glad. Lok'tar, warrior; you carry well and you fight better." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are still here. The general does not wait, grunt, and neither do I." },
     { id = "g_default", text = "You are here for the Legion? Good. General Kirika needs blades and backs, and you look like you have both." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to General Kirika") }, metBefore = true }, text = "You are still at the Hold. The general does not wait, grunt." },

@@ -185,7 +185,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "I patrol the road between Dolanaar and Darnassus and carry the Council's orders. It is enough." } },
-    sentinels = { { id = "tp_sentinels", text = "We guard the forest while the druids sleep and the priestesses pray. Someone must stay awake." } },
+    sentinels = { { id = "tp_sentinels", text = "We guard the forest while the druids sleep and the priestesses pray. I have not slept a full night since the tree was planted." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Gnarlpine have gone mad with corruption. The Council has set a bounty on them, and I carry it." } },
     _none = { { id = "tp_none", text = "That is not the Council's concern, and so it isn't mine." } },
   },
@@ -344,7 +344,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Keep to the road between Shadowglen and Dolanaar, young one. It is short, and the Sentinels watch it, which they cannot do for the woods." } },
     background = { { id = "tp_bg", text = "I help the druids of Shadowglen and send what's needed down to Dolanaar. Small work, but it matters to someone." } },
     teldrassil = { { id = "tp_teldrassil", text = "The World Tree is young yet, and young things need watching. I try to be one of the watchers." } },
-    _none = { { id = "tp_none", text = "I'm afraid I couldn't say. Ask Keldamyr when you see him; he hears everything at that inn." } },
+    _none = { { id = "tp_none", text = "Ah, that I couldn't say. Ask Keldamyr when you see him; he hears everything at that inn." } },
   },
 }
 
@@ -777,7 +777,7 @@ P:NPC {
     young2 = {
       lines = { { id = "yo2_default", text = "That the furbolgs are hitting harder than they used to. I've a shield on the back wall with the boss stove right in, and the girl who carried it swears a single Gnarlpine did it with a club. Ten years ago they'd have run from a raised voice." } },
       choices = {
-        { text = "Then the young ones shouldn't be sent at all.", next = "BACK", reply = "I've thought it, some nights. But somebody must go, and I'd rather it were someone carrying my work.", fx = { align = { light = 1 } } },
+        { text = "Then the young ones shouldn't be sent at all.", next = "BACK", reply = "I've thought it, some nights. But they will go regardless, and I'd rather they went carrying my work.", fx = { align = { light = 1 } } },
         { text = "Hard knocks make hard fighters. Send them.", next = "BACK", reply = "When the fighter lives through them. That's my half of the bargain.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
@@ -951,7 +951,7 @@ P:NPC {
       },
     },
     fire2 = {
-      lines = { { id = "fi2_default", text = "I know it, and I am sorry to be a cause of worry. She believes a shield is a kindness and a blade is a grief, and she is not wrong. But someone must sell the blades, and it had better be someone who takes no pleasure in it." } },
+      lines = { { id = "fi2_default", text = "I know it, and I am sorry to be a cause of worry. She believes a shield is a kindness and a blade is a grief, and she is not wrong. But the blades will be sold whatever she believes, and better by one who takes no pleasure in it." } },
       choices = {
         { text = "That is exactly who should sell them.", next = "BACK", reply = "So I tell myself each morning. It is good to hear it in another voice.", fx = { align = { honor = 1 } } },
         { text = "A trade you grieve over is the wrong trade.", next = "BACK", reply = "Perhaps. I have thought of bows, or of ploughs. But the Gnarlpine would not wait while I learned.", fx = { align = { honor = -1 } } },
@@ -1144,7 +1144,7 @@ P:NPC {
       choices = { { text = "I'll check mine before I bite. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     xnelf = {
-      lines = { { id = "xn_default", text = "You see, I am doing the village a service! Somebody has to carry the news from the inn to the moonwell and back, and it might as well be someone who brings bread with it. Which village was yours? I shall know someone there, I always do." } },
+      lines = { { id = "xn_default", text = "You see, I am doing the village a service! I carry the news from the inn to the moonwell and back, and I bring bread with it, so nobody complains. Which village was yours? I shall know someone there, I always do." } },
       choices = { { text = "I'll tell you when the bread's wrapped. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xcook = {
@@ -1409,7 +1409,7 @@ P:NPC {
     },
     w_father2 = {
       lines = {
-        { id = "w_father2_default", text = "In Ashenvale, against the orcs, when their warlord had drunk the blood of a demon. Your kind and mine have made a kind of peace since then, but we dryads remember. That is part of why I came here, though this tree was raised without his blessing: someone must listen for him." },
+        { id = "w_father2_default", text = "In Ashenvale, against the orcs, when their warlord had drunk the blood of a demon. Your kind and mine have made a kind of peace since then, but we dryads remember. That is part of why I came here, though this tree was raised without his blessing: I listen for him." },
         { id = "w_father2_w1", when = { race = "Orc" }, text = "You are one of those people, and I do not hate you. The one who struck him paid for it, and the demon is dead. But you will understand why I do not smile." },
       },
       choices = {
@@ -1785,7 +1785,7 @@ P:NPC {
     },
     w_amara2 = {
       lines = {
-        { id = "w_amara2_default", text = "Somebody must strike first, and she will not. She heals the furbolgs she has just wounded, if she can reach them, and Yaeliura and I hold the others off while she does it. It is the strangest duty I have ever had, and I would not give it up." },
+        { id = "w_amara2_default", text = "Amara will not strike first, so I do. She heals the furbolgs she has just wounded, if she can reach them, and Yaeliura and I hold the others off while she does it. It is the strangest duty I have ever had, and I would not give it up." },
         { id = "w_amara2_w1", when = { class = "PRIEST" }, text = "You would understand her, I think. You priests seem to feel the wound you make as much as the one you mend." },
       },
       choices = {
@@ -2413,7 +2413,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Tell me your craft, and I'll give you the best of what I have." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Thread, flux, vials, dye and salt. Tell me your craft, and pay for what you take." },
     { id = "g_hello", text = "Thread, flux, vials, dye and salt. Tell me your craft and I shall tell you what you have forgotten." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. You ran short of thread, I expect; everyone underestimates thread." },
+    { id = "g_back", when = { metBefore = true }, text = "Short of thread again, I expect; everyone underestimates thread." },
     { id = "g_craft", when = { profession = { "Tailoring", "Leatherworking", "Alchemy", "Blacksmithing", "Enchanting" } }, text = "A working crafter, by your hands. Good. I can speak to you in plain terms." },
   },
 
@@ -2606,7 +2606,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Spices, flour, and for you, friend, a little extra sweet milk. You deserve it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Spices, flour, sweet milk and salt. And no, I'm not offering you any extra." },
     { id = "g_hello", text = "Spices, flour, sweet milk and salt. And if you are hungry now, say so, for there is always something on my own fire." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back! Good, taste this and tell me it does not need more thyme, because Zarrin says it does." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, perfect timing! Taste this and tell me it does not need more thyme, because Zarrin says it does." },
     { id = "g_active", when = { questActive = TODO_QUEST("Reminders of Home") }, text = "Sister Aquinne sent you for my recipes, did she? That is so like her. Sit a moment while I find the book." },
     { id = "g_done", when = { questDone = TODO_QUEST("Return to Nyoma") }, text = "Aquinne has her book and I have her letter, and I have read it four times. Thank you for carrying both." },
   },
@@ -2841,7 +2841,7 @@ P:NPC {
     },
     x5_glaive2 = {
       lines = {
-        { id = "x5_glaive2_default", text = "A little, in the evenings, when I look at her tools. But the young ones need a first blade, and someone must make it well, and I would sooner make a dagger that saves a child's life than a glaive that hangs on a captain's wall." },
+        { id = "x5_glaive2_default", text = "A little, in the evenings, when I look at her tools. But the young ones need a first blade, and I will not hand a child a poor one, and I would sooner make a dagger that saves a child's life than a glaive that hangs on a captain's wall." },
       },
       choices = {
         { text = "Small work can matter as much as great work.", next = "BACK", reply = "I believe so, and I'm glad you do too.", fx = { align = { honor = 1 } } },
@@ -4377,7 +4377,7 @@ P:NPC {
     },
     rather = {
       lines = {
-        { id = "rather_default", text = "Is it so plain? I hunted these woods before Aldrassil had a door to stand beside. But somebody must dress the children, and I had the hides and the knack, and so here I stand for most of the day." },
+        { id = "rather_default", text = "Is it so plain? I hunted these woods before Aldrassil had a door to stand beside. But the children needed dressing, and I had the hides and the knack, and so here I stand for most of the day." },
       },
       choices = {
         { text = "And after dusk?", next = "rather2" },

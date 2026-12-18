@@ -870,7 +870,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune-adore, friend! Sit, you must be hungry. I saved you the warmest loaf." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You've crossed the water, so you're hungry. Pay first, please." },
     { id = "g_default", text = "Elune-adore, {class}! You have crossed the water, so you are hungry, and I will hear no argument on the matter." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and thinner than when you left. The mainland feeds nobody well, I have always said so." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at you, thinner than when you left. The mainland feeds nobody well, I have always said so." },
   },
   notice = {
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
@@ -1360,7 +1360,7 @@ P:NPC {
         { id = "yykal_told_d", text = "I have tried, but she laughs and says she will outlive the stones themselves. She may be right, for she is older than me by a long way, but I have seen her forget her own name some mornings, and I do not think she knows." },
       },
       choices = {
-        { text = "Tell her plainly. She deserves to know.", next = "BACK", reply = "You are right. When she next brings me down, I will tell her.", fx = { align = { honor = 1 } } },
+        { text = "Tell her plainly. She deserves to know.", next = "BACK", reply = "I know it. When she next brings me down, I will tell her.", fx = { align = { honor = 1 } } },
         { text = "Let her be. Her peace is worth more.", next = "BACK", reply = "Perhaps that is the kinder way. I will keep watching, and keep quiet.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

@@ -1034,7 +1034,7 @@ P:NPC {
       lines = { { id = "xcl_scholo_default", text = "Then the house has a chance of being a house again, and I mean to be the one holding its deeds when it is. Kel'Thuzad promised us forever, and I'm the only Barov who saw what forever looked like and walked out, so I think I've earned the keys, don't you?" } },
       choices = {
         { text = "The house should go to your family's victims, not its heirs.", next = "BACK", reply = "The victims? There aren't any left to hold deeds, {class}. I'll hold them, and I'll hold them well.", fx = { align = { honor = 1 } } },
-        { text = "You walked out of there. That's claim enough for me.", next = "BACK", reply = "I'm glad someone sees it. Find me those deeds and the rest is paperwork.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "You walked out of there. That's claim enough for me.", next = "BACK", reply = "At last, someone with sense. Find me those deeds and the rest is paperwork.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Did you see your parents, before you left?", next = "xcl_scholo2" },
       },
     },

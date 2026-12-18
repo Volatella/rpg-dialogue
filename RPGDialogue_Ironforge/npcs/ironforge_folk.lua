@@ -595,7 +595,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "I don't know, and that's why I'm asking you to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess." },
+      lines = { { id = "xlock_default", text = "I don't know, and not knowing is reason enough to ask you to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know, and with your demon standing this close to the anvil I'd rather not learn today, so I'll ask you both to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess, nor on the heat that's coming off that thing." },
       },
       choices = {

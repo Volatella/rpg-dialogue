@@ -101,7 +101,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The day's short and the Riverglades are long." },
-        { id = "h_again2", text = "I'm listening." },
+        { id = "h_again2", text = "Go on, then." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask, then. I'm not sleeping anyway." },
       },
       choices = {
@@ -604,7 +604,7 @@ P:NPC {
     { id = "g_default", text = "Visitors! Sit, if you can find a chair that isn't holding a book." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, good, you came by! I've had a thought since you left. Several, actually." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Another mage! Please tell me you've read something recently." },
-    { id = "g_away", when = { away = 14 }, text = "You're back, after {away}! I've had thoughts since you left, dozens of them, and I'm afraid you're going to hear most of them." },
+    { id = "g_away", when = { away = 14 }, text = "Finally, after {away}, you turn up! I've had thoughts since you left, dozens of them, and I'm afraid you're going to hear most of them." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown so much since you last sat in that chair, and I've only grown more books, which seems an unfair trade. Sorry, that sounded bitter, and I meant it kindly." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round in the keep, which I've never managed with anyone here, because I talk too fast and they stop listening, so will you tell me how you did it?" },
   },
@@ -833,7 +833,7 @@ P:NPC {
       lines = { { id = "wt_default", text = "Mine doesn't talk back, but the Hammer's trinkets do, and I suspect yours does too. I'll trust you, for now. Demar won't, so keep your little friend out of his sight." } },
       choices = {
         { text = "What I keep answers to me, and I'm not ashamed of it.", next = "BACK", reply = "Braver than me. I'll keep mine in a box, and you keep yours on a leash.", fx = { align = { light = -1 } } },
-        { text = "I'd be rid of it, if the power came any other way.", next = "BACK", reply = "I'm glad to hear it. I'd be rid of mine too, if I knew how.", fx = { align = { light = 1 } } },
+        { text = "I'd be rid of it, if the power came any other way.", next = "BACK", reply = "That's a relief to hear. I'd be rid of mine too, if I knew how.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -993,7 +993,7 @@ P:NPC {
   },
   topics = {
     grievance = {
-      { id = "gv1", text = "I'm sorry, I'm trying very hard to be fair to you, and I'm not managing it. You've made it rather difficult, if I'm honest." },
+      { id = "gv1", text = "Forgive me, I'm trying very hard to be fair to you, and I'm not managing it. You've made it rather difficult, if I'm honest." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You spoke about my father's work as if it were an old man's hobby. It's all I have left of him, and you knew that when you said it." },
       { id = "gv_tone", when = { grudge = "tone" }, text = "You talk to me as though I were a clerk who'd got above herself. I'm Farholde's advisor, and I've earned the chair, even if it's covered in books." },
       { id = "gv_values", when = { grudge = "values" }, text = "I've watched what you do with the things you find out there, and you'd sell a Hammer relic to the first buyer without asking what it whispers. That frightens me." },
@@ -1528,8 +1528,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Aedamas is wagging his tail, and I'll admit I'm almost as glad as he is." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Mind the cradle and your voice, and don't go thinking the dog speaks for me." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look, Aedamas is wagging his tail, and I'll admit I'm almost as glad as he is." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Mind the cradle and your voice, and don't go thinking the dog speaks for me." },
     { id = "g_default", text = "Mind the cradle, please, and mind your voice; elven ears hear everything." },
     { id = "g_dog", text = "My dog Aedamas likes you. Don't be flattered; he likes everyone." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Luna the cat's sitting on the cradle again; don't take it personally." },
@@ -1889,7 +1889,7 @@ P:NPC {
         { id = "xpa_default", text = "I'd be honoured. Sir Howard's charger had the stall by the door, and nobody's put a horse in it since, but I think he'd say a paladin's mount ought to have it." },
       },
       choices = {
-        { text = "Keep it empty. That stall is his memorial too.", next = "BACK", reply = "You're right, and I'm glad someone said it. The stall stays empty.", fx = { align = { order = 1 } } },
+        { text = "Keep it empty. That stall is his memorial too.", next = "BACK", reply = "Yes. Yes, and I'm glad someone said it. The stall stays empty.", fx = { align = { order = 1 } } },
         { text = "Then I'll take it. The living need it more.", next = "BACK", reply = "Take it, and treat the horse in it well. Sir Howard would want it used.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1989,7 +1989,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Even the grumpiest bird stopped sulking when it saw you, and that's high praise from a gryphon." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! Even the grumpiest bird stopped sulking when it saw you, and that's high praise from a gryphon." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll put you on a bird, since that's my job, but I've told them to take the bumpy way round." },
     { id = "g_default", text = "Need a lift? The birds are fed, and grumpy with it, and one of them has eaten my left glove." },
     { id = "g_fog", when = { timeOfDay = "dawn" }, text = "Fog's in. They'll fly, but they'll complain the whole way." },

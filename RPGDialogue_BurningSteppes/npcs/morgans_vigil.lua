@@ -777,7 +777,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we strike at the masters, not the beasts.", next = "BACK", reply = "Yes, in time. For now, keep reading the signs as you kill, and bring me what you learn.", fx = { align = { order = 1 } } },
-        { text = "I'll keep killing beasts. Let others chase shadows.", next = "BACK", reply = "Someone must hold the hills while the rest of us chase shadows. I do not scorn it.", fx = { align = { order = -1 } } },
+        { text = "I'll keep killing beasts. Let others chase shadows.", next = "BACK", reply = "The hills need holding while the rest of us chase shadows, and a beast slain is a beast slain. I do not scorn it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Helendis.", next = "BACK" },
       },
     },
@@ -1249,7 +1249,7 @@ P:NPC {
         { id = "h_gortesh", when = { questActive = TODO_QUEST("Gor'tesh the Brute Lord") },
           text = "Phase two, soldier: Gor'tesh, their brute lord, west of Dreadmaul Rock in an orc building he thinks nobody knows about. I need his head intact; phase three depends on it." },
         { id = "h_head", when = { questActive = TODO_QUEST("Ogre Head On A Stick = Party") },
-          text = "Plant that pike on top of the Rock and watch them scatter! I'd go myself, but somebody has to keep an eye on Winky." },
+          text = "Plant that pike on top of the Rock and watch them scatter! I'd go myself, but Winky gets ideas when I'm not looking." },
         { id = "h_party", tags = { "news" }, when = { questRecent = { TODO_QUEST("Ogre Head On A Stick = Party"), days = 5 } },
           text = "They say the ogres ran screaming down the hill, and some of them didn't stop till Redridge! I'll get a medal for this, soldier, or rather you will, of course." },
         { id = "h_fifty", when = { questActive = TODO_QUEST("FIFTY! YEP!") },
@@ -1359,7 +1359,7 @@ P:NPC {
       },
     },
     served_bad = {
-      lines = { { id = "sb_default", text = "Bad? It was loud, soldier, very loud, and then it was quiet for a long time, and I didn't like the quiet at all. That's why I keep the horn." } },
+      lines = { { id = "sb_default", text = "Bad? It was loud, soldier, very loud, and then it was quiet for a long time, and I didn't like the quiet at all. I keep the horn now. I'd rather be loud." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
 
@@ -1422,7 +1422,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and barely singed, maybe one percent at most! Oh, I'm so glad, because I've been measuring and I've something to show you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh! It's you, and barely singed, maybe one percent at most! Oh, I'm so glad, because I've been measuring and I've something to show you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! You startled me again. Please, be quick, because about eighty percent of everything up here is dangerous, and you're in the other twenty." },
     { id = "g_default", text = "Oh! Oh, you startled me. By my count about eighty percent of everything up here is on fire and the rest is about to be, so I've become rather jumpy." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and you're not even singed! Well, not very singed, perhaps two or three percent at the cuffs." },
@@ -1557,7 +1557,7 @@ P:NPC {
       choices = { { text = "I'll be careful with the name.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     mountain_why = {
-      lines = { { id = "mw_default", text = "The Dark Irons are coming out of it more and more, into the Badlands and Searing Gorge and even Loch Modan. Somebody has to learn why before they arrive somewhere that matters, and that somebody is apparently me." } },
+      lines = { { id = "mw_default", text = "The Dark Irons are coming out of it more and more, into the Badlands and Searing Gorge and even Loch Modan. The League wants to know why before they arrive somewhere that matters, and I drew the short straw." } },
       choices = { { text = "Then you're braver than you think.", next = "BACK", fx = { affinity = 2 } } },
     },
 
@@ -2021,7 +2021,7 @@ P:NPC {
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf druid! Now there's a sight, and me birds have been sneezin' ash all mornin', so if ye know a trick for that I'd hear it gladly." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Then ask the wind tae stop blowin' ash in my birds' eyes, an' I'll fly ye anywhere for nothin', which I've never offered anyone." },
         { id = "dd_fall", when = { deathCause = "falling" },
-          text = "Ye came off a ridge in this ash, didn't ye? Ye can't see the edge for the smoke half the time, an' that's why I keep birds, so folk can see it from above instead." },
+          text = "Ye came off a ridge in this ash, didn't ye? Ye can't see the edge for the smoke half the time, so I keep birds, an' they see it from above for us." },
       },
       again = { { id = "h_again", text = "Need somethin' more? The gryphons cannae abide the smoke off the mountain, so be quick." } },
       choices = {

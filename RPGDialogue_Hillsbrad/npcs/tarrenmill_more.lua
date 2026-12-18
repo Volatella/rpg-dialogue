@@ -141,7 +141,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Talk while I sharpen; an orc's blade should never be duller than his tongue." },
-        { id = "h_again2", text = "I'm listening. This blade's got more nicks than a quilboar's hide, so I'll be at it a while." },
+        { id = "h_again2", text = "Speak. This blade's got more nicks than a quilboar's hide, so I'll be at it a while." },
       },
       choices = {
         { text = "Would a druid have saved them, Krusk?", next = "druid_q", when = { class = "DRUID" } },
@@ -1239,7 +1239,7 @@ P:NPC {
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } },
           text = "I don't stock anything for demons, so don't ask, but your imp is welcome to look as long as it keeps its claws to itself." },
         { id = "h_default", key = true,
-          text = "Kayren Soothallow, general goods. The dead need less than the living, but we still need rope, and somebody has to sell it." },
+          text = "Kayren Soothallow, general goods. The dead need less than the living, but we still need rope, and I've a great deal of it." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You'll want rope, I'd guess, and flash powder, and perhaps a little food for the road, since I hear the living still eat." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "I've a shelf for the living allies, mage, if you're one of them, and a few things for spellcasters, though I'll warn you that candles go faster here than anywhere else." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "I've whetstones, bandages and rations for a living warrior, and I keep them on the shelf furthest from the embalming salts, so you'll not get them muddled." },

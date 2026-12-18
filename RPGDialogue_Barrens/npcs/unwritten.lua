@@ -20,7 +20,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness! Get down here behind the rock, pal, you're the only company I've had all week that wasn't a Venture Company foreman." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back, and you're standing up in plain sight like a signpost, so either crouch down or go away before the Venture boys spot us both." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and standing up in plain sight like a signpost, so either crouch down or go away before the Venture boys spot us both." },
     { id = "g_default", text = "Keep your voice down, would you? Some of us are trying to be invisible out here." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, and still not followed, I hope. Get down behind the rock with me." },
   },
@@ -304,7 +304,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good, I hoped it'd be you who came back. Keep your face blank and talk low; we've work to do under these goblins' noses." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back, and you've drawn the foreman's eye just standing there. Say what you need fast and get clear of the tower." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Great, you've drawn the foreman's eye just standing there. Say what you need fast and get clear of the tower." },
     { id = "g_default", text = "Back to work, or move along. The Company doesn't pay me to chat with strangers." },
     { id = "g_back", when = { metBefore = true }, text = "You. Keep your face blank and your voice low, and we can talk." },
   },
@@ -870,7 +870,7 @@ P:NPC {
         { id = "x_xlook", text = "Like someone who has been running through the Barrens, which you have, so I forgive you. A good robe would do wonders, but I sell those, so naturally I would say so." },
       },
       choices = {
-        { text = "Naturally.", next = "BACK", reply = "I'm glad we understand each other." },
+        { text = "Naturally.", next = "BACK", reply = "Then we understand each other, and that's good business." },
       },
     },
     yhow = {
@@ -1204,7 +1204,7 @@ P:NPC {
     third = "{name} met Captain Shatterskull of the Warsong, who holds the line at Mor'shan.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and good. I could use a blade like yours on this rampart, {class}; the Sentinels have been testing us again." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my rampart? Good. I could use a blade like yours on this rampart, {class}; the Sentinels have been testing us again." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to fight, fight, and if you're here to talk, take it elsewhere; I've a border to keep." },
     { id = "g_default", text = "State your business, and make it quick. The elves don't wait for introductions." },
     { id = "g_back", when = { metBefore = true }, text = "Ready to fight? Good, I could use another blade." },
@@ -3559,7 +3559,7 @@ P:NPC {
       choices = { { text = "I will.", next = "BACK", fx = { affinity = 1 } } },
     },
     stay = {
-      lines = { { id = "s_default", text = "I am not yet ready to leave, and someone must keep watch. The winds of the Barrens are lonely, but they are kind to those who wait." } },
+      lines = { { id = "s_default", text = "I am not yet ready to leave, and I have watched this land too long to stop now. The winds of the Barrens are lonely, but they are kind to those who wait." } },
       choices = { { text = "Thank you for keeping watch.", next = "BACK" } },
     },
     xonce = {

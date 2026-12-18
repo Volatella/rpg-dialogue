@@ -10,10 +10,10 @@ P:NPC {
     third = "{name} met Noggle Ficklespragg, a poisoned goblin at Cenarion Hold in Silithus.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, buddy! I feel a little less like death already, and I'm sure it's not just the antidote." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, buddy, there you are! I feel a little less like death already, and I'm sure it's not just the antidote." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, you again. Keep your voice down, buddy, my head's still poundin' and you're not helpin'." },
     { id = "g_main", text = "Ugh, another visitor. Unless you've got an antidote to sell, buddy, keep your voice down, because my head's charging me interest." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, buddy! Tell me you've brought somethin' that'll make me feel less like death, and tell me it's cheap." },
+    { id = "g_back", when = { metBefore = true }, text = "Buddy! Tell me you've brought somethin' that'll make me feel less like death, and tell me it's cheap." },
   },
   notice = {
     { id = "n_lock_stones", cat = "lock_stones", when = { carrying = { 5512, 19004, 19005, 5511, 19006, 19007, 5509, 19008, 19009, 5510, 19010, 19011, 9421, 19012, 19013 } },

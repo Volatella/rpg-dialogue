@@ -1262,7 +1262,7 @@ P:NPC {
     },
     w7_odd3 = {
       lines = {
-        { id = "w7_odd3_l1", text = "Busy, and odd, and never the same twice. That's why I keep the job." },
+        { id = "w7_odd3_l1", text = "Busy, and odd, and never the same twice. I'd be bored stiff doing anything else." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1320,7 +1320,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "In, in, friend! I've a hot pot with your name on it, and no charge today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "In or out, but not in the doorway. Pay first." },
     { id = "g_default", text = "In or out, {class}, but not in the doorway, for I've hot pots coming through. If you're hungry, say so, and I'll see to it." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, so the food can't have been that bad. Sit where you sat before." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for seconds? Then the food can't have been that bad. Sit where you sat before." },
   },
   notice = {
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
@@ -1576,7 +1576,7 @@ P:NPC {
         { id = "w7_first2_l2", when = { race = "Human" }, text = "Four hundred and twelve, as of this morning. Many of them were Lordaeron folk like you, perhaps, or kin of folk you knew. If you'd like me to look up a name, I can; it's what the book is for." },
       },
       choices = {
-        { text = "That's a heavy book.", next = "BACK", reply = "It is. But someone must carry it, or the names are lost." },
+        { text = "That's a heavy book.", next = "BACK", reply = "It is. My father carried it before me, and I'll not be the one who loses the names." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

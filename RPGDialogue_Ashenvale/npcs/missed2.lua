@@ -231,7 +231,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face among all these orcs, and about time. I be Framnali, and I been keeping an eye on this place for the tribe, since somebody has to watch what the watching don't see." },
+        { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face among all these orcs, and about time. I be Framnali, and I been keeping an eye on this place for the tribe, since Vol'jin likes to know what the orcs be sayin' when no troll be in the room." },
         { id = "h_default", text = "I be Framnali of the Darkspear. The orcs came here for the wood, and I came because where the orcs go, somebody ought to be listening for what they stir up." },
       },
       again = {
@@ -477,7 +477,7 @@ P:NPC {
     },
     yhra_tauren = {
       lines = {
-        { id = "yyhra_tauren_d", text = "The Earth Mother does not regrow a forest in a season. Cairne gave his word, and I am of the Bloodhoof, but someone must coax the seedlings up behind the saws, and the orcs will not. Were I gone, there would be only stumps, and no hope at all." },
+        { id = "yyhra_tauren_d", text = "The Earth Mother does not regrow a forest in a season. Cairne gave his word, and I am of the Bloodhoof, but the seedlings come up for my hands behind the saws, and they come up for no orc. Were I gone, there would be only stumps, and no hope at all." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },

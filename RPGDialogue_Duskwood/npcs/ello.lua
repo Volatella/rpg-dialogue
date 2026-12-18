@@ -362,7 +362,7 @@ P:NPC {
       },
       choices = {
         { text = "Lakeshire's fighting orcs alone.", next = "solomon_push", fx = { align = { honor = 1 } } },
-        { text = "You chose your own people. That's fair.", next = "BACK", reply = "I'm glad someone sees it that way, because Solomon certainly doesn't. A town must keep its own lamps lit before it can lend its light to anyone else.", fx = { affinity = 1, learn = { "blackrock" }, align = { honor = -1 } } },
+        { text = "You chose your own people. That's fair.", next = "BACK", reply = "At least one of you sees it that way, because Solomon certainly doesn't. A town must keep its own lamps lit before it can lend its light to anyone else.", fx = { affinity = 1, learn = { "blackrock" }, align = { honor = -1 } } },
       },
     },
     solomon_push = {
@@ -572,7 +572,7 @@ P:NPC {
     confide = {
       { id = "cf_1", text = "The town treasury is down to a single locked chest, {name}, and half of what's in it is my family's silver. I've told the council the town's finances are sound, and I've told them so firmly." },
       { id = "cf_2", text = "I am frightened every night, and I take great care that nobody sees it. A lord's fear spreads faster than any plague, and Darkshire has quite enough to be afraid of already." },
-      { id = "cf_3", text = "The Commander and I quarrel in council because someone must argue with her, and nobody else dares. She's usually right, and I would sooner be eaten by worgen than admit it in public." },
+      { id = "cf_3", text = "The Commander and I quarrel in council because nobody else dares argue with her, and I've never been any good at keeping quiet. She's usually right, and I would sooner be eaten by worgen than admit it in public." },
     },
     trust = {
       { id = "tr_1", text = "Trust Commander Althea with this town's defence, for nobody alive does it better. Trust her temper rather less, though that's a family matter." },

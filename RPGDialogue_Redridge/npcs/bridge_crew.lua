@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Every hour of every day, and we get a guard for about one hour in three. The orcs don't care that it's a bridge for everybody, which I suppose is the trouble with orcs." } },
       choices = {
         { text = "Then I'll stand guard while the crew works.", next = "BACK", reply = "Then this crew will thank you, and so will I, though I'm not one for speeches. The far end is where we need you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Builders should carry their own swords, Dmitri.", next = "BACK", reply = "When we can, but you can't set a stone with a sword in your hand. That's why we ask for guards.", fx = { align = { honor = -1 } } },
+        { text = "Builders should carry their own swords, Dmitri.", next = "BACK", reply = "When we can, but you can't set a stone with a sword in your hand. So we ask for guards, and we're not shy about it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Dmitri.", next = "BACK" },
       },
     },
@@ -154,7 +154,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     how = {
-      lines = { { id = "hw_default", text = "You build a dam of timber round each footing, pump the water out, and lay the stone in the mud as fast as you can before the dam leaks. It always leaks, and that's why we're cold and wet from dawn to dark." } },
+      lines = { { id = "hw_default", text = "You build a dam of timber round each footing, pump the water out, and lay the stone in the mud as fast as you can before the dam leaks. It always leaks, so we're cold and wet from dawn to dark, and we sing to keep our teeth from chattering." } },
       choices = {
         { text = "Sounds miserable.", next = "how_misery" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -201,7 +201,7 @@ P:NPC {
     third = "{name} met Bridge Worker Jess, the youngest of Foreman Oslow's bridge crew.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit on the stone pile and tell me everything you fought, because Dmitri never lets me go anywhere." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, you made it back! Sit on the stone pile and tell me everything you fought, because Dmitri never lets me go anywhere." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I used to tell the others I wanted to be like you, but I've stopped saying it." },
     { id = "g_default", text = "Hello! Are you here to fight the gnolls? You look like you're here to fight the gnolls." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, so tell me you fought something out there, because I've been dying to know!" },
@@ -274,7 +274,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Once, to fetch Dmitri's level from the far bank, and I ran both ways because the gnolls were watching from the trees. The hills are beautiful, though, when nobody's shooting at you, and I'd like to see them properly someday." } },
       choices = {
-        { text = "Stay with the crew, Jess. The bridge needs you here.", next = "BACK", reply = "You're right, they do, and I'd feel awful leaving them short-handed. Someday, though.", fx = { align = { order = 1 } } },
+        { text = "Stay with the crew, Jess. The bridge needs you here.", next = "BACK", reply = "They do, don't they? I'd feel awful leaving them short-handed. Someday, though.", fx = { align = { order = 1 } } },
         { text = "Go and see them someday. Life's more than carrying stone.", next = "BACK", reply = "Someday, I will, and I'll bring Dmitri, and he'll complain the whole way. That'll be a fine day.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -318,7 +318,7 @@ P:NPC {
       },
     },
     why_useful = {
-      lines = { { id = "wu_default", text = "He said soldiers keep the orcs off the bridge, but somebody has to build it first, or there's nothing for the soldiers to guard. I think that was a compliment, but it's hard to tell with him." } },
+      lines = { { id = "wu_default", text = "He said soldiers keep the orcs off the bridge, but there's nothing for the soldiers to guard until we've built it. I think that was a compliment, but it's hard to tell with him." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     orcs = {
@@ -338,7 +338,7 @@ P:NPC {
     },
     adventure = {
       big = true,
-      lines = { { id = "a_default", text = "Sometimes I do, when I see someone like you come through with a sword and a story. But then I look at the bridge and think, somebody has to stay and build things, don't they?" } },
+      lines = { { id = "a_default", text = "Sometimes I do, when I see someone like you come through with a sword and a story. But then I look at the bridge and think, my grandfather's mark is on a stone in that old arch, and I'd like mine on the new one." } },
       choices = {
         { text = "Building is braver than fighting. Stay.", next = "BACK", reply = "Braver? I never thought of it like that, but maybe you're right. I'll stay, then, and build something that lasts.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Go, while you're young. The bridge will wait.", next = "BACK", reply = "You really think so? I'll think about it, honestly, though I'd miss the crew terribly.", fx = { align = { order = -1 } } },

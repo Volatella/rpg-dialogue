@@ -87,7 +87,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Some do, and they always want the strongest dusts, the ones that hold a lasting enchantment. I sell them what they need and ask nothing, though I'd ask your demon not to breathe on my wares, and I keep my best formulae for cloaks against the silithid, not curses." },
       },
       choices = {
-        { text = "Fair. Your formulae should serve the Hold.", next = "BACK", reply = "I'm glad you think so, because the Hold has been good to me, and it's the least my craft can do in return.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fair. Your formulae should serve the Hold.", next = "BACK", reply = "Then we agree, because the Hold has been good to me, and it's the least my craft can do in return.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Knowledge should go to whoever can pay.", next = "BACK", reply = "Some knowledge, perhaps, but the kind that turns a cloak into a shield is too precious to sell to whoever happens by.", fx = { align = { order = -1 } } },
         { text = "I'll take the dusts.", next = "BACK" },
       },
@@ -130,7 +130,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more you wished to ask? My people learned patience long before they learned enchanting." },
-        { id = "h_again2", text = "I'm listening, though I'll keep sorting while we talk." },
+        { id = "h_again2", text = "Ask, then, though I'll keep sorting while we talk." },
       },
       choices = {
         { text = "Do you ever think about where your dusts come from?", next = "xdruid", when = { class = "DRUID" } },

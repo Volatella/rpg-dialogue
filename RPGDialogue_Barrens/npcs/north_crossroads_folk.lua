@@ -408,7 +408,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Say your piece quickly, before the wind picks up." },
-        { id = "h_again2", text = "I'm listening, though I'll be brushing while I do it." },
+        { id = "h_again2", text = "Go on, though I'll be brushing while I do it." },
         { id = "h_again3", text = "Mind your sleeve on the dye pots, and tell me what you need." },
       },
       choices = {

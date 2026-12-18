@@ -371,7 +371,7 @@ P:NPC {
     ask = {
       lines = { { id = "a_default", text = "Usually, \"but what about the people who aren't here?\" They hate that one." } },
       choices = {
-        { text = "Keep asking it.", next = "BACK", reply = "I will! Even if they groan, somebody has to ask it, and it may as well be the one with the crown on.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Keep asking it.", next = "BACK", reply = "I will! Even if they groan. They have to answer me, you see, because I've got the crown on.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Learn when to stay quiet, Your Majesty, because courts punish awkward questions.", next = "BACK", reply = "Lady Prestor says that too, but I think if I stop asking, nobody will ask at all. I'll try to ask it more politely, though.", fx = { align = { honor = -1 } } },
       },
     },
@@ -568,7 +568,7 @@ P:NPC {
       { id = "nt_2", text = "I touched the Tome of Divinity when Duthorian Rall wasn't looking, and it felt warm, like a hand. I've never told anyone, because I don't know whether it meant anything, and I'm a bit afraid it did." },
     },
     grievance = {
-      { id = "gv1", text = "I'm sorry, I know I'm supposed to be fair to everyone, but you've made it very hard. Bolvar says a king should say so plainly, so I am." },
+      { id = "gv1", text = "I don't like saying this, and I know I'm supposed to be fair to everyone, but you've made it very hard. Bolvar says a king should say so plainly, so I am." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You talked to me like I was just a little boy playing at being king. I know I'm young, but I'm still trying, and that hurt." },
       { id = "gv_values", when = { grudge = "values" }, text = "I've heard what you do when you think nobody important is watching. Archbishop Benedictus says the Light is in everyone, but I'm having trouble finding it in you." },
       { id = "gv_town", when = { grudge = "town" }, text = "The guards and the servants talk about you when they think I can't hear. None of them say anything nice, and I listen to the guards." },

@@ -81,7 +81,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? What else?" },
-        { id = "h_again2", text = "I'm listening, but not for long, so make it count." },
+        { id = "h_again2", text = "Speak, but not for long, so make it count." },
       },
       choices = {
         { text = "What do you make of humans, Belgrom?", next = "hu_view" },

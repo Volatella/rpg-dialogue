@@ -608,7 +608,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "We tried once, but the imp kept setting the notes on fire, and Master Faranell decided the results weren't reproducible. Yours may watch me work so long as it watches from over there, because prisoners are tidier, and they don't argue with the method." },
       },
       choices = {
-        { text = "Prisoners scream, Zinge, but the work matters more.", next = "BACK", reply = "Someone has to do it. I'm glad not everyone looks at me sideways for it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Prisoners scream, Zinge, but the work matters more.", next = "BACK", reply = "The Dark Lady wants results, and I give them. I'm glad not everyone looks at me sideways for it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Even I find testing on prisoners beneath us, Zinge.", next = "BACK", reply = "Beneath us? We're beneath the ground, warlock, and so are they. The work carries on.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Faranell seems a hard master.", next = "faranell" },
       },

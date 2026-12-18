@@ -858,7 +858,7 @@ P:NPC {
     },
     w7_else3 = {
       lines = {
-        { id = "w7_else3_l1", text = "Safer, aye. But someone has to stand between the sailmakers and the marsh." },
+        { id = "w7_else3_l1", text = "Safer, aye. But my brother's a sailmaker, and I'd rather stand between him and the marsh myself." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1021,7 +1021,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I can think and talk, so ask." },
-        { id = "h_again2", text = "I'm listening, and I'm guessing what you'll ask next, so don't take offence if I answer early." },
+        { id = "h_again2", text = "Go on, though I'm already guessing what you'll ask next, so don't take offence if I answer early." },
       },
       choices = {
         { text = "Does it work?", next = "work" },
@@ -1154,7 +1154,7 @@ P:NPC {
     },
     yoffduty = {
       lines = {
-        { id = "ybguardedward1", text = "Kahil plays dice and loses, Narrisha reads, and I sleep. Somebody has to be rested for the next bout, and the others are much too clever to ever do it themselves." },
+        { id = "ybguardedward1", text = "Kahil plays dice and loses, Narrisha reads, and I sleep. A rested fighter wins the next bout, and the others are much too clever to ever work that out." },
         { id = "ybguardedward2", when = { race = "Dwarf" }, text = "Kahil would love a dwarf at the dice table. He'd lose all his pay, and maybe learn something." },
       },
       choices = {
@@ -1271,7 +1271,7 @@ P:NPC {
     jarad = { { id = "yguardedward4", text = "Strong, loud and honest. He only has the one swing, but it's a big one." } },
     jaina = { { id = "tp_ktjaina", text = "I came as one of the Admiral's marines, and I stayed as one of hers. I'm still not sure what that makes me." } },
     background = { { id = "tp_bg", text = "Theramore's the only home I remember. I mean to keep it as it is." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Captain Thomas would." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you. Captain Thomas would." } },
   },
 }
 
@@ -1425,7 +1425,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Guard Narrisha. Ah, you again. Ask your question, friend; I'll answer gladly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guard Narrisha. You've been watching. Ask, and then go." },
     { id = "g_default", text = "Guard Narrisha. You've been watching from the rail a while, {class}, so you may as well ask what you came to ask." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Stand on the other side this time; the light's better for watching." },
+    { id = "g_back", when = { metBefore = true }, text = "Again? Stand on the other side this time; the light's better for watching." },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = { "MAGE", "PRIEST", "WARLOCK" } },

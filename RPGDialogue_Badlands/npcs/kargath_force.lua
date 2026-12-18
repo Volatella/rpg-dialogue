@@ -232,7 +232,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the mountain's still quiet, but I don't mind it so much with you here. Stand by me a while." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend. The mountain's still quiet, but I don't mind it so much with you here. Stand by me a while." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand to the side, if you would. You're between me and the mountain, and I'd rather watch it than you." },
     { id = "g_default", text = "Stand to the side, if you would. You're between me and the mountain, and I like to keep an eye on it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Good; the mountain's been quiet, and I don't trust it when it's quiet." },
@@ -286,7 +286,7 @@ P:NPC {
       lines = { { id = "w9_count_d", text = "Everyone. Every patrol, every caravan, every grunt who walks out toward the mountain, and I count them again when they walk back. The gap between the two numbers is the most important thing I know, and I tell it to the Warlord every evening." } },
       choices = {
         { text = "What's the gap been lately?", next = "w9_count2" },
-        { text = "That's a grim kind of tally.", next = "BACK", reply = "Grim, but somebody has to keep it. Every mark is someone who didn't come back up the path." },
+        { text = "That's a grim kind of tally.", next = "BACK", reply = "Grim, but I'd sooner keep it myself than trust another to get the names right. Every mark is someone who didn't come back up the path." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -658,7 +658,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. Stand by me on the wall, {class}, and we will both see the morning." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand somewhere else, because I do not want you at my back." },
     { id = "g_default", text = "Lok'tar. You stand behind me if anything comes over that ridge, understand?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and still standing, which is good." },
+    { id = "g_back", when = { metBefore = true }, text = "Lok'tar. You still stand, which is good." },
   },
 
   notice = {
@@ -828,7 +828,7 @@ P:NPC {
     },
     protect = {
       lines = {
-        { id = "pr_default", text = "Amakkar, mostly, who runs in too fast, and Thunderheart the shaman, who walks in too slow. Someone has to stand between them and the axe, and it might as well be the biggest." },
+        { id = "pr_default", text = "Amakkar, mostly, who runs in too fast, and Thunderheart the shaman, who walks in too slow. I stand between them and the axe. I'm the biggest, and I've grown fond of both fools." },
       },
       choices = {
         { text = "Who's Amakkar?", next = "protect_amakkar" },
@@ -870,7 +870,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Goretooth still won't let me go up the mountain, but when he does, I'm going with you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? I don't need you to tell me I'm too young for the mountain, so don't start." },
     { id = "g_default", text = "Another one come to look at the mountain? Look all you like; I'm the one who's going in it." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Did you go up the mountain yet? I'll go with you, if Warlord Goretooth ever lets me." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey! Did you go up the mountain yet? I'll go with you, if Warlord Goretooth ever lets me." },
   },
 
   notice = {

@@ -1159,8 +1159,8 @@ P:NPC {
     third = "{name} met Magis Sparkmantle, the gnome mage trainer in the Thunderbrew Distillery in Kharanos.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, splendid! You always have the best stories about things you've blown up on purpose, and I've been saving the bucket for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Careful of the bucket, and careful of me, because I'm not in the mood for stories today." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, splendid! You always have the best stories about things you've blown up on purpose, and I've been saving the bucket for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Careful of the bucket, and careful of me, because I'm not in the mood for stories today." },
     { id = "g_hi", text = "Hello! Careful of the bucket, it's there for a reason, and the reason is mostly Tuesdays." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, splendid! Have you blown anything up, on purpose, I mean?" },
     { id = "g_mage", when = { class = "MAGE" }, text = "Oh, a mage, wonderful! Light this candle for me, would you, and only the candle, please, because the beam above it is load-bearing." },
@@ -1293,7 +1293,7 @@ P:NPC {
     gnomeregan = { { id = "tp_gnomer", text = "It's just over the hills to the west, and on a still day you can see the vents, so I try not to look." } },
     bink = { { id = "tp_bink", text = "Bink, in Ironforge, taught me my theory at the Academy. I send her my best students and hope they don't mention the fires." } },
     background = { { id = "tp_bg", text = "I was a lamp-enchanter for the tram tunnels, so teaching's a promotion, I think." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know! I could look it up, if I still had my books." } },
+    _none = { { id = "tp_none", text = "No idea! I could look it up, if I still had my books." } },
   },
 }
 
@@ -3024,7 +3024,7 @@ P:NPC {
     imps = { { id = "tp_imps", text = "Never laugh at one. They can bear being hated, but they can't bear being found funny." } },
     dannie = { { id = "tp_dannie", text = "Dannie Fizzwizzle in Kharanos, who writes the most cheerful letters about the most horrible creatures. I keep every one." } },
     background = { { id = "tp_bg", text = "I nursed children in Gnomeregan. The work isn't as different as you'd think." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. I keep to this corner, mostly." } },
+    _none = { { id = "tp_none", text = "I couldn't say, dear. I keep to this corner, mostly." } },
   },
 }
 
@@ -3763,7 +3763,7 @@ P:NPC {
     kazan = { { id = "tp_kazan", text = "Kazan Mogosh feeds us all. He lets on he doesnae ken I sell at cost, an' I let on I dinnae ken about his slate." } },
     mehr = { { id = "tp_mehr", text = "Senator Stonehallow fights wi' a hammer. I asked tae look at it. It's old Ironforge work, an' finer than anythin' I'll make for twenty years." } },
     background = { { id = "tp_bg", text = "I'm apprenticed tae a weaponsmith in Ironforge. He sent me here for a quiet season." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I dinnae ken. I've only been here a year, an' most o' that's been axes." } },
+    _none = { { id = "tp_none", text = "Couldnae tell ye. I've only been here a year, an' most o' that's been axes." } },
   },
 }
 

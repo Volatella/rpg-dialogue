@@ -35,7 +35,7 @@ P:Pool {
     { text = "The Lady should pardon the deserters, not hang them.", next = "END", reply = "Some say so. I hope the Lady agrees, because I knew a few of them.", fx = { align = { order = -1 } } },
     { text = "The Guard's discipline keeps this isle standing.", next = "END", reply = "Captain Vimes would want me to say so, and it's still true.", fx = { align = { order = 1 } } },
     { text = "Peace with the Horde won't last.", next = "END", reply = "Maybe not, but the Lady says it will, and I'd sooner trust her than the doom-criers at the inn.", fx = { align = { light = -1 } } },
-    { text = "The Lady's peace is worth guarding.", next = "END", reply = "Aye, it is, and that's why we stand out here in the wet.", fx = { align = { light = 1 } } },
+    { text = "The Lady's peace is worth guarding.", next = "END", reply = "Aye, it is, and it's worth a pair of wet boots besides.", fx = { align = { light = 1 } } },
     { text = "For Theramore.", next = "END", fx = { standing = { theramore = 1 } } } },
   topics = {
     deserters = { { id = "yguardtheramore1", text = "They ran off into the marsh, and some turned bandit. It's a sore subject." } },

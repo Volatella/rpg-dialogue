@@ -302,7 +302,7 @@ P:NPC {
         { id = "osb_default", text = "He doesn't say it, which is worse than saying it, because dwarves can be silent at you for a whole season. I'd take it kindly if he'd shout at me once, so we could both get on with things." },
       },
       choices = {
-        { text = "Go to him and own it, Captain. Don't wait.", next = "BACK", reply = "You're right, and I know it. I'll go tonight, after a drink or two for courage.", fx = { align = { order = 1 } } },
+        { text = "Go to him and own it, Captain. Don't wait.", next = "BACK", reply = "Aye, and I know it. I'll go tonight, after a drink or two for courage.", fx = { align = { order = 1 } } },
         { text = "Leave him be. Grief keeps its own hours.", next = "BACK", reply = "Dwarves keep longer hours than most. I'll give him his season, then.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

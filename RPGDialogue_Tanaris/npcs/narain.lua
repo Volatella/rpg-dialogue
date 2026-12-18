@@ -125,7 +125,7 @@ P:NPC {
     },
 
     business = {
-      lines = { { id = "bu_default", text = "If there's one thing you should know about me, it's this: never ask me about my business! I work with things you simply cannot understand, like a psychotronic muzzledorf, and that's why we leave the planning to me and the fetching to you." } },
+      lines = { { id = "bu_default", text = "If there's one thing you should know about me, it's this: never ask me about my business! I work with things you simply cannot understand, like a psychotronic muzzledorf, so we leave the planning to me and the fetching to you." } },
       choices = {
         { text = "What's a psychotronic muzzledorf?", next = "bu_muzz" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

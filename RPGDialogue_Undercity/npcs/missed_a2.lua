@@ -312,7 +312,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Good, watch Tyler's feet with me; you're the only one here who listens." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Did you learn to watch the feet yet, or are you still staring at the blades?" },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Did you learn to watch the feet yet, or are you still staring at the blades?" },
     { id = "g_default", text = "If you've come to watch, watch Tyler's feet. Everyone here stares at the blades, and they miss the whole of it." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the rail? Then you've sense, or at least a taste for blood, and either will do." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "Warrior? Good, then you can tell Andrew that I'm right about footwork, since he won't hear it from me." },
@@ -788,7 +788,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, it's you. Stand where I can see you and the gate both, and say what you came to say." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a gate to watch, and I'd rather not watch you as well." },
     { id = "g_default", text = "Say it quickly, because Brother Malach doesn't wait for conversations to finish before he opens that gate." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back between rounds again. You've a knack for the timing, I'll give you that." },
+    { id = "g_back", when = { metBefore = true }, text = "Between rounds again, I see. You've a knack for the timing, I'll give you that." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "You know what this is, by the way you stand. Keep to the edge of the sand, and we'll talk until the gate moves." },
   },
   notice = {

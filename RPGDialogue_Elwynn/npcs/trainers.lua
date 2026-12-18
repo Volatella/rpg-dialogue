@@ -331,7 +331,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Two this year already. A book of spells sells for good coin in the Trade District, you see. I'm not accusing you, but I'll be counting when you leave." } },
       choices = {
-        { text = "Your books are safe, Khelden. I'm no thief of knowledge.", next = "BACK", reply = "I'm glad to hear it, and I'll count the books anyway, because it's a habit now. Nothing personal.", fx = { align = { honor = 1 } } },
+        { text = "Your books are safe, Khelden. I'm no thief of knowledge.", next = "BACK", reply = "Good, and I'll count the books anyway, because it's a habit now. Nothing personal.", fx = { align = { honor = 1 } } },
         { text = "If your books walk, perhaps your locks need improving.", next = "BACK", reply = "Perhaps they do, and I've ordered new ones from Stormwind. Until then I'll keep counting.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -343,7 +343,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last of La Salle's students who borrowed one returned it with the binding pages torn out, and I'd guess I'm looking at the result of those pages now. I'll not have my fundamentals twisted into anything else that follows you about." },
       },
       choices = {
-        { text = "Your caution is wise, Khelden. I'll not ask again.", next = "BACK", reply = "I'm glad someone understands. The fundamentals are yours, but the binding stays with La Salle.", fx = { align = { light = 1 } } },
+        { text = "Your caution is wise, Khelden. I'll not ask again.", next = "BACK", reply = "Thank you for understanding. The fundamentals are yours, but the binding stays with La Salle.", fx = { align = { light = 1 } } },
         { text = "Knowledge belongs to whoever can use it best.", next = "BACK", reply = "That's exactly what the last student said, right before he tore the pages out. My books stay on my shelves.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -509,7 +509,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Not in any book I own, and I own most of them." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran was where every mage of my generation dreamed of studying, and I never got further than its gates. They're rebuilding it now, I hear, and they're slower than ever to let anyone in." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor taught that magic is a discipline before it is a power, and they lost Dalaran's good name the day they forgot it. Kel'Thuzad was one of theirs, you know." } },
-    scourge = { { id = "tp_scourge", text = "The plague in the north was a mage's work at its root, and that's why I teach respect before I teach fire. Somebody skipped that lesson once." } },
+    scourge = { { id = "tp_scourge", text = "The plague in the north was a mage's work at its root, so I teach respect before I teach fire. Somebody skipped that lesson once." } },
     echo_ridge = { { id = "tp_echo_ridge", text = "The kobolds in Echo Ridge make a fine first test for a young mage, because they're slow and they burn. Mind the candles on their heads, though; they make the fire worse." } },
   },
 }
@@ -1455,13 +1455,13 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Some days I do. I stayed to heal, and I don't regret it, but your boots make me wistful, so tell me where you've been." } },
       choices = {
         { text = "Staying to heal is its own journey, Josetta.", next = "BACK", reply = "For years I've told myself so. Still, it's lovely to hear it from someone who walks.", fx = { align = { light = 1 } } },
-        { text = "Go now. Healing can wait; the world can't.", next = "BACK", reply = "Oh, I'd love to, but the recruits keep coming and somebody has to mend them. Maybe next spring, if I'm brave enough.", fx = { align = { light = -1 } } },
+        { text = "Go now. Healing can wait; the world can't.", next = "BACK", reply = "Oh, I'd love to, but the recruits keep coming and I can't bear to see a cut left to fester. Maybe next spring, if I'm brave enough.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Somebody has to teach the recruits, and the somebody always turns out to be me. I tell myself the Light is the same everywhere, but I'd still like to see it fall through those great branches." } },
+      lines = { { id = "xdruid_default", text = "The abbey sends me every recruit with a calling, and I've never once had the heart to turn one away. I tell myself the Light is the same everywhere, but I'd still like to see it fall through those great branches." } },
       choices = {
         { text = "Your duty is here, Josetta. The trees will keep.", next = "BACK", reply = "It will, and so will I, I suppose. Thank you for reminding me why I stay.", fx = { align = { order = 1 } } },
         { text = "Then go. Somebody else can teach the recruits for a season.", next = "BACK", reply = "You make it sound so easy, and perhaps it is. I'll think on it, which is more than I've done in years.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -1606,7 +1606,7 @@ P:NPC {
       },
     },
     cathedral_why = {
-      lines = { { id = "cw_default", text = "Someone has to be here for the ones who aren't ready yet, or that's what I tell myself, and some days it's even true." } },
+      lines = { { id = "cw_default", text = "I stay for the ones who aren't ready yet, or that's what I tell myself, and some days it's even true." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     stories = {
@@ -1705,7 +1705,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "One tried last winter and got stuck in the window, which taught him more about humility than Keryn Sylvius ever could. I don't keep anything valuable here, because the Wizard's Sanctum keeps it for me, and I'd advise you to let it." } },
       choices = {
-        { text = "I'll leave your books alone, Wefhellt. Theft isn't my aim.", next = "BACK", reply = "I'm glad to hear it, and the window's glad too. It's only just been repaired.", fx = { align = { honor = 1 } } },
+        { text = "I'll leave your books alone, Wefhellt. Theft isn't my aim.", next = "BACK", reply = "Splendid, and the window thanks you too. It's only just been repaired.", fx = { align = { honor = 1 } } },
         { text = "If they're valuable, they'll walk eventually.", next = "BACK", reply = "Then they'll walk to the Sanctum, which is where I keep the valuable ones. Good luck with that.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1779,7 +1779,7 @@ P:NPC {
     },
     inn = {
       lines = {
-        { id = "i_default", text = "It suits me, because Goldshire's recruits come up these stairs, and the Sanctum's are steeper. Someone has to catch the young ones before they set Elwynn on fire." },
+        { id = "i_default", text = "It suits me, because Goldshire's recruits come up these stairs, and the Sanctum's are steeper. I like catching the young ones before they set Elwynn on fire; it's the nearest thing to sport a mage gets." },
       },
       choices = {
         { text = "And the singing?", next = "inn_singing" },
@@ -2322,7 +2322,7 @@ P:NPC {
       big = true,
       lines = { { id = "fear_l", text = "Like a cat at a kettle, and I'll not pretend otherwise. I've watched the circle go dark twice in this cellar, and both times it was someone cleverer than me standing in it. Crowe says fear keeps a warlock honest, and I suppose that makes me the most honest man in Goldshire." } },
       choices = {
-        { text = "A warlock who's afraid has no business binding demons.", next = "BACK", reply = "You may be right, and that's why I run messages and leave the binding to Crowe.", fx = { align = { order = -1 } } },
+        { text = "A warlock who's afraid has no business binding demons.", next = "BACK", reply = "You may be right. I run messages and leave the binding to Crowe, which suits my nerves.", fx = { align = { order = -1 } } },
         { text = "Fear is just good sense. I'd rather learn from you than Crowe.", next = "BACK", reply = "Don't let him hear you, but thank you. Fear's kept me alive longer than talent ever did.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "What happened to the two in the circle?", next = "fear_two" },
       },

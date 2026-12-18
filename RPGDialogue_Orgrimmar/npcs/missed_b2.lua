@@ -625,7 +625,7 @@ P:NPC {
     third = "{name} met Ug'thok, an apprentice blacksmith at Saru Steelfury's forge who dreams of axes.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back! Come and see, I made an axe yesterday that sings when you swing it, and I saved it to show you first." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It is you! Come and see, I made an axe yesterday that sings when you swing it, and I saved it to show you first." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ug'thok remembers you! Stand back from the anvil, because Ug'thok is swinging the big hammer, and today he does not much mind where it lands." },
     { id = "g_default", text = "Ho, {class}! Ug'thok, apprentice smith. Stand back a pace, because I am swinging the big hammer today." },
     { id = "g_back", when = { metBefore = true }, text = "You are back! Come and look at this edge, and tell me it is not the best you have seen." },
@@ -764,7 +764,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mail on the left, plate on the right, friend, and a fair price on both for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mail on the left, plate on the right. Pick one, and don't waste my time." },
     { id = "g_default", text = "Mail on the left and plate on the right, {class}, and all of it made within a spear's throw of where you stand." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and that dent is new. Tell me what did it, and I will tell you what would have stopped it." },
+    { id = "g_back", when = { metBefore = true }, text = "That dent is new. Tell me what did it, and I will tell you what would have stopped it." },
   },
   notice = {
     { id = "n_heavy", cat = "class", when = { class = { "WARRIOR", "SHAMAN" } },

@@ -181,7 +181,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Good wages, mostly, I'll admit it. Somebody has to keep an eye on the centaur and the demon-worshippers out at Thunder Axe, and the Alliance needs a foothold in this part of Kalimdor, but the coin did help me decide." },
+        { id = "w_default", text = "Good wages, mostly, I'll admit it. The centaur and the demon-worshippers out at Thunder Axe want watching, and the Alliance needs a foothold in this part of Kalimdor, but the coin did help me decide." },
       },
       choices = {
         { text = "Duty and wages. Both good reasons.", next = "BACK", reply = "I'll admit the wages were most of it, but the duty part has grown on me since.", fx = { align = { order = 1 } } },
@@ -271,7 +271,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Thistles and bones, mostly, and a few hardy roots the kodos dig up. I tried planting herbs against the outpost wall once, and the wind had taken the lot by morning." } },
       choices = {
-        { text = "Plant again. Stubbornness is how forests start.", next = "BACK", reply = "You're right, dear, and I'll try again in the spring, with a better wall and fewer hopes.", fx = { align = { light = 1 } } },
+        { text = "Plant again. Stubbornness is how forests start.", next = "BACK", reply = "Stubborn I can manage, dear, and I'll try again in the spring, with a better wall and fewer hopes.", fx = { align = { light = 1 } } },
         { text = "Don't waste good seed on dead ground.", next = "BACK", reply = "Perhaps, dear, but planting something gives me hope, and hope's worth a packet of seed.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -319,7 +319,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Only when the caravan's late, and then it's soldiers, and I can't hold it against them. I leave a loaf on the windowsill most nights now, and it's always gone by morning, though I've never once caught who takes it." } },
       choices = {
         { text = "That's generous. I'll pay for my bread, Janet.", next = "BACK", reply = "You're a dear, and I'll take your coin gladly, but the windowsill loaf stays where it is.", fx = { align = { order = 1 } } },
-        { text = "A hungry soldier takes what he needs. That's fair.", next = "BACK", reply = "That's how I see it too, dear, and that's why the loaf stays on the windowsill every night.", fx = { align = { order = -1 } } },
+        { text = "A hungry soldier takes what he needs. That's fair.", next = "BACK", reply = "That's how I see it too, dear, and the loaf goes on the windowsill every night regardless.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Janet.", next = "BACK" },
       },
     },

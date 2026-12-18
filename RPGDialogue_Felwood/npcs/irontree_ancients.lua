@@ -450,7 +450,7 @@ P:NPC {
       },
     },
     quiet = {
-      lines = { { id = "q_d", text = "Hrm. Hastat talks enough for three of us, so someone must listen to the forest, and it does not speak loudly any more." } },
+      lines = { { id = "q_d", text = "Hrm. Hastat talks enough for three of us, so I hold my tongue and listen to the forest, and it does not speak loudly any more." } },
       choices = {
         { text = "What does the forest tell you now?", next = "forest_says" },
         { text = "Then I'll listen too. Something else.", next = "BACK", fx = { affinity = 1 } },

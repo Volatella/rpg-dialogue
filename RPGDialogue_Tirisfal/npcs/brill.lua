@@ -1467,7 +1467,7 @@ P:NPC {
           text = "We had a {altrace} called {alt} in the tavern not long ago, warm-blooded and very polite about the smell. I hope you've the same good manners, because the regulars notice." },
         { id = "o_npwrong", tags = { "news" }, when = { gossip = { topic = "new_plague", stance = "wrong" } }, text = "Apothecary Johaan came in muttering that you don't trust his bottles. Neither do I, love, but I'd never say so where he can hear." },
         { id = "h_default", key = true,
-          text = "I'm Renee, and I keep the tavern. Somebody has to look after people, even dead ones, and especially dead ones." },
+          text = "I'm Renee, and I keep the tavern. I like looking after people, even dead ones, and especially dead ones." },
         { id = "h_rogue", when = { questActive = TODO_QUEST("A Rogue's Deal") },
           text = "You're after the deal, are you? Quietly, then, because not every bargain in this town wants an audience." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman under my roof! Sit by the hearth, love, and if the fire starts talking to you, do tell me what it says." },
@@ -1760,7 +1760,7 @@ P:NPC {
 
   topics = {
     camping = { { id = "tp_camping", text = "A camp starts with a fire, and then whatever your trade can add to it, whether you cook, work leather or fish. A camp is everyone's work." } },
-    lordaeron = { { id = "tp_lordaeron", text = "I knew Lordaeron when it was green and the roads were safe for a woman walking alone. They aren't now, and that's why I teach people to build a fire properly." } },
+    lordaeron = { { id = "tp_lordaeron", text = "I knew Lordaeron when it was green and the roads were safe for a woman walking alone. They aren't now, so now I teach people to build a fire properly." } },
     scourge = { { id = "tp_scourge", text = "The Scourge doesn't fear much, but it doesn't care for a good fire either. Keep one lit and keep your back to something solid, and you'll see more mornings than most." } },
     forsaken = { { id = "tp_forsaken", text = "I don't mind the Forsaken, so long as they don't mind me. We've reached an understanding here in Brill, and I won't spoil it by asking too many questions." } },
     scarlet_monastery = { { id = "tp_scarlet_monastery", text = "I've seen the Monastery from the road, all banners and bells, and I've no wish to see it any closer. I've told you already, I'm not one of them." } },

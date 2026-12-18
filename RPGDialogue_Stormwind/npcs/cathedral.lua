@@ -908,7 +908,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "All the boys do, and a good many girls too, though I'd sooner they wanted to be bakers. It's a fine thing to protect people, but I've seen too many go off to war and never come home." } },
       choices = {
-        { text = "Someone must stand between them and the dark. Let them dream.", next = "BACK", reply = "Someone must, love, and I suppose it might as well be someone who was once an orphan.", fx = { align = { honor = 1 } } },
+        { text = "Someone must stand between them and the dark. Let them dream.", next = "BACK", reply = "I was an orphan once myself, love, and nobody stood between me and anything.", fx = { align = { honor = 1 } } },
         { text = "You're right. Let them choose a safer trade while they can.", next = "BACK", reply = "I'd like that, love, though they never listen. They all want to be paladins.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1939,7 +1939,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Not often enough, I'm afraid, though I walked to Northshire Abbey once on a dare and it took me two days because I stopped to talk to everyone. Your {pet} is doing better than I am at keeping pace. A good companion, that one, and very forgiving of the incense." },
       },
       choices = {
-        { text = "Every creature is the Light's, and deserves a quiet death.", next = "BACK", reply = "I'm glad someone says so. I'll say a word for each of them tonight, the doe and her fawn first, and Brother Joshua can laugh at me if he likes.", fx = { align = { light = 1 } } },
+        { text = "Every creature is the Light's, and deserves a quiet death.", next = "BACK", reply = "Bless you for saying so. I'll say a word for each of them tonight, the doe and her fawn first, and Brother Joshua can laugh at me if he likes.", fx = { align = { light = 1 } } },
         { text = "A hunter can't afford to be sentimental about the kill.", next = "BACK", reply = "I suppose not, though I'd hope you're sentimental later, when no one's looking.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2151,7 +2151,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "To stand in the plaguelands and speak the Light's name where the dead can hear it, and to judge the living who have let the plague into their hearts. Brother Anton will tell you the rest, if you've the courage to go to him." } },
       choices = {
-        { text = "Judgement belongs to the divine, Brother, not to you or me.", next = "BACK", reply = "The divine is very busy, priest. Someone has to carry the torch.", fx = { align = { light = 1 } } },
+        { text = "Judgement belongs to the divine, Brother, not to you or me.", next = "BACK", reply = "The divine is very busy, priest, and I've a torch and two free hands.", fx = { align = { light = 1 } } },
         { text = "If judgement is needed, I'll carry it out myself.", next = "BACK", reply = "A fine Scarlet priest you'd make, if you have the stomach for it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

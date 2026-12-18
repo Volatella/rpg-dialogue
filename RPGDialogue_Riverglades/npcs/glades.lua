@@ -688,7 +688,7 @@ P:NPC {
     },
     self_bolderok = {
       lines = {
-        { id = "sbo_default", text = "Bolder'ok went to the orcs, and Clubtoe is happy for them. But Clubtoe watches here, because here is where Grunk went, and somebody has to stay close to the stones." },
+        { id = "sbo_default", text = "Bolder'ok went to the orcs, and Clubtoe is happy for them. But Clubtoe watches here, because here is where Grunk went, and Clubtoe will not leave Grunk alone with the stones." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

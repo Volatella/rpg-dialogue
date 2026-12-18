@@ -2063,7 +2063,7 @@ P:NPC {
       },
     },
     after = {
-      lines = { { id = "a_default", text = "Probably! The Venture Company don't forget a debt, and they figure I owe them for every bolt I took. That's why I jump every time the door opens." } },
+      lines = { { id = "a_default", text = "Probably! The Venture Company don't forget a debt, and they figure I owe them for every bolt I took. I jump every time the door opens, in case it's a collector." } },
       choices = {
         { text = "Let them come. I'll deal with them.", next = "BACK", reply = "You would? Pal, you just became my favorite customer.", fx = { align = { order = -1 } } },
         { text = "Maybe pay them what you owe.", next = "BACK", reply = "Pay them? With what? You see any gold on me?", fx = { align = { order = 1 } } },
@@ -4175,7 +4175,7 @@ P:NPC {
     },
     dk_ci_plains = {
       lines = {
-        { id = "dkcp_default", text = "Every moment. But a spirit goes where the living need her, and the orc children here have never heard the old stories. Someone must tell them that the earth is a mother, not only a quarry." },
+        { id = "dkcp_default", text = "Every moment. But a spirit goes where the living need her, and the orc children here have never heard the old stories. I would have them learn that the earth is a mother, not only a quarry." },
       },
       choices = {
         { text = "Do they listen?", next = "BACK", reply = "The small ones do. The grown ones pretend not to, and listen anyway.", fx = { affinity = 1 } },
@@ -4996,7 +4996,7 @@ P:NPC {
         { id = "x4_scar2_1", text = "This one on the jaw is from a centaur at the Crossroads, the year the walls went up, and this one on the arm is from a Burning Blade cultist in the Cleft who didn't want to be arrested. The arm hurt more, because the one holding the knife was an orc." },
       },
       choices = {
-        { text = "An orc's blade cuts deepest.", next = "BACK", reply = "It does. That's why the Warchief wants the Blade gone, every last one." },
+        { text = "An orc's blade cuts deepest.", next = "BACK", reply = "It does, and an orc's blade turned on the Horde cuts deepest of all, so the Warchief wants the Blade gone, every last one." },
         { text = "Thanks for the story, grunt.", next = "BACK" },
       },
     },

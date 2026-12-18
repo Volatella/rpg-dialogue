@@ -104,7 +104,7 @@ P:NPC {
       },
     },
     xylem_apprentice = {
-      lines = { { id = "xa_default", text = "One went to the cliffs for arcane dust and was killed for it, and another was eaten by a drake called Morphaz, along with a shard the Archmage wanted far more than the boy. That's why Rayan and I carry books and never volunteer for anything." } },
+      lines = { { id = "xa_default", text = "One went to the cliffs for arcane dust and was killed for it, and another was eaten by a drake called Morphaz, along with a shard the Archmage wanted far more than the boy. Rayan and I took the lesson to heart: we carry books and never volunteer for anything." } },
       choices = {
         { text = "That's a cold way to treat a student.", next = "BACK", fx = { learn = { "morphaz" } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "morphaz" } } },
@@ -194,7 +194,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Rayan Dawnrisen, of Quel'Thalas. I copy the inscriptions Joy finds in the ruins, so that if the naga or the satyrs destroy them, something will remain. It's slow work, and the Archmage thinks it's beneath him, which is exactly why someone has to do it." },
+          text = "Rayan Dawnrisen, of Quel'Thalas. I copy the inscriptions Joy finds in the ruins, so that if the naga or the satyrs destroy them, something will remain. It's slow work, and the Archmage thinks it's beneath him, which only tells me he has never watched anything he loved crumble." },
         { id = "h_scholar", when = { class = { "MAGE", "PRIEST" } },
           text = "Rayan Dawnrisen, of Quel'Thalas, and you have the look of someone who has read a book all the way to the end, which is rarer up here than you'd think. I copy the inscriptions Joy finds, so that something survives the naga and the satyrs." },
       },
@@ -302,7 +302,7 @@ P:NPC {
     knows = { { id = "tp_knows", text = "Highborne script, and how to copy it without smudging." } },
     eldarath = { { id = "tp_eld", text = "A city that thought it would last forever. I copy its walls so something of it will." } },
     highborne = { { id = "tp_hb", text = "Proud, cruel and sometimes very lonely, if their verses are honest." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Joy might; she reads faster than I do." } },
+    _none = { { id = "tp_none", text = "That I couldn't tell you. Joy might; she reads faster than I do." } },
   },
 }
 
@@ -415,7 +415,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     deadwood = {
-      lines = { { id = "dw_default", text = "Rageroar smells it on you, the old blood of the sick ones. It is a sad thing to be thanked for, but Rageroar thanks you anyway, because somebody has to do it and it should not always be furbolgs." } },
+      lines = { { id = "dw_default", text = "Rageroar smells it on you, the old blood of the sick ones. It is a sad thing to be thanked for, but Rageroar thanks you anyway, because Rageroar's grandmother taught that even a sad thanks must be spoken aloud." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_quiet = {

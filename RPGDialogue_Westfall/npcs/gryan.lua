@@ -326,7 +326,7 @@ P:NPC {
       lines = { { id = "ti_default", text = "Habit and pride, mostly, and some hope that somebody in the Keep reads the ledger and remembers us. I'd have stopped paying years ago, but I'm glad they haven't." } },
       choices = {
         { text = "That's a stubborn kind of loyalty.", next = "BACK", reply = "I'll own it gladly. Stubbornness is half of what's kept this hill standing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd have stopped paying years ago.", next = "BACK", reply = "Many have, and I don't blame them. But someone has to show the Keep that Westfall hasn't given up on the kingdom.", fx = { align = { order = -1 } } },
+        { text = "I'd have stopped paying years ago.", next = "BACK", reply = "Many have, and I don't blame them. But I mean to show the Keep that Westfall hasn't given up on the kingdom.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

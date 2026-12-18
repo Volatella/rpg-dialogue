@@ -97,7 +97,7 @@ P:NPC {
     shortage_war = {
       big = true,
       lines = {
-        { id = "sw_default", text = "The war comes first, the elders say, and I'm not one to argue with elders. But a Sentinel with no bandage is only half a Sentinel, and somebody has to count the bandages." },
+        { id = "sw_default", text = "The war comes first, the elders say, and I'm not one to argue with elders. But a Sentinel with no bandage is only half a Sentinel, and I'll not have one of ours bleed because the count was wrong." },
       },
       choices = {
         { text = "The bow matters more than the loom.", next = "BACK", reply = "Perhaps it does, friend, until the archer bleeds and there is nothing to bind the wound with. Then the loom matters very much indeed.", fx = { align = { order = 1 } } },

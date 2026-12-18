@@ -415,7 +415,7 @@ P:NPC {
         { id = "xs_default", text = "I can, and so can you, I'd wager, like a cold draught from a door that ought to be shut. Hold one too long and it starts to feel like your own idea to keep holding it, so I wear gloves." },
       },
       choices = {
-        { text = "Then the Timbermaw should cleanse them as tradition demands.", next = "BACK", reply = "Tradition is slow, but it holds, and that's why I trust it. I'll see it done the old way.", fx = { align = { order = 1 } } },
+        { text = "Then the Timbermaw should cleanse them as tradition demands.", next = "BACK", reply = "Tradition is slow, but it holds, and it has never once failed my clan. I'll see it done the old way.", fx = { align = { order = 1 } } },
         { text = "Forget tradition. Break whatever's bound inside them.", next = "BACK", reply = "That's quicker, and maybe it's right, but whatever's bound inside might not stay broken. Be careful what you set loose.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

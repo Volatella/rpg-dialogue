@@ -675,7 +675,7 @@ P:NPC {
       lines = { { id = "xpt_gnome_default", text = "Not many, because most of us are still in Ironforge working out how to take Gnomeregan back, and I can't fault them for it. But the plague is a puzzle like any other, with variables and a solution somewhere, and I'd sooner be solving it out here than staring at the gates of a city we lost." } },
       choices = {
         { text = "Gnomes are needed wherever there's a puzzle. Go where you're useful.", next = "BACK", reply = "Exactly! And when the puzzle's solved out here, I'll go back and help with Gnomeregan.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Every gnome should be working to retake Gnomeregan first.", next = "BACK", reply = "First, yes, but somebody has to keep the rest of the world from falling apart in the meantime. That's me, apparently.", fx = { align = { order = 1 } } },
+        { text = "Every gnome should be working to retake Gnomeregan first.", next = "BACK", reply = "First, yes, but the rest of the world keeps falling apart in the meantime, and I'm the gnome with the toolkit handy.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

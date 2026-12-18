@@ -39,7 +39,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Grief, mostly, and most of it from Darkshire, where the dead do not rest. If your spirits know how to comfort the restless, I'd sooner learn than judge." } },
       choices = {
-        { text = "Comfort is holy work, Bishop, whoever does it.", next = "BACK", reply = "I'm glad to hear you say it, my friend. Darkshire would welcome any comfort you could bring.", fx = { align = { light = 1 } } },
+        { text = "Comfort is holy work, Bishop, whoever does it.", next = "BACK", reply = "Those are words the Light would bless, my friend. Darkshire would welcome any comfort you could bring.", fx = { align = { light = 1 } } },
         { text = "The restless dead need a blade more than comfort.", next = "BACK", reply = "They need both, I think, and the blade first, more often than I'd like. Commander Ebonlocke would agree with you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Darkshire welcomes anyone who stands between it and Raven Hill, and the Night Watch has never once asked a volunteer's school. Fire does well against the walking dead, so long as the one throwing it remembers there are living folk in the houses nearby." } },
       choices = {
         { text = "I'll keep my fire well away from the living, Bishop.", next = "BACK", reply = "Bless you for that. The Night Watch has seen enough of fire in the wrong places.", fx = { align = { light = 1 } } },
-        { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "That's why I pray for those who wield it, my friend. Be careful in those woods.", fx = { align = { light = -1 } } },
+        { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "Then I'll pray for you twice, my friend. Be careful in those woods.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "p_default", text = "I teach them that a priest who only heals in the Cathedral has learned only the easy part of the craft. The rest is out where the wounded can't walk to us: Darkshire, the Wetlands, the roads between. Go where you're least comfortable, and you'll find the Light was there first." } },
       choices = {
         { text = "I'll go where I'm needed, even where the Light isn't.", next = "priest_where", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "My skills are wasted on backwater villages. The Light isn't even there.", next = "priest_where", reply = "Wasted? If the Light isn't there, that's exactly why someone must carry it in.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "My skills are wasted on backwater villages. The Light isn't even there.", next = "priest_where", reply = "Wasted? If the Light isn't there, then where else would you carry it?", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "And when the Light isn't there?", next = "priest_where" },
       },
     },
@@ -362,7 +362,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I'd put anyone in it who knows that the hidden work is the hard work, and I suspect you do. The congregation would be scandalised, of course, but a sermon nobody argues about afterwards has failed." } },
       choices = {
-        { text = "Hidden work still answers to the Light, Brother.", next = "BACK", reply = "I'm glad you see it that way, my friend, though I'll not be preaching it from the steps. The congregation would be scandalised.", fx = { align = { light = 1 } } },
+        { text = "Hidden work still answers to the Light, Brother.", next = "BACK", reply = "So it does, my friend, though I'll not be preaching it from the steps. The congregation would be scandalised.", fx = { align = { light = 1 } } },
         { text = "Hidden work answers to whoever pays for it, Brother.", next = "BACK", reply = "Then I'll pray whoever pays for it is kind. The Light still sees the work.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -740,7 +740,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else I can help you with? I know where everything is." },
-        { id = "h_again2", text = "I'm listening. The door can keep itself a moment." },
+        { id = "h_again2", text = "Go on. The door can keep itself a moment." },
       },
       choices = {
         { text = "I don't know who to see in here.", next = "who" },
@@ -774,7 +774,7 @@ P:NPC {
       lines = { { id = "wc_default", text = "Brother Crowley, of the Scarlet Crusade. I greet him too, every morning, though he never greets me back. The Archbishop says the doors stay open, so they do." } },
       choices = {
         { text = "The Crusade has no place in a church.", next = "BACK", reply = "Perhaps not, but the door's open to everyone, or it's not a church. I'll keep greeting him.", fx = { align = { light = -1 }, learn = { "scarlet_crusade" } } },
-        { text = "Open doors are right, even for him.", next = "BACK", reply = "I'm glad you think so, my friend. It's hard sometimes, but I think it's right.", fx = { affinity = 1, align = { light = 1 }, learn = { "scarlet_crusade" } } },
+        { text = "Open doors are right, even for him.", next = "BACK", reply = "That's a comfort to hear, my friend. It's hard sometimes, but I think it's right.", fx = { affinity = 1, align = { light = 1 }, learn = { "scarlet_crusade" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

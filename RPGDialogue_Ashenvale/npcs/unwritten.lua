@@ -1194,7 +1194,7 @@ P:NPC {
     w_song2 = {
       lines = {
         { id = "w_song2_default", text = "It has never flooded Astranaar, not once. Perhaps that is the song, or perhaps that is only the river being kind. This spring the water tasted of sawdust, and I sang twice as long, and I do not know if it heard me over the axes." },
-        { id = "w_song2_w1", when = { race = "NightElf" }, text = "You are of the kaldorei; learn the song, if you like. Someone must sing it when I am gone, and the young ones are too busy with their glaives." },
+        { id = "w_song2_w1", when = { race = "NightElf" }, text = "You are of the kaldorei; learn the song, if you like. I would like to hear it in some voice besides my own before I am gone, and the young ones are too busy with their glaives." },
       },
       choices = {
         { text = "I'd like to learn it.", next = "BACK", fx = { trait = { kind = 1 } } },

@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "xcl_mc_default", text = "Ye'll forgive an old Dark Iron for sittin' down. I spent most o' my life makin' weapons for that thing's armies, an' we all remember the heat o' his voice through the stone. He's no' dead, for ye cannae kill fire, but he's been sent back down, an' that's further than any dwarf ever pushed him." } },
       choices = {
         { text = "Your people were his slaves. The blame for what they made is his.", next = "BACK", reply = "Kind o' ye tae say, an' I'll try tae believe it. Some nights I cannae.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your people forged his weapons. They should answer for that too.", next = "BACK", reply = "We do, every day we stay up here, an' I'll no' pretend otherwise. That's why we fight now.", fx = { align = { light = -1 } } },
+        { text = "Your people forged his weapons. They should answer for that too.", next = "BACK", reply = "We do, every day we stay up here, an' I'll no' pretend otherwise. An' we fight now tae pay some o' it back.", fx = { align = { light = -1 } } },
         { text = "What did his voice sound like through the stone?", next = "xcl_mc2" },
       },
     },

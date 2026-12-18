@@ -247,7 +247,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Sentinel and a huntress, and lately more of a letter-writer than either. Somebody has to tell Darnassus what's happening out here." } },
+    background = { { id = "tp_bg", text = "I'm a Sentinel and a huntress, and lately more of a letter-writer than either. Darnassus hears precious little about this forest unless I put it in ink." } },
     advice = { { id = "tp_ad", text = "In Ashenvale, look up as often as you look ahead. The forest has more than one floor." } },
     sentinels = { { id = "tp_sentinels", text = "We are fewer than we should be and more stubborn than the Horde expects. That has served so far." } },
     warsong = { { id = "tp_warsong", text = "Orc axes in our oldest trees, and the forest bleeding sap where they cut. I try not to go and look too often.", next = "horde" } },

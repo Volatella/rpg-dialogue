@@ -642,7 +642,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "My own brother Emrul, every week, though he'll deny it. Ye might think a recipe's a small thing, but a good cook's livelihood rests on knowin' what nobody else knows, much like yer trade." } },
       choices = {
         { text = "A recipe's a cook's secret. I'll respect yours.", next = "BACK", reply = "Thank ye kindly, an' I'll give ye a taste o' somethin' Emrul's never managed tae steal, which is very rare indeed.", fx = { align = { honor = 1 } } },
-        { text = "Secrets are meant to be pried loose. That's the fun.", next = "BACK", reply = "Aye, an' that's what Emrul says every week, an' that's why I keep my best recipes in my head an' no' on paper.", fx = { align = { honor = -1 } } },
+        { text = "Secrets are meant to be pried loose. That's the fun.", next = "BACK", reply = "Aye, an' that's what Emrul says every week, so my best recipes stay in my head an' no' on paper.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

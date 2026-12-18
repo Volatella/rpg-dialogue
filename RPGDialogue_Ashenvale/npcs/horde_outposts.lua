@@ -809,7 +809,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'd wager you've brought me something useful. Good; you're one of the few out here who earns their keep." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I'd wager you've brought me something useful. Good; you're one of the few out here who earns their keep." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no saw blade and no rope, then you've no reason to be standing here talking to me." },
     { id = "g_hello", text = "If you're not carrying a saw blade, you'd better be carrying a good reason to talk to me." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Tell me you found my rope." },
@@ -849,7 +849,7 @@ P:NPC {
     },
     x5_kurabin = {
       lines = {
-        { id = "x5_kurabin_default", text = "Worried, always, and that's why he's good. A commander who isn't worried in this forest isn't paying attention, and Kuray'bin pays attention to every grunt and every log." },
+        { id = "x5_kurabin_default", text = "Worried, always, and I'd not trust him an hour if he weren't. A commander who isn't worried in this forest isn't paying attention, and Kuray'bin pays attention to every grunt and every log." },
       },
       choices = {
         { text = "Does he ever rest?", next = "x5_kurabin2" },

@@ -1437,7 +1437,7 @@ P:NPC {
         { id = "h_again2", text = "Aye? What else?" },
       },
       choices = {
-        { text = "A Stormpike's oath holds even after death.", next = "BACK", reply = "Aye, it does, an' that's why I'm still standin' here. I swore tae hold this hall, an' I've nae been relieved.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A Stormpike's oath holds even after death.", next = "BACK", reply = "Aye, it does, so here I stand. I swore tae hold this hall, an' I've nae been relieved.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Your oath died with you. Nobody holds a ghost to her post.", next = "BACK", reply = "Mebbe nae one holds me, but I hold mysel', an' I'll nae leave Dun Garok forsaken.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How did you fall?", next = "fall" },
         { text = "Why do you stay?", next = "stay" },

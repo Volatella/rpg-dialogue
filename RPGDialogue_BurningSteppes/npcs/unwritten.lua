@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it grieve you, looking at it?", next = "x8_crest2" },
-        { text = "The Horde watches its lost brothers. That's fitting.", next = "BACK", reply = "Fitting, yes, {class}. Someone must remember what the Blackrock were before the fire took them." },
+        { text = "The Horde watches its lost brothers. That's fitting.", next = "BACK", reply = "Fitting, yes, {class}. The Earth Mother remembers what the Blackrock were before the fire took them, and so should we." },
         { text = "I'll look for myself later. Let me ask another thing.", next = "BACK" },
       },
     },

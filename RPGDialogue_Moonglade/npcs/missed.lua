@@ -333,7 +333,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, friend. I hoped the wind would bring you this way again. Sit, and rest your feet." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You may rest here, as anyone may. I'll not pretend I've forgotten how you carried yourself last time." },
     { id = "g_default", text = "Come and rest, {class}. You have the dust of a long road on you, and Moonglade is a good place to shake it off." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and your boots are no better. Sit, and let your feet remember what stillness is." },
+    { id = "g_back", when = { metBefore = true }, text = "The road has brought you again, and your boots are no better. Sit, and let your feet remember what stillness is." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },

@@ -587,7 +587,7 @@ P:NPC {
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer fly patrols over the highlands when it suits them, an' I'm glad o' the eyes. Mind, gettin' a report out o' a Wildhammer is like gettin' a straight answer from a gryphon." } },
     theramore = { { id = "tp_theramore", text = "Lady Jaina's ships come in from Theramore every week, an' her marines are good lads. Better sailors than soldiers, but I'll take either." } },
     jaina = { { id = "tp_jaina", text = "Lady Proudmoore made peace wi' the orcs over the sea, an' her own father died fightin' it. I don't know if she's right, but she's brave, an' I respect that." } },
-    scourge = { { id = "tp_scourge", text = "The Scourge sits across the water in Lordaeron, an' the Thandol Span's the only dry road between them an' Ironforge. That's why we hold it, whatever it costs." } },
+    scourge = { { id = "tp_scourge", text = "The Scourge sits across the water in Lordaeron, an' the Thandol Span's the only dry road between them an' Ironforge. We hold it, whatever it costs, an' we'll go on holdin' it." } },
     stromgarde = { { id = "tp_stromgarde", text = "Stromgarde was the strongest human kingdom in the north once, an' now it's a ruin wi' ogres in it. Their soldiers still hold Refuge Pointe, an' I send them what I can spare." } },
     second_war = { { id = "tp_second_war", text = "I fought in the Second War when the orcs came up through Khaz Modan, an' I watched the Dragonmaw burn these hills wi' red dragons. Now they're back on the highland, an' I'm back on the wall." } },
   },
@@ -1677,7 +1677,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The garrison, when the Captain can spare them, which isn't often with the Dragonmaw in Algaz. Most days it's me, a lantern and a lot of shouting, and the shouting keeps the murlocs off better than the lantern does." } },
       choices = {
         { text = "The Alliance's supply lines must hold. I'll help guard them.", next = "BACK", reply = "Help is welcome. The crates for Ironforge go out at dawn, if you're up early.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the merchants guard their own crates, Karl.", next = "BACK", reply = "The crates would go missing by morning, friend, and the garrison would be starving by week's end. Somebody has to care.", fx = { align = { order = -1 } } },
+        { text = "Let the merchants guard their own crates, Karl.", next = "BACK", reply = "The crates would go missing by morning, friend, and the garrison would be starving by week's end. I've no wish to explain that to a hungry sergeant.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Karl.", next = "BACK" },
       },
     },
@@ -1713,7 +1713,7 @@ P:NPC {
       lines = {
         { id = "h_hu", when = { race = "Human" },
           text = "This harbour carries the old king's name, and every human who comes down the docks looks up at the gate when they read it. You did too, I saw you." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I'm glad to see a priest on my docks. Ships come in with sick men aboard more often than the harbourmaster likes to admit, so I'm glad to see one of you on the docks." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest on my docks, now that's welcome. Ships come in with sick men aboard more often than the harbourmaster likes to admit." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll be a paladin. Murlocs and marsh don't care about holy hammers, but my dockhands might, so stand where they can see you." },
         { id = "h_default", text = "Karl Boran, merchant marine. I keep cargo moving through this harbour, which is harder than it sounds with half the marsh trying to eat it." },
         { id = "h_crabs", when = { questActive = TODO_QUEST("Claws from the Deep") },
@@ -2477,10 +2477,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, good. Sit where you can see the door, as always, but sit close; I'd rather have you near than not." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and in one piece. Sit where you can see the door, as always, but sit close; I'd rather have you near than not." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Sit wherever you like, so long as it's not where I can see you. I've a door to watch." },
     { id = "g_bar", text = "Evening. Before you ask, no, I don't sell drinks; Helbrek does that, and I just stand here." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, good. Sit where you can see the door; everyone should." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, it's you. Sit where you can see the door; everyone should." },
   },
 
   notice = {

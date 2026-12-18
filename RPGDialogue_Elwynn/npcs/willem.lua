@@ -238,7 +238,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The road won't watch itself, so I'll keep one eye on it while we talk." },
-        { id = "h_again2", text = "I'm listening, with one eye on the road, mind." },
+        { id = "h_again2", text = "Say on, though I've one eye on the road, mind." },
       },
       choices = {
         { text = "Hogger's dead, Deputy. I thought you'd want to know.", next = "dd_hogger_w", when = { questDone = TODO_QUEST("WANTED: \"Hogger\"") } },

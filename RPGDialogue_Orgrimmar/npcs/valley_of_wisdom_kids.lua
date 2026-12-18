@@ -262,7 +262,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true,
-          text = "I'm Mogra, and I'm in charge of the war today, and tomorrow, and probably every day. Somebody has to be, or Migi would just put all his wolves in one pile and call it a charge." },
+          text = "I'm Mogra, and I'm in charge of the war today, and tomorrow, and probably every day. I have to be, or Migi would just put all his wolves in one pile and call it a charge." },
         { id = "h_rocks", tags = { "news" }, when = { questDone = TODO_QUEST("Rocks to Rests") },
           text = "Now that we've got rocks to sit on, nobody has to sit in the dirt, and I can see the whole board from my rock. I made Thra give me the one with the flat side." },
         { id = "h_troll", when = { race = "Troll" },
@@ -381,7 +381,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "I'm Mogra. I live near the Valley of Wisdom and I'm the best at the war, and that's all you need to know." } },
-    advice = { { id = "tp_ad", text = "Never put all your figures in one place. Migi does, and that's why he loses." } },
+    advice = { { id = "tp_ad", text = "Never put all your figures in one place. Migi does, and Migi always loses." } },
     warsong = { { id = "tp_warsong", next = "board_uncle", text = "My uncle's with the Warsong in Ashenvale. They're the bravest of all, and they cut down the biggest trees." } },
     thrall = { { id = "tp_thrall", text = "The Warchief is the best general in the whole world, but I'll be second best, and then first when he's old." } },
     _none = { { id = "tp_none", text = "That's not part of the game, so I don't care about it." } },
@@ -753,7 +753,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good, because Brog's cheating again and I need somebody grown up to tell him so, and you're the only one who listens." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy running the game, so if you're not going to help, please stand somewhere that isn't the Barrens." },
     { id = "th_g_default", text = "Hey, you! I saw you smile at our game, so you've got time, I can tell." },
-    { id = "th_g_back", when = { metBefore = true }, text = "You're back! I had another idea while you were gone, and it's a good one, honest." },
+    { id = "th_g_back", when = { metBefore = true }, text = "Hey, you came back! I had another idea while you were gone, and it's a good one, honest." },
     { id = "th_g_active", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Did you find the smooth ones out the front of the Hold? Flat on one side is best, if you can." },
     { id = "th_g_ready", when = { questReady = TODO_QUEST("Rocks to Rests") }, text = "How are you even holding all of those? Put them down, put them down, before you drop one on Puk!" },
     { id = "th_g_done", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "It's so nice not to sit in the dirt all day! Come and see where we put them." },
@@ -836,14 +836,14 @@ P:NPC {
       },
     },
     th_throne3 = {
-      lines = { { id = "th_th3_l", text = "I don't think anybody else sits in it, but Thrall listens to everybody, my father says, even peons, so it's sort of like sharing. That's why I made the throne rock low enough that you can talk to whoever's on it without shouting." } },
+      lines = { { id = "th_th3_l", text = "I don't think anybody else sits in it, but Thrall listens to everybody, my father says, even peons, so it's sort of like sharing. I made the throne rock low enough that you can talk to whoever's on it without shouting." } },
       choices = {
         { text = "That's wiser than you know.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     th_mogra = {
-      lines = { { id = "th_mo_l", text = "She says that, but I make up the rules and she just remembers them and shouts them louder, which isn't the same thing at all. I let her be general because she likes it so much, and because somebody has to stop Migi charging." } },
+      lines = { { id = "th_mo_l", text = "She says that, but I make up the rules and she just remembers them and shouts them louder, which isn't the same thing at all. I let her be general because she likes it so much, and because she's the only one Migi listens to when he starts charging." } },
       choices = {
         { text = "Shouldn't the one who made the game lead it?", next = "th_mogra2" },
         { text = "You let her? Clever.", next = "th_mogra2", fx = { trait = { witty = 1 } } },

@@ -414,7 +414,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I believe it can, but not quickly, and not by druids alone. The satyrs and the Shadow Council poisoned it on purpose, and they're still here, so we cleanse a grove and they foul the next one. Every seed you plant in clean soil is a small victory, and I've learned to be grateful for small ones." } },
       choices = {
         { text = "Then we plant, and keep planting. The land will answer.", next = "BACK", reply = "Then we'll plant together, and I'll show you which soil still takes a seed. It's less than you'd hope.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Strike at the Shadow Council first. Healing means little while they live.", next = "BACK", reply = "Warriors always say so, and they're not wrong. But someone has to plant behind them.", fx = { align = { order = -1 } } },
+        { text = "Strike at the Shadow Council first. Healing means little while they live.", next = "BACK", reply = "Warriors always say so, and they're not wrong. But the soil won't wait for the last battle, and I mean to sow now.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Greta.", next = "BACK" },
       },
     },
@@ -785,7 +785,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've been watching the paths you walked, and they're cleaner than ever; come and see the salve's work." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune guided you back to us! I've been watching the paths you walked, and they're cleaner than ever; come and see the salve's work." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay on the path, as I asked before, and keep your hands clear of the plants; I'll not have any more harm done here." },
     { id = "g_pj_lock", when = { prejudiced = true }, text = "Stay on the path, warlock, and keep your demon at your heel. This forest was poisoned by things like the one beside you, and the salve can't undo whatever you might carry back in." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "I've been watching where you walk, and the plants you passed are as clean as the ones you didn't. I was wrong to think the curse followed you, and I'm sorry for it." },
@@ -1072,7 +1072,7 @@ P:NPC {
     background = { { id = "tp_ba", text = "Kaldorei, Emerald Circle, and too stubborn to be told a forest can't be saved." } },
     advice = { { id = "tp_ad", text = "Do one good thing a day here, only one, and then do it again tomorrow, because that's how this works.", next = "harder" } },
     cenarion_circle = { { id = "tp_circle", text = "We are the Circle's hands in this forest, where few others would come." } },
-    emerald_dream = { { id = "tp_emerald_dream", text = "The Dream shows Felwood healthy, every leaf of it, and I refuse to believe that can't be made real. That's why the Circle calls me stubborn." } },
+    emerald_dream = { { id = "tp_emerald_dream", text = "The Dream shows Felwood healthy, every leaf of it, and I refuse to believe that can't be made real. The Circle calls me stubborn for it, and they're right." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw kept their minds when the rest of their people fell, and I admire that more than I can say. We work with them where we can." } },
     nordrassil = { { id = "tp_nordrassil", text = "The World Tree gave up its blessing to end Archimonde, and my people began to age that night. I'd make the same choice, and I still feel it in my knees.", next = "years" } },
     burning_legion = { { id = "tp_burning_legion", text = "The Legion's fel is in the soil, the water and the trees. I'll pull it out root by root if I have to." } },

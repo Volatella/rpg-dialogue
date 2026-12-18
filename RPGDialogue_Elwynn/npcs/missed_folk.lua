@@ -535,7 +535,7 @@ P:NPC {
     eastvale = { { id = "tp_eastvale", text = "Sawdust, horses, and decent, tired people. I've grown fond of it, though I do wish they'd wipe their boots." } },
     advice = { { id = "tp_advice", text = "Wax your thread, press your seams, and never cut cloth when you're angry." } },
     rumors = { { id = "tp_rumors", text = "The loggers say the wolves and bears have grown bold along the east road. I've mended three torn cloaks this week that bear them out." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's beyond my province. I know cloth, and I try not to have opinions on the rest." } },
+    _none = { { id = "tp_none", text = "That's beyond my province, sadly. I know cloth, and I try not to have opinions on the rest." } },
   },
 }
 
@@ -744,7 +744,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sign for what you take and move along. I've a garrison to arm." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Night issue. Sign for what you take, and bring it back with blood on it or not at all." },
     { id = "g_default", text = "Westbrook armoury. Swords on the left, axes on the right, and hands off the rack until you've said what you want." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back. How did the edge hold?" },
+    { id = "g_2", when = { metBefore = true }, text = "Back for more, are you? How did the edge hold?" },
     { id = "g_3", when = { questActive = TODO_QUEST("Wanted: \"Hogger\"") }, text = "You're after Hogger, by that look. Then you'll want something that keeps its edge on bone. Come here." },
   },
   notice = {
@@ -810,7 +810,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "Garrison steel should go where it's needed, not where the coin is.", next = "BACK", reply = "Agreed. That's why I keep a ledger, and why I sleep at night.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Garrison steel should go where it's needed, not where the coin is.", next = "BACK", reply = "Agreed. I keep an honest ledger, and I sleep like a babe.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A few blades could go missing; the garrison wouldn't notice.", next = "BACK", reply = "I'd notice. I count every one, and so would the man left without one.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the weapons.", next = "BUSINESS" },
         { text = "What does the garrison fight out here?", next = "fight" },
@@ -1022,7 +1022,7 @@ P:NPC {
     },
     stay = {
       lines = {
-        { id = "stay_1", text = "Where would I go? Besides, these lads would walk out of here with their helms on backwards if I weren't checking. Somebody has to expect the worst, so the rest of them are allowed to hope." },
+        { id = "stay_1", text = "Where would I go? Besides, these lads would walk out of here with their helms on backwards if I weren't checking. I've been a sergeant too long to expect anything but the worst, and it leaves the rest of them free to hope." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },

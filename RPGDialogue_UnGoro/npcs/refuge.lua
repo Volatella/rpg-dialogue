@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Power, plainly, and old power, set in the crater by hands far older than ours. The pylons out in the green weren't put there by nature, so I'd like to know who built them before somebody clever tries to use them." } },
       choices = {
         { text = "Knowledge like that should be studied openly.", next = "BACK", reply = "It should, and I'd like nothing more. But the old power has a way of biting those who study it too eagerly.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Some things should be left alone until we understand them.", next = "BACK", reply = "That's why I've kept the scholars back from the pylons. J.D. has to be physically held away from them some days.", fx = { align = { order = 1 } } },
+        { text = "Some things should be left alone until we understand them.", next = "BACK", reply = "Agreed, and I've kept the scholars back from the pylons. J.D. has to be physically held away from them some days.", fx = { align = { order = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -143,7 +143,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The camps we lost still have our maps and journals in them, and the beasts have no use for paper. If someone could slip in and out without waking what's nesting there, I'd sleep better knowing our work wasn't wasted." } },
       choices = {
         { text = "Your scholars' work is worth the risk.", next = "BACK", reply = "Worth it to me, and I'd be grateful for anything you find. But come back alive, that's the first rule here.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let the crater keep it. No journal's worth a life.", next = "BACK", reply = "You're right, and I'd never ask anyone to die for a journal. But if you're passing by, keep an eye open.", fx = { align = { honor = -1 } } },
+        { text = "Let the crater keep it. No journal's worth a life.", next = "BACK", reply = "No, it isn't, and I'd never ask anyone to die for a journal. But if you're passing by, keep an eye open.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
@@ -598,7 +598,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Store power, carry it, and let it out on purpose instead of all at once, which is what took my eyebrow. Put a mage's training together with these stones, and the Refuge could have light and warmth without burning a single fern." } },
       choices = {
-        { text = "That kind of power should stay with scholars.", next = "BACK", reply = "You're right, and I'd keep them safe if I could. But the crater's full of them, and the goblins are already sniffing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That kind of power should stay with scholars.", next = "BACK", reply = "In a perfect world, yes, and I'd keep them safe if I could. But the crater's full of them, and the goblins are already sniffing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Anyone who finds the crystals should be free to use them.", next = "BACK", reply = "Free, yes, but dangerous, and I've seen what a goblin does with a thing that goes bang. Still, I'd rather share them than lock them in a vault.", fx = { align = { order = -1 } } },
         { text = "Enough crystals for now.", next = "BACK" },
       },
@@ -723,7 +723,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hi, it's you. Sorry, I'm just very busy worryin' about everybody else, so please make it quick." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") } }, text = "Oh, hi, hello, welcome to the Refuge, friend! Did you come up from the south, and did you see a goblin on the way, skinny and loud, name of Ringo, owes me three canteens?" },
     { id = "g_after", when = { questDone = TODO_QUEST("A Little Help From My Friends") }, text = "Oh, hi, hello, friend! Ringo's home, did you hear? He's drinking me out of canteens, but I don't even mind, mostly." },
-    { id = "g_away", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") }, away = 14 }, text = "You're back, after {away}, and I was worried about you too, friend, because I worry about everybody who goes down there, it's practically my second job. Did you see Ringo while you were out, by any chance?" },
+    { id = "g_away", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") }, away = 14 }, text = "Oh, hi, you made it back after {away}, and I was worried about you too, friend, because I worry about everybody who goes down there, it's practically my second job. Did you see Ringo while you were out, by any chance?" },
     { id = "g_word_helped", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") }, word = "helped" }, text = "Everybody's sayin' you helped the Refuge, and that makes me feel a little better, friend, because if anybody could find Ringo, it would be somebody like you." },
   },
 
@@ -806,7 +806,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Water and somebody sensible, because he isn't, and I mean that kindly. The spring water from the crater brings him round when he faints, but conjured water would do in a pinch and it doesn't cost a copper, and you'd be my favourite person in the whole Refuge." } },
       choices = {
         { text = "I'd help anyone lost out there.", next = "BACK", reply = "Exactly the somebody sensible I hoped for, pal! Take the spring water, too; I won't even put it on your bill.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "He should learn to look after himself.", next = "BACK", reply = "He should, but he won't, and that's why I worry so. Please, just bring him water.", fx = { align = { light = -1 } } },
+        { text = "He should learn to look after himself.", next = "BACK", reply = "He should, but he won't, and I worry myself sick over it. Please, just bring him water.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

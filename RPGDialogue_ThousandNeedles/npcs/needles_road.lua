@@ -396,7 +396,7 @@ P:NPC {
       lines = {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" },
           text = "You hunt the honest way, I hope. The Grimtotem hunt these mesas too, and they hunt like thieves, taking more than the land can give, which shames every tauren who sees it." },
-        { id = "h_default", key = true, text = "I am Motega Firemane, and I keep watch at Whitereach Post for Freewind. The Grimtotem grow bolder each season, and someone has to stand against them before they take the whole of the Needles." },
+        { id = "h_default", key = true, text = "I am Motega Firemane, and I keep watch at Whitereach Post for Freewind. The Grimtotem grow bolder each season, and I will not see them take the whole of the Needles while I hold a spear." },
         { id = "h_c0", when = { race = "Tauren" }, text = "A fellow tauren who walks the Earth Mother's path, not Magatha's. You are welcome at my fire." },
         { id = "h_druidcl", when = { class = "DRUID" },
           text = "You walk the Earth Mother's path as a druid should, but Magatha's people bend the spirits to their will, and I would hear what you make of that." },
@@ -846,7 +846,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Ironforge and Gnomeregan have built things together for a long time, so you know exactly what I mean: gnomish engineering is precise, goblin engineering is loud, and somebody has to prove that precise wins!" } },
+      lines = { { id = "xdsham_default", text = "Ironforge and Gnomeregan have built things together for a long time, so you know exactly what I mean: gnomish engineering is precise, goblin engineering is loud, and I mean to prove that precise wins!" } },
       choices = {
         { text = "Win it fairly, Wizzle. No gusts from me.", next = "BACK", reply = "Oh, thank you, that's very sporting of you, and if I win, I'll make sure to mention your restraint.", fx = { align = { honor = 1 } } },
         { text = "One little gust couldn't hurt. For the Alliance.", next = "BACK", reply = "That's very kind, but no, no, no, the whole point is to prove precision wins, not wind, though I'm touched.", fx = { align = { honor = -1 } } },
@@ -887,7 +887,7 @@ P:NPC {
       big = true,
       lines = { { id = "xlock_default", text = "That's a shame, because I'd have hired one if you'd said otherwise. Still, fire's fire, and I'd love to know if demon fire burns hotter than coal, just for science, of course." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's a shame, because I'd have hired one if you'd said otherwise. Still, would your {pet} hold still a moment while I put a thermometer near it, because I'd love to know if demon heat burns hotter than coal, just for science, of course." } },
       choices = {
-        { text = "Science shouldn't play with fel fire.", next = "BACK", reply = "You're right, of course, and I'll stick to coal, though I'll admit the idea was very tempting.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Science shouldn't play with fel fire.", next = "BACK", reply = "I suppose that's fair, and I'll stick to coal, though I'll admit the idea was very tempting.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fel fire would make your car unbeatable. I could arrange some.", next = "BACK", reply = "Unbeatable and probably explosive, which is the kind of combination Pozzik would love, so I'll stay away from it.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -930,7 +930,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Somebody has to prove that precise beats loud, and it may as well be us! I know the Horde favours the goblins, but a good machine is a good machine, and I'd like you to see ours run." } },
+      lines = { { id = "xhsham_default", text = "We're going to prove that precise beats loud, see if we don't! I know the Horde favours the goblins, but a good machine is a good machine, and I'd like you to see ours run." } },
       choices = {
         { text = "I'll keep the winds out of it. Win it fairly.", next = "BACK", reply = "I appreciate it, because a win's only worth having if I know the car did it on its own.", fx = { align = { order = 1 } } },
         { text = "For the right price, the winds might shift.", next = "BACK", reply = "No, no, thank you, though I admire the business sense, and I'll tell Pozzik you'd make a fine goblin.", fx = { align = { order = -1 } } },

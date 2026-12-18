@@ -300,6 +300,6 @@ P:NPC {
     knows = { { id = "tp_knows", text = "Supplies, naga counts, and giants' habits. Not much else." } },
     ratchet = { { id = "tp_rat", text = "A lovely harbour full of sensible goblins. I'd move there tomorrow, if anyone asked me." } },
     gnomeregan = { { id = "tp_gn", text = "I met my wife there, and I lost my eyebrows there, and I'd rather leave it at that." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Jubie might, if you shout up the stairs." } },
+    _none = { { id = "tp_none", text = "No idea, I'm sorry. Jubie might, if you shout up the stairs." } },
   },
 }

@@ -214,7 +214,7 @@ P:NPC {
         { id = "h_again2", text = "Pull gently on an old bull; some memories come up with their roots still on." },
       },
       choices = {
-        { text = "The old ways must be remembered.", next = "BACK", reply = "Yes. Someone must remember, when the young forget.", fx = { align = { order = 1 } } },
+        { text = "The old ways must be remembered.", next = "BACK", reply = "Yes. The young forget, and an old sage has little to do but remember.", fx = { align = { order = 1 } } },
         { text = "Old stories don't help anyone today.", next = "BACK", reply = "They help more than you think. But you will not listen.", fx = { align = { order = -1 } } },
         { text = "What was it like on the open plains?", next = "ysag_plains" },
         { text = "My people came from the plains too, elder.", next = "ysag_tauren", when = { race = "Tauren" } },
@@ -254,7 +254,7 @@ P:NPC {
       },
     },
     remember = {
-      lines = { { id = "r_default", text = "I remember the years when the centaur drove us from one grazing to the next, and no tauren owned the ground under his hooves. The young ones think the camps have always stood, and someone must tell them what it cost." } },
+      lines = { { id = "r_default", text = "I remember the years when the centaur drove us from one grazing to the next, and no tauren owned the ground under his hooves. The young ones think the camps have always stood, and I tell them what it cost whether they wish to hear it or not." } },
       choices = { { text = "They should hear it. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     forest = {
@@ -577,7 +577,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "The Dark Lady likes to know what her allies are doing at the edges of the map, and someone must write the letters. I was chosen, I suspect, because nobody in the Undercity would notice I had gone." } },
+      lines = { { id = "w_default", text = "The Dark Lady likes to know what her allies are doing at the edges of the map, and letters require a clerk. I was chosen, I suspect, because nobody in the Undercity would notice I had gone." } },
       choices = {
         { text = "And what do you write?", next = "letters" },
         { text = "I would rather hear about something else.", next = "BACK" },

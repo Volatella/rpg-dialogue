@@ -112,7 +112,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "The smoke in the vale, and the Venture Company's saws at Windshear, because the mountain has not been quiet since they came. I watch and count, but someone has to go down and do something about it." } },
+      lines = { { id = "xapala_default", text = "The smoke in the vale, and the Venture Company's saws at Windshear, because the mountain has not been quiet since they came. I watch and count, but counting has never stopped a saw, and I am tired of counting." } },
       choices = {
         { text = "I'll go down and put a stop to the burning.", next = "BACK", reply = "The mountain has a friend in you, and it needs every one. I'll watch for you from the roost; a smoke-stained traveller is easy to spot.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The fires aren't my concern. I'm only passing through.", next = "BACK", reply = "Then pass through quickly, because the smoke follows travellers. I'll fly you onward when you're ready.", fx = { align = { order = -1 } } },
@@ -241,7 +241,7 @@ P:NPC {
     darkshore2 = {
       big = true,
       lines = {
-        { id = "dk2_default", text = "Stonetalon needs us, and the gentle places do not. The Keeper is old and his druids are few, and someone has to carry word from here to Darnassus before the goblins have cut the whole mountain bare." },
+        { id = "dk2_default", text = "Stonetalon needs us, and the gentle places do not. The Keeper is old and his druids are few, and I mean to carry word to Darnassus myself before the goblins have cut the whole mountain bare." },
       },
       choices = {
         { text = "Duty belongs where it's needed most, not where it's easy.", next = "BACK", reply = "Darnassus could use more Sentinels like you. The Keeper will be glad of you, even if he only shows it by talking longer.", fx = { align = { order = 1 } } },

@@ -17,8 +17,8 @@ P:NPC {
     third = "{name} met Brave Wildrunner, a watchful brave who guards Bloodhoof Village.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back in Bloodhoof, friend, and the village is glad of it. Rest a while; I'll keep watch for both of us." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back in Bloodhoof. I'll be watching to see that you keep the peace here, as every visitor must." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Bloodhoof is glad to see you again, friend. Rest a while; I'll keep watch for both of us." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, Bloodhoof sees you again. I'll be watching to see that you keep the peace here, as every visitor must." },
     { id = "g_hi", text = "Peace, traveller. If you are lost, I can point the way; if you are trouble, I can point the way out." },
     { id = "g_back", when = { metBefore = true }, text = "You are back in Bloodhoof. The village is quiet today, and I mean to keep it that way." },
     { id = "g_malah", when = { questActive = TODO_QUEST("Longwalker Malah") }, text = "Have you found Longwalker Malah yet? A longwalker never stays long in one place, so do not dawdle." },
@@ -146,7 +146,7 @@ P:NPC {
     },
     longwalkers_late = {
       big = true,
-      lines = { { id = "ll_default", text = "Then someone must go and find out why, and that someone is often not me, because my place is at this post. I hate it, but a brave who leaves his post to chase a worry leaves the village open behind him." } },
+      lines = { { id = "ll_default", text = "Then a brave must go and find out why, and it is rarely me, because my place is at this post. I hate it, but a brave who leaves his post to chase a worry leaves the village open behind him." } },
       choices = {
         { text = "Your post matters. Let others do the walking.", next = "BACK", reply = "Thank you. That is what I tell myself, though it is better to hear it from someone else.", fx = { align = { order = 1 } } },
         { text = "Sometimes you should leave your post and go.", next = "BACK", reply = "Perhaps, and perhaps one day I will. Today, I will send you instead.", fx = { align = { order = -1 } } },
@@ -1305,9 +1305,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the elements still favor you. Good; I had begun to think you might be one of the few worth my time." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. The elements have not struck you down yet, which is more patience than I would have shown you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. You again. The elements have not struck you down yet, which is more patience than I would have shown you." },
     { id = "g_hi", text = "The winds brought word of you before you arrived. They did not say whether you would be worth my time, so we shall find out." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and the elements have not struck you down. I count that as progress." },
+    { id = "g_back", when = { metBefore = true }, text = "The elements let you return, I see. I count that as progress." },
     { id = "g_fire", when = { questActive = TODO_QUEST("Call of Fire") }, text = "Kranal Fiss waits for you in the Barrens, near the Crossroads. Fire is not known for its patience, so do not test his." },
     { id = "g_away", when = { away = 14 }, text = "{away} without a word. I asked the wind where you had gone, and it only laughed." },
   },
@@ -1485,7 +1485,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "She's turned her head to you, friend. She knows you, and a kodo doesn't forget a kindness." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come up slowly. A kodo forgives little, and she has not forgiven you yet. Nor have I." },
     { id = "g_hi", text = "Come up slowly, and from the side where she can see you. A kodo forgives a great deal, but not being startled." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and the grey one lifted her head. She does not do that for everyone." },
+    { id = "g_back", when = { metBefore = true }, text = "The grey one lifted her head when you came up. She does not do that for everyone." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you last stood at my fence. The calves you saw then are half grown now." },
   },
   notice = {
@@ -1843,7 +1843,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, come taste this, friend. You have a good tongue, and I trust it more than my own sometimes." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Taste this, if you must. Say what it lacks, plainly, and then I'll get back to my work." },
     { id = "g_hi", text = "Taste this, and tell me what it lacks. I have been standing over it too long to know." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Good, the pot has been waiting for a second opinion." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, good, the pot has been waiting for a second opinion." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you last ate here. Sit, and I will not ask what you have been eating instead." },
   },
   notice = {
@@ -2344,7 +2344,7 @@ P:NPC {
   },
   topics = {
     quilboar = { { id = "tp_quil", text = "The Bristleback are in Brambleblade Ravine, and they have been taking what the hunters leave. Grull Hawkwind can tell you more, for he watches them." } },
-    background = { { id = "tp_bg", text = "I have kept the camp's stores since before Chief Hawkwind's mane went grey. Somebody has to know where the blankets are." } },
+    background = { { id = "tp_bg", text = "I have kept the camp's stores since before Chief Hawkwind's mane went grey. I can find any blanket in this camp in the dark." } },
     advice = { { id = "tp_ad", text = "Drink before you are thirsty, and buy the second bag before you need it." } },
     _none = { { id = "tp_none", text = "I could not tell you, child. Ask Seer Graytongue, who knows the things I do not." } },
   },
@@ -3210,7 +3210,7 @@ P:NPC {
     road_why = {
       big = true,
       lines = {
-        { id = "road_why_d", text = "I told myself I would go when the village could spare me. It has not managed it yet. The braves must set out from somewhere, and someone must be standing there with a full waterskin when they do." },
+        { id = "road_why_d", text = "I told myself I would go when the village could spare me. It has not managed it yet. The braves must set out from somewhere, and I like to be standing there with a full waterskin when they do." },
       },
       choices = {
         { text = "The village needs you here. That is worth more.", next = "BACK", reply = "So I tell myself each spring, when the grass comes up green and the road looks its best. It is kind of you to say it too.", fx = { align = { light = 1 } } },
@@ -3468,7 +3468,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Stand still, friend, let me look. Good. You've been looking after yourself, and I'm glad of it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand still. Good, nothing is bleeding. I'll teach you, but I'd rather you stopped needing patching." },
     { id = "g_hi", text = "Stand still a moment and let me look at you. Good, nothing is bleeding, so now you may tell me why you have come." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and walking evenly. Either you have been careful, or you have been binding your own wounds as I showed you." },
+    { id = "g_back", when = { metBefore = true }, text = "Walking evenly, I see. Either you have been careful, or you have been binding your own wounds as I showed you." },
     { id = "g_away", when = { away = 14 }, text = "{away} away, and a new scar that I did not dress. It has healed cleanly enough, so I shall say nothing." },
   },
   notice = {

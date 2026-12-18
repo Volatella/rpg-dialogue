@@ -171,7 +171,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Totems wrapped in old hide, mostly, and a few sacred stones the elders won't let anyone else touch. When we wandered, a shaman carried the tribe's whole wealth on her back, and now I carry it in iron, which my back is grateful for." } },
       choices = {
-        { text = "Sacred things belong in safe hands, and your vault serves the tribe.", next = "BACK", reply = "I'm glad you see it so, and so are the elders who trusted me. Iron is a poor home for sacred things, but a safe one.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Sacred things belong in safe hands, and your vault serves the tribe.", next = "BACK", reply = "Spoken like one of the herd, and the elders who trusted me would say the same. Iron is a poor home for sacred things, but a safe one.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sacred things belong on the road with the people, not locked away.", next = "BACK", reply = "Some of the shaman agree, and they come for their totems every season to take them walking. The vault keeps them safe between journeys, no more.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1162,7 +1162,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I've heard things about you that I don't like. Let's see how quick you are." },
     { id = "o_tau_soft", when = { gossip = { topic = "tauren", stance = "soft" } }, text = "I'm told you think the tauren are slow and sentimental. Perhaps we are, traveller, but we're still standing, and we're still kind to people who say so." },
     { id = "g_hi", text = "Mind the vials. Some of them are still warm." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Have you been practising, or only buying potions from merchants?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back to the cauldron, then. Have you been practising, or only buying potions from merchants?" },
   },
 
   notice = {
@@ -1337,7 +1337,7 @@ P:NPC {
       lines = { { id = "f_default", text = "They're brilliant, I won't deny it, and Apothecary Zamah knows more about herbs than I do. But the Forsaken want to know what an herb can kill before what it can heal, and that frightens me more than any centaur." } },
       choices = {
         { text = "Knowledge is knowledge, whatever its use.", next = "BACK", reply = "Until someone uses it to poison a well. The Earth Mother gave us the herbs to heal, and I'll not forget that.", fx = { align = { light = -1 } } },
-        { text = "You're right to be wary of them.", next = "BACK", reply = "I'm glad someone sees it, because the elders keep telling me to be patient. Patience is for herbs, not for apothecaries.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right to be wary of them.", next = "BACK", reply = "Someone sees it at last, because the elders keep telling me to be patient. Patience is for herbs, not for apothecaries.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm surprised they're allowed to stay on Spirit Rise.", next = "forsaken_why" },
       },
     },
@@ -1364,7 +1364,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I worry enough for the whole bluff, and the elders tell me Cairne has his reasons for letting them stay. The dead brewing poisons beside the Pools of Vision is not what the Earth Mother intended, and I'd like a shaman to tell me the spirits agree." } },
       choices = {
-        { text = "Healing is what herbs are for, and the spirits know it.", next = "BACK", reply = "I'm glad to hear it from a shaman. That gives me a little more courage the next time I climb Spirit Rise.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Healing is what herbs are for, and the spirits know it.", next = "BACK", reply = "Spoken like one who listens to the spirits. That gives me a little more courage the next time I climb Spirit Rise.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A poison has its uses too, against the right enemy.", next = "BACK", reply = "Maybe it does, against the Scourge or the centaur. But poison brewed beside the Pools of Vision is a step too close to home.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

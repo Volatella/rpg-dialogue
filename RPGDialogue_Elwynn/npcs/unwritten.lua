@@ -1230,7 +1230,7 @@ P:NPC {
     ironforge = { { id = "yt_if", text = "Ironforge took us in when Gnomeregan fell, and the dwarves were kind, though everything there is far too tall." } },
     theocritus = { { id = "tp_xtheocritus", text = "The archmage. Clever, kind, and never, ever asleep." } },
     gnomeregan = { { id = "tp_xgnomeregan", text = "My home, once. I try not to think about it too often." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's not in any of the master's books, or at least not one I'm allowed to open." } },
+    _none = { { id = "tp_none", text = "Oh, that's not in any of the master's books, or at least not one I'm allowed to open." } },
   },
 }
 

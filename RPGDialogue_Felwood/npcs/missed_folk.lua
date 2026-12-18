@@ -211,7 +211,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, it's you. Your eyes are clear, as always. Come, the road has been quiet, and I'd welcome the company." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stop there. I'll look you over twice, and then you may pass, and then you may keep walking." },
     { id = "g_default", text = "Hold there a moment. Good, your eyes are clear. One must look, in this wood." },
-    { id = "g_2", when = { metBefore = true }, text = "You are back, and still yourself. I marked you down as likely to return, and I am glad to be right." },
+    { id = "g_2", when = { metBefore = true }, text = "Still yourself, I see. I marked you down as likely to return, and I am glad to be right." },
   },
   notice = {
     { id = "n_1", cat = "weary", when = { durability = { max = 0.35 } },
@@ -271,7 +271,7 @@ P:NPC {
         { id = "hello_again3", text = "Even here among the dead trees, the Circle's ear is open." },
       },
       choices = {
-        { text = "The road must be watched, whatever it costs.", next = "BACK", reply = "It must. Someone has to stand here while the rest of the world forgets.", fx = { align = { order = 1 } } },
+        { text = "The road must be watched, whatever it costs.", next = "BACK", reply = "It must. I stood on worse roads in the war, and I'll stand on this one while the rest of the world forgets.", fx = { align = { order = 1 } } },
         { text = "Watching the road is pointless. Clear out the corruption at its root.", next = "BACK", reply = "Bold words from someone who will be gone tomorrow. I will still be here.", fx = { align = { order = -1 } } },
         { text = "What do you watch for?", next = "watch" },
         { text = "What were you looking for in my eyes?", next = "eyes" },

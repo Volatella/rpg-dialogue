@@ -99,7 +99,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "There's a sorcerer called Morganth camped across the river in Redridge, and he was your sort once, before he wanted this tower. If my master came down and saw that thing watching me from your heel, he'd not stop to ask whether you were any different, so perhaps keep it away from the windows." },
       },
       choices = {
-        { text = "He's right to be careful. I'd never bargain the way Morganth did.", next = "BACK", reply = "I'm glad to hear it, and I'll tell him you said so. He'll not believe me, but I'll tell him.", fx = { align = { light = 1 } } },
+        { text = "He's right to be careful. I'd never bargain the way Morganth did.", next = "BACK", reply = "Then I'll tell him you said so. He'll not believe me, but I'll tell him.", fx = { align = { light = 1 } } },
         { text = "Morganth's only crime was losing. Power goes to those who take it.", next = "BACK", reply = "That's exactly what Morganth would say, I'm afraid. I think you'd best go before my master comes down.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -221,7 +221,7 @@ P:NPC {
     third = "{name} met Kitta Firewind, who teaches enchanting in the Tower of Azora.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come and show me your rods; I want to see whether the runes have settled." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Come and show me your rods; I want to see whether the runes have settled." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak your business. I'll teach you, but I've no wish to share my workbench with you today." },
     { id = "g_default", text = "Oh, a visitor! What brings you all the way up the tower?" },
     { id = "g_back", when = { metBefore = true }, text = "You came back, and I can tell you've been practising, haven't you?" },

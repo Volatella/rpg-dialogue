@@ -119,7 +119,7 @@ P:NPC {
       },
     },
     little_care = {
-      lines = { { id = "lc_default", text = "I don't care, I'm in charge, and that's different. Somebody has to count heads at bedtime, and Paige has the soup to watch, so it's me." } },
+      lines = { { id = "lc_default", text = "I don't care, I'm in charge, and that's different. I count heads at bedtime, because Paige has the soup to watch and I'm the best counter." } },
       choices = { { text = "That's what caring looks like, Brock.", next = "BACK", fx = { affinity = 1 } } },
     },
     spell = {
@@ -296,7 +296,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit down, sit down, because I saved the best bit of the story for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hooray, it's you! Sit down, sit down, because I saved the best bit of the story for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'm not telling you any stories today, so you needn't sit down." },
     { id = "g_default", text = "Come sit by the fire! I'm in the middle of a story." },
     { id = "g_skyborne", when = { race = "Skyborne" }, text = "You're from the sky! Are you? You are!" },
@@ -459,7 +459,7 @@ P:NPC {
       },
     },
     w8_watch2 = {
-      lines = { { id = "w8_watch2_a", text = "I know, I know, everybody says that. But if the lamps go blue again, somebody has to be awake to tell Paige, and Luna can't talk, and Nyx wouldn't bother." } },
+      lines = { { id = "w8_watch2_a", text = "I know, I know, everybody says that. But if the lamps go blue again, I want to be awake to tell Paige, and Luna can't talk, and Nyx wouldn't bother." } },
       choices = {
         { text = "Then you're the one who matters most.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -975,7 +975,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Mind the cats and come in; the stockpot's on and the prices haven't moved an inch." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, dear! Mind the cats and come in; the stockpot's on and the prices haven't moved an inch." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The prices are fixed, and so is my opinion of you. Buy what you need and be on your way." },
     { id = "g_default", text = "Best supplies in the city, and the prices don't move." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "A cook! Mind the cats, and don't touch my stockpot." },

@@ -709,7 +709,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Someone has to watch the roads below them, because a hippogryph can't land where the furbolgs are waiting. If you clear the ground, I'll keep the sky." } },
+      lines = { { id = "xapala_default", text = "I need the roads below them watched, because a hippogryph can't land where the furbolgs are waiting. If you clear the ground, I'll keep the sky." } },
       choices = {
         { text = "Then I'll keep the roads clear for your birds.", next = "BACK", reply = "The birds and I are grateful, paladin. The furbolgs threw stones at a landing bird last week, and she nearly lost a rider.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The skies can guard themselves. I've other duties.", next = "BACK", reply = "The birds will manage, as they always have. But they would be grateful.", fx = { align = { order = -1 } } },

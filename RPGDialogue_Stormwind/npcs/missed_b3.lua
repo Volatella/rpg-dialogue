@@ -366,7 +366,7 @@ P:NPC {
     third = "{name} met Pat, a curious schoolgirl on Miss Danna's tour of Stormwind.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've decided my report might be about you, if you tell me enough." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've decided my report might be about you, if you tell me enough." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I don't want to ask you any questions today, thank you." },
     { id = "g_default", text = "Hello! Are you an adventurer, and have you been outside the walls, and did you see any gnolls?" },
     { id = "g_back", when = { metBefore = true }, text = "It's you! I thought of four more questions after you went away." },

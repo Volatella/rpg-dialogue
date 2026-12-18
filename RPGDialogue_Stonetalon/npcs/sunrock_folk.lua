@@ -243,7 +243,7 @@ P:NPC {
         { id = "gvcb_default", text = "Anyone with gold and a gate to guard: the smugglers in Ratchet, the miners' camps, and a few nobles across the sea, I'd wager. A beast that has been starved and beaten in a cage will guard anything you like, because it hates everything. I know that road, {class}, because I walked it on two legs in the camps." },
       },
       choices = {
-        { text = "Then you know exactly what it costs.", next = "BACK", reply = "I do. That's why I set traps for their traps now." },
+        { text = "Then you know exactly what it costs.", next = "BACK", reply = "I do. Now I set traps for their traps." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

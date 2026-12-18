@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so pleased! I've written your name in my notebook under 'reliable', which is the shortest list I keep." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Please don't touch the bench, because I've laid out forty-one gear teeth in order and I'd rather not count them twice." },
     { id = "g_default", text = "Oh, hello! Mind the bench, please, because I've forty-one gear teeth laid out in order and I only want to count them the once." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and I've filled eleven more pages since you left, so that's progress of a kind." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! I've filled eleven more pages since you left, so that's progress of a kind." },
     { id = "g_data", when = { questActive = TODO_QUEST("Data Hoarders") }, text = "You're here about the data, aren't you? Come in, come in, and please tell me you were careful with it." },
   },
   notice = {
@@ -76,7 +76,7 @@ P:NPC {
       },
     },
     d0_live_notebook = {
-      lines = { { id = "d0ln_default", text = "It goes to the High Tinker's people, when it's finished. Mekkatorque is planning for the day we go back, and someone has to know which corridor leads where, and which doors were sealed, and why." } },
+      lines = { { id = "d0ln_default", text = "It goes to the High Tinker's people, when it's finished. Mekkatorque is planning for the day we go back, and he'll need to know which corridor leads where, and which doors were sealed, and why." } },
       choices = {
         { text = "Have you ever met Mekkatorque?", next = "d0_live_mekk" },
         { text = "Let's speak of something else, Jemma.", next = "BACK" },
@@ -105,7 +105,7 @@ P:NPC {
       },
     },
     notebook = {
-      lines = { { id = "nb_default", text = "Everything I can remember of the workshops back home, and everything the other refugees remember when I ask them nicely. The libraries are still down there with the troggs and the radiation, so somebody has to write it out again.", fx = { learn = { "gnomeregan_records" } } } },
+      lines = { { id = "nb_default", text = "Everything I can remember of the workshops back home, and everything the other refugees remember when I ask them nicely. The libraries are still down there with the troggs and the radiation, so I'm writing it all out again, one page at a time.", fx = { learn = { "gnomeregan_records" } } } },
       choices = {
         { text = "How much have you saved so far?", next = "notebook2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1560,7 +1560,7 @@ P:NPC {
         { id = "h_again_x0", when = { class = { "HUNTER", "ROGUE" } }, text = "Back again, dear? Let me see the leather, an' I'll tell ye if it'll last." },
       },
       choices = {
-        { text = "Fair weights and fair prices keep a stall honest.", next = "BACK", reply = "That's why Mangorn checks my scales every mornin', dear, just tae make sure.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Fair weights and fair prices keep a stall honest.", next = "BACK", reply = "Mangorn checks my scales every mornin', dear, just tae make sure.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A thumb on the scale never hurt anyone who didn't notice.", next = "BACK", reply = "It hurt my mother's good name, dear, an' it took her twenty years tae win it back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "What's the talk at the gates this week?", next = "talk" },

@@ -427,7 +427,7 @@ P:NPC {
     elune = { { id = "tp_elune", text = "I prayed to Elune the whole time that spider's venom was in me, and Dirania prayed louder. I'm not sure which of us she listened to." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When my legs work properly again, I'm going to the Darkmoon Faire. Dirania says I'll come back poorer, and I say it'll be worth it." } },
     blackfathom = { { id = "tp_blackfathom", text = "I've heard Blackfathom Deeps has spiders too, and naga, and cultists. I think I'll stay on Teldrassil for a while yet." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. I've spent too long lying in the grass to hear the news." } },
+    _none = { { id = "tp_none", text = "I wouldn't know. I've spent too long lying in the grass to hear the news." } },
   },
 }
 
@@ -629,7 +629,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     guests = {
-      lines = { { id = "g_default", text = "Sentinels off their watch, druids back from the glades and travellers like you. Everyone eats, and that's why I always have work." } },
+      lines = { { id = "g_default", text = "Sentinels off their watch, druids back from the glades and travellers like you. Everyone eats, and I've never once gone short of work." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     before = {

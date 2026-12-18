@@ -1282,6 +1282,6 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "The goblins keep their bank in Booty Bay, an' it's said tae have more locks than walls. I'd love tae see the door, though I'm sure ours is better." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Goblin banks will keep yer gold for ye an' charge for the keepin', an' charge again for the remindin'. Our vault has never sent a customer a bill for remembering their name." } },
     magni = { { id = "tp_magni", text = "The King's own treasury rests beneath us, an' the King never once asks what's in it, which I find very restful. He trusts the vault, an' the vault returns the favour." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's no' somethin' the Vault keeps a record of." } },
+    _none = { { id = "tp_none", text = "That's no' somethin' the Vault keeps a record of, more's the pity." } },
   },
 }

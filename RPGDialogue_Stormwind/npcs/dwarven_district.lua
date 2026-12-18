@@ -239,7 +239,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some o' the old-timers grumble about orc magic, but no' me. Ye're one o' ours, an' ye buy from the right shop, which matters more." } },
       choices = {
-        { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "Aye, an' that's why I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "Aye, an' I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell cheap coal as good coal; most smiths can't tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll always buy honest dwarven goods, Kaita.", next = "BACK", reply = "Good on ye! Ye'll find nae better goods west o' Dun Morogh.", fx = { align = { honor = 1 } } },
         { text = "The Trade District has bargains too. You're too proud.", next = "BACK", reply = "Bargains, aye, an' half o' them break in a month. Proud I am, an' rightly so.", fx = { align = { honor = -1 } } },
@@ -253,7 +253,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them, Kaita, and remind them to pay.", next = "BACK", reply = "Would ye? Then I'll throw in a bit o' extra coal fer yer trouble. Well, maybe.", fx = { align = { honor = 1 } } },
-        { text = "Late payment's the Quarter's privilege, Kaita.", next = "BACK", reply = "Aye, they think so, an' that's why I charge 'em interest. Quietly.", fx = { align = { honor = -1 } } },
+        { text = "Late payment's the Quarter's privilege, Kaita.", next = "BACK", reply = "Aye, they think so. I charge 'em interest for the privilege. Quietly.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Kaita.", next = "BACK" },
       },
     },

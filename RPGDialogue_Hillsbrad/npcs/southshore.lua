@@ -309,7 +309,7 @@ P:NPC {
           text = "Five of you, armed and fed and walking in step, and you've no idea how good that looks from my wall. If you're heading up toward Tarren Mill, I'd ask you to come back the same number you left with." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who calls on the storm, the guards tell me. Dun Garok's lot pray to their stone and their forefathers, {class}, and I never heard of one talking to the wind before today." },
         { id = "h_rivalfav", when = { rivalFavor = { min = 2 } },
-          text = "Magistrate Maleb says you've been a great help with his papers. Good, somebody has to read them, while the rest of us stand on the road where the Syndicate actually is." },
+          text = "Magistrate Maleb says you've been a great help with his papers. Good, better you reading them than me, while the rest of us stand on the road where the Syndicate actually is." },
         { id = "h_rivalfoe", when = { rivalFavor = { max = -2 } },
           text = "Maleb says you weren't much use to him, which is about the best reference a soldier can get in Southshore. What do you need?" },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID" },
@@ -1071,7 +1071,7 @@ P:NPC {
       },
       choices = {
         { text = "Small justice is the kind that holds a town together.", next = "BACK", reply = "I've always thought so. Most of my cases are nets and fences and a missing goat, and every one of them matters to somebody.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Justice that small isn't worth keeping you here, Magistrate.", next = "BACK", reply = "Perhaps not, but somebody has to settle the nets, and I'm the one with the seal. I'll stay a while longer.", fx = { align = { order = -1 } } },
+        { text = "Justice that small isn't worth keeping you here, Magistrate.", next = "BACK", reply = "Perhaps not, but the nets want settling, and I'm the one with the seal. I'll stay a while longer.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

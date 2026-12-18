@@ -21,7 +21,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, thank the Titans, I've been jumping at every shadow since you left, and it's a relief to see a friendly face." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Oh, thank the Titans, I've been jumping at every shadow since you left, and it's a relief to see a friendly face." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I thought you might be a golem for a moment, and I'm not sure which I'd have preferred." },
     { id = "g_hello", text = "Oh! You're not a golem, thank the Titans. Sorry, I've been jumpy ever since the dig." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") }, metBefore = true }, text = "You've returned! Have you any word from the south? Please say you've word from the south." },
@@ -214,7 +214,7 @@ P:NPC {
       },
     },
     found_kind = {
-      lines = { { id = "fk_default", text = "You're a kind liar, and I'll take it gladly. I'll go back down with the next caravan, golems or no golems, because somebody has to keep his notes dry." } },
+      lines = { { id = "fk_default", text = "You're a kind liar, and I'll take it gladly. I'll go back down with the next caravan, golems or no golems, because he'd lose every page to the damp without me." } },
       choices = { { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     found_true = {
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "Exile was cruel. Perhaps we made them what they are.", next = "BACK", reply = "Perhaps we did, and I've lost sleep over it more than once. But I would sooner be cruel once than drown twice.", fx = { align = { light = 1 } } },
-        { text = "They chose magic over their people. Let them live with it.", next = "BACK", reply = "They chose it, and I fear they'll keep choosing it. That's why I read their history as a warning and not as a grievance.", fx = { align = { light = -1 } } },
+        { text = "They chose magic over their people. Let them live with it.", next = "BACK", reply = "They chose it, and I fear they'll keep choosing it. So I read their history as a warning and not as a grievance.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -441,7 +441,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, {class}, and you look stronger for the road. Good; I'm glad to see you've made it this far." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune guided you back, {class}, and you look stronger for the road. Good; I'm glad to see you've made it this far." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still in Auberdine? The road to Astranaar isn't getting any shorter, and I'll not hold your hand along it." },
     { id = "g_hello", text = "Stand easy, {class}. The road south is long, but you look like you could walk it." },
     { id = "g_back", when = { metBefore = true }, text = "Still in Auberdine? The road to Astranaar isn't getting any shorter, friend." },
@@ -487,7 +487,7 @@ P:NPC {
     sl_law = {
       lines = { { id = "sl_law_d", text = "That is the law, or it would be if anyone in Darnassus had thought to write it down before the boats came. I have sent word to the Temple twice, and I am told the matter is being considered, which in Darnassus may mean a century. Until then I watch, and I write down what leaves the shore." } },
       choices = {
-        { text = "Someone has to keep the record.", next = "BACK", reply = "Someone does, and it seems it's me. I've had worse duties.", fx = { affinity = 1 } },
+        { text = "Someone has to keep the record.", next = "BACK", reply = "It falls to me, it seems, and I've had worse duties.", fx = { affinity = 1 } },
         { text = "I want to ask about something else.", next = "BACK" },
       },
     },

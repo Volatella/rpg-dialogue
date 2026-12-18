@@ -756,7 +756,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I'd rather not discuss my past, friend. It's much less interesting than my present." } },
     advice = { { id = "tp_ad", text = "Never drink from a cup you didn't watch being poured." } },
-    _none = { { id = "tp_none", text = "I'm afraid I know nothing about that, and I'm very good at knowing nothing." } },
+    _none = { { id = "tp_none", text = "I know nothing about that, friend, and I'm very good at knowing nothing." } },
     ravenholdt = { { id = "tp_ravenholdt", text = "Ravenholdt? Never heard of it, friend, and I'm very good at not hearing of things. You'd do well to practise the same." } },
     syndicate = { { id = "tp_syndicate", text = "The Syndicate in Alterac are thieves who think they're nobles, or nobles who think they're thieves. I'd not cross them, and I'd not trust them either." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay is the only town in the world where a man can sell his past and buy a new one by morning. So I hear, anyway." } },

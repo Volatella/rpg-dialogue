@@ -1117,7 +1117,7 @@ P:NPC {
       big = true,
       lines = { { id = "kf2_default", text = "Then we're kin of a sort, friend, two souls who lost the ground under them and kept walking about on it anyway. I won't tell the guards you were here, and I'll say a little prayer for whoever you used to be." } },
       choices = {
-        { text = "Keep your prayers. The Light abandoned us.", next = "BACK", reply = "I'm sorry to hear it, friend, truly. I'll keep praying anyway, out of habit, and you needn't take any of it.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers. The Light abandoned us.", next = "BACK", reply = "That's a sad thing to carry, friend, truly. I'll keep praying anyway, out of habit, and you needn't take any of it.", fx = { align = { light = -1 } } },
         { text = "Thank you. Perhaps someone is still listening.", next = "BACK", reply = "Someone is, friend, I'm sure of it. You did, didn't you, and you're not even a priest.", fx = { affinity = 2, align = { light = 1 } } },
       },
     },

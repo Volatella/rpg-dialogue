@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "And when no one walks in?", next = "faith_none" },
-        { text = "That's a comfort, Brother.", next = "BACK", reply = "I'm glad to hear it, friend. It's the only wisdom I have, so I'm pleased it travels.", fx = { affinity = 2, align = { light = 2 }, trait = { pious = 1 } } },
+        { text = "That's a comfort, Brother.", next = "BACK", reply = "Bless you for that, friend. It's the only wisdom I have, so I'm pleased it travels.", fx = { affinity = 2, align = { light = 2 }, trait = { pious = 1 } } },
         { text = "Staying put sounds like an excuse to do nothing.", next = "BACK", reply = "Sometimes it is, I'll not deny it. But it's also how I was here when help walked in.", fx = { align = { light = -1 } } },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll be the one who walks in.", next = "BACK", reply = "The Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
-        { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "Foolish, I suppose, and they did it anyway. That's why we remember them.", fx = { align = { light = -1 } } },
+        { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "Foolish, I suppose, and they did it anyway. And we still light a candle for each of them every autumn.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

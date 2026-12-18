@@ -376,7 +376,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Then you've seen orcs at war, and you'll understand why I don't sell anything blunt or badly made." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Druid, the Warsong are felling the old trees by the dozen, and I'll wager you feel every one of them come down." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Gul'dan's warlocks gave the orcs their bloodlust, and the orcs gave Ashenvale its graves. Don't expect me to smile at one of his heirs." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You're back. I'd still sooner you weren't, but your coin has been honest. What will it be?" },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. I'd still sooner you weren't, but your coin has been honest. What will it be?" },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "The Warsong drank demon blood before they ever came to these woods, and you carry a whiff of the same. I have no wish to see that craft again." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Keep those totems where I can see them. Orc shamans call lightning down on Astranaar's scouts, so don't be surprised if I flinch at your totems." },
       },
@@ -725,7 +725,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I used to sew costumes for festivals, and I'd love to sew for the Darkmoon Faire. Their colours are wild, I'm told, and nobody's ever asked them to tone it down." } },
     elune = { { id = "tp_elune", text = "I sewed robes for Elune's festivals before the war came to Ashenvale. Now I sew padding for Sentinels, which is a prayer of a kind." } },
     theramore = { { id = "tp_theramore", text = "Theramore cloth is heavy and plain, and very sensible. I'd make something lovelier, but nobody asks." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Perhaps Innkeeper Kimlya could tell you, for she hears all of Astranaar's news." } },
+    _none = { { id = "tp_none", text = "Forgive me, I don't know. Perhaps Innkeeper Kimlya could tell you, for she hears all of Astranaar's news." } },
   },
 }
 
@@ -860,7 +860,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? There's more in the oven, and the moonberries are fresh." },
-        { id = "h_again2", text = "I'm listening, and eat while you talk. Mind the bones in the stew, for the fish put up a fight." },
+        { id = "h_again2", text = "Go on, and eat while you talk. Mind the bones in the stew, for the fish put up a fight." },
       },
       choices = {
         { text = "Feeding Astranaar is a worthy task.", next = "BACK", reply = "It is! The Sentinels would starve without me.", fx = { align = { light = 1 } } },

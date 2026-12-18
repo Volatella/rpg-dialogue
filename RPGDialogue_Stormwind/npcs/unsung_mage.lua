@@ -58,7 +58,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I wish it every day, but someone must teach, and duty does not bend because a heart is restless. Your spirits must understand that better than most." } },
+      lines = { { id = "xdsham_default", text = "I wish it every day, but I gave my word to teach, and duty does not bend because a heart is restless. Your spirits must understand that better than most." } },
       choices = {
         { text = "Duty kept is the truest honour, Lilyssia.", next = "BACK", reply = "I remind myself of it each morning at this bench. Thank you for saying it aloud.", fx = { align = { honor = 1 } } },
         { text = "Go and fight, then. Duty can wait.", next = "BACK", reply = "If only it were so simple. Duty waits for nothing, and neither would the Sentinels if I abandoned my post.", fx = { align = { honor = -1 } } },
@@ -149,7 +149,7 @@ P:NPC {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You know what it is to tend the wounded while others stand guard, and you'll understand why I envy them." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. My sisters in Ashenvale would respect you, I think, for you fight where the danger is and not behind a bench." },
-        { id = "h_default", text = "I am Lilyssia Nightbreeze. I teach alchemy here, shut up among the humans' stone, while my sisters fight the battles I dream of under every new moon. Still, someone must teach, and a daughter of the kaldorei keeps the post she is given." },
+        { id = "h_default", text = "I am Lilyssia Nightbreeze. I teach alchemy here, shut up among the humans' stone, while my sisters fight the battles I dream of under every new moon. Still, a daughter of the kaldorei keeps the post she is given, and mine is here." },
         { id = "h_nightelf", when = { race = "NightElf" }, text = "A child of the forest! Then you understand what it is to be kept from the fight while our sisters stand watch in Ashenvale. Sit, and let me teach you something useful at least." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage. My sisters would frown at me for teaching your kind, but alchemy needs a steady hand, and yours look steady enough." },
@@ -558,7 +558,7 @@ P:NPC {
       },
     },
     new2 = {
-      lines = { { id = "n2_default", text = "Somebody has to mend them, darling, and I charge a fair price for it. Would you rather they went out to fight the Defias in rags?" } },
+      lines = { { id = "n2_default", text = "My needle never sleeps, darling, and I charge a fair price for it. Would you rather they went out to fight the Defias in rags?" } },
       choices = {
         { text = "No. A fair trade for honest work is fine.", next = "BACK", reply = "Darling, at last, someone in this city who doesn't haggle over every stitch.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I'd rather you mended the refugees' clothes for free.", next = "BACK", reply = "For free? Darling, I'd starve, and then who'd mend anything? I do give a discount to the very sad ones.", fx = { align = { light = 1 }, affinity = -1 } },
@@ -610,7 +610,7 @@ P:NPC {
     al_mage = {
       lines = { { id = "alm_default", text = "The best and the worst, because they cut cloth with a spell when they grow impatient, and a spell doesn't know where the chalk line is. The ones who sew by hand make robes that fit, and the ones who don't come back to me for more mageweave." } },
       choices = {
-        { text = "A supplier should tell the buyer where every bolt came from.", next = "BACK", reply = "I always do, and that's why the tailors here trust me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A supplier should tell the buyer where every bolt came from.", next = "BACK", reply = "I always do, and the tailors here know my word is good.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Call any cloth silk from the south; nobody will check.", next = "BACK", reply = "Every tailor in this quarter checks, friend, and they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll sew by hand, then.", next = "BACK", fx = { affinity = 1 } },
         { text = "I had something else on my mind, Alexandra.", next = "BACK" },
@@ -700,7 +700,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The good ones do, by firelight, and they're very proud of it. The others bring them to Georgio and he lectures them for an hour, so I'd learn, if I were you." } },
       choices = {
-        { text = "Caring for one's own gear is part of the discipline.", next = "BACK", reply = "I'm glad to hear a paladin say it. Most of your order sends a squire.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Caring for one's own gear is part of the discipline.", next = "BACK", reply = "Now there's a paladin worth the name. Most of your order sends a squire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My time's better spent fighting than sewing, Alexandra.", next = "BACK", reply = "Then Georgio will get your custom, and your hour of lecturing. I'd learn to sew.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -801,7 +801,7 @@ P:NPC {
         { text = "A tailor learns the craft one honest stitch at a time.", next = "BACK", reply = "Precisely, and each stitch is a thread in the great loom of the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sew fast and sloppy; nobody looks inside a robe.", next = "BACK", reply = "I look inside every robe, my friend, and so does every master tailor in the city.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "True threads hold the world together. Well said, Lawrence.", next = "BACK", reply = "You think so too? I'll tell Master Bolero, though he'll only say I'm being sentimental again.", fx = { align = { order = 1 } } },
-        { text = "Threads break. Don't trust them so much.", next = "BACK", reply = "They do break, and that's why you double the stitch. Master Bolero taught me that.", fx = { align = { order = -1 } } },
+        { text = "Threads break. Don't trust them so much.", next = "BACK", reply = "They do break, so you double the stitch. Master Bolero taught me that.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1079,7 +1079,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Now, a wand will work for you, and I've a few that hum with something holy, if you'd care to listen." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "I'm sorry, friend, but you'd do more with a hammer than with any wand of mine, and I'd be a poor merchant to say otherwise." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Honestly, friend, you'd do more with a hammer than with any wand of mine, and I'd be a poor merchant to say otherwise." },
         { id = "h_default", text = "Ardwyn Cailen. Allan sells the staves and I sell the wands, and I'll tell you plainly that since Dalaran fell, a wand made by a real enchanter is hard to find anywhere in the world." },
         { id = "h_warrior", when = { class = { "WARRIOR", "ROGUE" } }, text = "I'm sorry, friend, but a wand will do nothing in your hands except look pretty. Allan might have a staff for you, though, if you fancy one." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -1341,7 +1341,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "A refugee brought me a little silver music box from Lordaeron, and it plays by itself on cold nights. I've never sold it, and I never will, because I think it's waiting for someone." } },
     zul_farrak = { { id = "tp_zul_farrak", text = "I have a little troll idol from Zul'Farrak, brought back by an explorer who wouldn't say how he got it. It's very ugly, and very old, and I keep it facing the wall." } },
     background = { { id = "tp_bg", text = "I've kept this little shop for years, among things older and stranger than me. I find it restful, most days." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Perhaps one of my trinkets does, but they won't say." } },
+    _none = { { id = "tp_none", text = "That one escapes me. Perhaps one of my trinkets knows, but they won't say." } },
   },
 }
 
@@ -1374,7 +1374,7 @@ P:NPC {
     wy_andro = {
       lines = { { id = "wya_default", text = "It takes carrion recluse silk from Duskwood, and you'd have to bring it to me yourself, because Thurman faints at spiders. Andromath's robes are always the same cut, plain and dark and very slightly too long, and I've stopped arguing with him about it." } },
       choices = {
-        { text = "A robe merchant should cut every robe to fit its wearer.", next = "BACK", reply = "Exactly so, and that's why my robes are a little looser for kneeling.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A robe merchant should cut every robe to fit its wearer.", next = "BACK", reply = "Exactly so. My robes run a little looser for kneeling, you'll notice.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell robes from the bottom of the pile at full price.", next = "BACK", reply = "And let the priests kneel in robes that split at the seams? Not from my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Slightly too long? On purpose?", next = "wy_long" },
         { text = "I had something else on my mind, Wynne.", next = "BACK" },

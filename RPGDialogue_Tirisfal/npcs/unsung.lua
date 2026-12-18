@@ -513,7 +513,7 @@ P:NPC {
     past_people = {
       lines = { { id = "pp_default", text = "Some of them, and a few of them walk through Deathknell now with the same faces, half rotted. We nod to each other and don't talk about it, because neither of us wants to remember." } },
       choices = {
-        { text = "Some memories are better left buried.", next = "BACK", reply = "I'm glad you understand. Some faces are best nodded to and left alone.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Some memories are better left buried.", next = "BACK", reply = "Then you understand. Some faces are best nodded to and left alone.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "You should talk to them. Remembering keeps us human.", next = "BACK", reply = "Perhaps I should, and perhaps one day I will. Not today, though, if it's all the same.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

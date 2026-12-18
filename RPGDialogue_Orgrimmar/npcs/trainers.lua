@@ -229,7 +229,7 @@ P:NPC {
     },
     hu_view = {
       lines = {
-        { id = "hum_v_default", text = "Better than recruits want to hear, and that's why I tell them. A human footman is half an orc's strength, but he'll hold a shield wall in a hailstorm and step over his dead brother to keep it closed." },
+        { id = "hum_v_default", text = "Better than recruits want to hear, so I tell them anyway, loudly. A human footman is half an orc's strength, but he'll hold a shield wall in a hailstorm and step over his dead brother to keep it closed." },
         { id = "hum_v_undead", when = { race = "Scourge" },
           text = "You'd know, since you stood in their lines once, before the plague. They're half an orc's strength, but they'll hold a shield wall in a hailstorm, and I'd guess that habit never died with you." },
       },
@@ -947,7 +947,7 @@ P:NPC {
       },
       choices = {
         { text = "I want power to protect, not to hold.", next = "BACK", reply = "Protect, hold, it's all the same once you have it. Tell yourself what you like, mage.", fx = { align = { light = 1 } } },
-        { text = "True enough. We both want more, and that's fine.", next = "BACK", reply = "I'm glad someone in this city admits it. We'll get along, you and I.", fx = { align = { light = -1 } } },
+        { text = "True enough. We both want more, and that's fine.", next = "BACK", reply = "At last, someone in this city admits it. We'll get along, you and I.", fx = { align = { light = -1 } } },
         { text = "Isn't this the magic that ruined the orcs?", next = "ruin" },
       },
     },

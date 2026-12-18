@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It wants to forget the dead, the worgen and the missing, and I write them all down so it can't." } },
       choices = {
         { text = "Keep the room warm, Smitts. People need it.", next = "BACK", reply = "I will, as long as there's wood for the fire and ale in the cellar. It's not much of a light in this wood, but it's what we have.", fx = { align = { honor = 1 } } },
-        { text = "Forget it all, Smitts. Remembering only hurts you.", next = "BACK", reply = "Maybe it does, but forgetting is how this town lets things happen twice. Someone has to keep the names, and I'm stubborn enough.", fx = { align = { honor = -1 } } },
+        { text = "Forget it all, Smitts. Remembering only hurts you.", next = "BACK", reply = "Maybe it does, but forgetting is how this town lets things happen twice. I keep the names, and I'm stubborn enough to keep them till I die.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

@@ -404,7 +404,7 @@ P:NPC {
     },
     cheer = {
       lines = {
-        { id = "ch_default", text = "It's hard, but someone has to be, and the braves come back from the centaur camps with nothing in their eyes. A full bowl and a friendly word bring a little of it back, and that's my part of the fighting." },
+        { id = "ch_default", text = "It's hard, but a cook with a sour face spoils the stew, and the braves come back from the centaur camps with nothing in their eyes. A full bowl and a friendly word bring a little of it back, and that's my part of the fighting." },
       },
       choices = {
         { text = "That's a good part to play.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -523,7 +523,7 @@ P:NPC {
     },
     w7_price2 = {
       lines = {
-        { id = "w7_price2_l1", text = "Narv would know, that's why. A hide taken by someone skilled gets worked into something that lasts, and a scavenged one might have come from the graveyard. I'll not buy the dead's skins and sell them on to him; he'd never forgive me." },
+        { id = "w7_price2_l1", text = "Narv would know, for one. A hide taken by someone skilled gets worked into something that lasts, and a scavenged one might have come from the graveyard. I'll not buy the dead's skins and sell them on to him; he'd never forgive me." },
         { id = "w7_price2_l2", when = { profession = "Skinning" }, text = "You can tell a clean cut from a hacked one, as I can, and a hacked hide splits in Narv's hands. Bring me clean work and I'll always pay you as if you were one of the braves." },
       },
       choices = {
@@ -570,7 +570,7 @@ P:NPC {
       },
     },
     gname_worse = {
-      lines = { { id = "gname_worse_d", text = "So has everyone at this post, and that's why we don't talk about the ghosts much. Between the centaur raids and the demons at Mannoroc Coven, a quiet shape on the plain is the least of anyone's worries." } },
+      lines = { { id = "gname_worse_d", text = "So has everyone at this post, and we've an unspoken rule against talking about the ghosts. Between the centaur raids and the demons at Mannoroc Coven, a quiet shape on the plain is the least of anyone's worries." } },
       choices = {
         { text = "Then I'll worry about the demons first.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },

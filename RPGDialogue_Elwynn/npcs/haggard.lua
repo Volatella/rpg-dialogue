@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll get it back.", next = "BUSINESS", when = { class = "WARRIOR" }, fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Then it's a danger to everyone.", next = "BACK", reply = "To everyone, and that's why I want it back. Find Jack, friend, and the badge with him.", fx = { align = { order = 1 }, learn = { "defias" } } },
+        { text = "Then it's a danger to everyone.", next = "BACK", reply = "To everyone, and I'll not sleep easy until it's back in my hands. Find Jack, friend, and the badge with him.", fx = { align = { order = 1 }, learn = { "defias" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

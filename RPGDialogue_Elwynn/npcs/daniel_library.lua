@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh! It's you! I've saved you a book, a really good one, and Brother Paxton doesn't even know it's missing." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. I'm, ah, very busy alphabetising, so if you could be quick, please." },
     { id = "g_shelf", text = "Oh! Sorry, I was just, ah, alphabetising. Can I help you find something?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Have you taken up a profession yet? You should, you know, everyone should." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Have you taken up a profession yet? You should, you know, everyone should." },
     { id = "g_inv", when = { questActive = TODO_QUEST("Book Inventory") }, text = "Brother Paxton sent you about the inventory, didn't he? I can tell by your face; he makes everyone look like that." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}! I've reshelved the whole history section twice while you were away, and I still can't find what's missing." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've been out in the world since I last saw you, haven't you? I can always tell; people come back taller somehow." },

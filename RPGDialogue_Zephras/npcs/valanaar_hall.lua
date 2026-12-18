@@ -358,7 +358,7 @@ P:NPC {
     },
     recruits2 = {
       lines = {
-        { id = "r2_default", text = "Some will, with whichever order will have them, and the rest will stay to hold what's left of the isle. I'll stay, myself; someone has to keep teaching, and I'd hate to leave the Bulwark without a Skybreaker behind it." },
+        { id = "r2_default", text = "Some will, with whichever order will have them, and the rest will stay to hold what's left of the isle. I'll stay, myself; I've taught here half my life, and I'd hate to leave the Bulwark without a Skybreaker behind it." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -472,7 +472,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Forgive me, I'm in the middle of something. I'm Riaani, of the Windshapers, and I look after the wind constructs, or what's left of them, because the spirits gave them to us and somebody has to keep them running now the spirits aren't here to do it." },
+        { id = "h_default", key = true, text = "Forgive me, I'm in the middle of something. I'm Riaani, of the Windshapers, and I look after the wind constructs, or what's left of them, because the spirits gave them to us, and letting them rust now the spirits are gone would feel like a betrayal." },
         { id = "h_broken1", tags = { "news" }, when = { questDone = TODO_QUEST("The Broken Construct") },
           text = "You came to help with the construct. Good; I can use another pair of hands, especially ones that don't shake around old magic." },
         { id = "h_broken3", tags = { "news" }, when = { questActive = TODO_QUEST("The Broken Construct (3)") },
@@ -735,7 +735,7 @@ P:NPC {
     },
     aamelia = {
       lines = {
-        { id = "am_default", text = "Stubborn, brave, and still at the orchard, because somebody has to be and I can't. She'd tell you she's fine, and she'd be lying, and I'd tell you I'm fine, and I'd be lying too, so we're well matched." },
+        { id = "am_default", text = "Stubborn, brave, and still at the orchard, because she loves that orchard more than her own knees, and I can't be there. She'd tell you she's fine, and she'd be lying, and I'd tell you I'm fine, and I'd be lying too, so we're well matched." },
       },
       choices = {
         { text = "Aamelia asked me to bring you word.", next = "news", when = { questActive = TODO_QUEST("Deliver the News") } },
@@ -895,7 +895,7 @@ P:NPC {
     dd_deaths = {
       lines = { { id = "dd_default", text = "And I'm glad of it, but don't lean on it. Every time you come back you're a little more careless, and careless people are the ones who end up on my table with a wound the spirits can't reach in time. Learn to bind your own, and you'll need them less." } },
       choices = {
-        { text = "A healer must learn properly, one stitch at a time.", next = "BACK", reply = "Exactly so, and that's why my students practise on pig hide before they touch a person.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A healer must learn properly, one stitch at a time.", next = "BACK", reply = "Exactly so, and my students practise on pig hide for a full season before they touch a person.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bandage it quick and move on; nobody checks the stitching.", next = "BACK", reply = "I check it, when they come back to me with it festering. Do it properly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then teach me what you can.", next = "BUSINESS" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1155,7 +1155,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Halavuul Cragwind, and I teach mining, which is an odd trade for a people who live in the sky. Still, there's copper in Zephras and tools need making, so somebody has to know how to get it out." },
+        { id = "h_default", key = true, text = "Halavuul Cragwind, and I teach mining, which is an odd trade for a people who live in the sky. Still, there's copper in Zephras and tools need making, and I've always liked the feel of a pick better than the wind." },
       },
       again = { { id = "h_again", text = "Mind the dust, and ask." } },
       choices = {
@@ -1221,7 +1221,7 @@ P:NPC {
       },
     },
     earth = {
-      lines = { { id = "ea_default", text = "Odd enough that my mother never understood it. But someone has to know the rock we live on, and lately I think that matters more than ever, with the isle drifting and nobody sure what holds it together." } },
+      lines = { { id = "ea_default", text = "Odd enough that my mother never understood it. But I've always wanted to know the rock we live on, and lately I think that matters more than ever, with the isle drifting and nobody sure what holds it together." } },
       choices = {
         { text = "Has the Earthen Ring told you anything?", next = "earth2" },
         { text = "Let me take this in another direction.", next = "BACK" },

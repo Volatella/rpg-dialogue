@@ -351,7 +351,7 @@ P:Views { topic = "razorfen", views = {
   } },
   { id = "clear", text = "Those quilboar warrens need clearing out before they spill over.", fx = { align = { order = -1 }, opinion = { razorfen = "defy" }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "They've spilled over already, ask anyone in Camp Taurajo. Charlga Razorflank stirs them up, and now there's talk of something cold and dead in the Downs.", fx = { affinity = 1 } },
-    { id = "b", text = "Clear them out, and they'll breed back by spring. Still, someone has to try, and better you than a farmer." },
+    { id = "b", text = "Clear them out, and they'll breed back by spring. Still, a spring with fewer of them is a spring worth having, and better you than a farmer." },
   } },
   { id = "scourge", text = "Undead in the Downs working with quilboar should worry everyone.", fx = { opinion = { razorfen = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "It worries me plenty. If the Scourge can make friends in the Barrens, they can make friends anywhere." },
@@ -474,7 +474,7 @@ P:Views { topic = "centaur", views = {
     { id = "b", text = "Nor should you, though the plains are wide and the grudge is long. Hold it close, but don't let it ride you." },
   } },
   { id = "fight", text = "Raiders, every one. The Kolkar won't stop until they're made to.", fx = { opinion = { centaur = "defy" }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "You're right about that. They raid the roads of the Barrens and laugh about it, and only a sharp spear changes their minds.", fx = { affinity = 1 } },
+    { id = "a", text = "No arguing with that. They raid the roads of the Barrens and laugh about it, and only a sharp spear changes their minds.", fx = { affinity = 1 } },
     { id = "b", text = "Made to, aye, though the Magram and Gelkis in Desolace are so busy fighting each other they've half done the job for us." },
   } },
   { id = "riders", text = "Centaur are fearsome on the charge, and I respect that.", fx = { align = { honor = 1 }, opinion = { centaur = "respect" }, trait = { honest = 1 } }, replies = {

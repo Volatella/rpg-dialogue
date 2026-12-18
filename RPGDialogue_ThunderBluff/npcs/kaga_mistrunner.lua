@@ -139,7 +139,7 @@ P:NPC {
           fx = { learn = { "steamwheedle" } } },
       },
       choices = {
-        { text = "Ratchet's goblins aren't the Venture Company. You're right.", next = "BACK", reply = "I'm glad someone sees it, because half the bluff lumps them all together. A Ratchet goblin will cheat you on the price, but at least he won't cut down your trees.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Ratchet's goblins aren't the Venture Company. You're right.", next = "BACK", reply = "Finally, someone who sees it, because half the bluff lumps them all together. A Ratchet goblin will cheat you on the price, but at least he won't cut down your trees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A goblin is a goblin. Their coin all flows the same way.", next = "BACK", reply = "Perhaps, and I count my change twice with every one of them. But a trader who cheats me is not the same as a company that crushed my son's leg.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

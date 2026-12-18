@@ -355,7 +355,7 @@ P:NPC {
         { id = "ybarcaretakernevlin2", when = { class = { "WARRIOR", "PALADIN" } }, text = "You'll know that kind of watch, I'd guess. The kind where your duty and your heart pull opposite ways." },
       },
       choices = {
-        { text = "A tomb guard should never let his watch waver, not for a moment.", next = "BACK", reply = "Aye, and that's why I sleep with one eye open, and the sword never far.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A tomb guard should never let his watch waver, not for a moment.", next = "BACK", reply = "Aye. I sleep with one eye open these days, and the sword never far.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Sell the sword before the thieves take it anyway.", next = "BACK", reply = "Say that again, and you'll leave this crypt with fewer teeth than you came with.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -511,13 +511,13 @@ P:NPC {
       },
       choices = {
         { text = "Tending a king's tomb is the highest duty a man can have.", next = "BACK", reply = "Aye, I believe it, even on the long days with the wicks. Alaric would be glad to hear you say it.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Leave the tomb to the dust. Living folk need you more.", next = "BACK", reply = "Sometimes I think so too, but Lord Trollbane deserves his rest, and someone must keep it.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Leave the tomb to the dust. Living folk need you more.", next = "BACK", reply = "Sometimes I think so too, but Lord Trollbane deserves his rest, and I gave Alaric my word I'd keep it.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yleave = {
       lines = {
-        { id = "yarcaretakerweston1", text = "Sometimes, when I hear the soldiers marching above us. I'd like to see Stormwind, or Ironforge, or the sea. But Alaric's old, and Nevlin's tired, and someone has to keep the lamps burning when they can't." },
+        { id = "yarcaretakerweston1", text = "Sometimes, when I hear the soldiers marching above us. I'd like to see Stormwind, or Ironforge, or the sea. But Alaric's old, and Nevlin's tired, and the lamps don't care how I feel about the sea. They go out all the same if I'm not there." },
       },
       choices = {
         { text = "Would they let you go?", next = "ylet" },
@@ -529,7 +529,7 @@ P:NPC {
         { id = "yarcaretakerweston2", text = "Alaric would, I think. Nevlin says I'd be a fool to leave, and a worse fool to stay. Should I go, do you think, while I'm still young?" },
       },
       choices = {
-        { text = "Stay. Your duty is here, with them.", next = "BACK", reply = "You're right. Someone has to be the next Alaric, and it may as well be me.", fx = { align = { honor = 1 } } },
+        { text = "Stay. Your duty is here, with them.", next = "BACK", reply = "You're right. Alaric taught me every lamp in this place, and he won't last forever.", fx = { align = { honor = 1 } } },
         { text = "Go. See the world before it's too late.", next = "BACK", reply = "I might. Next spring, maybe. Don't tell Nevlin, he'll only scoff.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -595,7 +595,7 @@ P:NPC {
     sword = { { id = "yarcaretakerweston5", text = "Trol'kalar. It feels warm sometimes, like a fire someone just left." } },
     alaric = { { id = "yarcaretakerweston6", text = "He knows all the old histories. He'll tell you, if you've an hour." } },
     background = { { id = "tp_bg", text = "I grew up in Stromgarde, and I've tended the crypt since I was old enough to be trusted with it." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Alaric might, for he knows all the old histories." } },
+    _none = { { id = "tp_none", text = "That's beyond me. Alaric might, for he knows all the old histories." } },
   },
 }
 

@@ -1751,7 +1751,7 @@ P:NPC {
       },
     },
     x7_nes2 = {
-      lines = { { id = "x7_nes2_l", text = "When Se'Jib finds a tiger dey have left, Se'Jib takes de hide and says de words dey did not say, so de spirit is not angry with de whole jungle. It is not Se'Jib's kill, but somebody must give de thanks." } },
+      lines = { { id = "x7_nes2_l", text = "When Se'Jib finds a tiger dey have left, Se'Jib takes de hide and says de words dey did not say, so de spirit is not angry with de whole jungle. It is not Se'Jib's kill, but de spirit does not care whose kill it was, only dat it was thanked." } },
       choices = {
         { text = "A hunt without thanks is just killing.", next = "BACK", reply = "Now you speak like a troll of de old ways.", fx = { align = { light = 1 } } },
         { text = "A kill is a kill. The spirits can't complain.", next = "BACK", reply = "Dey can, mon, and dey do, and it is always de next hunter who hears it.", fx = { align = { light = -1 } } },

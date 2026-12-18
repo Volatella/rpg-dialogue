@@ -1204,7 +1204,7 @@ P:NPC {
       lines = {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin, here in my burrow. I didn't think your kind knew how to come in quietly. Most of them knock the door down." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, down here in the dark. You'll fit in better than you'd like to think, because the shadow you pray in is the same one I work in." },
-        { id = "h_default", key = true, text = "Name's Kaplak, and I teach the quiet arts to those who have the stomach for them. The grunts upstairs win their honor in the open, but somebody has to handle the work that happens in the dark, and the Horde needs both." },
+        { id = "h_default", key = true, text = "Name's Kaplak, and I teach the quiet arts to those who have the stomach for them. The grunts upstairs win their honor in the open, but plenty of the Horde's work happens in the dark, and it needs hands that don't shake." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Keep your thunder to yourself in my burrow, shaman, because the grunts upstairs don't need to know what goes on down here." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You're quieter than most of my students, druid. I hear your kind can walk as a cat, so I'll keep one eye on the shadows while we talk." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage, down in my burrow? You're the last person I expected, because your kind glow too much to hide." },

@@ -129,7 +129,7 @@ P:NPC {
         { id = "gp_default", text = "Power is power the way fire is fire, and the fool who sets his own hut alight learns the difference between owning a fire and being owned by one. Greshka has never been burned, and that's exactly what worries me about her." },
       },
       choices = {
-        { text = "Let the students choose their own risks. It's their fire.", next = "BACK", reply = "It's their fire until it reaches the next hut, and in Stonard the huts stand close. That's why I worry about Greshka, and why I watch her.", fx = { align = { order = -1 } } },
+        { text = "Let the students choose their own risks. It's their fire.", next = "BACK", reply = "It's their fire until it reaches the next hut, and in Stonard the huts stand close. I worry about Greshka, and I watch her.", fx = { align = { order = -1 } } },
         { text = "Then her trade should be limited. The Warchief makes the laws.", next = "BACK", reply = "The Warchief makes the laws, and I'll take this to him if I must, but laws come slowly and students burn quickly.", fx = { align = { order = 1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
@@ -496,7 +496,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The beasts are dozing, so there's time." },
-        { id = "h_again2", text = "I'm listening, and so is everything in the pens." },
+        { id = "h_again2", text = "Speak up, then; everything in the pens is listening along with me." },
       },
       choices = {
         { text = "A beast's trust must be earned with patience and care.", next = "BACK", reply = "Yes, and the beast always knows when you've been patient, even when you don't.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1072,7 +1072,7 @@ P:NPC {
         { id = "te_default", text = "The trolls who worship in that drowned place call on something that is not a spirit of this world, or not one I know. The earth there flinches when I come close, and I have learned not to come close." },
       },
       choices = {
-        { text = "Then someone must go in and end it.", next = "BACK", reply = "Someone must, and I hope it's someone who knows what they face. Go carefully, if you go.", fx = { align = { honor = 1 } } },
+        { text = "Then someone must go in and end it.", next = "BACK", reply = "I hope it's someone who knows what they face. Go carefully, if you go.", fx = { align = { honor = 1 } } },
         { text = "Leave it drowned. Some doors stay shut.", next = "BACK", reply = "Some doors, yes, but this one's already opening. I'd rather we knew what came through.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

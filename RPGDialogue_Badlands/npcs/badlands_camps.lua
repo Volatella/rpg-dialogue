@@ -109,7 +109,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "For a while, and that's why I'll not let a mage near mine. Metal that's been made strong by a charm forgets how to be strong on its own, and the day your charm fails, the blade fails with it." } },
+      lines = { { id = "xmage_default", text = "For a while, and I'll not let a mage near mine for any price. Metal that's been made strong by a charm forgets how to be strong on its own, and the day your charm fails, the blade fails with it." } },
       choices = {
         { text = "Honest steel needs no magic. You're right.", next = "BACK", reply = "You've a smith's sense, whatever else you are. Bring me honest ore and I'll show you what fire alone can do.", fx = { align = { order = 1 } } },
         { text = "Magic makes metal better. That's progress, Martek.", next = "BACK", reply = "Progress, until it fails you in a fight. I'll stick with fire and hammer, thank you.", fx = { align = { order = -1 } } },

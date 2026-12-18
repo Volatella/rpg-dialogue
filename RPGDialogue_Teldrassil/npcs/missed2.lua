@@ -490,7 +490,7 @@ P:NPC {
       },
     },
     guard = {
-      lines = { { id = "g_guard", text = "The south approach to the village and the path down toward Lake Al'Ameth. Novices wander that way after timberlings and forget what else lives in the brush, so somebody has to stand between them and it." } },
+      lines = { { id = "g_guard", text = "The south approach to the village and the path down toward Lake Al'Ameth. Novices wander that way after timberlings and forget what else lives in the brush, so I stand between them and it, and send them home scolded." } },
       choices = { { text = "They are fortunate. Something else.", next = "BACK" } },
     },
     priest = {

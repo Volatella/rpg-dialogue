@@ -504,7 +504,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Keep your voice low; Renee's tables have ears." },
-        { id = "h_again2", text = "I'm listening, as always." },
+        { id = "h_again2", text = "Go on. I hear everything, as always." },
         { id = "h_again3", text = "Is there more? Lean in if there is, I'd sooner not raise my voice." },
       },
       choices = {

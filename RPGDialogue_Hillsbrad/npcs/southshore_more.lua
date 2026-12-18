@@ -366,7 +366,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I'll have to note the date, because in all my years of writing down Southshore's history, I've never once had cause to put those words together." },
-        { id = "h_default", text = "Kundric Zanden, historian of Southshore. Everyone else in town fishes, farms or fights, and someone has to write down what happened while they were doing it." },
+        { id = "h_default", text = "Kundric Zanden, historian of Southshore. Everyone else in town fishes, farms or fights, and I'm the only one who ever thought to write down what happened while they were doing it." },
         { id = "h_strahn_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Strahnbrad Mystery"), days = 7 } },
           text = "What you brought me from Strahnbrad has kept me up two nights running. Alterac's old roads still have stories in them, and the Syndicate would rather they stayed buried." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "I suspect you've taken a few things that weren't written down anywhere, and as a historian, I find that both troubling and fascinating." },
@@ -551,7 +551,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every young fool with a sword and a grudge, and half of them come back with a Deathguard's arrow in the shoulder and a story twice as long as it should be. The Marshal pretends he doesn't know, and I pretend I didn't sell them the courage." } },
       choices = {
         { text = "Raids without orders get men killed. The Marshal should stop them.", next = "BACK", reply = "The Marshal knows it, and he tries, but young men don't listen. I'll tell him you agree with him.", fx = { align = { order = 1 } } },
-        { text = "Good on them. Somebody has to hit back at the Forsaken.", next = "BACK", reply = "Somebody does, I suppose, but it's me who stitches them up afterwards. Mind you don't join them.", fx = { align = { order = -1 } } },
+        { text = "Good on them. Somebody has to hit back at the Forsaken.", next = "BACK", reply = "Maybe so, but it's me who stitches them up afterwards. Mind you don't join them.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Kelly?", next = "BACK" },
       },
     },
@@ -804,7 +804,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "What they're brewing, mostly, since the apothecaries at Tarren Mill have been very busy and very secretive lately. I'm worried it's a new plague, and I mean to find out before it's poured into Southshore's wells." } },
       choices = {
         { text = "I'll slip into Tarren Mill and find out for you.", next = "BACK", reply = "You'd do that? Then come back alive, please, because I'll need to hear what you saw.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "This is the Alliance's business. Report it to the Marshal.", next = "BACK", reply = "I have, and he's busy, and the Magistrate wants proof. That's why I'm asking you.", fx = { align = { order = 1 } } },
+        { text = "This is the Alliance's business. Report it to the Marshal.", next = "BACK", reply = "I have, and he's busy, and the Magistrate wants proof. So I'm asking you.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind, Phin.", next = "BACK" },
       },
     },
@@ -815,7 +815,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "After Dalaran fell, they cared more about rebuilding their towers than about the people who'd lost everything. I wanted to do something useful with what I'd learned, and I'd ask your demon to stop sizing me up while I explain it; it's making me lose my place." },
       },
       choices = {
-        { text = "People matter more than towers. You chose rightly.", next = "BACK", reply = "I'm glad someone thinks so. I've wondered more than once whether I was right.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "People matter more than towers. You chose rightly.", next = "BACK", reply = "It helps to hear someone say it. I've wondered more than once whether I was right.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Kirin Tor's power protects everyone. You abandoned them.", next = "BACK", reply = "Perhaps I did, and perhaps they'd say so too. I'd still rather be here than reading in a tower.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -900,7 +900,7 @@ P:NPC {
       },
       choices = {
         { text = "Then strike Tarren Mill before it's finished.", next = "BACK", reply = "My heart says yes, but my head says the Marshal would never forgive me. Bring me something we can show him.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Find proof first. We can't act on suspicion.", next = "BACK", reply = "Exactly, and that's why I'm still standing here and not marching up the hill.", fx = { align = { honor = 1 } } },
+        { text = "Find proof first. We can't act on suspicion.", next = "BACK", reply = "Exactly. You'll notice I'm still standing here and not marching up the hill.", fx = { align = { honor = 1 } } },
         { text = "What would they gain by it?", next = "plague_why" },
       },
     },
@@ -1199,7 +1199,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The murlocs and the naga have pushed them up the coast, I think, and the ones that are left are snappish and tough. I could hunt the last of them, I suppose, but then there'd be no turtles at all, and no bisque next year either." } },
       choices = {
-        { text = "Leave them be, Chef. Let the turtles recover first.", next = "BACK", reply = "You're right, I suppose, though my customers won't thank you. I'll find something else to put in the pot.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Leave them be, Chef. Let the turtles recover first.", next = "BACK", reply = "Fair enough, though my customers won't thank you. I'll find something else to put in the pot.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Cook what you can now. Next year may never come.", next = "BACK", reply = "That's the cook's philosophy, aye. Next year's soup can worry about itself.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

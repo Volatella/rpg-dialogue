@@ -547,7 +547,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again. Come in, and mind the shelves, though I know you will, because you're one of the few who ever does." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your elbows to yourself and your hands off the glass, {class}. I remember who breaks things in my shop." },
     { id = "g_default", text = "Mind your elbows near the shelves, {class}. Everything on them is glass, and none of it bounces." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back for more vials, I hope, and not to tell me the last ones leaked." },
+    { id = "g_back", when = { metBefore = true }, text = "More vials, I hope, and not a complaint that the last ones leaked." },
   },
   notice = {
     { id = "n_alch", cat = "profession", when = { profession = "Alchemy" },

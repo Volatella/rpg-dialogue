@@ -1397,7 +1397,7 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "Central command hears everything, eventually, and most of it's about troggs. Here's the report." } },
     background = { { id = "tp_bg", text = "I'm Gnoarn, formerly of the only gnomefro in Azeroth, now of the movement to retake Gnomeregan. That's all you need to know." } },
-    advice = { { id = "tp_ad", text = "Never stand next to a radiation leak. I know it sounds obvious, but somebody has to say it.", next = "hair" } },
+    advice = { { id = "tp_ad", text = "Never stand next to a radiation leak. I know it sounds obvious, but you'd be amazed how many of us needed telling.", next = "hair" } },
     troggs = { { id = "tp_troggs", text = "Damn those troggs, damn them all! They owe me a city and a head of hair.", next = "hair_back" } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Our home! Where troggs and leper gnomes roam now, but not for ever.", next = "movement" } },
     magni = { { id = "tp_magni", text = "King Magni promised we'd have Gnomeregan back one day, and I'm holding him to it. I'll lead the charge myself if I have to, hair or no hair." } },

@@ -140,7 +140,7 @@ P:NPC {
         { id = "h_memories", when = { any = { { questActive = TODO_QUEST("Of Forgotten Memories") }, { questActive = TODO_QUEST("Of Lost Honor") }, { questActive = TODO_QUEST("Of Love and Family") } } },
           text = "Pieces of a life I lost: a hammer, an honor, a painting. Bring them to me, and I'll find the courage to use them." },
         { id = "h_missing", once = true, when = { heardLine = "pool:spirithealer.z_plague" },
-          text = "So the healer told you about the missing. Every soul the Scourge lifts from the ground is one the healer never sees, and that's why the Dawn burns what the plague leaves behind." },
+          text = "So the healer told you about the missing. Every soul the Scourge lifts from the ground is one the healer never sees, so the Dawn burns what the plague leaves behind, and grieves while it does." },
         { id = "h_myranda", when = { questActive = TODO_QUEST("Find Myranda") },
           text = "Myranda can help you walk among the Crusade unseen. I don't trust her, but I don't need to; I only need her to be good at what she does." },
         { id = "h_warm", when = { disposition = { min = 70 } },

@@ -124,7 +124,7 @@ P:NPC {
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } },
           text = "Well, mage, you made it. Well, you came through the swamp in one piece, so whatever you're doing must be working." },
         { id = "h_default", key = true,
-          text = "I'm Dar, and I keep the meat moving out to Tok'Kar's camp on the eastern beach. Stonard's a bit short on comforts, as you've noticed, but there's enough history in these stones that it must matter to somebody, and I suppose that's why I stay. It isn't for the scenery, I'll tell you that." },
+          text = "I'm Dar, and I keep the meat moving out to Tok'Kar's camp on the eastern beach. Stonard's a bit short on comforts, as you've noticed, but there's enough history in these stones that I've grown fond of them, the way you grow fond of an ugly dog. It isn't for the scenery, I'll tell you that." },
         { id = "h_meat_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Lack of Surplus"), days = 3 } },
           text = "Tok'Kar got his sawtooth flanks, and his soldiers ate well, and I hear he said something about my face while he was at it. He always does, so I'll take it as thanks." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. You'll find Stonard's walls a comfort, at least, since they're about the only comfort here." },
@@ -156,7 +156,7 @@ P:NPC {
 
     tokkar = {
       lines = {
-        { id = "tk_default", text = "Tok'Kar keeps a little outpost on the eastern beach, and between guard duty and cooking he has no time to hunt. He's out of sawtooth meat, which his soldiers love, so somebody has to bring him eight good flanks." },
+        { id = "tk_default", text = "Tok'Kar keeps a little outpost on the eastern beach, and between guard duty and cooking he has no time to hunt. He's out of sawtooth meat, which his soldiers love, so he'd be grateful for eight good flanks, and so would I." },
         { id = "tk_done", when = { questDone = TODO_QUEST("Lack of Surplus") },
           text = "The cook on the eastern beach, and you've met him, so you know he talks too much. His soldiers eat well, though, and that's thanks to you." },
       },
@@ -200,11 +200,11 @@ P:NPC {
 
     home = {
       lines = {
-        { id = "ho_default", text = "Not a bit of it. Home was dry, and you could see the sky, and nothing in the water wanted to eat you. But a Horde outpost doesn't run itself, and somebody has to send the meat to the beach." },
+        { id = "ho_default", text = "Not a bit of it. Home was dry, and you could see the sky, and nothing in the water wanted to eat you. But a Horde outpost doesn't run itself, and Tok'Kar's soldiers would mutiny without their meat." },
       },
       choices = {
-        { text = "Duty's enough reason to stay.", next = "BACK", reply = "Most days. Somebody has to keep the stones from sinking.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I'd have left long ago.", next = "BACK", reply = "So would I, if I'm honest, and I've thought it. But somebody has to stay, and it's me.", fx = { align = { honor = -1 } } },
+        { text = "Duty's enough reason to stay.", next = "BACK", reply = "Most days. The other days I just keep the stones from sinking.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I'd have left long ago.", next = "BACK", reply = "So would I, if I'm honest, and I've thought it. But I never quite get round to packing.", fx = { align = { honor = -1 } } },
         { text = "Where was home, Dar?", next = "home_where" },
       },
     },
@@ -240,7 +240,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_ba", text = "There's not much to tell. I came with the Horde, I stayed when the others marched on, and I send the meat to the beach." } },
     advice = { { id = "tp_ad", text = "Stay on the road, and if the road goes under water, stay where the road used to be." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief cares about places like this, places nobody else remembers. That's why I stay." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief cares about places like this, places nobody else remembers. If he can remember Stonard, so can I." } },
     second_war = { { id = "tp_second_war", text = "Stonard's stones were laid by the old Horde, back in the wars, and they still remember it. I like to think someone should be here to remember with them." } },
     sunken_temple = { { id = "tp_sunken_temple", text = "The trolls on the lake keep to themselves, mostly. I'd like it to stay that way." } },
     _none = { { id = "tp_none", text = "Can't help you there. Ask Commander Ruag; he keeps the papers, and the papers know more than I do." } },
@@ -651,7 +651,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you came ready to fight instead of talk. Pick up a blade and stand in the mud." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar! You came ready to fight instead of talk. Pick up a blade and stand in the mud." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll teach you because the Horde needs warriors, but I'll not waste words on you." },
     { id = "g_default", text = "Want training? Then pick up a blade, because I don't teach talkers, I teach warriors of the Horde." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "Good, a warrior! Stand in the mud and we'll see how your footing is." },
@@ -691,7 +691,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They respect anyone who stays standing in this mud, and your lot stay standing longer than most, because you keep putting the rest of us back on our feet. I'll grant that a totem on the field is worth a grunt or two." } },
       choices = {
-        { text = "A shaman fights beside the warriors, never behind them.", next = "BACK", reply = "Beside them, aye, and that's why they respect you. Stay there.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A shaman fights beside the warriors, never behind them.", next = "BACK", reply = "Beside them, aye, where they can see you bleed with them. Stay there.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the warriors take the hits. I'll stay back and heal.", next = "BACK", reply = "Behind them, then, and they'll still respect you, mostly. Just keep them standing.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

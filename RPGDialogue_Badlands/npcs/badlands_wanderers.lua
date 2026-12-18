@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm genuinely glad. You're the only visitor who's never once made Lotwil's experiments worse, and I've kept count." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Please stand well back from the cart; I've enough trouble keeping its contents apart without you near it." },
     { id = "g_default", text = "Oh, a visitor. Please don't touch the cart; it's holding three things that don't like each other, and only one of them is Servo." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and with all your fingers, which is a good sign in this camp. What can I do for you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, hello again, and with all your fingers, which is a good sign in this camp. What can I do for you?" },
     { id = "g_away", when = { away = 14 }, text = "It's been {away}, and in that time Lotwil has started four experiments and finished none. I've been counting." },
     { id = "g_progress", when = { questActive = TODO_QUEST("Liquid Stone") }, text = "Lotwil is getting closer to finishing his binding, I'm afraid. Have you found those potions yet?" },
   },
@@ -199,7 +199,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I lived in Gnomeregan, once, mixing tonics for the engineers. Now I mix them for one man and a robot." } },
     advice = { { id = "tp_ad", text = "Always know where the nearest exit is, especially when someone says 'watch this.'" } },
     gnomeregan = { { id = "tp_gnomeregan", text = "I'd rather not, if it's all the same to you. I left a good laboratory there and a few better friends." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's beyond the Assembly's present research. Ask Lotwil; he'll guess, and confidently." } },
+    _none = { { id = "tp_none", text = "That's beyond the Assembly's present research, I regret to say. Ask Lotwil; he'll guess, and confidently." } },
   },
 }
 

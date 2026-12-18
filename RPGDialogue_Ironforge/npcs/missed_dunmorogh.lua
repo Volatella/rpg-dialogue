@@ -152,7 +152,7 @@ P:NPC {
     { id = "g_default", text = "Another adventurer, off to chase wolves while Gnomeregan sits poisoned a day's walk north. Well, say what you came to say." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one of mine. Come closer and keep your voice down, because the dwarves tolerate our studies about as well as they tolerate water in their ale." },
     { id = "g_memo", when = { questActive = TODO_QUEST("Tainted Memorandum") }, text = "Sten handed you my memorandum, I see, which means somebody in this hall still delivers what he's given. Come here and let me look at you." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and Gnomeregan is every bit as lost as it was when you left. I did check." },
+    { id = "g_back", when = { metBefore = true }, text = "You again. Gnomeregan is every bit as lost as it was when you left. I did check." },
   },
   notice = {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },

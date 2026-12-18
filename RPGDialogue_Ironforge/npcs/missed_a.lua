@@ -1109,7 +1109,7 @@ P:NPC {
     },
   },
   topics = {
-    great_forge = { { id = "tp_forge", text = "There's nae heat in Azeroth like the Great Forge for brass. That's why I stand here and nae elsewhere." } },
+    great_forge = { { id = "tp_forge", text = "There's nae heat in Azeroth like the Great Forge for brass. I'd stand nowhere else in the city." } },
     magni = { { id = "tp_magni", text = "Aye, I hold keys the King himself uses. Nae, I'll nae say which." } },
     background = { { id = "tp_bg", text = "I was a locksmith's apprentice before I was Keymaster, and I've spent my whole life beside this forge." } },
     _none = { { id = "tp_none", text = "If I knew, I'd nae say, and as it happens I do nae know. That's two locks on the one door." } },

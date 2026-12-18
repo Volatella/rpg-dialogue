@@ -262,7 +262,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "A plague, I think, a new one worse than the last, and every barrel that rolls past Southshore on its way up that hill makes me read my labels twice. If you ever ask the earth what's buried under Tarren Mill, I'd rather you didn't tell me the answer before bed." } },
       choices = {
-        { text = "A label that lies is as dangerous as poison itself.", next = "BACK", reply = "It's worse, really, because nobody's careful with a flask they think is harmless. That's why I check twice.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A label that lies is as dangerous as poison itself.", next = "BACK", reply = "It's worse, really, because nobody's careful with a flask they think is harmless. I check twice, every flask, every time.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Buyers should read the recipe themselves. Labels are their affair, not yours.", next = "BACK", reply = "Then I'd never sleep again, and I hardly sleep now. No, the labels are my responsibility.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then it must be stopped before it leaves that hill.", next = "BACK", reply = "Stopped, aye, and soon, and by somebody braver than me. I'll keep my labels straight and my antidotes ready for whoever goes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them brew. A plague can be turned on its makers.", next = "BACK", reply = "Turned on its makers? You make it sound easy, friend, and I've seen what plague does to the hands that carry it. Be careful.", fx = { align = { light = -1 } } },
@@ -325,7 +325,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Empty vials are only glass, and I tell myself that every time I wrap one. What frightens me isn't a rogue with a vial, it's the apothecaries at Tarren Mill with whole cauldrons of the stuff, and none of them ever came in to buy anything from me." } },
       choices = {
         { text = "A blade's poison harms one. A cauldron harms everyone. You're right.", next = "BACK", reply = "Glad someone sees it. I'll keep wrapping my vials and keep my eye on the hill.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Poison is poison, Nandar, whoever pours it.", next = "BACK", reply = "You're right, I suppose, and it's a hard thing to hear. I sell to soldiers and I tell myself it's different, and some days I believe it.", fx = { align = { light = -1 } } },
+        { text = "Poison is poison, Nandar, whoever pours it.", next = "BACK", reply = "Maybe so, and it's a hard thing to hear. I sell to soldiers and I tell myself it's different, and some days I believe it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Nandar.", next = "BACK" },
       },
     },
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you seen it yourself?", next = "tarren_seen" },
-        { text = "Then someone has to stop them.", next = "BACK", reply = "Aye, someone does, and I'd sleep better knowing it was someone like you. Come back to me for antidotes before you go.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
+        { text = "Then someone has to stop them.", next = "BACK", reply = "Aye, and I'd sleep better knowing it was someone like you. Come back to me for antidotes before you go.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
         { text = "That's the farmers' trouble, not mine.", next = "BACK", reply = "It's everyone's trouble, friend, the minute it reaches the wells. You'll find that out if you drink downstream.", fx = { align = { light = -1 }, affinity = -1 } },
       },
     },

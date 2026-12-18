@@ -1170,7 +1170,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest work is worth doing, even dull work.", next = "BACK", reply = "It pays for candles, which is more than ambition ever did for me.", fx = { align = { honor = 1 } } },
-        { text = "Life's too short to copy other men's ledgers.", next = "BACK", reply = "Somebody has to copy them, though, and I'd rather it was someone who reads in the evening.", fx = { align = { honor = -1 } } },
+        { text = "Life's too short to copy other men's ledgers.", next = "BACK", reply = "They pay my rent, though, and I read in the evenings to make up for it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

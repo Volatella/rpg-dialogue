@@ -786,7 +786,7 @@ P:NPC {
       },
       choices = {
         { text = "Watch it, then. The Warchief trusts you.", next = "BACK", reply = "I will, and I'll thank you for saying it. Trust is rare between your kind and mine.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Nobody should hold that power, not even you.", next = "BACK", reply = "Not even me, perhaps. But someone must watch the dark, and I've already seen it.", fx = { align = { order = -1 }, affinity = -2 } },
+        { text = "Nobody should hold that power, not even you.", next = "BACK", reply = "Not even me, perhaps. But I've already looked into the dark, and it can't make me any worse.", fx = { align = { order = -1 }, affinity = -2 } },
         { text = "Why did the Warchief send a warlock?", next = "warlock" },
       },
     },
@@ -1045,7 +1045,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'm still coughing, but I'm glad to see you anyway. Sit, friend; Stonard's better for your visits." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still coughing, as you hear, but I'm glad to see you anyway. Sit, friend; Stonard's better for your visits." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, company. Don't look at me like that; I'm still coughing, and I'm in no mood for your sympathy." },
     { id = "g_cough", text = "Don't look at me like that, it's only the swamp air in my chest, and everyone here coughs." },
     { id = "g_away", when = { away = 14 }, text = "Before you ask: {away} later, I'm still coughing. Everyone here coughs, so don't look at me like that." },
@@ -1267,7 +1267,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "By the time they raised Stonard the shamans were long gone, and the warlocks ran everything. I'm told this inn stands on the stones of the old one, so I'd like to think it keeps better company now." } },
       choices = {
-        { text = "The shamans are back, and the warlocks must never rule again.", next = "BACK", reply = "I'm glad of it. The warlocks ruled long enough.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The shamans are back, and the warlocks must never rule again.", next = "BACK", reply = "Good riddance. The warlocks ruled long enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The warlocks built this town. Give them their due.", next = "BACK", reply = "They did, aye, and they built it well. I give them that much and nothing more.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

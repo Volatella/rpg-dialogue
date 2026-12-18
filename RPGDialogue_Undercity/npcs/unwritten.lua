@@ -1322,7 +1322,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "A candlemaker in Brill, of all the trades for a Forsaken to remember. I made the festival tapers every summer. My wife wove the garlands, and our daughter sold them by the bridge." } },
       choices = {
-        { text = "The festival should honour the dead of Brill, not only the living.", next = "BACK", reply = "That's why I keep the stall. Someone ought to light a taper for them.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The festival should honour the dead of Brill, not only the living.", next = "BACK", reply = "I keep the stall for them, and I light a taper for Brill every evening.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Midsummer is for the living. The dead should keep away from it.", next = "BACK", reply = "Then I'll keep away from you, and the fire can keep us both company.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What happened to them?", next = "yfamily" },
         { text = "Can we turn to something else?", next = "BACK" },

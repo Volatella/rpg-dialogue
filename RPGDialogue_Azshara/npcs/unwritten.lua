@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do when you saw them?", next = "x8_hills2" },
-        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "BACK", reply = "We are, and the sailors know it. That's why I keep them busy, so they don't have time to count the enemies." },
+        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "BACK", reply = "We are, and the sailors know it. So I keep them scrubbing and splicing, so they don't have time to count the enemies." },
       },
     },
     x8_hills2 = {

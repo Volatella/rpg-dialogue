@@ -583,7 +583,7 @@ P:NPC {
     },
 
     locks = {
-      lines = { { id = "lo_default", text = "I'm sure they wouldn't, and that's why the locks aren't what keeps the vaults. The Dark Lady's Deathstalkers know every name on my ledger, and none of them has a sense of humour about it." } },
+      lines = { { id = "lo_default", text = "I'm sure they wouldn't, but the locks aren't what keeps the vaults. The Dark Lady's Deathstalkers know every name on my ledger, and none of them has a sense of humour about it." } },
       choices = {
         { text = "Then I'll keep my hands where you can see them.", next = "BACK", reply = "Wise, very wise, and they'll be glad of the exercise if you don't. Shall we discuss your account?", fx = { align = { order = 1 } } },
         { text = "Every vault has a weakness, Ophelia. Even yours.", next = "BACK", reply = "Every vault does, darling, and mine is that the Deathstalkers find you first. Do try it, I could use the entertainment.", fx = { align = { order = -1 } } },
@@ -614,7 +614,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, it's you! Mind the left, that's still live. No, come in, I've finally got the dragonling's wing to flap." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay right where you are, on that flagstone. I've wired the rest of the floor, and I'm in no mood to warn you twice." },
     { id = "g_default", text = "Careful where you step! No, the other way; that one's live." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, wonderful! I've just about finished something that will either impress you or remove the eyebrows you've got left." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, wonderful, it's you! I've just about finished something that will either impress you or remove the eyebrows you've got left." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "Come in, come in! You've no eyebrows to lose, which makes you my favourite sort of visitor." },
   },
 
@@ -1059,7 +1059,7 @@ P:NPC {
       },
       choices = {
         { text = "A tanner shouldn't waste any part of a hide he's taken.", next = "BACK", reply = "Good. The beast gave it all, and the least we can do is use it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Take the best strip and throw the rest in the canal.", next = "BACK", reply = "And that's why the canal smells as it does. I'd teach you otherwise.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Take the best strip and throw the rest in the canal.", next = "BACK", reply = "And the canal smells as it does thanks to folk like you. I'd teach you otherwise.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd guess you miss the smell of the tannery.", next = "smell" },
         { text = "What hides do you work now?", next = "hides" },
         { text = "You keep running your thumb over that hide.", next = "thumb" },
@@ -1076,7 +1076,7 @@ P:NPC {
       lines = { { id = "sm_default", text = "Not the tannery, but I miss bread, and wet grass, and my wife's hair. Funny, the things you find you've lost when you can't smell them anymore." } },
       choices = {
         { text = "Hold on to those memories, Arthur.", next = "BACK", reply = "I'll try, though they're getting thin. My wife's hair is the hardest to keep, and I'd not let go of it for anything.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Better not to dwell on what's gone.", next = "BACK", reply = "You're right, I suppose, and that's what the Society tells us too. Still, I'll dwell a little, in the quiet.", fx = { align = { light = -1 } } },
+        { text = "Better not to dwell on what's gone.", next = "BACK", reply = "Maybe so, and that's what the Society tells us too. Still, I'll dwell a little, in the quiet.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1270,7 +1270,7 @@ P:NPC {
       },
     },
     dead = {
-      lines = { { id = "de_default", text = "Look at us, my dear: we come apart at the seams, and someone has to hold us together. A good robe hides a great deal, and the Forsaken have a great deal to hide." } },
+      lines = { { id = "de_default", text = "Look at us, my dear: we come apart at the seams, and I hold us together, one stitch at a time. A good robe hides a great deal, and the Forsaken have a great deal to hide." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 

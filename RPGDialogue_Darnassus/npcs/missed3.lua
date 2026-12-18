@@ -131,7 +131,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "I have heard that said by kinder hearts than yours, and by harder ones. But the Temple asks no coin for prayer, only for candles and incense, and somebody must carry those." },
+        { id = "xs1", text = "I have heard that said by kinder hearts than yours, and by harder ones. But the Temple asks no coin for prayer, only for candles and incense, and I have carried them up these steps since the first stone was laid." },
       },
       choices = {
         { text = "The goddess's servants should be provided for, not paid.", next = "BACK", reply = "A gentle thought, {name}. Darnassus is not yet so rich as that.", fx = { align = { order = 1 } } },
@@ -178,7 +178,7 @@ P:NPC {
   topics = {
     elune = { { id = "tp_elune", text = "Elune watches over the walkers and the wanderers. I would know, since I am both of them." } },
     background = { { id = "tp_bg", text = "I was a novice of the Temple, long ago. Now I carry a satchel around it, and I am content." } },
-    sisterhood_of_elune = { { id = "tp_sis", text = "I serve the Sisters still, in my fashion. Somebody must keep them in candles." } },
+    sisterhood_of_elune = { { id = "tp_sis", text = "I serve the Sisters still, in my fashion. I keep them in candles, which is no small thing on a moonless night." } },
     _none = { { id = "tp_none", text = "I do not know, {class}. Ask at the Temple, where the Sisters know a great deal more than I do." } },
   },
 }
@@ -308,7 +308,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "You are not wrong that Ashenvale needs eyes. But the Enclave is where the druids sleep and where the wounded come, and someone must notice the stranger who walks in quietly." },
+        { id = "xs1", text = "You are not wrong that Ashenvale needs eyes. But the Enclave is where the druids sleep and where the wounded come, and I have a knack for noticing the stranger who walks in quietly." },
       },
       choices = {
         { text = "Then guard the Enclave. Vengeance helps no one.", next = "BACK", reply = "That is what she taught me, and I am glad someone agrees.", fx = { align = { honor = 1 } } },
@@ -1191,7 +1191,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend! Tell me everything about the forest below!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Rut'theran, was it? Never mind." },
     { id = "g_default", text = "Well met! You have come up from Rut'theran, have you not? Tell me, how did the forest look from the shore?" },
-    { id = "g_back", when = { metBefore = true }, text = "You are back! Where have you been since, and was it somewhere with a great many trees?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, the traveller returns! Where have you been since, and was it somewhere with a great many trees?" },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },

@@ -383,7 +383,7 @@ P:NPC {
     },
     ty_sh_far = {
       lines = {
-        { id = "tysf_default", text = "Ask the ogres of Feralas; even now they pick at the bones of our oldest ruins. Someone must stand there, and I trust no one more than her. I will not pretend her letters are easy to read from so far away." },
+        { id = "tysf_default", text = "Ask the ogres of Feralas; even now they pick at the bones of our oldest ruins. I would send no one else to stand there; I trust no one more than her. I will not pretend her letters are easy to read from so far away." },
       },
       choices = {
         { text = "Does she write often?", next = "ty_sh_letters" },
@@ -1231,7 +1231,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The Temple will want a priest, I suppose, though I'd ask you to remember that the forest was here before any prayers were said over it." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "The humans sent their soldiers to us once before, paladin, at Hyjal, and they fought well, though they understood nothing of the World Tree they bled for." },
         { id = "h_default", key = true,
-          text = "I am Fandral Staghelm, Archdruid of the Cenarion Circle. While Malfurion dreams someone must lead, and I do; there are some who would rather I didn't, and they are wrong." },
+          text = "I am Fandral Staghelm, Archdruid of the Cenarion Circle. While Malfurion dreams, I lead; there are some who would rather I didn't, and they are wrong." },
         { id = "h_corithras", when = { heardLine = "corithras.h_default" },
           text = "Corithras worries about the moonwells, as Corithras worries about everything. Teldrassil is young, and it will grow strong, given patience." },
         { id = "h_crown", tags = { "news" }, when = { questActive = TODO_QUEST("Crown of the Earth") },
@@ -1354,7 +1354,7 @@ P:NPC {
       },
     },
     malf = {
-      lines = { { id = "ma_default", text = "My teacher, and the greatest of us. He would have argued against this tree; he argued against most things. Until he wakes, someone must decide." } },
+      lines = { { id = "ma_default", text = "My teacher, and the greatest of us. He would have argued against this tree; he argued against most things. Until he wakes, the deciding falls to me, and I do not flinch from it." } },
       choices = {
         { text = "I'd hope he wakes one day.", next = "malf2" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1397,7 +1397,7 @@ P:NPC {
     },
     d_malf = {
       big = true,
-      lines = { { id = "dr_malf", text = "Shan'do Stormrage sleeps in the barrow dens of Moonglade and walks the Dream on business older than this tree, so do not imagine it is my place to wake him. While he sleeps, someone must decide for our people, and the Circle chose me, whatever the Temple whispers." } },
+      lines = { { id = "dr_malf", text = "Shan'do Stormrage sleeps in the barrow dens of Moonglade and walks the Dream on business older than this tree, so do not imagine it is my place to wake him. While he sleeps, the decisions for our people are mine; the Circle chose me, whatever the Temple whispers." } },
       choices = {
         { text = "The Circle chose well. Someone must lead while he dreams.", next = "BACK", reply = "At last, someone on these terraces who says it plainly. Say it in the Temple, too, if you have the nerve.", fx = { affinity = 2, align = { order = 1 }, opinion = { druids = "balance" } } },
         { text = "He should be woken. The Circle needs its true teacher.", next = "BACK", reply = "You sound like the High Priestess, and as foolish. Do you think Malfurion sleeps for his own comfort?", fx = { affinity = -2, align = { order = -1 }, opinion = { druids = "wary" } } },
@@ -1523,7 +1523,7 @@ P:NPC {
     },
     ne_barrow = {
       lines = {
-        { id = "nba_default", text = "Someone must walk the Dream and keep it whole, for it is the world as it was meant to be. A druid of the old orders sleeps for centuries and wakes when the forest calls, and that is why so few of them were awake to stop the orcs in Ashenvale.", fx = { learn = { "emerald_dream" } } },
+        { id = "nba_default", text = "Our eldest druids walk the Dream and keep it whole, for it is the world as it was meant to be. A druid of the old orders sleeps for centuries and wakes when the forest calls, and that is why so few of them were awake to stop the orcs in Ashenvale.", fx = { learn = { "emerald_dream" } } },
       },
       choices = {
         { text = "And Malfurion sleeps among them.", next = "ne_claw", reply = "In the deepest of the barrows, beneath Moonglade. The High Priestess goes there more often than she admits." },
@@ -1663,7 +1663,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "The qiraji stir behind their wall in Silithus, and my druids at Cenarion Hold send me word of it every moon. I sealed them away once, at a price I paid with my son, and I fear I will be asked to pay again." },
-      { id = "wy_2", text = "Our people are mortal now, and they have not yet understood what that means. They argue in the Temple about moonwells while their years run out, and someone must think further ahead than the next prayer." },
+      { id = "wy_2", text = "Our people are mortal now, and they have not yet understood what that means. They argue in the Temple about moonwells while their years run out, and I seem to be the only one thinking further ahead than the next prayer." },
     },
     hopes = {
       { id = "hp_1", text = "I hope to see Teldrassil crowned as Nordrassil once was, and our people undying again beneath its branches. They will thank me for it then, even those who curse me now." },
@@ -2726,7 +2726,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good, come and look, one of the specimens twitched this morning, and I need someone sensible to tell me I'm not imagining it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! Come and look, one of the specimens twitched this morning, and I need someone sensible to tell me I'm not imagining it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my specimens, I see. Keep your hands away from them, please, because some of them bite and I'm not in the mood for bandaging anyone." },
     { id = "g_study", text = "Careful with the specimens. Some of them are only mostly dead." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did you bring anything? Shells, stings or chitin, I'm not particular." },

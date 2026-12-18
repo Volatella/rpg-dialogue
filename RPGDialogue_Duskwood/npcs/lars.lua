@@ -96,7 +96,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Talk while the rabbit's on, and mind the smoke; the wind's turning." },
-        { id = "h_again2", text = "I'm listening, as long as you don't mind me skinning while you talk." },
+        { id = "h_again2", text = "Ask away, so long as you don't mind me skinning while you talk." },
       },
       choices = {
         { text = "Not many would stay out here with Sven.", next = "sven" },

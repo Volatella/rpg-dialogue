@@ -189,7 +189,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "Vinna Wayne. I fetch and carry for the apothecaries, which is not glamorous, but somebody has to keep Lydon's cauldrons full." } },
+      lines = { { id = "h_default", text = "Vinna Wayne. I fetch and carry for the apothecaries, which is not glamorous, but Lydon pays in coin and never asks me to taste anything." } },
       again = { { id = "h_again", text = "Quickly now, this bucket's heavy, and it's the third this hour." } },
       choices = {
         { text = "Who is Apothecary Lydon?", next = "xlydon" },

@@ -162,7 +162,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Always stand up straight, even when you're shovelling dung. Especially then, actually." } },
     forsaken = { { id = "tp_fs", text = "We are all come down in the world, every one of us. It is merely that some of us had further to come." } },
     lordaeron = { { id = "tp_lord", text = "A fine kingdom for a family with a name. I'm told it was less fine for those without one, but I wasn't asked at the time." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's outside a Garrett's expertise, which is narrower than it once was." } },
+    _none = { { id = "tp_none", text = "Alas, that's outside a Garrett's expertise, which is narrower than it once was." } },
   },
 }
 
@@ -337,7 +337,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've got a new joke for you about the sewers, and I promise it's better than the last one, which isn't saying much." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's here! I've got a new joke for you about the sewers, and I promise it's better than the last one, which isn't saying much." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? Any shinbones yet? No? Then I'll spare you my jokes, since you never laughed at the last one." },
     { id = "g_hi", text = "Welcome to the finest forge in the Undercity, which isn't saying much, because it's mostly sewers. That was a joke." },
     { id = "g_bones", when = { questActive = TODO_QUEST("Dragonmaw Shinbones") }, text = "Any shinbones yet? Sturdy ones, mind, and test them, because if you can snap one with your bare hands it's no good to me." },
@@ -416,7 +416,7 @@ P:NPC {
           text = "How do the legguards fit? Let me know if you need any changes, I aim to please, or at least I used to aim to please." },
       },
       again = {
-        { id = "h_again", text = "I'm listening, though I'm hammering, and the hammer's louder." },
+        { id = "h_again", text = "Talk away, though I'm hammering, and the hammer's louder." },
         { id = "h_again2", text = "If I don't know, I'll make something up, and it'll be funnier than the truth." },
       },
       choices = {

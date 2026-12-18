@@ -1433,7 +1433,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I am Atepa, and I keep the bank with Chesmu and Torn. The tribes carried all they owned on their backs once, and now that we have a home, someone must mind what is set down." },
+        { id = "h_default", text = "I am Atepa, and I keep the bank with Chesmu and Torn. The tribes carried all they owned on their backs once, and now that we have a home, I find I like being the one who knows where it was set down." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "I am Atepa. You are of the tribes, so you will understand me when I say this is not a goblin's bank; what is yours stays yours, and we take pride in that and little else." },
         { id = "h_scourge", when = { race = "Scourge" }, text = "I am Atepa. Your people keep very exact accounts, I have found, and never forget a sum, which makes the Forsaken the easiest customers on the bluff." },
       },
@@ -2146,7 +2146,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in out of the wind, friend. Mind the loom, but you always do." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in out of the wind, and mind the loom. I've seen you be careless." },
     { id = "g_hi", text = "Come in out of the wind, and mind the loom. Have you come to learn, or only to be measured?" },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Let me see your hems before you tell me how well they went." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to the loom, are you? Let me see your hems before you tell me how well they went." },
     { id = "g_away", when = { away = 14 }, text = "{away} since your last lesson. Your fingers will have stiffened, so we shall begin gently." },
   },
   notice = {
@@ -2334,7 +2334,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hold still, friend. No, you're well. Good. Come, let's train." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hold still. You'll do. Nothing's broken, though I wonder why not." },
     { id = "g_hi", text = "Hold still a moment. No, you will do; nothing is bleeding that should not be. Now, what did you want?" },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and walking evenly. Good. Did the last bandage hold?" },
+    { id = "g_back", when = { metBefore = true }, text = "Walking evenly, I see. Good. Did the last bandage hold?" },
     { id = "g_away", when = { away = 14 }, text = "{away} since I saw you. Show me your hands; they tell me how the time went." },
   },
   notice = {
@@ -2784,7 +2784,7 @@ P:NPC {
       },
     },
     totems = {
-      lines = { { id = "totems_d", text = "You are right, and I say the tabard is the same thing made light enough to wear. A Bloodhoof knew a Runetotem at a distance by the pole above the camp, and now a guild is known by the cloth on its warriors." } },
+      lines = { { id = "totems_d", text = "Just so, and I say the tabard is the same thing made light enough to wear. A Bloodhoof knew a Runetotem at a distance by the pole above the camp, and now a guild is known by the cloth on its warriors." } },
       choices = {
         { text = "Do the elders see it that way?", next = "totems_elders" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -3488,7 +3488,7 @@ P:NPC {
       lines = { { id = "w5_give2_l", text = "Ahanu, curse him, is right again. The brave came back and bought three pairs. The orc sends his whole warband to our door. The calf drums at every festival. I keep the tally so I can one day prove he cost us a fortune, and so far it keeps proving the opposite." } },
       choices = {
         { text = "Generosity is good trade, in the end. Let him give.", next = "BACK", reply = "It seems to be. I will keep counting, though, in case it stops.", fx = { align = { light = 1 } } },
-        { text = "A shop can't run on gifts. Someone must say no.", next = "BACK", reply = "Someone must. It happens to be me, and I say it very quietly, and he never hears.", fx = { align = { light = -1 } } },
+        { text = "A shop can't run on gifts. Someone must say no.", next = "BACK", reply = "So I say it, very quietly, and he never hears.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -4072,7 +4072,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to Stonehoof Geology, friend! Brek will teach you, and I'll sell you the best tools." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Stonehoof Geology. Brek teaches, I sell. Full price." },
     { id = "g_hi", text = "Welcome to Stonehoof Geology. Brek will teach you to find the ore, and I will sell you something to get it out with." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and that pick has seen some stone since I sold it. Good." },
+    { id = "g_back", when = { metBefore = true }, text = "That pick has seen some stone since I sold it, I can tell. Good." },
   },
   notice = {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
@@ -4380,7 +4380,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to Aska's Kitchen, friend! She cooks, I sell, and you eat well!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Aska's Kitchen. She cooks, I sell. You pay." },
     { id = "g_hi", text = "Welcome to Aska's Kitchen. She does the cooking and I sell the makings, so tell me what you are short of." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, so either the stew worked or you have burned it and need more spice." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned already? Either the stew worked or you have burned it and need more spice." },
   },
   notice = {
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
@@ -4532,7 +4532,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hush, friend, there's one nosing the bait. Sit by me and watch." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hush. There's one nosing the bait. Don't scare it away." },
     { id = "g_hi", text = "Hush a moment, there is one nosing the bait. No, it has gone, so now you may tell me what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Did the line hold, or is there a fish somewhere wearing my hook?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, the fisher returns. Did the line hold, or is there a fish somewhere wearing my hook?" },
   },
   notice = {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
@@ -5442,7 +5442,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend. Lift what you like. You bend your knees properly, I've noticed." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Bend your knees before you lift anything. I'd rather not carry you out." },
     { id = "g_hi", text = "Welcome. Bend your knees before you lift anything from my racks, and we will get on well." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and your shoulders are broader. The big weapons do that." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at those shoulders, broader than when you left. The big weapons do that." },
   },
   notice = {
     { id = "n_small", cat = "race", when = { race = { "Troll", "Scourge" } },
@@ -5532,7 +5532,7 @@ P:NPC {
       lines = { { id = "shield_d", text = "Ever notice what a shield says to an enemy? Try again. A great weapon ends the question at the first answer, and the quicker a fight is over, the fewer of your friends are hurt." } },
       choices = {
         { text = "End it fast. That is the kindest way to fight.", next = "BACK", reply = "So I have always thought. I take no joy in a long fight, only in a finished one.", fx = { align = { order = -1 } } },
-        { text = "I'd sooner hold the line and shield my friends.", next = "BACK", reply = "That is a good way too, and Sark on Hunter Rise teaches it well. Somebody must stand still so that I can swing.", fx = { align = { order = 1 } } },
+        { text = "I'd sooner hold the line and shield my friends.", next = "BACK", reply = "That is a good way too, and Sark on Hunter Rise teaches it well. I am grateful to anyone who stands still so that I can swing.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -5742,7 +5742,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend! Don't mind the smell, you never do, and that's why I like you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Don't be alarmed by the smell. And don't complain about it." },
     { id = "g_hi", text = "Welcome, friend! Do not be alarmed by the smell, for it is only powder, and none of it is lit." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back! How does she shoot? Tell me everything, and start with the noise." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha, there you are! How does she shoot? Tell me everything, and start with the noise." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
@@ -5892,7 +5892,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come here, friend, let me knock on you. Ah, solid. Good." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come here and let me knock on you. I'll tell you what you need, and what you deserve." },
     { id = "g_hi", text = "Come here and let me knock on you. I can tell more from the sound than from anything you will say about it." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and still in one piece, so something I sold you must have worked." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see, so something I sold you must have worked." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -6559,7 +6559,7 @@ P:NPC {
       },
     },
     teach = {
-      lines = { { id = "teach_d", text = "Perhaps I would, but Una and Tarn do the teaching here, and somebody has to keep the bench full. I give advice instead, which is like teaching without the bother of anyone listening." } },
+      lines = { { id = "teach_d", text = "Perhaps I would, but Una and Tarn do the teaching here, and I am happiest at the bench anyway. I give advice instead, which is like teaching without the bother of anyone listening." } },
       choices = {
         { text = "I'm listening.", next = "teach_listen" },
         { text = "Advice is cheaper than lessons.", next = "BACK", reply = "And worth more, sometimes, though I would say that." },
@@ -7098,7 +7098,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend! Here to learn? Good, I've been waiting for you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Here to learn? Good. Let's be quick." },
     { id = "g_hi", text = "Welcome! Are you here to learn? Good, because I have something new to show, and my father has seen it already." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back! Tell me you have found something strange for me to take apart." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it is you! Tell me you have found something strange for me to take apart." },
   },
   notice = {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
@@ -7868,7 +7868,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Throm-ka, friend. The Warsong need fighters, and you're one of the best." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Throm-ka, {class}. The Warsong need fighters. They'll take anyone, even you." },
     { id = "g_hi", text = "Throm-ka, {class}. The Warsong need fighters in Ashenvale, and you look as though you can run." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Did you carry the elves' flag home, or did you only watch someone else do it?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the Gulch, are you? Did you carry the elves' flag home, or did you only watch someone else do it?" },
   },
   notice = {
     { id = "n_rank", cat = "pvp", when = { pvpRank = 3 },

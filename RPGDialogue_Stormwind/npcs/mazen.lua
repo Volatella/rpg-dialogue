@@ -444,7 +444,7 @@ P:NPC {
     },
     xgnome_saved = {
       lines = {
-        { id = "xgs_default", text = "You're right, of course, and I'm ashamed I asked about paper before people. If you ever want to write down what you remember, I'll give you a shelf of your own, and nobody touches it but you." },
+        { id = "xgs_default", text = "Quite so, and I'm ashamed I asked about paper before people. If you ever want to write down what you remember, I'll give you a shelf of your own, and nobody touches it but you." },
       },
       choices = {
         { text = "I may take you up on that.", next = "BACK" },
@@ -593,6 +593,6 @@ P:NPC {
     defias = { { id = "tp_defias", text = "They've asked after maps more than once, through other people, and I've said the maps are being rebound. They'll be rebound for a very long time." } },
     burning_legion = { { id = "tp_legion", text = "Khadgar wrote about them in a hand that got smaller and tighter as the pages went on. I've noticed my own does the same when I copy those passages." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "A library I'll never see, and I'm told it was magnificent. I mourn the books, and I'm ashamed I think of the books before the gnomes, but there it is." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's not in my catalogue, and if it's not in my catalogue it may not exist. Try the Cathedral's archive, or failing that, a tavern." } },
+    _none = { { id = "tp_none", text = "That's not in my catalogue, and if it's not in my catalogue it may not exist. Try the Cathedral's archive, or failing that, a tavern." } },
   },
 }

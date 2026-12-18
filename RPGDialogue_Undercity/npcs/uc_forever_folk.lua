@@ -818,7 +818,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? Then say it, and briefly." },
-        { id = "h_again2", text = "I'm listening, against my better judgement." },
+        { id = "h_again2", text = "Speak, then, against my better judgement." },
         { id = "h_again3", text = "You are persistent. That is not a compliment, though it is not quite a complaint." },
       },
       choices = {
@@ -973,7 +973,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "Anya Rince, and I carry papers from the Apothecarium to the Royal Quarter and back, sealed, every hour the city's awake, which is every hour. I don't open them, and I don't talk about them, and that's why I still have the job." },
+        { id = "h_default", key = true, text = "Anya Rince, and I carry papers from the Apothecarium to the Royal Quarter and back, sealed, every hour the city's awake, which is every hour. I don't open them, and I don't talk about them, and I intend to keep the job." },
       },
       again = {
         { id = "h_again", text = "We're nearly at the bridge, so ask while we walk." },

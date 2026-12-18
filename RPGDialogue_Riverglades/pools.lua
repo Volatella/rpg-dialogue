@@ -71,7 +71,7 @@ P:Pool {
     { id = "l_story", when = { metBefore = true }, text = "You're back! Tell me something from outside, anything at all; lie, if you have to." },
   },
   choices = {
-    { text = "Rest and trust the Sister. She knows best.", next = "END", reply = "You're right. She's never steered us wrong yet. I'll stay in this cot.", fx = { align = { light = 1 } } },
+    { text = "Rest and trust the Sister. She knows best.", next = "END", reply = "I suppose so. She's never steered us wrong yet. I'll stay in this cot.", fx = { align = { light = 1 } } },
     { text = "Get up as soon as you can. Your squad needs you.", next = "END", reply = "I want to, believe me. I'll try walking to the door tomorrow.", fx = { align = { light = -1 } } },
     { text = "Rest. I'll fetch you water.", next = "END", fx = { trait = { kind = 1 }, standing = { farholde = 1 } } },
     { text = "Get well.", next = "END" },

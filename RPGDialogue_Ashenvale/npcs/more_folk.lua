@@ -20,7 +20,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, thank the ancestors, you're the only one around here who's ever actually found those pages." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank the ancestors, it's you! You're the only one around here who's ever actually found those pages." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? Unless you've found more pages, I've no time to talk; the Lumber Camp's going to have my hide as it is." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") }, metBefore = true }, text = "Good, you're here. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
@@ -1847,7 +1847,7 @@ P:NPC {
     },
     xeng = {
       lines = {
-        { id = "xeng_default", text = "Sharp eyes! They're shredder blades, cut for the big goblin rigs, and that's why they cost what they cost. Some orc up the hill bought one of those machines in Ratchet and lost the manual, so I'm guessin' the blades are the least of that camp's troubles." },
+        { id = "xeng_default", text = "Sharp eyes! They're shredder blades, cut for the big goblin rigs, and you pay for every tooth on 'em, friend. Some orc up the hill bought one of those machines in Ratchet and lost the manual, so I'm guessin' the blades are the least of that camp's troubles." },
       },
       choices = {
         { text = "I heard about the manual. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2282,7 +2282,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune's light on you, friend. Breathe as you like today; I've put the dangerous powders away." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Breathe gently. Some powders travel on the air. Buy, and go." },
     { id = "g_hello", text = "Elune's light on you. Do come in, only breathe gently, for some of these powders travel on a sigh." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Did the last of it do what you hoped? I should like to hear." },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah, and welcome again. Did the last of it do what you hoped? I should like to hear." },
   },
 
   notice = {
@@ -2643,7 +2643,7 @@ P:NPC {
   },
 
   topics = {
-    sentinels = { { id = "tp_sentinels", text = "They hold the bridges in daylight. Someone has to hold what the daylight does not reach." } },
+    sentinels = { { id = "tp_sentinels", text = "They hold the bridges in daylight. The night was ours long before there were bridges, and we hold what the daylight does not reach." } },
     satyrs = { { id = "tp_satyrs", text = "Xavian's satyrs were our own people once, and they remember how we think. I would not send a novice among them." } },
     background = { { id = "tp_background", text = "I sell tools and supplies in Astranaar. Some of the supplies are for work that is not discussed at the inn." } },
     warsong = { { id = "tp_warsong", text = "They watch us from the eastern ridge and think we do not watch back. I am content to let them think it." } },
@@ -2804,7 +2804,7 @@ P:NPC {
       },
       choices = {
         { text = "The lake did that?", next = "w_worst2" },
-        { text = "That's alarming.", next = "BACK", reply = "It is. That's why I boil it twice now, and keep a grey patch of grass by the door to remind me." },
+        { text = "That's alarming.", next = "BACK", reply = "It is. I boil every drop twice now, and keep a grey patch of grass by the door to remind me." },
       },
     },
     w_worst2 = {
@@ -3001,7 +3001,7 @@ P:NPC {
   },
 
   topics = {
-    thrall = { { id = "tp_thrall", text = "The Warchief's put outposts on every coast, and somebody has to fly between them. I'd follow him further than this beach." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief's put outposts on every coast, and I've the steadiest wyvern on this coast to fly between them. I'd follow him further than this beach." } },
     darkspear = { { id = "tp_darkspear", text = "The trolls here are loud, loyal and afraid of nothing but their own spirits. I've come to like having them at my back." } },
     background = { { id = "tp_background", text = "I keep the wind riders at Zoram'gar. It's the worst roost in Kalimdor, and my beasts fly out of it anyway." } },
     blackfathom = { { id = "tp_blackfathom", text = "A hole in the coast north of here that the naga keep slipping into. My riders won't fly low over it, and I trust them." } },
@@ -3608,7 +3608,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend. Kneel down; I have a new herb to show you today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Kneel, if you want to learn. Otherwise, move along." },
     { id = "g_hello", text = "Well met. If you have come to learn herbs, kneel down here beside me. You will not learn them standing up." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and your knees are muddy, so you have been practising. Good." },
+    { id = "g_back", when = { metBefore = true }, text = "Muddy knees, I see, so you have been practising. Good." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "You have picked before, for I can smell briarthorn on your gloves. Show me what is in your pouch, and I shall tell you what you walked past." },
   },
 
@@ -3990,7 +3990,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend. Your companion trusts you; I can see it. Come, let me help." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Have you a companion? Then let it come forward. Not you." },
     { id = "g_hello", text = "Well met, and welcome to the Refuge. I work with hunters and their companions. Have you a beast with you, or are you only curious?" },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. And how is your companion? Let it come to me in its own time." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune keep you, and welcome. How is your companion? Let it come to me in its own time." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Ah, you've brought a companion. Then it is your friend that I should like to speak with. You may stand there and listen, if you like." },
   },
 
@@ -4952,7 +4952,7 @@ P:NPC {
     },
     torek2 = {
       lines = {
-        { id = "torek2_default", text = "Do not tell him so. He fought under Grom Hellscream, as I did, and he remembers the Warsong as they were, all fury. I remember what the fury cost us. He thinks that I am too careful. I think that he is alive because somebody has to be." },
+        { id = "torek2_default", text = "Do not tell him so. He fought under Grom Hellscream, as I did, and he remembers the Warsong as they were, all fury. I remember what the fury cost us. He thinks that I am too careful. I think that he is alive because I am careful for both of us." },
       },
       choices = {
         { text = "Fury wins battles. Torek has the right of it.", next = "BACK", reply = "It wins the first one. Ask Grom about the ones after that, if you can find him.", fx = { align = { order = -1 } } },
@@ -5137,7 +5137,7 @@ P:NPC {
         { id = "shrine2_default", text = "Faintly, and it is slower than it was. Something to the east troubles her, the cutting and the fire. And something to the south, where the satyrs are. Illiyana says that we should fight. I say that we should tend. I do not know which of us is right. What should you do?" },
       },
       choices = {
-        { text = "Tend. The forest needs healers more than warriors.", next = "BACK", reply = "That is what I feel. Somebody must still be here when the fighting is over.", fx = { align = { light = 1 } } },
+        { text = "Tend. The forest needs healers more than warriors.", next = "BACK", reply = "That is what I feel. When the fighting is over, I mean to still be here with my herbs and my needle.", fx = { align = { light = 1 } } },
         { text = "Fight. What isn't defended won't be left to tend.", next = "BACK", reply = "Illiyana will be so pleased with you. She has wanted an ally.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

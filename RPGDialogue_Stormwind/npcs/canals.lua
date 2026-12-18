@@ -107,7 +107,7 @@ P:NPC {
       lines = {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Renato will try to give you a free bottle, and I'll ask you, as someone sworn to honour, to pay for it anyway." },
         { id = "h_default", key = true,
-          text = "Suzetta Gallina. My brother Renato sells the wine in the square and hands out tickets for free bottles, Julia sells it at the counter and Roberto keeps the cellar, so somebody has to keep the books, and that's me." },
+          text = "Suzetta Gallina. My brother Renato sells the wine in the square and hands out tickets for free bottles, Julia sells it at the counter and Roberto keeps the cellar, so the books fall to me, since I'm the only one of us who can add." },
         { id = "h_ticket", tags = { "news" }, when = { questActive = TODO_QUEST("Wine Shop Advert") },
           text = "Renato's ticket, and that's the fourth today. Here's your bottle of the house red, and if you like it, come back and pay for one, because that's the part he always forgets." },
         { id = "h_ticket_done", when = { questDone = TODO_QUEST("Wine Shop Advert") },
@@ -187,7 +187,7 @@ P:NPC {
     priest = {
       lines = { { id = "p_default", text = "Then bless a bottle for me, if you're allowed. Renato would sell it for twice the price, which is exactly why I won't tell him." } },
       choices = {
-        { text = "Blessings aren't for selling.", next = "BACK", reply = "No, they aren't, and that's why I'll keep it on my own shelf. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Blessings aren't for selling.", next = "BACK", reply = "No, they aren't. I'll keep it on my own shelf, then. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Sell it. The Light won't mind the profit.", next = "BACK", reply = "Ha! You're worse than Renato. I'll keep the blessing and the profit both to myself.", fx = { align = { light = -1 } } },
       },
     },
@@ -399,7 +399,7 @@ P:NPC {
       lines = { { id = "w_default", text = "For the shops and the houses and that fool in the blue robe with all his brooms. Get the water, Emma, fetch the water, Emma, and without me that lot would forget what water's for." } },
       choices = {
         { text = "Who's the fool in the blue robe?", next = "water_robe" },
-        { text = "They ought to carry their own.", next = "BACK", reply = "They ought to, and they never will. That's why I've still got a job.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "They ought to carry their own.", next = "BACK", reply = "They ought to, and they never will, bless them. It keeps me in work.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Every street needs someone to do the work.", next = "BACK", reply = "And I'm the someone. Nobody thanks the bucket, dearie.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1158,7 +1158,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "That'd be the best thing ever, except Adam would say it wasn't real, because it didn't come out of the canal. I think I have to catch one myself, even if it takes all summer." } },
       choices = {
-        { text = "Catch it yourself, Billy. It'll mean more that way.", next = "BACK", reply = "You're right. I'll catch it myself, even if it takes me till I'm old.", fx = { align = { honor = 1 } } },
+        { text = "Catch it yourself, Billy. It'll mean more that way.", next = "BACK", reply = "Yeah, all right. I'll catch it myself, even if it takes me till I'm old.", fx = { align = { honor = 1 } } },
         { text = "A fish is a fish, so tell him you caught it.", next = "BACK", reply = "But he'd know! He always knows. I'll catch my own, thanks.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

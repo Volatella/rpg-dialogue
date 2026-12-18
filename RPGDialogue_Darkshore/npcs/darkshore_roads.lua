@@ -330,7 +330,7 @@ P:NPC {
     spirits_run = {
       lines = { { id = "sr_default", text = "A dead Sentinel guards nothing, {class}, and I've a road to watch. If you think yourself braver, the ruins are just east of here and they'll be glad of the company." } },
       choices = {
-        { text = "Courage means standing your ground.", next = "BACK", reply = "I will stand mine, but on this road and not in those ruins. Someone has to warn the travellers.", fx = { align = { honor = 1 } } },
+        { text = "Courage means standing your ground.", next = "BACK", reply = "I will stand mine, but on this road and not in those ruins. The travellers need warning, and I mean to give it.", fx = { align = { honor = 1 } } },
         { text = "You're right. Living to fight again is smarter.", next = "BACK", reply = "My sisters already have too many names to sing at the shrine. I am glad you understand.", fx = { align = { honor = -1 } } },
       },
     },
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "We needed them at Hyjal, and we'll need them again.", next = "BACK", reply = "Perhaps we will, and I'll fight beside them when we do. Needing a thing and admiring it are not the same, though.", fx = { align = { honor = 1 } } },
-        { text = "Let them come and go. Our memory outlasts their mistakes.", next = "BACK", reply = "Both our strength and our burden. Someone has to remember what they broke.", fx = { align = { honor = -1 } } },
+        { text = "Let them come and go. Our memory outlasts their mistakes.", next = "BACK", reply = "Both our strength and our burden. I will not let what they broke be forgotten while I live.", fx = { align = { honor = -1 } } },
         { text = "And the Highborne, Tysha? Were they children too?", next = "xnelf_high" },
       },
     },

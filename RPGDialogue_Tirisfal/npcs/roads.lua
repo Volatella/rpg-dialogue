@@ -638,7 +638,7 @@ P:NPC {
         { id = "xmage_default", text = "The good ones do, because the Society needs every clever mind it can find, and I'd like to be one of them. Johaan says I'm too eager, but a mage who can keep a steady flame under a still beats three junior apothecaries, two of whom have melted their own fingers." },
       },
       choices = {
-        { text = "The Dark Lady's work is worth the effort.", next = "BACK", reply = "I'm glad to hear someone say so who isn't wearing an apron. Steady flames, then.", fx = { align = { order = 1 } } },
+        { text = "The Dark Lady's work is worth the effort.", next = "BACK", reply = "It's nice to hear someone say so who isn't wearing an apron. Steady flames, then.", fx = { align = { order = 1 } } },
         { text = "I'll help, but the Society can't have my secrets.", next = "BACK", reply = "Between you and me, I'd keep a few secrets too. The Society has a long memory.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

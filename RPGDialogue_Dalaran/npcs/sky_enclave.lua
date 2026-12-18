@@ -439,7 +439,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else I can tell you? Winds be with you, whatever you need." },
-        { id = "h_again2", text = "I'm listening, though I'll keep sorting while you talk, if you don't mind." },
+        { id = "h_again2", text = "Go ahead, though I'll keep sorting while you talk, if you don't mind." },
         { id = "h_again3", text = "This wool won't grade itself, more's the pity. Ask." },
       },
       choices = {
@@ -530,7 +530,7 @@ P:NPC {
       },
       choices = {
         { text = "A city should show who keeps it. That's only right.", next = "BACK", reply = "You sound like the Kirin Tor's own clerks, and they mean no harm by it, but I'll keep a little sky colour in my stitching all the same.", fx = { align = { order = 1 } } },
-        { text = "Colour should belong to the wearer, not the council.", next = "BACK", reply = "I'm glad someone down here thinks so, because the High Order keeps sending back my samples with polite little notes about the right shade of violet.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Colour should belong to the wearer, not the council.", next = "BACK", reply = "How refreshing that someone down here thinks so, because the High Order keeps sending back my samples with polite little notes about the right shade of violet.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
     },
     stitch = {
       lines = {
-        { id = "st_default", text = "I'm afraid not, though it's kind of you to ask so nicely. The old patterns belong to the weavers who keep them, and I'd sooner give away my own cloak than one of their stitches." },
+        { id = "st_default", text = "Sadly, no, though it's kind of you to ask so nicely. The old patterns belong to the weavers who keep them, and I'd sooner give away my own cloak than one of their stitches." },
       },
       choices = {
         { text = "I understand. A craft is its keepers' to share.", next = "BACK", fx = { affinity = 1 } },
@@ -680,7 +680,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_alm_default", text = "It should, because Moonglade is home to every druid and Dalaran is home to nobody but mages, and only half of them. I go back when I can and sit by the lake and let Loganaar tell me I've city dust in my hair, and he's always right." } },
       choices = {
-        { text = "Then teach from Moonglade, Alfina, not from here.", next = "BACK", reply = "And leave the Skyborne's druids to learn from books in a tower? Someone has to carry the glade to them, and it seems it's me.", fx = { align = { order = 1 } } },
+        { text = "Then teach from Moonglade, Alfina, not from here.", next = "BACK", reply = "And leave the Skyborne's druids to learn from books in a tower? The glade must come to them, then, and my feet are the ones carrying it.", fx = { align = { order = 1 } } },
         { text = "Someone must bring the glade to the cities. I'm glad it's you.", next = "BACK", reply = "You're kind to say so, though the glade grumbles about the journey. So do my knees, on all those stairs.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "united" } } },
         { text = "Let's speak of something else, Alfina.", next = "BACK" },
       },
@@ -736,7 +736,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Someone has to remind these towers that there is soil underneath them. The Skyborne asked for a teacher, and few druids would agree to live inside a mage's city." },
+        { id = "wy_default", text = "These towers forget there is soil underneath them, and I mean to remind them daily. The Skyborne asked for a teacher, and few druids would agree to live inside a mage's city." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },

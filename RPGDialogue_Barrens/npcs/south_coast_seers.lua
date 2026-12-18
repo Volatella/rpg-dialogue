@@ -45,7 +45,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more on your mind? The tide has time, and so do I." },
-        { id = "h_again2", text = "I'm listening, and so is the sea." },
+        { id = "h_again2", text = "Speak freely. The sea is listening, and so am I." },
       },
       choices = {
         { text = "What does water teach a shaman?", next = "water" },

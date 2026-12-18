@@ -382,7 +382,7 @@ P:NPC {
     },
     name_lost = {
       lines = {
-        { id = "nl_default", text = "I lost more than I'd tell a stranger, and less than many. That's why I walk it every day; it's a good street for remembering and then getting on with things." },
+        { id = "nl_default", text = "I lost more than I'd tell a stranger, and less than many. I walk it every day; it's a good street for remembering and then getting on with things." },
       },
       choices = { { text = "Then I'll leave you to it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },

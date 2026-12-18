@@ -905,7 +905,7 @@ P:NPC {
     quarter2 = {
       lines = { { id = "q2_default", text = "They keep it themselves, which is tidier than a watch. Nobody steals from a neighbour here, because every neighbour knows three ways to make you regret it, and Jonathan Chambers on the canal would talk about it for a month besides." } },
       choices = {
-        { text = "The bag seller? He seems harmless.", next = "BACK", reply = "He is, and he's the only one. That's why everyone tells him things, and why I don't." },
+        { text = "The bag seller? He seems harmless.", next = "BACK", reply = "He is, and he's the only one. Everyone tells him things for it, and I tell him nothing." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -961,7 +961,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Good. I've a new crate of salt in. It's very good salt. It's salt." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Good. I've a new crate of salt in. It's very good salt. It's salt." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Thread's there, salt's there. Take what you need and leave the counter as you found it." },
     { id = "g_default", text = "Thread, salt, dye and handles. If you work leather, you'll need all of it sooner or later." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker. Coarse thread or fine? I've both, and the salt's fresh in." },
@@ -1263,7 +1263,7 @@ P:NPC {
       },
     },
     carry = {
-      lines = { { id = "ca_default", text = "Rogues carry lockpicks and other people's purses, apothecaries carry vials, and the newly risen carry everything they find, because they don't know yet what's worth keeping. That's why they come back to me." } },
+      lines = { { id = "ca_default", text = "Rogues carry lockpicks and other people's purses, apothecaries carry vials, and the newly risen carry everything they find, because they don't know yet what's worth keeping. They all come back to me in the end." } },
       choices = {
         { text = "And what do you carry?", next = "BACK", reply = "More bags, of course. You never know when someone will need one." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1637,7 +1637,7 @@ P:NPC {
       lines = { { id = "l2_default", text = "The Dark Lady says all of Lordaeron is ours, and the old titles mean nothing. Some of us find that harder to accept than others. What would you tell me, {class}?" } },
       choices = {
         { text = "She's right. The old titles died with the kingdom.", next = "BACK", reply = "So they did, and here I am selling caps. You needn't be so cheerful about it.", fx = { align = { order = 1 } } },
-        { text = "Keep your name. Nobody can take that.", next = "BACK", reply = "Quite right. Von Croy, capital V. Someone has to remember it.", fx = { align = { order = -1 } } },
+        { text = "Keep your name. Nobody can take that.", next = "BACK", reply = "Quite right. Von Croy, capital V. I shall spell it for anyone who asks.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1698,7 +1698,7 @@ P:NPC {
     sylvanas = { { id = "tp_syl", text = "Her Majesty was a general of Quel'Thalas and carries herself as one. I find it a great relief to be ruled by someone with posture." } },
     scarlet_crusade = { { id = "tp_sc", text = "Several of them were at school with my cousins, and they were tiresome then. Zeal has not improved them." } },
     advice = { { id = "tp_ad", text = "Stand up straight, pay your accounts, and never let them see you count your change." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's beneath my notice." } },
+    _none = { { id = "tp_none", text = "That, I'm pleased to say, is beneath my notice." } },
   },
 }
 
@@ -1800,7 +1800,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Oh, sorry, that was me, I leaned on one. Go on." },
       },
       choices = {
-        { text = "Test every wand before you sell it, scorches and all.", next = "BACK", reply = "That's why my coat looks like this. It's a merchant's honour.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Test every wand before you sell it, scorches and all.", next = "BACK", reply = "Hence the coat, scorches and all. It's a merchant's honour.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them untested. If one backfires, that's the buyer's lesson.", next = "BACK", reply = "Lessons like that end with customers who can't come back to complain.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the wands.", next = "BUSINESS" },
         { text = "You test them all yourself?", next = "test" },
@@ -2285,7 +2285,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Mail and plate are there. Don't ask me about the shiny ones; I don't sell for show." },
     { id = "g_default", text = "Mail and plate. If it's not heavy, it's not mine." },
     { id = "g_warrior", when = { class = { "WARRIOR", "PALADIN" } }, text = "A fighter. Good; you'll know what you're looking at." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and still in one piece. Then the last lot did its job." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. Then the last lot did its job." },
   },
 
   notice = {
@@ -4029,7 +4029,7 @@ P:NPC {
     },
   },
   topics = {
-    forsaken = { { id = "tp_fs", text = "We don't hunger, but we remember hungering, and I think that's why they still come to my table." } },
+    forsaken = { { id = "tp_fs", text = "We don't hunger, but we remember hungering, and they still come to my table to remember it." } },
     lordaeron = { { id = "tp_lord", text = "I kept a cookshop two streets from the palace gate. The street's still up there, and my chimney with it, for all I know." } },
     advice = { { id = "tp_ad", text = "Low heat and patience, dear. There's hardly a dish in the world that's improved by hurrying." } },
     thrall = { { id = "tp_thrall", text = "I've never met him, dear, but his orcs clean their plates and say thank you, and you can tell a great deal about a chief from that." } },

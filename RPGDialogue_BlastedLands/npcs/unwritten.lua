@@ -13,7 +13,7 @@ P:NPC {
     third = "{name} spoke with a soldier of Nethergarde Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the guard's glad to see you. Go on through; you've earned the right to skip my questions." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again; the whole guard says so. Go on through; you've earned the right to skip my questions." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt. I remember you, and I'll be keeping my hand on my sword until you're out of my sight." },
     { id = "g_default", text = "Halt, and state your business. Nethergarde doesn't get many visitors, and the ones we get are usually lost or mad." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the Keep, are you? Good to see a face that isn't red with dust or covered in scales." },
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "h_default", text = "We hold Nethergarde for the Alliance and the mages, and we keep watch on the Dark Portal in case anything ever tries to come through it again. Most days it's ogres and dust, and most nights it's worse." } },
       again = { { id = "h_again", text = "I'm due back on the wall soon, so be quick." } },
       choices = {
-        { text = "A soldier who deserts the Portal wall betrays everyone behind it.", next = "BACK", reply = "Aye, and every one of us knows it. That's why the wall still stands.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier who deserts the Portal wall betrays everyone behind it.", next = "BACK", reply = "Aye, and every one of us knows it. The wall's still standing, isn't it?", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Better a live deserter than a dead hero on that wall.", next = "BACK", reply = "Maybe, but if we all thought that, the orcs would be in Stormwind by now.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Could the Dark Portal ever open again?", next = "portal" },
         { text = "What's the worst of the Blasted Lands?", next = "worst" },
@@ -101,7 +101,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     posting = {
-      lines = { { id = "ps_default", text = "Hard duty, and every soldier here would tell you so, but somebody has to stand between the Portal and Stormwind. My father fought the Horde when they first came through, and I'd not see that happen again." } },
+      lines = { { id = "ps_default", text = "Hard duty, and every soldier here would tell you so. My father fought the Horde when they first came through, and I'd not see that happen again while I've a spear between the Portal and Stormwind." } },
       choices = {
         { text = "That's a duty worth any misery. Stormwind thanks you.", next = "BACK", reply = "Stormwind forgets us, mostly, but I'll take the thanks.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Guarding a dead gate is a waste of good soldiers.", next = "BACK", reply = "Go and explain that to the next demon that walks out of the Scar.", fx = { align = { order = -1 } } },
@@ -416,7 +416,7 @@ P:NPC {
       lines = { { id = "w9_book_d", text = "Prayers, of course, and between the pages, the names of every soldier I've lost here, written small so they'll all fit. Some nights I read the prayers, and some nights I only read the names, and I think the Light hears both." } },
       choices = {
         { text = "How many names are there?", next = "w9_book2" },
-        { text = "That's a heavy book.", next = "BACK", reply = "Heavy, and I carry it gladly. Someone has to remember them." },
+        { text = "That's a heavy book.", next = "BACK", reply = "Heavy, and I carry it gladly. Every name in it belonged to someone who stood on that wall." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -483,7 +483,7 @@ P:NPC {
     dark_portal = { { id = "tp_xdark_portal", text = "A wound in the world. I pray over it every night." } },
     cathedral_of_light = { { id = "tp_xcathedral_of_light", text = "Home, and a long way from this dust." } },
     background = { { id = "tp_bg", text = "I'm a cleric of the Church of the Holy Light, sent to tend the garrison at Nethergarde." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know, child. Ask the officers." } },
+    _none = { { id = "tp_none", text = "The Light hasn't shown me that, child. Ask the officers." } },
   },
 }
 
@@ -717,7 +717,7 @@ P:NPC {
       },
       choices = {
         { text = "Stay. The Keep needs your iron.", next = "BACK", reply = "Aye. The money would help, at least.", fx = { align = { order = 1 } } },
-        { text = "Go home. Family matters more.", next = "BACK", reply = "You're right. I'll tell the foreman in spring.", fx = { align = { order = -1 } } },
+        { text = "Go home. Family matters more.", next = "BACK", reply = "Aye, it does. I'll tell the foreman in spring.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -894,7 +894,7 @@ P:NPC {
     portal = {
       lines = { { id = "p_default", text = "Nothing, for now, but the Kirin Tor sent mages here to watch it all the same. The demons in the south of the Blasted Lands are proof enough that something stirs." } },
       choices = {
-        { text = "Then the keep must be held at all costs.", next = "BACK", reply = "Quite! That's why we work double shifts.", fx = { align = { honor = 1 } } },
+        { text = "Then the keep must be held at all costs.", next = "BACK", reply = "Quite! We're on double shifts, and the coffee is dreadful.", fx = { align = { honor = 1 } } },
         { text = "Sounds like a good place to leave quickly.", next = "BACK", reply = "Ha! I've thought the same, believe me.", fx = { align = { honor = -1 } } },
       },
     },

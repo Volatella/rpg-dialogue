@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "ha_default", text = "I hear the prince turned on us, and the order's scattered, and some of its best wear Scarlet now and burn villages. I'd rather have died in Darrowshire than lived to burn it." } },
       choices = {
-        { text = "The Crusade has lost its way. The Dawn keeps the true faith.", next = "BACK", reply = "I'm glad the Dawn still stands. Tell them a dead knight of Darrowshire blesses them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Crusade has lost its way. The Dawn keeps the true faith.", next = "BACK", reply = "Then the Dawn still stands, and that eases me. Tell them a dead knight of Darrowshire blesses them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Crusade is hard, but hard times need hard men.", next = "BACK", reply = "Hard men burned Darrowshire's neighbours on a rumour. I'll not call that faith.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },

@@ -215,8 +215,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and your wrist's perfectly level! You've been practising, I can tell, and it's an absolute delight to see." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Your wrist's dropped about three degrees, I'd say, and I'm not in the mood to correct it today." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at that, your wrist's perfectly level! You've been practising, I can tell, and it's an absolute delight to see." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmm. Your wrist's dropped about three degrees, I'd say, and I'm not in the mood to correct it today." },
     { id = "g_default", text = "Well, hello there! Come to learn something sharp, have you? Sharp, balanced and properly weighted, I hope, because I can tell a dagger's balance point by eye to the width of a hair." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Have you been practicing? I can always tell when someone hasn't, because the wrist drops about two degrees." },
   },
@@ -811,10 +811,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the bobber floated! I'm so relieved, and you're my very favourite test subject, I mean customer." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, the bobber floated! I'm so relieved, and you're my very favourite test subject, I mean customer." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. The bobber floated, I hope, and if it didn't, I'd rather you didn't tell me about it today." },
     { id = "g_default", text = "Rods, bait, lures and bobbers! Everything a fisherman needs, and some things they don't yet, because I invented them on Tuesday." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Did the bobber float? I've been worried about that bobber." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, hello! Did the bobber float? I've been worried about that bobber." },
   },
 
   notice = {

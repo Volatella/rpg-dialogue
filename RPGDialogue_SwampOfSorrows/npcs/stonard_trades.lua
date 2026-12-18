@@ -249,7 +249,7 @@ P:NPC {
       },
     },
     rt_po_mistake = {
-      lines = { { id = "rt_po_mistake_d", text = "Once, in the camps, when a guard mixed up a tonic and a rat bane because the labels had washed off in the rain. He lived, but only just, and he never trusted anything I handed him again. That's why I wax my labels now, and why I'll shout at you if you touch them." } },
+      lines = { { id = "rt_po_mistake_d", text = "Once, in the camps, when a guard mixed up a tonic and a rat bane because the labels had washed off in the rain. He lived, but only just, and he never trusted anything I handed him again. I wax my labels now, and I'll shout at you if you touch them." } },
       choices = {
         { text = "Then I'll keep my hands off the labels.", next = "BACK", reply = "Good. Your elbows too, while you're at it.", fx = { affinity = 1 } },
         { text = "Let's speak of something else.", next = "BACK" },
@@ -370,7 +370,7 @@ P:NPC {
       big = true,
       lines = { { id = "ro_default", text = "Rogvar is the finest alchemist in Stonard and the messiest, and he'll tell you the mess is where the discoveries live. I sweep up after him and say nothing, mostly, though I do keep a count of the scorch marks." } },
       choices = {
-        { text = "Discoveries need a little chaos. Let him work.", next = "BACK", reply = "Let him, I do, and I sweep. But somebody has to count what he's broken before it breaks someone.", fx = { align = { order = -1 } } },
+        { text = "Discoveries need a little chaos. Let him work.", next = "BACK", reply = "Let him, I do, and I sweep. But I count what he's broken before it breaks someone.", fx = { align = { order = -1 } } },
         { text = "Careful work saves lives. You're right to keep count.", next = "BACK", reply = "Someone agrees with me at last! Don't tell Rogvar, or he'll sulk in the fumes for a week.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

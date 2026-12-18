@@ -122,7 +122,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_aq20_default", text = "Quiet is not empty, and the Circle has learned that lesson in blood. Natalia went out toward those hives to understand them, and I have spent every day since wondering whether the thing you killed ever knew her name." } },
       choices = {
-        { text = "Grieve later, Commander. The hives must be burned while they're weak.", next = "BACK", reply = "You are right, and I know it, and still I find myself looking south every evening as if she might walk back over the dunes.", fx = { align = { order = 1 } } },
+        { text = "Grieve later, Commander. The hives must be burned while they're weak.", next = "BACK", reply = "That is the wiser course, and I know it, and still I find myself looking south every evening as if she might walk back over the dunes.", fx = { align = { order = 1 } } },
         { text = "Go and look for her. The Hold can spare you a day.", next = "BACK", reply = "The Hold can spare me, perhaps, but I am not sure I could bear what I might find, and so I stay and give orders instead.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "What drew your wife to the hives?", next = "xcl_aq202" },
       },
@@ -563,7 +563,7 @@ P:NPC {
       { id = "gt1", text = "That is not a matter I will speak of with one I scarcely know, and I ask that you not press me. Perhaps in time." },
       { id = "gt2", text = "Forgive me, but I keep that to myself, and to those who have earned this Hold's trust. You have not yet had the chance." },
     },
-    _none = { { id = "tp_none", text = "I'm afraid that's outside my reports. Larksbane or the Wildmanes might know, Elune willing." } },
+    _none = { { id = "tp_none", text = "That lies outside my reports. Larksbane or the Wildmanes might know, Elune willing." } },
     regard = {
       { id = "rg_1", text = "You are one of the few who come back from the desert still themselves, {name}, and I have learned to value that above any sword." },
       { id = "rg_2", text = "You listen when I speak of the hives, and you do not look away when I speak of my wife. Few in the Hold can manage both, and I am grateful for it." },
@@ -1354,14 +1354,14 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know what comes up the road and what doesn't make it. Pick something." } },
-    background = { { id = "tp_bg", text = "A windcaller of the Circle, sent here because someone has to count the grain, and I count better than most. My mother said the winds taught me patience and the Earth Mother taught me arithmetic." } },
+    background = { { id = "tp_bg", text = "A windcaller of the Circle, sent here to count the grain, since I count better than most. My mother said the winds taught me patience and the Earth Mother taught me arithmetic." } },
     advice = { { id = "tp_ad", text = "Carry twice the water you think you'll need, then carry a little more. The sand is no gentle plain, and the Earth Mother's rain rarely finds it." } },
     cenarion_circle = { { id = "tp_circle", text = "Tauren and night elves, druids all, and more of us in this fort than anywhere outside Moonglade. We argue about everything but the bugs." } },
     silithid = { { id = "tp_silithid", text = "Dangerous, but at least they're predictable, unlike the worms, which come up wherever the sand is softest." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "Every hive costs us a cart of oil, a dozen torches and two healers for a week. I keep the numbers, and the numbers say we can keep it up, as long as the supplies hold." } },
     cairne = { { id = "tp_cairne", text = "Cairne sent tauren to Silithus because the Circle asked, and because he knows that a swarm doesn't stop at a border. He is wiser than most kings." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother is sick here, I think, poisoned by something deep under the sand. We'll heal her one dune at a time." } },
-    emerald_dream = { { id = "tp_emerald_dream", text = "The Dream is the world as it should be, and Silithus looks nothing like it. That's why we're here." } },
+    emerald_dream = { { id = "tp_emerald_dream", text = "The Dream is the world as it should be, and Silithus looks nothing like it. We mean to narrow the gap, one grain of sand at a time." } },
     _none = { { id = "tp_none", text = "That's not on any manifest of mine. Ask the Commander, and walk with the Earth Mother while you do." } },
   },
 }
@@ -1648,7 +1648,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, dear! Your usual corner's free, and I've kept the bed away from the wind aired just for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. There's a bed if you need one, though I'm afraid it's not the one away from the wind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you've returned. There's a bed if you need one, though I'm afraid it's not the one away from the wind." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "A friend of the Hold always gets the bed away from the wind. I have kept it aired for you." },
     { id = "o_fan_distrust", when = { gossip = { topic = "fandral", stance = "distrust" } }, text = "The Commander mentioned you've no great love for the Arch Druid. Hush now, the sand has ears in a place like this, and some of them are Darnassian." },
@@ -2030,7 +2030,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Maybe, pal, if your healing's as good as everybody says. The druids here sang over him for an hour and he stopped twitching, but the venom's still in him, so I figure magic slows it and chemistry finishes it, and I'm the chemistry, at very reasonable rates." } },
       choices = {
-        { text = "Work with the druids. Noggle's life matters more than credit.", next = "BACK", reply = "You're right, pal, and I'll let them have the credit, as long as Noggle gets his leg back.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Work with the druids. Noggle's life matters more than credit.", next = "BACK", reply = "Yeah, yeah, you got me, pal, and I'll let them have the credit, as long as Noggle gets his leg back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep your own cure. The druids would only take the credit.", next = "BACK", reply = "They'd take the credit and charge me for it, pal, so I'll finish the cure myself and send them a thank-you card.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

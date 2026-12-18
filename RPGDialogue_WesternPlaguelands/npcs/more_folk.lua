@@ -612,7 +612,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The loaves are rising, dear." },
-        { id = "h_again2", text = "I'm listening, dear, though I'll keep on kneading while you talk." },
+        { id = "h_again2", text = "Go on, dear, though I'll keep on kneading while you talk." },
         { id = "h_again3", text = "Yes, dear? Mind the peel, it's hot." },
       },
       choices = {

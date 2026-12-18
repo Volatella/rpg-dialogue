@@ -112,7 +112,7 @@ P:NPC {
       },
     },
     snow = {
-      lines = { { id = "snow_default", text = "Someone must watch the mountain's gate. The plague came south with the refugees, hidden in grain and in coughs. Misty Pine is quiet, which is exactly what I pray for every morning." } },
+      lines = { { id = "snow_default", text = "This post is the mountain's gate, and I keep it. The plague came south with the refugees, hidden in grain and in coughs. Misty Pine is quiet, which is exactly what I pray for every morning." } },
       choices = {
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -514,7 +514,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "Onin MacHammar, and aye, I've heard what folk whisper about my complexion. I watch Gnomeregan for Ironforge, since somebody has to keep an eye on what crawls out of that hole." } },
+      lines = { { id = "h_default", text = "Onin MacHammar, and aye, I've heard what folk whisper about my complexion. I watch Gnomeregan for Ironforge, and I'd rather see what crawls out of that hole before the city does." } },
       again = { { id = "h_again", text = "Anythin' else, while I've got ye? I dinnae get many visitors who climb this high." }, { id = "h_again2", text = "Those gates aren't goin' anywhere, an' nor am I." } },
       choices = {
         { text = "What crawls out of Gnomeregan?", next = "gnomeregan" },
@@ -931,7 +931,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! I'm right glad, for every time ye come back I feel a bit braver about the Frostmane, honestly." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I thought ye were a troll for a moment, an' I'm no' sure I'm much happier now I see it's no'." },
     { id = "g_default", text = "Oh! I thought ye were a troll for a moment. Sorry, it's been a long watch." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Did ye see any Frostmane on the way?" },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! Did ye see any Frostmane on the way?" },
   },
   start = "hello",
   nodes = {
@@ -1133,7 +1133,7 @@ P:NPC {
       },
       choices = {
         { text = "Number twelve will be the one.", next = "BACK", reply = "I said that about six, but thank you.", fx = { affinity = 1 } },
-        { text = "Maybe the city's beyond saving.", next = "BACK", reply = "Maybe. But someone has to draw the filter, in case it isn't." },
+        { text = "Maybe the city's beyond saving.", next = "BACK", reply = "Maybe. I'll draw the filter all the same, in case it isn't." },
       },
     },
     q4_air2_g = {
@@ -1142,7 +1142,7 @@ P:NPC {
       },
       choices = {
         { text = "Number twelve will be the one.", next = "BACK", reply = "I said that about six, but thank you.", fx = { affinity = 1 } },
-        { text = "Maybe the city's beyond saving.", next = "BACK", reply = "Maybe. But someone has to draw the filter, in case it isn't." },
+        { text = "Maybe the city's beyond saving.", next = "BACK", reply = "Maybe. I'll draw the filter all the same, in case it isn't." },
       },
     },
     w2_dwarves = {
@@ -2142,7 +2142,7 @@ P:NPC {
     },
     xc_give = {
       lines = {
-        { id = "xcg_default", text = "Oh, it is, and somebody has to sell the things people give. I'd rather it be me than a goblin with a cart and no taste." },
+        { id = "xcg_default", text = "Oh, it is, and the things people give don't sell themselves. I'd rather it be me than a goblin with a cart and no taste." },
       },
       choices = {
         { text = "Gifts should come from the heart, not a shop.", next = "BACK", reply = "Then make your own. I'll be here when you run out of time.", fx = { align = { honor = 1 } } },
@@ -2644,7 +2644,7 @@ P:NPC {
         { id = "ykeeper_yhim_d", text = "He lived, and he is old now, older than any of you. He does not speak to me, for I remind him of that summer. Some say the past should be spoken of, so the young can learn. Others say leave the dead in peace." },
       },
       choices = {
-        { text = "Speak of it. The young must learn what it cost.", next = "BACK", reply = "You are right, I think. I will try to speak more, for your sake.", fx = { align = { light = 1 } } },
+        { text = "Speak of it. The young must learn what it cost.", next = "BACK", reply = "Perhaps you speak truly. I will try to speak more, for your sake.", fx = { align = { light = 1 } } },
         { text = "Let him keep his peace. Some memories should stay buried.", next = "BACK", reply = "Perhaps. I will not trouble him, then, though I would like to.", fx = { align = { light = -1 } } },
       },
     },
@@ -3193,7 +3193,7 @@ P:NPC {
         { id = "q4_fizzle2_l", text = "About right, dear, because it was my pie, and he ate the whole thing at his board while doing sums, and then entered it as a loss. I've forgiven him, for he's a lovely fellow, but I've started bringing two pies, and one of them is for him." },
       },
       choices = {
-        { text = "That's very kind of you.", next = "BACK", reply = "Somebody has to feed the people who forget to eat. It's what I do.", fx = { affinity = 1 } },
+        { text = "That's very kind of you.", next = "BACK", reply = "People forget to eat when they're busy, and I don't let them. It's what I do.", fx = { affinity = 1 } },
         { text = "I won't tell anyone.", next = "BACK", reply = "Oh, everyone knows. He's just the only one who thinks it's a secret." },
       },
     },
@@ -3569,7 +3569,7 @@ P:NPC {
       },
     },
     wars = {
-      lines = { { id = "wars_default", text = "The Second War, and the Third, and a few skirmishes that never got names. Every one of them was won by the side that was better supplied, and that's why I'm countin' bandages." } },
+      lines = { { id = "wars_default", text = "The Second War, and the Third, and a few skirmishes that never got names. Every one of them was won by the side that was better supplied, so I count bandages now, an' I count them twice." } },
       choices = {
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -4191,7 +4191,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "why_default", text = "I can't stop the wars, but I can stop some of the bleeding. The soldiers need a kind face when they come back broken, and somebody has to be it." } },
+      lines = { { id = "why_default", text = "I can't stop the wars, but I can stop some of the bleeding. The soldiers need a kind face when they come back broken, and mine has always been a kind face." } },
       choices = {
         { text = "That's a heavy burden.", next = "burden" },
         { text = "Back to what we were saying.", next = "BACK" },
@@ -4256,7 +4256,7 @@ P:NPC {
     stormwind = { { id = "ynurses_tp_stormwind", text = "Stormwind is home, though I've spent more years away from it than in it." } },
     andorhal = { { id = "ynurses_tp_andorhal", text = "Andorhal is gone now, I hear. I'd hoped never to hear its name again." } },
 
-    _none = { { id = "tp_none", text = "I'm afraid I don't know, dear. I only know bandages and the people who need them." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, dear. I only know bandages and the people who need them." } },
   },
 }
 
@@ -4518,7 +4518,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Huntress Swiftriver, and I collect spotted yellowtail for the army. A huntress gathering fish, I know, but war has made stranger tasks of better warriors than me." } },
-      again = { { id = "h_again", text = "Salted fish are patient, and so am I." }, { id = "h_again2", text = "I'm listening, which is more than the fish can say." } },
+      again = { { id = "h_again", text = "Salted fish are patient, and so am I." }, { id = "h_again2", text = "Speak, and I will hear you, which is more than the fish can do." } },
       choices = {
         { text = "Why fish for an army?", next = "why" },
         { text = "Where do yellowtail run?", next = "where" },
@@ -5657,7 +5657,7 @@ P:NPC {
         { text = "I'm a gnome too. Which sector were you?", next = "xe_gnome", when = { race = "Gnome" } },
         { text = "Where do you sleep these days?", next = "ybed" },
         { text = "Do you know the Tinker Town engineers?", next = "ytinker" },
-        { text = "Can a warrior help in the reclamation?", next = "BACK", when = { class = "WARRIOR" }, reply = "Help? You'd be indispensable! Somebody has to stand at the front while we fiddle with the valves." },
+        { text = "Can a warrior help in the reclamation?", next = "BACK", when = { class = "WARRIOR" }, reply = "Help? You'd be indispensable! We need someone big and sturdy at the front while we fiddle with the valves." },
         { text = "What's your contraption meant to do?", next = "w2_device" },
         { text = "What brings a gnome out into the snow to work?", next = "q4_snow" },
         { text = "What's the most useful thing you've built?", next = "q4_useful" },

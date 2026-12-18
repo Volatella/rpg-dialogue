@@ -563,7 +563,7 @@ P:NPC {
       lines = { { id = "pl_default", text = "Every morning, when I look down at Mulgore and see the herds moving. Some of the elders say the bluff made us forget how to wander, and I think on bad mornings they may be right." } },
       choices = {
         { text = "A home on the bluffs keeps the people safe.", next = "BACK", reply = "Safe, yes, and I'm grateful for it every winter when the wind comes off the plains. Still, safety and freedom don't always graze the same grass.", fx = { align = { order = 1 } } },
-        { text = "Then go wander. The beasts can come with you.", next = "BACK", reply = "Ha, the kodo would like that more than you know, and so might I. But somebody has to keep the stables, and the plains will still be there tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then go wander. The beasts can come with you.", next = "BACK", reply = "Ha, the kodo would like that more than you know, and so might I. But the stables won't muck themselves, and the plains will still be there tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

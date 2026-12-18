@@ -492,7 +492,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I've tried a little of most trades, and I'm best at none of them, which makes me a very good guide." } },
     advice = { { id = "tp_ad", text = "Pick a gathering trade and a making trade that feed each other. Your purse will thank you." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I only know about trades. Ask one of the grunts at the Den, they might know." } },
+    _none = { { id = "tp_none", text = "Sorry, friend, I only know about trades. Ask one of the grunts at the Den, they might know." } },
   },
 }
 
@@ -935,7 +935,7 @@ P:NPC {
     foolish = {
       big = true,
       lines = {
-        { id = "f_default", text = "Maybe it was, mon. But somebody has to go in first, and if everybody waits for a war party, the centaur ride on the valley while we're still counting spears." },
+        { id = "f_default", text = "Maybe it was, mon. But Pal'juh never been good at waitin', and if everybody waits for a war party, the centaur ride on the valley while we're still counting spears." },
       },
       choices = {
         { text = "You were brave. The Horde needs that.", next = "BACK", reply = "Brave, ya, and stupid too, but the Horde can use both. Thanks for coming after me, mon.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -1180,7 +1180,7 @@ P:NPC {
         { id = "f_default", text = "I found it in the scrub off the western road, torn up and too weak to stand, with whatever did it long gone. Most would have finished it, but I saw it bite at me with half its blood on the ground, and I knew it was worth keeping." },
       },
       choices = {
-        { text = "An injured creature deserves care.", next = "BACK", reply = "It does. Someone has to do it.", fx = { align = { light = 1 } } },
+        { text = "An injured creature deserves care.", next = "BACK", reply = "It does, and nobody's paying me for it, so don't go telling folk I'm soft.", fx = { align = { light = 1 } } },
         { text = "An injured beast should be put down.", next = "BACK", reply = "Not this one. Get away from it.", fx = { align = { light = -1 } } },
         { text = "You should have ended its pain.", next = "mercy" },
         { text = "It's lucky you found it.", next = "BACK", fx = { affinity = 1 } },
@@ -1371,7 +1371,7 @@ P:NPC {
         { id = "w_default", text = "An orc who isn't remembered dies twice, my grandfather said. We can't bring the bodies home, so a weapon on the wall says that they fought, and that the Horde hasn't forgotten them." },
       },
       choices = {
-        { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "That's why I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
+        { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "Aye. I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
         { text = "The dead don't care. Weapons belong in living hands.", next = "BACK", reply = "Maybe the dead don't, but the living do. A grunt sees his friend's blade on my wall and knows he won't be forgotten either.", fx = { align = { honor = -1 } } },
         { text = "Where will you hang them?", next = "wall" },
         { text = "Let me take this in another direction.", next = "BACK" },

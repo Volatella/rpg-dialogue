@@ -66,11 +66,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Make it quick and make it quiet." },
-        { id = "h_again2", text = "I'm listening, and I'm watching the wall." },
+        { id = "h_again2", text = "Talk away; I'm watching the wall." },
         { id = "h_again3", text = "Still here? Say it soft, then, there's a patrol due round the stable." },
       },
       choices = {
-        { text = "Answering to no one doesn't mean cheating everyone.", next = "BACK", reply = "No, it doesn't, and that's why folk still come all this way to me. A free trader keeps her word or starves.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Answering to no one doesn't mean cheating everyone.", next = "BACK", reply = "No, it doesn't, and folk still come all this way to me on the strength of it. A free trader keeps her word or starves.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "No banner means no rules. Take what the market gives you.", next = "BACK", reply = "That's how a lot of free traders talk, right up until nobody trusts them and they end up selling to ogres.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your leather.", next = "BUSINESS" },
         { text = "A shop in a Syndicate ruin? Isn't that mad?", next = "why" },
@@ -542,7 +542,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good evening. Sit by the lamp if you've come to learn, and otherwise stand still and don't fidget." },
     { id = "g_default", text = "Good evening. If you've come to learn, sit there, where the lamp is. If you've come to be mended, stand still." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "You sew. I can see it in how you looked at my bench before you looked at me. Sit, and show me a seam." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. The stitches held, I trust, or you'd have said so before your greeting." },
+    { id = "g_back", when = { metBefore = true }, text = "You return. The stitches held, I trust, or you'd have said so before your greeting." },
   },
 
   notice = {
@@ -692,7 +692,7 @@ P:NPC {
     },
   },
   topics = {
-    forsaken = { { id = "tp_fs", text = "We're hard on our clothes and can't feel them wearing. Somebody has to look us over, and at Tarren Mill it's me." } },
+    forsaken = { { id = "tp_fs", text = "We're hard on our clothes and can't feel them wearing. I look us over at Tarren Mill, since none of us would notice a sleeve hanging by a thread." } },
     sylvanas = { { id = "tp_syl", text = "I made a banner for her once, in the city. I'm told it hangs in the Royal Quarter, and I've never gone to check, in case it doesn't." } },
     advice = { { id = "tp_ad", text = "Mend it the day it tears. A small hole is a quarter hour, and a large one is a new garment." } },
     scourge = { { id = "tp_scourge", text = "They marched us in whatever we died in. I think of that whenever someone tells me a uniform is only cloth." } },
@@ -1265,7 +1265,7 @@ P:NPC {
       },
       choices = {
         { text = "Which farms are left?", next = "d2_count2" },
-        { text = "That's a grim thing to count.", next = "BACK", reply = "It's grimmer not to. Somebody has to say the number out loud." },
+        { text = "That's a grim thing to count.", next = "BACK", reply = "It's grimmer not to. I'd rather say the number out loud than let it go quiet." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1770,7 +1770,7 @@ P:NPC {
     },
     d2_raleigh2 = {
       lines = {
-        { id = "d2_raleigh2_1", text = "Every time, and I send him a jar of liniment for his knees every winter, unlabelled so he can pretend he doesn't know where it came from. He kneels on the chapel steps for half the night, and somebody has to look after the knees." },
+        { id = "d2_raleigh2_1", text = "Every time, and I send him a jar of liniment for his knees every winter, unlabelled so he can pretend he doesn't know where it came from. He kneels on the chapel steps for half the night, and the Light, I notice, does nothing for knees." },
       },
       choices = {
         { text = "A poisoner's charity.", next = "BACK", reply = "Call it a professional courtesy. He looks after my soul, and I look after his joints." },
@@ -2336,7 +2336,7 @@ P:NPC {
         { id = "hello_a3", text = "Aye?" },
       },
       choices = {
-        { text = "A poisoner should label every jar plain, so nobody gets the wrong one.", next = "BACK", reply = "Aye, that's why I label in my best hand. A mix-up in this cellar could be the last mix-up anyone makes.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A poisoner should label every jar plain, so nobody gets the wrong one.", next = "BACK", reply = "Aye, an' I label in my best hand. A mix-up in this cellar could be the last mix-up anyone makes.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Leave the labels off. Let the careless learn the hard way.", next = "BACK", reply = "Ha! They'd learn it once, {g:lad|lass}, an' then nae more. I'd rather keep my customers breathin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "You're cheerful, for a poisoner.", next = "jolly" },

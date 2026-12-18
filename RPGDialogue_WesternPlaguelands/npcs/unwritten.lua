@@ -398,7 +398,7 @@ P:NPC {
     circles = {
       lines = { { id = "c_default", text = "Orders are orders. And I can't seem to find the road out of town: every time I turn for the bridge, I find myself back at the gate." } },
       choices = {
-        { text = "Then keep riding. Someone has to guard this place.", next = "BACK", reply = "Aye. Someone has to.", fx = { align = { light = -1 } } },
+        { text = "Then keep riding. Someone has to guard this place.", next = "BACK", reply = "Aye. I've nowhere better to be.", fx = { align = { light = -1 } } },
         { text = "You should be at rest. I'll pray for you.", next = "BACK", reply = "Rest? That sounds... very fine, traveller. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1162,7 +1162,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Farmers and children and soldiers, that is what they were, not what the Scourge made them. The dead here were never honoured, only raised and made to walk, and someone must remember them as they were." } },
+      lines = { { id = "w_default", text = "Farmers and children and soldiers, that is what they were, not what the Scourge made them. The dead here were never honoured, only raised and made to walk, and I will not let that be the last thing said of them." } },
       choices = {
         { text = "Do the ancestors of the humans come too?", next = "humans" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1340,7 +1340,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "While I keep vigil, the necromancers cannot claim that every soul here belongs to them. Someone must remember the dead properly in a place that only uses them." } },
+      lines = { { id = "wh_default", text = "While I keep vigil, the necromancers cannot claim that every soul here belongs to them. I would have one voice in this place speak of the dead as people, not as tools." } },
       choices = {
         { text = "That is a noble vigil.", next = "BACK", reply = "Only a quiet one. But I am grateful you see it so.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },

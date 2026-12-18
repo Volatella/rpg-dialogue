@@ -1816,7 +1816,7 @@ P:NPC {
       choices = {
         { text = "A goat?", next = "guards_goat" },
         { text = "The guards are only doing their jobs.", next = "BACK", reply = "Aye, an' I dinnae fault them. I'll keep answerin' their questions wi' questions all the same, matey.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "Someone has to keep the guards on their toes.", next = "BACK", reply = "Har! Somebody does, matey, an' I'll take that job gladly, for nobody else in Ironforge wants it.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Someone has to keep the guards on their toes.", next = "BACK", reply = "Har! Aye, matey, an' I'll take that job gladly, for nobody else in Ironforge wants it.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     guards_goat = {

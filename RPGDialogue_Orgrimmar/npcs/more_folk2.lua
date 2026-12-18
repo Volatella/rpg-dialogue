@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The Bank of Orgrimmar, friend. Tell me what you need, and it's done." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The Bank of Orgrimmar. Tell me what you need. Then go." },
     { id = "g_default", text = "The Bank of Orgrimmar. Tell me what you need, and I'll see to it." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Your goods are as you left them; I looked this morning." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Your goods are as you left them; I looked this morning." },
     { id = "g_away", when = { away = 14 }, text = "It's been some weeks. Nothing has been touched, and I'd know if it had." },
   },
   notice = {
@@ -49,7 +49,7 @@ P:NPC {
       choices = { { text = "That's a hard kind of wisdom.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     so_watch = {
-      lines = { { id = "so_watch_l", text = "I do. Karus counts the coin and Koma talks to the customer, so somebody has to look at the customer's hands. A lie shows in the fingers before it shows in the face." } },
+      lines = { { id = "so_watch_l", text = "I do. Karus counts the coin and Koma talks to the customer, so I watch the customer's hands. A lie shows in the fingers before it shows in the face." } },
       choices = {
         { text = "What do my hands say?", next = "so_watch2" },
         { text = "You learned that at Hyjal, I'd guess.", next = "BACK", reply = "Not at Hyjal. I learned it in the camps, watching the guards decide which of us would eat." },
@@ -72,7 +72,7 @@ P:NPC {
       },
     },
     so_armory2 = {
-      lines = { { id = "so_armory2_l", text = "Night and day, and that's why it works. Sana won't move a copper on a price and Morgum won't stop haggling, so every customer finds one of them to their liking, and the shop never goes quiet." } },
+      lines = { { id = "so_armory2_l", text = "Night and day, and it works. Sana won't move a copper on a price and Morgum won't stop haggling, so every customer finds one of them to their liking, and the shop never goes quiet." } },
       choices = {
         { text = "A good balance.", next = "BACK" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -337,7 +337,7 @@ P:NPC {
   topics = {
     trade = { { id = "tp_trade", text = "Ore up, leather steady, cloth cheap this week. Ask me again tomorrow and it'll all be different." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The goblins run the houses that sell to anyone. Good luck to them. I'd not sleep, selling an axe to a dwarf." } },
-    internment = { { id = "tp_internment", text = "Nobody owned a thing, so nothing had a price. I think that's why I love this floor so much." } },
+    internment = { { id = "tp_internment", text = "Nobody owned a thing, so nothing had a price. Now I price everything on this floor, and I love every minute." } },
     thrall = { { id = "tp_thrall", text = "He's never bid here, more's the pity. Imagine the floor if he did!" } },
     advice = { { id = "tp_advice", text = "Never bid angry, friend. I've made a lot of copper off orcs who did." } },
     _none = { { id = "tp_none", text = "That's not come across my block, friend, so I couldn't put a price on it." } },
@@ -807,7 +807,7 @@ P:NPC {
     },
     students = {
       lines = {
-        { id = "students_default", text = "Funny. They're terrified of him and they tell me everything. I know who's behind on their work, who burned a blade and hid it, and who's sweet on whom. I never pass a word of it to Father, and that's why they keep telling me." },
+        { id = "students_default", text = "Funny. They're terrified of him and they tell me everything. I know who's behind on their work, who burned a blade and hid it, and who's sweet on whom. I never pass a word of it to Father, so they never stop talking." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -870,7 +870,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, my favorite customer! Bolts, powder, fuses, and for you, the good stuff!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey, a customer. Bolts, powder, fuses. Full price, for you." },
     { id = "g_default", text = "Hey, hey, a customer! Bolts, powder, fuses, you name it, pal, I got it, and if I don't got it I know a guy." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! That means it either worked or it blew up, and either way you need parts. Step right up." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who came crawling back! Either it worked or it blew up, and either way you need parts. Step right up." },
     { id = "g_eng", when = { profession = "Engineering" }, text = "An engineer, now we're talkin'. I'll tell ya right now, buy the good fuse. The cheap fuse is how I got this eyebrow." },
   },
   notice = {
@@ -1892,9 +1892,9 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "They say its mages made wands by the hundred, and wrote down how. I'd read every page, and I could do none of it." } },
     forsaken = { { id = "tp_forsaken", text = "Their casters handle a wand as if it were a pen. They're the only ones who look at the grain." } },
     burning_blade = { { id = "tp_burning_blade", text = "Certain warlocks buy two wands and pay for three, and ask me to forget them. I take the coin, and I remember." } },
-    thrall = { { id = "tp_thrall", text = "A shaman has no need of wands. I've sometimes thought that's why I trust him." } },
+    thrall = { { id = "tp_thrall", text = "A shaman has no need of wands. I find I trust a man who doesn't." } },
     advice = { { id = "tp_advice", text = "If a wand grows hot at the grip, put it down. The wood is telling you something the spell won't." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. I only watch, and nobody has shown me that." } },
+    _none = { { id = "tp_none", text = "No, I don't know that one. I only watch, and nobody has shown me that." } },
   },
 }
 
@@ -2086,7 +2086,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to Gotri's, friend! Sit and tell me where you've been. I always love your stories." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Gotri's. Buy something, if you like. I'll not ask where you've been." },
     { id = "g_default", text = "Welcome to Gotri's! Tell me, friend, where have you come from, and what did you carry it all in?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and you've been somewhere new since I saw you, because that's fresh mud on your pack and it's the wrong color for Durotar." },
+    { id = "g_back", when = { metBefore = true }, text = "Well now, you've been somewhere new since I saw you, because that's fresh mud on your pack and it's the wrong color for Durotar." },
     { id = "g_far", when = { minLevel = 40 }, text = "Now there's a pack that's been across the sea and back. Sit down a moment, and don't leave anything out." },
   },
   notice = {
@@ -2133,7 +2133,7 @@ P:NPC {
       },
     },
     go_far2 = {
-      lines = { { id = "go_far2_l", text = "I'm glad to hear it, because I half thought he'd made it up. I'd go, if the shop could spare me, but the shop never can, so I'll keep it in the book and let my customers go there for me." } },
+      lines = { { id = "go_far2_l", text = "Good, because I half thought he'd made it up. I'd go, if the shop could spare me, but the shop never can, so I'll keep it in the book and let my customers go there for me." } },
       choices = {
         { text = "I'll bring you a tale of it.", next = "BACK", reply = "Would you? Then I'll keep a fresh page for it, friend, and I'll not let anyone else write on it.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2196,7 +2196,7 @@ P:NPC {
       },
       choices = {
         { text = "Go. A real hill is worth more than a perfect dream.", next = "BACK", reply = "They all tell me that, with their boots still dusty. One spring I'll shut the door and do it. I've said so for six springs.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Stay. There's worth in being the one who keeps the door.", next = "BACK", reply = "Somebody must sell the packs, it's true. I'll tell myself that tonight, and I expect I'll very nearly believe it.", fx = { align = { order = 1 } } },
+        { text = "Stay. There's worth in being the one who keeps the door.", next = "BACK", reply = "The packs do need selling, it's true. I'll tell myself that tonight, and I expect I'll very nearly believe it.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2252,7 +2252,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Reagents, friend. Tell me the spell, and I'll make sure you have what you need." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Reagents. Tell me the spell, and I'll tell you the price, and that's the end of it." },
     { id = "g_default", text = "Reagents. Tell me the spell and I'll tell you what you need for it, and you can save us both the time of looking round." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, so you've run out again. Buy double this time, and spare your boots the walk." },
+    { id = "g_back", when = { metBefore = true }, text = "Out again, are we? Buy double this time, and spare your boots the walk." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "Totems on your belt, so you'll be after ankhs. They're in the jar on the left, and I'll not ask what you plan to die of." },
   },
   notice = {
@@ -2571,7 +2571,7 @@ P:NPC {
   topics = {
     trade = { { id = "tp_trade", text = "Flux is dear and thread is cheap, and vials go missing faster than I can stock them." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The goblins sell me dye and change the price while I'm reaching for my purse. I count my change twice with them." } },
-    internment = { { id = "tp_internment", text = "We made nothing there. I think that's why so many of us took up a craft the moment we could." } },
+    internment = { { id = "tp_internment", text = "We made nothing there, so the moment we could, half of us grabbed a tool and never put it down." } },
     thrall = { { id = "tp_thrall", text = "He taxes the store fairly, and his collector can count. I ask no more of a warchief." } },
     advice = { { id = "tp_advice", text = "Count what you use most, since that's what you'll run out of." } },
     _none = { { id = "tp_none", text = "I've no notion. If a crafter doesn't burn through it, it doesn't cross my half of the floor." } },
@@ -2740,7 +2740,7 @@ P:NPC {
   topics = {
     internment = { { id = "tp_internment", text = "An old orc gave me half his bread for a winter. I've been trying to pass it on ever since." } },
     trade = { { id = "tp_trade", text = "Bread and water sell every day of the year. I'll never be rich, and I'll never be idle." } },
-    thrall = { { id = "tp_thrall", text = "He came out of the same camps we did. I think that's why nobody goes hungry in his city if he can help it." } },
+    thrall = { { id = "tp_thrall", text = "He came out of the same camps we did, and he remembers the hunger. Nobody goes hungry in his city if he can help it." } },
     ratchet = { { id = "tp_ratchet", text = "The goblins send up lamp oil and sweets by wagon. They've never once given anything away, and I find that very strange." } },
     advice = { { id = "tp_advice", text = "Carry flint, friend. A sword won't warm you at night." } },
     _none = { { id = "tp_none", text = "I've not heard about that, friend. Sit a while, though, and someone who has may come in." } },

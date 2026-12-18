@@ -549,7 +549,7 @@ P:NPC {
       },
     },
     ycousin2 = {
-      lines = { { id = "yc2_default", text = "Either way, that's why I watch him so close. He's already lost one house, and I don't want him to lose anything else, even if it's only his fingers to the sawmill blade." } },
+      lines = { { id = "yc2_default", text = "Either way, I watch him close as a hawk. He's already lost one house, and I don't want him to lose anything else, even if it's only his fingers to the sawmill blade." } },
       choices = { { text = "He's lucky to have you. Something else.", next = "BACK" } },
     },
     yheal = {
@@ -638,7 +638,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I've been keeping watch, and I've a secret about the camp I'll only tell you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're not welcome in my camp, and I'm telling Marshal Haggard." },
     { id = "g_default", text = "Good day. If you've business in the camp, Marshal Haggard's house is the one with the porch, and I can show you." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, then. Nothing's got past me since you left, if you were wondering." },
+    { id = "g_back", when = { metBefore = true }, text = "Thought you'd turn up again. Nothing's got past me since you left, if you were wondering." },
   },
   notice = {
     { id = "n_guard", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },
@@ -647,10 +647,10 @@ P:NPC {
   start = "hello",
   nodes = {
     hello = {
-      lines = { { id = "h_default", text = "I'm Solomon, and I keep watch here. Nobody asked me to, but the guards are stretched thin and somebody has to mind the little ones." } },
+      lines = { { id = "h_default", text = "I'm Solomon, and I keep watch here. Nobody asked me to, but the guards are stretched thin and my sister's one of the little ones, so I mind the whole lot of them." } },
       again = {
         { id = "h_again", text = "Is there anything else? I'm on watch, but I can spare a moment." },
-        { id = "h_again2", text = "I'm listening, and watching the tree line too." },
+        { id = "h_again2", text = "Go on, I can hear you and watch the tree line both." },
       },
       choices = {
         { text = "What does your watch cover?", next = "watch" },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Warm your hands, friend, and sit a while. The fire is gladder for your company, and so am I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. The fire belongs to everyone, so warm your hands, but I'll not pretend I'm glad of your company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you've come again. The fire belongs to everyone, so warm your hands, but I'll not pretend I'm glad of your company." },
     { id = "g_fire", text = "Warm your hands, {class}. The fire belongs to everyone who passes, as the plains belong to every herd." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The fire is lit, and the ancestors can see their way home. Sit, if you like." },
     { id = "g_phial", when = { questActive = TODO_QUEST("The Sacred Flame") }, text = "Fill the dryad's phial at the moonwell by the Falfarren River, and be gentle with it. The water remembers how it was carried." },

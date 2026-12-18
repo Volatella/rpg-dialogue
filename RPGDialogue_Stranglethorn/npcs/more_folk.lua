@@ -1112,8 +1112,8 @@ P:NPC {
     third = "{name} met Brawn, the leatherworking trainer of Grom'gol Base Camp.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and your stitching is cleaner than before, which tells me you worked while you were gone. I will teach a student like that." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. Show me your hands, and then show yourself the door when we are done." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "So, you return, and your stitching is cleaner than before, which tells me you worked while you were gone. I will teach a student like that." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Show me your hands, and then show yourself the door when we are done." },
     { id = "g_default", text = "You come to learn, or to waste hide? Show me your hands, and I will know which." },
     { id = "g_2", when = { metBefore = true }, text = "You are back. Let me see your stitching before you say anything." },
     { id = "g_3", when = { faction = "Alliance" }, text = "Human lands end at our wall. I teach nothing to your side, and you would be wise to leave before I remember more." },
@@ -1502,8 +1502,8 @@ P:NPC {
     third = "{name} met McGavan of the Mithril Order in Booty Bay.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the hammer arm looks stronger. Good. The Order speaks well of you, and I'm glad to say so." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Show me your hands, and then tell me why I should waste my time on you again." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, and the hammer arm looks stronger. Good. The Order speaks well of you, and I'm glad to say so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again? Show me your hands, and then tell me why I should waste my time on you again." },
     { id = "g_default", text = "Good day. If you've come about the Order, show me your hands; if you haven't, the taverns are that way." },
     { id = "g_2", when = { metBefore = true }, text = "You're back. Has the hammer arm improved, or only the stories?" },
     { id = "g_3", when = { questActive = TODO_QUEST("The Mithril Order") }, text = "You have my word for Galvan. Go north, past the arena and the lake, and look for forge smoke south of the troll city's gates." },
@@ -1858,7 +1858,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_background", text = "Born on a Steamwheedle trawler, pal, and I was guttin' fish before I could count the profit on 'em. The Baron gave me the dock, and I gave him Sundays." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel sponsors the Extravaganza, friend, and the Cartel never sponsors a loss. Read into that what ya like." } },
-    bloodsail = { { id = "tp_bloodsail", text = "Pirates can fish in my contest same as anybody, if they can get to my dock before the bruisers get to them. That's why I stand out on the end of it." } },
+    bloodsail = { { id = "tp_bloodsail", text = "Pirates can fish in my contest same as anybody, if they can get to my dock before the bruisers get to them. I stand out on the end of it myself, to see who wins the race." } },
     advice = { { id = "tp_advice", text = "Scout the schools Saturday night, and fish the far ones first. Everybody runs to the near one." } },
     _none = { { id = "tp_none", text = "If it hasn't got fins, pal, I've got no patter for it." } },
   },

@@ -81,7 +81,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Nothing fancy, just a word for the folk who walked through the snow and didn't make it to a fire, because there are more of them than Kharanos likes to say. I'm not a praying man myself, but I'll sit quiet while you do it, and I'll mean it." } },
       choices = {
         { text = "Then I'll say them here, for every traveller this snow took.", next = "BACK", reply = "Then I'll bow my head with you, because the snow's taken more good folk than anyone writes down, and they deserve the words.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The cold isn't evil. Better to teach people how to survive it.", next = "BACK", reply = "You're right, and I teach whoever will listen, but there's room for both, and the ones who didn't learn in time still deserve a word.", fx = { align = { light = -1 } } },
+        { text = "The cold isn't evil. Better to teach people how to survive it.", next = "BACK", reply = "True enough, and I teach whoever will listen, but there's room for both, and the ones who didn't learn in time still deserve a word.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something warmer.", next = "BACK" },
       },
     },
@@ -715,7 +715,7 @@ P:NPC {
     },
     dw_trolls_hard = {
       lines = {
-        { id = "dwth_default", text = "Aye, they answer for it, an' that's why I'm sittin' out here in the cold countin' them. But mark this, {g:lad|lass}: a troll wi' a grievance fights harder than one without, so the more ye understand them, the fewer recruits I bury." },
+        { id = "dwth_default", text = "Aye, they answer for it, an' I'm sittin' out here in the cold countin' them for it. But mark this, {g:lad|lass}: a troll wi' a grievance fights harder than one without, so the more ye understand them, the fewer recruits I bury." },
       },
       choices = {
         { text = "Let me take this another way, Envoy.", next = "BACK" },
@@ -1539,7 +1539,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Too many, an' they come in wi' trogg bites an' frostbite an' worse, an' Maxan Anvol, the priest upstairs, does what he can between lessons. I keep the corner table free fer the worst of them, an' I keep the ale flowin', for that helps more than ye'd think." } },
       choices = {
         { text = "Then I'll take the corner table tonight and see to them.", next = "BACK", reply = "Bless ye. I'll bring ye a bowl o' stew while ye work; the worst o' them need a healer more than my ale.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Ale won't mend a trogg bite. They need a healer, not a mug.", next = "BACK", reply = "Aye, an' that's why I keep the corner table free, so a healer can find them, but the ale helps them sit still while ye work.", fx = { align = { light = -1 } } },
+        { text = "Ale won't mend a trogg bite. They need a healer, not a mug.", next = "BACK", reply = "Aye, an' the corner table's kept free for that, so a healer can find them, but the ale helps them sit still while ye work.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Belm.", next = "BACK" },
       },
     },

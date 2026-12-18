@@ -874,7 +874,7 @@ P:NPC {
     },
   },
   topics = {
-    internment = { { id = "tp_internment", text = "We all wore the same sacking in the camps, friend. I think that's why I love a shop where no two things on the wall match." } },
+    internment = { { id = "tp_internment", text = "We all wore the same sacking in the camps, friend, so give me a shop where no two things on the wall match." } },
     thrall = { { id = "tp_thrall", text = "The Warchief dresses for war and nothing else. A great orc, but between us, a wasted opportunity for a tailor." } },
     ratchet = { { id = "tp_ratchet", text = "The goblins bring dyes we can't make here, and they know it. I haggle with them the way you'd wrestle a crocolisk, carefully and for a long time." } },
     advice = { { id = "tp_ad", text = "Buy the plain one with the good seam. I'll deny I said it." } },
@@ -1282,7 +1282,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     troll = {
-      lines = { { id = "tl_default", text = "And that's why I like you all. The trolls in the Valley of Spirits send up for a basket every few days, and they send it back empty with a flower in it. I don't know what the flower means, and I've decided it's thanks." } },
+      lines = { { id = "tl_default", text = "And bless you all for it. The trolls in the Valley of Spirits send up for a basket every few days, and they send it back empty with a flower in it. I don't know what the flower means, and I've decided it's thanks." } },
       choices = { { text = "It's thanks. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     forsaken = {
@@ -1409,7 +1409,7 @@ P:NPC {
       },
     },
     rank = {
-      lines = { { id = "ra_default", text = "Earned before there was a hall to hang it in, too. A Stone Guard is no great rank beside the warlords whose weapons I keep, and I am content with that. Someone must stand still in this place while the others climb." } },
+      lines = { { id = "ra_default", text = "Earned before there was a hall to hang it in, too. A Stone Guard is no great rank beside the warlords whose weapons I keep, and I am content with that. I stand still in this place while the others climb, and the stillness suits me." } },
       choices = {
         { text = "Where did you earn it?", next = "rank2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1508,7 +1508,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Thunder Bluff is my home, and the Horde is my tribe, as much as any herd. Cairne sent braves to fight beside the orcs in Warsong Gulch and Alterac, and someone must keep the honors of those braves. I asked to be that one." } },
+      lines = { { id = "wh_default", text = "Thunder Bluff is my home, and the Horde is my tribe, as much as any herd. Cairne sent braves to fight beside the orcs in Warsong Gulch and Alterac, and I asked to keep the honors of those braves." } },
       choices = {
         { text = "Did you know the braves who went?", next = "why2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2366,7 +2366,7 @@ P:NPC {
       lines = { { id = "ta3_default", text = "I passed it to a quiet orc who drinks water in the corner and reports to Grommash Hold. I don't know his name, and he pays for the water. What's said over my bar stays here, unless it's the kind of thing that gets my customers killed." } },
       choices = {
         { text = "The city's safety comes before a drinker's secrets.", next = "BACK", reply = "That's where I draw it. Everything short of that, I've never heard and can't recall.", fx = { align = { order = 1 }, learn = { "burning_blade" } } },
-        { text = "A barkeep who tells tales loses his trade.", next = "BACK", reply = "He does, and that's why I tell exactly one kind. Don't give me cause to tell one about you.", fx = { align = { order = -1 }, learn = { "burning_blade" } } },
+        { text = "A barkeep who tells tales loses his trade.", next = "BACK", reply = "He does, so I tell exactly one kind. Don't give me cause to tell one about you.", fx = { align = { order = -1 }, learn = { "burning_blade" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2938,7 +2938,7 @@ P:NPC {
     burning_legion = { { id = "tp_legion", text = "I saw their lord fall at the World Tree, from a long way down the slope. It was the best thing I ever saw and I hope never to see its like." } },
     thrall = { { id = "tp_thrall", text = "He stood in the line with us, not behind it. That's all I need to know about a warchief." } },
     jaina = { { id = "tp_jaina", text = "The human sorceress. Her people held the ridge behind ours and died doing it. I don't like humans, and I'd not let anyone spit on her name." } },
-    internment = { { id = "tp_internment", text = "Five years behind a fence, the three of us. We'd nothing to put in a bank then, and I think that's why we guard this one so hard." } },
+    internment = { { id = "tp_internment", text = "Five years behind a fence, the three of us. We'd nothing to put in a bank then, and now we guard this one like wolves over a kill." } },
     advice = { { id = "tp_ad", text = "Put by one coin in ten, and keep one thing that isn't coin. You'll want both when you're old." } },
     _none = { { id = "tp_none", text = "That wasn't at Hyjal and it isn't in the vault, so I can't help you." } },
   },
@@ -4140,7 +4140,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I'm Ormok. Shenthul leads the Shattered Hand in this city, and Gest and I teach those he thinks are worth teaching. We make the kind of soldier nobody sings about, and that suits us." },
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Ormok. You carry the Hand's trade, so I'll speak plainly: I teach the knife, Gest teaches the patience, and Shenthul decides what you're for." },
-        { id = "h_loud", when = { class = { "WARRIOR", "PALADIN" } }, text = "I'm Ormok, and you clank. That's no insult; somebody has to stand in the open and be looked at while we work." },
+        { id = "h_loud", when = { class = { "WARRIOR", "PALADIN" } }, text = "I'm Ormok, and you clank. That's no insult; you stand in the open and get looked at while we work, and we're grateful." },
       },
       again = {
         { id = "h_again", text = "Keep your voice where it is, and tell me what else you came for." },
@@ -5013,7 +5013,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Grol'dar. I teach the binding of demons and the shaping of fel fire here, where the Warchief permits it and his spies can count us, and I've taught it in worse places and to worse ends." },
         { id = "h_lock", when = { class = "WARLOCK" }, text = "I am Grol'dar, and you've chosen the hardest road an orc's city can offer, so I'll give you the rule first. You command it, always, and the day you bargain with it you are finished." },
-        { id = "h_orc", when = { race = "Orc" }, text = "I am Grol'dar, and you're an orc, so you know what my kind did. I'll not ask you to forgive it, only to understand that somebody must know these arts when the demons come again." },
+        { id = "h_orc", when = { race = "Orc" }, text = "I am Grol'dar, and you're an orc, so you know what my kind did. I'll not ask you to forgive it, only to understand that these arts will be needed when the demons come again." },
         { id = "h_lock50", when = { class = "WARLOCK", minLevel = 50 }, text = "I am Grol'dar, and you've come far enough that I can teach you the thing I fear most in this craft. Sit, if your legs will let you, and we'll talk about the sky raining stone." },
       },
       again = {
@@ -5057,7 +5057,7 @@ P:NPC {
       big = true,
       narr = "He looks into the brazier, and the green in it climbs a little, as if it had been addressed.",
       lines = {
-        { id = "old3_default", text = "Still, and I'll tell you why. The Legion came back at Hyjal and it will come again, and the shaman can't bind a doomguard or read what's scratched on a summoning stone, so someone must know the enemy's own arts, and I'd rather it were an orc who has already paid for the knowledge." },
+        { id = "old3_default", text = "Still, and I'll tell you why. The Legion came back at Hyjal and it will come again, and the shaman can't bind a doomguard or read what's scratched on a summoning stone, so the Horde needs warlocks who know the enemy's own arts, and I'd rather it were an orc who has already paid for the knowledge." },
       },
       choices = {
         { text = "Then you serve the Horde. A hard duty, but a duty.", next = "BACK", reply = "I've never heard it called duty by anyone who didn't carry the fire. I'll remember that you said it.", fx = { align = { honor = 1 } } },
@@ -5364,7 +5364,7 @@ P:NPC {
     third = "{name} met Snang, a fussy young tailor who teaches beginners at Magar's Cloth Goods in Orgrimmar.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come here, let me see your seams. Ah, you've kept them straight, and that's more than most of my students manage." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's come back to me! Come here, let me see your seams. Ah, you've kept them straight, and that's more than most of my students manage." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another torn hem, I'd wager. Stand still if you want me to listen, because I've no patience for sloppy stitching today." },
     { id = "g_default", text = "Stand still a moment. You've a thread loose at the shoulder, and I'll not be able to listen to you until it's gone." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. You've torn that hem since I saw you. How do you people manage it?" },
@@ -5533,7 +5533,7 @@ P:NPC {
     third = "{name} met Kamari, a fierce leatherworker in Orgrimmar who hunts her own hides.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I can smell the wild on you. Good. Tell me what you've killed, and how clean you took the hide off." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I can smell the wild on you from the doorway. Good. Tell me what you've killed, and how clean you took the hide off." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Move. You're standing on my best kill, and I'm in no mood to ask you twice." },
     { id = "g_default", text = "You're standing on my best kill. I tracked that beast, brought it down and took the hide off it with my own knife, and I only wish the centaur came apart so cleanly." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Have you killed anything worth skinning since?" },
@@ -5594,7 +5594,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I'm Kamari. Karolek is master of this shop and I teach the ones who are starting. I'd sooner be out past the gate with a knife, but someone has to show these whelps which side of a hide is which." },
+        { id = "h_default", key = true, text = "I'm Kamari. Karolek is master of this shop and I teach the ones who are starting. I'd sooner be out past the gate with a knife, but Karolek asked, and I owe him more than one favour, so I show these whelps which side of a hide is which." },
         { id = "h_lw", when = { profession = "Leatherworking" }, text = "Kamari. You know the trade somewhat, so I'll speak plainly. Half of good leather is how the beast was killed, and nobody in a shop will tell you so." },
         { id = "h_ridge", tags = { "news" }, when = { questActive = TODO_QUEST("Beasts of Thunder Ridge") }, text = "You're bound for Thunder Ridge, then. The lizards there have hides like nothing else in Durotar, thick and still humming with the storm in them. Bring them back whole, and don't touch the horn." },
         { id = "h_hoof", when = { questDone = TODO_QUEST("Halikor's Hoof") }, text = "So you're the one who brought down Halikor. I've wanted that beast for two seasons. Next time you find something that size, you come and get me first." },
@@ -5684,7 +5684,7 @@ P:NPC {
   topics = {
     centaur = { { id = "tp_centaur", text = "They kill for the pleasure of it and leave the meat. I've no words for a hunter who wastes the kill." } },
     quilboar = { { id = "tp_quilboar", text = "Bristle and scar, and hardly worth the knife. Their hide makes poor leather and worse boots." } },
-    internment = { { id = "tp_internment", text = "They gave us nothing to do with our hands. I think that's why I can't sit idle now." } },
+    internment = { { id = "tp_internment", text = "They gave us nothing to do with our hands, and my hands haven't sat idle since." } },
     thrall = { { id = "tp_thrall", text = "He lets a huntress teach and a peon learn. I'd follow him for that alone." } },
     advice = { { id = "tp_advice", text = "Salt the hide before you sleep. Tomorrow is too late." } },
     _none = { { id = "tp_none", text = "I don't know it. If it has a hide, bring me the hide and I'll tell you something." } },

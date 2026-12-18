@@ -83,7 +83,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The owner claimed the slip was for forty gold, the beast declined to testify, and I've kept his account frozen ever since. I'm sure {pet} is far better behaved, but I'll have the Bruisers watch the door all the same, purely as a matter of policy." },
       },
       choices = {
-        { text = "Rules are rules, even for a beast. Your caution's fair.", next = "BACK", reply = "I'm glad you see it, friend, because the wolf's owner certainly doesn't, and he's been glaring at my counter for a month.", fx = { align = { order = 1 } } },
+        { text = "Rules are rules, even for a beast. Your caution's fair.", next = "BACK", reply = "Finally, someone who sees it, friend, because the wolf's owner certainly doesn't, and he's been glaring at my counter for a month.", fx = { align = { order = 1 } } },
         { text = "Freezing a man's gold over a wolf's lunch is petty.", next = "BACK", reply = "Petty, friend, is a word people use for rules they don't like, and the Cartel was built on exactly those rules.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. A banker should keep every secret, whoever's asking.", next = "BACK", reply = "You'd make a decent banker, friend, though you'd need to learn to smile while saying no to people.", fx = { align = { order = 1 } } },
-        { text = "In this town, secrets are for sale like anything else.", next = "BACK", reply = "Not in my vault, friend, and that's why my vault still has customers and the gossips at the inn don't.", fx = { align = { order = -1 } } },
+        { text = "In this town, secrets are for sale like anything else.", next = "BACK", reply = "Not in my vault, friend, which still has customers, while the gossips at the inn don't.", fx = { align = { order = -1 } } },
         { text = "That's all I wanted to know.", next = "BACK" },
       },
     },
@@ -818,7 +818,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It's food without a soul, friend, bread that nobody kneaded and water that never fell from the sky! Eat it if you must on the road, but in Gadgetzan you'll eat my chops like a civilised person, and you'll thank me for it." } },
       choices = {
-        { text = "Conjured food feeds the hungry. Nobody cares how it tastes.", next = "BACK", reply = "I care, friend, and so does every tongue in Gadgetzan, and that's why my tables are full and the mages eat alone.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Conjured food feeds the hungry. Nobody cares how it tastes.", next = "BACK", reply = "I care, friend, and so does every tongue in Gadgetzan, and my tables are full while the mages eat alone.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You're right. Real food deserves real effort.", next = "BACK", reply = "Now there's a customer with a palate, friend, so sit down and I'll show you exactly what effort tastes like.", fx = { align = { order = -1 } } },
         { text = "Let's change the subject.", next = "BACK" },
       },
@@ -1056,7 +1056,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "And a gun never runs out of whatever magic is, which I'll admit I don't understand and can't sell. Still, I've watched a mage freeze a Wastewander solid at fifty paces, and I'll allow that was a good shot, for something that wasn't a gun." } },
       choices = {
         { text = "Magic needs discipline. Guns are crude.", next = "BACK", reply = "Crude and dependable, pal, and you can take that to the bank, which I've done several times this month.", fx = { align = { order = 1 } } },
-        { text = "A gun's simpler. Anyone can use it.", next = "BACK", reply = "Exactly right, friend, and that's why I'll never go hungry, because anyone with a finger can pull a trigger.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A gun's simpler. Anyone can use it.", next = "BACK", reply = "Exactly right, friend, and I'll never go hungry while anyone with a finger can pull a trigger.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Never mind wands.", next = "BACK" },
       },
     },
@@ -1555,7 +1555,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Ya can't fight a danger ya don't understand, mon. The Atal'ai still worship the Soulflayer down in the Sunken Temple, and somebody has to know his ways, even if knowin' them keeps that somebody up at night." } },
+      lines = { { id = "xapala_default", text = "Ya can't fight a danger ya don't understand, mon. The Atal'ai still worship the Soulflayer down in the Sunken Temple, and Yeh'kinya studies his ways, even if knowin' them keeps an old troll up at night." } },
       choices = {
         { text = "Know your enemy. Your work is worth the risk.", next = "BACK", reply = "You understand it, mon, and dat's more than most of de young ones who come through dis town.", fx = { align = { light = 1 } } },
         { text = "Some knowledge corrupts. Leave Hakkar alone.", next = "BACK", reply = "Dat may be, mon, but somebody's got to keep an eye on him, and better Yeh'kinya than a fool with a dagger.", fx = { align = { light = -1 } } },

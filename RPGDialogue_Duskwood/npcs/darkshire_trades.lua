@@ -202,7 +202,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Nothing I sell, I'm sorry to say, though a shaman's lightning might keep the dead at bay a little longer." } },
       choices = {
-        { text = "A blade should be sold for what it is, not what it promises.", next = "BACK", reply = "That's why I tell every buyer no sword is enough for these woods. They buy one anyway, but at least they know.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A blade should be sold for what it is, not what it promises.", next = "BACK", reply = "I tell every buyer no sword is enough for these woods. They buy one anyway, but at least they know.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell them the blade's blessed; frightened folk pay more.", next = "BACK", reply = "Frightened folk who trust a lie end up in Tranquil Gardens. I'll not have their ghosts blaming my forge.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll fight with honest steel and lightning both.", next = "BACK", reply = "Both? You'll last longer than most, and I'll sell you the steel to do it with. The lightning's your business.", fx = { align = { honor = 1 } } },
         { text = "If nothing's ever enough, there's no point bothering.", next = "BACK", reply = "Then don't bother, and see how long you last. I'll keep selling to the ones who do.", fx = { align = { honor = -1 } } },

@@ -81,7 +81,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Keep walking while you ask; the plains reward the ones who keep moving." },
-        { id = "h_again2", text = "I'm listening, but I'm watching the brush too." },
+        { id = "h_again2", text = "Ask, then, though I'm watching the brush too." },
       },
       choices = {
         { text = "Who is Sharptusk Thornmantle?", next = "sharptusk" },

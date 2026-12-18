@@ -145,7 +145,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Kranal?", next = "BACK", fx = { learn = { "warsong" } } } },
     },
     brine = {
-      lines = { { id = "bn_default", text = "Does she now? Brine's a good shaman, and stubborn as a thunder lizard, and she's not wrong, exactly. But a Horde surrounded by centaur and quilboar and elves needs both, {class}, and someone has to teach the young ones how to burn without becoming what we were." } },
+      lines = { { id = "bn_default", text = "Does she now? Brine's a good shaman, and stubborn as a thunder lizard, and she's not wrong, exactly. But a Horde surrounded by centaur and quilboar and elves needs both, {class}, and I'd rather the young ones learn to burn from me than from some warlock in a cave." } },
       choices = {
         { text = "Then fire and water aren't truly enemies.", next = "brine2" },
         { text = "You two must argue often.", next = "brine2" },
@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "Some come back from the mountaintop burned and angry, and I sit them by this fire until the anger goes. A few never climb at all, and that's no shame, because the earth will still answer them. The fire only wants those it can trust." } },
       choices = {
         { text = "And the ones who want it too much?", next = "fail2" },
-        { text = "Fire trusting anyone sounds dangerous.", next = "BACK", reply = "Dangerous, yes, and that's why I choose my students carefully. Fire forgives nothing." },
+        { text = "Fire trusting anyone sounds dangerous.", next = "BACK", reply = "Dangerous, yes. I turn away nine students in ten. Fire forgives nothing." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

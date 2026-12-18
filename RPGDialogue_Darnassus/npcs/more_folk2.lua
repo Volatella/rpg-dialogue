@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it a while longer.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then I shall. The rule can be patient with me this once." },
-        { text = "A rule kept is a rule trusted.", next = "BACK", fx = { align = { order = 1 } }, reply = "You are right, and that is why it troubles me. I will send it on at the new moon." },
+        { text = "A rule kept is a rule trusted.", next = "BACK", fx = { align = { order = 1 } }, reply = "True, and that is why it troubles me. I will send it on at the new moon." },
         { text = "I hope she comes for it.", next = "BACK" },
       },
     },
@@ -1891,7 +1891,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend. A shield for you, the sturdiest I have." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Carry a shield. Buy one." },
     { id = "g_hello", text = "Well met. Bucklers, round shields and the tall kind. Whatever else you carry, carry one of these, and you will carry the rest for longer." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and the shield has new marks on it. Good. I had rather see them there than on you." },
+    { id = "g_back", when = { metBefore = true }, text = "Let me see. The shield has new marks on it. Good. I had rather see them there than on you." },
     { id = "g_war", when = { class = { "WARRIOR", "PALADIN" } }, text = "A shield-bearer. Turn it round and let me see the back, for that is where I learn how you use it." },
   },
 
@@ -2081,7 +2081,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. Where are you bound? I'll fit you perfectly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Where are you bound? How soon? Quickly." },
     { id = "g_hello", text = "Good day. Mail shirts, coifs and leggings. Where are you bound, and how soon? Those two things decide everything else." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Turn about. Yes, it has stretched at the shoulder, as I said that it would. Let me take a link out." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Turn about. Yes, it has stretched at the shoulder, as I said that it would. Let me take a link out." },
     { id = "g_hunter", when = { class = { "HUNTER", "WARRIOR" } }, text = "You will want mail, and you will want it to be quiet. I have both, though not always in the same shirt." },
   },
 
@@ -3133,7 +3133,7 @@ P:NPC {
     },
     food3 = {
       lines = {
-        { id = "food3_default", text = "Near Astranaar, and she will not leave. She says that somebody must stay with the trees. I send her spice and she sends me pears, by the hippogryph post. Each time the pears come I know that she was well four days ago. It is not much, and it is something." },
+        { id = "food3_default", text = "Near Astranaar, and she will not leave. She says the trees know her by now, and would miss her. I send her spice and she sends me pears, by the hippogryph post. Each time the pears come I know that she was well four days ago. It is not much, and it is something." },
       },
       choices = {
         { text = "May the pears keep coming. Something else.", next = "BACK", fx = { trait = { kind = 1 }, learn = { "warsong" } } },
@@ -3221,7 +3221,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. Speak plainly, and I'll give you the best." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Speak plainly. What do you need?" },
     { id = "g_hello", text = "Good day. Vials, flash powder and the usual preparations. Speak plainly about what you need. Nobody is listening down here who would mind." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. The last vial did what was asked of it, I take it, since here you stand." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, I see. The last vial did what was asked of it, I take it." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "One of Syurna's, or one of Erion's. It makes no difference to me. I supply both of them, and I tell neither what the other bought." },
   },
 
@@ -3297,7 +3297,7 @@ P:NPC {
     },
     come = {
       lines = {
-        { id = "come_default", text = "By way of the Sentinels. An army that fights from ambush has always used venom on its arrows, and somebody must prepare it. I did that for a long age. When the rogues were given these rooms, I came down with my shelves. It is the same work, with smaller blades." },
+        { id = "come_default", text = "By way of the Sentinels. An army that fights from ambush has always used venom on its arrows, and for a long age I was the one who brewed it. When the rogues were given these rooms, I came down with my shelves. It is the same work, with smaller blades." },
       },
       choices = {
         { text = "Does the work ever trouble you?", next = "come2" },

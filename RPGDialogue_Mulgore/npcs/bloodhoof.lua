@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "A shared forest is worth trying for, Baine.", next = "BACK",
-          reply = "I'm glad to hear it from someone who has walked further than I have. Hamuul says the elves count time in centuries, so perhaps we only need to start asking early.",
+          reply = "That means more from someone who has walked further than I have. Hamuul says the elves count time in centuries, so perhaps we only need to start asking early.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { night_elves = "mixed" } } },
         { text = "Wishes don't stop arrows, Baine.", next = "BACK",
           reply = "No, they don't, and I've helped pull enough arrows out of braves to know it. But a wish is where every treaty starts, and I would rather begin there than at the end of a spear.",
@@ -1150,7 +1150,7 @@ P:NPC {
     },
     hunter = {
       lines = {
-        { id = "hu_default", text = "That it's heavy at the front and drags its left hind a little, so it's been hurt before and it lived. A beast that has survived a hunter is a beast that's learned, and that's why I go slowly." },
+        { id = "hu_default", text = "That it's heavy at the front and drags its left hind a little, so it's been hurt before and it lived. A beast that has survived a hunter is a beast that's learned, so I go slowly." },
         { id = "hu_narache", when = { origin = "tauren_narache_hunter" },
           text = "Your mother or father hunted out of Narache, didn't they? Then you were raised on the same tracks I was. Look for where it drinks, and wait there; it's thirsty after a kill." },
       },
@@ -1374,7 +1374,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I'm sorry, my thoughts are with the water and the land that drinks it. Ask Baine." } },
+    _none = { { id = "tp_none", text = "Ah, my thoughts are with the water and the land that drinks it. Ask Baine." } },
     venture_company = { { id = "tp_venture", text = "They wanted to mine our mountains, and we said no, so they took the wells instead. That is how they listen." } },
     the_elements = { { id = "tp_the_elements", text = "The water spirits in the wells have gone quiet, and a quiet spirit is a sick one. Zarlman says they will speak again, and I want very much to believe him." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother's wells were sweet when we came to Mulgore, and they are bitter now. I walk to them every morning because I believe she will listen, if I keep asking." } },
@@ -1394,7 +1394,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, it's good to see you, friend; Kyle's been better behaved since you helped, at least for a day or two." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, friend! It's good to see you again; Kyle's been better behaved since you helped, at least for a day or two." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, unless you've seen Kyle, I'd best go on looking for him, because he's run off again." },
     { id = "g_kyle", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") } }, text = "Oh! Hello, traveler, you haven't seen a dog, have you? He's brown and scruffy, and he never sits still, and he stole a whole fish off Kauth's rack last week." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, metBefore = true }, text = "You're back! Have you seen any sign of him, any at all?" },
@@ -1809,7 +1809,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Old Zarlman blesses everything from the well to my stewpot, and I let him, because it only costs me a bowl. Mull won't touch the stew, but he says the fire burns cleaner since, and I'll take a compliment wherever I find one." } },
       choices = {
-        { text = "Old ways keep a village whole. I'm glad he blesses it.", next = "BACK", reply = "I'm glad of it too. Zarlman's blessings cost me a bowl, and they've never once let me down.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Old ways keep a village whole. I'm glad he blesses it.", next = "BACK", reply = "So am I. Zarlman's blessings cost me a bowl, and they've never once let me down.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A good fire needs good wood, not blessings.", next = "BACK", reply = "I chop it myself, thank you. But I'll take the blessings too, they don't weigh anything.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

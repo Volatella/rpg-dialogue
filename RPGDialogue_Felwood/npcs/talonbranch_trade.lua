@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right to hold on. This land is worth it.", next = "BACK", reply = "I'll keep holding as long as there's breath in me. My grandmother sold honey in this glade when it was green.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Darnassus has a point. Spend your lives where they count.", next = "BACK", reply = "I can't fault them, not really. But someone has to stay, or the forest will forget us entirely.", fx = { align = { honor = -1 } } },
+        { text = "Darnassus has a point. Spend your lives where they count.", next = "BACK", reply = "I can't fault them, not really. But my grandmother sleeps under these trees, and I won't leave her alone with the fel.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

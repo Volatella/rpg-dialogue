@@ -861,7 +861,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Sit down, if you like; I'm restringing, but I'd rather do it with you here than without." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you. Sit down, if you like; I'm restringing, but I'd rather do it with you here than without." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my camp. I'm busy restringing, so talk if you must, but I'm not much interested in listening." },
     { id = "g_bow", text = "Careful, I'm restringing. Talk if you like; I'll listen." },
   },
@@ -1138,7 +1138,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They fear anything they can't price or marry, so yes, I should think so. I left all that behind for the jungle, and I'd sooner trust someone who listens to the land than someone who owns it." } },
       choices = {
         { text = "I serve the Alliance, nobles and all.", next = "BACK", reply = "Better than they deserve, and I mean that kindly. Mind your back in their halls, all the same.", fx = { align = { order = 1 } } },
-        { text = "Let the nobles fear. The land doesn't answer to them.", next = "BACK", reply = "Not to them, no, and that's why I prefer it out here. The land answers only to rain and sun, and it never once asked me my rank.", fx = { align = { order = -1 } } },
+        { text = "Let the nobles fear. The land doesn't answer to them.", next = "BACK", reply = "Not to them, no, which suits me down to the ground. The land answers only to rain and sun, and it never once asked me my rank.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1263,7 +1263,7 @@ P:NPC {
     er_panther = {
       lines = { { id = "erp_default", text = "I've considered it, I'll admit, but a panther would know me for what I was the first night. A hunter's beast wants a master who keeps faith, and I broke faith with a whole House, so I hunt them and leave the keeping to better people than me." } },
       choices = {
-        { text = "You're harder on yourself than they'd be.", next = "BACK", reply = "Perhaps, but someone has to be, and the House certainly won't.", fx = { trait = { kind = 1 } } },
+        { text = "You're harder on yourself than they'd be.", next = "BACK", reply = "Perhaps. It's an old family habit, and the House never had it.", fx = { trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

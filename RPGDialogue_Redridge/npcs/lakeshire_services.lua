@@ -251,7 +251,7 @@ P:NPC {
 
     husband = {
       big = true,
-      lines = { { id = "hu_default", text = "He's a good man, steady as a post, and he stands on that bridge between the town and the gryphons all day, rain or shine. I tell him he should ask for a post inside the walls, but he says somebody has to stand there, so it might as well be him." } },
+      lines = { { id = "hu_default", text = "He's a good man, steady as a post, and he stands on that bridge between the town and the gryphons all day, rain or shine. I tell him he should ask for a post inside the walls, but he says the gryphons know his face, and he'll not have them fretting over a stranger's." } },
       choices = {
         { text = "He's right. Someone has to stand there.", next = "hu_more", fx = { align = { honor = 1 } }, reply = "So he tells me, dear, and I know he's right, but knowing it doesn't help me sleep." },
         { text = "He should look after himself first.", next = "hu_more", fx = { align = { honor = -1 } }, reply = "I've told him that a hundred times, and he only smiles and buckles his belt." },
@@ -336,7 +336,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Always carry spare flint. Fire's the best friend you have out there." } },
     blackrock = { { id = "tp_blackrock", text = "Since they dug in at Stonewatch, my bandage thread sells faster than I can order it." } },
     guard_ashlock = { { id = "tp_ashlock", text = "My husband, dear, on the bridge. If he looks cold, tell him to put his scarf on." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know, dear." } },
+    _none = { { id = "tp_none", text = "Oh, I wouldn't know, dear." } },
   },
 }
 

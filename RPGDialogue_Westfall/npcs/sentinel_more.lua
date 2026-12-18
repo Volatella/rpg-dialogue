@@ -337,7 +337,7 @@ P:NPC {
     },
     price = {
       big = true,
-      lines = { { id = "p_default", text = "Every other wagon never arrives, and someone has to pay for it. Christopher eats his losses and calls it kindness. I'd rather still be selling next year." } },
+      lines = { { id = "p_default", text = "Every other wagon never arrives, and the cost has to land somewhere. Christopher eats his losses and calls it kindness. I'd rather still be selling next year." } },
       choices = {
         { text = "Hard roads cost coin. Your price is fair.", next = "BACK", reply = "Glad somebody sees it. Christopher will learn eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Then I'll buy from Christopher and let him eat the loss.", next = "BACK", reply = "Then he'll go broke, and you'll be back here. Your choice.", fx = { align = { honor = -1 }, affinity = -1, trait = { greedy = 1 } } },

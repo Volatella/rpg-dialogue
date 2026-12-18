@@ -60,7 +60,7 @@ P:NPC {
           text = "You're brave to come this far, but you're not strong enough for what's inside. Please, go back and grow stronger, and then come and find me; I'll still be here." },
       },
       again = {
-        { id = "h_again", text = "I'm sorry, I keep looking at the tunnel. What were you saying?" },
+        { id = "h_again", text = "Forgive me, I keep looking at the tunnel. What were you saying?" },
         { id = "h_again2", text = "Talking helps; it keeps the whispers out." },
       },
       choices = {

@@ -208,7 +208,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I am Ollanus, and I sell the light goods in this armory: robes, wraps, padded vests and the like. Morgum and Soran laugh at it, but the far seers do not go to war in plate, and somebody must dress them." },
+        { id = "h_default", text = "I am Ollanus, and I sell the light goods in this armory: robes, wraps, padded vests and the like. Morgum and Soran laugh at it, but the far seers do not go to war in plate, and they pay me well to dress them." },
       },
       again = {
         { id = "h_again", text = "Is there more you would ask, {class}?" },
@@ -1272,7 +1272,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     fighter = {
-      lines = { { id = "f_default", text = "I was one, and I can still swing an axe if anyone is fool enough to come through that door meaning harm. But somebody has to raise the ones the fighting leaves behind, and I found I had the patience for it." } },
+      lines = { { id = "f_default", text = "I was one, and I can still swing an axe if anyone is fool enough to come through that door meaning harm. But the fighting leaves children behind, and I found I had more patience for them than for war." } },
       choices = {
         { text = "That takes more courage than battle.", next = "BACK", reply = "It takes more sleep than battle, {class}, and I get less of it. But I thank you." },
         { text = "I had something else on my mind.", next = "BACK" },

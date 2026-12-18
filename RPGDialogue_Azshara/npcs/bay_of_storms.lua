@@ -647,7 +647,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Ruins, bones and debts, mortal. The Highborne opened this land to demons ten thousand years ago, and something of that door still hangs open around Eldarath and the old palaces. Your spirits feel it as a wrongness and look away, while I look straight at it, and that is the whole difference between us." } },
       choices = {
         { text = "Then I'll look at it too, whatever my spirits prefer.", next = "BACK", reply = "Look carefully, then, shaman, and never alone. What hangs open there has eyes.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Spirits keep their distance for a reason. That's wisdom, not fear.", next = "BACK", reply = "Wisdom, perhaps, and I'll not mock it. But someone has to look, and I've been looking a long time.", fx = { align = { order = 1 } } },
+        { text = "Spirits keep their distance for a reason. That's wisdom, not fear.", next = "BACK", reply = "Wisdom, perhaps, and I'll not mock it. But I was born curious, and I've been looking a long time.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

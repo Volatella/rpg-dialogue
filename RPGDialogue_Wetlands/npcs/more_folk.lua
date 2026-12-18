@@ -1081,7 +1081,7 @@ P:NPC {
       big = true,
       lines = { { id = "sa_default", text = "Oh dear, when you put it like that. I suppose some of it might be salvage from a wreck, or worse than salvage. But a pattern isn't a jewel, it's knowledge, and it does no good at the bottom of a sea chest. Should I be asking, do you think?" } },
       choices = {
-        { text = "Ask. Goods without a story may be stolen.", next = "BACK", reply = "You're right, I know you're right. I'll ask the next one, and write the answer down, in case anybody comes looking.", fx = { align = { honor = 1 } } },
+        { text = "Ask. Goods without a story may be stolen.", next = "BACK", reply = "Oh, bother. I know it, I truly do. I'll ask the next one, and write the answer down, in case anybody comes looking.", fx = { align = { honor = 1 } } },
         { text = "Knowledge should be used. Sell them.", next = "BACK", reply = "I've told myself so! It's a relief to hear someone else say it, though I notice it's still me doing the selling.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1104,7 +1104,7 @@ P:NPC {
     menethil = { { id = "tp_men", text = "Wet, busy and full of people with torn clothes. Professionally speaking, it's perfect." } },
     gnomeregan = { { id = "tp_gnomer", text = "I was a seamstress there, in a workshop with proper lamps. I do miss the lamps." } },
     background = { { id = "tp_bg", text = "I sew, I sell, and I push a cart. It's a small business, and it's entirely mine." } },
-    _none = { { id = "tp_none", text = "I'm afraid I've no idea. If it can't be stitched or dyed, I probably wasn't paying attention." } },
+    _none = { { id = "tp_none", text = "Not the foggiest notion. If it can't be stitched or dyed, I probably wasn't paying attention." } },
   },
 }
 
@@ -1121,7 +1121,7 @@ P:NPC {
     third = "{name} met Fradd Swiftgear, a gnome who sells engineering supplies from a camp in the Wetlands.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've finally fixed the east bell, and you're the first person to test it, which I mean as a compliment." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Perfect timing! I've finally fixed the east bell, and you're the first person to test it, which I mean as a compliment." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in the middle of a calculation, so please be brief." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Oh! You set off the east bell. No harm done, I'm awake, I'm always awake. What can I get you?" },
     { id = "g_eng", when = { profession = "Engineering" }, text = "An engineer, at my camp! Sit, sit, there's tea, and I've a question about fuse cord I've been saving for someone qualified." },
@@ -1617,7 +1617,7 @@ P:NPC {
     third = "{name} met Naela Trance, a bowyer in Menethil Harbor.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and your bowstring looks dry. I'll take that as a sign you listened to me for once." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Let's see it. Your bowstring looks dry. I'll take that as a sign you listened to me for once." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy your strings and leave, and don't come back if the damp gets them." },
     { id = "g_hi", text = "Bows, arrows and dry strings, which in this town is the hard part. Come in out of the wet." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Tell me you unstrung it at night, and I'll believe you if you say it quickly." },
@@ -2085,7 +2085,7 @@ P:NPC {
     theramore = { { id = "tp_theramore", text = "Lady Proudmoore's mages come through on their way to Ironforge. They buy the best I have and never haggle, which tells you how Theramore is supplied." } },
     dewin = { { id = "tp_dewin", text = "Dewin Shimmerdawn sells alchemists their supplies, and we share a salt merchant. He is far calmer about the damp than I am." } },
     background = { { id = "tp_bg", text = "I was a clerk to a mage in Stormwind, and I learned what they run short of. It seemed wiser to sell it than to cast it." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. I'd hate to tell you wrong and send you into the marsh for nothing." } },
+    _none = { { id = "tp_none", text = "I couldn't say, and I'd hate to tell you wrong and send you into the marsh for nothing." } },
   },
 }
 
@@ -2960,7 +2960,7 @@ P:NPC {
       },
     },
     quiet = {
-      lines = { { id = "qu_default", text = "I chose it with care. Upstairs it's drills and wall duty and murlocs at low tide. Down here it's me and forty barrels, and none of the barrels has ever shouted at me. Somebody has to count the pork." } },
+      lines = { { id = "qu_default", text = "I chose it with care. Upstairs it's drills and wall duty and murlocs at low tide. Down here it's me and forty barrels, and none of the barrels has ever shouted at me. And the pork never complains when I count it." } },
       choices = {
         { text = "And do you count it?", next = "quiet_count" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -3021,7 +3021,7 @@ P:NPC {
     third = "{name} met Timothy Clark, a young man in Menethil Harbor who hopes to become a guard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've been practising with the shields every day, and I want to hear everything you've fought." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! I've been practising with the shields every day, and I want to hear everything you've fought." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've got duties to learn, so I can't stop and talk today." },
     { id = "g_hi", text = "Hello! Are you here to see Captain Stoutfist? I can tell you where he is, I always know where he is." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did you fight anything? You have to tell me, and don't leave out the bad parts." },
@@ -3123,7 +3123,7 @@ P:NPC {
       big = true,
       lines = { { id = "sp_default", text = "The captain says to wait another year and grow into the armour. But they're short on the wall right now, and I know the drills. I've thought about telling the sergeant I'm a year older than I am." } },
       choices = {
-        { text = "Don't. A guard's word has to be good.", next = "BACK", reply = "You're right. If I lied to get in, I'd know it every time I gave my oath. I'll wait.", fx = { align = { honor = 1 } } },
+        { text = "Don't. A guard's word has to be good.", next = "BACK", reply = "Aye, I suppose so. If I lied to get in, I'd know it every time I gave my oath. I'll wait.", fx = { align = { honor = 1 } } },
         { text = "Do it. The wall needs you now.", next = "BACK", reply = "Do you think so? I'll have to practise saying it without going red.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3326,6 +3326,6 @@ P:NPC {
     menethil = { { id = "tp_menethil", text = "It's damp and it smells of fish, and everyone knows everyone's business. Half the town has brought me soup since he left." } },
     excavation = { { id = "tp_dig", text = "I know only what the crew said: a dig, something old, and plants that had no business growing so tall. I wish I'd never heard of it." } },
     background = { { id = "tp_bg", text = "I'm an alchemist. I learned from my aunt in Southshore and came here when I married." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. My mind's been on one thing only, lately." } },
+    _none = { { id = "tp_none", text = "That I can't tell you. My mind's been on one thing only, lately." } },
   },
 }

@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep greeting him, then.", next = "BACK", reply = "I will, every week, until one of us gives up, an' it'll no' be me." },
-        { text = "That's a heavy thing to carry.", next = "BACK", reply = "Aye, it is, an' that's why I'll no' make him carry it in silence." },
+        { text = "That's a heavy thing to carry.", next = "BACK", reply = "Aye, it is, an' he'll no' carry it in silence while I'm about." },
       },
     },
     q4_next = {
@@ -584,7 +584,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep the festival at the gates each year. Somebody must set the table an' mind the fireworks, an' I've the patience fer both." } },
+    background = { { id = "tp_bg", text = "I keep the festival at the gates each year. I set the table an' mind the fireworks, an' I've the patience fer both." } },
     scourge = { { id = "tp_sc", text = "The dead hold Lordaeron, an' Uther's Tomb sits in the middle o' them. It hasnae stopped folk goin' tae pay their respects." } },
     _none = { { id = "tp_none", text = "I couldnae say, friend, I only know the festival an' who it's fer. Have a bite an' ask inside the gates." } },
   },

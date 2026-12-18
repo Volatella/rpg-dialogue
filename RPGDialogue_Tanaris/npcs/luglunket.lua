@@ -137,7 +137,7 @@ P:NPC {
       choices = { { text = "She's very beautiful, Luglunket.", next = "BACK", fx = { affinity = 2 } } },
     },
     share = {
-      lines = { { id = "sh_default", text = "Shared? It is shared, friend, at very reasonable rates! Somebody has to pay for the pumps, and if it isn't the customers, it's the pumps that go without, and then everyone does." } },
+      lines = { { id = "sh_default", text = "Shared? It is shared, friend, at very reasonable rates! Pumps don't run on goodwill, and if it isn't the customers paying, it's the pumps that go without, and then everyone does." } },
       choices = { { text = "I suppose that's one way to see it.", next = "BACK" } },
     },
   },

@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Shen'dralas |cff8a8a8a1.24.0|r
+## Title: RPG Dialogue: Shen'dralas |cff8a8a8a1.25.0|r
 ## Notes: Shen'dralas, between Desolace, Feralas and Mulgore: Highborne ruins, Magram centaur and Bristleback quilboar.
 ## Author: RPG Dialogue
-## Version: 1.24.0
+## Version: 1.25.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.shendralas

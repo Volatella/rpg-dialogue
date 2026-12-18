@@ -91,7 +91,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "No, but I've been asked, and I said no, because I'll not have my iron used to hold something that ought to be dead. Looking at that thing beside you now, I'm surer of it, because no cage of mine would hold those eyes, and I'd not want to be the smith who tried." },
       },
       choices = {
-        { text = "Your iron should stay clean, Godric. You're right to refuse.", next = "BACK", reply = "I'm glad somebody agrees, and gladder it's one of your sort. Bring me a lock to mend any day you like, but never a cage.", fx = { align = { light = 1 } } },
+        { text = "Your iron should stay clean, Godric. You're right to refuse.", next = "BACK", reply = "Good to hear somebody agrees, and better still that it's one of your sort. Bring me a lock to mend any day you like, but never a cage.", fx = { align = { light = 1 } } },
         { text = "A good cage keeps everyone safer. You should reconsider.", next = "BACK", reply = "Safer for whom, I'd ask, and I'll not lose sleep over the answer. Find yourself another smith, because my iron stays honest.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -356,7 +356,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I came to the Abbey to pray and stayed to sew. The Light needs both, I think." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's beyond my needle, friend." } },
+    _none = { { id = "tp_none", text = "That's past the reach of my needle, friend." } },
     holy_light = { { id = "tp_holy_light", text = "I came here to serve the Light, and it turned out the Light wanted robes. I sew a small prayer into every seam, and some days the robes hold up better than I do." } },
     brotherhood_northshire = { { id = "tp_brotherhood_northshire", text = "The Brotherhood took me in when I came with nothing but a needle and good intentions. They gave me a room and a stack of torn robes, and I've never been happier." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire's costumes have stitches I'd love to study, so bright and so fine. Brother Paxton calls it vanity and I call it craft, and we both pray on it." } },
@@ -572,7 +572,7 @@ P:NPC {
       choices = {
         { text = "Every fallen novice deserves the Light's healing, whatever their mistakes.", next = "BACK", reply = "Every one, and I'll be there for them. The Light doesn't count mistakes the way we do.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "Some of these novices are too careless to deserve healing.", next = "BACK", reply = "Careful, friend. I once healed a careless novice who later saved my life.", fx = { align = { light = -1 } } }, -- dp_stance
-        { text = "The Light's mercy is for all. I believe that, Brother.", next = "BACK", reply = "I'm glad to hear it, and gladder to hear it from someone who walks with the spirits. Come and see me if you're hurt, whatever you believe.", fx = { align = { light = 1 } } },
+        { text = "The Light's mercy is for all. I believe that, Brother.", next = "BACK", reply = "Light bless you for it, and more so for saying it as one who walks with the spirits. Come and see me if you're hurt, whatever you believe.", fx = { align = { light = 1 } } },
         { text = "The Light should save its mercy for the faithful.", next = "BACK", reply = "I can't believe that, I'm afraid, and I'll not pretend to. A wound is a wound, and I've never once asked a bleeding man what he prays to.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -717,6 +717,6 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "The Light asks very little of us, child, only everything, and it's patient while we work our way up to it. I've been working my way up for thirty years." } },
     brotherhood_northshire = { { id = "tp_brotherhood_northshire", text = "Archbishop Faol founded the Brotherhood to keep the Abbey and its books and to train the Light's servants. I'd add that it now exists to keep my assistant Daniel from losing those books, but that's a newer duty." } },
     scourge = { { id = "tp_scourge", text = "We pray for Lordaeron every evening, child, for the dead and for those who aren't allowed to rest. I've found the second prayer much harder to say." } },
-    scholomance = { { id = "tp_scholomance", text = "There are books in our sealed wing that the Scholomance would kill for, and I mean that plainly. That's why I keep the key, and why I don't lend it to Daniel." } },
+    scholomance = { { id = "tp_scholomance", text = "There are books in our sealed wing that the Scholomance would kill for, and I mean that plainly. So I keep the key on my own belt, and I don't lend it to Daniel, however nicely he asks." } },
   },
 }

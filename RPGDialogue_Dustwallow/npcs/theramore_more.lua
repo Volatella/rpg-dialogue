@@ -309,7 +309,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Nobody, if I can help it, though the boats come late and the marsh only gives so much. The refugees from Lordaeron eat first in my kitchen, and the officers grumble about it, but they grumble about everything, so I don't mind." } },
       choices = {
-        { text = "Feeding the refugees first is right.", next = "BACK", reply = "I'm glad to hear someone say so. The officers can grumble all they like.", fx = { align = { light = 1 } } },
+        { text = "Feeding the refugees first is right.", next = "BACK", reply = "Thank you for saying so. The officers can grumble all they like.", fx = { align = { light = 1 } } },
         { text = "Officers keep this city safe. They should eat first.", next = "BACK", reply = "They eat well enough, believe me. But the refugees came with nothing, and they'll eat first while I hold the ladle.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

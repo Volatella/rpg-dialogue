@@ -269,7 +269,7 @@ P:NPC {
     },
 
     sage = {
-      lines = { { id = "sg_default", text = "Listens, mostly, and reads what other people would rather nobody read. The druids on Elder Rise keep the old ways and the shaman keep the spirits, and someone has to keep track of the world that's changing around both of them." } },
+      lines = { { id = "sg_default", text = "Listens, mostly, and reads what other people would rather nobody read. The druids on Elder Rise keep the old ways and the shaman keep the spirits, and the world changing around both of them is mine to watch." } },
       choices = {
         { text = "That must be why the council distrusts you.", next = "sage_council" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -428,7 +428,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! Sit, friend, and tell me how my brother is doing; I'd ask him myself, but he never says." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Mind the feathers on the mat, because I've already sorted them twice, and I'm not doing it again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the feathers on the mat, because I've already sorted them twice, and I'm not doing it again." },
     { id = "g_hi", text = "Mind the feathers on the mat, friend. They're sorted for the ancestors, though I know it doesn't look it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. Sit, and tell me if the harpies are still screaming on the cliffs north of the Bluff." },
     { id = "g_active", when = { questActive = TODO_QUEST("Preparation for Ceremony") }, text = "Azure feathers and bronze ones, six of each. The Windfury keep the best of them, so you'll have to take them from the harpies themselves." },
@@ -512,7 +512,7 @@ P:NPC {
     windfury_ruul = {
       lines = { { id = "windfury_ruul_d", text = "He does, and most of them come back. The ones who do not, I prepare for the ceremony of the dead, and that is the hardest part of my work, for they are always so young." } },
       choices = {
-        { text = "That's a heavy burden.", next = "BACK", reply = "Someone must carry it. I am glad it is me, and not a stranger." },
+        { text = "That's a heavy burden.", next = "BACK", reply = "The wind gave it to me, and I do not argue with the wind. I am glad it is me, and not a stranger." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -741,7 +741,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Show me your hands, friend, and I'll bet they've been working; you've a leatherworker's patience, I always said so." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met again! Show me your hands, friend, and I'll bet they've been working; you've a leatherworker's patience, I always said so." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, careful. Step over the hides, and mind where your hooves go this time; the kodo who gave them deserve better." },
     { id = "g_hi", text = "Come in, come in, and step over the hides. They're drying, and the kodo who gave them deserve better than a careless hoof." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome. Let me see your hands, and I'll tell you whether you've been working." },

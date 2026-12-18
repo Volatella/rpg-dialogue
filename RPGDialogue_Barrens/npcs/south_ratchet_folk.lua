@@ -104,7 +104,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "wt_default", text = "The Legion's servants are still loose in this world, whatever the paladins would like to believe, and someone ought to understand them better than they understand themselves. That's my justification. I've had a long time to polish it." },
-        { id = "wt_paladin", when = { class = "PALADIN" }, text = "The Legion's servants are still loose in this world, and your order would rather burn them than understand them. Somebody has to do the understanding. It was never going to be the Silver Hand." },
+        { id = "wt_paladin", when = { class = "PALADIN" }, text = "The Legion's servants are still loose in this world, and your order would rather burn them than understand them. I chose to understand them, and I stopped asking permission long ago. It was never going to be the Silver Hand." },
       },
       choices = {
         { text = "Some knowledge should stay unlearned, Strahad.", next = "BACK", reply = "Some should, and I've buried a few things myself that I wish I hadn't learned. But ignorance has never once stopped a demon at the door, and I'd rather know its name.", fx = { align = { light = 1 } } },

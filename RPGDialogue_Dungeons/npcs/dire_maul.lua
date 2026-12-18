@@ -155,7 +155,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "st_default", text = "Have you ever seen a library with no keeper? It becomes a ruin with paper in it. Someone must remember where each book belongs, and why it was written, and who was foolish enough to ignore it." } },
+      lines = { { id = "st_default", text = "Have you ever seen a library with no keeper? It becomes a ruin with paper in it. I remember where each book belongs, and why it was written, and who was foolish enough to ignore it." } },
       choices = {
         { text = "Then I'll help free the city from Immol'thar.", next = "BACK", reply = "Freeing it would end the prince's hold, and perhaps my watch with it. Do it anyway. I have kept these shelves long enough to want rest.", fx = { align = { light = 1 } } },
         { text = "The prince's power could serve better hands.", next = "BACK", reply = "The prince said exactly that before he bound the demon. I would think carefully about whose hands you mean.", fx = { align = { light = -1 } } },
@@ -1552,7 +1552,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Better an elder than the ogres. The Highborne of this city were ancestors too, foolish and proud as they were, and someone must remember them." } },
+      lines = { { id = "w_default", text = "Better an elder than the ogres. The Highborne of this city were ancestors too, foolish and proud as they were, and I will not let their names go to the ogres too." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     coin = {

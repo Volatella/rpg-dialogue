@@ -582,7 +582,7 @@ P:NPC {
       },
       choices = {
         { text = "The orders should stop arguing and save the island.", next = "BACK", reply = "I couldn't agree more, though I'd not say it where Falorne can hear. The ursera won't wait for a vote.", fx = { align = { order = -1 } } },
-        { text = "The elders will find a way. We hold the line meanwhile.", next = "BACK", reply = "I hope so, and I'll hold my end of it. Someone has to keep the village fed while they think.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The elders will find a way. We hold the line meanwhile.", next = "BACK", reply = "I hope so, and I'll hold my end of it. Elders think best on full stomachs, and I mean to keep them full.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

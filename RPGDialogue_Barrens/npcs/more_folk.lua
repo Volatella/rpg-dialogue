@@ -109,7 +109,7 @@ P:NPC {
       },
     },
     w5_ride2 = {
-      lines = { { id = "w5_ride2_l", text = "Every morning. But the Warsong learned at Hyjal and long before that a warband without food is just a crowd. Someone has to count the arrows, soldier, and I count them well." } },
+      lines = { { id = "w5_ride2_l", text = "Every morning. But the Warsong learned at Hyjal and long before that a warband without food is just a crowd. I count the arrows, soldier, and I'll put my count against any quartermaster's in Orgrimmar." } },
       choices = {
         { text = "Without a quartermaster, the warriors would starve. Your work matters.", next = "BACK", reply = "Tell that to the young bloods. They think supplies grow on the wagons.", fx = { align = { honor = 1 } } },
         { text = "A warrior's place is in the fight, not behind a ledger.", next = "BACK", reply = "Fine. Go get your leg split open and come back to tell me how glorious it was.", fx = { align = { honor = -1 } } },
@@ -1194,7 +1194,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you get so deep in debt?", next = "x4_boss2" },
-        { text = "Sounds like he owns you.", next = "BACK", reply = "Owns me, the saw and the hat, pal. That's why I'm workin' my way out." },
+        { text = "Sounds like he owns you.", next = "BACK", reply = "Owns me, the saw and the hat, pal. I'm workin' my way out of it, though, one plank at a time." },
         { text = "I'll get you out before he notices. Something else.", next = "BACK" },
       },
     },
@@ -1372,7 +1372,7 @@ P:NPC {
     },
     x4_dig2 = {
       lines = {
-        { id = "x4_dig2_1", text = "They shot at me for being an orc, and the rats were a bonus. That's why I ask travellers to fetch them, because a fighter with a sharp blade gets further than a cook with a sack. The stew's worth the trouble, I promise you." },
+        { id = "x4_dig2_1", text = "They shot at me for being an orc, and the rats were a bonus. So now I ask travellers to fetch them, because a fighter with a sharp blade gets further than a cook with a sack. The stew's worth the trouble, I promise you." },
       },
       choices = {
         { text = "Then I'll bring you rats.", next = "BACK", reply = "Now we're cookin'! Bring me the fat ones, and mind the dwarves." },
@@ -1604,7 +1604,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "It does. Since the druids went down into the Wailing Caverns the oases have gone green and thick, and the plants around them grow teeth. I boil it twice and strain it through cloth, and I still won't drink it cold." } },
       choices = {
         { text = "Has anyone told the Crossroads what's causing it?", next = "water2" },
-        { text = "Twice boiled is a lot of fuel to burn.", next = "BACK", reply = "That's why I've a boy who gathers dung and dry grass for the fire. I'd rather pay the boy than bury the grunts." },
+        { text = "Twice boiled is a lot of fuel to burn.", next = "BACK", reply = "So I pay a boy to gather dung and dry grass for the fire. A boy's wages come cheaper than burying grunts." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1827,7 +1827,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch the bench. First course costs extra." },
     { id = "g_default", text = "Hey, hey, watch the bench, that one's primed. Tinkerwiz, engineering instruction, first consultation's free and short. What do ya need?" },
     { id = "g_eng", when = { profession = "Engineering" }, text = "A practitioner! Lemme see the hands. Nine and a half, not bad, not bad at all. You're either good or lucky, and I can teach either." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and ya didn't bring a claim form. I like that in a customer. What's the job?" },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's back, and ya didn't bring a claim form. I like that in a customer. What's the job?" },
     { id = "g_away", when = { away = 14 }, text = "Long time, friend! Prices went up while you were gone. Materials, ya understand, and also I felt like it." },
   },
   notice = {
@@ -2312,7 +2312,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Flux, coal, hammers. The price is the price." },
     { id = "g_default", text = "Flux, coal, hammers and grinding stones. The price is the price, and before you ask, Traugh already tried." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith, good. You'll complain about what I charge and then you'll pay it, the same as the rest. Let's skip to the paying." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Run out of flux, or run out of patience with someone else's prices?" },
+    { id = "g_back", when = { metBefore = true }, text = "Again? Run out of flux, or run out of patience with someone else's prices?" },
     { id = "g_away", when = { away = 14 }, text = "It's been some weeks. Coal's gone up since, and I'll tell you why if you've time to hear about centaur." },
   },
   notice = {
@@ -2886,7 +2886,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Thread, salt, dyes. Pay, please." },
     { id = "g_default", text = "Welcome to Taurajo, friend. I have thread, salt and dyes, and good hides besides, if the caravan has not yet taken them." },
     { id = "g_craft", when = { profession = { "Leatherworking", "Tailoring", "Skinning" } }, text = "Ah, you work hide or cloth. Then you have come to the right fire, for this whole camp lives by the skinning knife." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back among us. Sit a moment, the dye pots can mind themselves." },
+    { id = "g_back", when = { metBefore = true }, text = "The winds bring you to us again. Sit a moment, the dye pots can mind themselves." },
     { id = "g_away", when = { away = 14 }, text = "It has been a long season since I saw you. The plains have been kind to you, I hope." },
   },
   notice = {
@@ -3311,7 +3311,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in out of the wind. Learn, or go." },
     { id = "g_default", text = "Come in out of the wind, friend. You have found the one tent in Taurajo that does not smell of a tanning pit." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor, here! Sit, sit. I so seldom have anyone to talk thread with who does not ask why I am not using sinew." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Did the stitches hold in the wind? Show me, I shall not scold." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, my friend returns. Did the stitches hold in the wind? Show me, I shall not scold." },
     { id = "g_away", when = { away = 14 }, text = "So many days! I have woven a whole tent wall since you left, and unpicked half of it." },
   },
   notice = {
@@ -3360,7 +3360,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "A tent of hide alone is too heavy for a kodo to carry far, so every tribe had its weavers when we wandered. Now that we stay in one place, the young ones forget. Someone must remember, and I mean to see it is not forgotten entirely." } },
+      lines = { { id = "wh_default", text = "A tent of hide alone is too heavy for a kodo to carry far, so every tribe had its weavers when we wandered. Now that we stay in one place, the young ones forget. My grandmother taught me on the open plains, and I will not be the last pair of hands to know it." } },
       choices = {
         { text = "Do the young ones come to learn?", next = "why2" },
         { text = "I have another question for you.", next = "BACK" },

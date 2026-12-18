@@ -262,7 +262,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm still learning that myself.", next = "BACK", reply = "So am I, and I'm no better at it than I was ten years ago. Tell me if Josetta's secret rubs off on you.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "Sitting still while someone dies isn't for me.", next = "BACK", reply = "It isn't for most of us, and I'll not judge you. But somebody has to do it.", fx = { align = { light = -1 } } },
+        { text = "Sitting still while someone dies isn't for me.", next = "BACK", reply = "It isn't for most of us, and I'll not judge you. But a dying man deserves a steady hand more than a brave one.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
       },
     },
     practise_choose = {
-      lines = { { id = "practise_choose_l", text = "It is. That's why we practise it here, on straw dummies, so that when it's real, you've already wept over it once." } },
+      lines = { { id = "practise_choose_l", text = "It is. So we practise it here, on straw dummies, so that when it's real, you've already wept over it once." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dwarf = {

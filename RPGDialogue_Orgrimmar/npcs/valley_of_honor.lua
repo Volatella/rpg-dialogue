@@ -465,7 +465,7 @@ P:NPC {
       },
     },
     stance_ber = {
-      lines = { { id = "sb_default", text = "It costs you your guard, because you'll take more from every blow while you deal more with every swing. That's why I don't like it much, and why I make sure every warrior I send to Fray Island knows how to step back out of it." } },
+      lines = { { id = "sb_default", text = "It costs you your guard, because you'll take more from every blow while you deal more with every swing. I've never cared for it, and I make sure every warrior I send to Fray Island knows how to step back out of it." } },
       choices = {
         { text = "Then I'll step out of it before the rage owns me.", next = "BACK", reply = "Do it early, because it never feels like the right time.", fx = { align = { order = 1 } } },
         { text = "If the rage owns me, so much the worse for them.", next = "BACK", reply = "The Legion loved to hear orcs talk like that. Think on why.", fx = { align = { order = -1 } } },

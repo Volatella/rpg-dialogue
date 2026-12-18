@@ -509,7 +509,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Kneel down by the rows with me, friend; there are three new shoots since you left, and they seem to like you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome! Kneel down by the rows with me, friend; there are three new shoots since you left, and they seem to like you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful where you step. You trampled two of my shoots the last time, and I'd rather not replant them again." },
     { id = "g_seeds", text = "Careful where you step. Those little green shoots are the first things to grow in that soil in years." },
     { id = "g_dr_druid", when = { class = "DRUID" }, text = "A druid on Sun Rock, and just when the seedlings need a friend! Come and kneel by the rows, because I've been talking to them all morning and I'm not sure they understand my accent." },
@@ -848,7 +848,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Good; you're the most capable person I've hired in months, and I'll not pretend I'm not glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back already? Good; you're the most capable person I've hired in months, and I'll not pretend I'm not glad of it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more work? It's unpleasant and the pay's fair, but I'll want to see that you're worth it before I give you more." },
     { id = "g_mage", text = "You've a capable look, and I've work for capable people. It's unpleasant work, but well paid." },
   },
@@ -1516,7 +1516,7 @@ P:NPC {
     },
     lands = {
       lines = {
-        { id = "l_default", text = "If the Horde means to hold these new lands, it needs somewhere to rest its bones between battles, and someone has to keep that place. I'd rather it was me than some goblin who charges extra for the blanket and more again for the blanket without fleas." },
+        { id = "l_default", text = "If the Horde means to hold these new lands, it needs somewhere to rest its bones between battles, and I'd rather keep that place myself than see some goblin who charges extra for the blanket and more again for the blanket without fleas." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1961,7 +1961,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Troubled, though they speak of it quietly, because the Venture Company's smoke rises up the valley and they can taste it in the morning mist. Some of them want to go down and fight, but the elders say the peak must be kept first." } },
       choices = {
         { text = "The elders are right. The grove must be guarded first.", next = "BACK", reply = "I'll not argue with the elders. If the grove falls, there's nothing up here worth keeping an inn for.", fx = { align = { order = 1 } } },
-        { text = "The forest below matters too. Someone must go down.", next = "BACK", reply = "Someone must, and some of the younger druids are already packing. Elune go with them.", fx = { align = { order = -1 } } },
+        { text = "The forest below matters too. Someone must go down.", next = "BACK", reply = "Some of the younger druids are already packing. Elune go with them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

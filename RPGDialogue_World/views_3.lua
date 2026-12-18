@@ -369,7 +369,7 @@ P:Views { topic = "plague_cauldrons", views = {
   } },
   { id = "fear", text = "Poisoning the very air of a country is the Scourge in one thought.", fx = { opinion = { plague_cauldrons = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "It works, too, so breathe too long near one of those cauldrons and you'll understand why nothing grows in the Plaguelands anymore." },
-    { id = "b", text = "Aye, they don't fight like an army, they fight like a sickness. That's why swords alone won't end it." },
+    { id = "b", text = "Aye, they don't fight like an army, they fight like a sickness. Swords alone never cured a sickness." },
   } },
   { id = "study", text = "Take a sample first. Know your poison before you fight it.", fx = { opinion = { plague_cauldrons = "study" }, trait = { practical = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "That's the apothecaries' way and the Argent Dawn's both, though they'd hate to hear they agree on anything." },
@@ -383,7 +383,7 @@ P:Views { topic = "andorhal", views = {
     { id = "b", text = "Some of your people lived there, once. I can see why you'd want it back, though I'm not sure what anyone would do with it now." },
   } },
   { id = "reclaim", when = { faction = "Alliance" }, text = "Lordaeron will take it back, street by street.", fx = { opinion = { andorhal = "reclaim" }, trait = { brave = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "They tell themselves that every morning at Chillwind Camp. It's easy to say and bloody to do, but somebody has to start.", fx = { affinity = 1 } },
+    { id = "a", text = "They tell themselves that every morning at Chillwind Camp. It's easy to say and bloody to do, and they do it anyway.", fx = { affinity = 1 } },
     { id = "b", text = "Street by street is how it'll go, aye, and every street costs. Count the dead before you count the streets." },
   } },
   { id = "pity", text = "A city of farmers poisoned through their own bread is a horror.", fx = { opinion = { andorhal = "pity" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
@@ -439,7 +439,7 @@ P:Views { topic = "blackrock_spire", views = {
   } },
   { id = "fear", text = "Whole armies went up that mountain and never came down.", fx = { opinion = { blackrock_spire = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "They did. Windsor's company is the latest of them, and there'll be more before the mountain's emptied." },
-    { id = "b", text = "That's why the camps in the Steppes watch it from a distance. Somebody has to, and somebody has to stay alive to report." },
+    { id = "b", text = "The camps in the Steppes watch it from a distance, and a scout who lives to report is worth ten who charged." },
   } },
 } }
 

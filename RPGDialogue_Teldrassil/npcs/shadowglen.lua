@@ -1248,7 +1248,7 @@ P:NPC {
     elune = { { id = "tp_elune", text = "I pray to Elune for patience with Iverron, which she has given me in very small portions. I think she finds him funny." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are the furbolgs that stayed sane, in Felwood far north. I wish ours had been so lucky." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Iverron wants to go to the Darkmoon Faire and wrestle a bear. I've told him the bear will win, and he says that's the fun of it." } },
-    _none = { { id = "tp_none", text = "I'm sorry, my mind is on Iverron." } },
+    _none = { { id = "tp_none", text = "Forgive me; my mind is on Iverron." } },
   },
 }
 

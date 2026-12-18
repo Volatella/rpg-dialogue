@@ -275,7 +275,7 @@ P:NPC {
         { id = "o_default", text = "The High Order wants back what the magisters knew, and the Windshapers feel they owe the spirits everything, and both are right. There have been deaths over sacred places, and both remember them." },
       },
       choices = {
-        { text = "Someone has to make peace.", next = "BACK", reply = "Someone does, and I've spent my years trying. Perhaps the young will manage it better than I have.", fx = { opinion = { zep_orders = "reconcile" }, affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Someone has to make peace.", next = "BACK", reply = "I've spent my years trying. Perhaps the young will manage it better than I have.", fx = { opinion = { zep_orders = "reconcile" }, affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Then let them settle it.", next = "BACK", reply = "They've tried, child, and buried people for it. I'd rather not let them try again.", fx = { opinion = { zep_orders = "let_settle" }, align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Who leads each order?", next = "leaders" },
         { text = "What frightens you, Elder?", tag = "Persuade", next = "orders_fear",

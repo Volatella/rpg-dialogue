@@ -556,7 +556,7 @@ P:NPC {
       lines = { { id = "xpt_mage_default", text = "Like a door left open in winter, with the cold of somewhere else still clinging to it, though the gate has been dead since the far side was destroyed. We watch it anyway, because nobody who saw the Horde come through it ever trusts a closed door again." } },
       choices = {
         { text = "Nethergarde's watch is wise. Keep it, whatever it costs.", next = "BACK", reply = "We will, whatever it costs, and it costs a great deal. My apprentices cough red dust all winter, and not one of them has asked to go home.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The gate is dead. Dalaran's mages are needed elsewhere.", next = "BACK", reply = "Dalaran's mages are needed everywhere, and I'm one of them. But someone must sit by the door, and I've chosen to.", fx = { align = { order = -1 } } },
+        { text = "The gate is dead. Dalaran's mages are needed elsewhere.", next = "BACK", reply = "Dalaran's mages are needed everywhere, and I'm one of them. But I've sat by this door for years now, and I confess I'm curious what it will do next.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -948,7 +948,7 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "The Second War ended when Khadgar and the Alliance closed the Portal, and I've spent my life studying what they did. It's still the finest piece of magic I've ever seen." } },
     scourge = { { id = "tp_scourge", text = "The Scourge is the work of a necromancer from Dalaran, and the Kirin Tor have never forgiven themselves for Kel'Thuzad. Neither have I, and I never met him." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad was a member of the Kirin Tor, a scholar like me, and he turned to necromancy and gave the north to the dead. When I read too late into the night, I think about him." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's outside my studies. The Quartermaster hears everything, though; try him, and bring him something to count." } },
+    _none = { { id = "tp_none", text = "That's outside my studies, unfortunately. The Quartermaster hears everything, though; try him, and bring him something to count." } },
     _gated = {
       { id = "gt1", text = "I'm afraid that isn't something I can share with a visitor I've only just met. Come by a few more times, and I expect I'll tell you all of it." },
       { id = "gt2", text = "I'd rather not, not yet. Forgive me, but the Kirin Tor are particular about whom we confide in." },
@@ -1893,7 +1893,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Needs? No. Wants? Aye, an' there's a difference, though the captain doesnae always see it. My kin brew the finest ale in Khaz Modan an' I'm stuck at the end o' the world watchin' a gate, so ye'll forgive me a wee comfort." } },
       choices = {
-        { text = "Duty comes before comfort, Enohar, every time.", next = "BACK", reply = "Every time, aye, an' that's why I'm still here. But a wee dram doesnae hurt the duty.", fx = { align = { order = 1 } } },
+        { text = "Duty comes before comfort, Enohar, every time.", next = "BACK", reply = "Every time, aye, an' ye'll notice I've no' left. But a wee dram doesnae hurt the duty.", fx = { align = { order = 1 } } },
         { text = "A watch kept is a watch kept. Drink up.", next = "BACK", reply = "Now that's a paladin I'd share a cask wi'! Drink up, an' keep watch, an' we'll get along.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

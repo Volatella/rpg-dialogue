@@ -218,10 +218,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, my favourite visitor! I've made more progress on the wheel problem, and only two holes in the ceiling this time." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor returns! I've made more progress on the wheel problem, and only two holes in the ceiling this time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. The wheel problem is coming along, and I'd rather you didn't ask about it today." },
     { id = "g_default", text = "Welcome to Springspindle's Gadgets, where tomorrow is invented today, or by Thursday at the latest!" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! I've made progress on the wheel problem since you left, though I've also made a hole in the ceiling." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, hello again! I've made progress on the wheel problem since you left, though I've also made a hole in the ceiling." },
   },
 
   notice = {

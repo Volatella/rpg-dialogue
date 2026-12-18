@@ -1067,7 +1067,7 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "The Light's a warm hand on a tired shoulder, an' I try tae be that fer anyone who comes through the Hall. Ye look tired, if ye dinnae mind my sayin'." } },
     scourge = { { id = "tp_scourge", text = "I've sat wi' soldiers back from the north who couldnae sleep fer the screaming. The dead are hard enough tae fight an' harder tae forget." } },
     stromgarde = { { id = "tp_stromgarde", text = "There's a priest at Refuge Pointe who writes me every month, an' every letter's more tired than the last. I send back what comfort I can, an' it's never enough." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. If it's important, the High Priest might, or the Library in the Hall o' Explorers." } },
+    _none = { { id = "tp_none", text = "That's beyond me, friend. If it's important, the High Priest might, or the Library in the Hall o' Explorers." } },
   },
 }
 
@@ -1238,7 +1238,7 @@ P:NPC {
         { id = "lb_default", text = "Run off my feet, but somebody has tae, an' the High Priest walks too fast tae hand anythin' tae. I like knowin' where everyone is, besides; it's a comfort, in times like these." },
       },
       choices = {
-        { text = "Every temple should share what it learns.", next = "BACK", reply = "That's why I write so many letters, though my hand aches by the end o' every week. Look at the ink on these fingers!", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Every temple should share what it learns.", next = "BACK", reply = "I write so many letters on it that my hand aches by the end o' every week. Look at the ink on these fingers!", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Each temple should keep to its own teaching.", next = "BACK", reply = "Maybe they should, but a letter or two between friends never hurt anybody's teaching, an' it's kept a few temples from feudin'.", fx = { align = { order = 1 } } },
       },
     },
@@ -2106,7 +2106,7 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "I hear everything twice in this Hall, once from the mages and once from the priests, and they never agree. Here's my half." } },
     background = { { id = "tp_bg", text = "I'm a mage trainer, and a gnome, and I taught arcane theory in Gnomeregan before the troggs gave us all an early recess. I've got a brother called Dink who trains mages too, so yes, we've heard all the jokes." } },
-    advice = { { id = "tp_ad", text = "Befriend a mage! And if you are one, befriend a priest, because somebody has to put out the fires." } },
+    advice = { { id = "tp_ad", text = "Befriend a mage! And if you are one, befriend a priest, because a mage alone is mostly a fire looking for somewhere to happen." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's the greatest city of mages in the world, and they're rebuilding it, and I'd love to go back. Then again, they'd want to know where I picked up some of my tricks, and I've no intention of telling them." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor are stuffy, slow and terribly clever, and they'll tell you so if you sit still long enough. I made a friend of one once, and he still won't lend me his books." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad was a member of the Kirin Tor before he turned to necromancy, and they don't like to talk about it. I'd not like to talk about it either, if I'd been the one who let him in." } },

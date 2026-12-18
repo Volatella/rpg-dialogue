@@ -246,7 +246,7 @@ P:NPC {
       },
     },
     well2 = {
-      lines = { { id = "we2_default", text = "I don't know, truly. A dryad doesn't leave her grove the way your people leave a house, so I suppose I would stay and tend it and hope someone like Raene came by. That's why I help her when she asks, even with things as worrying as that rod." } },
+      lines = { { id = "we2_default", text = "I don't know, truly. A dryad doesn't leave her grove the way your people leave a house, so I suppose I would stay and tend it and hope someone like Raene came by. So I help her whenever she asks, and gladly, even with things as worrying as that rod." } },
       choices = {
         { text = "The Sentinels will keep it clean. Trust them.", next = "BACK", reply = "I do trust them, I do! They're so serious about everything, and this is worth being serious about.", fx = { align = { order = 1 } } },
         { text = "Don't wait for rescue. Learn to guard it yourself.", next = "BACK", reply = "With what, my spear? I suppose I could be fierce, if I practised. I'll frown at the frogs and see how it goes.", fx = { align = { order = -1 } } },
@@ -385,10 +385,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and Aessina's shrine is glad of you, as am I. Sit a while; the satyrs are fewer, thanks to you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Aessina's shrine is glad of your return, and so am I. Sit a while; the satyrs are fewer, thanks to you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. If you've brought horns, put them down, and if you've only brought questions, keep them short." },
     { id = "g_hello", text = "Step softly, this is Aessina's shrine. And if you've satyr blood on your boots, so much the better." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Did you bring me horns, or only questions?" },
+    { id = "g_back", when = { metBefore = true }, text = "Returned, then. Did you bring me horns, or only questions?" },
     { id = "g_branch", when = { questDone = TODO_QUEST("The Branch of Cenarius") },
       text = "You brought the Branch home. Anilia can rest now, I think, and maybe I can too." },
   },

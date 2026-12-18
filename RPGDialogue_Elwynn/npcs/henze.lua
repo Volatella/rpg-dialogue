@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good. Sit, but don't make me laugh, because it still hurts something awful." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's come by! Good. Sit, but don't make me laugh, because it still hurts something awful." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm still breathing, no thanks to you, so keep your distance." },
     { id = "g_low", text = "Still breathin', just about. Don't make me laugh, it hurts." },
     { id = "g_after", when = { questDone = TODO_QUEST("The Symbol of Life") }, text = "Ah, my favourite paladin! Ye're the only one I've got, mind." },

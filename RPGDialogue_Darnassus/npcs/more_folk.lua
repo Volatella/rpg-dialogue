@@ -1167,7 +1167,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "If an owl turns her head away from you, do not follow her gaze round. Wait, and she will look back when she is ready." } },
     background = { { id = "tp_bg", text = "I raise owls on the Warrior's Terrace. It's quiet work, and that suits me." } },
     elune = { { id = "tp_elune", text = "The owls wake when the moon rises. I think they know her better than any of us." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Most of what I know has feathers." } },
+    _none = { { id = "tp_none", text = "That, I could not tell you. Most of what I know has feathers." } },
   },
 }
 
@@ -1717,7 +1717,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome, friend. Stand in the light. Yes, much better now. Come, sit." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand in the light. Whoever cut that meant well. Poorly." },
     { id = "g_hello", text = "Welcome to my bench. Stand in the light a moment. Yes. Whoever cut that for you meant well." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and you have let the collar fray. Sit. We shall mend it while we talk." },
+    { id = "g_back", when = { metBefore = true }, text = "Again you come to my bench, and you have let the collar fray. Sit. We shall mend it while we talk." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor! Let me see your hands. Needle calluses, good, and in the right places. Whose student are you?" },
   },
 
@@ -2213,7 +2213,7 @@ P:NPC {
     },
     w_glaive2 = {
       lines = {
-        { id = "w_glaive2_default", text = "Some mornings, when I hear that the Warsong have pushed again. But Elune did not make all of us for the edge of a blade. Somebody must sit by the water and teach the young ones to wait, and I am rather good at waiting." },
+        { id = "w_glaive2_default", text = "Some mornings, when I hear that the Warsong have pushed again. But Elune did not make all of us for the edge of a blade. I sit by the water and teach the young ones to wait, and I am rather good at waiting." },
       },
       choices = {
         { text = "Teaching patience is a kind of guard duty.", next = "BACK", fx = { align = { order = 1 } }, reply = "How generous a way to put it. I shall tell Talaelar, who thinks I simply like sitting." },
@@ -2489,7 +2489,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Ulthir, and I supply the alchemists of this terrace: Ainethil, young Milla and all their students. I do not brew. Someone must stand still and know where everything is, and I find I have a gift for that." },
+        { id = "h_default", key = true, text = "I am Ulthir, and I supply the alchemists of this terrace: Ainethil, young Milla and all their students. I do not brew. I stand still and know where everything is, which is rarer on this terrace than you would think." },
       },
       again = {
         { id = "h_again", text = "Take your time. I am only counting corks." },
@@ -3106,7 +3106,7 @@ P:NPC {
     },
     w_eat = {
       lines = {
-        { id = "w_eat_default", text = "Whatever the students burn, mostly, because somebody must and Alegorn will not let it go to waste. I have eaten more scorched strider than any elf alive, and I can tell you which student cooked it by the shape of the char." },
+        { id = "w_eat_default", text = "Whatever the students burn, mostly, because Alegorn will not let it go to waste and I lost a wager to him long ago. I have eaten more scorched strider than any elf alive, and I can tell you which student cooked it by the shape of the char." },
       },
       choices = {
         { text = "Doesn't it ever make you ill?", next = "w_eat2" },
@@ -3171,7 +3171,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend! Tell me what you're making, and I'll find the best thread!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Thread, dye, cloth. What do you need?" },
     { id = "g_hello", text = "Good day! Thread, dye and cloth. Tell me what you are making and I shall tell you which of these you should not buy." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. Did the blue hold, or did it run? Be truthful, for I shall know by your cuffs." },
+    { id = "g_back", when = { metBefore = true }, text = "Good day again! Did the blue hold, or did it run? Be truthful, for I shall know by your cuffs." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor. Good. Show me your last seam before you choose a thread, and do not be shy about it." },
   },
 
@@ -4027,7 +4027,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "ca_default", text = "Gladly! A cook can give you a fire, but somebody must still sew the bedroll you lie on and the cloth that keeps the rain off your face, so start with a plain bolt of linen and you will be furnishing a camp of your own before long.", fx = { learn = { "camping" } } } },
+      lines = { { id = "ca_default", text = "Gladly! A cook can give you a fire, but it takes a tailor to sew the bedroll you lie on and the cloth that keeps the rain off your face, so start with a plain bolt of linen and you will be furnishing a camp of your own before long.", fx = { learn = { "camping" } } } },
       choices = { { text = "A bolt of linen first. Something else.", next = "BACK" } },
     },
     w_strange = {
@@ -4078,7 +4078,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. You may keep what you're holding; I trust you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Put down anything you're holding. Then we'll talk." },
     { id = "g_hello", text = "Good day. If you have come to learn alchemy, I shall ask you first to put down anything you are carrying that might be flammable." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and you have both your eyebrows. That is better than most of my pupils manage in their first season." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned to me with both your eyebrows, I see. That is better than most of my pupils manage in their first season." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Then you will not mind my asking what you last brewed and how far it went wrong." },
   },
 

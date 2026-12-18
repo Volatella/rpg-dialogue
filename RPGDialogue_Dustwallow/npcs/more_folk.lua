@@ -45,7 +45,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Talk quietly, though, because I think they can hear us." },
-        { id = "h_again2", text = "I'm listening, and watching the reeds while I do it." },
+        { id = "h_again2", text = "Go on, go on, I'm watching the reeds while you talk." },
       },
       choices = {
         { text = "What are bogbean leaves good for?", next = "leaves" },
@@ -1067,7 +1067,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Take your time; I've an hour before the watch changes." },
-        { id = "hello_again2", text = "I'm listening. It makes the beat go quicker." },
+        { id = "hello_again2", text = "Talk away. It makes the beat go quicker." },
         { id = "hello_again3", text = "Mind the puddle by your left foot, friend; it's deeper than it looks." },
       },
       choices = {
@@ -1103,7 +1103,7 @@ P:NPC {
     },
     w7_off3 = {
       lines = {
-        { id = "w7_off3_l1", text = "Somebody has to carry it, and I'd rather it was me than nobody." },
+        { id = "w7_off3_l1", text = "It's mine to carry, and I've hauled heavier loads up worse roads than this." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1226,7 +1226,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Stand easy, friend. You've earned that much in my yard. What do you need?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand straight. Tell me what you want, and quickly." },
     { id = "g_default", text = "Stand straight when you come into my yard, and then tell me what you want." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back, so let me see your guard, and I'll know in a moment whether you've practised." },
+    { id = "g_2", when = { metBefore = true }, text = "Returned, have you? Then let me see your guard, and I'll know in a moment whether you've practised." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "WARRIOR" },
@@ -1662,7 +1662,7 @@ P:NPC {
     },
     marsh_principle = {
       lines = {
-        { id = "marsh_principle_default", text = "Well, somebody must be the first to taste a thing. I take a great deal less than I used to, and I leave notes on the bench in case I'm found asleep." },
+        { id = "marsh_principle_default", text = "Well, curiosity is a cruel mistress, and I have always been her favourite. I take a great deal less than I used to, and I leave notes on the bench in case I'm found asleep." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -2085,7 +2085,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I poured in a tavern on the Lordaeron coast before all this. It's the same trade and the same sorts of people, only with more mud." } },
     advice = { { id = "tp_advice", text = "Don't drink the well water without boiling it. Ale's a good deal safer, and I'd say so even if I didn't sell it." } },
     rumors = { { id = "tp_rumors", text = "A sailor swore to me that he'd seen lights out at Alcaz Island, where nobody's meant to be. He was three cups in, mind you." } },
-    theramore = { { id = "tp_theramore", text = "Everyone here has lost somebody, and that's why nobody asks. It makes for a quiet taproom, most nights." } },
+    theramore = { { id = "tp_theramore", text = "Everyone here has lost somebody, and nobody's fool enough to ask. It makes for a quiet taproom, most nights." } },
     jaina = { { id = "tp_b_jaina", text = "She came in once, in a plain cloak, and sat in the corner for an hour. Nobody knew her but me, and I didn't let on. She left a very fair tip." } },
     lordaeron = { { id = "tp_b_lordaeron", text = "I don't talk about it at the bar, love. Every soul in here has a story from there, and none of them improve an evening." } },
     _none = { { id = "tp_none", text = "That's never come up at the bar, love, and nearly everything does." } },
@@ -2965,7 +2965,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back and still in one piece, pal! That's the best news I've had all week, and it didn't cost me a bandage." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey hey, still in one piece, pal! That's the best news I've had all week, and it didn't cost me a bandage." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you're bleedin' or bringin' supplies, pal, I've got patients waiting." },
     { id = "g_default", text = "Unless you're bleeding, pal, give me a second, and if you are bleeding, give me two, because I'm out of the good bandages." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, still in one piece! That's the best news I've had all day, and it didn't cost me a single stitch." },
@@ -2991,7 +2991,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Make it quick, I've got a fella waiting with his foot in a bucket." },
-        { id = "h_again2", text = "I'm listening, friend, and I'm also boiling water, so stand back." },
+        { id = "h_again2", text = "Talk fast, friend, 'cause I'm also boiling water, so stand back." },
       },
       choices = {
         { text = "What happened to your supplies?", next = "supplies" },

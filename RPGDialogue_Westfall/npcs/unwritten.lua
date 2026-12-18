@@ -398,7 +398,7 @@ P:NPC {
     burn = {
       lines = { { id = "b_default", text = "VanCleef knows hungry people are easier to recruit. Burn the mill and every family on this hill has to choose between starving and taking up the red mask.", fx = { learn = { "defias" } } } },
       choices = {
-        { text = "Then the mill matters more than any wall.", next = "BACK", reply = "Exactly. Stoutmantle understood that before anyone, and that's why I'm here.", fx = { align = { light = 1 } } },
+        { text = "Then the mill matters more than any wall.", next = "BACK", reply = "Exactly. Stoutmantle understood that before anyone, and I followed him out here for it.", fx = { align = { light = 1 } } },
         { text = "Burn their camps first, then. Make them hungry.", next = "BACK", reply = "Some of the militia say that, and maybe they're right. I'll still guard the mill.", fx = { align = { light = -1 } } },
       },
     },
@@ -470,7 +470,7 @@ P:NPC {
     moonbrook = { { id = "tp_xmoonbrook", text = "My home, before the Brotherhood came. I'll go back someday." } },
     gryan_stoutmantle = { { id = "tp_xgryan_stoutmantle", text = "The best man in Westfall. Without him, we'd have nothing." } },
     background = { { id = "tp_bg", text = "Grew up a miller's daughter in Moonbrook, before the Brotherhood came. Now I guard someone else's mill." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Try Stoutmantle, or the scouts." } },
+    _none = { { id = "tp_none", text = "Can't help you there. Try Stoutmantle, or the scouts." } },
   },
 }
 

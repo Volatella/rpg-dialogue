@@ -358,7 +358,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you! Come in, come in, friend, and let me fix what you're wearing for nothing!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. A customer. Come in, I suppose, but don't touch anything until I say." },
     { id = "g_default", text = "Oh good, a customer! Come in, come in, and look at what you're wearing, pal, you'll catch your death in that." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back, and you've still got all your toes? Then the boots worked, and I told ya they would." },
+    { id = "g_2", when = { metBefore = true }, text = "Hey, still got all your toes? Then the boots worked, and I told ya they would." },
   },
   notice = {
     { id = "n_1", cat = "kit", when = { class = { "MAGE", "PRIEST", "WARLOCK" } },
@@ -417,7 +417,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else, friend? Ask, ask, I worry when it's quiet." },
-        { id = "hello_again2", text = "I'm listening and I'm restocking, pal, so don't mind the boxes." },
+        { id = "hello_again2", text = "Talk, pal, I'm restocking, so don't mind the boxes." },
         { id = "hello_again3", text = "Yeah? What else, pal? Gloves, a hood, a scarf? Ya look cold just standin' there." },
       },
       choices = {
@@ -549,7 +549,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The Cartel's been saying things about you, pal. Not good things. Full price." },
     { id = "g_rep1", when = { rep = { faction = "Everlook", min = "Honored" } }, text = "The Cartel's been saying good things about you, and that means I can say good things about my prices." },
     { id = "g_default", text = "Welcome, welcome! Parts, powder, and the finest fuses north of anywhere. Stamp the snow off first, pal, because wet powder is sad powder." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back and you're in one piece! That's two for two, friend, and my customers don't always manage it." },
+    { id = "g_2", when = { metBefore = true }, text = "Look who walked back in, and in one piece! That's two for two, friend, and my customers don't always manage it." },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Engineering" },
@@ -1082,7 +1082,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_background", text = "I came to Winterspring when the Sentinels raised this post. Someone must keep the needles and the salt, and I do not mind the quiet." } },
+    background = { { id = "tp_background", text = "I came to Winterspring when the Sentinels raised this post. I keep the needles and the salt, and I do not mind the quiet." } },
     advice = { { id = "tp_advice", text = "Mend a tear on the day that you find it. The cold finds every gap by nightfall." } },
     highborne = { { id = "tp_highborne", text = "They lie restless by the lake, still grieving for what they did. I do not go down there." } },
     everlook = { { id = "tp_everlook", text = "It is a loud little place, and useful in its way. I buy my lamp oil there and I count my change." } },

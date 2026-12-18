@@ -93,7 +93,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "A princess is always ready to hold court, even on sand." },
-        { id = "h_again2", text = "I'm listening, though I must keep one ear turned to the trees for that monkey, the way a calf learns to listen for wolves." },
+        { id = "h_again2", text = "The princess grants you an audience, though she must keep one ear turned to the trees for that monkey, the way a calf learns to listen for wolves." },
       },
       choices = {
         { text = "Princess of what, exactly?", next = "princess" },

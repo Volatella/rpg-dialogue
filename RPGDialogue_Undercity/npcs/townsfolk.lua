@@ -366,7 +366,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "The Forsaken keep beasts too, though most animals shy away from us at first. Patience is the whole secret, and the dead have plenty of that." } },
     scourge = { { id = "tp_scourge", text = "The Scourge raises dead beasts as well as dead men, and I can't bear to look at them. A dead wolf ought to be left in peace." } },
     thrall = { { id = "tp_thrall", text = "The orcs ride wolves, and they treat them better than most people treat their children. I like the orcs for that, whatever else they do." } },
-    _none = { { id = "tp_none", text = "I'm afraid I only know about beasts. Ask at the inn; the innkeeper knows everyone." } },
+    _none = { { id = "tp_none", text = "Beasts are all I really know, I'm sorry to say. Ask at the inn; the innkeeper knows everyone." } },
   },
 }
 
@@ -1639,7 +1639,7 @@ P:NPC {
   },
 
   topics = {
-    forsaken = { { id = "tp_forsaken", text = "The Forsaken can't feel how badly we're hurt, so we walk about with half our ribs broken and wonder why we fall over. That's why you need me, whether you like it or not." } },
+    forsaken = { { id = "tp_forsaken", text = "The Forsaken can't feel how badly we're hurt, so we walk about with half our ribs broken and wonder why we fall over. You need me, whether you like it or not." } },
     scourge = { { id = "tp_scourge", text = "The Scourge never bandaged anything in its existence. When I see one of our soldiers come back in pieces, I think of that, and I stitch faster." } },
     lordaeron = { { id = "tp_lordaeron", text = "I bandaged soldiers in Lordaeron's field hospitals before the plague came. Now I bandage the same sort of soldiers, except they complain less." } },
     _none = { { id = "tp_none", text = "I don't know, love. I only know how to keep people in one piece, and with the dead that's work enough." } },

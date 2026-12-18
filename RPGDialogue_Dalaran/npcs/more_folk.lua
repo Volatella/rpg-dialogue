@@ -75,7 +75,7 @@ P:NPC {
     },
     w8_find2 = {
       lines = {
-        { id = "w8_find2_a", text = "It stings, aye, an' that's why I want the valley, {g:lad|lass}, for whatever's down in Alterac will have my name on it an' nobody else's. They're still arguin' over what the tablet says, an' I'll wager it's somethin' borin' like 'mind the step'." },
+        { id = "w8_find2_a", text = "It stings, aye. Now I want the valley all the more, {g:lad|lass}, for whatever's down in Alterac will have my name on it an' nobody else's. They're still arguin' over what the tablet says, an' I'll wager it's somethin' borin' like 'mind the step'." },
       },
       choices = {
         { text = "May you find your name in the valley.", next = "BACK" },
@@ -682,7 +682,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier should take only what their deeds have earned.", next = "BACK", reply = "Just so. The ledger is honest because those who sign it are, and I thank you for remembering it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If nobody counts the crates, a few can go missing.", next = "BACK", reply = "Someone always counts the crates, friend, and in this camp that someone is me.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If nobody counts the crates, a few can go missing.", next = "BACK", reply = "I count the crates, friend, twice a day, and I've never once come up short.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the Guard's stores.", next = "BUSINESS" },
         { text = "A night elf, serving dwarves?", next = "elf" },
         { text = "How do I earn the Guard's trust?", next = "trust" },
@@ -790,7 +790,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a familiar name, and the ledger is glad of it. Your page is the only one in this book I enjoy reading." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your page in my ledger is not a flattering one. Buy what the clan allows, and close the flap on your way out." },
     { id = "g_default", text = "The Frostwolf stores are open to those the clan has reason to thank. State your business, and close the flap behind you." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and still breathing, if you are the breathing kind. Let us see whether the clan thinks better of you than last time." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned, I see, and still breathing, if you are the breathing kind. Let us see whether the clan thinks better of you than last time." },
     { id = "g_rep", when = { reputation = { faction = "Frostwolf Clan", min = "revered" } }, text = "The orcs say your name at their fires. I have checked the ledger, and for once the talk and the figures agree." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You have walked to the wrong side of the mountain. I issue nothing to the Alliance but directions, and those lead away." },
   },

@@ -61,7 +61,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Guard Adams, Lakeshire watch. I walk the inn and the road around it, and I'd sooner be up at the barricades, but somebody has to keep the fishermen from drowning each other in ale." },
+        { id = "h_default", text = "Guard Adams, Lakeshire watch. I walk the inn and the road around it, and I'd sooner be up at the barricades, but the Captain says I've a gift for keeping fishermen from drowning each other in ale." },
       },
       again = {
         { id = "h_x_again1", text = "I've the back of the inn to walk yet, so be quick." },
@@ -516,7 +516,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make it quick. Oslow says I'm to be civil to you, and I'm trying." },
     { id = "g_x1", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "You're the one fetching iron for Oslow. Good. We're down to bent nails and what Dmitri can beg." },
     { id = "g_default", text = "Mind the stones, {class}. They're heavier than they look." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and still standing, I see." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's still standing. Good." },
     { id = "g_tools", when = { questActive = TODO_QUEST("The Lost Tools") }, text = "You're after Oslow's toolbox? It went down with the boat, off the end of the pier. Good luck to you." },
   },
   notice = {
@@ -565,7 +565,7 @@ P:NPC {
       again = {
         { id = "h_x_again1", text = "This block's not getting lighter, so talk fast." },
         { id = "h_again", text = "Talk while I set this block, and don't stand under it." },
-        { id = "h_again2", text = "I'm listening." },
+        { id = "h_again2", text = "Spit it out; I can lift and listen both." },
       },
       choices = {
         { text = "How's the bridge coming along?", next = "bridge" },

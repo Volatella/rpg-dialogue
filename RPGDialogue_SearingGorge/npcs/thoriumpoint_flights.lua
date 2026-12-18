@@ -332,7 +332,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The riders smell the lava and they want to be gone." },
-        { id = "h_again2", text = "I'm listening, and an orc doesn't ask twice." },
+        { id = "h_again2", text = "Speak up; an orc doesn't ask twice." },
       },
       choices = {
         { text = "How do the wind riders fare in the Gorge?", next = "druid_q", when = { class = "DRUID" } },

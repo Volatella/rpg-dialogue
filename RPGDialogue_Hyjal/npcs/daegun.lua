@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll stand with you. That's the Horde.", next = "BACK", reply = "Lok'tar, then, and I am not too proud to say it warms me, because the fires are lonely up here and the debt is heavier with only one to carry it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Debts are personal. Pay yours alone.", next = "BACK", reply = "You are right, I suppose, and that is why I came alone, but it is a colder truth than I expected to hear from another orc.", fx = { align = { honor = -1 } } },
+        { text = "Debts are personal. Pay yours alone.", next = "BACK", reply = "Perhaps so, and that is why I came alone, but it is a colder truth than I expected to hear from another orc.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

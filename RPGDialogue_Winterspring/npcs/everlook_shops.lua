@@ -93,7 +93,7 @@ P:NPC {
       big = true,
       lines = { { id = "fa_default", text = "Both, all, everybody, pal. Gold doesn't fly a flag, and neither does a Steamwheedle banker. I've had Horde and Alliance in my queue at the same time, glarin' at each other, and they both paid the same fee." } },
       choices = {
-        { text = "That's how it should be. Business keeps the peace.", next = "BACK", reply = "You get it, pal, and that's why nobody's ever drawn steel in my line, because they both know the vault closes on whoever starts it. Nobody fights where their money sleeps.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
+        { text = "That's how it should be. Business keeps the peace.", next = "BACK", reply = "You get it, pal, and nobody's ever drawn steel in my line, because they both know the vault closes on whoever starts it. Nobody fights where their money sleeps.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
         { text = "Some things should matter more than coin, Izzy.", next = "BACK", reply = "Sure, sweetheart, and when you find one of those things, bring it by and I'll see if I can store it for you. Until then, the vault only takes what jingles.", fx = { align = { order = -1 } } },
         { text = "What happens if they start a fight in here?", next = "factions_fight" },
         { text = "I have another question for you.", next = "BACK" },

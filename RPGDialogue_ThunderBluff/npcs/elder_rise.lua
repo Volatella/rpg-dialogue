@@ -207,7 +207,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good; I was just about to plant some seeds, and I'd rather have someone to talk to while I dig." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the wind brought you round again! Good; I was just about to plant some seeds, and I'd rather have someone to talk to while I dig." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? Father's busy and so am I, so if you've come for something, ask for it quickly." },
     { id = "o_ne_hate", when = { gossip = { topic = "night_elves", stance = "hate" } }, text = "Father says you've no love for the kaldorei. I'd keep that quiet in Moonglade, if I were you, because they remember everything for ten thousand years." },
     { id = "g_hi", text = "If you're here for my father, he's thinking, which could take until An'she sets. If you're here for seeds, I'm faster." },
@@ -369,7 +369,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The Arch Druid says things of you. I am not sure I agree." },
     { id = "o_ne_admire", when = { gossip = { topic = "night_elves", stance = "admire" } }, text = "The Arch Druid says you think well of the kaldorei. Sit with that a while, and you'll find it makes a druid's lessons easier." },
     { id = "g_hi", text = "Sit, and breathe, and let the Earth Mother settle you. Then tell me what you've come to learn." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. The Great Bear Spirit has been patient with you, I hope." },
+    { id = "g_back", when = { metBefore = true }, text = "The path has led you home again. The Great Bear Spirit has been patient with you, I hope." },
   },
 
   notice = {
@@ -499,7 +499,7 @@ P:NPC {
       lines = {
         { id = "dr_cl_default", text = "Closed is a strong word, friend, but I won't pretend the door stands open. The night elves taught Hamuul, and Hamuul taught us, and none of us has yet been asked by an orc, so nobody has had to decide." },
         { id = "dr_cl_troll", when = { race = "Troll" }, text = "Closed is a strong word, friend, but I won't pretend it's open either. The night elves taught Hamuul, and they remember your people's old empires with no fondness at all, so they've never been asked to teach a troll and would likely refuse if they were." },
-        { id = "dr_cl_scourge", when = { race = "Scourge" }, text = "I'm sorry, friend, but I think it may be, at least for now. The forms are lent by living spirits, the bear and the cat and the sea lion, and I don't know how a spirit that has died and risen would even begin to speak with them." },
+        { id = "dr_cl_scourge", when = { race = "Scourge" }, text = "It grieves me to say it, friend, but I think it may be, at least for now. The forms are lent by living spirits, the bear and the cat and the sea lion, and I don't know how a spirit that has died and risen would even begin to speak with them." },
       },
       choices = {
         { text = "Then the Circle should ask, and decide.", next = "BACK",

@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     gnome = {
-      lines = { { id = "gn_default", text = "I'm sorry for it; I read the reports when they came through. Lakeshire hasn't fallen yet, and I'd be glad of advice from anyone who has seen how a city is lost." } },
+      lines = { { id = "gn_default", text = "You have my sympathy; I read the reports when they came through. Lakeshire hasn't fallen yet, and I'd be glad of advice from anyone who has seen how a city is lost." } },
       choices = {
         { text = "It starts when help is promised and doesn't come.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 } } },
         { text = "Build your defenses before you need them.", next = "BACK", fx = { affinity = 1 } },
@@ -889,7 +889,7 @@ P:NPC {
       { id = "tp_prestor", text = "Lady Prestor sends replies to my letters on the Regent's behalf, gracious and long and entirely empty of soldiers. I'm beginning to wonder whether the Highlord sees my letters at all." },
       { id = "tp_prestor2", when = { disposition = { min = 65 } }, text = "Between us, I've begun to wonder whether Lady Prestor reads my letters before the Regent does, and whether he ever sees them at all. I'd say that to no one else, so keep it to yourself." },
     },
-    varian = { { id = "tp_varian", text = "King Varian never would have left a town of his to hold the line alone, and I believe that with all my heart. But he's gone, and Lakeshire is still here, and someone must write the letters." } },
+    varian = { { id = "tp_varian", text = "King Varian never would have left a town of his to hold the line alone, and I believe that with all my heart. But he's gone, and Lakeshire is still here, and I write the letters, because a magistrate's pen is the only weapon I was ever any good with." } },
     second_war = { { id = "tp_second_war", text = "Lakeshire was burned to the waterline in the Second War and rebuilt on the King's promises. I'm still waiting for the King's promises, so you see my patience is quite well practised." } },
     blackrock_spire = { { id = "tp_blackrock_spire", text = "The orcs who raid Redridge answer to that black mountain north of the Steppes, I'm told, and no army of Stormwind's has gone near it in years. I'd like to know why before I write my next letter." } },
     stonemasons = { { id = "tp_stonemasons", text = "The Stonemasons' Guild rebuilt Stormwind and was never paid, and now they're the Defias, and now we pay for it in Redridge too. The House of Nobles may yet learn that a debt never stays where it was left." } },

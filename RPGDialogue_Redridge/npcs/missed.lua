@@ -87,7 +87,7 @@ P:NPC {
       choices = { { text = "That's a mason's promise. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     twice = {
-      lines = { { id = "t_default", text = "A crooked stone at the bottom is a crooked bridge at the top, and by then it's too late to say so. Matthew mixes a good mortar and Trent can lift anything, but somebody has to hold the line, and I find I can't leave it to chance." } },
+      lines = { { id = "t_default", text = "A crooked stone at the bottom is a crooked bridge at the top, and by then it's too late to say so. Matthew mixes a good mortar and Trent can lift anything, but the line is mine to hold, and my grandfather would climb out of his grave to box my ears if it wandered." } },
       choices = { { text = "The town's lucky you can't. Something else.", next = "BACK" } },
     },
     crew = {

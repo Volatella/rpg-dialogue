@@ -422,7 +422,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Feed your companion before you eat, and it will fight for you before it runs." } },
     background = { { id = "tp_bg", text = "I teach beasts in the Enclave. I've always found them easier company than most people, and kinder." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I don't know. Ask me about a beast, and I'll do better." } },
+    _none = { { id = "tp_none", text = "That is beyond me. Ask me about a beast, and I'll do better." } },
   },
 }
 
@@ -1009,7 +1009,7 @@ P:NPC {
       },
     },
     ld_fe_fallen = {
-      lines = { { id = "ld_fe_fallen_l1", text = "I'm glad you see it. The forest gave us everything we have here, and I'd like to think a bow fletched with stolen feathers would shoot crooked out of pure shame. Perhaps it wouldn't, but I'd know, and I'd never sell it." } },
+      lines = { { id = "ld_fe_fallen_l1", text = "Then we understand each other. The forest gave us everything we have here, and I'd like to think a bow fletched with stolen feathers would shoot crooked out of pure shame. Perhaps it wouldn't, but I'd know, and I'd never sell it." } },
       choices = {
         { text = "Your bows shoot true for a reason.", next = "BACK", reply = "Several reasons, but that one's my favourite.", fx = { affinity = 1 } },
         { text = "Another question, then.", next = "BACK" },

@@ -30,7 +30,7 @@ P:NPC {
   nodes = {
     tb_wand = {
       big = true,
-      lines = { { id = "tbw_default", text = "I want you to have touched every piece, that's why. A wand is a little vessel that holds a mage's spare breath, and it learns the hand that gathered it. Jade holds the charge, a lightning-struck bramble gives it a spark, and an old book tells me how to bind the two without blowing my roof off." } },
+      lines = { { id = "tbw_default", text = "I want you to have touched every piece; I won't bind a wand any other way. A wand is a little vessel that holds a mage's spare breath, and it learns the hand that gathered it. Jade holds the charge, a lightning-struck bramble gives it a spark, and an old book tells me how to bind the two without blowing my roof off." } },
       choices = {
         { text = "Gathering it myself is the honest way.", next = "BACK", reply = "The honest way, dear, and you'll be able to say so in every tavern in the Alliance, which is half the pleasure of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A wand's a tool. I'd sooner buy one and save the bother.", next = "BACK", reply = "Then Ardwyn Cailen in Stormwind will sell you a very polite one, and you'll never know what you missed.", fx = { align = { honor = -1 } } },
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Not as much as living in Theramore did, with everyone wanting a spell for this and a ward for that. The marsh is lonely, true, but the loneliness is quiet, and out here I can finally hear myself think." } },
       choices = {
         { text = "Theramore needs mages like you, Tabetha, not hermits.", next = "BACK", reply = "Maybe it does, and the Lady would agree with you. But I serve it better from here, I think.", fx = { align = { order = 1 } } },
-        { text = "Good for you. The wild suits a free mind.", next = "BACK", reply = "I'm glad someone understands. Come back if you ever need a quiet place to think.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good for you. The wild suits a free mind.", next = "BACK", reply = "Then you understand. Come back if you ever need a quiet place to think.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you, Tabetha.", next = "BACK" },
       },
     },
@@ -436,7 +436,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Ha! Those paladins are too busy guarding the Lady's walls, and nobody guards old Jarl. Swamp Eye sees what comes up from the south at night, and if they ever cared to ask him, he'd tell them, but they never do." } },
       choices = {
         { text = "Then I'll ask, and I'll pass it on to Theramore.", next = "BACK", reply = "Would you? Swamp Eye would be glad of it, and so would I. Come sit, and I'll tell you what we've seen.", fx = { align = { order = 1 } } },
-        { text = "You're right to keep it to yourself. Theramore ignores you.", next = "BACK", reply = "I'm glad someone understands. Swamp Eye and I will keep our own counsel, then.", fx = { align = { order = -1 } } },
+        { text = "You're right to keep it to yourself. Theramore ignores you.", next = "BACK", reply = "Well, somebody understands, anyhow. Swamp Eye and I will keep our own counsel, then.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Quiet, that's why. Nobody bothered me out here, used to be. Now I get soldiers, adventurers and every curious soul in Kalimdor knocking on my door." } },
+      lines = { { id = "b2_1_l", text = "For the quiet, mostly. Nobody bothered me out here, used to be. Now I get soldiers, adventurers and every curious soul in Kalimdor knocking on my door." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {

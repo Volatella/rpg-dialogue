@@ -85,7 +85,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "I kept the tax rolls for the parish of Brill, which is how I know half the names on the graveyard stones. I counted their sheep and their debts, and then I counted their dead, and then I joined them." } },
       choices = {
-        { text = "A soldier should keep faith with the dead he serves beside.", next = "BACK", reply = "That's why I keep my list. Someone has to stay faithful to them.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier should keep faith with the dead he serves beside.", next = "BACK", reply = "I keep my list for that. Every name on it marched beside me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The dead have no claim on anyone. Look after yourself.", next = "BACK", reply = "Then who will remember them? Not the sergeant, and not the stones at Brill.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you still keep accounts?", next = "yaccounts" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

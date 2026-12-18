@@ -360,7 +360,7 @@ P:NPC {
     },
     x_ground = {
       lines = {
-        { id = "xg_default", text = "I'm glad to hear it, because Corswyn walks as if she'd been born on stone. I still catch myself reaching for the wind before I step off a ledge, and in Orgrimmar that gets you very strange looks." },
+        { id = "xg_default", text = "Good to hear, because Corswyn walks as if she'd been born on stone. I still catch myself reaching for the wind before I step off a ledge, and in Orgrimmar that gets you very strange looks." },
       },
       choices = {
         { text = "Walk on Air works fine going down, at least.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -444,7 +444,7 @@ P:NPC {
     why_watch = {
       big = true,
       lines = {
-        { id = "ww_default", text = "I don't know, and that's why I watch. Corswyn says a guest should keep her eyes on her own business, and perhaps she's right, but I'd rather be rude than be too late a second time. Would you watch, or would you act?" },
+        { id = "ww_default", text = "I don't know, so I watch. Corswyn says a guest should keep her eyes on her own business, and perhaps she's right, but I'd rather be rude than be too late a second time. Would you watch, or would you act?" },
       },
       choices = {
         { text = "Watch, learn, and strike when you're certain.", next = "BACK", reply = "I'm trying to do exactly that, and it's a comfort to hear it called wise. Corswyn may yet forgive my rudeness.", fx = { align = { honor = -1 } } },

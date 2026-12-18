@@ -347,7 +347,7 @@ P:Views { topic = "brotherhood_horse", views = {
     { id = "b", text = "Stubborn is right. They've sat on that island for twenty years and they've not blinked once." },
   } },
   { id = "relic", text = "An old knightly order, clinging to a war everyone else forgot.", fx = { opinion = { brotherhood_horse = "doubt" }, trait = { skeptical = 1 }, align = { honor = -1 } }, replies = {
-    { id = "a", text = "Everyone else forgot it, but the Twilight's Hammer didn't. Someone has to remember." },
+    { id = "a", text = "Everyone else forgot it, but the Twilight's Hammer didn't. Old things don't stay buried just because we stopped looking." },
     { id = "b", text = "Clinging, aye, by their fingernails and their lances both. Still, you can't fault them for holding on." },
   } },
 } }

@@ -128,7 +128,7 @@ P:NPC {
         { id = "f_default", text = "Many, and many went back in and succeeded, and those are the ones I remember best. A few never came back to try again, and I don't think less of them; the lake isn't for everyone, even among druids." },
       },
       choices = {
-        { text = "The trial should be hard. That's its worth.", next = "BACK", reply = "It should, and that's why the ones who come back with Dendrite's nod walk differently. A trial you can't fail teaches nothing.", fx = { align = { honor = 1 } } },
+        { text = "The trial should be hard. That's its worth.", next = "BACK", reply = "It should, and the ones who come back with Dendrite's nod walk differently for it. A trial you can't fail teaches nothing.", fx = { align = { honor = 1 } } },
         { text = "I'd find a shortcut, if one existed.", next = "BACK", reply = "There isn't, and the lake has seen every young druid try to find one. The only way across is through, and the water knows it.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -63,7 +63,7 @@ P:NPC {
         { id = "h_again_done", when = { questDone = Q_REWARD }, text = "Ask what ye like. Anyone who brought Wendel home can have my ear as long as they want it." },
       },
       choices = {
-        { text = "A captain's word to the crew should outweigh any plunder.", next = "BACK", reply = "Aye, and that's why my lads have never once talked of mutiny, {class}. A crew that trusts ye will row through a Bloodsail broadside.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A captain's word to the crew should outweigh any plunder.", next = "BACK", reply = "Aye, and my lads have never once talked of mutiny, {class}. A crew that trusts ye will row through a Bloodsail broadside.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Promise the crew shares, then pay them what you like.", next = "BACK", reply = "Bloodsail thinking, that, and it's why their captains sleep with a knife under the pillow. I'd sooner sleep easy, thank ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who are you, Captain, and what's your ship?", next = "who" },
         { text = "Tell me about your crew.", next = "crew" },
@@ -216,7 +216,7 @@ P:NPC {
     raiders_seahorn = {
       lines = { { id = "rs_default", text = "Loud, generous and braver than is good for him, and I've never once seen him leave a ship behind. He'd have sent the whole fleet after Wendel if I'd asked, and that's exactly why I didn't ask, because Kurzen's camp is no place for sailors." } },
       choices = {
-        { text = "A captain who won't leave anyone behind is worth following.", next = "BACK", reply = "He is, and that's why I sail under him and not on my own. A captain who'd turn the fleet around for one ship is a captain worth the risk.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A captain who won't leave anyone behind is worth following.", next = "BACK", reply = "He is, and I'd rather sail under him than on my own. A captain who'd turn the fleet around for one ship is a captain worth the risk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Asking for help isn't weakness, Captain.", next = "BACK", fx = { affinity = 1 } },
         { text = "Fleets are for show. Better to handle things yourself.", next = "BACK", reply = "Lone wolf talk, and lone wolves don't last long on this coast. I'll take Seahorn's fleet over my own pride any day.", fx = { align = { order = -1 } } },
       },

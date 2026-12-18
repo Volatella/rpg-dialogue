@@ -48,7 +48,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true,
-          text = "I am Erion Shadewhisper, and I train those who work in the dark for Darnassus. The Sentinels guard the gates, and someone must watch what comes through them smiling." },
+          text = "I am Erion Shadewhisper, and I train those who work in the dark for Darnassus. The Sentinels guard the gates, but they rarely notice what comes through them smiling. I do." },
         { id = "h_human", when = { race = "Human" },
           text = "I'll be plain with you, since your people seldom are: I've known humans who keep their word, and I've known more who sold it. Until I know which you are, you'll find me polite and nothing more." },
         { id = "h_nelf", when = { race = "NightElf" },
@@ -153,7 +153,7 @@ P:NPC {
 
     trade = {
       lines = {
-        { id = "tr_default", text = "The Sentinels fight in the open and the Sisterhood prays, but somebody has to listen at doors, and the night has always belonged to my people. I train the ones who listen." },
+        { id = "tr_default", text = "The Sentinels fight in the open and the Sisterhood prays, but the night has always belonged to my people, and a closed door tells me more than an open one. I train the ones who listen." },
       },
       choices = {
         { text = "Who do you listen to?", next = "trade_listen" },

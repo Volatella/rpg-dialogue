@@ -154,7 +154,7 @@ P:NPC {
     },
     yorc = {
       lines = {
-        { id = "yyorc_d", text = "You're an orc too! Did you grow up in the camps, like Taruc did? He doesn't like talking about it, but he says that's why he stands on the road, so nobody has to go back." },
+        { id = "yyorc_d", text = "You're an orc too! Did you grow up in the camps, like Taruc did? He doesn't like talking about it, but he says he stands on the road so nobody has to go back." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1238,7 +1238,7 @@ P:NPC {
   },
   topics = {
     thunderbrew = { { id = "ytp_thunderbrew", text = "The Thunderbrews are cousins of a sort, and rivals of every other sort." } },
-    bael_modan = { { id = "ytp_bael_modan", text = "Bael Modan's a dry dig, which is why I'm here. Somebody has to wet it." } },
+    bael_modan = { { id = "ytp_bael_modan", text = "Bael Modan's a dry dig, which is why I'm here. I'm the wettest thing within a mile of it." } },
     background = { { id = "tp_bg", text = "Born with a tap in my hand, like every Barleybrew. I followed the League out here because diggers are the thirstiest folk alive." } },
     explorers_league = { { id = "tp_el", text = "Fine dwarves, the League, and terrible at paying their tab. I keep a slate as long as my arm." } },
     _none = { { id = "tp_none", text = "Nae a word of that's come across my bar, {class}, and most things do in the end." } },

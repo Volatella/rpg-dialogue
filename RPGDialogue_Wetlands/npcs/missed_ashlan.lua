@@ -37,7 +37,7 @@ P:NPC {
     },
     x6_longbraid2 = {
       lines = {
-        { id = "x6_longbraid2_l0", text = "He blames the Dark Irons, out loud, an' himself, in private, an' I've heard him through the tent wall at night goin' over what he might have done different. That's why naebody here would leave him, for all his frownin'." },
+        { id = "x6_longbraid2_l0", text = "He blames the Dark Irons, out loud, an' himself, in private, an' I've heard him through the tent wall at night goin' over what he might have done different. Naebody here would leave him for it, for all his frownin'." },
       },
       choices = {
         { text = "That's a captain worth staying for.", next = "BACK" },

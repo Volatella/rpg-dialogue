@@ -196,7 +196,7 @@ P:NPC {
     },
     land_stay = {
       lines = {
-        { id = "ls_default", text = "That's all a camp is, I think: folk who won't leave each other. The Prospector won't leave while Hammertoe's down in that dig, and I won't leave the Prospector, and someone has to keep the anvil warm." },
+        { id = "ls_default", text = "That's all a camp is, I think: folk who won't leave each other. The Prospector won't leave while Hammertoe's down in that dig, and I won't leave the Prospector, and the anvil's mine to keep warm till they're both back up top." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },

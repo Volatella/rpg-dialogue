@@ -159,7 +159,7 @@ P:NPC {
         { id = "sl_default", text = "Then I start rationing, and I've done it before, and the grunts call me every name they know. I keep a store back that nobody knows about, because hungry soldiers don't hold walls, and a quartermaster who shares everything at once is a fool." },
       },
       choices = {
-        { text = "A hidden store is wise. Hunger breaks discipline.", next = "BACK", reply = "That's why it stays hidden. A hungry grunt is a dangerous grunt, and a starving one's worse.", fx = { align = { honor = -1 } } },
+        { text = "A hidden store is wise. Hunger breaks discipline.", next = "BACK", reply = "It stays hidden, too. A hungry grunt is a dangerous grunt, and a starving one's worse.", fx = { align = { honor = -1 } } },
         { text = "Tell Commander Ruag. Secrets like that cause trouble.", next = "BACK", reply = "Tell Ruag, and he'll hand it out the first bad week. No, the store stays mine until we truly need it.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -463,7 +463,7 @@ P:NPC {
     },
     w8_frg2 = {
       lines = {
-        { id = "w8_frg2_a", text = "It hangs over the forge, ugly and bent, and I'd not trade it for the Great Axe and all the gold in Booty Bay. Every blade on this rack was shaped by a hand that remembers being chained, and that's why I make them well." },
+        { id = "w8_frg2_a", text = "It hangs over the forge, ugly and bent, and I'd not trade it for the Great Axe and all the gold in Booty Bay. Every blade on this rack was shaped by a hand that remembers being chained, and I'd sooner break my own fingers than make one badly." },
       },
       choices = {
         { text = "Lok'tar, Hartash.", next = "BACK" },
@@ -854,7 +854,7 @@ P:NPC {
         { id = "h_again2", text = "Pay no mind to whatever Grimnal's shouting, and ask." },
       },
       choices = {
-        { text = "Armor should be sold for what it is, not what it's called.", next = "BACK", reply = "Exactly so, and that's why I never tell anyone leather will stop an axe. Grimnal might.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Armor should be sold for what it is, not what it's called.", next = "BACK", reply = "Exactly so, and I never tell anyone leather will stop an axe. Grimnal might.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Leather, plate, who cares? Sell whatever the customer believes.", next = "BACK", reply = "You'd get on well with Grimnal, then. Go and tell him I sent you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "Why leather, in a swamp?", next = "leather" },

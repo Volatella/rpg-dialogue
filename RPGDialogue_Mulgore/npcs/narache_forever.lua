@@ -792,7 +792,7 @@ P:NPC {
     edge_bluff = {
       lines = { { id = "edge_bluff_d", text = "Look for yourself, and know it was a dream for most of my life. When I was young our people slept wherever the centaur let us, and now there is a city on the mesas that no raider can climb, and I can see it from my post." } },
       choices = {
-        { text = "That's worth guarding, then.", next = "BACK", reply = "That's why I don't mind the long watches." },
+        { text = "That's worth guarding, then.", next = "BACK", reply = "It makes the long watches pass easily." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

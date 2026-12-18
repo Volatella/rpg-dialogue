@@ -219,7 +219,7 @@ P:NPC {
     },
     devil_army = {
       big = true,
-      lines = { { id = "da_default", text = "It could, and that's why I've told nobody at the Keep about it. Gaxim uses it for his charges, and I'd sooner it stayed a toy for a gnome than became a tool for a general." },
+      lines = { { id = "da_default", text = "It could, so I've told nobody at the Keep about it. Gaxim uses it for his charges, and I'd sooner it stayed a toy for a gnome than became a tool for a general." },
       },
       choices = {
         { text = "The Alliance needs every edge. You should tell the Keep.", next = "BACK", reply = "You're probably right, and it keeps me up at night. But once the Keep has it, I'll never know where it went or who it burned.", fx = { align = { order = 1 } } },
@@ -369,6 +369,6 @@ P:NPC {
     westfall = { { id = "tp_westfall", text = "Westfall has the best dust devils in the kingdom and the worst bandits, and I'm afraid I only ever ask for the first. I hope someone at the Keep is asking about the second." } },
     background = { { id = "tp_bg", text = "A spellcrafter of the Mage Quarter, neither famous nor dangerous, which I've found is the best combination." } },
     advice = { { id = "tp_ad", text = "Always ask where your power comes from. It's polite, and it keeps you alive." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Try the Wizard's Sanctum; they collect everything there, including gossip." } },
+    _none = { { id = "tp_none", text = "That's beyond my little corner of the Mage Quarter. Try the Wizard's Sanctum; they collect everything there, including gossip." } },
   },
 }

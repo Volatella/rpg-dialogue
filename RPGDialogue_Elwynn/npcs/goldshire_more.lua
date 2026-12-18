@@ -42,7 +42,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "It keeps you alive, I'll grant that, but it tastes of nothing at all, like eating a cloud with a crust. Real food takes time and fire and a cook who cares, and that's why the Lion's Pride is full every night and your conjured loaves aren't." } },
+      lines = { { id = "xmage_default", text = "It keeps you alive, I'll grant that, but it tastes of nothing at all, like eating a cloud with a crust. Real food takes time and fire and a cook who cares, and the Lion's Pride is full every night to prove it, while your conjured loaves go begging." } },
       choices = {
         { text = "You're right. Nothing beats a proper meal.", next = "BACK", reply = "There's a customer who knows good food! Sit, and I'll prove it with the stew.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Conjured food fills me just the same, Tomas.", next = "BACK", reply = "It fills the belly, aye, but it doesn't fill the heart. Come back when you're tired of eating clouds.", fx = { align = { order = -1 } } },
@@ -254,7 +254,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I walk every road in Elwynn with my basket. I've met every sort of traveller, and you're the first shaman. Here, take a loaf." } },
       choices = {
-        { text = "Fresh bread at a fair price is a kindness on a long road.", next = "BACK", reply = "That's why I walk it, friend. A hungry traveller deserves a decent loaf.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Fresh bread at a fair price is a kindness on a long road.", next = "BACK", reply = "I've walked it for twenty years on that very thought, friend. A hungry traveller deserves a decent loaf.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell yesterday's loaves to travellers; they won't be back.", next = "BACK", reply = "They will, though, because Elwynn's a small place, and they'd remember my face.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Thank you, Kira. Kindness on the road is a blessing.", next = "BACK", reply = "You're welcome, and I hope it keeps you warm on the road. Come find me again.", fx = { align = { light = 1 } } },
         { text = "I'll pay for the loaf. Charity's not needed.", next = "BACK", reply = "That's very proper of you, and I'll not argue with a paying customer. A copper, then.", fx = { align = { light = -1 } } },

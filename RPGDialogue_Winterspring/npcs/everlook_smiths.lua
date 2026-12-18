@@ -327,7 +327,7 @@ P:NPC {
     scholomance = { { id = "tp_scholo", text = "A nest of necromancers. Burn it." } },
     stratholme = { { id = "tp_b_stratholme", text = "I sold swords in its market once. Now the only smith in the city is a dead man working for the Baron, and I want his plans." } },
     lordaeron = { { id = "tp_b_lordaeron", text = "It's gone. I'll not mourn it in front of a stranger." } },
-    everlook = { { id = "tp_b_everlook", text = "It's cold, it's far from the plague, and goblins don't ask a man's business if he pays his rent. That's why I'm here." } },
+    everlook = { { id = "tp_b_everlook", text = "It's cold, it's far from the plague, and goblins don't ask a man's business if he pays his rent. Suits me fine." } },
     _none = { { id = "tp_none", text = "I don't know, and I don't care." } },
   },
 }

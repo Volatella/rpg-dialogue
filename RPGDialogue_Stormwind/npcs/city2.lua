@@ -682,7 +682,7 @@ P:NPC {
     silver_hand = { { id = "tp_silver_hand", text = "I never knew Uther, but I've read every word he wrote, and I keep his prayer book by my bed. The Silver Hand's gone, and still it teaches me something every night." } },
     brotherhood_northshire = { { id = "tp_brotherhood_northshire", text = "The Brotherhood at Northshire took me in when I was a boy with no home, and I owe them everything I am. I go back every year to help with the harvest, and they still make me work." } },
     scourge = { { id = "tp_scourge", text = "The Scourge took Lordaeron, and I pray every night for the souls they hold. I'd go north and fight them myself, if Grayson would let me, though I think he's right that I'm needed here." } },
-    background = { { id = "tp_bg", text = "A paladin who prays more than he fights. Someone has to stay by the altar. It turned out to be me.", next = "served" } },
+    background = { { id = "tp_bg", text = "A paladin who prays more than he fights. I stayed by the altar when the others rode out, and I never quite left.", next = "served" } },
     advice = { { id = "tp_ad", text = "Kneel before you fight, not after. After, you'll be too tired to mean it." } },
     _none = { { id = "tp_none", text = "I don't know. I'll pray on it, if that helps." } },
   },

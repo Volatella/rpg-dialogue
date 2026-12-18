@@ -440,8 +440,8 @@ P:NPC {
         { id = "xxsave_0", text = "I'd risk my neck to smuggle out one tablet, so the League knows what's here. My friends say it's not worth dying for a stone. What would you tell them?" },
       },
       choices = {
-        { text = "Save it. History matters more than comfort.", next = "BACK", reply = "Aye. That's why I came. I'll try, quietly.", fx = { align = { honor = -1 } } },
-        { text = "Stay alive. A stone is not worth your life.", next = "BACK", reply = "You're right, I suppose. But it's a very good stone.", fx = { align = { honor = 1 } } },
+        { text = "Save it. History matters more than comfort.", next = "BACK", reply = "Aye, I didnae walk all this way for comfort. I'll try, quietly.", fx = { align = { honor = -1 } } },
+        { text = "Stay alive. A stone is not worth your life.", next = "BACK", reply = "Aye, likely so. But it's a very good stone.", fx = { align = { honor = 1 } } },
       },
     },
     xgoing = {

@@ -210,7 +210,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come in, and don't bother with the maps; I've found a book I want to tell you about." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, good, it's you! Come in, and don't bother with the maps; I've found a book I want to tell you about." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for a map? Take one if you want, but don't touch the books, I've only just put them in order." },
     { id = "g_hi", text = "If you're after a map, take one, they're all the same and they're all wrong. If you're after a book, now that's a different conversation." },
     { id = "g_tome", when = { questActive = TODO_QUEST("Tome of the Cabal") }, text = "The Tome of the Cabal! Have you found the rest of it? Tell me you've found the rest of it." },

@@ -585,7 +585,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Keep your eyes on the doors while you ask." },
-        { id = "xh_again2", text = "You are back. Good, there is always room by the banner for another axe." },
+        { id = "xh_again2", text = "Back for more? Good, there is always room by the banner for another axe." },
       },
       choices = {
         { text = "How do the elves get in?", next = "routes" },

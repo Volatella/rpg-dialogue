@@ -231,7 +231,7 @@ P:NPC {
     r_join_crew = {
       lines = { { id = "rjc_default", text = "The Baron ruled them salvage and billed them for their own rescue, which is how things are done here. I paid off the cook's fee myself, though, because he made the only decent biscuit south of Westfall." } },
       choices = {
-        { text = "Billing rescued sailors is plain robbery.", next = "BACK", reply = "Robbery's a strong word in a pirate port, though I won't say you're wrong. That's why I paid the cook's fee, and why I don't toast the Baron at dinner.", fx = { align = { honor = 1 } } },
+        { text = "Billing rescued sailors is plain robbery.", next = "BACK", reply = "Robbery's a strong word in a pirate port, though I won't say you're wrong. I paid the cook's fee, for one, and I don't toast the Baron at dinner.", fx = { align = { honor = 1 } } },
         { text = "Rescue costs ships and blood. Somebody has to pay.", next = "BACK", reply = "The Baron argues the same, and it isn't a stupid one. Still, I paid the cook's fee myself, so you can tell where my heart sits on it.", fx = { align = { honor = -1 }, learn = { "steamwheedle" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -495,7 +495,7 @@ P:NPC {
     origin_choice = {
       lines = { { id = "orc_default", text = "Not really, since my ship's captain had sold me out to the Bloodsail for a cut of the cargo. Turns out the Blackwater were more honest than he was, which says something about Menethil, though I'm not sure what." } },
       choices = {
-        { text = "A man should keep his word, pirate or not.", next = "BACK", reply = "Aye, and that's why I sail with the Raiders now and not with any honest merchant. They keep theirs better than he ever did.", fx = { align = { honor = 1 } } },
+        { text = "A man should keep his word, pirate or not.", next = "BACK", reply = "Aye, and I sail with the Raiders now and not with any honest merchant. They keep theirs better than he ever did.", fx = { align = { honor = 1 } } },
         { text = "Your captain played the odds. That's business.", next = "BACK", reply = "Business, is it? He played the odds and lost a good dwarf, and I hope the Bloodsail cheated him on his cut. Aye, I'd lay coin they did.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

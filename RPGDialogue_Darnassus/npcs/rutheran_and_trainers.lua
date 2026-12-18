@@ -165,7 +165,7 @@ P:NPC {
       },
     },
     a = {
-      lines = { { id = "a_default", text = "The city looks up toward the stars; I prefer to look out at the sea. Someone must stand at the gate between Teldrassil and the world, and the roots suit me well enough." } },
+      lines = { { id = "a_default", text = "The city looks up toward the stars; I prefer to look out at the sea. I keep the gate between Teldrassil and the world, and the roots suit me well enough." } },
       choices = {
         { text = "Does the outside world worry you?", next = "a2" },
         { text = "I would rather hear about something else.", next = "BACK" },

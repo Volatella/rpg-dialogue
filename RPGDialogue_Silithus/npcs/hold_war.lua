@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece, which my lists always enjoy. You're near the top of them now, I'm afraid." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and whole, which my lists always enjoy. You're near the top of them now, I'm afraid." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? I've a great many lists to keep and little time for anyone who isn't on them, so be brief." },
     { id = "g_default", text = "Another pair of hands for the war. Good, I've a list of places to put them." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and in one piece, which is more than my lists usually manage to say." },
@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she share what she knows?", next = "x8_mar2" },
-        { text = "A commander who reads by one candle. That's grim.", next = "BACK", reply = "Grim, and necessary. Someone must read the reports the others would rather not." },
+        { text = "A commander who reads by one candle. That's grim.", next = "BACK", reply = "Grim, and necessary. The reports the others would rather not read are the ones that keep us alive." },
         { text = "I'll leave her to her maps. Something else, Windcaller.", next = "BACK" },
       },
     },
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "dw_default", text = "The soldiers always say combat, and the quartermasters always say logistics, and the truth is that a war is lost the moment either one runs out. Still, I've seen more brave fools than good haulers come through this hold." } },
       choices = {
         { text = "Then I'll haul. Somebody has to keep the line fed.", next = "BACK", reply = "You have the patience of the old Sentinels. I carried water for the druids for longer than you have been alive before they let me call the winds, and I don't regret a single trip.", fx = { align = { order = 1 } } },
-        { text = "Hauling is for others. Send me where the fighting is.", next = "BACK", reply = "Very well, I'll send you, but remember that a soldier with no water is a soldier lying in the sand, and someone has to carry it to you.", fx = { align = { order = -1 } } },
+        { text = "Hauling is for others. Send me where the fighting is.", next = "BACK", reply = "Very well, I'll send you, but remember that a soldier with no water is a soldier lying in the sand, and I have buried enough of those to know.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

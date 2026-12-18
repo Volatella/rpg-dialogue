@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A few, and fewer every season, since the road through the Timbermaw tunnels is long. I like the strangers; druids talk about the Dream and the balance all day long, and a traveler will tell me what bread costs in Stormwind or Orgrimmar, which is a nice change." } },
       choices = {
         { text = "Moonglade should stay hidden. The fewer strangers, the safer.", next = "BACK", reply = "There's sense in that, and the Keeper keeps it hidden for good reason. Still, I like a new face now and then.", fx = { align = { order = 1 } } },
-        { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "I'm glad to hear a druid say it. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "Now that's a druid after my own heart. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind, Daeolyn.", next = "BACK" },
       },
     },
@@ -205,7 +205,7 @@ P:NPC {
     timbermaw = { { id = "tp_timbermaw", text = "I came in through the Timbermaw tunnels the first time, chasing a druid. The furbolgs found it very funny, and they still laugh when they see me." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "My druid fell asleep for a week once and came back talking about the Dream. Then he took up with a bear, and I stopped asking about his dreams." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I'd go to the Darkmoon Faire if I weren't stuck selling rope in a druid glade. Some days I think about it very seriously." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Rabine Saturna might; he knows most things that happen in the grove, and has for centuries." } },
+    _none = { { id = "tp_none", text = "Haven't a clue, honestly. Rabine Saturna might; he knows most things that happen in the grove, and has for centuries." } },
   },
 }
 
@@ -511,7 +511,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Some do, and not a few. The Sentinels taught many of us before the Circle took us in, and a druid on the Felwood road who can shoot a satyr from a distance lives longer than one who can't. Your claws are good, but an arrow reaches further." } },
       choices = {
         { text = "A druid should fight with the land's gifts, not with bows.", next = "BACK", reply = "The Circle would agree with you, and I've heard it from wiser druids than you. But the satyrs don't care about the land's gifts.", fx = { align = { order = 1 } } },
-        { text = "Use whatever keeps you alive. The satyrs won't fight fair.", next = "BACK", reply = "Exactly, and that's why I keep the shop open. Take the yew; it's light enough for a cat to carry, if you ever wonder.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Use whatever keeps you alive. The satyrs won't fight fair.", next = "BACK", reply = "Exactly, and my shelves are full of things that keep folk alive. Take the yew; it's light enough for a cat to carry, if you ever wonder.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind, Narianna.", next = "BACK" },
       },
     },

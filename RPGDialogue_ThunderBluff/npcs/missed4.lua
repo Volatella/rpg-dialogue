@@ -777,7 +777,7 @@ P:NPC {
       },
     },
     rt_na_free = {
-      lines = { { id = "rt_na_free_l", text = "My sister would agree with you, and she would brew me a tea for my temper while she said it. Perhaps you are both right. But someone must still hold the spear, and if every calf chooses the herb pouch, the centaur will thank you for it." } },
+      lines = { { id = "rt_na_free_l", text = "My sister would agree with you, and she would brew me a tea for my temper while she said it. Perhaps you are both right. But a Ragetotem was born to hold the spear, and if every calf chooses the herb pouch, the centaur will thank you for it." } },
       choices = {
         { text = "Some will always choose the spear.", next = "BACK", reply = "Yes, I suppose they will. I did." },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1185,7 +1185,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "I agree with you, and I say it every evening to anyone who will listen. But the city needs protecting too, and someone must do it. Is it wrong to want to be elsewhere?" },
+        { id = "xs1", text = "I agree with you, and I say it every evening to anyone who will listen. But the city needs protecting too, and the elders asked it of me. Is it wrong to want to be elsewhere?" },
       },
       choices = {
         { text = "No. Do your duty and go home after.", next = "BACK", reply = "So I will, and gladly.", fx = { align = { order = 1 } } },

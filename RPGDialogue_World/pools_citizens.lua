@@ -322,7 +322,7 @@ P:Pool {
     { id = "g_op_h_war", priority = 150, when = { npcFlag = "op_h_war" }, fx = { npcFlag = { clear = "op_h_war" } },
       text = "Maybe they won't, and maybe you're right, but I've seen what war costs and I'm in no hurry to pay it again. Let them strike first, and then we'll see." },
     { id = "g_op_h_ashen", priority = 150, when = { npcFlag = "op_h_ashen" }, fx = { npcFlag = { clear = "op_h_ashen" } },
-      text = "The night elves would have your hide for saying so, but the Horde can't build homes out of good intentions. Somebody has to swing the axe." },
+      text = "The night elves would have your hide for saying so, but the Horde can't build homes out of good intentions. Durotar grows nothing taller than a cactus." },
     { id = "g_op_h_forsaken", priority = 150, when = { npcFlag = "op_h_forsaken" }, fx = { npcFlag = { clear = "op_h_forsaken" } },
       text = "Maybe they have. The dead fight without tiring and they never bleed, I'll give them that, but I still keep upwind of them." },
     { id = "g_op_h_cairne", priority = 150, when = { npcFlag = "op_h_cairne" }, fx = { npcFlag = { clear = "op_h_cairne" } },
@@ -1646,7 +1646,7 @@ P:Pool {
     { id = "g_xgravedigger", when = { origin = "human_raven_hill_gravedigger" }, text = "You dug the graves out at Raven Hill, didn't you? Folk here still say you talked to the dead while you worked, and I'd thank you not to stand so close to my door." },
     { id = "g_xnightwatch", when = { origin = "human_darkshire_watch" }, text = "You stood the wall with the Night Watch, didn't you, before the Cathedral took you? My brother still talks about the night you held the gate with a torch in one hand and a hammer in the other." },
     { id = "g_night", when = { timeOfDay = { "dusk", "night" } }, text = "Get off the road, friend, and quickly. The howling starts at this hour, and it's not far off tonight." },
-    { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "You're back after {away}! I'd prayed you weren't lying in the fields by Raven Hill, and here you are." },
+    { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "Light be praised, you've returned after {away}! I'd prayed you weren't lying in the fields by Raven Hill, and here you are." },
     { id = "g_away_long", when = { away = 45 }, text = "It's been {away}. In Duskwood that's long enough for us to start counting someone among the lost, so forgive me for staring." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "There's a whisper going round that you tricked {source} with a fine story. We've enough ghosts in this wood without lies to add to them." },
     { id = "g_word_helped", when = { word = "helped" }, text = "They say you've done Darkshire a good turn, and in this town a kindness is remembered longer than the daylight lasts." },
@@ -1741,7 +1741,7 @@ P:Pool {
   },
   lines = {
     { id = "l_farms", text = "My family farmed out by the Jansen Stead for three generations. Then the Defias came, and the scarecrows, and now we sleep in tents and watch somebody else's crops rot." },
-    { id = "l_stormwind", text = "We sent letter after letter to Stormwind asking for soldiers, and they sent back letters asking for taxes. That's why the Militia exists, and why nobody here bows when the city's name is spoken." },
+    { id = "l_stormwind", text = "We sent letter after letter to Stormwind asking for soldiers, and they sent back letters asking for taxes. So we raised the Militia ourselves, and why nobody here bows when the city's name is spoken." },
     { id = "l_moonbrook", text = "Moonbrook was a town once, a good one, with a church and a market. The Defias own it now, and you can see their fires from the hill at night." },
     { id = "l_gnolls", text = "The Riverpaw gnolls have started working for the Defias, or with them, which is worse. Gnolls that take orders are gnolls that can plan." },
     -- Human patch: home talk.
@@ -2816,7 +2816,7 @@ P:Pool {
     { id = "l_scarlet", text = "The Scarlet Crusade holds Tyr's Hand to the south. They fight the Scourge as hard as we do, but they'd burn half the people in this chapel for being what they are." },
   },
   topics = {
-    scourge = { { id = "w_scourge", text = "Every soul here has lost someone to the Scourge, and that's why we stand together. It doesn't matter which banner you fly, as long as you fight the dead." } },
+    scourge = { { id = "w_scourge", text = "Every soul here has lost someone to the Scourge, and grief makes for strange allies. It doesn't matter which banner you fly, as long as you fight the dead." } },
     kelthuzad = { { id = "w_kelthuzad", text = "The necromancer commands the Scourge from Naxxramas, which floats somewhere above these lands. The Argent Dawn will see him destroyed, if it costs us everything." } },
     stratholme = { { id = "w_stratholme", text = "The city's north of here, and it's still full of the dead, and the Crusade fights them to no good end. We hope to clear it someday, but not today." } },
     arthas = { { id = "w_arthas", text = "The prince who brought the plague to his own people, and then handed his kingdom to the dead. Nobody here says his name without spitting first." } },

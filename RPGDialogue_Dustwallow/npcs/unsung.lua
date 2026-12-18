@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Then the shelves go thin, and folk start counting what they've got left, and the soldiers get short with each other. I try to keep a little back for the families, though I'd never tell the officers that, because they'd only want it for the Guard." } },
       choices = {
         { text = "Families first. You're doing right, Charity.", next = "BACK", reply = "Oh, it's nice to hear it said, dear. Don't tell the officers, though, I'd never hear the end of it.", fx = { align = { light = 1 } } },
-        { text = "The Guard protects everyone. They should come first.", next = "BACK", reply = "I keep them stocked, I promise. But the little ones don't stand on walls, and someone has to think of them.", fx = { align = { light = -1 } } },
+        { text = "The Guard protects everyone. They should come first.", next = "BACK", reply = "I keep them stocked, I promise. But the little ones don't stand on walls, and I was a little one in a garrison town myself, once.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

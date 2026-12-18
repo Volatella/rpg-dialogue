@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll tell them what's happening out there, Bishop.", next = "BACK", reply = "Do, and come to me first if you can, because a story told to me can be made into a petition the court can't ignore.", fx = { align = { light = 1 } } },
-        { text = "The court won't listen. I won't waste my breath.", next = "BACK", reply = "Then I'll waste mine for you, child, as I've done for years. Someone must keep speaking even when the room is deaf.", fx = { align = { light = -1 } } },
+        { text = "The court won't listen. I won't waste my breath.", next = "BACK", reply = "Then I'll waste mine for you, child, as I've done for years. Even a deaf room hears a voice that never stops.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -216,7 +216,7 @@ P:NPC {
     },
     priest = {
       big = true,
-      lines = { { id = "p_default", text = "By being patient, polite and impossible to bribe, and by remembering that every petition in this room is a person who couldn't reach the throne themselves. It's less glorious than the Cathedral, and my knees curse every one of these stairs, but somebody has to climb them." } },
+      lines = { { id = "p_default", text = "By being patient, polite and impossible to bribe, and by remembering that every petition in this room is a person who couldn't reach the throne themselves. It's less glorious than the Cathedral, and my knees curse every one of these stairs, but the petitions won't carry themselves up." } },
       choices = {
         { text = "I'd rather heal than petition.", next = "priest_choice" },
         { text = "That sounds like a calling.", next = "priest_choice", fx = { affinity = 2 } },
@@ -384,7 +384,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Not yours, of course, but the old ones from Lordaeron surface now and then, and a collector has to be ready. Somebody must keep these things safe, and the Silver Hand seems to have mislaid most of its history somewhere north of the Thandol Span." } },
+      lines = { { id = "xapala_default", text = "Not yours, of course, but the old ones from Lordaeron surface now and then, and a collector has to be ready. I keep them safe, since the Silver Hand seems to have mislaid most of its history somewhere north of the Thandol Span." } },
       choices = {
         { text = "Those badges belong with the order, Count. Return any you find.", next = "BACK", reply = "Return them? To whom, my dear, the Order's in pieces. Still, if Lord Uther's heirs ever ask, I'd hand them over gladly.", fx = { align = { honor = 1 } } },
         { text = "Better in your glass case than lost in the plaguelands, Count.", next = "BACK", reply = "Exactly my thinking, and better dusted, too. You'd be surprised how few people appreciate a collector's service.", fx = { affinity = 1, align = { honor = -1 } } },

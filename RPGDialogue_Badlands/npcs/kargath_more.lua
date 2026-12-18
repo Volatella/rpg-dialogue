@@ -140,7 +140,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quickly, because the light's going and I scout at dusk." },
-        { id = "h_again2", text = "I'm listening, and I'm watching the ridge while I do it." },
+        { id = "h_again2", text = "Speak. I'm watching the ridge while I listen." },
         { id = "h_again3", text = "More questions? You'd make a poor scout, but a decent clerk, and the Horde needs both, I suppose." },
       },
       choices = {

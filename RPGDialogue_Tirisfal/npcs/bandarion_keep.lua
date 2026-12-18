@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll do good whether they thank me or not.", next = "BACK", reply = "Most of my knights didn't understand the heart of this order so well on their first day. Go and do it, and don't count the thanks.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Kindness to people who hate you is a fool's errand.", next = "BACK", reply = "A fool's errand, perhaps, but it's the only one worth running. Somebody has to break the chain, and I'd rather it was us.", fx = { align = { light = -1 } } },
+        { text = "Kindness to people who hate you is a fool's errand.", next = "BACK", reply = "A fool's errand, perhaps, but it's the only one worth running. The chain breaks when one side stops pulling, and I'd rather it was us.", fx = { align = { light = -1 } } },
       },
     },
     divinity_ask = {
@@ -625,7 +625,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit I'm glad of it. I've counted the crates twice, and they're fuller because of you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'll admit I'm glad of it. I've counted the crates twice, and they're fuller because of you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you're carrying lumber, I've nothing to give you and no time to talk." },
     { id = "g_default", text = "Mind the crates. They're the only thing standing between us and starving, and I've counted them twice." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the camp? Unless you're carrying lumber, I'm afraid I've nothing to give you." },
@@ -978,7 +978,7 @@ P:NPC {
     },
     cult = {
       lines = {
-        { id = "cu_default", text = "Living fools who worship the Lich King and dig up graves for him, and they think they're clever. Some of us knelt to that master once without any choice, so you'll forgive me if I don't feel generous toward the ones who chose it." },
+        { id = "cu_default", text = "Living fools who worship the Lich King and dig up graves for him, and they think they're clever. Some of us knelt to that master once without any choice, so my generosity stops well short of the ones who chose it." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },

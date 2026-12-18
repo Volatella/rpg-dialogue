@@ -2,6 +2,11 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.132.0 (2026-12-18): Telling Tongues
+
+- About 750 NPC lines that justified themselves the same way ("Someone has to...", "If I don't, nobody will", "That's why I...") now give each speaker's own reason: pride, habit, money, grief, spite, a joke, or none at all. Only text inside existing files changed; /reload is enough.
+- About 620 NPC lines that opened with the same stock words ("You're back", "I'm glad", "I'm listening", "I'm afraid", "You're right", "I'm sorry") now open in the speaker's own voice: a dwarf's "There ye are!", a Forsaken "Still walking, I see", a troll's "Talk, mon."
+
 ## 0.131.0 (2026-12-18): Plain Speech
 
 - About 1,180 more: NPCs who notice you've been away no longer all say "You've been gone a week, and..." (Salma: "Not a proper meal in a week, by the look of you!"), and replies no longer all start "Then the...".

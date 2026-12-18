@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Nothing's come up from the wreck yet, but I'm glad to see you, and gladder that you're here to help." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Mind the tide line, and mind your business; I've the wreck to watch, and I don't need distractions." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the tide line, and mind your business; I've the wreck to watch, and I don't need distractions." },
     { id = "g_default", text = "Mind the tide line, it comes in fast. And if you're going swimming, don't go near the wreck without telling me first." },
     { id = "g_back", when = { metBefore = true }, text = "Still no news, I'm afraid. Nothing's come up from the wreck since you left, not a bubble's worth." },
     { id = "g_crew", when = { questDone = TODO_QUEST("A Crew Under Fire") }, text = "You held the beach with the captain, I heard. Thank you. I could see the fires from here and I couldn't do a thing." },

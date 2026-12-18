@@ -58,7 +58,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_militia_3 = {
-      lines = { { id = "op_militia_r3", text = "Now you're flattering me, and I'm letting you. That's why I'm sitting in this corner instead of a ditch, and why Gryan pays for the drinks." } },
+      lines = { { id = "op_militia_r3", text = "Now you're flattering me, and I'm letting you. Flattery is how I came to sit in this corner instead of a ditch, and why Gryan pays for the drinks." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xdsham = {
@@ -142,7 +142,7 @@ P:NPC {
           text = "You've been down into the Deadmines under Moonbrook, and back out again. I've heard a lot of stories about that place. Yours is the first one I believe." },
         { id = "h_rude", when = { trait = "witty" },
           text = "Clever mouth. I like a clever mouth, but Gryan doesn't; Gryan likes manners, and that's why he needs me." },
-        { id = "h_price", when = { metBefore = true }, text = "You're back, good. I've heard three new things since yesterday, and one of them's even true; guess which." },
+        { id = "h_price", when = { metBefore = true }, text = "There's a face I hoped to see. I've heard three new things since yesterday, and one of them's even true; guess which." },
         { id = "h_cold", when = { disposition = { max = 34 } },
           text = "You're in my light again. I don't sell to people I don't like, and you've been working hard to make the list." },
         { id = "h_canal", when = { origin = "human_canal_pickpocket" },

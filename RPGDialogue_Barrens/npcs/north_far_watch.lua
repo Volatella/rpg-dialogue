@@ -676,7 +676,7 @@ P:NPC {
       },
     },
     learn = {
-      lines = { { id = "l_default", text = "In the Second War, on a wall in Lordaeron, holding off human knights for a day and a night. Most of my clan charged out to meet them, and I stayed on that wall, and that's why I'm here to tell you about it." } },
+      lines = { { id = "l_default", text = "In the Second War, on a wall in Lordaeron, holding off human knights for a day and a night. Most of my clan charged out to meet them, and I stayed on that wall, and I'm the only one of them still breathing to tell it." } },
       choices = {
         { text = "The ones who charged never came back, I'd guess.", next = "charged" },
         { text = "I had something else on my mind.", next = "BACK" },

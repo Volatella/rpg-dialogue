@@ -382,7 +382,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Horses, mostly, and a little of how Lordaeron's nobility used to waste its money." } },
-    _none = { { id = "tp_none", text = "I'm afraid I've no idea. I'm only the stable master." } },
+    _none = { { id = "tp_none", text = "Haven't a clue, friend. I'm only the stable master." } },
   },
 }
 
@@ -628,7 +628,7 @@ P:NPC {
     dh_ne_arathi = {
       lines = { { id = "dh_ne_arathi_d", text = "Bad enough that Stromgarde's knights write to Southshore for help, and they're far too proud to ask anyone for anything if they can help it. Ogres hold the hills, the Syndicate hold the old roads, and the orcs at Hammerfall raid whatever farms are left. The riders come back thin and quiet, and I give them the warm end of the roost." } },
       choices = {
-        { text = "That's kind of you, Darla.", next = "BACK", reply = "Somebody has to be. The birds look after them in the air, and I look after them on the ground.", fx = { affinity = 1 } },
+        { text = "That's kind of you, Darla.", next = "BACK", reply = "It's no trouble. The birds look after them in the air, and I look after them on the ground.", fx = { affinity = 1 } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -766,7 +766,7 @@ P:NPC {
       big = true,
       lines = { { id = "no_default", text = "Bats from Tarren Mill. The Forsaken ride them over the hills, and twice now they've come close enough to spook my birds. Marshal Redpath says to shoot at anything with leather wings, and I'm not sure he's wrong." } },
       choices = {
-        { text = "He's right. Out here, you shoot first.", next = "BACK", reply = "I'm glad someone agrees with the Marshal, because I've had my bow strung since dawn and I'll not hesitate now.", fx = { align = { light = -1 } } },
+        { text = "He's right. Out here, you shoot first.", next = "BACK", reply = "Good, someone agrees with the Marshal at last, because I've had my bow strung since dawn and I'll not hesitate now.", fx = { align = { light = -1 } } },
         { text = "Some riders are only couriers. Hold your fire.", next = "BACK", reply = "Couriers, is it? Couriers for what, I'd like to know, though I'll mind my aim until one of them gives me cause.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -799,7 +799,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good, I was hoping it was you and not, well, something from the north road. Your animal's stall is clean and ready." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank the Light! I was hoping it was you and not, well, something from the north road. Your animal's stall is clean and ready." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. The stall's there, and, um, I'd rather you saw to your animal yourself, if that's all right." },
     { id = "g_default", text = "Hello! Oh, good, you're alive. I mean, hello, welcome to Southshore." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Your animal's stall is still clean, I made sure of it." },
@@ -1326,7 +1326,7 @@ P:NPC {
         { text = "Who owns the land around Hillsbrad, according to your deeds?", next = "hw_deeds" },
         { text = "Do you keep anything besides the ledgers?", next = "journal" },
         { text = "Records matter. Without them a town forgets itself.", next = "BACK", reply = "Exactly so! You'd be amazed how many folk think I'm only counting apples. I'm keeping Hillsbrad's memory, that's what.", fx = { align = { order = 1 } } },
-        { text = "A town under threat needs swords more than clerks.", next = "BACK", reply = "Then it's lucky we've both, isn't it? Someone has to write down who paid for the swords.", fx = { align = { order = -1 } } },
+        { text = "A town under threat needs swords more than clerks.", next = "BACK", reply = "Then it's lucky we've both, isn't it? Swords get paid for, and I'm the one who writes down by whom.", fx = { align = { order = -1 } } },
         { text = "I'll leave you to your sums.", next = "END" },
       },
     },

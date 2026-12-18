@@ -272,7 +272,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "Sully writes that the Wetlands are safe enough, but Lordaeron's just across the water, an' I've heard what's there. I light a candle every night an' try no' tae think on it." } },
     stromgarde = { { id = "tp_stromgarde", text = "Sully's letters say Refuge Pointe is all tents an' brave faces, an' the Highlands are crawlin' wi' trolls an' ogres. I'd bring him home if I could, an' he'd never come." } },
     holy_light = { { id = "tp_holy_light", text = "I pray tae the Light every evenin' in the Mystic Ward, an' I ask it fer one thing only. It's no' answered yet, but it's no' said no, either." } },
-    _none = { { id = "tp_none", text = "I'm sorry, I couldnae say. Ask someone in the Hall o' Arms; they know about such things." } },
+    _none = { { id = "tp_none", text = "Och, I couldnae say. Ask someone in the Hall o' Arms; they know about such things." } },
   },
 }
 
@@ -374,7 +374,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "After trainin', durin' trainin', an' sometimes before, when they've seen the regimen written on the wall. I'll no' go soft on them, mind, for the Dark Irons won't, but I'll admit a priest in the yard saves me a few recruits a season." } },
       choices = {
         { text = "Then I'll stand in your yard. Nobody should break for want of healing.", next = "BACK", reply = "Then ye'll be welcome, an' my recruits will be glad o' ye, though they'll still curse my name every mornin' at the same time.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Recruits who need healing in training aren't ready for real war.", next = "BACK", reply = "Maybe they're no', an' that's why they're in my yard, but they'll be more ready wi' a priest healin' them than without.", fx = { align = { light = -1 } } },
+        { text = "Recruits who need healing in training aren't ready for real war.", next = "BACK", reply = "Maybe they're no' yet, an' my yard's where they get that way, but they'll be more ready wi' a priest healin' them than without.", fx = { align = { light = -1 } } },
         { text = "What else, Kelstrum?", next = "BACK" },
       },
     },
@@ -431,7 +431,7 @@ P:NPC {
       },
       choices = {
         { text = "Discipline makes the warrior.", next = "BACK", reply = "That it does, an' ye'll be a warrior by the end o' it, or ye'll be carried out, an' either way ye'll have learned somethin'.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Real fights don't follow a drill.", next = "BACK", reply = "No, they dinnae, an' that's why we drill till ye cannae lift yer arms, so ye've still got somethin' left when the fight ignores the plan.", fx = { align = { order = -1 } } },
+        { text = "Real fights don't follow a drill.", next = "BACK", reply = "No, they dinnae, so we drill till ye cannae lift yer arms, so ye've still got somethin' left when the fight ignores the plan.", fx = { align = { order = -1 } } },
         { text = "And the real work is?", next = "regimen_real" },
       },
     },

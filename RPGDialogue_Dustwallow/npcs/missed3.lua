@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Throm-ka, friend. I saved the good thread for you. Don't tell the others." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Throm-ka. Thread and dye. Buy or go." },
     { id = "g_default", text = "Throm-ka, {class}. I sell thread and dye, and if that makes you smile, go and smile somewhere else." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. The swamp has rotted your stitching, as I said it would." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, and the swamp has rotted your stitching, as I said it would." },
   },
   notice = {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },

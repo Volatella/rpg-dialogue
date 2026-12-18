@@ -162,7 +162,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I saved my best secret just for you, and I haven't told Roman or Brandon." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm not telling you any secrets, not even the one about the crocolisks." },
     { id = "g_default", text = "Hey, do you want to know a secret? I know loads, and they're all true." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! I've got a new one, and it's the best one yet." },
+    { id = "g_back", when = { metBefore = true }, text = "Psst, over here! I've got a new one, and it's the best one yet." },
   },
   notice = {
     { id = "n_mage", cat = "magic", when = { class = "MAGE" },
@@ -439,7 +439,7 @@ P:NPC {
       },
       choices = {
         { text = "Rema's right. The nobles brought this on themselves.", next = "BACK", reply = "Don't tell her you said so, or I'll never hear the end of it.", fx = { align = { order = -1 } } },
-        { text = "You're right, Corbett. No grievance excuses banditry.", next = "BACK", reply = "I'm glad you see it, friend, though I'll keep it to myself at home.", fx = { align = { order = 1 } } },
+        { text = "You're right, Corbett. No grievance excuses banditry.", next = "BACK", reply = "Good to hear somebody say it, friend, though I'll keep it to myself at home.", fx = { align = { order = 1 } } },
       },
     },
     x_tailor = {

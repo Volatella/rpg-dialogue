@@ -538,7 +538,7 @@ P:NPC {
     confront = {
       big = true,
       lines = {
-        { id = "c_default", text = "McBride sees an army in every bandit. Somebody has to keep this town from panicking, and it's me." },
+        { id = "c_default", text = "McBride sees an army in every bandit. A panic starts with one loud voice in an inn, and I'd rather the loudest voice in this one was a calm one." },
         { id = "c_collector", when = { questDone = TODO_QUEST("The Collector") },
           text = "...Fine. Someone is paying them, and paying well, and you've seen the schedule yourself, so that stays between us.",
           fx = { expose = "defias_common_thieves" } },
@@ -719,7 +719,7 @@ P:NPC {
         { id = "fs_default", text = "Some of it is, though not the part sitting at this desk. Say it in the city if you like, and say it louder than I'm allowed to." },
       },
       choices = {
-        { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Then I'll be glad to hear it echo back to me. Somebody has to say it.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
+        { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Then I'll be glad to hear it echo back to me. I've been whispering it for years.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
         { text = "Shouting won't feed Westfall, so I'll leave it to the city.", next = "BACK", reply = "It won't, you're right, but neither will silence. Do what you think best.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

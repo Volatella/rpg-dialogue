@@ -293,7 +293,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and alive, and I'm glad of both. Sit, and tell me if you've brought anything worth trading." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Alive, and back again, and I'm glad of both. Sit, and tell me if you've brought anything worth trading." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Empty-handed again, I'd guess. Unless you've brought ale, or something I can sell, I've no time to talk, so be quick." },
     { id = "g_default", text = "Another face from Orgrimmar. Tell me you brought ale, because the last cask came by wind rider and arrived mostly as foam." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and alive, and I've a use for both of those things." },
@@ -325,7 +325,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Plenty, because the naga sit on the tablets and the naga don't sell, so somebody has to take them. You hit things, I sell things, and the Archmage pays for whatever we bring him, so everyone ends up happy except the naga." } },
+      lines = { { id = "xwarcl_default", text = "Plenty, because the naga sit on the tablets and the naga don't sell, so takin' 'em is the only way anybody's buyin' 'em. You hit things, I sell things, and the Archmage pays for whatever we bring him, so everyone ends up happy except the naga." } },
       choices = {
         { text = "I fight for the Horde's honour, not for your profit.", next = "BACK", reply = "Honour doesn't buy grog, and grog's forbidden here anyway. Still, I'll take whatever you bring.", fx = { align = { honor = 1 } } },
         { text = "Then let's talk about my cut, partner.", next = "BACK", reply = "Now we're talking, partner. Ten percent, and you carry the heavy ones.", fx = { align = { honor = -1 } } },
@@ -712,7 +712,7 @@ P:NPC {
     },
     w_before2 = {
       lines = {
-        { id = "w_before2_default", text = "Every day, but I'd never leave. The grunts here need a way out when the naga come, and somebody has to keep the riders fit to carry them. I'll go back to the Barrens when Ag'tor sends a better master, and he won't, because there isn't one." },
+        { id = "w_before2_default", text = "Every day, but I'd never leave. The grunts here need a way out when the naga come, and I'll not have a wyvern drop a wounded grunt for want of a proper feeding. I'll go back to the Barrens when Ag'tor sends a better master, and he won't, because there isn't one." },
         { id = "w_before2_w1", when = { race = "Orc" }, text = "You'll know what duty is, then. It's doing the job nobody wants, in the place nobody likes, because somebody has to." },
       },
       choices = {

@@ -719,7 +719,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Half the street's just watched your demon walk through my door, for a start. There's something under the Lion's Pride that nobody talks about, I've a reputation to keep, and I'd rather not be the shop that sells it what it needs." },
       },
       choices = {
-        { text = "Your reputation matters. I understand, Bouden.", next = "BACK", reply = "I'm glad you understand it's not personal. I'll sell you anything that isn't for the cellar.", fx = { align = { light = 1 } } },
+        { text = "Your reputation matters. I understand, Bouden.", next = "BACK", reply = "Good, so long as you know it's not personal. I'll sell you anything that isn't for the cellar.", fx = { align = { light = 1 } } },
         { text = "Your caution is costing you good business.", next = "BACK", reply = "It might be, but I'll not lose my good name for a few coppers. Goldshire talks, friend.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1834,7 +1834,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They know, and they pretend not to, which is the arrangement Farley prefers. Zaldimar thinks we're dabblers and I think he's a coward with a library, so we're both satisfied." } },
       choices = {
         { text = "Zaldimar is right to be wary of fel power.", next = "BACK", reply = "Wary of fel, and wary of everything else besides, which is why he'll grow old upstairs with half his books unread.", fx = { align = { light = 1 } } },
-        { text = "Zaldimar's caution keeps him weak. You're right to scorn it.", next = "BACK", reply = "I'm glad someone sees it. Don't tell him I said so, or he'll only lock his door.", fx = { align = { light = -1 } } },
+        { text = "Zaldimar's caution keeps him weak. You're right to scorn it.", next = "BACK", reply = "At last, someone with sense. Don't tell him I said so, or he'll only lock his door.", fx = { align = { light = -1 } } },
         { text = "Enough about Zaldimar.", next = "BACK" },
       },
     },
@@ -2103,7 +2103,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Every day, and that's why I'm still alive, because the ones who stopped fearing them are the ones the Brothers end up burying. You pray to something you hope is kind and I bind something I know isn't, and I'd call mine the more honest arrangement." } },
+      lines = { { id = "xapriest_default", text = "Every day, and I'm still alive for it; the ones who stopped fearing them are the ones the Brothers end up burying. You pray to something you hope is kind and I bind something I know isn't, and I'd call mine the more honest arrangement." } },
       choices = {
         { text = "Then I'll pray for you, whether you want it or not.", next = "BACK", reply = "Pray all you like, priest. My imp finds it soothing, and he's the only one down here who listens.", fx = { align = { light = 1 } } },
         { text = "At least you know what your demon wants. I'll take that.", next = "BACK", reply = "Careful, priest. Talk like that upstairs and the Brothers will be praying for you next.", fx = { align = { light = -1 } } },
@@ -2486,7 +2486,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Gladly, because it's the same hide whether a hunter took it or the winter did, and I'd rather it kept someone warm than rotted in the bracken. My husband Eagan says I'm sentimental about it, but he's the one who buries the ones too far gone." } },
       choices = {
-        { text = "Better used than wasted. That's a fair thanks to give.", next = "BACK", reply = "I'm glad you see it that way, and it's good to hear it from a druid. Eagan will roll his eyes, but he'll agree.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Better used than wasted. That's a fair thanks to give.", next = "BACK", reply = "That's how I see it too, and it's good to hear it from a druid. Eagan will roll his eyes, but he'll agree.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Old or young, a hide's worth coin. Take whatever comes.", next = "BACK", reply = "Old ones make poor leather, so it's not just coin, friend. I take them because they'd rot otherwise.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2537,7 +2537,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Only when it's waste, when somebody kills a wolf for sport and leaves it to rot on the road. If a beast dies, I want every part of it used, because that's the only thanks I know how to give." } },
       choices = {
-        { text = "Using every part honors the creature. That's good, Helene.", next = "BACK", reply = "I'm glad the Light agrees. It's the only prayer I know how to make.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Using every part honors the creature. That's good, Helene.", next = "BACK", reply = "Then the Light and I agree. It's the only prayer I know how to make.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A dead wolf is a dead wolf. Don't fuss over it.", next = "BACK", reply = "Then we'll not agree on that, priest, and I'll not pretend to. Bring me your wolves whole and I'll handle the rest.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Helene.", next = "BACK" },
       },

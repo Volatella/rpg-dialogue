@@ -513,7 +513,7 @@ P:NPC {
       lines = { { id = "mw_default", text = "Both of us, which neither of us will ever admit. A leash without care makes a demon spiteful and care without a leash gets you eaten, so I suppose the Cleft needs the pair of us bickering." } },
       choices = {
         { text = "A firm hand works better than kindness.", next = "BACK", reply = "That's Mirket's way, and it works, mostly. The demons she leashes hate her for it, though.", fx = { align = { order = 1 } } },
-        { text = "Care keeps a demon steadier than fear does.", next = "BACK", reply = "I'm glad to hear someone else say it. Mirket thinks I'm soft, but my demons don't bite.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Care keeps a demon steadier than fear does.", next = "BACK", reply = "Say that louder, so Mirket hears it. He thinks I'm soft, but my demons don't bite.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -602,7 +602,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you may touch the jars, friend. You've clean hands and a careful eye." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't touch the jars. Don't even breathe on them. I've seen how you handle things." },
     { id = "g_hi", text = "Don't touch the jars, please, or at least wash your hands before you eat anything." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and you still have all your fingers. Good, that means you've been reading the labels." },
+    { id = "g_back", when = { metBefore = true }, text = "Still got all your fingers, I see. Good, that means you've been reading the labels." },
     { id = "g_cough", text = "Pardon the cough, friend, it's only the fumes, and it's been only the fumes for six years now. What can I find for you?" },
     { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear! Then you'll know the smell in here, because it's the same as every witch doctor's hut I ever stood in." },
   },

@@ -282,10 +282,10 @@ P:NPC {
     third = "{name} met Ruppo Zipcoil, a gnome engineering supplier camped in the Hinterlands woods.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Hold this, would you? It's the red wire again, and you're the only one I trust with it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Perfect timing, pal! Hold this, would you? It's the red wire again, and you're the only one I trust with it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the red wire, or the blue one, or really anything, and pay before you go." },
     { id = "g_default", text = "Oh! A customer, out here! Hold this for a second, would you, and don't let go of the red wire, and then I'll be right with you." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Good, good, because the thing I was building last time works now, at an efficiency of nearly sixty percent." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, it's you! Good, good, because the thing I was building last time works now, at an efficiency of nearly sixty percent." },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },

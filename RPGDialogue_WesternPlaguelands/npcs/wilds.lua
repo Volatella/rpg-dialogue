@@ -830,7 +830,7 @@ P:NPC {
     },
     job = {
       lines = {
-        { id = "jb_default", text = "Somebody has to finish what I started and get a proper look at Hearthglen, and it can't be me, not on this leg. Clear the camp below us first, and when you've done that, I'll tell you the rest." },
+        { id = "jb_default", text = "I want what I started finished, and a proper look at Hearthglen, and it can't be me, not on this leg. Clear the camp below us first, and when you've done that, I'll tell you the rest." },
       },
       choices = {
         { text = "Rest the leg. I'll clear the camp.", next = "BACK", fx = { affinity = 1 } },
@@ -1155,6 +1155,6 @@ P:NPC {
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad came to Caer Darrow as a guest, and the Barovs treated him like one. I served him tea myself, and I'll never forgive myself for not putting something in it." } },
     lordaeron = { { id = "tp_lordaeron", text = "Caer Darrow was a lovely house when Lordaeron was whole, with gardens on the lake and music in the evenings. I apologize for the state of it now, it isn't what it was." } },
     scourge = { { id = "tp_scourge", text = "The Scourge came to learn necromancy at Caer Darrow, and I hid in the keep for six months watching them. I'd rather not describe what I saw." } },
-    _none = { { id = "tp_none", text = "I'm afraid I wouldn't know, {g:sir|madam}, for we didn't hear much news inside the walls." } },
+    _none = { { id = "tp_none", text = "I wouldn't know, {g:sir|madam}, for we didn't hear much news inside the walls." } },
   },
 }

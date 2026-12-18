@@ -51,7 +51,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Be brief." },
-        { id = "h_again2", text = "I'm listening, for the moment." },
+        { id = "h_again2", text = "You have my ear, for the moment." },
         { id = "h_again_b1", text = "I have a watch to inspect, so be quick." },
       },
       choices = {

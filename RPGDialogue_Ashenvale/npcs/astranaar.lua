@@ -1045,7 +1045,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Too many, between the Warsong, the furbolgs and the demons in the east, and every one is a name I never got to cross off. If your spirits can help bring some home, I'd be glad of them." } },
       choices = {
         { text = "Then cross mine off the right way, Faldreas. I'll return.", next = "BACK", reply = "I will, and gladly. Come back, and I'll cross it the right way.", fx = { align = { order = 1 } } },
-        { text = "Your list won't save anyone.", next = "BACK", reply = "No, but it tells me who to mourn, and that's something. Someone has to keep it.", fx = { align = { order = -1 } } },
+        { text = "Your list won't save anyone.", next = "BACK", reply = "No, but it tells me who to mourn, and that's something. My mother kept such a list in the last war, and I still write it with her pen.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1339,7 +1339,7 @@ P:NPC {
           text = "Word is you pity the Forsaken. Kayneth at Forest Song would call that a warning sign, though with Kayneth everything is a warning sign." },
         { id = "h_default", text = "I am Kimlya, and I keep the inn for scouts, healers, travellers and the occasional lost adventurer. Elune willing, most of them leave in better shape than they came." },
         { id = "h_relara", when = { heardLine = "pelturas.h_default" },
-          text = "So Pelturas told you about Relara. I send broth up for her every night, and she doesn't eat it, but he does, and someone has to look after him." },
+          text = "So Pelturas told you about Relara. I send broth up for her every night, and she doesn't eat it, but he does, and I've known that stubborn man since before either of us had grey in our hair." },
         { id = "h_sentinel", when = { metBefore = true }, text = "A Sentinel fell asleep at that table last night, sitting up with her spear still in her hand, and I didn't have the heart to wake her." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "The lake's black as ink at night, and Astranaar's lanterns float on it. It's the prettiest thing in Ashenvale, and nobody stops to look." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
@@ -1587,7 +1587,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The cult won't wait on us, friend, so let us be brief." },
-        { id = "h_again2", text = "I'm listening. The Light's in no hurry, even when I am." },
+        { id = "h_again2", text = "Say on. The Light's in no hurry, even when I am." },
       },
       choices = {
         { text = "I've cut down a lot of Dark Strand cultists.", next = "dd_strand", when = { killed = { name = "Dark Strand", min = 40 } } },

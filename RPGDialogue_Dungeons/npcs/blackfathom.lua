@@ -132,7 +132,7 @@ P:NPC {
       },
     },
     kill = {
-      lines = { { id = "k_default", text = "Everything can be killed if enough brave people go together, and that's why I'm glad to see you. The lighting of the old braziers in the last chamber calls it up, or so the cultists' notes say." } },
+      lines = { { id = "k_default", text = "Everything can be killed if enough brave people go together, and you look brave enough to make a start. The lighting of the old braziers in the last chamber calls it up, or so the cultists' notes say." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     temple = {
@@ -175,6 +175,6 @@ P:NPC {
       { id = "dp_gv", text = "You've been careless with me and with this place. The Dawn expects better, and so do I." },
     },
     twilights_hammer = { { id = "tp_th", text = "The Twilight's Hammer, cultists who pray for the end of the world.", next = "hammer" } },
-    _none = { { id = "tp_none", text = "I'm sorry, but my mind is on the water. Ask me again somewhere drier." } },
+    _none = { { id = "tp_none", text = "Not now, friend; my mind is on the water. Ask me again somewhere drier." } },
   },
 }

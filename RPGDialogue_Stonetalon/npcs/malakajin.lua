@@ -79,7 +79,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quickly, before the green jar starts bubbling again." },
-        { id = "h_again2", text = "I'm listening. The jars can sit still for a moment." },
+        { id = "h_again2", text = "Talk, mon. The jars can sit still for a moment." },
       },
       choices = {
         { text = "Let me see what you sell.", next = "BUSINESS" },

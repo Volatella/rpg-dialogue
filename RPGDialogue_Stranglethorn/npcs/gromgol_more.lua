@@ -503,7 +503,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The last picker I paid was eaten by a panther, and the herbs rot faster than I can sell them anyway. Druids pick their own and don't get eaten. Everyone else can buy a bandage and stop complaining." } },
       choices = {
-        { text = "The jungle is generous to those who respect it. Learn that.", next = "BACK", reply = "You are right, and the jungle has taught me that lesson more than once with teeth. Perhaps I will learn it properly one day.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The jungle is generous to those who respect it. Learn that.", next = "BACK", reply = "True words, and the jungle has taught me that lesson more than once with teeth. Perhaps I will learn it properly one day.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bandages don't rot, and nobody gets eaten picking them. Sold.", next = "BACK", reply = "Now that is a sensible druid, and a rare one. The last one tried to pay me in mushrooms.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

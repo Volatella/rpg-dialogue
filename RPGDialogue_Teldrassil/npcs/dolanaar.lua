@@ -749,7 +749,7 @@ P:NPC {
       },
     },
     starbreeze2 = {
-      lines = { { id = "sb2_default", text = "When it's safe, and not before. Teldrassil has brave fools enough among its saplings, and someone must be the careful one." } },
+      lines = { { id = "sb2_default", text = "When it's safe, and not before. Teldrassil has brave fools enough among its saplings, and I have buried enough of them to prefer care." } },
       choices = {
         { text = "Wise.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "I'll make it safe.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },

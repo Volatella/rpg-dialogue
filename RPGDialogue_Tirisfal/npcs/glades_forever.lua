@@ -970,7 +970,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Max is beside himself, look at him wag. He's decided you're family, and he's never wrong about people." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who it is! Max is beside himself, look at him wag. He's decided you're family, and he's never wrong about people." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Max is growling a little, I'm afraid, and I've learned to trust his opinion of people." },
     { id = "g_default", text = "Hello there. Mind Max; he'll want to sniff you." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Max remembers you, I think; look at that tail." },
@@ -1334,7 +1334,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I'd know that walk anywhere, even with one eye. Come round to my left side, friend, and stay a while." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "On my blind side again, are you? Stay on my right side, then, where I can't see you, and we'll both be happier for it." },
     { id = "g_default", text = "Come round to my left side, would you? That's the one that works." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. I'd know that walk anywhere, even with one eye." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. I'd know that walk anywhere, even with one eye." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Light feet, and coming up on my blind side. Try the other, friend, it's better manners and you'll get a straighter answer." },
   },
 

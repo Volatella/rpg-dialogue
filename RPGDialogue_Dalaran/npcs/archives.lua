@@ -705,7 +705,7 @@ P:NPC {
           text = "You know why, or you can guess. Our elders remember the Well and what came of it, and they think any kaldorei who touches the arcane is halfway to Azshara's court, and I thought I'd rather prove them wrong somewhere they couldn't watch." },
       },
       choices = {
-        { text = "Your elders are right. That magic drowned a world.", next = "BACK", reply = "I've heard it at every family gathering since I first lit a cantrip, so you'll forgive me if I don't take the lecture any better from a stranger.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "Your elders are right. That magic drowned a world.", next = "BACK", reply = "I've heard it at every family gathering since I first lit a cantrip, so a stranger's lecture lands no softer than theirs did.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Good. Old fears shouldn't decide what you become.", next = "BACK", reply = "How refreshing, and how rare, and if I'd heard that from my mother I might still be living in Ashenvale instead of hemming robes for the Kirin Tor.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

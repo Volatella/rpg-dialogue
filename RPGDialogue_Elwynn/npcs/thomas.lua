@@ -320,7 +320,7 @@ P:NPC {
       },
       choices = {
         { text = "That's no way to run a kingdom.", next = "BACK", reply = "No, it isn't, but I'd lose my post for saying so, and you can say it louder than I can. Tell it to somebody in Stormwind, if they'll listen.", fx = { align = { order = -1 }, opinion = { westfall = "abandoned" } } },
-        { text = "Orders are orders.", next = "BACK", reply = "And I follow them, though it gets harder with every report that goes nowhere. Somebody has to hold this bridge, and it's me.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Orders are orders.", next = "BACK", reply = "And I follow them, though it gets harder with every report that goes nowhere. My father held a bridge in the Second War, and I'll hold this one till they relieve me.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
     army_westfall = {

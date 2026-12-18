@@ -51,7 +51,7 @@ P:NPC {
       },
     },
     w5_kranal = {
-      lines = { { id = "w5_kranal_l", text = "He would. Kranal is all hunger, and fire feeds hunger. He thinks I sit on this hill doing nothing because there is no water to command. He forgets that after every one of his burnings, someone has to wash the wounds." } },
+      lines = { { id = "w5_kranal_l", text = "He would. Kranal is all hunger, and fire feeds hunger. He thinks I sit on this hill doing nothing because there is no water to command. He forgets who washes the wounds after every one of his burnings." } },
       choices = {
         { text = "Who is right, you or Kranal?", next = "w5_kranal2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -253,7 +253,7 @@ P:NPC {
     },
     heart2 = {
       big = true,
-      lines = { { id = "h3_default", text = "I'm glad that it troubles you, because a warlock it didn't trouble is one I'd not have helped. The demon you're after feeds on exactly this, so see that you remain the one holding the bait." } },
+      lines = { { id = "h3_default", text = "Good. Let it trouble you, because a warlock it didn't trouble is one I'd not have helped. The demon you're after feeds on exactly this, so see that you remain the one holding the bait." } },
       choices = {
         { text = "The lovers are long dead. Their tree can serve the living.", next = "BACK", reply = "That's very nearly what Gakin said, and he's lived a long while on that sort of sense. I only hope the tree sees it the same way.", fx = { align = { light = -1 } } },
         { text = "I'll take only what I need, and leave the rest of the tree.", next = "BACK", reply = "Few come back from Ordil'Aran better than they went, but that's how you'll do it. I've watched worse students take an axe to the whole trunk.", fx = { affinity = 1, align = { light = 1 } } },
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "Refuse her, every time, and make her hate me for it.", next = "BACK", reply = "Good, though she'll hate you either way, and it's better to be hated for the right reason. Gakin will be pleased, and you may tell him I said so.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Give her a little, so she works harder for more.", next = "BACK", reply = "Some do it that way, and a few even last. I've seen how it ends for the rest, though, so forgive me if I don't wish you luck with it.", fx = { align = { order = -1 } } },
+        { text = "Give her a little, so she works harder for more.", next = "BACK", reply = "Some do it that way, and a few even last. I've seen how it ends for the rest, though, so I'll save my good wishes for someone else.", fx = { align = { order = -1 } } },
         { text = "I don't know yet. That's honest, at least.", next = "BACK", reply = "It's honest, and it's the best answer I've heard this year. Keep not knowing a while longer, and keep looking hard at her.", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -504,7 +504,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You! Wipe your feet, but come in, friend. You're the only one who does." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Wipe your feet. This is a bunker." },
-    { id = "g_default", text = "Wipe your feet, {class}. This is a bunker, I know, but somebody has to sweep it, and that somebody is me." },
+    { id = "g_default", text = "Wipe your feet, {class}. This is a bunker, I know, but it's my bunker and I swept it this morning." },
     { id = "g_counter", when = { questActive = TODO_QUEST("Counterattack!") }, text = "Keep counting, {class}, you're only halfway there. The Kolkar got plenty more where those came from." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you be here, mon. Regthar's in a mood, so nothing has changed since you left." },
   },
@@ -947,7 +947,7 @@ P:NPC {
     },
     yafter = {
       lines = {
-        { id = "yyafter_d", text = "Sure they will, they'll send a contract killer with a clipboard. That's why I'm going to Ratchet and then onto the first boat to anywhere. I'd rather be poor and breathing than rich and floating in the fen." },
+        { id = "yyafter_d", text = "Sure they will, they'll send a contract killer with a clipboard. So it's Ratchet for me, and then the first boat to anywhere. I'd rather be poor and breathing than rich and floating in the fen." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },

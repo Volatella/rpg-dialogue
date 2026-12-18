@@ -1477,7 +1477,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Every morning, when I wake to stone and orc voices instead of wind in the grass. But the Earth Mother is under these hills too, and somebody must keep a fire burning for the warriors who walk them." } },
+      lines = { { id = "dq_default", text = "Every morning, when I wake to stone and orc voices instead of wind in the grass. But the Earth Mother is under these hills too, and I like to think She is glad of a fire kept burning for the warriors who walk them." } },
       choices = {
         { text = "Our people belong wherever the Horde needs them.", next = "BACK", reply = "Then I will try to belong here too, for a while. Thank you, child.", fx = { align = { order = 1 } } },
         { text = "A tauren belongs on the open plains, not inside a fort.", next = "BACK", reply = "You speak my heart, but the Horde needs us here. When the war is done, I will go home to the grass.", fx = { align = { order = -1 } } },

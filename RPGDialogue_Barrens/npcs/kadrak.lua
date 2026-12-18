@@ -23,7 +23,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, {class}, and I'm glad of it. Grom would have wanted fighters like you on this border, so come, tell me what the forest is doing." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, {class}, and well met again. Grom would have wanted fighters like you on this border, so come, tell me what the forest is doing." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak low, {race}. Say it fast, because the forest is listening, and I've no patience left for anyone who wastes the Warsong's time." },
     { id = "g_rampart", text = "What is it, {class}? Speak quickly, because the forest is listening." },
     { id = "g_reports", when = { questActive = TODO_QUEST("The Warsong Reports") }, text = "My scouts are at Zoram'gar, at Splintertree, and on the road toward Azshara. Bring me all three reports, and don't lose any of them." },

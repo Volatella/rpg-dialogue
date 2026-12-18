@@ -434,6 +434,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I'm a sorcerer of Dalaran, of the sort they send when they'd rather not send anyone important, and I'm told that's a compliment." } },
     dalaran = { { id = "tp_dalaran", text = "It's still standing behind its shield, last I knew, and still arguing about what to do with itself." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's outside my reading, and I've read most of the Violet Citadel's lower library." } },
+    _none = { { id = "tp_none", text = "Ah, that's outside my reading, and I've read most of the Violet Citadel's lower library." } },
   },
 }

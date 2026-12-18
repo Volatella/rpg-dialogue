@@ -424,7 +424,7 @@ P:NPC {
       },
     },
     camp_born2 = {
-      lines = { { id = "cb2_default", text = "Remember it anyway, all of it, because the young ones born in Durotar will never see a fence, and someone has to tell them what we were freed from so they understand what they're guarding. That's no small thing to ask of you, and I'm asking it." } },
+      lines = { { id = "cb2_default", text = "Remember it anyway, all of it, because the young ones born in Durotar will never see a fence, and they must hear from us what we were freed from so they understand what they're guarding. That's no small thing to ask of you, and I'm asking it." } },
       choices = { { text = "I'll tell them, Warchief.", next = "BACK", fx = { affinity = 2 } } },
     },
     dissent = {
@@ -648,7 +648,7 @@ P:NPC {
       },
     },
     alterac2 = {
-      lines = { { id = "al2_default", text = "Still, and they'll never leave it, because the valley is where Durotan's people learned to live without the fire. I asked Drek'Thar to come south with me, and he told me an old wolf doesn't change its den, which was his way of saying someone must keep the old ways where they were kept." } },
+      lines = { { id = "al2_default", text = "Still, and they'll never leave it, because the valley is where Durotan's people learned to live without the fire. I asked Drek'Thar to come south with me, and he told me an old wolf doesn't change its den, which was his way of saying the old ways belong where they were kept." } },
       choices = { { text = "I have another question for you, Warchief.", next = "BACK" } },
     },
     durotan = {

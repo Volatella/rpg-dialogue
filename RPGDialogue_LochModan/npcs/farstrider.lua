@@ -375,7 +375,7 @@ P:NPC {
     dy_beast = {
       lines = { { id = "dyb_default", text = "Could it, now? I'll have you know I'd have taken that bear myself, if my bowstring hadn't snapped, and if the bear hadn't been so very large. Your {pet} looks capable enough, I'll grant, though it keeps staring at my scar, which is rude." } },
       choices = {
-        { text = "My beast and I share the glory.", next = "BACK", reply = "Share it? How very generous of you, and how very unlike Daryl the Bold, but I suppose someone has to be modest.", fx = { align = { light = 1 } } },
+        { text = "My beast and I share the glory.", next = "BACK", reply = "Share it? How very generous of you, and how very unlike Daryl the Bold, but I suppose modesty suits some people.", fx = { align = { light = 1 } } },
         { text = "The glory's mine. The beast just bites.", next = "BACK", reply = "Now that's a hunter after my own heart! Don't tell Marek I said so; he's very sentimental about animals.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -415,7 +415,7 @@ P:NPC {
         { id = "cb_default", text = "Waxing my bowstring, mostly, and thinking about my next great hunt. A hunter of my standing has to choose his quarry carefully, you understand, or he wastes his legend on buzzards." },
       },
       choices = {
-        { text = "A real hunter lets his kills do the boasting.", next = "BACK", reply = "Well, of course they do, but my kills need a bit of help to be heard all the way in Ironforge. Someone has to tell the stories properly.", fx = { align = { honor = 1 } } },
+        { text = "A real hunter lets his kills do the boasting.", next = "BACK", reply = "Well, of course they do, but my kills need a bit of help to be heard all the way in Ironforge. I simply happen to tell the stories best.", fx = { align = { honor = 1 } } },
         { text = "Boast away. A legend is half the hunt.", next = "BACK", reply = "Exactly! Finally, someone who understands! You and I should hunt together sometime, if you can keep up.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else, Daryl.", next = "BACK" },
       },

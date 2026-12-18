@@ -782,7 +782,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Their laughing keeps me up long after the fire burns low, and when it stops, I lie awake waiting for it. The camp's shamans say the hyenas out there are hungry rather than cursed, which makes me feel better, though not enough to sleep through it." } },
       choices = {
-        { text = "Hungry beasts deserve pity more than hatred.", next = "BACK", reply = "I'm glad someone else thinks so. Perhaps the rains will come, and the hyenas will go back to the plains where they belong.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Hungry beasts deserve pity more than hatred.", next = "BACK", reply = "The Earth Mother would say the same. Perhaps the rains will come, and the hyenas will go back to the plains where they belong.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then hunt them until the laughing stops.", next = "BACK", reply = "The herders would thank you, and I'd sleep better, though I'd not cheer. Hunt them if you must, but hunt them quickly.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

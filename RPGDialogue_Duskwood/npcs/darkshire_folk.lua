@@ -182,7 +182,7 @@ P:NPC {
     },
     light = {
       lines = {
-        { id = "li_default", text = "Always, against evil and against heresy both. The Watch guards against the first, and somebody has to root out the second." },
+        { id = "li_default", text = "Always, against evil and against heresy both. The Watch guards against the first, and I root out the second, whether the Watch likes it or not." },
       },
       choices = {
         { text = "What counts as heresy?", next = "light_heresy" },
@@ -196,7 +196,7 @@ P:NPC {
       choices = {
         { text = "Who's on it?", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "That's a dangerous list to keep.", next = "BACK", reply = "I keep it carefully. Someone must, or the next Abercrombie walks among us.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Good. Someone in Darkshire ought to keep that list.", next = "BACK", reply = "I'm glad someone sees it. The list grows, and I check it every night.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good. Someone in Darkshire ought to keep that list.", next = "BACK", reply = "Someone in this town finally sees it. The list grows, and I check it every night.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
     watch = {
@@ -264,7 +264,7 @@ P:NPC {
     stalvan = { { id = "tp_stalvan", text = "Those are old murders, and I hunt the ones still happening." } },
     morbent_fel = { { id = "tp_morbent", text = "A necromancer on a hill, and a town that let him buy its dead. He's on my list, near the very top." } },
     _none = { { id = "tp_none", text = "If it isn't hunting us, I haven't made time for it." } },
-    raven_hill = { { id = "tp_raven_hill", text = "Raven Hill is where Duskwood's dead are thickest, and my household goes there on purpose. Somebody has to make sure they stay down." } },
+    raven_hill = { { id = "tp_raven_hill", text = "Raven Hill is where Duskwood's dead are thickest, and my household goes there on purpose. My grandfather began the work of keeping them down, and I'll not be the one to stop it." } },
     scourge = { { id = "tp_scourge", text = "In Lordaeron they let the dead build an army before anybody took them seriously. We won't make that mistake in Duskwood, and that's why the Carevins hunt rather than wait." } },
     dark_riders = { { id = "tp_dark_riders", text = "The Dark Riders serve a master, and a master can be found. When I find him, the riders will have nothing left to ride for." } },
     argent_dawn = { { id = "tp_argent_dawn", text = "The Argent Dawn fights the dead in the north the way my household fights them here, and I've a letter from one of their officers I haven't answered. I'm not a joiner, but I respect the work." } },
@@ -836,10 +836,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'm so glad! The fog lifted for two whole hours last night, and I've been saving every star I saw to tell you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! The fog lifted for two whole hours last night, and I've been saving every star I saw to tell you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The canopy gives me twenty minutes of sky a night, and I'd rather not spend any of it on you." },
     { id = "g_sky", text = "Ah! Did you know there's a gap in the canopy right above this hut? Some nights it gives me twenty minutes of sky, and I don't waste them." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, good! The fog lifted for nearly an hour last night, and I saw three stars I'd never charted." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, good, you came back! The fog lifted for nearly an hour last night, and I saw three stars I'd never charted." },
   },
 
   notice = {

@@ -1446,7 +1446,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Everythin', an' I keep it tae myself, so the riders keep drinkin' here. Every flight comes back wi' a tale o' Jintha'Alor or the elves at Quel'Danil, an' a canny listener could learn the whole Hinterlands from that stool." } },
       choices = {
-        { text = "What's said at your bar stays there. Good.", next = "BACK", reply = "Aye, it does, an' always will. That's why the riders trust me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "What's said at your bar stays there. Good.", next = "BACK", reply = "Aye, it does, an' always will. The riders know it, too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Secrets like that are worth selling, innkeeper.", next = "BACK", reply = "An' I'd lose every customer I have. Mine stay unsold.", fx = { align = { honor = -1 } } },
         { text = "Pour me something and let's change the subject.", next = "BACK" },
       },

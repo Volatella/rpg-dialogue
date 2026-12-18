@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "Take only what the jungle can spare, and leave the roots.", next = "BACK", reply = "Bless you, that's exactly right. Pull a whole patch and it never comes back, and then we're all buying from the docks.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Strip the patch bare; someone else will if you don't.", next = "BACK", reply = "Someone else will, sadly, and that's why the hills above the cove are going bare. I'd rather you weren't one of them, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Strip the patch bare; someone else will if you don't.", next = "BACK", reply = "Someone else will, sadly, and between you all the hills above the cove are going bare. I'd rather you weren't one of them, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What grows out there in the jungle?", next = "herbs" },
         { text = "Picking herbs in Stranglethorn must be dangerous work.", next = "danger" },
         { text = "How did a human herbalist end up in a goblin port?", next = "why" },
@@ -250,6 +250,6 @@ P:NPC {
     background = { { id = "tp_bg", text = "A Stormwind herbalist who came south with a sailor, and who stayed on at All Things Flora when he didn't come home.", next = "why" } },
     advice = { { id = "tp_ad", text = "Look up before you kneel, friend, because in Stranglethorn the panthers hunt from the branches." } },
     bloodsail = { { id = "tp_blood", text = "I've asked everyone who's fought the Bloodsail whether they ever took his ship, and nobody has heard of it." } },
-    _none = { { id = "tp_none", text = "I'm afraid I only know leaves and roots, friend, and that isn't either of them." } },
+    _none = { { id = "tp_none", text = "Leaves and roots are all I know, friend, and that isn't either of them." } },
   },
 }

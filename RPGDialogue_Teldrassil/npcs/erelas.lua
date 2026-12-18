@@ -228,6 +228,6 @@ P:NPC {
     green_dragons = { { id = "tp_green_dragons", text = "The Circle says Ysera's flight was cool toward this tree, and I believe it. The chicks here hatch a little restless, and I've wondered if that's why." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "I've walked the edge of the Dream once, and there were hippogryphs there as well, bigger and calmer than mine. I came back and fed mine extra, out of guilt." } },
     everlook = { { id = "tp_everlook", text = "Everlook's goblins have asked me twice to sell them hatchlings. They didn't like my answer either time." } },
-    _none = { { id = "tp_none", text = "I'm afraid I know hippogryphs and wildkin and not much else, friend. Vesprystus might know; he talks to everyone who flies." } },
+    _none = { { id = "tp_none", text = "Hippogryphs and wildkin I know, friend, and not much else. Vesprystus might know; he talks to everyone who flies." } },
   },
 }

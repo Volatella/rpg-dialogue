@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "Then make it more than a truce. The isle can't afford this.", next = "BACK", reply = "Ayessa would say the same, and I'll tell her you're on her side. I'll not promise more than that.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "Some blood has to be answered. You're right to hold to that.", next = "BACK", reply = "I'm glad someone understands. I'll keep the truce, but I'll not pretend to like the faces across the table.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "Some blood has to be answered. You're right to hold to that.", next = "BACK", reply = "Then we understand each other. I'll keep the truce, but I'll not pretend to like the faces across the table.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -895,7 +895,7 @@ P:NPC {
     },
     cloth = {
       lines = {
-        { id = "cl_default", text = "We cut it to move the way the wind moves, loose where it should be and caught where it should be, so it flows when you walk. Since the spirits left, people have told me that wearing it feels a little like having them close again, and that's why I keep making it." },
+        { id = "cl_default", text = "We cut it to move the way the wind moves, loose where it should be and caught where it should be, so it flows when you walk. Since the spirits left, people have told me that wearing it feels a little like having them close again, and I'll keep making it for as long as my hands allow." },
       },
       choices = {
         { text = "Does it really comfort people?", next = "cloth2" },
@@ -1116,7 +1116,7 @@ P:NPC {
     below = {
       big = true,
       lines = {
-        { id = "be_default", text = "I keep meaning to, and then I look over the edge of the dock and think better of it. Someone has to stay and keep the town going, I tell myself, but I can't decide whether that's wisdom or only fear." },
+        { id = "be_default", text = "I keep meaning to, and then I look over the edge of the dock and think better of it. The town needs me, I tell myself, but I can't decide whether that's wisdom or only fear." },
       },
       choices = {
         { text = "Go. You'd love the world below the clouds.", next = "BACK", reply = "Maybe I will, one day, and I'll blame you if I fall. Winds guide you.", fx = { affinity = 1, align = { order = -1 }, trait = { brave = 1 } } },

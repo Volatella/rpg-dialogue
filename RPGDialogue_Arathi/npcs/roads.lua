@@ -94,7 +94,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Phin wants to know what they're doing, not merely stop it, and there are more orcs down there than either of us could fight. Kinelory has a plan for the courier, and she'll need someone loud when it goes wrong, so stay close to her." } },
       choices = {
-        { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "I'm glad to hear it. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
+        { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "Thank you. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
         { text = "Kinelory's plan is her own. I'll look after myself.", next = "BACK", reply = "Then I'll look after her myself, from up here, and hope my arrows are faster than her feet.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Quae.", next = "BACK" },
       },
@@ -193,7 +193,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Moving papers and crates, and the crates smell of the apothecaries' work, so Phin wants the names on those papers. I watch who comes and goes, but someone who could get inside the farm would learn more in a night than I have in a month." } },
       choices = {
-        { text = "If the Forsaken brew plague, they have to be stopped.", next = "BACK", reply = "They must, and they will be, if we learn enough before they move. That's why we're watching.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "If the Forsaken brew plague, they have to be stopped.", next = "BACK", reply = "They must, and they will be, if we learn enough before they move. So we watch, and we write down everything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whatever they're brewing could be turned to our use.", next = "BACK", reply = "Turned to our use? I'd sooner see it burned, and so would Phin. Don't let him hear you say that.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I'd like it more than I can say, though I'll still go if you don't, because Phin needs those papers and Quae can't leave her post. Stay close behind me, and if I start shaking, just pretend you didn't see." } },
       choices = {
         { text = "There's no shame in shaking. You're braver than you think.", next = "BACK", reply = "You're kind to say so. I'm not sure it's true, but I'll pretend it is until it's over.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Shaking gets people killed. Steady yourself.", next = "BACK", reply = "You're right, and I'm trying. My legs just haven't heard the news.", fx = { align = { light = -1 } } },
+        { text = "Shaking gets people killed. Steady yourself.", next = "BACK", reply = "Believe me, I'm trying. My legs just haven't heard the news.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Kinelory.", next = "BACK" },
       },
     },

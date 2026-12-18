@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. Be silent a moment, and listen to the sea with me." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Be silent, and then be gone." },
     { id = "g_default", text = "Be silent a moment. Even over the sea's roar, you can hear the fish men gurgling." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. How many did you kill, and did they die screaming?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the hunt. How many did you kill, and did they die screaming?" },
     { id = "g_away", when = { away = 14 }, text = "Away {away}, eh? The fish men haven't gone anywhere, so neither have I." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The tide's in, and they come up with it at night. Keep your weapon close." },
   },
@@ -102,7 +102,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Keep it low, the way an orc speaks on the hunt." },
-        { id = "h_again2", text = "I'm listening to you and the sea both." },
+        { id = "h_again2", text = "My ears are on you and the sea both." },
       },
       choices = {
         { text = "What did the sea do to you, Katar?", next = "sea" },

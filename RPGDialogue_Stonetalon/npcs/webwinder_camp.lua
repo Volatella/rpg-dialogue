@@ -16,7 +16,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Splendid, I've rebuilt the detonator and it's eleven percent less likely to go off by accident, so come and admire it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, hello! Splendid, I've rebuilt the detonator and it's eleven percent less likely to go off by accident, so come and admire it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the crate with the red stripe, or the blue one, or really any of them, please." },
     { id = "g_hello", text = "Oh, good, a visitor! Don't touch the crate with the red stripe. Or the blue one, actually." },
     { id = "g_respite", when = { questActive = TODO_QUEST("A Gnome's Respite") }, text = "Stop ten loggers and ten deforesters in the Crag! Every one you stop buys me an hour at the workbench." },
@@ -134,7 +134,7 @@ P:NPC {
     },
     eaaaes_elves = {
       lines = {
-        { id = "ee_default", text = "They're suspicious of everything with a gear in it, which is fair, because the goblins have given gears a terrible name round here. That's why I'm here: to show them a gear can be a friend." },
+        { id = "ee_default", text = "They're suspicious of everything with a gear in it, which is fair, because the goblins have given gears a terrible name round here. I'm here to show them a gear can be a friend." },
       },
       choices = {
         { text = "Can it, though?", next = "eaaaes_friend" },
@@ -217,7 +217,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Mage, alchemist, engineer and Assembly member in good standing! Mostly good standing. There was an incident with a teapot." } },
     advice = { { id = "tp_ad", text = "Always label your crates, every last one, and don't ask me why; just do it." } },
     venture_company = { { id = "tp_venture", text = "Greedy, wasteful and terrible engineers, and that last one offends me most of all." } },
-    gnomeregan = { { id = "tp_gnomeregan", text = "I'd rather not talk about Gnomeregan, if it's all the same to you. That's why I'm out here saving somebody else's home." } },
+    gnomeregan = { { id = "tp_gnomeregan", text = "I'd rather not talk about Gnomeregan, if it's all the same to you. Saving somebody else's home is easier to think about." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's mages are the finest in the world, and I'd give my left eyebrow to study there. I've already given the right one to an experiment, so it's a fair trade." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor are rebuilding Dalaran, very slowly, very carefully, with a great many wards. I sent them a letter offering my services, and they haven't written back, which I'm choosing to take as a good sign." } },
     tyrande = { { id = "tp_tyrande", text = "Tyrande Whisperwind is the night elves' high priestess, and she's very serious about trees. I'm very serious about explosions, so we have a lot in common, if you squint." } },

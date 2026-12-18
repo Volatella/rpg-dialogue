@@ -332,7 +332,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I will care for your beast, if you have one. The beast has done nothing wrong." },
     { id = "g_hi", text = "Peace. If you have a beast to leave, I will care for it as my own." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The beasts have been well; I sang to them last night." },
-    { id = "g_back2", when = { metBefore = true }, text = "You are back, and the beasts remember you. They heard your step before I did." },
+    { id = "g_back2", when = { metBefore = true }, text = "The beasts remember you. They heard your step before I did." },
     { id = "g_away", when = { away = 14 }, text = "{away} away. The beasts counted the days better than I did." },
   },
   notice = {
@@ -2010,7 +2010,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Peace, friend. Sit across from me. I have a hide here that will teach you much, and I'll gladly share it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Sit, if you must. Do not touch the hide. Listen, and learn, or leave." },
     { id = "g_hi", text = "Peace. Sit across from me, and do not put your hand on that hide until I have told you whose it was." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back. I have a scorpid shell soaking that will be ready for your hands by evening." },
+    { id = "g_back", when = { metBefore = true }, text = "Good. Sit; I have a scorpid shell soaking that will be ready for your hands by evening." },
     { id = "g_away", when = { away = 14 }, text = "{away} away. The leather you left has cured in that time, and it has cured well." },
   },
   notice = {

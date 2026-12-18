@@ -160,7 +160,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and thank goodness! I know exactly how many people I trust with the workshop, and you're one of them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! I know exactly how many people I trust with the workshop, and you're one of them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Quick, if you're going to help, then help, and if not, please stay out of the way." },
     { id = "g_default", text = "Oh, thank goodness, people who aren't troggs! Quick, I need help, and I need it now." },
   },
@@ -388,7 +388,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "s_default", text = "Have you seen the rent in Ironforge? Outrageous! And the dwarves keep asking me to stop testing things indoors. Besides, this is home, and somebody has to be here when we take it back!" } },
+      lines = { { id = "s_default", text = "Have you seen the rent in Ironforge? Outrageous! And the dwarves keep asking me to stop testing things indoors. Besides, this is home, and I intend to be first through the door when we take it back!" } },
       choices = {
         { text = "Gnomeregan will be yours again someday.", next = "BACK", reply = "Oh, I knew it! I've already drawn up the plans for the new storefront.", fx = { align = { order = 1 } } },
         { text = "It's a tomb now. You should leave.", next = "BACK", reply = "A tomb with excellent ventilation, I'll have you know. Well, adequate ventilation.", fx = { align = { order = -1 } } },

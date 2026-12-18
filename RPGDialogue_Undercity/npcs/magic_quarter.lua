@@ -55,7 +55,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Be quick, because the candles burn down and the wards with them." },
-        { id = "h_again2", text = "I'm listening, though half my mind is on the circle behind you." },
+        { id = "h_again2", text = "Go on, though half my mind is on the circle behind you." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "What else? You've a voice like a student who's about to ask something useful for once." },
       },
       choices = {
@@ -588,7 +588,7 @@ P:NPC {
     },
     xshaman = {
       big = true,
-      lines = { { id = "xs_default", text = "They did, and they turned their backs on us, and Thrall had to beg them to come home. I don't ask the spirits for anything, shaman, and I won't pretend my art is clean, but someone has to know how the Legion's weapons work, and I'd rather it was one of us." } },
+      lines = { { id = "xs_default", text = "They did, and they turned their backs on us, and Thrall had to beg them to come home. I don't ask the spirits for anything, shaman, and I won't pretend my art is clean, but the Legion's weapons will be turned on us again, and I'd rather one of us knew how they work." } },
       choices = {
         { text = "Then know them, and never love them.", next = "BACK", reply = "A fair charge, and I'll carry it.", fx = { align = { light = 1 } } },
         { text = "Fair enough. A weapon is a weapon.", next = "BACK", reply = "Don't let the elements hear you say it, or you'll be walking home.", fx = { align = { light = -1 } } },
@@ -1072,7 +1072,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "A schoolmaster on Lordamere Lake, until the plague closed the school. I still carry the key, which I'm told is sentimental of me." } },
     advice = { { id = "tp_ad", text = "Mark your place in a book before you set it down. I never do, and look at me." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. I may have read it somewhere, but if I did, I've shelved it in the wrong place." } },
+    _none = { { id = "tp_none", text = "Now, that I couldn't tell you. I may have read it somewhere, but if I did, I've shelved it in the wrong place." } },
   },
 }
 

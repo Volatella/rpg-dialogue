@@ -64,7 +64,7 @@ P:NPC {
         { id = "h_again3", text = "Still here? Good, because I've still got opinions, and opinions are the only thing I give away." },
       },
       choices = {
-        { text = "A smith should sell a cracked blade as scrap, not steel.", next = "BACK", reply = "Exactly, and that's why my ears are the best investment in the South Seas. I hear a crack, it goes in the bin, and my name stays shiny.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith should sell a cracked blade as scrap, not steel.", next = "BACK", reply = "Exactly, and my ears are the best investment in the South Seas. I hear a crack, it goes in the bin, and my name stays shiny.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the cracked ones to pirates; they'll be dead before it snaps.", next = "BACK", reply = "Ha, sometimes they're dead because it snaps, pal, and their crewmates come lookin' for the smith. Bad business, real bad.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you know.", next = "BUSINESS" },
         { text = "How does a goblin become a master smith?", next = "past" },
@@ -100,7 +100,7 @@ P:NPC {
       },
     },
     past_ear = {
-      lines = { { id = "pae_default", text = "A good blade rings like a bell on a calm morning, and a flawed one goes flat, like a cousin who owes you money and hopes you won't bring it up. I can hear it across the room, and that's why the Blackwater captains bring their cutlasses to me before they buy from anybody." } },
+      lines = { { id = "pae_default", text = "A good blade rings like a bell on a calm morning, and a flawed one goes flat, like a cousin who owes you money and hopes you won't bring it up. I can hear it across the room, and every Blackwater captain in the bay brings a cutlass to me before buying from anybody." } },
       choices = {
         { text = "That's a rare gift, Brikk.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Then I'll bring my blades to you first.", next = "BACK", fx = { trait = { curious = 1 } } },

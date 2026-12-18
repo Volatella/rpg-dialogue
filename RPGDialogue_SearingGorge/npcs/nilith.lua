@@ -125,7 +125,7 @@ P:NPC {
           text = "They undercut honest merchants, they bought from my poachers, and they armed the Dark Iron. You struck them a decisive blow, and their leaders will think twice before sending more cronies to this gorge." },
       },
       choices = {
-        { text = "An honest trade deserves protecting.", next = "BACK", reply = "I'm glad someone outside the trade understands it. Vizzklick will drink to you.", fx = { align = { order = 1 } } },
+        { text = "An honest trade deserves protecting.", next = "BACK", reply = "Good; someone outside the trade understands it. Vizzklick will drink to you.", fx = { align = { order = 1 } } },
         { text = "Honest? You're just clearing out rivals.", next = "BACK", reply = "Rivals who sell to the Dark Iron, yes, and I'll not apologise for it. Think what you like.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Power is for using. I'd bind one too.", next = "BACK", reply = "Then mind the circle, and your patience, because he'll test both every morning. If it goes wrong, I won't be the one sweeping up your ashes.", fx = { align = { light = -1 } } },
-        { text = "Some powers are best left uncalled.", next = "BACK", reply = "Some are, and I'll not argue with you. But someone has to keep the gorge's beasts in line, and mine is very good at it.", fx = { align = { light = 1 } } },
+        { text = "Some powers are best left uncalled.", next = "BACK", reply = "Some are, and I'll not argue with you. But the gorge's beasts need a firm hand, and mine is very good at it.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

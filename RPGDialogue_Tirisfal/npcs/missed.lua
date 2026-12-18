@@ -83,7 +83,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "A sexton at the chapel here, when Deathknell was only a village with a big graveyard. I dug half these graves myself. It's a strange thing to watch the folk you buried climb back out and ask you for directions." } },
       choices = {
-        { text = "The newly risen need order, or they'll wander back to the Scourge.", next = "BACK", reply = "That's why I count them. Every one I keep on the right path is one less for the Lich King.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The newly risen need order, or they'll wander back to the Scourge.", next = "BACK", reply = "I count them every night. Every one I keep on the right path is one less for the Lich King.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Let the newly risen find their own way. Order is just another chain.", next = "BACK", reply = "Another chain, perhaps, but a lighter one than the Lich King's. They'll thank you for it later, or not at all.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you recognise any of them?", next = "yrecog" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -109,7 +109,7 @@ P:NPC {
       },
     },
     ylist = {
-      lines = { { id = "ylist_x", text = "They were people of this parish, once, and I'll not have them forgotten just because they came back wrong. Somebody has to keep the list." } },
+      lines = { { id = "ylist_x", text = "They were people of this parish, once, and I'll not have them forgotten just because they came back wrong. I keep the list, and I keep it in my best hand." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     hello = {
@@ -246,7 +246,7 @@ P:NPC {
       lines = { { id = "yking_x", text = "Terenas? I saw him once, at a parade, waving at the crowd from a white horse. He looked tired. I suppose kings do. I served his army nine years and never met him, which is the usual arrangement." } },
       choices = {
         { text = "The Deathguard's watch is what keeps Deathknell from the Scourge.", next = "BACK", reply = "Most days it's also the only thing keeping me from boredom. Thank you for noticing.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "A graveyard doesn't need guards. The dead aren't going anywhere.", next = "BACK", reply = "Except these dead walk off every morning, {class}, and somebody has to point them toward Brill.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "A graveyard doesn't need guards. The dead aren't going anywhere.", next = "BACK", reply = "Except these dead walk off every morning, {class}, and I point them toward Brill before they wander into the Crusade's arms.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you mourn him?", next = "ymourn" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -376,7 +376,7 @@ P:NPC {
     },
     x3_order2 = {
       lines = {
-        { id = "x3_order2_1", text = "There's the answer the Deathguard wants and the answer I'd want for my own boys, and they've never once been the same. That's why I stand this road myself and don't send recruits to it, because I'd rather be the one who has to choose." },
+        { id = "x3_order2_1", text = "There's the answer the Deathguard wants and the answer I'd want for my own boys, and they've never once been the same. I stand this road myself and don't send recruits to it. I'd rather be the one who has to choose." },
       },
       choices = {
         { text = "That's a heavy thing to carry. Something else.", next = "BACK" },
@@ -731,7 +731,7 @@ P:NPC {
       lines = { { id = "ygrain_x", text = "I didn't know. None of us did. The Cult paid well and the sacks looked like any others. Does a man who carried poison without knowing it share the blame, do you think?" } },
       choices = {
         { text = "No. The Cult of the Damned bears the guilt.", next = "BACK", reply = "Kind words. I've heard them before. They don't stick.", fx = { align = { light = 1 } } },
-        { text = "Maybe. Ignorance doesn't bring the dead back.", next = "BACK", reply = "No. It doesn't. That's why I walk this road now.", fx = { align = { light = -1 } } },
+        { text = "Maybe. Ignorance doesn't bring the dead back.", next = "BACK", reply = "No. It doesn't. I learned that the hard way, and now I walk this road.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

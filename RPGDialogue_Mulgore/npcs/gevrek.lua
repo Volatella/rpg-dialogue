@@ -523,7 +523,7 @@ P:NPC {
     },
     mu_brood = {
       lines = {
-        { id = "mu_br_default", text = "The spiders answer to a broodmother called Valraxx, who nests deep in Gloomrise, and while she lives her children will keep coming. The Ring can calm the spirits, but someone must go down and end her." },
+        { id = "mu_br_default", text = "The spiders answer to a broodmother called Valraxx, who nests deep in Gloomrise, and while she lives her children will keep coming. The Ring can calm the spirits, but ending her takes a blade, not a song." },
         { id = "mu_br_done", when = { questDone = TODO_QUEST("The Broodmother") }, text = "Valraxx was their mother, and you have already ended her, for which the ancestors are grateful. Her children wander without a will now, and the Ring is calming the spirits they disturbed." },
       },
       choices = {

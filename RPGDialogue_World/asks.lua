@@ -16,7 +16,7 @@ P:Pool {
     },
     trade = {
       { id = "tr1", text = "I stand here, I watch the road, and I stop anyone who needs stopping, though most days nobody does, and those are the good days." },
-      { id = "tr2", text = "I keep the peace, {class}, which mostly keeps itself, but somebody has to be seen doing it or folk start to wonder." },
+      { id = "tr2", text = "I keep the peace, {class}, which mostly keeps itself, but a guard has to be seen doing it or folk start to wonder." },
       { id = "tr_cold", when = { disposition = { max = 34 } }, text = "I stop people who need stopping, and right now I'm deciding about you." },
     },
     advice = {
@@ -37,7 +37,7 @@ P:Pool {
       { id = "ad4", when = { faction = "Alliance" }, text = "If you're heading into the hills, tell somebody where you're going, because it saves us guessing which ravine to search." },
       { id = "ad5", when = { faction = "Horde" }, text = "Strength is good, but strength with a plan is better. Strength without one ends up in the healer's tent." },
       { id = "ad_warm", when = { disposition = { min = 65 } }, text = "Learn the names of the guards on your road, and we'll learn yours. A guard runs faster for someone he knows." },
-      { id = "ad_warrior", when = { class = "WARRIOR" }, text = "Don't start a fight on the road just because you'd win it. Somebody has to write it up afterwards, and that's me." },
+      { id = "ad_warrior", when = { class = "WARRIOR" }, text = "Don't start a fight on the road just because you'd win it. I'm the one who writes it up afterwards, and my hand cramps something fierce." },
       { id = "ad_paladin", when = { class = "PALADIN" }, text = "Folk will bring you their troubles because of the armour. Listen to them, but bring the serious ones to us." },
       { id = "ad_hunter", when = { class = "HUNTER" }, text = "Keep your beast leashed near the farms. I've settled more fights over dead chickens this season than over anything else." },
       { id = "ad_rogue", when = { class = "ROGUE" }, text = "Whatever you're planning, don't plan it on my watch. I'd hate to have to remember your name." },

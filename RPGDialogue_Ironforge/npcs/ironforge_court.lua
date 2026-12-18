@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "mekkatorque_human_soft" }, priority = 10,
       text = "My friend from the human kingdoms! I've drafted a fourth proposal with your phrasing in it, and I'm cautiously optimistic, which for me is practically cheering." },
     { id = "g_tinker", text = "Hello, hello! Mind the floor, there's a gear loose somewhere; there's always a gear loose somewhere." },
-    { id = "g_gnome", when = { race = "Gnome" }, text = "A gnome! Good, good. Are you eating properly, and sleeping? Someone has to ask, and it may as well be me." },
+    { id = "g_gnome", when = { race = "Gnome" }, text = "A gnome! Good, good. Are you eating properly, and sleeping? I ask every gnome who comes through these doors, and I'll keep on asking." },
     { id = "g_back", when = { metBefore = true }, text = "Splendid, you came back! I've had four ideas since you left, and only three of them were terrible." },
     { id = "g_away", when = { away = 14 }, text = "Finally, someone to tell! I've had eleven ideas since you left {away} ago, and at least two of them worked, so I've been meaning to tell somebody." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "My, you've grown capable since we last spoke, and I mean that with great admiration. If Gnomeregan had a hundred like you, we'd have it back by spring." },
@@ -186,7 +186,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Oh, enormously, for the troggs that poured out of the deep have spread all over Dun Morogh, and someone has to watch where they go. A hunter who could track them back to the city's outer tunnels would save my engineers a great many dangerous guesses." },
+        { id = "xhuntcl_default", text = "Oh, enormously, for the troggs that poured out of the deep have spread all over Dun Morogh, and I lose sleep over where they go. A hunter who could track them back to the city's outer tunnels would save my engineers a great many dangerous guesses." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "And your {pet}! Splendid creature; I once designed a mechanical one, but it kept trying to fetch the furniture." },
       },
       choices = {
@@ -248,7 +248,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Gelbin Mekkatorque, High Tinker of Gnomeregan, and elected, I'll have you know. Gnomeregan isn't fit to live in just now, not since my advisor Thermaplugg betrayed us, so we tinker in Ironforge, by the King's kindness." },
         { id = "h_betrayal", tags = { "news" }, when = { questActive = TODO_QUEST("The Grand Betrayal") },
-          text = "Thermaplugg, my own advisor, is down in the city still, ruling the poor sick souls we left behind. I sentenced him, and now someone has to carry the sentence down there." },
+          text = "Thermaplugg, my own advisor, is down in the city still, ruling the poor sick souls we left behind. I sentenced him, and the sentence is mine to carry down there, one way or another." },
         { id = "h_betrayal_done", tags = { "news" }, when = { questDone = TODO_QUEST("The Grand Betrayal") },
           text = "So Thermaplugg is finished. I expected to feel lighter, and instead I mostly feel tired, but thank you all the same." },
         { id = "h_gnomeregan_resolved", tags = { "news" }, when = { thread = { id = "gnomeregan_lost", state = "resolved" } },
@@ -560,7 +560,7 @@ P:NPC {
       },
       choices = {
         { text = "Our people need every weapon now, High Tinker.", next = "BACK", reply = "Perhaps they do, and I can't argue with the need, but I'd like to understand it before I decide, so we'll talk again soon.", fx = { align = { light = -1 } } },
-        { text = "I keep it leashed. I know what it costs.", next = "BACK", reply = "I'm glad to hear it. Gnomeregan has had quite enough of things that were supposed to stay leashed.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "I keep it leashed. I know what it costs.", next = "BACK", reply = "That's a great relief to hear. Gnomeregan has had quite enough of things that were supposed to stay leashed.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Surely locking the books is overcautious?", next = "lock_why" },
       },
     },
@@ -2364,7 +2364,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Senate should search every forge.", next = "BACK", reply = "An' frighten half the honest smiths in the city intae thinkin' their neighbours are traitors? I've thought it, an' I've decided against it, though some nights I'm no' sure I was right.", fx = { align = { order = 1 } } },
-        { text = "Suspicion would do the Dark Irons' work for them.", next = "BACK", reply = "Aye, that's the trap, an' that's why I only say it in the Senate an' no' in the taverns. A city that turns on itself has saved the enemy the walk.", fx = { align = { order = -1 } } },
+        { text = "Suspicion would do the Dark Irons' work for them.", next = "BACK", reply = "Aye, that's the trap, so I only say it in the Senate an' no' in the taverns. A city that turns on itself has saved the enemy the walk.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Senator.", next = "BACK" },
       },
     },

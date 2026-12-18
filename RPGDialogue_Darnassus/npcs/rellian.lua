@@ -195,6 +195,6 @@ P:NPC {
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's flight sleeps beneath the great trees in Ashenvale and Feralas and the human lands. The ground around those trees grows strange lately, and I don't like it." } },
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil grew from the Well's waters and Teldrassil grew from Fandral's will. I've kept seeds from both, and I'll let you guess which ones sprout more willingly." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are the only furbolgs left untouched by the corruption, and they guard their tunnels in Felwood fiercely. Bring them clean seeds and they'll speak with you." } },
-    _none = { { id = "tp_none", text = "I'm afraid that's outside my seed beds, friend. Ask someone at the Enclave, where the druids have had ten thousand years to learn the answer." } },
+    _none = { { id = "tp_none", text = "That's outside my seed beds, friend. Ask someone at the Enclave, where the druids have had ten thousand years to learn the answer." } },
   },
 }

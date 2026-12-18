@@ -254,7 +254,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "There are more than yesterday and fewer than tomorrow. That's my joke, and it keeps me standing. Your spirits might have a better one." } },
       choices = {
         { text = "Then I'll help bring the count down, Feldon.", next = "BACK", reply = "You'd be the first to try in earnest, and I'd be grateful. I've run out of jokes and fingers both.", fx = { align = { honor = 1 } } },
-        { text = "There'll always be more gnolls. Count something cheerier.", next = "BACK", reply = "What else is there, the wolves? No, I'll keep counting gnolls, because someone has to know how bad it is.", fx = { align = { honor = -1 } } },
+        { text = "There'll always be more gnolls. Count something cheerier.", next = "BACK", reply = "What else is there, the wolves? No, I'll keep counting gnolls, because the Magistrate won't send for help on a guess.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "More carefully, because the gnolls I can estimate and the fallen I have to spell right. The list goes to Stormwind with the report, and I suspect it's the page they read least." } },
       choices = {
         { text = "Then I'll pray over every name on that list.", next = "BACK", reply = "Someone ought to, and it may as well be you. I'll make sure the names are spelled right.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Counting the dead won't help the living, Deputy.", next = "BACK", reply = "Maybe not, but it's the only thing I can do for them now. Someone has to remember.", fx = { align = { light = -1 } } },
+        { text = "Counting the dead won't help the living, Deputy.", next = "BACK", reply = "Maybe not, but it's the only thing I can do for them now. I knew every one of their mothers.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Deputy?", next = "BACK" },
       },
     },
@@ -468,7 +468,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "More every week, with gnolls and orcs both and too few guards to watch them. That's why I ask everyone where they're walking, and your spirits won't stop me asking." } },
+      lines = { { id = "xdsham_default", text = "More every week, with gnolls and orcs both and too few guards to watch them. So I ask everyone where they're walking, and your spirits won't stop me asking." } },
       choices = {
         { text = "Ask all you like, Parker. Order keeps us safe.", next = "BACK", reply = "I will, and I'll keep asking until the last orc's gone. Where are you headed, then?", fx = { align = { order = 1 } } },
         { text = "Ask less, guard more. That's what you're for.", next = "BACK", reply = "I do both, friend, and I'll keep doing both. Now, where are you headed?", fx = { align = { order = -1 } } },
@@ -789,7 +789,7 @@ P:NPC {
 
         { id = "h_default", text = "I'm Darcy. I wait tables at the inn and I hear all the gossip, and I pass on only the nice parts, mostly." },
         { id = "h_lunch", tags = { "news" }, when = { questActive = TODO_QUEST("A Free Lunch") },
-          text = "It's only lunch, for Parker out on the road. He forgets to eat, so somebody has to remember for him, but don't tell him I said that." },
+          text = "It's only lunch, for Parker out on the road. He forgets to eat, and I've never been able to watch a man go hungry, but don't tell him I said that." },
         { id = "h_daffodils", tags = { "news" }, when = { questActive = TODO_QUEST("Delivering Daffodils") },
           text = "Daffodils from Parker? Oh, they're lovely, they really are! They're Martie's favourites, though, so did she pick these on purpose?" },
         { id = "h_after", when = { questDone = TODO_QUEST("Delivering Daffodils") },
@@ -880,7 +880,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     parker = {
-      lines = { { id = "p_default", text = "Parker's a big, brave Stormwind guard who forgets his own lunch, so somebody has to remember. That's all it is." } },
+      lines = { { id = "p_default", text = "Parker's a big, brave Stormwind guard who forgets his own lunch, and I've a soft spot for brave men who forget things. That's all it is." } },
       choices = {
         { text = "That's all?", next = "parker_all" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -988,7 +988,7 @@ P:NPC {
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "They would, and that's why I grow them down by the lake where I can see them, not by the road. Alma Jainrose, who teaches herbcraft in town, taught me which ones mend and which ones kill, and she made me promise to sell only the first sort." } },
+      lines = { { id = "xro_default", text = "They would, so I grow them down by the lake where I can see them, not by the road. Alma Jainrose, who teaches herbcraft in town, taught me which ones mend and which ones kill, and she made me promise to sell only the first sort." } },
       choices = {
         { text = "Every blade needs an edge, Martie.", next = "BACK", reply = "Not mine, love, not ever. I made Alma a promise, and I'll keep it.", fx = { align = { honor = -1 } } },
         { text = "Your promise is a good one. Keep it.", next = "BACK", reply = "I will, and I'm glad you think so. Alma would be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -1007,7 +1007,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Peacebloom and silverleaf, mostly, and a bit of earthroot when I can find it, because the healer swears by it for a fever. I grow the flowers for nobody in particular, but the herbs I grow for everybody, and that's the difference." } },
       choices = {
-        { text = "Your herbs do the Light's work too, Martie. Keep growing them.", next = "BACK", reply = "I think so too, and that's why I grow them. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your herbs do the Light's work too, Martie. Keep growing them.", next = "BACK", reply = "I think so too; it's half of why I kneel in the mud every morning. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Herbs are just plants. The healer does the real work.", next = "BACK", reply = "The healer would say otherwise, and so would the fevered. Herbs are a start.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Martie.", next = "BACK" },
       },

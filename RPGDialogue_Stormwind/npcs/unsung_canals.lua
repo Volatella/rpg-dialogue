@@ -250,9 +250,9 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Every day, and always the same three, so I could recite their names in my sleep. He's proud of where he learned, and I don't begrudge him that, but someone has to look forward while he looks back." } },
+      lines = { { id = "xmage_default", text = "Every day, and always the same three, so I could recite their names in my sleep. He's proud of where he learned, and I don't begrudge him that, but I'm the one who looks forward while he looks back, and the shop needs both." } },
       choices = {
-        { text = "Remembering the masters keeps the craft honest.", next = "BACK", reply = "Maybe it does, but it doesn't keep the shop open. Somebody has to keep the books.", fx = { align = { order = 1 } } },
+        { text = "Remembering the masters keeps the craft honest.", next = "BACK", reply = "Maybe it does, but it doesn't keep the shop open. The books won't balance on old masters' names.", fx = { align = { order = 1 } } },
         { text = "You're right. The future matters more than old names.", next = "BACK", reply = "Finally, someone sensible! I'll tell Lucan, and he'll sulk.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -298,7 +298,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Every day. Leave him to it and he'd spend the whole morning explaining the old masters to a farmhand. Someone has to keep the shop running, and Lucan won't." } },
+      lines = { { id = "xapala_default", text = "Every day. Leave him to it and he'd spend the whole morning explaining the old masters to a farmhand. Lucan would let the shop drift into the canal, bless him, so I run it." } },
       choices = {
         { text = "Keeping things in order is a duty too, Jessara.", next = "BACK", reply = "Someone sees it. Lucan thinks I just enjoy saying no.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let him talk. Knowledge shared is never wasted.", next = "BACK", reply = "You say that because you've never heard the whole lecture. Twice.", fx = { align = { order = -1 } } },

@@ -851,7 +851,7 @@ P:NPC {
     },
     w2_home_keep = {
       lines = {
-        { id = "w2_home_keep_l0", text = "The letters, I suppose. Half the soldiers in Bruuk's can't write, and they bring me their words for home, and somebody has to put them down properly. If I left, who would they bring them to?" },
+        { id = "w2_home_keep_l0", text = "The letters, I suppose. Half the soldiers in Bruuk's can't write, and they bring me their words for home, and I put them down properly, every word. If I left, who would they bring them to?" },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -986,7 +986,7 @@ P:NPC {
           text = "A tailor's the one who keeps a camp dry, for somebody has tae stitch the canvas an' patch the bedrolls. Show me ye can sew a seam that holds, an' I'll show ye what tae make for yer fire." },
       },
       again = {
-        { id = "h_again", text = "I'm glad o' the rest, honestly, so ask." },
+        { id = "h_again", text = "My needle could use the rest, honestly, so ask." },
         { id = "h_again2", text = "I can pin and listen both, so don't let me stop ye." },
       },
       choices = {

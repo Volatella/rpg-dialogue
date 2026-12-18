@@ -198,7 +198,7 @@ P:NPC {
 
   topics = {
     trade = { { id = "tp_trade", text = "Bring it to me if you want it safe, or take it to the auction house if you want it gone." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief told me once that a people who can lock up their wealth are a people who expect to live. That's why I keep this vault, and that's why I keep it well." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief told me once that a people who can lock up their wealth are a people who expect to live. I keep this vault for his sake, and I keep it well." } },
     internment = { { id = "tp_internment", text = "In the camps, no orc owned anything, not even a name. Now they bring me gold and heirlooms, and every time I lock one away I remember that." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got a bank too, run by goblins who'll take your gold whether you're Horde or Alliance. I'd never let an enemy deposit here, but I respect a good ledger." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel's banks are neutral, which means they'll hold your gold and your enemy's in the same vault. That's not how I'd run things, but it seems to work for them." } },
@@ -687,7 +687,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "There were warlocks in every clan, once, and the Shadow Council behind them, whispering in the chieftains' ears. I'm writing down that your guild walks in here with a demon at its heel, because I record the new guilds so the Horde never again has a clan whose masters hide in the dark." },
       },
       choices = {
-        { text = "Good. Openness keeps the Horde strong.", next = "BACK", reply = "That's why I record them all. We had a hidden master once, in the Shadow Council, and look where it led.", fx = { align = { order = 1 } } },
+        { text = "Good. Openness keeps the Horde strong.", next = "BACK", reply = "I record them all, every name. We had a hidden master once, in the Shadow Council, and look where it led.", fx = { align = { order = 1 } } },
         { text = "Some power is best kept in the dark.", next = "BACK", reply = "The Shadow Council kept their power in the dark, and they sold us to demons. I'll be watching you, and so will the Warchief.", fx = { align = { order = -1 } } },
         { text = "What were the old clans like?", next = "clans" },
       },
@@ -768,7 +768,7 @@ P:NPC {
       big = true,
       lines = { { id = "cb_default", text = "Freer, perhaps, and also always at each other's throats. The Warchief's Horde is the first that chose to be one, and a hundred small guilds who chose it fill my book more proudly than one great clan that was forced." } },
       choices = {
-        { text = "Old clan names won't hold this city together.", next = "BACK", reply = "They won't, and the Warchief knows it. That's why he lets me sit here with my ink and my rolls.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Old clan names won't hold this city together.", next = "BACK", reply = "They won't, and the Warchief knows it. He lets me sit here with my ink and my rolls all the same, so nobody forgets them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A people without their clans has lost something.", next = "BACK", reply = "I grieve it every day. But we chose something new, at least.", fx = { align = { order = -1 } } },
       },
     },
@@ -1414,7 +1414,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try it, Lumak. Some quiet would do me good.", next = "BACK", reply = "Send it away for an hour and see what you hear. It may surprise you.", fx = { align = { light = 1 } } },
-        { text = "I don't need peace. I need power.", next = "BACK", reply = "I'm sorry for you, then. What I found on the river can't be had any other way.", fx = { align = { light = -1 } } },
+        { text = "I don't need peace. I need power.", next = "BACK", reply = "Then I pity you. What I found on the river can't be had any other way.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1718,7 +1718,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I'd forge it honest, the same as for any grunt. The Silver Hand's hammers came down on my people in the camps, and I've hated the shape since, but a smith judges the arm swinging it. Swing it for the Horde and it's a good hammer." } },
       choices = {
         { text = "It will only ever swing for the Horde.", next = "BACK", reply = "Then it's a good hammer, whatever shape it is, and I'll forge it gladly.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A hammer swings where its owner chooses.", next = "BACK", reply = "That's why I look at the arm before I take the coin.", fx = { align = { honor = -1 } } },
+        { text = "A hammer swings where its owner chooses.", next = "BACK", reply = "True, so I look at the arm before I take the coin.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

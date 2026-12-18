@@ -483,7 +483,7 @@ P:NPC {
           text = "Look at you! You've grown since we last spoke; you walk like somebody who's slept under the open sky and woken up glad of it." },
         { id = "h_default", key = true, text = "Raan Wildwind, at your service. You've got that itch in your boots, I can tell, the one that sends a body out past the last village looking for gold and a good story. If you mean to live long enough to find either, you'll need to know how to look after yourself in the wilds, and I can show you." },
         { id = "h_adventurer", tags = { "news" }, when = { questActive = TODO_QUEST("The Adventurer") },
-          text = "Well met! More and more of you young ones are leaving the grove to seek your fortunes, and somebody has to show you how to sleep outdoors without waking up in a cirrusfly nest." },
+          text = "Well met! More and more of you young ones are leaving the grove to seek your fortunes, and I've made it my hobby to show you how to sleep outdoors without waking up in a cirrusfly nest." },
         { id = "h_done", tags = { "news" }, when = { questDone = TODO_QUEST("The Great Outdoors") },
           text = "You've got the basics now. Go into Shen'dar Village and learn a trade from the trainers there, because every trade has something it can add to a camp, and they'll show you what yours is." },
       },
@@ -818,7 +818,7 @@ P:NPC {
     },
     peace = {
       big = true,
-      lines = { { id = "pe_default", text = "Peaceful, and that's why I keep at it. Everyone else is choosing between the orders or chasing cultists, and I'd rather sit by the water and feed my neighbours, though some call that hiding." } },
+      lines = { { id = "pe_default", text = "Peaceful, and I like peaceful. Everyone else is choosing between the orders or chasing cultists, and I'd rather sit by the water and feed my neighbours, though some call that hiding." } },
       choices = {
         { text = "Feeding people is its own duty. Keep at it.", next = "BACK", reply = "I'll tell that to the next Peacekeeper who sneers at my rod.", fx = { align = { order = 1 } } },
         { text = "It is hiding, and the isle needs every hand.", next = "BACK", reply = "Maybe so. But hungry hands don't fight well either.", fx = { align = { order = -1 } } },
@@ -1043,7 +1043,7 @@ P:NPC {
 
     build = {
       lines = {
-        { id = "bu_default", text = "A little of everything, out of whatever the forest provides, because there's no Tinker Town up here to buy sprockets from. That's why I need the forest's bounty, you see: wood, sap, odd bits that grow here and nowhere else." },
+        { id = "bu_default", text = "A little of everything, out of whatever the forest provides, because there's no Tinker Town up here to buy sprockets from. So I lean on the forest's bounty, you see: wood, sap, odd bits that grow here and nowhere else." },
       },
       choices = {
         { text = "Does any of it actually work?", next = "build_work" },

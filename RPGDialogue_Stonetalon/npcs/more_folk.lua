@@ -597,7 +597,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, hey, friend! Genuine Company armor, and for you, the real genuine kind!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey. Over here, mind the gap. Armor, if you want it. Pay up front, though." },
     { id = "g_hi", text = "Hey! Hey, over here, mind the gap! Armour, friend, genuine Company armour, and ya look like ya could use some." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and nobody followed ya, so that's a good day already! What'll it be?" },
+    { id = "g_back", when = { metBefore = true }, text = "Look who walked back in, and nobody followed ya, so that's a good day already! What'll it be?" },
     { id = "g_away", when = { away = 14 }, text = "{away}, pal, and I'm still on this stinkin' platform. Buy somethin', make my day." },
   },
   notice = {

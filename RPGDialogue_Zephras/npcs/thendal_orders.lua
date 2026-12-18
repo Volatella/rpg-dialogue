@@ -166,7 +166,7 @@ P:NPC {
     },
     skysight_fade = {
       lines = {
-        { id = "sf_default", text = "It is fading, in our people as a whole; fewer of us are born with it, and those who are hear less than our grandparents did. That's why I make every youngster with a spark of it exercise it, because our gifts may be what keeps us alive." },
+        { id = "sf_default", text = "It is fading, in our people as a whole; fewer of us are born with it, and those who are hear less than our grandparents did. So I make every youngster with a spark of it exercise it, because our gifts may be what keeps us alive." },
       },
       choices = {
         { text = "Then I'll practise it.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
@@ -681,7 +681,7 @@ P:NPC {
       },
       again = {
         { id = "do_h_again", text = "Another question? Good; questions are the only thing in here that don't gather dust." },
-        { id = "do_h_again2", text = "I'm listening. I can read and listen at once, whatever my apprentices claim." },
+        { id = "do_h_again2", text = "Ask away. I can read and listen at once, whatever my apprentices claim." },
       },
       choices = {
         { text = "What have our people forgotten?", next = "lost" },

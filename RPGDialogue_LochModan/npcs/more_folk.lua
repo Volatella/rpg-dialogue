@@ -371,7 +371,7 @@ P:NPC {
     third = "{name} met Deek Fizzlebizz, a gnome engineering trainer on the Stonewrought Dam.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I recalibrated the number three sluice by four percent since your visit, and I've been dying to show someone who'll appreciate it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! I recalibrated the number three sluice by four percent since your visit, and I've been dying to show someone who'll appreciate it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The dam is very busy, and so am I, so please state your engineering business." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back, they say the wind's too much. Come and see what I've done to the number three sluice." },
     { id = "g_hi", text = "Hello, hello! Isn't the dam marvellous? Six thousand tons of stone, and every gear in it calculated to the last tooth!" },
@@ -426,7 +426,7 @@ P:NPC {
     w2_fail = {
       narr = "He stops smiling, which on Deek looks almost like pain.",
       lines = {
-        { id = "w2_fail_l0", text = "The loch would empty down the valley in an afternoon and take Thelsamar's lower houses with it, and the farms, and probably the road to Ironforge. That's why I check the sluices every morning, even the ones nobody else thinks matter." },
+        { id = "w2_fail_l0", text = "The loch would empty down the valley in an afternoon and take Thelsamar's lower houses with it, and the farms, and probably the road to Ironforge. I check the sluices every morning, even the ones nobody else thinks matter." },
       },
       choices = {
         { text = "Does anyone else check them?", next = "w2_fail_who" },
@@ -1161,7 +1161,7 @@ P:NPC {
     irene = { { id = "tp_irene", text = "Irene Sureshot, the gunsmith. She's the best at her trade I've ever met, and I'd thank you not to tell her I said it." } },
     farstriders = { { id = "tp_far", text = "They hunted with elven rangers once, and they still keep a few of the old ways about wood and patience, under all the gunsmoke." } },
     background = { { id = "tp_bg", text = "I'm a bowyer from the south who came for the timber. That's the whole of it." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. I spend most of my days looking at wood grain." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you. I spend most of my days looking at wood grain." } },
   },
 }
 

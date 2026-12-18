@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "dr_rmst_default", text = "Beneath the hills by the lake, in the Stormrage Barrow Dens, where the deepest sleepers lie. His body rests there and his spirit walks the Dream, and he has walked it so long that some of the young ones speak of him as a story rather than a druid who will one day wake." } },
       choices = {
         { text = "He'll wake when we need him most. I believe that.", next = "d_road", reply = "So I believe, little one, on most days. On the others I sit by his den and tell him what the world is doing, in case he can hear.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "We can't wait on Malfurion. The Circle must lead itself.", next = "d_road", reply = "You are right, and I think he would say so himself. He did not teach us so that we would sit and wait for him.", fx = { align = { order = -1 } } },
+        { text = "We can't wait on Malfurion. The Circle must lead itself.", next = "d_road", reply = "Wisely said, little one, and I think he would say so himself. He did not teach us so that we would sit and wait for him.", fx = { align = { order = -1 } } },
         { text = "May I see the barrow dens?", next = "d_storm2" },
         { text = "Can we turn to something else, Keeper?", next = "d_road" },
       },
@@ -847,7 +847,7 @@ P:NPC {
   nodes = {
     d_ledger = {
       big = true,
-      lines = { { id = "dr_rbl_default", text = "I don't believe in chance, and I believe even less in a druid who 'meant to write'. Druids go into the Dream and don't always say when they'll be back, and someone must know who's missing. The ledger is how the Circle keeps count of its own." } },
+      lines = { { id = "dr_rbl_default", text = "I don't believe in chance, and I believe even less in a druid who 'meant to write'. Druids go into the Dream and don't always say when they'll be back, and I'll not lose a druid to carelessness while I keep this book. The ledger is how the Circle keeps count of its own." } },
       choices = {
         { text = "Write mine plainly, Rabine. I'll always come back.", next = "BACK", reply = "I'll hold you to it, and I'll underline it, which I almost never do. Mind you don't make a liar of my ink.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather not be counted. Druids should come and go freely.", next = "BACK", reply = "Freely, yes, and you will. But the day you don't come back, you'll be glad somebody noticed.", fx = { align = { order = -1 } } },
@@ -1006,9 +1006,9 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Lists, mostly, and a good memory. The druids arrive from Darnassus and Thunder Bluff and expect the moonwell clean and the beds ready, and they are, because I see to it. Druids are wise about the forest and hopeless about laundry, I'm afraid, and someone has to be the opposite." } },
+      lines = { { id = "xdruid_default", text = "Lists, mostly, and a good memory. The druids arrive from Darnassus and Thunder Bluff and expect the moonwell clean and the beds ready, and they are, because I see to it. Druids are wise about the forest and hopeless about laundry, I'm afraid, and I happen to be the reverse." } },
       choices = {
-        { text = "You do good work, Rabine. Moonglade would be lost without you.", next = "BACK", reply = "Kind of you to say, and I won't pretend it's untrue. Someone has to keep the beds made while they dream.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You do good work, Rabine. Moonglade would be lost without you.", next = "BACK", reply = "Kind of you to say, and I won't pretend it's untrue. I've made those beds for longer than some of them have been dreaming.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Druids should tend themselves. Let them do their own laundry.", next = "BACK", reply = "Ha! I've said that to myself more than once, but don't tell them. They'd never manage it.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -1322,7 +1322,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That strength which cannot wait is only noise, which young druids hate hearing almost as much as young warriors do. I've seen a few of your kind sit with the Bear for an afternoon and come back very quiet, and I've never known whether that was good." } },
       choices = {
-        { text = "Patience is a warrior's strength too. The Bear is right.", next = "BACK", reply = "I'm glad to hear a warrior say so. The Bear will be pleased, in his slow way.", fx = { align = { order = 1 } } },
+        { text = "Patience is a warrior's strength too. The Bear is right.", next = "BACK", reply = "Well spoken, warrior. The Bear will be pleased, in his slow way.", fx = { align = { order = 1 } } },
         { text = "Strength that waits loses the fight. The Bear isn't a warrior.", next = "BACK", reply = "Some fights, yes, but not all of them. The Bear has outlasted more warriors than you've met.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Dendrite.", next = "BACK" },
       },
@@ -1703,7 +1703,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_lgf_default", text = "The dire bear teaches that strength grows when it's needed and not before, and Innervate teaches the opposite lesson, that a druid can give away clarity of their own so someone else can keep going. Between them they're the two halves of being relied upon, and that's what you'll be from here on, whether you like it or not." } },
       choices = {
-        { text = "Then let them rely on me. Someone has to stand there.", next = "d_road", reply = "Someone does, and it's harder than it sounds, because the ones who lean on you never see how tired you are. Come and sit here when you are.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then let them rely on me. Someone has to stand there.", next = "d_road", reply = "Then they're lucky, and it's harder than it sounds, because the ones who lean on you never see how tired you are. Come and sit here when you are.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll give to those who've earned it, not to anyone who asks.", next = "d_road", reply = "That's fair, and it'll keep you alive longer, I'll grant. But the ones who most need Innervate are rarely the ones who've earned it yet.", fx = { align = { honor = -1 } } },
         { text = "Where does the road lead after this?", next = "d_forty2" },
         { text = "Back to the road.", next = "d_road" },
@@ -1749,7 +1749,7 @@ P:NPC {
       lines = { { id = "dr_lgsl_default", text = "Not yet, I think, and perhaps not for a long while. The druids who sleep in the barrow dens beneath the hills walk the Dream for years at a time, as Malfurion does, and lately some of them have stayed under longer than they meant to and come back quieter than they went." } },
       choices = {
         { text = "When it calls, I'll go, whatever's troubling it.", next = "d_road", reply = "That's brave, and I won't stop you, but tell Rabine before you lie down, so someone knows where to look for you.", fx = { affinity = 1, align = { order = 1 }, learn = { "emerald_dream" } } },
-        { text = "I'll stay awake. Someone must watch the waking world.", next = "d_road", reply = "Someone should, and I've chosen the same, most years. The Dream doesn't need every druid; the world needs some of us with our eyes open.", fx = { align = { order = -1 }, learn = { "emerald_dream" } } },
+        { text = "I'll stay awake. Someone must watch the waking world.", next = "d_road", reply = "So have I, most years. The Dream doesn't need every druid; the world needs some of us with our eyes open.", fx = { align = { order = -1 }, learn = { "emerald_dream" } } },
         { text = "Is Malfurion truly asleep in the barrow dens?", next = "d_sleep2" },
         { text = "Back to the road.", next = "d_road" },
       },
@@ -1851,7 +1851,7 @@ P:NPC {
       },
       choices = {
         { text = "Fandral built our home. He's earned his say.", next = "BACK", reply = "He did, and I'll not take that from him. But a home can be built by one hand and kept by many.", fx = { align = { order = 1 } } },
-        { text = "The Circle should be whole. You're right.", next = "BACK", reply = "I'm glad you see it. I'll keep teaching tauren and kaldorei side by side for as long as the Keeper lets me, and he shows no sign of stopping me.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "The Circle should be whole. You're right.", next = "BACK", reply = "Then you and I agree. I'll keep teaching tauren and kaldorei side by side for as long as the Keeper lets me, and he shows no sign of stopping me.", fx = { align = { order = -1 }, affinity = 2 } },
       },
     },
     xhcast = {
@@ -2032,7 +2032,7 @@ P:NPC {
       { id = "tp_knows", text = "Balance comes from knowing a little of everything. Ask, and I'll share what I've learned." },
     },
     cenarion_circle = { { id = "tp_circle", text = "Home, for those of us who've no other, and for some who have." } },
-    emerald_dream = { { id = "tp_emerald_dream", text = "The Dream is stillness itself, and that's why the young druids find it so hard to reach. They try too hard, and it slips away from them." } },
+    emerald_dream = { { id = "tp_emerald_dream", text = "The Dream is stillness itself, and young druids are anything but still. They try too hard, and it slips away from them." } },
     tauren = { { id = "tp_tauren", text = "They came to the Circle asking to learn, and they listen better than most of my own people. I'd sooner share a bench with a tauren than with most envoys.", next = "kin" } },
     earth_mother = { { id = "tp_earth_mother", text = "The tauren call her the Earth Mother, and the way they speak of her has taught me more of stillness than many a druid has. Peace, friend, by any name." } },
     elune = { { id = "tp_elune", text = "Elune's moon over the lake is the best teacher of stillness I know. Sit, and watch it, and let it teach you." } },
@@ -2551,7 +2551,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I'm sorry, since you've come so far, but I couldn't make them carry you if I tried. The Circle bred them to carry its own, and they've grown proud about it, as birds do, and the old one would sulk at me for a week." } },
+      lines = { { id = "xapala_default", text = "It's a shame, since you've come so far, but I couldn't make them carry you if I tried. The Circle bred them to carry its own, and they've grown proud about it, as birds do, and the old one would sulk at me for a week." } },
       choices = {
         { text = "I understand. I'll respect their pride, and yours.", next = "BACK", reply = "That's gracious, and they'll think better of you for it. Perhaps one day they'll change their minds.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pride in a bird? Then they're spoiled, Silva.", next = "BACK", reply = "Oh, terribly spoiled, and the druids are to blame for it. Still, they're mine, and I'd not change them.", fx = { align = { order = -1 } } },
@@ -2640,7 +2640,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde! My birds only fly for druids, I'm afraid, but you're welcome to sit with them, because they like a quiet voice and priests usually have one." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, sneaking up on my hippogryphs? They'll hear you long before you hear them, I promise, and the old one bites." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Please, mage, could you not conjure anything near the perches, please? The last spark that flew over here put the birds off their feed for a week." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'm sorry, but you'll need to stand a little further off, because the birds can smell the fel on you and it makes them very cross." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Oh, would you mind standing a little further off? The birds can smell the fel on you, and it makes them very cross." },
       },
       again = {
         { id = "h_again", text = "The birds are restless, but they'll wait for you, as patient as the moon." },

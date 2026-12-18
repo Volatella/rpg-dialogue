@@ -190,7 +190,7 @@ P:NPC {
     hu_stay = {
       lines = {
         { id = "hum_stay", key = true,
-          text = "Every winter, and every spring I plant again anyway. The Furlbrows left and the Molsens left, and somebody has to be here when they come home, so that somebody might as well be the one with the stewpot." },
+          text = "Every winter, and every spring I plant again anyway. The Furlbrows left and the Molsens left, and when they come home, I want them to smell stew from the road." },
       },
       choices = {
         { text = "Verna Furlbrow wants to come back, you know.", next = "hu_stay2" },

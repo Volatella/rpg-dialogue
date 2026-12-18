@@ -250,7 +250,7 @@ P:NPC {
     },
     fz_fu_dark = {
       lines = {
-        { id = "fzfd_default", text = "Perhaps they don't, child, but I do, and I'm one of the dead, so you're wrong at least once. Somebody has to say that they were here, and I've a voice that carries." },
+        { id = "fzfd_default", text = "Perhaps they don't, child, but I do, and I'm one of the dead, so you're wrong at least once. I say that they were here, child, and I've a voice that carries." },
       },
       choices = {
         { text = "Fair enough, Father.", next = "BACK", reply = "It usually is, with me. Fairness is my only vice, besides the cursing." },
@@ -359,7 +359,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I'm afraid I'd only be guessing, and I gave up guessing about the same time I gave up breathing." } },
+    _none = { { id = "tp_none", text = "I'd only be guessing, my child, and I gave up guessing about the same time I gave up breathing." } },
   },
 }
 
@@ -674,7 +674,7 @@ P:NPC {
       lines = { { id = "gl_default", text = "I don't count it lost, because I'm back at it, in a manner of speaking, and the same enemy's on the other side. Few watchmen ever get a second shift." } },
       choices = {
         { text = "Then hold the line this time.", next = "BACK", reply = "This time and every time, as long as I've got the legs for it. Come and stand with me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Forget the line. Take the fight to them.", next = "BACK", reply = "And leave the gate open behind you? Fight where you like, but someone has to hold.", fx = { align = { order = -1 } } },
+        { text = "Forget the line. Take the fight to them.", next = "BACK", reply = "And leave the gate open behind you? Fight where you like, but I'll be holding the gate.", fx = { align = { order = -1 } } },
       },
     },
     good = {
@@ -817,7 +817,7 @@ P:NPC {
         { id = "cwco_default", text = "They did, for a while, and I won't pretend we had a better answer in those years. But a wall around a people is only a wall until the people decide otherwise, and they decided." },
       },
       choices = {
-        { text = "Walls don't hold forever.", next = "BACK", reply = "Nothing does. That's why you keep training." },
+        { text = "Walls don't hold forever.", next = "BACK", reply = "Nothing does. So you keep training." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1009,7 +1009,7 @@ P:NPC {
     },
     bf_fa_honest = {
       lines = {
-        { id = "bffh_default", text = "Every coin and every bruise! You stood in the ring and they hit you, and you hit them back, and nobody lied about any of it. That's why I like warriors, mate; it's the most honest trade there is." },
+        { id = "bffh_default", text = "Every coin and every bruise! You stood in the ring and they hit you, and you hit them back, and nobody lied about any of it. I like warriors, mate; it's the most honest trade there is." },
       },
       choices = {
         { text = "To honest bruises, then.", next = "BACK", reply = "Ha! To honest bruises, and plenty of them!", fx = { affinity = 1 } },

@@ -174,7 +174,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've been hoping you'd come up the lift again, because nobody else listens to me about the riders." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm very busy sweeping, as you can see, so I hope this won't take very long." },
     { id = "g_hi", text = "Oh! You came up the lift. Did you see the riders from below? They look best from below, with the sun behind them." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back! Nyse still has not let me fly, in case you were wondering, and I know you were not." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Nyse still has not let me fly, in case you were wondering, and I know you were not." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Wind Rider") }, text = "Have you been to Highperch yet? Please mind the mothers; they are only guarding their young, and they are very good at it." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone, and I am still on the ground. I have swept this platform so many times that it shines." },
   },
@@ -536,9 +536,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad of it. The swarm grows, but it grows slower when you are near." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. I have a camp to guard and tunnels to count, so speak quickly and then go." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have a camp to guard and tunnels to count, so speak quickly and then go." },
     { id = "g_hi", text = "Lok'tar. If Belgrom sent you, speak quickly; if he did not, tell me why you are standing in my camp." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and that is well. The swarm has not waited for you, and neither have I." },
+    { id = "g_back", when = { metBefore = true }, text = "It is well that you return. The swarm has not waited for you, and neither have I." },
     { id = "g_swarm", when = { questActive = TODO_QUEST("The Swarm Grows") }, text = "The dig is south-east of here, on the edge of the flats. Kill what crawls out of it, and bring me pieces to send to Orgrimmar." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you stood here. I have counted new tunnels every one of those days." },
   },
@@ -650,7 +650,7 @@ P:NPC {
     },
     camp = {
       lines = {
-        { id = "camp_d", text = "The Horde must hear of it from an orc who saw, and not from a goblin racer's rumour. If the swarm spreads onto the Shimmering Flats or north toward the Barrens, someone must already have counted them." },
+        { id = "camp_d", text = "The Horde must hear of it from an orc who saw, and not from a goblin racer's rumour. If the swarm spreads onto the Shimmering Flats or north toward the Barrens, I want them already counted." },
       },
       choices = {
         { text = "A lonely watch.", next = "camp_lonely" },
@@ -659,7 +659,7 @@ P:NPC {
     },
     camp_lonely = {
       lines = {
-        { id = "camp_lonely_d", text = "It is a watch, and somebody must stand it. The tauren at Freewind send water and ask no questions, and that is all the company I need." },
+        { id = "camp_lonely_d", text = "It is a watch, and an orc who has stood worse does not mind it. The tauren at Freewind send water and ask no questions, and that is all the company I need." },
       },
       choices = {
         { text = "The Horde is lucky to have you.", next = "BACK", fx = { affinity = 1 } },

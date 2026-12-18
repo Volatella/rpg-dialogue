@@ -795,7 +795,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every day, and more so since the king vanished on the road to Theramore, because a boy on a throne is an easy target. Lady Prestor tells me the court is quite safe, and I keep my men exactly where they are regardless." } },
       choices = {
         { text = "Vigilance is right, Major. The king's safety comes first.", next = "BACK", reply = "It does. Every man in this hall knows it.", fx = { align = { order = 1 } } },
-        { text = "No guard stops a blade that's patient enough, Major.", next = "BACK", reply = "That's why I'm patient too. Keep your thoughts on that to yourself.", fx = { align = { order = -1 } } },
+        { text = "No guard stops a blade that's patient enough, Major.", next = "BACK", reply = "And I'm more patient than any of them. Keep your thoughts on that to yourself.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -932,7 +932,7 @@ P:NPC {
     warrior = {
       lines = { { id = "warrior_l", text = "The Keep guard is chosen, not recruited, and chosen from men who've stood the Watch for years. You'd do more good in Redridge than standing beside me looking at tapestries." } },
       choices = {
-        { text = "Guarding the king matters more than Redridge.", next = "BACK", reply = "That's why we choose carefully. Serve the Watch for a few years, and come back.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Guarding the king matters more than Redridge.", next = "BACK", reply = "We choose with great care, and we're in no hurry. Serve the Watch for a few years, and come back.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then Redridge it is. The tapestries can guard themselves.", next = "BACK", reply = "Good. Redridge needs you more than the tapestries ever will.", fx = { align = { order = -1 } } },
       },
     },
@@ -982,7 +982,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Better than any almanac, though it complains about everything. Maybe your spirits and my foot are kin, eh?" } },
       choices = {
-        { text = "A baker who sells yesterday's loaf as fresh ought to be shamed.", next = "BACK", reply = "Too right, friend, and that's why I bake before the bells every morning.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A baker who sells yesterday's loaf as fresh ought to be shamed.", next = "BACK", reply = "Too right, friend. I'm up before the bells every morning, and my bread proves it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If nobody can tell it's stale, it's as good as fresh.", next = "BACK", reply = "The fellow at the other end of the street says the same, and I'll thank you not to buy from him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd take your kindness over any almanac, Thomas.", next = "BACK", reply = "You're very kind, friend, and my foot agrees. It's grumbling about the rain already.", fx = { align = { light = 1 } } },
         { text = "Your foot's a fine prophet. Charge for it.", next = "BACK", reply = "Charge for it? Light, my wife would love that, but my customers would never believe a word.", fx = { align = { light = -1 } } },

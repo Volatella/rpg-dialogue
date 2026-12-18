@@ -606,7 +606,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I walk the swamp's edges for the garrison, from the Blasted Lands' red border to the Deadwind Pass. Somebody has to know what's out there before it comes knocking on our gates." } },
+      lines = { { id = "h_default", text = "I walk the swamp's edges for the garrison, from the Blasted Lands' red border to the Deadwind Pass. The garrison likes to know what's out there before it comes knocking on our gates, and I like walking." } },
       again = { { id = "h_again", text = "I leave at dusk, so ask while I'm still here." } },
       choices = {
         { text = "A scout's report should be honest, even when it's bad news.", next = "BACK", reply = "It should, because a bad report that's true has saved more orcs than any good one.", fx = { align = { honor = 1 } } }, -- dp_stance

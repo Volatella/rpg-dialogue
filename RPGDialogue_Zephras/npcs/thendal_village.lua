@@ -624,7 +624,7 @@ P:NPC {
     },
     protect = {
       lines = {
-        { id = "pr_default", text = "Walk the roads for a day and count. The beasts have turned strange, refugees have turned bandit, and there are grey robes about who'd happily see us all on our knees before the Windlord. The Peacekeepers can't be everywhere, so somebody has to stand between the village and all of that." },
+        { id = "pr_default", text = "Walk the roads for a day and count. The beasts have turned strange, refugees have turned bandit, and there are grey robes about who'd happily see us all on our knees before the Windlord. The Peacekeepers can't be everywhere, and I'd sooner stand between the village and all of that myself than trust to luck." },
       },
       choices = {
         { text = "Then I'll stand there.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
@@ -729,7 +729,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Say it before the light goes; I like to see a student's face when I answer." },
-        { id = "h_again2", text = "I'm listening." },
+        { id = "h_again2", text = "Speak your mind." },
       },
       choices = {
         { text = "The ursera seem half starved. Is that why they attack?", next = "dd_ursera", when = { killed = { name = "Ursera", min = 20 } } },
@@ -953,7 +953,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Destin Thriceforged, and these are my blades. Nothing fancy, just shortswords, axes and clubs, but they're made in the old style that Luminarian set down, and they'll hold an edge longer than you'll hold your nerve." },
       },
       again = {
-        { id = "h_again", text = "I'm listening, though my hands are busy." },
+        { id = "h_again", text = "Talk, then, though my hands are busy." },
         { id = "h_again2", text = "Steel doesn't mind waiting, so neither do I." },
       },
       choices = {
@@ -1200,7 +1200,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and still in one piece, so my shields must be doing their job. Come and look." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, eh? My shields must be doing their job. Come and look." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll sell you a shield, since that's my trade, but I'll not stand here and chat with you." },
     { id = "g_default", text = "Gale's greetings. Mail, plate or a shield? I've all three, and none of them are pretty." },
     { id = "g_again", when = { metBefore = true }, text = "Back, are you? Let's see the dents, then." },

@@ -468,7 +468,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "Harmless? It's a work of art, and it's only going to frighten Legacki and Sprinkle and Quixxil a little bit, which they deserve. Everlook is cold and dull and full of goblins counting money, so somebody has to keep it lively." } },
+      lines = { { id = "xhcast_default", text = "Harmless? It's a work of art, and it's only going to frighten Legacki and Sprinkle and Quixxil a little bit, which they deserve. Everlook is cold and dull and full of goblins counting money, so I'm keeping it lively, free of charge." } },
       choices = {
         { text = "Frightening people isn't much of a gift, Umi.", next = "BACK", reply = "It's a gift to me, at least! Still, I'll take the warning, and maybe I'll set it off at a party instead, where everyone is braced for nonsense.", fx = { align = { order = 1 } } },
         { text = "A bit of chaos does a cold town good.", next = "BACK", reply = "That's exactly what I keep saying! Everlook needs a jolt, and I'm just the goblin with the battery to give it one.", fx = { affinity = 1, align = { order = -1 } } },
@@ -866,7 +866,7 @@ P:NPC {
     scarlet_crusade = { { id = "tp_scarlet_crusade", text = "They began where we began, with the dead walking in Lordaeron, but they took a darker road. Pity them, and then stay well away from them." } },
     scourge = { { id = "tp_scourge", text = "The Scourge holds the north, and the Dawn needs eyes everywhere, even up here in the snow. I listen to what the traders say and send it south to Light's Hope." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad's necropolis floats over the east, and every trader who's seen it says the same thing. It doesn't move, and it doesn't sleep, and it watches." } },
-    stratholme = { { id = "tp_stratholme", text = "Stratholme is the Dawn's great concern in the east, and every scourgestone you bring me helps the fight there. That's why I'm here, so far from it." } },
+    stratholme = { { id = "tp_stratholme", text = "Stratholme is the Dawn's great concern in the east, and every scourgestone you bring me helps the fight there. Even here, so far from it, I can do that much." } },
     everlook = { { id = "tp_everlook", text = "Everlook is a neutral town, and the goblins take anyone's gold, which makes it a good place to keep the Dawn's ear. Horde and Alliance both pass through, and I greet them the same." } },
     holy_light = { { id = "tp_holy_light", text = "I'm not a priest, but I've seen the Light do great things at Light's Hope. I'd like to see it again someday, when I've a moment to eat." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken bring me scourgestones as readily as anyone, and I give them the same thanks. The Dawn doesn't ask what you are, only whom you fight." } },

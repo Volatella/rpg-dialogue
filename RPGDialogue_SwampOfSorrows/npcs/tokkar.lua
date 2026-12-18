@@ -112,7 +112,7 @@ P:NPC {
 
     post = {
       lines = {
-        { id = "po_default", text = "The murlocs on this coast are getting bolder, and if they ever come at Stonard in numbers, somebody has to see them first. That's us, and it doesn't leave much time for anything else." },
+        { id = "po_default", text = "The murlocs on this coast are getting bolder, and if they ever come at Stonard in numbers, we'll be the first to see them, and it doesn't leave much time for anything else." },
       },
       choices = {
         { text = "There don't look to be enough of you.", next = "post_numbers" },
@@ -121,7 +121,7 @@ P:NPC {
     },
     post_numbers = {
       lines = {
-        { id = "pn_default", text = "There's never enough, and half of them drink, so call it a few and a half. That's why I make weapons, because a weapon in every hand is worth two soldiers asleep." },
+        { id = "pn_default", text = "There's never enough, and half of them drink, so call it a few and a half. So I make weapons; a weapon in every hand is worth two soldiers asleep." },
       },
       choices = {
         { text = "I'll help hold the beach.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },

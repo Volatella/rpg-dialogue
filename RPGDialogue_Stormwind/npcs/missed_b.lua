@@ -364,7 +364,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back. Sit by me; you're the only one who's ever agreed it ought to be a spell." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. We've a great deal to argue about, and none of it concerns you." },
     { id = "g_default", text = "Oh, hello. You haven't come to settle the argument, have you, because Suzanne has already offered that job to three strangers this week." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and no, we haven't agreed on anything yet, although I'm closer to being right than I was." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, hello again, and no, we haven't agreed on anything yet, although I'm closer to being right than I was." },
   },
   notice = {
     { id = "n_mage", cat = "mage", when = { class = "MAGE" },
@@ -581,7 +581,7 @@ P:NPC {
     },
     x_name = {
       lines = {
-        { id = "x_name_l0", text = "Janey wants her name on things more than I do, and Lisan wants to be right more than I do, and somebody has to want the thing to work. I'd be happy to see a fisherman use it and never know my name." },
+        { id = "x_name_l0", text = "Janey wants her name on things more than I do, and Lisan wants to be right more than I do, and I'm the one who just wants the thing to work. I'd be happy to see a fisherman use it and never know my name." },
       },
       choices = {
         { text = "Do you have family by the water?", next = "x_name2" },

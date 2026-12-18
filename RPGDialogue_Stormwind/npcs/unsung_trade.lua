@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A cat got in once, and the guards chased it for an hour before it turned out to be only a cat. I've had the bars narrowed since, so I watch every animal in the hall." } },
       choices = {
-        { text = "Watch away. A bank should guard against every shape.", next = "BACK", reply = "I'm glad you understand. The bars stay narrow.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Watch away. A bank should guard against every shape.", next = "BACK", reply = "Then we're agreed. The bars stay narrow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You'll never guard against everything, Olivia, so don't try.", next = "BACK", reply = "Perhaps not, but I'll try anyway. It's what we're paid for.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -425,7 +425,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Your boots have Darkshore sand in the seams and Wetlands mud on top, and I've heard that road described a hundred times. Mind, I've never been further than Goldshire, so you'll have to tell me if I'm right." } },
       choices = {
-        { text = "Stay at your window, John. Somebody has to keep the bank.", next = "BACK", reply = "I will. Someone has to, and I like it here.", fx = { align = { order = 1 } } },
+        { text = "Stay at your window, John. Somebody has to keep the bank.", next = "BACK", reply = "I will. Twenty years at this window, and I like it here.", fx = { align = { order = 1 } } },
         { text = "Leave the window and see it yourself someday, John.", next = "BACK", reply = "Perhaps someday. For now, the window's view is plenty.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -558,7 +558,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "A merchant from Booty Bay asked me last week whether we'd take goblin gold. I said gold is gold, and he looked at me as though I'd said something very naive." } },
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "My grandfather kept the ledgers for the stone carved in the Valley of Heroes, and he said every statue there is a debt the city owes. I think of that every morning, when I open the door." } },
     background = { { id = "tp_bg", text = "Born a Burnside, raised behind a counter, and happy enough there. My grandfather saved the ledgers when the city burned, and we've kept them since." } },
-    _none = { { id = "tp_none", text = "I'm sorry, friend, I wouldn't know about that. Ask me about the bank and I'm your man." } },
+    _none = { { id = "tp_none", text = "That's not in any ledger of mine, friend. Ask me about the bank and I'm your man." } },
   },
 }
 
@@ -873,7 +873,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? I'd like to finish this page before the ink dries." },
-        { id = "h_again2", text = "I'm listening, though I'll keep writing." },
+        { id = "h_again2", text = "Say on, though I'll keep writing." },
         { id = "h_again3", text = "Yes? I've turned to a fresh page, so whatever you say next will have plenty of room." },
       },
       choices = {
@@ -1025,7 +1025,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpp_default", text = "Then I've almost certainly written you down already, under someone else's name, as the buyer of a ring that wasn't yours to sell. I'll not dig it up, provided whatever you sell me today was lawfully come by." } },
       choices = {
-        { text = "It was. I've left that life behind.", next = "BACK", reply = "I'm glad to hear it. I'll leave the old entry where it is.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "It was. I've left that life behind.", next = "BACK", reply = "Good. Then I'll leave the old entry where it is.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Honest enough. Don't ask too closely.", next = "BACK", reply = "Then I'll not ask. The book won't either.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1353,7 +1353,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Charitable ones, mostly, for the orphans or the sick, and they always sign properly, which I appreciate. A charter is a promise, and priests understand promises." } },
       choices = {
         { text = "A promise made in faith should never be broken.", next = "BACK", reply = "It shouldn't, and I'll draw it with care. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A promise is only paper, Aldwin, until someone keeps it.", next = "BACK", reply = "Exactly so. That's why I make them sign, in ink, in front of me.", fx = { align = { light = -1 } } },
+        { text = "A promise is only paper, Aldwin, until someone keeps it.", next = "BACK", reply = "Exactly so. I make them sign, in ink, in front of me.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1645,7 +1645,7 @@ P:NPC {
         { text = "A merchant should keep an honest ledger, down to the last copper.", next = "BACK", reply = "Down to the last copper, friend, and Gunther checks it twice besides.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Fiddle the ledger a little; the tax men never count it all.", next = "BACK", reply = "The crown's tax men count everything, and I'd rather pay than spend a year in the Stockade.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Good books keep a good business, Marda.", next = "BACK", reply = "Mine are the best in the Trade District. Gunther's are a disgrace.", fx = { align = { order = 1 } } },
-        { text = "Numbers don't matter. Weapons sell themselves.", next = "BACK", reply = "They don't, or Gunther would be rich. Somebody has to count.", fx = { align = { order = -1 } } },
+        { text = "Numbers don't matter. Weapons sell themselves.", next = "BACK", reply = "They don't, or Gunther would be rich. I count, and we eat.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1690,7 +1690,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "He talks about nothing else, and I love him for it, but somebody has to sell the blades or we'd have no roof. Still, he's right: not one sword we've sold has come back because it was badly made." } },
+      lines = { { id = "xwarcl_default", text = "He talks about nothing else, and I love him for it, but swords don't sell themselves, and I'm fond of having a roof. Still, he's right: not one sword we've sold has come back because it was badly made." } },
       choices = {
         { text = "A craftsman who cares is worth listening to.", next = "BACK", reply = "He is, and I'll tell him you said so. He'll be insufferable for a week.", fx = { align = { order = 1 } } },
         { text = "Just tell me the price. I don't need a lecture.", next = "BACK", reply = "Right you are. Twelve silver, and I'll spare you the lecture.", fx = { align = { order = -1 } } },

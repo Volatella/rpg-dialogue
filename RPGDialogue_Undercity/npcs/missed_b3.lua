@@ -91,7 +91,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "State the rest of it, {class}. My recruits slack the moment I stop watching them." },
-        { id = "h_again2", text = "I'm listening, {class}, and I'm counting the watch while I do." },
+        { id = "h_again2", text = "Out with it, {class}; I'm counting the watch while you talk." },
       },
       choices = {
         { text = "Every name on the casualty roll deserves to be recorded properly.", next = "BACK", reply = "They do. I write them carefully, every one. It's all I can do for them.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -178,7 +178,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come look; I've decided one of these charms might be yours, if you want it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look all you like, but you'll be looking at nothing that leaves my table." },
     { id = "g_default", text = "Look all you like, but nothing here is priced. I haven't decided yet whether any of it ought to leave my keeping." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back at my table. The charms haven't changed, and neither has my mind about them." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at my table, then. The charms haven't changed, and neither has my mind about them." },
   },
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK", pet = { family = "Imp" } },
@@ -683,7 +683,7 @@ P:NPC {
       },
       choices = {
         { text = "Worse. I dropped my sword the first day.", next = "BACK", reply = "Truly? Then there's hope! I've only dropped mine twice, and once was only because Alyssa startled me.", fx = { trait = { kind = 1 } } },
-        { text = "No. Some are born to it.", next = "BACK", reply = "Oh. Well, I suppose somebody has to be, and I suppose it isn't me, so I'll just have to work harder.", fx = { trait = { proud = 1 } } },
+        { text = "No. Some are born to it.", next = "BACK", reply = "Oh. Well, it clearly isn't me, so I'll just have to work harder.", fx = { trait = { proud = 1 } } },
         { text = "What makes you think you're the worst?", next = "x3_good2" },
       },
     },
@@ -1098,7 +1098,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Ask me anything; I've just learned the true name of a voidwalker, more or less." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with another question? I suppose you'll have to ask Mistress Pruitt after all." },
     { id = "g_default", text = "If you have a question, ask me and not Mistress Pruitt, since she's mid-summoning and I very probably know the answer." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. I have learned the felhunter's binding since you left, in theory, and I'd be glad to recite it." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you've returned. I have learned the felhunter's binding since you left, in theory, and I'd be glad to recite it." },
   },
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },

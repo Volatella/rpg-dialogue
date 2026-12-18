@@ -698,7 +698,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Shrouds are on the left, coats on the right, and my patience is on the floor." },
     { id = "g_1", text = "Good day to you. Mind the pins on the floor, since I drop more than I used to." },
     { id = "g_2", when = { profession = "Tailoring" }, text = "You sew, by that callus on your finger. Sit, then, and tell me what's given you trouble." },
-    { id = "g_3", when = { metBefore = true }, text = "You're back. I've a hem to finish, but I can do that and listen both." },
+    { id = "g_3", when = { metBefore = true }, text = "Come in, come in. I've a hem to finish, but I can do that and listen both." },
   },
 
   notice = {
@@ -1251,7 +1251,7 @@ P:NPC {
     },
     x3_choose2 = {
       lines = {
-        { id = "x3_choose2_1", text = "Wiser than my students and duller than my lectures, and I respect both. The Nether is not going to stop sending its creatures because you've declined to call them, {class}, so someone must learn to hold the leash, and I'd rather it were the Forsaken." },
+        { id = "x3_choose2_1", text = "Wiser than my students and duller than my lectures, and I respect both. The Nether is not going to stop sending its creatures because you've declined to call them, {class}, so the leash had best be in Forsaken hands." },
       },
       choices = {
         { text = "Better your leash than none. Something else.", next = "BACK" },
@@ -2109,7 +2109,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my stall? Mind my window boxes, and mind your manners, and I might sell you something." },
     { id = "g_1", text = "Good day. Don't touch the hanging bunches, because they're drying and they sulk if they're handled." },
     { id = "g_2", when = { profession = "Herbalism" }, text = "An herbalist. You've green under your nails, which is the only honest reference there is in this trade." },
-    { id = "g_3", when = { metBefore = true }, text = "You're back. Martha said you would be. She's insufferable when she's right." },
+    { id = "g_3", when = { metBefore = true }, text = "Back again, just as Martha said you'd be. She's insufferable when she's right." },
   },
 
   notice = {
@@ -2439,7 +2439,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Browsing again? Every book here has a price, and yours has just gone up." },
     { id = "g_1", text = "You may look, and you may buy, but you may not read standing up, because this is a shop and no library." },
     { id = "g_2", when = { class = "MAGE" }, text = "Let me guess, mage. Your sort always asks to borrow. The answer is no, and I say it now to spare us both the conversation." },
-    { id = "g_3", when = { metBefore = true }, text = "You're back. Did you finish the last one, or are you one of those who buys for the spine?" },
+    { id = "g_3", when = { metBefore = true }, text = "Ah, a returning reader. Did you finish the last one, or are you one of those who buys for the spine?" },
   },
 
   notice = {
@@ -2967,7 +2967,7 @@ P:NPC {
     },
     d2_quarter = {
       lines = {
-        { id = "d2_quarter_1", text = "Quietest in the city, and that's why I keep my stall here. The Rogues' Quarter has the best quiet in Undercity, because everyone in it is listening, and nobody wants to be the one making a noise." },
+        { id = "d2_quarter_1", text = "Quietest in the city, which suits a stall like mine. The Rogues' Quarter has the best quiet in Undercity, because everyone in it is listening, and nobody wants to be the one making a noise." },
       },
       choices = {
         { text = "Do you listen, too?", next = "d2_quarter2" },
@@ -3098,7 +3098,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stand clear of the target board. I don't miss, but I'm in the mood to." },
     { id = "g_1", text = "Step up, step up, and stand to one side of the board, friend, because I miss about once a year and I'm overdue." },
     { id = "g_2", when = { class = { "ROGUE", "WARRIOR" } }, text = "Now there's an arm that's thrown something in anger. Knives or axes? No, let me guess from the shoulder." },
-    { id = "g_3", when = { metBefore = true }, text = "You're back! Good. I've had nobody to show off to since you left." },
+    { id = "g_3", when = { metBefore = true }, text = "Ha, there you are! Good. I've had nobody to show off to since you left." },
   },
 
   notice = {
@@ -3268,7 +3268,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep away from the powder, and keep away from Graham. He's having a day." },
     { id = "g_1", text = "Good day. If you hear a whistling noise, step behind the pillar, and don't stop to ask me why." },
     { id = "g_2", when = { profession = "Engineering" }, text = "An engineer. Wonderful, another one. Show me your hands. All ten, good, so you've been careful or lucky." },
-    { id = "g_3", when = { metBefore = true }, text = "You're back, and nothing's on fire, so it's a good day so far." },
+    { id = "g_3", when = { metBefore = true }, text = "It's you again, and nothing's on fire, so it's a good day so far." },
   },
 
   notice = {

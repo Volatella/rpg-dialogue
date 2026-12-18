@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Dalaran |cff8a8a8a1.31.0|r
+## Title: RPG Dialogue: Dalaran |cff8a8a8a1.32.0|r
 ## Notes: Dalaran under repair behind its opened dome, and the Alterac roads around it.
 ## Author: RPG Dialogue
-## Version: 1.31.0
+## Version: 1.32.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.dalaran

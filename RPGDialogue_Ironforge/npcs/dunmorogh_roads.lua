@@ -448,7 +448,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I was just telling the engine about you, and it rattled in a way I'm choosing to take as fond." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. Please keep your hands in your pockets this time, because I've only just finished tightening everything you leaned on." },
     { id = "g_depot", text = "Oh, hello! Don't touch anything shiny, it's either hot or about to be." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Wonderful, I've thought of three more things I need." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, there you are! Wonderful, I've thought of three more things I need." },
   },
 
   notice = {
@@ -785,7 +785,7 @@ P:NPC {
     camp = {
       lines = { { id = "c_default", text = "Who guards a farmer on the road, eh? Nobody; he has only what he carries. Ironforge has its guards, so the folk who need a gun are out here, no' in the city." } },
       choices = {
-        { text = "Every dwarf should be able to defend himself.", next = "BACK", reply = "That's why I'm out here. A dwarf who cannae defend himself is a dwarf waitin' tae be robbed.", fx = { align = { order = -1 } } },
+        { text = "Every dwarf should be able to defend himself.", next = "BACK", reply = "I'm out here tae see that every one o' them can. A dwarf who cannae defend himself is a dwarf waitin' tae be robbed.", fx = { align = { order = -1 } } },
         { text = "The guards should keep the roads safe instead.", next = "BACK", reply = "They should, an' I'd love tae see it, but the guards cannae be everywhere, an' the trolls know it better than anyone.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

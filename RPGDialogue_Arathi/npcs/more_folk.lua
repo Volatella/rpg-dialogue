@@ -488,7 +488,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've a manifest to finish, so keep it short." },
-        { id = "h_again2", text = "I'm listening, soldier. Report." },
+        { id = "h_again2", text = "Go on, soldier. Report." },
       },
       choices = {
         { text = "What's in the Basin that's worth all this?", next = "basin" },
@@ -799,7 +799,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the League's heard of what you did in the Basin. I've kept the good kit back for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, and the League's heard of what you did in the Basin. I've kept the good kit back for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Show your marks and take your kit, and spare me the stories." },
     { id = "g_default", text = "League kit for League soldiers. Show me your marks and we'll talk." },
     { id = "g_back", when = { metBefore = true }, text = "Look at the dust on you. The Basin's been busy, by the look of you." },
@@ -848,7 +848,7 @@ P:NPC {
     hs_fa_rules = {
       lines = { { id = "hs_fa_rules_l", text = "Aye, they do, and I've seen what becomes of a camp where every man keeps what he likes. The kit belongs to the League, and the League gives it to whoever stands in the gap next. It's cold, but it keeps the line armoured." } },
       choices = {
-        { text = "Cold, but somebody has to keep the count.", next = "BACK", reply = "Somebody does, and it seems that somebody is me.", fx = { affinity = 1 } },
+        { text = "Cold, but somebody has to keep the count.", next = "BACK", reply = "Cold is the word. My fingers stopped feeling the quill an hour ago, and the tally's still not done.", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
       },
     },
@@ -865,7 +865,7 @@ P:NPC {
         { id = "pt_human", when = { race = "Human" }, text = "It's a ring of tents under a cliff, and it's the last ground in the Highlands that flies Stromgarde's colours. Every human kingdom began in these hills, friend, so I don't much like seeing them reduced to this." },
       },
       choices = {
-        { text = "League rewards should go to those who fought for them.", next = "BACK", reply = "Exactly, and that's why I keep careful records of every mark.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "League rewards should go to those who fought for them.", next = "BACK", reply = "Exactly. I write down every mark, who earned it and where, and I sleep better for it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Forge a few marks. The League will never know.", next = "BACK", reply = "The League will know, soldier, and so will I, and I'll see you stripped of your rank.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who keeps the camp fed and shod?", next = "pointe_folk" },
         { text = "A cliff at your back is no bad thing.", next = "pointe_cliff" },
@@ -1932,7 +1932,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about this mule of yours.", next = "hk_mule" },
-        { text = "A trader should sell dry goods honestly, and say when they're damp.", next = "BACK", reply = "Exactly, friend, and that's why my mule carries a tarpaulin and my name carries weight.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A trader should sell dry goods honestly, and say when they're damp.", next = "BACK", reply = "Exactly, friend. My mule carries a tarpaulin and my name carries weight, and I mean to keep both dry.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the damp flux at full price. Nobody else is selling here.", next = "BACK", reply = "They'd buy it once, and then they'd hang my mule from the wall, and rightly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "What makes a tradesman superior?", next = "superior" },
@@ -2200,7 +2200,7 @@ P:NPC {
     },
     camp = {
       lines = {
-        { id = "ca_default", text = "Straps, mostly. Sword belts, shield straps, saddle girths for Cedrik's gryphons, and boots, always boots. Samuel Hawke hands out the fine armour to the Basin's soldiers, and when it comes back cut to ribbons, somebody has to restitch it." },
+        { id = "ca_default", text = "Straps, mostly. Sword belts, shield straps, saddle girths for Cedrik's gryphons, and boots, always boots. Samuel Hawke hands out the fine armour to the Basin's soldiers, and when it comes back cut to ribbons, it lands on my bench, and I'd sooner sew till midnight than send a soldier out in rags." },
       },
       choices = {
         { text = "And that somebody buys from you.", next = "camp_who" },
@@ -2484,7 +2484,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you forgot nothing this time. I am almost disappointed, but I am glad to see you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy what you forgot, and do not waste my time with talk." },
     { id = "g_default", text = "Food, water, rope and bags. Tell me what you forgot, and I will sell it to you." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, so you forgot something else. It is always so." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again, so you forgot something else. It is always so." },
     { id = "g_orc", when = { race = "Orc" }, text = "Throm-ka, warrior. Check your pack before you march, and buy what is missing." },
   },
 

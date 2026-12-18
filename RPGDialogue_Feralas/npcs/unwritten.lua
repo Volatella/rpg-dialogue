@@ -425,7 +425,7 @@ P:NPC {
       },
     },
     xsense = {
-      lines = { { id = "xxsense_d", text = "Someone has to be. Erik wants to climb every tree, and I want to know if we'll eat tomorrow. Between us we get by." } },
+      lines = { { id = "xxsense_d", text = "One of us had better be. Erik wants to climb every tree, and I want to know if we'll eat tomorrow. Between us we get by." } },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -611,7 +611,7 @@ P:NPC {
         { id = "yykri_back_d", text = "I don't know. Family's family, and a sister's wedding is a sister's wedding, but I think I'd stop being myself if I went back to sitting behind a counter in the Trade District." },
       },
       choices = {
-        { text = "Go home. Your sisters need you there.", next = "BACK", reply = "You're right, I know you are. I'll write to Kelly tonight, and mean it.", fx = { align = { honor = 1 } } },
+        { text = "Go home. Your sisters need you there.", next = "BACK", reply = "I know, I know. I'll write to Kelly tonight, and mean it.", fx = { align = { honor = 1 } } },
         { text = "Stay. You've earned a life of your own.", next = "BACK", reply = "Thank you. I needed someone to say it who wasn't one of my sisters.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

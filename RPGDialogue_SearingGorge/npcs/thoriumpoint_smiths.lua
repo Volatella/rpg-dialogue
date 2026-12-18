@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Good work is good work, whoever pays.", next = "BACK", reply = "Aye, an' it's a comfort o' sorts. But I'd still sooner my good work had gone tae better hands.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "A craftsman answers for what his blades do.", next = "BACK", reply = "Aye, he does, an' I've been answerin' for mine every night since I came up the cliff. That's why I'm here an' no' down there.", fx = { align = { light = 1 } } },
+        { text = "A craftsman answers for what his blades do.", next = "BACK", reply = "Aye, he does, an' I've been answerin' for mine every night since I came up the cliff. It's what brought me up the cliff, an' it'll keep me here.", fx = { align = { light = 1 } } },
         { text = "And now you choose who buys.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
     },

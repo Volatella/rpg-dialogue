@@ -564,7 +564,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You can fight, I know that much. Walk where you like, friend, and call if the wolves come." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stay inside the camp, {class}. I've no wish to haul you back from the wolves." },
     { id = "g_default", text = "Stay inside the camp's edge unless you can fight, {class}, because the quilboar are closer than the elders like to say." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and you are in one piece, so the Bristleback did not get the better of you." },
+    { id = "g_back", when = { metBefore = true }, text = "You have returned in one piece, so the Bristleback did not get the better of you." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -1138,7 +1138,7 @@ P:NPC {
       },
     },
     young_more = {
-      lines = { { id = "young_more_d", text = "It is the only one I have, child, and I give it to everyone who asks. Ruul Eagletalon gives them the harpies and the elders give them the stories, but somebody has to tell them the truth about fear." } },
+      lines = { { id = "young_more_d", text = "It is the only one I have, child, and I give it to everyone who asks. Ruul Eagletalon gives them the harpies and the elders give them the stories, but the truth about fear falls to me, and I tell it plainly." } },
       choices = {
         { text = "Then I'm glad it's you.", next = "BACK", reply = "So am I, most days. Go well, and stay afraid enough to stay alive." },
         { text = "I have another question for you.", next = "BACK" },
@@ -1411,7 +1411,7 @@ P:NPC {
     x7_washed2 = {
       lines = { { id = "x7_washed2_l", text = "I buried it on the far shore and said the words, because even a goblin had a mother once. The happier find was a carved flute of bone, old as the tribes, and I gave it to Lorekeeper Raintotem, who nearly wept." } },
       choices = {
-        { text = "You did right by both of them.", next = "BACK", reply = "I hope so. The lake gives what it gives, and someone has to take care of it.", fx = { affinity = 1 } },
+        { text = "You did right by both of them.", next = "BACK", reply = "I hope so. The lake gives what it gives, and I take care of what it gives.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Leaping Deer.", next = "BACK" },
       },
     },
@@ -1497,7 +1497,7 @@ P:NPC {
       },
     },
     swoops_how = {
-      lines = { { id = "sh_default", text = "I shout, and I throw, and if neither works I have my bow, though I would rather not use it over the heads of the little ones. Yaw Sharpmane says I shoot well enough to be a hunter, and I tell him that someone must mind the shore." } },
+      lines = { { id = "sh_default", text = "I shout, and I throw, and if neither works I have my bow, though I would rather not use it over the heads of the little ones. Yaw Sharpmane says I shoot well enough to be a hunter, and I tell him the shore is where I belong." } },
       choices = {
         { text = "A hunter's eye is wasted on a post.", next = "BACK", when = { class = "HUNTER" }, reply = "You sound just like Yaw! Perhaps one day, when there is another brave who likes children and dislikes birds." },
         { text = "The shore is lucky to have you. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -2079,7 +2079,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Greetings, friend. If you came by the east road, tell me what you saw, for I trust your eyes." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings, {class}. Tell me what you saw on the east road, and I'll decide how much of it to believe." },
     { id = "g_default", text = "Greetings, {class}. If you came by the eastern road, tell me what you saw on it, for I collect such news." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back, and I hope the road treated you well, because it has not treated everyone so." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, and I hope the road treated you well, because it has not treated everyone so." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = { "Orc", "Troll" } },

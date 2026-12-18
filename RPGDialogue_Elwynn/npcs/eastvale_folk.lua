@@ -54,7 +54,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not once, no. They took the cloth from honest folk first, and I'm only putting it back to use. Your spirits might call that balance." } },
       choices = {
-        { text = "Putting stolen cloth back to use is honest work.", next = "BACK", reply = "I'm glad someone agrees. A bandana makes a lovely handkerchief once it's been washed.", fx = { align = { honor = 1 } } },
+        { text = "Putting stolen cloth back to use is honest work.", next = "BACK", reply = "Finally, someone who agrees. A bandana makes a lovely handkerchief once it's been washed.", fx = { align = { honor = 1 } } },
         { text = "Better to burn it. Don't touch what bandits wore.", next = "BACK", reply = "Burn good linen? You'd have the Abbey after me for waste. I scrub it twice and nobody's the wiser.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Their friends, when we can bring them home, and the hills, when we can't. I write to every family myself, and I've stopped counting the letters, because the number started keeping me awake." } },
       choices = {
         { text = "Then let me go with the next burial detail, Marshal.", next = "BACK", reply = "You'd do that? Then I'll put you down for the next one, and I'll be grateful for the company. The lads deserve better than me alone.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead can wait, Marshal. The orcs won't.", next = "BACK", reply = "You're right, though it doesn't make the letters any easier to write. Go east, then, and keep my count down.", fx = { align = { light = -1 } } },
+        { text = "The dead can wait, Marshal. The orcs won't.", next = "BACK", reply = "True enough, though it doesn't make the letters any easier to write. Go east, then, and keep my count down.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Marshal?", next = "BACK" },
       },
     },
@@ -169,7 +169,7 @@ P:NPC {
         { id = "h_tharilzun_done", tags = { "news" }, when = { questDone = TODO_QUEST("Tharil'zun") },
           text = "Without Tharil'zun the valley's just a camp full of angry orcs. Angry orcs I can handle. Organized ones were killing us." },
         { id = "h_count", when = { metBefore = true }, text = "Twelve guards on the morning roll, and twelve on the evening. On days like that I thank the Light out loud." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I'm glad of a priest. I've wounded in the barracks and dead in the hills, and not enough of anyone for either." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest? Good, I've need of one. I've wounded in the barracks and dead in the hills, and not enough of anyone for either." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Good, because I'd take one paladin over ten levies, and so far I've only been sent the levies." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I want numbers, shaman, not stories. How many orcs can your lightning drop?" },
       },

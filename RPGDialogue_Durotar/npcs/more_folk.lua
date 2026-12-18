@@ -3512,7 +3512,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Stand still a moment, friend. Yes, I've the perfect fit for you, set aside." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand still. I have something that fits. Maybe." },
     { id = "g_default", text = "Stand still a moment and let me look at you. Yes, I have something that will fit, and it will be better than what you came in wearing." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and the stitching held, I see. What has worn through this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "The stitching held, I see. What has worn through this time?" },
     { id = "g_low", when = { maxLevel = 3 }, text = "A new one, straight from Kaltunk. You'll want something between you and the boars, young one, and I am the orc who sells it." },
     { id = "g_away", when = { away = 14 }, text = "It has been a while, and you've grown out of everything I ever sold you. That is how it should be." },
   },
@@ -4550,7 +4550,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come up slowly. Don't stare at the wolf." },
     { id = "g_default", text = "Come up slowly, and don't stare at the wolf. She's deciding about you, and so am I." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Bring {pet} here and let me see how it moves. A beast tells me more about its hunter in ten paces than the hunter does in an hour." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Has your beast been fed today, and I mean before you were?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hold there. Has your beast been fed today, and I mean before you were?" },
     { id = "g_away", when = { away = 14 }, text = "It's been a long while. The wolf remembers your smell, so you're welcome." },
   },
   notice = {
@@ -4902,7 +4902,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't lean on the bench. It's loaded. What do you want?" },
     { id = "g_default", text = "Don't lean on the bench, some of it is loaded. Have you come to learn, or to tell me orcs shouldn't tinker?" },
     { id = "g_eng", when = { profession = "Engineering" }, text = "An engineer! Come and look at this and tell me why it jams, because I've been staring at it since dawn." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Good, hold this spring while I find the other half of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Perfect timing; hold this spring while I find the other half of it." },
     { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: Engineering") }, text = "The camp wants you taught a tinker's lesson, does it? Then you've come to the only orc in Razor Hill who'll give you one gladly." },
   },
   notice = {
@@ -5462,7 +5462,7 @@ P:NPC {
     },
     horn3 = {
       big = true,
-      lines = { { id = "ho3_default", text = "He offered me a place on the Tiragarde watch, where there is fighting to be had. I told him I'd think about it, and I've been thinking for a month. Someone has to hold this horn, but I'm not sure it has to be an orc who can still swing an axe." } },
+      lines = { { id = "ho3_default", text = "He offered me a place on the Tiragarde watch, where there is fighting to be had. I told him I'd think about it, and I've been thinking for a month. The horn needs holding, but I'm not sure it has to be an orc who can still swing an axe." } },
       choices = {
         { text = "Take the posting. A warrior belongs where the fight is.", next = "BACK", reply = "I'll speak to the commander when the next watch changes, then. No sense rusting here.", fx = { align = { honor = 1 } } },
         { text = "A quiet watch is a duty kept. Stay with the horn.", next = "BACK", reply = "Hm. It's the day the horn is needed that pays for all the quiet ones. I'd forgotten that.", fx = { affinity = 1, align = { honor = -1 } } },

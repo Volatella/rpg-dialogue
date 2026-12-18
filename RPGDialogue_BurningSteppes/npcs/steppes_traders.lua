@@ -345,7 +345,7 @@ P:NPC {
     },
     gu_spire = {
       lines = {
-        { id = "gu_spire_1", text = "Day and night, for the Blackrock orcs are the shame of our people, and someone must watch them. Mathredis Firestar says the Spire holds more than orcs, and I believe him, though I do not ask what." },
+        { id = "gu_spire_1", text = "Day and night, for the Blackrock orcs are the shame of our people, and I will not look away from them. Mathredis Firestar says the Spire holds more than orcs, and I believe him, though I do not ask what." },
       },
       choices = {
         { text = "More than orcs? That's worrying.", next = "BACK", fx = { learn = { "blackrock_spire" } } },

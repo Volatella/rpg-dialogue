@@ -326,7 +326,7 @@ P:NPC {
     third = "{name} met Erin, a little girl of Lakeshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! You get to be a real hero in the game, not a gnoll, because I'm the captain and I say so." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! You get to be a real hero in the game, not a gnoll, because I'm the captain and I say so." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're mean, and I'm telling the real guard captain, and you have to be the gnoll forever." },
     { id = "g_default", text = "We're playing guards and gnolls, and I'm the guard captain, so you have to be a gnoll unless you're a real hero." },
   },
@@ -536,7 +536,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", text = "I'm Hannah, and I always play the gnoll because Erin always wants to be the captain, and somebody has to lose. I don't mind, really, because gnolls get to hide in the best places." } },
+      lines = { { id = "h_default", text = "I'm Hannah, and I always play the gnoll because Erin always wants to be the captain, and she sulks for a week if she loses. I don't mind, really, because gnolls get to hide in the best places." } },
       again = { { id = "h_again", text = "Do you want to ask me something else? I'm good at answers when Erin isn't listening." } },
       choices = {
         { text = "Have you ever seen a real gnoll?", next = "real" },

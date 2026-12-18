@@ -29,7 +29,7 @@ P:NPC {
       },
       choices = {
         { text = "Fishing in peace is a fine way to live.", next = "BACK", reply = "It is. Thessiel thinks otherwise, but I'm content.", fx = { align = { light = 1 } } },
-        { text = "You should join your sister and fight for the forest.", next = "BACK", reply = "Perhaps. But someone must catch the fish. Please, mind the line.", fx = { align = { light = -1 } } },
+        { text = "You should join your sister and fight for the forest.", next = "BACK", reply = "Perhaps. But the fish will not catch themselves, and the Sentinels eat too. Please, mind the line.", fx = { align = { light = -1 } } },
         { text = "Do you think she's right?", next = "y_right" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -70,7 +70,7 @@ P:NPC {
       },
     },
     xlife = {
-      lines = { { id = "xlife_default", text = "My sister went to the Sentinels and my brother to the druids. They both ask why I sit by the water while the world needs saving. I say somebody has to feed the people who save it." } },
+      lines = { { id = "xlife_default", text = "My sister went to the Sentinels and my brother to the druids. They both ask why I sit by the water while the world needs saving. I tell them heroes get hungry too, and I've never seen one refuse a fish." } },
       choices = {
         { text = "Feeding people is its own kind of service.", next = "BACK", reply = "I wish more people thought so. Tell my sister that, if you ever meet her.", fx = { align = { honor = -1 } } },
         { text = "In times like these, everyone should take up arms.", next = "BACK", reply = "Perhaps. But I'd make a poor Sentinel and a worse corpse.", fx = { align = { honor = 1 } } },
@@ -251,7 +251,7 @@ P:NPC {
         { id = "y_y_return", text = "Sometimes I think I should go back and help rebuild. Other times I think there's nothing left to rebuild, and I'd only be another ghost. What would you do?" },
       },
       choices = {
-        { text = "Go home. Your people need you.", next = "BACK", reply = "You're right, I know. I'll go. Someday, when I'm brave enough.", fx = { align = { honor = 1 } } },
+        { text = "Go home. Your people need you.", next = "BACK", reply = "I know, I know. I'll go. Someday, when I'm brave enough.", fx = { align = { honor = 1 } } },
         { text = "Make your own home here. That's no betrayal.", next = "BACK", reply = "I needed to hear someone say that. Truly.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -347,7 +347,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, friend. The ancients are listening, but they seem glad you're here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Please speak softly. The ancients are listening, and they don't like you." },
     { id = "g_default", text = "Welcome to the Grove. Please speak softly; the ancients are listening." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Thirsty again? The dew is fresh this morning." },
+    { id = "g_back", when = { metBefore = true }, text = "Softly, now. Thirsty again? The dew is fresh this morning." },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A dwarf, here? Please, quietly. The ancients do not like hammers, and you look as though you carry several." },
   },
   start = "hello",

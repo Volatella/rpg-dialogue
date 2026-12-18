@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.16.0 (2026-12-18): Telling Tongues
+- NPCs give their own reasons instead of stock 'Someone has to...' justifications.
+
 ## 1.15.0 (2026-12-18): Plain Speech
 - Replies and greetings open in each NPC's own voice instead of stock phrases.
 

@@ -139,7 +139,7 @@ P:NPC {
     },
 
     stay = {
-      lines = { { id = "st_default", text = "Somebody has to haul the cheese up from Lakeshire, and soldiers need feeding. Truthfully, I came up with my brother's company two seasons ago, and he went into the mountain with Morgan's lot, and I stayed to wait." } },
+      lines = { { id = "st_default", text = "The cheese comes up from Lakeshire on my cart, and soldiers need feeding. Truthfully, I came up with my brother's company two seasons ago, and he went into the mountain with Morgan's lot, and I stayed to wait." } },
       choices = {
         { text = "Your brother went into Blackrock?", next = "stay_brother" },
         { text = "I'd like to talk about something else.", next = "BACK" },

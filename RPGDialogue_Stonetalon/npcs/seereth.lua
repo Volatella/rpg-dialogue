@@ -159,7 +159,7 @@ P:NPC {
         { id = "sa_default", text = "Few shaman, many fights. Someone had to come. I asked for help when I got here, and I'm not ashamed of it; there's no dishonor in knowing your own strength." },
       },
       choices = {
-        { text = "Asking for help is wisdom, not weakness.", next = "BACK", reply = "I'm glad to hear it said without being taught. My own teacher had to shout it at me for a year.", fx = { align = { order = -1 } } },
+        { text = "Asking for help is wisdom, not weakness.", next = "BACK", reply = "Wise words, and said without being taught. My own teacher had to shout it at me for a year.", fx = { align = { order = -1 } } },
         { text = "Orgrimmar should have sent more. That's their duty.", next = "BACK", reply = "Perhaps they should, but Orgrimmar has a whole Horde to look after. I'd rather do what I can here than wait for help that may not come.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

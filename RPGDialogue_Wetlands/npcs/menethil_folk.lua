@@ -591,7 +591,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "The harbor ships go to Auberdine, and someone must speak for our people where the humans can hear us. Also the reeds here grow things I have never seen in Ashenvale, and I have not finished learning them." } },
+      lines = { { id = "wh_default", text = "The harbor ships go to Auberdine, and I have found the humans listen better to a voice they can see. Also the reeds here grow things I have never seen in Ashenvale, and I have not finished learning them." } },
       choices = {
         { text = "Do the dwarves treat you well?", next = "why_dwarves" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -685,7 +685,7 @@ P:NPC {
     w8_lost = {
       lines = { { id = "w8_lost_a", text = "One, an' I'll no' forget it, a hunter's cat that slipped its stall in a storm an' went for the water. We found it by the dock in the mornin', drowned, an' I've had iron latches on every stall since." } },
       choices = {
-        { text = "That wasn't your fault.", next = "BACK", reply = "Maybe no', but it was my stable, so it was my fault. That's why I'm fierce about mud." },
+        { text = "That wasn't your fault.", next = "BACK", reply = "Maybe no', but it was my stable, so it was my fault. So now I'm fierce about mud, an' I'll no' apologise for it." },
         { text = "What did the hunter say?", next = "w8_lost2" },
         { text = "Let's speak of something else, Bethaine.", next = "BACK" },
       },

@@ -544,7 +544,7 @@ P:NPC {
     third = "{name} met Billibub Cogspinner, a gnome who sells engineering supplies in the Dwarven District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, with all your eyebrows still attached, and I've a fresh batch of blasting powder in that's barely sparking!" },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look at that, all your eyebrows still attached, and I've a fresh batch of blasting powder in that's barely sparking!" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. The supplies are on the shelf, and kindly don't touch anything that's smoking." },
     { id = "g_default", text = "Tubes, bolts, blasting powder and flux! Everything a growing engineer needs, and most of it only explodes when you want it to." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and with all your eyebrows! That's a very good sign." },

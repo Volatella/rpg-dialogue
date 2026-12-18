@@ -15,10 +15,10 @@ P:NPC {
     third = "{name} met Adrian Bartlett, a pupil at Jezelle Pruitt's demon lessons in the Magic Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Stand by me at the edge, quietly, and I'll tell you which imp she's about to call before it arrives." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again. Stand by me at the edge, quietly, and I'll tell you which imp she's about to call before it arrives." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hush, and stand somewhere else, if you would. Mistress Pruitt notices who I keep company with." },
     { id = "g_default", text = "Keep your voice down, if you please. Mistress Pruitt is lecturing, and she has a long memory for interruptions." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and between demonstrations too, which is the only safe time to talk to me." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, and between demonstrations too, which is the only safe time to talk to me." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "A practising warlock, standing in a lesson for beginners. I'll try not to be envious, though I make no promises." },
   },
   notice = {
@@ -424,7 +424,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     yfight = {
-      lines = { { id = "yfight_x", text = "Me? Down there? I'd last as long as a candle in a canal. No, the rail's my place. Somebody has to tell those two what they're doing wrong, and they'd never hear it from each other." } },
+      lines = { { id = "yfight_x", text = "Me? Down there? I'd last as long as a candle in a canal. No, the rail's my place. I tell those two what they're doing wrong, and they'd never hear it from each other." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {

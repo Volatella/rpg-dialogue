@@ -226,7 +226,7 @@ P:NPC {
     },
     w7_down = {
       lines = {
-        { id = "w7_down_l1", text = "Once a season, when the caravan from the Crossroads comes to the foot of the Great Lift and someone has to count the crates before they are hauled up. I go with two braves, and I count fast, and I do not look at the gullies where the Galak watch." },
+        { id = "w7_down_l1", text = "Once a season, when the caravan from the Crossroads comes to the foot of the Great Lift and the crates must be counted before they are hauled up. I go with two braves, and I count fast, and I do not look at the gullies where the Galak watch." },
       },
       choices = {
         { text = "Has anything ever gone wrong down there?", next = "w7_down2" },

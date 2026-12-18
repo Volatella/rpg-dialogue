@@ -347,7 +347,7 @@ P:NPC {
   },
   topics = {
     raven_hill = { { id = "tp_y_raven_hill", text = "The best mushrooms in Duskwood grow there, and I've not been in two years. That tells you what's become of the place." } },
-    worgen = { { id = "tp_x_worgen", text = "I've seen them at the wood's edge at dawn, and that's as close as I ever mean to get. That's why I pick in the morning and I'm home by noon." } },
+    worgen = { { id = "tp_x_worgen", text = "I've seen them at the wood's edge at dawn, and that's as close as I ever mean to get. I pick in the morning and I'm home by noon, every day without fail." } },
     carevins = { { id = "tp_x_carevins", text = "Elaine and Jonathan are out with their crossbows most nights, and I'm here with my baskets. Every family needs one member who's home for supper." } },
     advice = { { id = "tp_x_advice", text = "Never pick the ones with the red caps near Raven Hill. I don't know what they do, and I mean to keep it that way." } },
     background = { { id = "tp_bg", text = "A Carevin, and a mushroom man. That's all there is to it." } },
@@ -541,7 +541,7 @@ P:NPC {
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Good evening, and mind the lamps, please; I've only just trimmed them. Did you come by the west road?" },
     { id = "g_x1", when = { class = { "WARRIOR", "PALADIN" } }, text = "Good evening! You'd know, wouldn't you, how long it takes before a commander trusts a soldier with a real post?" },
     { id = "g_default", text = "Good evening, {class}. Have you come in from the west road? Did you see any of the Watch out there?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back! Did you happen to pass the western road?" },
+    { id = "g_back", when = { metBefore = true }, text = "Good evening again! Did you happen to pass the western road?" },
   },
   notice = {
     { id = "n_y1", cat = "watch", when = { class = "HUNTER" },
@@ -584,7 +584,7 @@ P:NPC {
     },
     x6_road2 = {
       lines = {
-        { id = "x6_road2_l0", text = "I thought you'd say that, and I think you mean it kindly. I'll stay, then, for now, and I'll trim my lamps, and I'll keep asking the Commander, because somebody has to go out there someday." },
+        { id = "x6_road2_l0", text = "I thought you'd say that, and I think you mean it kindly. I'll stay, then, for now, and I'll trim my lamps, and I'll keep asking the Commander, because one day he'll say yes, and I want to be standing there when he does." },
       },
       choices = {
         { text = "Someday, yes. Not yet.", next = "BACK" },
@@ -895,7 +895,7 @@ P:NPC {
     { id = "g_y1", when = { class = { "PRIEST", "PALADIN" } }, text = "Oh, thank the Light, and I mean that as a real thanks, since you'd be the one to pass it on. Come in, come in." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Is that a lamp or a pair of eyes? A lamp, good, a lamp, come ahead, and mind you close the gate behind you." },
     { id = "g_default", text = "Who's there? Oh, thank the Light, you're not a worgen. Come in, come in, quickly." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back, and in one piece! The woods didn't get you, then." },
+    { id = "g_back", when = { metBefore = true }, text = "Through the gate again, and in one piece! The woods didn't get you, then." },
   },
   notice = {
     { id = "n_y1", cat = "watch", when = { minLevel = 35 },
@@ -1920,11 +1920,11 @@ P:NPC {
     third = "{name} met Watcher Bukouris, who looks after the Night Watch's arms in Darkshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and that blade's been looked after. Let's see it, {class}; it's a pleasure to inspect something that isn't rusting." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and that blade's been looked after. Let's see it, {class}; it's a pleasure to inspect something that isn't rusting." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Let's see what you're carrying, {class}, and then be on your way, because I've no time for small talk with you." },
     { id = "g_y1", when = { class = "HUNTER" }, text = "A hunter. Good, somebody who strings their own weapon. Let's see the bow, then." },
     { id = "g_default", text = "Let's see what you're carrying, {class}. No, I don't want to take it; I want to know whether it'll last the night." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back, and that blade's seen use since I saw it last. Good." },
+    { id = "g_2", when = { metBefore = true }, text = "Let's see it, then. That blade's seen use since I saw it last. Good." },
   },
   notice = {
     { id = "n_y1", cat = "kit", when = { profession = "Blacksmithing" },
@@ -3099,10 +3099,10 @@ P:NPC {
     third = "{name} met Benjamin Carevin, the boy of the Carevin household in Darkshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I told everyone you'd come back, and they said I was making it up, so now I win. What did you kill?" },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! I told everyone you'd come back, and they said I was making it up, so now I win. What did you kill?" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm not supposed to talk to strangers, and you're the strangest one I know, so there." },
     { id = "g_default", text = "Hello! Have you been out past the lamps? What did you see? Tell me all of it." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back! Did you kill anything since last time? How many?" },
+    { id = "g_2", when = { metBefore = true }, text = "It's you again! Did you kill anything since last time? How many?" },
     { id = "g_3", when = { timeOfDay = "night" }, text = "I'm supposed to be in bed, but nobody can sleep with the wolves going. Can you hear them?" },
   },
   notice = {
@@ -3432,10 +3432,10 @@ P:NPC {
     third = "{name} met Cog Glitzspinner, a gnome inventor living in Darkshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Excellent, I need a sensible witness, and you're the most sensible person who's ever walked into this argument." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, splendid timing! I need a sensible witness, and you're the most sensible person who's ever walked into this argument." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Please don't take a side today, because you'd pick the wrong one and I'd have to explain why at great length." },
     { id = "g_default", text = "Hello, hello! You've walked in on a disagreement about focal lengths. It's entirely amicable, and I'm entirely right." },
-    { id = "g_2", when = { metBefore = true }, text = "You're back! Good, you can settle something. No, wait, you'll side with Finbus, people do." },
+    { id = "g_2", when = { metBefore = true }, text = "Ah, you again! Good, you can settle something. No, wait, you'll side with Finbus, people do." },
     { id = "g_3", when = { race = "Gnome" }, text = "A gnome, in Duskwood! Sit down, sit down, and Herble, look, there's four of us now, that's a quorum!" },
   },
   notice = {
@@ -3769,7 +3769,7 @@ P:NPC {
       },
       choices = {
         { text = "A servant who stays past death. That's real devotion.", next = "BACK",
-          reply = "You're very kind, though I think it is mostly habit by now. Someone must polish the silver, and I've never trusted anybody else to do it.",
+          reply = "You're very kind, though I think it is mostly habit by now. The silver wants polishing, and I've never trusted anybody else to do it.",
           fx = { affinity = 1, align = { light = 1 } } },
         { text = "You should have moved on. This place has you trapped.", next = "BACK",
           reply = "Perhaps it has, and perhaps I prefer it. Moving on would mean leaving the house to look after itself, and I've seen what it gets up to.",

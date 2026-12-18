@@ -1012,7 +1012,7 @@ P:NPC {
         { id = "escape2_default", text = "I watched them kill two of my friends, and some part of me wants them to pay. The other part knows they're sick, not wicked, and that something has been poisoning their minds." },
       },
       choices = {
-        { text = "We go quietly. Revenge can wait.", next = "BACK", reply = "You are right, and I am ashamed of the other part of me. Quietly, then, and let the Sentinels judge the Blackwood.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
+        { text = "We go quietly. Revenge can wait.", next = "BACK", reply = "That is wisdom, and I am ashamed of the other part of me. Quietly, then, and let the Sentinels judge the Blackwood.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
         { text = "They've earned a fight. We go through them.", next = "BACK", reply = "They have, and I will not hold you back. But do not ask me to cheer, because I knew some of them by name.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },

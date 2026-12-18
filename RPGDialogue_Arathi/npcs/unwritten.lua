@@ -665,7 +665,7 @@ P:NPC {
       lines = { { id = "q7_road2_l", text = "To cut Ironforge off from the north, the officers say, and it worked well enough. Stromgarde's aid used to come over that bridge, and now it comes by ship or not at all, mostly not at all." } },
       choices = {
         { text = "The Dark Irons are no kin of mine. I'm sorry for it.", next = "BACK", when = { race = "Dwarf" }, reply = "I know that, friend. Your Ironforge kin have had worse from them than we have." },
-        { text = "Then the Pointe really does stand alone.", next = "BACK", reply = "Near enough. That's why we hold on so tight." },
+        { text = "Then the Pointe really does stand alone.", next = "BACK", reply = "Near enough. We hold on all the tighter for it." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -998,7 +998,7 @@ P:NPC {
         { id = "ybarfardeldabyrie3", text = "Some days. It's Mother's dream, and Grandfather's, and maybe Marcel's. I don't know if it's mine." },
       },
       choices = {
-        { text = "It's your family's legacy. Honour it.", next = "BACK", reply = "I suppose. Someone has to keep the oak watered.", fx = { align = { honor = 1 } } },
+        { text = "It's your family's legacy. Honour it.", next = "BACK", reply = "I suppose. Grandfather planted that oak, and I'd hate to be the one who let it die.", fx = { align = { honor = 1 } } },
         { text = "Find your own dream. The farm can wait.", next = "BACK", reply = "Maybe I will. Don't tell Mother, she'll throw a pan.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1264,7 +1264,7 @@ P:NPC {
         { id = "ybardabyriemilitia2", when = { class = "WARRIOR" }, text = "She'd like you. She likes anyone who looks like they could hit a troll properly." },
       },
       choices = {
-        { text = "The militia should stand their post, whatever comes over that hill.", next = "BACK", reply = "You're right, and I try, though my knees shake every time I hear a twig snap.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The militia should stand their post, whatever comes over that hill.", next = "BACK", reply = "Aye, we should, and I try, though my knees shake every time I hear a twig snap.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If the trolls come, run. A farm's not worth dying for.", next = "BACK", reply = "Don't say that out loud, Kenata might hear you, and she'd stop feeding us.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Can we turn to something else?", next = "BACK" },
       },

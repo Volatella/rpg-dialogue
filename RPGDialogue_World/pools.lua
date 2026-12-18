@@ -724,7 +724,7 @@ P:Pool {
   },
   choices = {
     { text = "A teacher's duty is to the student. You've done well.", next = "END", reply = "Kind of you to say. I'll keep doing it, as long as they keep coming.", fx = { align = { honor = 1 } } },
-    { text = "A teacher should be out fighting, not talking.", next = "END", reply = "Maybe. But someone has to teach the ones who'll do the fighting.", fx = { align = { honor = -1 } } },
+    { text = "A teacher should be out fighting, not talking.", next = "END", reply = "Maybe. But I've buried students who skipped my lessons, and none who didn't.", fx = { align = { honor = -1 } } },
     { text = "Train me.", next = "BUSINESS" },
     { text = "Talent matters more than practice.", next = "END", reply = "Talent gets you through the door, but practice keeps you alive once you're through it.", fx = { align = { order = -1 } } },
     { text = "Practice is everything. I'll drill every day.", next = "END", reply = "Good. Come back when you've worn out your boots doing it.", fx = { align = { order = 1 } } },

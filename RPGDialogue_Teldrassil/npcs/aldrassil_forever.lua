@@ -443,7 +443,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "A Sentinel's glaive is made of metal, and someone has to find the metal. Many of my people think digging into the earth is a wound. I understand them, but I think a careful wound can be a kind of respect." },
+        { id = "wy_default", text = "A Sentinel's glaive is made of metal, and I would rather find it with care than leave it to the dwarves. Many of my people think digging into the earth is a wound. I understand them, but I think a careful wound can be a kind of respect." },
       },
       choices = {
         { text = "The earth's gifts are there to be used.", next = "BACK", reply = "Finally, someone who says it without blushing. A Sentinel cannot fight with a bare hand.", fx = { align = { light = -1 } } },
@@ -550,7 +550,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, friend. You take leather cleanly now. Come, I'll teach you something finer." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Care to learn properly? I'll teach, but I'll be watching how you treat the beasts." },
     { id = "g_default", text = "Care to learn how to take leather from the beasts you've slain? Or do you need new tools?" },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. I hope your knife has been kind." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back to the glade. I hope your knife has been kind." },
   },
 
   notice = {
@@ -646,7 +646,7 @@ P:NPC {
     },
     beasts_why = {
       lines = {
-        { id = "bw_default", text = "Too much prey and not enough to hunt them, I think, since the sabers sickened. When one part of the forest falls ill, the rest grows lopsided around it, and someone has to set it right." },
+        { id = "bw_default", text = "Too much prey and not enough to hunt them, I think, since the sabers sickened. When one part of the forest falls ill, the rest grows lopsided around it, and I mean to set it right before the sickness spreads." },
       },
       choices = {
         { text = "Then I'll cull them. The glade comes first.", next = "BACK", fx = { align = { order = 1 } } },

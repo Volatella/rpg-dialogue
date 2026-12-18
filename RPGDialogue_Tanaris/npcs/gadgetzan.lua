@@ -747,7 +747,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Everyone who'll sit still long enough, sweetie, and plenty who won't. Noggy forgets to eat when he's brewing, the Bruisers forget when they're on watch, and somebody has to remember for all of them." } },
+      lines = { { id = "xapala_default", text = "Everyone who'll sit still long enough, sweetie, and plenty who won't. Noggy forgets to eat when he's brewing, the Bruisers forget when they're on watch, and I've a memory for mealtimes like a bruiser has for grudges." } },
       choices = {
         { text = "That's good work, Sprinkle. Someone has to care for them.", next = "BACK", reply = "Aw, sweetie, that warms me right through, and it's nice to hear it from someone who isn't asking for seconds.", fx = { align = { light = 1 } } },
         { text = "Grown folk can feed themselves. Let them learn.", next = "BACK", reply = "They can, sweetie, but they don't, and I'd rather fill their bellies than bury them, so I'll keep at it, thanks very much.", fx = { align = { light = -1 } } },
@@ -984,7 +984,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, pal, and just in time! The pressure's holdin' steady, which I'm half convinced is your doing." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, just in time! The pressure's holdin' steady, which I'm half convinced is your doing." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Take a number, pal, and if your business ain't Water Company business, take it elsewhere." },
     { id = "g_water", text = "Water Company business only, please, pal. If you're here about the pressure, take a number, and the numbers cost a copper now, Cartel's orders." },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}. The pressure dropped twice while you were gone, and each drop cost me a day's profit, so if you've come to complain about the water, you're late, and you'll have to take a number." },
@@ -1497,7 +1497,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Pieces of those giant insects from Sandsorrow Watch, and they're nothing like a scorpid on the inside. Gracina Spiritmight in Darnassus thinks they're tied to Un'Goro, and the more I cut, the more I think she's right." } },
       choices = {
-        { text = "Send word to the Circle. This needs many eyes.", next = "BACK", reply = "You're right, friend, and I've written to Gracina twice already, though I'd like a third pair of eyes on these that isn't Rose's.", fx = { align = { order = 1 } } },
+        { text = "Send word to the Circle. This needs many eyes.", next = "BACK", reply = "Way ahead of you, friend; I've written to Gracina twice already, though I'd like a third pair of eyes on these that isn't Rose's.", fx = { align = { order = 1 } } },
         { text = "Keep it quiet until you're sure. Rumors spread faster than bugs.", next = "BACK", reply = "That's my instinct too, pal, because if the town hears giant bugs are crawling out of the ground, the price of everything goes up.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2517,7 +2517,7 @@ P:NPC {
     background = { { id = "tp_ba", text = "Sailor, merchant and debtor, and mostly the last one, lately." } },
     advice = { { id = "tp_ad", text = "Never borrow from anyone with a nickname." } },
     booty_bay = { { id = "tp_booty_bay", text = "I owe money in Booty Bay, pal, quite a lot of it, and I'm not going back until I've found a way to pay it, or until they forget, which is likelier." } },
-    gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's a fine place to hide, pal, because nobody comes out here unless they have to. That's why I came." } },
+    gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's a fine place to hide, pal, because nobody comes out here unless they have to. Suits me, pal." } },
     bloodsail = { { id = "tp_bloodsail", text = "The Bloodsail would sell me back to my creditors for a copper, pal, and they'd think it a good deal. I stay well away from the coast." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "I bet on the Arena once, pal, and that's how I came to owe money in Booty Bay. I don't bet anymore, mostly." } },
     _none = { { id = "tp_none", text = "I don't know anything. Knowing things gets a man in trouble." } },
@@ -2597,7 +2597,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "For anyone who pays and doesn't stab a Bruiser with it, yes, pal, and I've never asked what my edges get used for. The Repairers' Union wanted me to ask questions, and that's partly why I don't belong to the Repairers' Union." } },
       choices = {
         { text = "A smith should care whose hands hold his blades.", next = "BACK", reply = "I'll leave the caring to the Union, friend, they've got more time for it than I do.", fx = { align = { light = 1 } } },
-        { text = "Steel's steel. What it cuts isn't your business.", next = "BACK", reply = "Exactly my view, pal, and that's why I'm not in the Union and you're my customer.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Steel's steel. What it cuts isn't your business.", next = "BACK", reply = "Exactly my view, pal, and it's kept me out of the Union and you in my shop.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2644,7 +2644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Plenty, more than you've got, I expect, pal, because thorium's dear and the Cartel takes its share. But I'll tell you this: a holy symbol's no different from a sword in the forge, and the metal doesn't care what it's for, so long as the coin's good." } },
       choices = {
-        { text = "The metal may not care, but you should.", next = "BACK", reply = "A little, friend, and that's why I pray over my anvil some nights when nobody's looking.", fx = { align = { light = 1 } } },
+        { text = "The metal may not care, but you should.", next = "BACK", reply = "A little, friend. I pray over my anvil some nights when nobody's looking.", fx = { align = { light = 1 } } },
         { text = "Then you're right to charge what it's worth.", next = "BACK", reply = "Glad you see it my way, pal, and I'll pour your symbol with the same care I'd give any blade.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

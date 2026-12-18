@@ -383,7 +383,7 @@ P:NPC {
           text = "Ooh, you've got that look, the look of somebody who's been shooting at the other side up north, and shooting a lot. I don't ask which side, pal, because I sell to both, and both of you buy plenty of shot." },
 
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Hammers are fine, friend, but have you ever thought about what you could do with a hammer that fires? Don't answer yet, just let it sink in." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Lightning's grand, chum, but it never lands quite where you point it, and that's why I sell guns." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Lightning's grand, chum, but it never lands quite where you point it, and a gun goes exactly where you point it, which is the whole idea." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Prayers, huh? You'll be needing protection, pal, because prayers are slow and a blunderbuss isn't." },
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "Fireballs are flashy, pal, but when you're out of mana, a pistol's still loaded." },
         { id = "h_default", key = true,

@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "ls_default", text = "No, it shouldn't. There isn't time to send word to Darnassus and wait, but some here say we should, rather than send more brave souls after the first two." } },
       choices = {
         { text = "Don't wait. Strike the crone now.", next = "BACK", reply = "My heart answers the same, and I will find the arrows for whoever is willing, though I fear for them.", fx = { align = { order = -1 } } },
-        { text = "Send word to Darnassus first. Do it properly.", next = "BACK", reply = "You are right, and it is the proper way, but the crone will not wait for a reply from Darnassus.", fx = { align = { order = 1 } } },
+        { text = "Send word to Darnassus first. Do it properly.", next = "BACK", reply = "It is the proper way, I know, but the crone will not wait for a reply from Darnassus.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -254,7 +254,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the Grimtotem are still wailing over the last time. Good; get down here beside me." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and the Grimtotem are still wailing over the last time. Good; get down here beside me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Down, mon, down. Keep low and keep quiet, because I'm watching the camp, not you." },
     { id = "g_hello", text = "Down, and quiet. The Grimtotem have ears, and some of them have good ones." },
     { id = "g_active", when = { questActive = TODO_QUEST("Doling Justice") }, text = "The Grimtotem raiders, naturalists and shamans are still down there, so neither of us is finished." },

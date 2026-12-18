@@ -83,7 +83,7 @@ P:NPC {
       lines = {
         { id = "cr_default", text = "Carvin's in the old stone, an' metal no dwarf has worked in an age, an' the Explorers' League would sell their beards tae see half of it. I'll no' say more, for the Frostwolves have ears in every snowdrift." },
         { id = "cr_dwarf", when = { race = "Dwarf" },
-          text = "Ye'll have heard the talk in Ironforge, about the titans an' where we came from. Some o' what lies under this valley might answer it, an' that's why the King will no' let it go." },
+          text = "Ye'll have heard the talk in Ironforge, about the titans an' where we came from. Some o' what lies under this valley might answer it, an' the King would sooner lose his crown than let it go." },
       },
       choices = {
         { text = "Then the valley is worth any price.", next = "claim_price" },
@@ -147,7 +147,7 @@ P:NPC {
     },
     enemy_thrall = {
       lines = {
-        { id = "et_default", text = "Aye, Durotan's son, an' that's why the whole Horde comes runnin' every time we push south. Thrall would never let his father's clan lose its home, an' I cannae say I'd do different in his boots." },
+        { id = "et_default", text = "Aye, Durotan's son. Touch Frostwolf snow an' the whole Horde comes runnin' every time we push south. Thrall would never let his father's clan lose its home, an' I cannae say I'd do different in his boots." },
       },
       choices = { { text = "I'd like to talk about something else, General.", next = "BACK" } },
     },
@@ -430,7 +430,7 @@ P:NPC {
     },
     graveyards_horde = {
       lines = {
-        { id = "gh_default", text = "Same as ours, and that's why a graveyard is worth fighting over twice: once to take it, and once to keep their dead from rising on it. Snowfall's changed hands more often than I can count, so don't trust a flag there for long." },
+        { id = "gh_default", text = "Same as ours, which makes a graveyard worth fighting over twice: once to take it, and once to keep their dead from rising on it. Snowfall's changed hands more often than I can count, so don't trust a flag there for long." },
       },
       choices = {
         { text = "How do you keep one, then?", next = "graveyards_hold" },
@@ -1969,7 +1969,7 @@ P:NPC {
     },
     rogue = {
       lines = {
-        { id = "ro_default", text = "That's why I like having you on the ground, {class}. The Frostwolves watch the sky now that they know about us, and while they're watching it, they aren't watching the shadows behind their towers." },
+        { id = "ro_default", text = "Good. I want you on the ground, {class}. The Frostwolves watch the sky now that they know about us, and while they're watching it, they aren't watching the shadows behind their towers." },
       },
       choices = {
         { text = "Point me at a tower, then.", next = "BACK", reply = "Tower Point. Light the flag while they're looking up, and I'll do the rest." },
@@ -2411,7 +2411,7 @@ P:NPC {
   nodes = {
     w2_peace = {
       lines = {
-        { id = "w2_peace_l", text = "Ploughs. My grandfather made them on the plains before the Horde, and I have never made one. Drek'Thar says that when the valley is ours alone, the clan will plant on the low meadows, and someone must make the iron for it." },
+        { id = "w2_peace_l", text = "Ploughs. My grandfather made them on the plains before the Horde, and I have never made one. Drek'Thar says that when the valley is ours alone, the clan will plant on the low meadows, and I mean to be the one who makes the iron for it." },
       },
       choices = {
         { text = "Could a Frostwolf smith learn to make ploughs?", next = "w2_peace2" },
@@ -2922,7 +2922,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and the wolves are glad, and so am I. Come, tell me how the hunt went." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wolves caught your scent before I saw you, and they are glad, and so am I. Come, tell me how the hunt went." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? The wolves need harnesses and I need hides, so bring them or leave." },
     { id = "g_default", text = "You there, can you hunt rams? I need their hides, and the hills are full of them." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The wolves need harnesses, and I need hides." },
@@ -3423,7 +3423,7 @@ P:NPC {
 
     calm = {
       lines = {
-        { id = "ca2_default", text = "Guse is all fire, and Mulverick all thunder. Someone must think before we strike, and that is me." },
+        { id = "ca2_default", text = "Guse is all fire, and Mulverick all thunder. I am the one who thinks before we strike, and they can grumble about it all they like." },
       },
       choices = {
         { text = "Do the other two listen to you?", next = "calm_listen" },
@@ -6326,7 +6326,7 @@ P:NPC {
     q7_food2 = {
       lines = { { id = "q7_food2_l", text = "Then it's whatever the hunters drag in from the hills, an' I've stewed things I couldnae name for ye. The worst winter, we ate wolf the Frostwolves left on the field, an' nobody asked whose wolf it had been." } },
       choices = {
-        { text = "War makes cooks of everyone.", next = "BACK", reply = "Aye, an' bad ones, mostly. That's why I'm still in work." },
+        { text = "War makes cooks of everyone.", next = "BACK", reply = "Aye, an' bad ones, mostly. Keeps me in work, so I'll no' complain." },
         { text = "I've lost my appetite. Something else.", next = "BACK" },
       },
     },
@@ -6758,7 +6758,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am a druid of the grove, sent with Arch Druid Renferal to watch over the wild places of this valley. War tramples the land, and someone must speak for it." },
+        { id = "h_default", key = true, text = "I am a druid of the grove, sent with Arch Druid Renferal to watch over the wild places of this valley. War tramples the land, and the land has no voice in this valley but mine." },
       },
       again = {
         { id = "h_again1", text = "Gently, if you would; the trees here are weary of shouting." },
@@ -9130,7 +9130,7 @@ P:NPC {
     q7_change2 = {
       lines = { { id = "q7_change2_l", text = "Stories, lad. The young ones grew up on stories o' this valley instead o' the valley itself. A story doesnae bleed or beg, so they think the other side's made o' story too, until the first one dies screamin' in front o' them." } },
       choices = {
-        { text = "Then someone needs to tell them true stories.", next = "BACK", reply = "Aye. That's why I'm still here, stone help me, tellin' them." },
+        { text = "Then someone needs to tell them true stories.", next = "BACK", reply = "Aye. So here I sit, stone help me, tellin' them." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },

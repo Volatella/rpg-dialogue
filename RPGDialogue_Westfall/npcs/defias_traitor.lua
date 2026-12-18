@@ -111,7 +111,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "dd_defias_traitor", when = { killed = { name = "Defias", min = 40 } },
-          text = "I've heard about you, you know, because the lads talk about the one in the bandana country who keeps putting them down. Some of those were men I drank with, so forgive me if I don't look you in the eye." },
+          text = "I've heard about you, you know, because the lads talk about the one in the bandana country who keeps putting them down. Some of those were men I drank with, so I'll keep my eyes on the floor while we talk." },
 
         { id = "h_default", text = "Gryan Stoutmantle says you're the one taking me to Moonbrook. I'll show you where the Brotherhood hides, but you keep me alive on the road, because they'll be watching for me." },
         { id = "h_active", when = { questActive = TODO_QUEST("The Defias Brotherhood") },

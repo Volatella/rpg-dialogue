@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "nc_default", text = "A clerk at the Stormwind gate told me to write down something simpler, like Spencer. I stood there with the quill for a long time. Four generations of springs in that name. What would you have done?" } },
       choices = {
-        { text = "Keep it. Your family earned that name.", next = "BACK", reply = "You're right, and I knew it the moment I put the quill down, so I wrote every letter of it out in my neatest hand and made the clerk read it back to me twice.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Keep it. Your family earned that name.", next = "BACK", reply = "Exactly what I figured, and I knew it the moment I put the quill down, so I wrote every letter of it out in my neatest hand and made the clerk read it back to me twice.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Write Spencer. A name is a tool; use the one that works here.", next = "BACK", reply = "That's very practical of you, and I suppose a gnome ought to appreciate a good tool, but I don't think I could answer to Spencer without wincing every single time.", fx = { align = { honor = -1 } } },
         { text = "Spencer is a terrible name for a gnome.", next = "BACK", fx = { trait = { witty = 1 } } },
       },

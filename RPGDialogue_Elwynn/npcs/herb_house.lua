@@ -169,7 +169,7 @@ P:NPC {
       big = true,
       lines = { { id = "hg_default", text = "When they remember, which isn't often. I won't turn a bleeding man away for want of silver, but I've a roof to keep, so I send the bill to the barracks and hope." } },
       choices = {
-        { text = "Healing shouldn't wait on coin. You're right.", next = "BACK", reply = "I'm glad you think so, though the barracks would prefer you didn't say it too loudly. A bleeding man doesn't carry a purse anyway.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Healing shouldn't wait on coin. You're right.", next = "BACK", reply = "Bless you for saying so, though the barracks would prefer you didn't say it too loudly. A bleeding man doesn't carry a purse anyway.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Your work has value. Make them pay first.", next = "BACK", reply = "I'd love to, but you try asking a man with an arrow in his leg for silver first. The bill goes to the barracks and I keep hoping.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -246,7 +246,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they're picky about it, which I like in a customer, though they usually leave their company outside. Your {pet} keeps leaning over my peacebloom, and two pots have wilted already, so I'd be grateful if it waited by the door." },
       },
       choices = {
-        { text = "You're right not to gather there, Pomeroy.", next = "BACK", reply = "I'm glad you agree, because I've no wish to be digging among the dead. The living grow plenty to keep me busy.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right not to gather there, Pomeroy.", next = "BACK", reply = "Quite so, because I've no wish to be digging among the dead. The living grow plenty to keep me busy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Grave herbs have their uses. You're missing out.", next = "BACK", reply = "Maybe I am, but I'll sleep better for it. Let that lot dig in Duskwood themselves if they need it that badly.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Pomeroy.", next = "BACK" },
       },

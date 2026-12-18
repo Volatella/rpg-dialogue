@@ -297,7 +297,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I'm afraid that falls outside the Society's research, and therefore outside my interest." } },
+    _none = { { id = "tp_none", text = "Regrettably, that falls outside the Society's research, and therefore outside my interest." } },
     forsaken = {
       { id = "tp_forsaken", text = "The Forsaken are free, and the Society means to keep us so. Our research is for the good of all our people, and I hope the tauren will come to see that." },
       { id = "tp_forsaken2", when = { race = "Scourge" }, text = "A fellow citizen, how nice. Do try not to frighten the tauren, as they frighten so easily, and it makes my work so much harder." },

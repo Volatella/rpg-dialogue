@@ -169,7 +169,7 @@ P:NPC {
       },
     },
     attackers_stance = {
-      lines = { { id = "as_default", text = "Somebody has to be the large blue obstacle, and it might as well be someone with a sense of humour. Leave, and let them have what's here? They would blow themselves and the whole coast to pieces within the week." } },
+      lines = { { id = "as_default", text = "I have been the large blue obstacle on this coast for a very long time, and I've grown rather fond of the role. Leave, and let them have what's here? They would blow themselves and the whole coast to pieces within the week." } },
       choices = {
         { text = "That's a noble burden, Azuregos.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },

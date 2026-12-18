@@ -736,7 +736,7 @@ P:NPC {
       { id = "tp_knows", text = "I hear what the Blade whisper, and what the grunts whisper about the Blade. Ask about these, and I'll tell you what I've found." },
     },
     burning_blade = { { id = "tp_blade", text = "They're orcs who chose the demons twice. Once might be forgiven, but twice, never." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief carries the hope of every orc who's ever been free. That's a weight the Burning Blade would love to see him stumble under, and that's why I'm here." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief carries the hope of every orc who's ever been free. That's a weight the Burning Blade would love to see him stumble under, and I mean to be standing at his back when they try." } },
     burning_legion = { { id = "tp_burning_legion", text = "The demons wanted us for their weapon, and some fools still want to be one. I'll see every cultist in Durotar ash before they get their wish." } },
     dark_portal = { { id = "tp_dark_portal", text = "The Dark Portal brought us here from a dying world, and what came through with us was worse than any human army. Some of those things are still waiting, and some orcs are still listening." } },
     scourge = { { id = "tp_scourge", text = "The dead in the north are someone else's war, for now. I've enough living traitors to keep me busy, but I keep an eye on the other one." } },

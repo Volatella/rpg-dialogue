@@ -183,7 +183,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend, softly now. The Ancient remembers you kindly, and so do I. What can I find for you?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Softly. The Ancient is thinking. Buy what you need, and please be quick about it." },
     { id = "g_default", text = "Ishnu-alah, and softly, please. The Ancient is thinking, and I would not like to be the reason he stops." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back at the grove, {class}. Onu has moved one root since you left, so it has been a busy season." },
+    { id = "g_back", when = { metBefore = true }, text = "The grove welcomes you again, {class}. Onu has moved one root since you left, so it has been a busy season." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome, at the grove? Softly, little one. Your people tick, and Onu can hear it." },
   },
   notice = {

@@ -1151,7 +1151,7 @@ P:Pool {
         { id = "a_default", text = "Not often, because the answer's usually either dull or something I'd rather not know. Still, when a nervous sort buys three vials of the same thing, I do take a long look at their face." },
       },
       choices = {
-        { text = "You ought to know who you're selling to.", next = "BACK", reply = "You're right, and I've turned away a few whose faces I didn't like, though I'll never know if I stopped something or only lost a sale.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "You ought to know who you're selling to.", next = "BACK", reply = "I do try, and I've turned away a few whose faces I didn't like, though I'll never know if I stopped something or only lost a sale.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "What folk do with it is their own business.", next = "BACK", reply = "Most of my trade sees it that way, and it lets me sleep, but every so often I hear a story in the market and wonder whose vial it was.", fx = { align = { order = -1 }, trait = { discreet = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -4772,8 +4772,8 @@ P:Pool {
         { text = "Tell me about Arms.", next = "w_arms" },
         { text = "Tell me about Fury.", next = "w_fury" },
         { text = "Tell me about the shield.", next = "w_prot" },
-        { text = "I'll take the shield. Someone has to stand in front.", next = "BACK", reply = "Someone does, and it's thankless work, and I've never once seen a party wipe while a good shield stood in front of it. Good.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
-        { text = "I fight to kill things, not to be hit by them.", next = "BACK", reply = "Somebody has to do the killing, I suppose. Just don't complain to me when the beast turns round and looks at you.", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
+        { text = "I'll take the shield. Someone has to stand in front.", next = "BACK", reply = "It's thankless work, and I've never once seen a party wipe while a good shield stood in front of it. Good.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "I fight to kill things, not to be hit by them.", next = "BACK", reply = "Fair enough; a beast won't die of being glared at. Just don't complain to me when the beast turns round and looks at you.", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
         { text = "Back to the other lessons.", next = "BACK" },
       },
     },
@@ -5201,7 +5201,7 @@ P:Pool {
     },
     watch = {
       lines = {
-        { id = "w_default", text = "Long hours, cold suppers and boots that never quite dry, and the pay comes late more often than not. Still, somebody has to stand here, and it may as well be someone who cares." },
+        { id = "w_default", text = "Long hours, cold suppers and boots that never quite dry, and the pay comes late more often than not. Still, I was born two streets from this gate, and I'd not trust a stranger with it." },
       },
       choices = {
         { text = "Some nights must be worse than others.", next = "watch_hard" },
@@ -5223,7 +5223,7 @@ P:Pool {
     watch_why = {
       lines = {
         { id = "wy_default", text = "My family lives a short walk from here, and I'd rather it was me standing between them and the dark than somebody who doesn't know their names. That's the whole reason, though the captain likes to think it's his speeches." },
-        { id = "wy_paladin", when = { class = "PALADIN" }, text = "Same reason you took up the Light, I'd guess, only with a cheaper sword. Somebody has to stand between ordinary folk and the dark, and the Silver Hand can't be on every road at once." },
+        { id = "wy_paladin", when = { class = "PALADIN" }, text = "Same reason you took up the Light, I'd guess, only with a cheaper sword. I'd rather stand between ordinary folk and the dark than lie awake wondering who will, and the Silver Hand can't be on every road at once." },
       },
       choices = {
         { text = "That's as good a reason as any.", next = "BACK", fx = { affinity = 1 } },

@@ -163,7 +163,7 @@ P:NPC {
     hu_starve2 = {
       lines = {
         { id = "hum_starve2",
-          text = "The Regent decides, little one, after I advise him, and he is always so grateful for the advice. A king's absence leaves a great many decisions lying about, and someone must tidy them away." },
+          text = "The Regent decides, little one, after I advise him, and he is always so grateful for the advice. A king's absence leaves a great many decisions lying about, and I do so hate a mess." },
       },
       choices = {
         { text = "I had something else on my mind, my lady.", next = "BACK" },

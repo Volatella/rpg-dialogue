@@ -1165,7 +1165,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Grark Lorkrub sold our plans to the Blackrock, and someone has to bring him in alive, which means fighting through his guards without killing him by mistake. That's harder for your kind than it sounds, because a warrior's swing doesn't always stop where it's told." } },
+      lines = { { id = "xwarcl_default", text = "Grark Lorkrub sold our plans to the Blackrock, and the Warlord wants him brought in alive, which means fighting through his guards without killing him by mistake. That's harder for your kind than it sounds, because a warrior's swing doesn't always stop where it's told." } },
       choices = {
         { text = "I'll bring him back alive. Discipline's half the fight.", next = "BACK", reply = "Alive, yes, that's the whole of it. Bring him back breathing, and I'll have a long talk with him.", fx = { align = { order = 1 } } },
         { text = "Traitors don't deserve a cell. I'll make no promises.", next = "BACK", reply = "Make no promises, then, but bring me his head at least. A dead traitor still has letters in his pockets.", fx = { align = { order = -1 } } },
@@ -1442,7 +1442,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "They love a fireball in a story, because it's bright and loud, but they go quiet when somebody tells one about the old Horde's warlocks. Mostly they want to know if you can heal, and if you can, they'll fight over who sits next to you." } },
       choices = {
-        { text = "Tell the old stories too, even the shameful ones.", next = "BACK", reply = "You're right, though it makes for a quiet table. The young grunts need to hear what Gul'dan cost us.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Tell the old stories too, even the shameful ones.", next = "BACK", reply = "Aye, though it makes for a quiet table. The young grunts need to hear what Gul'dan cost us.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Leave the warlock tales out. Grunts fight better without them.", next = "BACK", reply = "Out, then, and I'll stick to fireballs and wolves. The grunts have enough to fear without old warlocks.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

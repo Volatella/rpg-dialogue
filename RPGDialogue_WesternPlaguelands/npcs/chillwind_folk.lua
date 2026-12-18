@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Every scourgestone should be counted honestly, every time.", next = "BACK", reply = "Precisely! An honest tally is the backbone of the Dawn, and a crooked one would be its undoing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A few extra marks in the ledger never hurt anyone.", next = "BACK", reply = "They would hurt me, friend, because I'd find them, and I'd have to write a very stern report.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Deeds should be all that matter. The Dawn has it right.", next = "BACK", reply = "I'm glad you see it, because the ledger's only as fair as the people who trust it. Bring me Scourgestones and the column will speak for you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Deeds should be all that matter. The Dawn has it right.", next = "BACK", reply = "Just so, because the ledger's only as fair as the people who trust it. Bring me Scourgestones and the column will speak for you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Belief matters, Quartermaster. A ledger can't see a heart.", next = "BACK", reply = "It can't, no, and I've never pretended it could. But a heart is very hard to audit, {class}, and a tally is very easy.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Quartermaster.", next = "BACK" },
       },
@@ -221,7 +221,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Always carry more bandages than you think, because the plague doesn't care how brave you are." } },
     argent_dawn = { { id = "tp_dawn", text = "The Dawn is everyone who's decided the Scourge matters more than old grudges, and I write all their names down." } },
     scourge = { { id = "tp_scourge", text = "The Scourge eats supplies faster than any army I've ever stocked, because every battle costs us bandages, blades and soldiers, and it costs them nothing. I keep the ledgers straight so at least we know what we've lost." } },
-    kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad's necropolis floats over the east, and the Dawn keeps a careful eye on it. I keep a careful eye on the scourgestones, which is a smaller job, but somebody has to do it." } },
+    kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad's necropolis floats over the east, and the Dawn keeps a careful eye on it. I keep a careful eye on the scourgestones, which is a smaller job, and frankly I prefer it." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme is where the Dawn will need the most supplies when we finally move on it. I'm stocking for that day already, and the sooner it comes, the happier my ledger will be." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken trade with the Dawn the same as anyone, and they're careful about their accounts. I respect that in a customer, dead or alive." } },
     _none = { { id = "tp_none", text = "That's not in any of my ledgers, I'm afraid, and I've cross-referenced all six of them, so I can't help you." } },
@@ -299,7 +299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "One of the chaplains tried, and it did some good, I'll grant him, but I still wouldn't make boots out of it. I burn what's tainted and say a word over the smoke, which is the closest I come to praying these days." } },
       choices = {
-        { text = "Prayer and fire together. That's the right way here.", next = "BACK", reply = "I'm glad a priest agrees. The smoke goes up either way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Prayer and fire together. That's the right way here.", next = "BACK", reply = "Good to have a priest on my side of it. The smoke goes up either way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn it all and save the prayers for people.", next = "BACK", reply = "Practical, I'll give you that. I'll keep saying my word anyway.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -349,7 +349,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Be quick; I've hides soaking, and they won't wait long." },
-        { id = "h_again2", text = "I'm listening, and I'm still working." },
+        { id = "h_again2", text = "Talk, then, but I'm still working." },
       },
       choices = {
         { text = "I put down the sick wolves for Mulgris.", next = "dd_wildlife", when = { questDone = TODO_QUEST("The Wildlife Suffers Too") } },

@@ -160,7 +160,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Ishnu-alah! I'd been hoping it'd be you. Where to? The birds are as glad as I am." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend! I'd been hoping it'd be you. Where to? The birds are as glad as I am." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Where to? Quickly, please, the birds are restless and so am I." },
     { id = "g_default", text = "Where to, friend? Ishnu-alah; the birds are eager, and so am I, frankly." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon! The birds remember you, they're fluffing up." },

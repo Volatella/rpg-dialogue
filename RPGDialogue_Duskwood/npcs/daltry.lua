@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Too many, and most of them say presumed wolf. I joke because the alternative is weeping into the ledgers. If your spirits know names, I'd take them." } },
       choices = {
         { text = "Keep the records true, Daltry. Every one of them had a family.", next = "BACK", reply = "I will, then, every name I can find, even the ones nobody comes asking after. Somebody ought to remember them besides the wolves.", fx = { align = { order = 1 } } },
-        { text = "Burn the ledger. Counting the dead won't bring them back.", next = "BACK", reply = "Burn it? I'd sooner burn my own fingers, which given my luck with candles is not out of the question. Somebody has to know who's gone.", fx = { align = { order = -1 } } },
+        { text = "Burn the ledger. Counting the dead won't bring them back.", next = "BACK", reply = "Burn it? I'd sooner burn my own fingers, which given my luck with candles is not out of the question. I owe it to the families to know who's gone.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

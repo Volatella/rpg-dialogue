@@ -72,7 +72,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Shadow's in no hurry, and neither am I." },
-        { id = "h_again2", text = "I'm listening, and so is she." },
+        { id = "h_again2", text = "Speak freely. I'm listening, and so is she." },
         { id = "h_again3", text = "Shadow's put her head back down, so I suppose you're staying. Go on." },
       },
       choices = {

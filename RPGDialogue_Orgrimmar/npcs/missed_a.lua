@@ -466,7 +466,7 @@ P:NPC {
     },
     xmiss = {
       lines = {
-        { id = "xmiss_default", text = "I miss it every morning. But somebody must stand here so the officers inside can plan, and I would rather it be an orc who knows what plans cost." },
+        { id = "xmiss_default", text = "I miss it every morning. But the officers inside can only plan if this door holds, and I would rather it be held by an orc who knows what plans cost." },
       },
       choices = {
         { text = "Duty to the post comes before glory.", next = "BACK", reply = "Lok'tar. You understand it better than most who walk past me.", fx = { align = { order = 1 } } },
@@ -678,7 +678,7 @@ P:NPC {
     },
     w2fish2 = {
       lines = {
-        { id = "w2f2_fisher", when = { profession = "Fishing" }, text = "Exactly, and that's why I need anglers like you, pal. You catch the fish, I catch the crowd, and the Cartel catches the coin from both of us, which is how the whole sea works if you think about it." },
+        { id = "w2f2_fisher", when = { profession = "Fishing" }, text = "Exactly, so I need anglers like you, pal. You catch the fish, I catch the crowd, and the Cartel catches the coin from both of us, which is how the whole sea works if you think about it." },
         { id = "w2f2_default", text = "Sure I do, and so does every merchant on the Drag. A smith doesn't wear every sword he sells, and Grinkle doesn't have to like wet feet to sell the best contest on the coast." },
       },
       choices = { { text = "That's honest, for a goblin.", next = "BACK" }, { text = "Let me ask you about something else, Grinkle.", next = "BACK" } },

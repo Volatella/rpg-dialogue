@@ -337,7 +337,7 @@ P:NPC {
     xspy = {
       lines = { { id = "xspy_default", text = "Spying's such an ugly word. I prefer market research. Everybody does it, pal; I just do it out in the open where everybody can see me doin' it. Do you think that's honest, or just clever?" } },
       choices = {
-        { text = "Honest enough. You don't hide what you are.", next = "BACK", reply = "See? You get it. That's why I like you.", fx = { align = { honor = 1 } } },
+        { text = "Honest enough. You don't hide what you are.", next = "BACK", reply = "See? You get it. I knew I liked you.", fx = { align = { honor = 1 } } },
         { text = "Clever. Honest people don't keep ledgers on neighbours.", next = "BACK", reply = "Ouch. You'd make a terrible goblin, and I mean that kindly.", fx = { align = { honor = -1 } } },
       },
     },

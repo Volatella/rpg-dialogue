@@ -230,7 +230,7 @@ P:NPC {
         { id = "q4_tinker2_gn", when = { race = "Gnome" }, text = "A few names from my old street, if they made it, and you'll know the feeling, I'm sure. Grund says I keep putting off the trip because I'm frightened of who won't be there, and he's annoyingly perceptive for someone who snores like that." },
       },
       choices = {
-        { text = "Go anyway. Some of them will be waiting.", next = "BACK", reply = "You're right, of course, and I'll go when my feet work. Possibly sooner, if Grund pushes.", fx = { affinity = 1 } },
+        { text = "Go anyway. Some of them will be waiting.", next = "BACK", reply = "Oh, I know, I know, and I'll go when my feet work. Possibly sooner, if Grund pushes.", fx = { affinity = 1 } },
         { text = "There's no hurry. Heal first.", next = "BACK", reply = "I keep telling myself so, and it's lovely to hear someone else say it." },
       },
     },

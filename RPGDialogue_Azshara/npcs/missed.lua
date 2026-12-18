@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Sit with me a while; the archmage can wait, and it is good to see a face I trust." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want the archmage. His servant is below. That is all I can help you with." },
     { id = "g_default", text = "Ishnu-alah, {class}. If you have come for the archmage, his servant is below and his tower is above, and I belong to neither." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back on the cliff. Did the archmage have any use for you, or you for him?" },
+    { id = "g_back", when = { metBefore = true }, text = "So, you've returned to the cliff. Did the archmage have any use for you, or you for him?" },
   },
   notice = {
     { id = "n_mage", cat = "arcane", when = { class = "MAGE" },

@@ -584,6 +584,6 @@ P:NPC {
     cthun = { { id = "yt_cthun", text = "C'Thun stirs beneath us. Do not listen if it whispers to you, and it will whisper." } },
     andorgos = { { id = "yt_andor", text = "Andorgos of the blue flight thinks this temple should be sealed forever. Some days I agree." } },
     vethsera = { { id = "yt_veth", text = "Vethsera of the green flight is the gentlest of us, and the most afraid. She hides it well." } },
-    _none = { { id = "tp_none", text = "I'm afraid I know little of that. My thoughts stay with the Temple." } },
+    _none = { { id = "tp_none", text = "Of that I know little. My thoughts stay with the Temple." } },
   },
 }

@@ -195,7 +195,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I'm a magus of the Undercity, sent to Tarren Mill to study, and I study, among other things." } },
     advice = { { id = "tp_ad", text = "Never trust a wizard's door that's left unlocked. It's either a trap or a joke, and both are at your expense." } },
     alterac = { { id = "tp_alterac", text = "There are ogres in the ruins, Syndicate in the hills and wizards in the crater, and Alterac has always been a crowded place to die." } },
-    dalaran = { { id = "tp_dalaran", text = "Dalaran shut its gates on me, and I'll find a way in, and when I do, I'll show them what a real mage can do. I'm brilliant, and they know it, and that's why they fear me." } },
+    dalaran = { { id = "tp_dalaran", text = "Dalaran shut its gates on me, and I'll find a way in, and when I do, I'll show them what a real mage can do. I'm brilliant, and they know it, and they fear me for it." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor are better than me, I'll admit that, but only because they've had longer to practice. Give me a century and I'll outshine them all." } },
     forsaken = { { id = "tp_forsaken", text = "The Dark Lady lets her Forsaken study in peace, which is more than the Kirin Tor ever allowed me while I breathed. I'm grateful, in my way, and my way is a brilliant one." } },
     _none = { { id = "tp_none", text = "That's beneath my notice, I'm afraid, but Bel'varil may know, for he notices everything I don't." } },

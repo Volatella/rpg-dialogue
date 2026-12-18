@@ -13,7 +13,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The new recruits could stand to see what one of us looks like after a little seasoning, so walk tall, {class}." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! The new recruits could stand to see what one of us looks like after a little seasoning, so walk tall, {class}." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still loitering about the valley? It has enough idlers, and I've no time to spare for one more, so move along." },
     { id = "g_road", text = "Fresh off the road, are you? Good. The Horde is a family, and it has room for you, if you earn it with your hands." },
     { id = "g_back", when = { metBefore = true }, text = "Still in the valley? Then you've still got work to do, so go on." },
@@ -641,7 +641,7 @@ P:NPC {
     burning_blade = { { id = "tp_blade", text = "There are cultists in the coven to the north, calling up imps. Zureetha deals with them, and you'll help her." } },
     thrall = { { id = "tp_thrall", text = "The Warchief sends every new recruit to me, and he expects each of them to get back up. I've never let him down yet, and I don't intend to start with you." } },
     second_war = { { id = "tp_second_war", text = "I fought in the Second War, and I was in the camps after. The Den is better than either, though the recruits don't believe me." } },
-    internment = { { id = "tp_internment", text = "The camps were a sickness of the spirit, not just the body, and many orcs never woke from it. Thrall woke us, and that's why I serve him." } },
+    internment = { { id = "tp_internment", text = "The camps were a sickness of the spirit, not just the body, and many orcs never woke from it. Thrall woke us, and I will serve him until I fall." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear came with Thrall from the islands, and they train with us here in the Den. Treat them as brothers, because the Warchief does." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar are beyond the ridge, and you'll meet them soon enough. Learn here first, and learn it well, because the centaur won't wait for you." } },
     _none = { { id = "tp_none", text = "That's not your concern yet, recruit. Finish the valley first, and let your deeds do your asking." } },
@@ -659,7 +659,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece. Good. I'd trust you with what the Burning Blade are doing before I'd trust half the valley." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The valley hasn't eaten you, then. Good. I'd trust you with what the Burning Blade are doing before I'd trust half the valley." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? Tell me what you saw out there, and be quick, because the cult does not wait while you dawdle." },
     { id = "g_blade", text = "The Burning Blade crawl out of their caves after dark, and last week they cut a peon's throat over a sack of cactus apples. Help me put a stop to it." },
     { id = "g_back", when = { metBefore = true }, text = "You've been north? Tell me what you saw, all of it." },
@@ -1429,7 +1429,7 @@ P:NPC {
           text = "I'm Kzan Thornslash, and I keep the recruits armed while they keep dropping their weapons in the scrub. One of those jobs is harder than the other." },
         { id = "h_weapons", tags = { "news" }, when = { questActive = TODO_QUEST("Wayward Weapons") },
           text = "Gornek sent you about the training weapons? Good. Bring me six and I'll mend them for the next lot of recruits." },
-        { id = "h_edge", when = { metBefore = true }, text = "You're back, and the blade's still in one piece? Good. That means you're using the edge and not the flat." },
+        { id = "h_edge", when = { metBefore = true }, text = "Let me see that blade. Still in one piece? Good. That means you're using the edge and not the flat." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, and you'll want a mace, not one of those training axes the recruits keep losing. I'll sell you one, but you'll pay full price like everyone else." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid. You'll want a staff, then, and you'll pay full price for it, claws or no claws." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage in my shop. I'll not sell you an axe, because you'll drop it, so how about a staff?" },

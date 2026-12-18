@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A greatsword ends an argument before it starts, and a maul ends it before the other fellow's even finished thinking. A shield's a fine thing, but some days you need to hit something harder than it can bear." } },
       choices = {
-        { text = "A shield protects others. I'll keep mine.", next = "BACK", reply = "Good on you. Somebody has to stand in front of the others.", fx = { align = { order = 1 } } },
+        { text = "A shield protects others. I'll keep mine.", next = "BACK", reply = "Good on you. I'll sleep easier knowing there's one more in front.", fx = { align = { order = 1 } } },
         { text = "Give me the biggest maul you've got.", next = "BACK", reply = "Now we're talking! I've a maul in the back that would flatten a gnoll's whole family.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -455,7 +455,7 @@ P:NPC {
       },
     },
     why2 = {
-      lines = { { id = "w2_default", text = "Then they shouldn't wear it so proudly. Someone has to do the dirty part of every trade, and I'd like a little respect for it." } },
+      lines = { { id = "w2_default", text = "Then they shouldn't wear it so proudly. Every trade has a dirty part, and mine is all of it, and I'd like a little respect for it." } },
       choices = {
         { text = "You're right, and honest work deserves respect.", next = "BACK", reply = "That's more than most of my customers have said in a year, love.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "People pay so they don't have to see it.", next = "BACK", reply = "Never think twice about it, either. I'd still like a nod now and then.", fx = { align = { honor = -1 } } },
@@ -758,7 +758,7 @@ P:NPC {
     },
   },
   topics = {
-    booty_bay = { { id = "tp_booty_bay", text = "The goblins of Booty Bay haggle over every copper, and that's why I don't. My prices are set, and if you want to haggle, go and find a goblin." } },
+    booty_bay = { { id = "tp_booty_bay", text = "The goblins of Booty Bay haggle over every copper, and I won't stoop to it. My prices are set, and if you want to haggle, go and find a goblin." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "A goblin from Gadgetzan tried to haggle me down once, and I wouldn't budge. He left very confused, and I've never been prouder of myself." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire's dyes are the brightest I've ever seen, and they won't tell anyone how they make them. I've tried, and all I've made is a very purple hand." } },
     background = { { id = "tp_bg", text = "I've sold supplies at the Protective Hide for years. It's an honest trade in an honest corner of Old Town." } },
@@ -1104,7 +1104,7 @@ P:NPC {
     find2 = {
       lines = { { id = "f2_default", text = "I've heard she's sleeping by the canals with the other refugees, and I've meant to go and find her. I'm ashamed to say I haven't yet." } },
       choices = {
-        { text = "Go and find her. She'd be glad of a friend.", next = "BACK", reply = "You're right, my friend, and I'll go this evening. I'll take her a stew.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Go and find her. She'd be glad of a friend.", next = "BACK", reply = "I will, my friend, this very evening. I'll take her a stew.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Leave it be, because you can't help everyone.", next = "BACK", reply = "Perhaps, my friend, but I knew her. I'll go anyway, when I can.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

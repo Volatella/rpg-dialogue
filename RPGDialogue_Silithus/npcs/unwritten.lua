@@ -188,7 +188,7 @@ P:NPC {
     third = "{name} met Apothecary Quinard of the Orgrimmar Legion.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you're still useful. That's two qualities I value, so I'll grant you a moment." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still walking, and still useful. That's two qualities I value, so I'll grant you a moment." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bring me silithyst or bring me nothing, because I have no time for idle chatter." },
     { id = "g_default", text = "You're alive and you're Horde, so you'll do. Bring me silithyst, and the Legion will make it worth your while." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. You're standing very close to a great many orcs, and I wouldn't count on them being as patient as I am." },
@@ -1017,7 +1017,7 @@ P:NPC {
     y_resist = {
       lines = { { id = "y_resist_d", text = "One idol would not take the blessing. Each time I struck it, I heard whispers in the forge. The druids told me to bury it in the sand. I kept it instead, wrapped in hide, to study." } },
       choices = {
-        { text = "Bury it, as the druids said.", next = "BACK", reply = "You are right. I will take it out tonight.", fx = { align = { order = 1 } } },
+        { text = "Bury it, as the druids said.", next = "BACK", reply = "So be it. I will take it out tonight.", fx = { align = { order = 1 } } },
         { text = "Study it. Know the enemy.", next = "BACK", reply = "I think so too, though it frightens me.", fx = { align = { order = -1 } } },
       },
     },
@@ -2489,7 +2489,7 @@ P:NPC {
       },
     },
     xbrave = {
-      lines = { { id = "xxbrave_d", text = "Brave, or stubborn, and my captain says the second. But someone has to watch, and I'm quiet, and the bugs haven't found me yet." } },
+      lines = { { id = "xxbrave_d", text = "Brave, or stubborn, and my captain says the second. But I like the watching, and I'm quiet, and the bugs haven't found me yet." } },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2747,7 +2747,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "Duke August Foehammer, warrior o' Ironforge an' commander in the Might o' Kalimdor. I've come to Cenarion Hold because the Qiraji are stirrin' behind that wall, an' somebody has to be ready when it opens." } },
+      lines = { { id = "h_default", text = "Duke August Foehammer, warrior o' Ironforge an' commander in the Might o' Kalimdor. I've come to Cenarion Hold because the Qiraji are stirrin' behind that wall, an' I'd sooner be standin' at the gate wi' an axe than hearin' about it in Ironforge." } },
       again = { { id = "h_again", text = "Anythin' else? Out with it, then." }, { id = "h_again2", text = "Louder, {g:lad|lass}. Me ears are full o' war drums." } },
       choices = {
         { text = "How did a dwarf become a duke?", next = "duke" },

@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_onyxia_default", text = "Dead, and you saw the end of her, which I couldn't see coming for years, though I sat in the same chamber every day. I've ordered every decree she touched read again, and I'll answer for each one I signed, because the boy will ask me one day and he deserves the truth." } },
       choices = {
-        { text = "Answer for it openly, Highlord. The people deserve the whole truth.", next = "BACK", reply = "You're right, and it will cost me, and I'll pay it. A regent who hides his mistakes teaches a boy king to hide his.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Answer for it openly, Highlord. The people deserve the whole truth.", next = "BACK", reply = "So it must be. It will cost me, and I'll pay it. A regent who hides his mistakes teaches a boy king to hide his.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Read the old decrees quietly. Shame weakens a throne more than dragons.", next = "BACK", reply = "There's sense in that, and the court would thank you for it. But I'll not have Anduin learn that a throne survives on silence.", fx = { align = { honor = -1 } } },
         { text = "How did no one at court see it?", next = "xcl_onyxia2" },
       },

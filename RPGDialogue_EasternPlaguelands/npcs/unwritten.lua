@@ -229,7 +229,7 @@ P:NPC {
       lines = { { id = "w9_orders_d", text = "Lord Maxwell Tyrosus, here at the chapel, and the Dawn's council above him, though most days the Scourge gives my orders more plainly than either. I draw the plans, Lord Tyrosus approves them, and the dead decide what's left of them by morning." } },
       choices = {
         { text = "Do you and Tyrosus agree?", next = "w9_orders2" },
-        { text = "Councils don't fight wars.", next = "BACK", reply = "No, but they pay for them, and someone must sign the orders." },
+        { text = "Councils don't fight wars.", next = "BACK", reply = "No, but they pay for them, and the orders don't sign themselves." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

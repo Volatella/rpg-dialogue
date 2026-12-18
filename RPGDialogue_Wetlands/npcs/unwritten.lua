@@ -476,7 +476,7 @@ P:NPC {
       lines = { { id = "w8_job_a", text = "Scraping the hull at low tide, friend, standing up to my waist in Menethil mud with a crowbar and the barnacles fighting back. The captain says a clean hull sails faster, and I say it's the slowest job in the world." } },
       choices = {
         { text = "Who gets stuck with it?", next = "w8_job2" },
-        { text = "A clean ship's a proud ship.", next = "BACK", reply = "Aye, and a scrubbed deck is a sore back. Someone has to do the scraping." },
+        { text = "A clean ship's a proud ship.", next = "BACK", reply = "Aye, and a scrubbed deck is a sore back. You can guess whose." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

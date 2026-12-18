@@ -335,7 +335,7 @@ P:NPC {
     third = "{name} met Doc Mixilpixil, a gnome physician in the cellar beneath SI:7.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the squirrel is delighted, and so am I, which is two of us, statistically a majority! Come in, mind the mixtures." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's come back! The squirrel is delighted, and so am I, which is two of us, statistically a majority! Come in, mind the mixtures." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Not now, the mixture's at a critical temperature, and the squirrel has advised me to be careful with you." },
     { id = "g_default", text = "Not now, not now, the mixture's at a critical temperature! Oh, it's a person. Come in, then, and don't touch the green one." },
     { id = "g_back", when = { metBefore = true }, text = "Aha, the visitor! The squirrel said you'd be back, and the squirrel is right roughly sixty-two percent of the time." },
@@ -645,7 +645,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "A clerk in the quartermaster's office who once said the stores were too low. They gave me the job of filling them." } },
     trade = { { id = "tp_trade", text = "Cloth, in, and gratitude, out. It's the simplest ledger in Stormwind." } },
-    _none = { { id = "tp_none", text = "I'm afraid I only know cloth, friend, and that isn't cloth." } },
+    _none = { { id = "tp_none", text = "Cloth is all I know, friend, and that isn't cloth." } },
   },
 }
 
@@ -1039,7 +1039,7 @@ P:NPC {
       },
     },
     dalaran = {
-      lines = { { id = "da_default", text = "Ours is a candle to Dalaran's sun, or it was, before the city fell. Who knows what was lost in the burning, and that's why I can't bear to turn away even a single page.", fx = { learn = { "dalaran" } } } },
+      lines = { { id = "da_default", text = "Ours is a candle to Dalaran's sun, or it was, before the city fell. Who knows what was lost in the burning, and I can't bear to turn away even a single page.", fx = { learn = { "dalaran" } } } },
       choices = { { text = "I have another question for you, Garion.", next = "BACK" } },
     },
     shelves = {

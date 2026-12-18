@@ -103,7 +103,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Make it quick, the bouncers are watching." },
-        { id = "h_again2", text = "I'm listening, though not for free forever." },
+        { id = "h_again2", text = "Speak, though my ears aren't free forever." },
       },
       choices = {
         { text = "Does your Emperor know you trade with outsiders?", next = "lo_traitor" },
@@ -1154,7 +1154,7 @@ P:NPC {
   notices = { "race" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's my rescuer, back again! By Kurdran's beard, I'll be tellin' Aerie Peak about ye till the gryphons are sick of hearin' it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ye've let me rot in here before, so forgive me if I don't cheer when ye come down the stair." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ye've let me rot in here before, so I'll keep my cheerin' for someone who stays." },
     { id = "g_default", text = "Ye've a key, or ye've an axe, and either one will do. Get me out of this cage before the jailers come back round!" },
   },
   start = "hello",

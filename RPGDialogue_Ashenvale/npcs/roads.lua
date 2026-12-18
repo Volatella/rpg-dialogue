@@ -540,7 +540,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "Say what else is on your mind, and say it before the tide turns." },
-        { id = "h_again2", text = "I'm listening. Mind the naga bones by the fire pit; the grunt who swore he'd bury them has done nothing of the sort." },
+        { id = "h_again2", text = "Speak up. Mind the naga bones by the fire pit; the grunt who swore he'd bury them has done nothing of the sort." },
       },
       choices = {
         { text = "What has the sea brought ashore since the naga came?", next = "xhsham", when = { class = "SHAMAN" } },

@@ -108,7 +108,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Nobody's told them a wolf can be walked around, that's why. They fight everything between Northshire and Goldshire, the wolves, the kobolds and each other. Rest well, and pick your fights tomorrow." } },
+      lines = { { id = "xwarcl_default", text = "Nobody's ever told them a wolf can be walked around. They fight everything between Northshire and Goldshire, the wolves, the kobolds and each other. Rest well, and pick your fights tomorrow." } },
       choices = {
         { text = "I'll rest tonight and choose my fights more carefully.", next = "BACK", reply = "Wisest thing a warrior's said to me this week. Farley will have a bed ready.", fx = { align = { order = 1 } } },
         { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "That'll have you fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
@@ -159,7 +159,7 @@ P:NPC {
         { id = "h_pt_falkhaan", tags = { "news" }, when = { party = true },
           text = "A company on the road! You'll want rooms at the Lion's Pride, all of you, and do tell Farley that Falkhaan sent you, because he likes to know I'm doing my job." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Down from the Abbey, paladin! Rest at the inn tonight, because I've seen Brother Sammuel's students, and they never know when to stop." },
-        { id = "h_default", text = "Falkhaan Isenstrider, at your service. I stand by this road and tell tired people where to sleep, because somebody has to and it may as well be me." },
+        { id = "h_default", text = "Falkhaan Isenstrider, at your service. I stand by this road and tell tired people where to sleep, and after years on the road myself, I know what a kind word about a bed is worth." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Rest and Relaxation") },
           text = "You've been fighting kobolds since sunup, by the look of you. Rest when you're worn down, and the Lion's Pride in Goldshire is the place for it." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Rest and Relaxation") },
@@ -239,7 +239,7 @@ P:NPC {
     },
     farley_why = {
       lines = {
-        { id = "fw_default", text = "Somebody has to stand at this end of the road. Farley keeps the fire; I point people at it. We argue about who has the harder job." },
+        { id = "fw_default", text = "My knees chose this end of the road years ago, and they've not changed their minds. Farley keeps the fire; I point people at it. We argue about who has the harder job." },
       },
       choices = {
         { text = "Sounds like you both win.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

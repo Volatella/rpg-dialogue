@@ -178,7 +178,7 @@ P:NPC {
     },
     coin = {
       lines = {
-        { id = "co_default", text = "We trust what lasts, and gold lasts better than most things. Since we joined the Alliance, the human and dwarf traders have brought more of it up through Rut'theran than this city ever needed before, and someone has to keep it straight." },
+        { id = "co_default", text = "We trust what lasts, and gold lasts better than most things. Since we joined the Alliance, the human and dwarf traders have brought more of it up through Rut'theran than this city ever needed before, and I sleep poorly when the ledgers do not balance." },
         { id = "co_dwarf", when = { race = "Dwarf" },
           text = "Your own people taught much of Darnassus to count in gold, I'm told, and the rest are still learning. I learned early, so you may relax." },
       },

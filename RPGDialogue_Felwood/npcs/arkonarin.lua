@@ -112,7 +112,7 @@ P:NPC {
     council_tell = {
       big = true,
       lines = {
-        { id = "ct_default", text = "That's why I can't just run; I have to get out with proof and carry it home myself. If I die on the stairs, everything Trey went through was for nothing, and I won't allow that." },
+        { id = "ct_default", text = "So I can't just run; I have to get out with proof and carry it home myself. If I die on the stairs, everything Trey went through was for nothing, and I won't allow that." },
       },
       choices = {
         { text = "Your duty matters most. I'll see you home.", next = "BACK", reply = "Then I'll trust you to get me up those stairs alive. Darnassus has to know what's down here.", fx = { affinity = 1, align = { order = 1 } } },

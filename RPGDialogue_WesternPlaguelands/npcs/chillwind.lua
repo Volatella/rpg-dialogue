@@ -550,7 +550,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The Light keep you, and keep you upwind of the farms, because I want you around a good while longer." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and safe! The Light keep you, and keep you upwind of the farms, because I want you around a good while longer." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Light keep you, I suppose. Keep yourself upwind of the farms, too, and of me, while you're about it." },
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Ah, one of our own! The Light's been short of human faces up here since the Crusade took most of them, so you're doubly welcome." },
@@ -748,7 +748,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else on your mind? Ask away, I've a jar or two to label while you talk." },
-        { id = "h_again2", text = "I'm listening, so long as you don't mind me working." },
+        { id = "h_again2", text = "Go ahead, so long as you don't mind me working." },
       },
       choices = {
         { text = "You don't approve of the termites, High Priestess?", next = "dd_termites", when = { questDone = TODO_QUEST("A Plague Upon Thee") } },
@@ -790,7 +790,7 @@ P:NPC {
     },
     dose = {
       lines = {
-        { id = "d_default", text = "We change the brew, so the plague from the pot eats the Scourge instead of the farmers. It lasts a day or two before someone has to do it all again, and that's the war out here, I'm afraid.", fx = { learn = { "plague_cauldrons" } } },
+        { id = "d_default", text = "We change the brew, so the plague from the pot eats the Scourge instead of the farmers. It lasts a day or two before the necromancers sour it and we start over, and that's the war out here, I'm afraid.", fx = { learn = { "plague_cauldrons" } } },
       },
       choices = {
         { text = "Poison against poison.", next = "BACK", reply = "Poison against poison, and may the Scourge choke on it.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1236,7 +1236,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Left on their own? They'd go to weeds and wolves, druid, and then who would pay the rents? No, Caer Darrow needs a Barov to run it, and it'll have one, once my brother stops being so tiresome about being dead." } },
       choices = {
-        { text = "The land needs healing, not a landlord.", next = "BACK", reply = "Healing is all very well, but someone has to sign the papers. Caer Darrow needs a lord.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The land needs healing, not a landlord.", next = "BACK", reply = "Healing is all very well, but land without a lord ends up claimed by whoever shouts loudest. Caer Darrow needs a lord.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A lord who rebuilds is better than wild ruin.", next = "BACK", reply = "A sensible view. I'll remember you when the rents come in.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else, Barov.", next = "BACK" },
       },
@@ -1768,7 +1768,7 @@ P:NPC {
     scarlet_crusade = { { id = "tp_scarlet", text = "They were my brothers and sisters, and I miss who they were, but I'm afraid of who they've become." } },
     silver_hand = { { id = "tp_silver_hand", text = "I was a paladin of the Silver Hand, and when the order turned Scarlet, I left it with Tyrosus. I still wear the Light, but I don't wear their colors." } },
     holy_light = { { id = "tp_holy_light", text = "The Light doesn't belong to the Crusade, whatever they say, and it doesn't care which kingdom you serve. It cares whether you'll stand against the dark." } },
-    scourge = { { id = "tp_scourge", text = "The Scourge is the enemy of every living thing, and some of the dead besides. That's why the Dawn has no politics, because the Scourge has none either." } },
+    scourge = { { id = "tp_scourge", text = "The Scourge is the enemy of every living thing, and some of the dead besides. The Dawn keeps no politics for the plain reason that the Scourge keeps none either." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are dead, and some of them are cruel, and some of them fight the Scourge harder than any knight I've known. I judge them by what they do, which is all any of us can ask." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad rules the Scourge in the east, and the Dawn keeps watch on his necropolis from Light's Hope. Someday we'll bring it down, and I'd like to be there." } },
     _none = { { id = "tp_none", text = "I couldn't say, friend. If it has to do with the Scourge, ask me again, and for anything else, try the commander." } },
@@ -1787,7 +1787,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit, friend, and tell me whatever you know of Northridge; I'd rather hear it from you than anyone." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Thank the Light, you've returned. Sit, friend, and tell me whatever you know of Northridge; I'd rather hear it from you than anyone." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you've news of Northridge, tell it plainly; if not, I'd rather wonder alone." },
     { id = "g_mill", text = "Good afternoon, or whatever this is, since the sky never seems to decide up here." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Any word from Northridge? Bad news counts too, for I'd rather know than wonder." },
@@ -1998,7 +1998,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Don't drink from the rivers up here, however clear they look. The plague's in the water as much as the soil." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "They fight the Scourge, and I'll grant them that, but they also took a family's home and called it holy work." } },
     lordaeron = { { id = "tp_lordaeron", text = "My father ran the Northridge Lumber Mill, and I grew up with sawdust in my hair and the whole of Lordaeron's forests outside the door. We fled south when the plague came, and I've come back to see what's left." } },
-    scourge = { { id = "tp_scourge", text = "The Scourge took most of my friends and half my family, and I still can't quite believe it. I came back because somebody has to remember them." } },
+    scourge = { { id = "tp_scourge", text = "The Scourge took most of my friends and half my family, and I still can't quite believe it. I came back to say their names where they fell." } },
     stratholme = { { id = "tp_stratholme", text = "My mother had cousins in Stratholme, and I've never learned what happened to them. I suppose I already know." } },
     forsaken = { { id = "tp_forsaken", text = "Some of the Forsaken might have been people I knew, once. I try not to think about it, and I don't always manage." } },
     _none = { { id = "tp_none", text = "I don't know anything about that, I'm afraid. I know timber, and I know grief, so pick one of those." } },
@@ -2167,7 +2167,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "No, and that's why I'm still in business, though I'd rather be in Tinker Town eating cake. Some places are only reached the long way, and my birds don't mind it half as much as the people riding them." } },
+      lines = { { id = "xmage_default", text = "No, and thank the Light for it, or I'd be out of business, though I'd rather be in Tinker Town eating cake. Some places are only reached the long way, and my birds don't mind it half as much as the people riding them." } },
       choices = {
         { text = "Some places should stay hard to reach.", next = "BACK", reply = "They should, and my birds agree. The long way's the best view.", fx = { align = { order = 1 } } },
         { text = "Every place should be one spell away.", next = "BACK", reply = "I'd be out of business! The birds would miss you, though.", fx = { affinity = 1, align = { order = -1 } } },

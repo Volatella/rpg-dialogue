@@ -43,7 +43,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've a hem half-finished, dear, but I can talk while I sew." },
-        { id = "h_again2", text = "I'm listening; turn a little to the left while you talk, there's a dear." },
+        { id = "h_again2", text = "Talk away, and turn a little to the left while you do, there's a dear." },
         { id = "h_again3", text = "Anything more? You can't rush a good hem or a good chat." },
       },
       choices = {

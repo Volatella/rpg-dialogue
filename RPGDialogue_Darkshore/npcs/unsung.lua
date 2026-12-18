@@ -44,7 +44,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The fish are fine, mostly, though I've pulled up a few with grey gills and cloudy eyes, and I throw those straight back. Nessa says I'm imagining it, but she doesn't gut as many as I do." } },
       choices = {
-        { text = "Warn your customers about the sick fish, even if it costs you.", next = "BACK", reply = "You're right, and I do, though it's cost me a few sales. Better poorer than the man who sold Auberdine a sick supper.", fx = { align = { honor = 1 } } },
+        { text = "Warn your customers about the sick fish, even if it costs you.", next = "BACK", reply = "I already do, though it's cost me a few sales. Better poorer than the man who sold Auberdine a sick supper.", fx = { align = { honor = 1 } } },
         { text = "Sell the good ones and keep quiet about the rest.", next = "BACK", reply = "I could, I suppose, but I'd not sleep well, and neither would my customers. I'll keep throwing them back.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -399,7 +399,7 @@ P:NPC {
         { id = "wo2_default", text = "Perhaps, but courage doesn't fill a stomach. Let the brave ones be brave, and let me make sure they have bread when they're done being brave." },
       },
       choices = {
-        { text = "Smart. Someone has to think ahead.", next = "BACK", reply = "Someone does, and it's usually me. Nobody ever thanks the one who packed the bread.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Smart. Someone has to think ahead.", next = "BACK", reply = "It's usually me who does. Nobody ever thanks the one who packed the bread.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Some things you can't prepare for.", next = "BACK", reply = "There are, and I can't prepare for them either. But I can prepare for hunger.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "dark_strand" } } },
       },
@@ -948,7 +948,7 @@ P:NPC {
       lines = {
         { id = "o_alliance_distrust", tags = { "news" }, when = { gossip = { topic = "alliance", stance = "distrust" } },
           text = "Thundris tells me you think we came for the ruins, not the people. I came for the coal and the pay, friend, and I've never lied about it." },
-        { id = "h_default", text = "I'm Elisa Steelhand, and I sell blacksmithing supplies here in Auberdine. The elves don't do much smithing themselves, so somebody has to keep the forges fed, and a dwarf's the natural choice." },
+        { id = "h_default", text = "I'm Elisa Steelhand, and I sell blacksmithing supplies here in Auberdine. The elves don't do much smithing themselves, so a dwarf with a cart of coal and ore does very nicely here." },
         { id = "h_camp", tags = { "news" }, when = { questActive = TODO_QUEST("Camping 101: Blacksmithing") },
           text = "Somebody told you a smith has a place at a camp, did they? Right enough, there's always a blade to sharpen by the fire, and I'll show you how to rig it." },
         { id = "h_elf", when = { race = "NightElf" },

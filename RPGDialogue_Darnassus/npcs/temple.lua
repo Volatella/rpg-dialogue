@@ -751,7 +751,7 @@ P:NPC {
     blackfathom = { { id = "tp_blackfathom", text = "The Twilight's Hammer worship in the old temple at Blackfathom now, and it was Elune's temple once. I've prayed for it to be cleansed for longer than I like to say." } },
     scourge = { { id = "tp_scourge", text = "We hear of the plague from human pilgrims, and some of them have lost everyone. I sit with them, and it helps a little, and I suppose that's all it can do." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids talk of the Dream as the world unspoiled, and I envy them a little. Then I remember they have to come back, and I don't envy them so much." } },
-    _none = { { id = "tp_none", text = "I'm afraid I don't know. Alathea might; she's been teaching longer than I have." } },
+    _none = { { id = "tp_none", text = "Elune has not shown me that. Alathea might; she's been teaching longer than I have." } },
   },
 }
 
@@ -886,7 +886,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" }, text = "Night is when the wounded come up from the portal, so I keep my hands busy and my lessons short." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mana's a practical matter, mage, and you burn through it faster than any priest I train. Want some advice for the long fights?" },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know a demon-caller when one walks in, and I won't pretend otherwise for courtesy's sake. Keep that creature away from my students." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You're back, and as quiet as last time. Good. Ask what you need, and keep your company away from the pool." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Here again, and as quiet as last time. Good. Ask what you need, and keep your company away from the pool." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I teach healing, not banishing, but I've read enough to know what is sitting at your heel. Let's not pretend otherwise." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Good, you're the one who'll be bleeding while my students learn to work quickly." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, so you'll be the one at the back, which suits me, because my students can reach you easily." },
@@ -1138,7 +1138,7 @@ P:NPC {
     },
     leave = {
       lines = {
-        { id = "le_default", text = "Some go to Auberdine, or to the Sentinels in Ashenvale, and a few even take ship for your kingdoms. I've stayed, because someone has to keep the lamps trimmed for the ones who come home." },
+        { id = "le_default", text = "Some go to Auberdine, or to the Sentinels in Ashenvale, and a few even take ship for your kingdoms. I've stayed to keep the lamps trimmed for the ones who come home. My brother will be among them, one day." },
       },
       choices = {
         { text = "Someone has to keep the home fires.", next = "BACK", reply = "Someone does, and I am glad it is me. The lamps would be lonely otherwise.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -1186,7 +1186,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, I'm so glad; I've been reading about Lady Sathrah, and I've been dying to tell somebody who'd listen." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! I'm so glad; I've been reading about Lady Sathrah, and I've been dying to tell somebody who'd listen." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm trying to study, so please keep your voice down; the garden is supposed to be quiet." },
     { id = "g_garden", text = "Oh, hello! Isn't the garden lovely tonight? I come here to study where it's quiet." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! I was hoping you'd come by; I've been thinking about what you said." },
@@ -1297,7 +1297,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Once, when I was very young, but I couldn't bear the thought of sleeping for years while the world went on without me. The Sisterhood stays awake, and I think I would rather keep watch than dream." } },
       choices = {
-        { text = "The Sisterhood's watch is the more needed duty right now.", next = "BACK", reply = "I keep telling myself the same, and it helps to hear you say it too. Somebody has to keep the lamps lit while the druids sleep.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Sisterhood's watch is the more needed duty right now.", next = "BACK", reply = "I keep telling myself the same, and it helps to hear you say it too. The lamps still want lighting while the druids sleep, and my hands are steady.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Dream holds answers no watch on this side ever will.", next = "BACK", reply = "I am sure of it, and I would love to hear them someday. But not yet, I think, not yet.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1637,7 +1637,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "The goblin bank in Booty Bay is very efficient, I'm told, and charges for the privilege of telling you so. We do not charge for honesty here." } },
     theramore = { { id = "tp_theramore", text = "Theramore's merchants send letters of credit on the Auberdine boat. They are always correct, which I appreciate more than they know." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "A goblin cartel, very organised and very expensive. Their ledgers are a marvel, though I'd never tell them that." } },
-    _none = { { id = "tp_none", text = "I'm afraid that isn't a banking matter, and the bank has kept to banking for a very long time." } },
+    _none = { { id = "tp_none", text = "That is not a banking matter, and the bank has kept to banking for a very long time." } },
   },
 }
 

@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "Some stories are kinder left unfinished.", next = "BACK", reply = "Some are, but this one has waited long enough for its ending. I'd like Carlin to have it.", fx = { align = { order = -1 } } },
-        { text = "The dead deserve the true account.", next = "BACK", reply = "That's why I'm here. Bring me the Annals, and we'll give them one.", fx = { align = { order = 1 } } },
+        { text = "The dead deserve the true account.", next = "BACK", reply = "I've come a long way for exactly that. Bring me the Annals, and we'll give them one.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = "darrowshire" } },
       },
     },

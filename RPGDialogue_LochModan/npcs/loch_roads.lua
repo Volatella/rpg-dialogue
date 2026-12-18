@@ -736,7 +736,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've only lost one thing since you left, and I'm fairly sure it's in my pocket, so things are looking up!" },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hooray, it's you! I've only lost one thing since you left, and I'm fairly sure it's in my pocket, so things are looking up!" },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. I've lost my wrench, and my hammer, and my patience, and I'd rather not lose any more of my afternoon." },
     { id = "g_camp", text = "Oh! Oh, hello! Have you seen a wrench? Or a hammer? Or anything at all, really?" },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Splendid, and I've only lost two more things since you left." },
@@ -855,7 +855,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, please! Could you ask the earth where my spanner went? And my screwdriver, and my blastencapper, and, well, everything?" },
       },
       again = {
-        { id = "h_again", text = "I'm listening, mostly, with about seventy percent of my attention, which is very good for me." },
+        { id = "h_again", text = "You have my attention, mostly, about seventy percent of it, which is very good for me." },
         { id = "h_again2", text = "Yes, yes, what is it? I've a theory brewing, and possibly a small fire, so be quick." },
       },
       choices = {
