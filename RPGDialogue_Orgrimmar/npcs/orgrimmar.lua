@@ -44,7 +44,7 @@ P:NPC {
         { id = "dd_tir_default", text = "He did, and in fewer words than I would have liked. Admiral Proudmoore came to Kalimdor to finish what the old wars began, and he died for it at Theramore, but some of his sailors never sailed home. They hold that keep out of grief as much as hatred, I think, and that makes them more dangerous, not less." },
       },
       choices = {
-        { text = "Grief or hatred, they came with swords. They get swords.", next = "dd_tiragarde2", fx = { align = { light = -1 } } },
+        { text = "Grief or hatred, they came with swords. They get swords.", next = "dd_tiragarde2", fx = { align = { light = -1 } }, reply = "If they ever march on Durotar, they will get swords, and I'll swing the first one myself. Until then, I would rather understand them." },
         { text = "Then perhaps they could be made to sail home in peace.", next = "dd_tiragarde2", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
       },

@@ -290,7 +290,7 @@ P:NPC {
         { id = "xd_default", text = "Plainly? You're a corpse that talks, and I don't know what's behind your eyes, and I'm not sure you do either. The Warchief says you're our allies, so I'll sell you an axe, but I'll be watching where you swing it." },
       },
       choices = {
-        { text = "Fair. I'd watch me too.", next = "xdead_ask", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fair. I'd watch me too.", next = "xdead_ask", fx = { affinity = 1, align = { light = 1 } }, reply = "Ha. Most of your kind bristle when I say it, so that's a start." },
         { text = "Orcs had demons in their blood. You're no cleaner.", next = "xdead_ask",
           fx = { affinity = -1, align = { light = -1 }, npcFlag = { set = { "retorted" } } } },
         { text = "Why do you hate us so much?", next = "xdead_ask" },

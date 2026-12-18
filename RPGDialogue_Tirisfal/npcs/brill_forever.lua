@@ -140,8 +140,8 @@ P:NPC {
         { id = "wo_default", text = "One stray knight proves nothing to the Dark Lady's people; alone in Forsaken lands, a paladin is a curiosity at best and a threat at worst. Together we're an order with a purpose, and an order can prove to them that the Light in us serves them." },
       },
       choices = {
-        { text = "The Forsaken need protectors. Your order should serve them.", next = "order", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Faith shouldn't need an order. Each must find their own way.", next = "order", fx = { align = { order = -1 } } },
+        { text = "The Forsaken need protectors. Your order should serve them.", next = "order", fx = { affinity = 1, align = { order = 1 } }, reply = "They do, and that is exactly the work we mean to take up." },
+        { text = "Faith shouldn't need an order. Each must find their own way.", next = "order", fx = { align = { order = -1 } }, reply = "Some can walk alone, and the Light will find them there. Most of us were alone long enough in the grave, though." },
         { text = "Let me ask you about something else.", next = "order" },
       },
     },

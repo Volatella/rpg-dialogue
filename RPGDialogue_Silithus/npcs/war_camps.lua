@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light is wherever you stand to protect others.", next = "hand_end", fx = { align = { light = 1 } } },
-        { text = "Faith won't stop a silithid. Steel will. Focus on steel.", next = "hand_end", fx = { align = { light = -1 } } },
+        { text = "Faith won't stop a silithid. Steel will. Focus on steel.", next = "hand_end", fx = { align = { light = -1 } }, reply = "Steel I've got plenty of out here; it's the faith I worry about wearing thin. Still, my place is here, and I tell myself it matters." },
         { text = "Why did you come here, then?", next = "hand_end" },
       },
     },

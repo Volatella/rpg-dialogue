@@ -257,7 +257,7 @@ P:NPC {
         { id = "dd_lewis_w_a", text = "Safer, aye, and I'll not say safe, because I've learned better. Every crate that comes up the hill without a knife through it is one more family fed in the militia, and they know who to thank for it, even if they're too proud to say." },
       },
       choices = {
-        { text = "I don't need thanks. Just keep the militia fed.", next = "dd_lewis_w2", fx = { align = { honor = 1 } } },
+        { text = "I don't need thanks. Just keep the militia fed.", next = "dd_lewis_w2", fx = { align = { honor = 1 } }, reply = "Fed they'll be, for as long as Stormwind keeps the carts coming. You deserve more than thanks, though, and more than I'm allowed to give." },
         { text = "Pride's fine, but I'd take a discount on the gear.", next = "dd_lewis_w2", fx = { align = { honor = -1 } } },
       },
     },

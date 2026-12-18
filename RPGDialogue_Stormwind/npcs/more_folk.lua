@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "o_default", text = "The Mithril Order is armorsmiths, plain and simple, and we hold that good armour keeps more soldiers alive than any sword ever killed. The weaponsmiths have their own lot, and we get on well enough so long as nobody mentions which side matters more." } },
       choices = {
         { text = "Armour matters more. A dead man swings no sword.", next = "order_side", fx = { align = { order = 1 } } },
-        { text = "A good blade ends a fight before armour's needed.", next = "order_side", fx = { align = { order = -1 } } },
+        { text = "A good blade ends a fight before armour's needed.", next = "order_side", reply = "Careful, that's the weaponsmiths' own sermon. Me, I'll always say armour keeps more lads breathing.", fx = { align = { order = -1 } } },
         { text = "How does a smith join?", next = "test" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

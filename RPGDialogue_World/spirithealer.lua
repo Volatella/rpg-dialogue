@@ -324,7 +324,7 @@ P:Pool {
           text = "Being forgotten is the only death I cannot undo. Everything else, I can work with." },
       },
       choices = {
-        { text = "Then don't forget me.", next = "parting", fx = { align = { light = 1 }, affinity = 1, trait = { kind = 1 } } },
+        { text = "Then don't forget me.", next = "parting", reply = "I will not. I never have, not once, and I will not begin with you.", fx = { align = { light = 1 }, affinity = 1, trait = { kind = 1 } } },
         { text = "Some people deserve forgetting.", next = "deserve", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Back to the matter at hand.", next = "hello" },
       },
@@ -659,7 +659,7 @@ P:Pool {
       },
       choices = {
         { text = "Then I'll remember you.", next = "remember", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Then you're only a tool, and tools don't need faces.", next = "ask", fx = { align = { light = -1 } } },
+        { text = "Then you're only a tool, and tools don't need faces.", next = "ask", reply = "Perhaps I am. Even a tool may choose what it answers, though.", fx = { align = { light = -1 } } },
         { text = "Back to my questions.", next = "ask" },
       },
     },
@@ -812,7 +812,7 @@ P:Pool {
         { text = "A song isn't a life.", next = "song", fx = { trait = { skeptical = 1 } } },
         { text = "Then death means nothing.", next = "nothing", fx = { trait = { skeptical = 1 } } },
         { text = "Maybe it's a mercy.", next = "mercy", fx = { align = { light = 1 } } },
-        { text = "It's a curse, and you're the one who keeps casting it.", next = "parting", fx = { align = { light = -1 } } },
+        { text = "It's a curse, and you're the one who keeps casting it.", next = "parting", reply = "I have been called worse, and by people with better reasons. Go, then, and curse me from the living side.", fx = { align = { light = -1 } } },
         { text = "Maybe it's a cage.", next = "cage", fx = { npcFlag = { set = "asked_cage" } } },
       },
     },
@@ -1008,7 +1008,7 @@ P:Pool {
       },
       choices = {
         { text = "Then I'd better go write something.", next = "parting", fx = { align = { light = 1 } } },
-        { text = "There's nothing down there worth writing.", next = "parting", fx = { align = { light = -1 } } },
+        { text = "There's nothing down there worth writing.", next = "parting", reply = "You will find something. Everyone who says that does, eventually.", fx = { align = { light = -1 } } },
         { text = "Back to my questions.", next = "ask" },
       },
     },

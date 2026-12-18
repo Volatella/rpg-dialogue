@@ -156,8 +156,8 @@ P:NPC {
       big = true,
       lines = { { id = "ow_default", text = "Draz'Zilb, the Overlord's adviser, watches the Overlord with sharp eyes, and Draz'Zilb is clever, cleverer than Tharg. Tharg does not know what Draz'Zilb thinks, but Tharg sees him thinking it." } },
       choices = {
-        { text = "Mok'Morokk kept your people alive. That counts.", next = "overlord_end", fx = { align = { order = 1 } } },
-        { text = "A chief who runs should be pulled down.", next = "overlord_end", fx = { align = { order = -1 } } },
+        { text = "Mok'Morokk kept your people alive. That counts.", next = "overlord_end", fx = { align = { order = 1 } }, reply = "Alive, yes, in the Horde's village and eating Horde grain. Tharg is grateful, and Tharg is ashamed too." },
+        { text = "A chief who runs should be pulled down.", next = "overlord_end", fx = { align = { order = -1 } }, reply = "Somebody should, maybe, and Draz'Zilb is thinking it. But it will not be Tharg who does the pulling." },
         { text = "What would you do as Overlord?", next = "overlord_end" },
       },
     },

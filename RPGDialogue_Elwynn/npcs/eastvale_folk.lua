@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "They're right to be careful. The murlocs are still out there.", next = "dd_rolf_sara2" },
-        { text = "Pay them more and they'll find their courage.", next = "dd_rolf_sara2", fx = { align = { light = -1 } } },
+        { text = "Pay them more and they'll find their courage.", next = "dd_rolf_sara2", fx = { align = { light = -1 } }, reply = "I've tried coin already, and it didn't buy me one man past the water after dark." },
         { text = "Fear is fair. I'd not push them, Sara.", next = "dd_rolf_sara2", fx = { align = { light = 1 } } },
       },
     },

@@ -268,7 +268,7 @@ P:NPC {
     why = {
       lines = { { id = "wh_default", text = "We came to dig the valley for ore and old relics, and the Frostwolves say it's their home and always was. Now there's blood on the snow every day, and neither side will give an inch of it." } },
       choices = {
-        { text = "The valley belongs to whoever can hold it.", next = "why2", fx = { align = { order = -1 } } },
+        { text = "The valley belongs to whoever can hold it.", next = "why2", fx = { align = { order = -1 } }, reply = "Careful, for that cuts both ways, an' the Frostwolves can hold a valley as well as we can." },
         { text = "If it was their home first, they have a fair claim.", next = "why2", fx = { align = { order = 1 } } },
         { text = "Who leads the Stormpike?", next = "vanndar" },
       },
@@ -847,8 +847,8 @@ P:NPC {
     needs = {
       lines = { { id = "ne_default", text = "Bandages, metal, leather, herbs and food, in amounts you would not believe. The army that marches into Silithus will need to be fed, clothed and mended for a long time." } },
       choices = {
-        { text = "Every city should give equally.", next = "needs2", fx = { align = { order = 1 } } },
-        { text = "Let those who want to give, give. No one should be forced.", next = "needs2", fx = { align = { order = -1 } } },
+        { text = "Every city should give equally.", next = "needs2", fx = { align = { order = 1 } }, reply = "Equally would be fair, but the ledgers are seldom fair." },
+        { text = "Let those who want to give, give. No one should be forced.", next = "needs2", fx = { align = { order = -1 } }, reply = "No one is forced, but everyone is counted, and the counting tells its own story." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

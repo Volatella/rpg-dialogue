@@ -418,7 +418,7 @@ P:NPC {
       },
       choices = {
         { text = "A commander answers for his soldiers.", next = "grasp_blame", fx = { align = { honor = 1 } } },
-        { text = "Blame won't bring the dead back.", next = "grasp_blame", fx = { align = { honor = -1 } } },
+        { text = "Blame won't bring the dead back.", next = "grasp_blame", fx = { align = { honor = -1 } }, reply = "No, it will not, and still I carry it." },
         { text = "Do you blame yourself?", next = "grasp_blame" },
       },
     },

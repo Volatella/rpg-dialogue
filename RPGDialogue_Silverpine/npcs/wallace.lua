@@ -135,8 +135,8 @@ P:NPC {
       lines = { { id = "cm_default", text = "They gurgle up the beach at night and rattle my door, and then they go away again, because I don't open it. I've come to think of them as weather, friend, and I've never yet seen a man win an argument with the weather." },
         { id = "cm_hunter", when = { class = "HUNTER" }, text = "They gurgle up the beach at night and rattle my door, and then they go away again. A hunter could thin them out, I suppose, but I've grown used to them, the way you grow used to rain." } },
       choices = {
-        { text = "Leave them be, then. They're doing no real harm.", next = "coast", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll clear the beach for you, whether you like it or not.", next = "coast", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Leave them be, then. They're doing no real harm.", next = "coast", fx = { affinity = 1, align = { light = 1 } }, reply = "That's my thinking, friend, and the murlocs seem to agree with it. Now, let me tell you more about the coast." },
+        { text = "I'll clear the beach for you, whether you like it or not.", next = "coast", fx = { align = { light = -1 }, trait = { stern = 1 } }, reply = "I'd sooner you didn't, but I can't stop a determined pair of boots with only a stick. Come, there's more to the shore than murlocs." },
         { text = "Back to the coast.", next = "coast" },
       },
     },

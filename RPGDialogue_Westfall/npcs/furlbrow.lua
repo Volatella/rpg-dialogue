@@ -40,7 +40,7 @@ P:NPC {
         { id = "dd_blanchy_f_a", text = "Better than me, I'd say, and she's the only one of us who doesn't lie awake at night thinking about the farm. She pulled our plough for eleven years, and I wasn't going to leave her behind when the Defias came." },
       },
       choices = {
-        { text = "You did right by her. Loyalty runs both ways.", next = "dd_blanchy_f2", fx = { align = { honor = 1 } } },
+        { text = "You did right by her. Loyalty runs both ways.", next = "dd_blanchy_f2", fx = { align = { honor = 1 } }, reply = "Kind of you. Plenty of folk on the road told me I ought to have sold her." },
         { text = "A horse is a horse. You should have sold her.", next = "dd_blanchy_f2", fx = { align = { honor = -1 } } },
       },
     },

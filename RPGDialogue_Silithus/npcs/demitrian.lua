@@ -105,8 +105,8 @@ P:NPC {
       big = true,
       lines = { { id = "ch_default", text = "I wore their robes, once, because they promised me the elements, and I wanted to hear the sky speak. They lied, as such cults do, but the sky did speak to me, and so here I am, alone, with my faith and my patience. You may judge me if you like." } },
       choices = {
-        { text = "A cultist is a cultist. I don't trust you.", next = "camp_judge", fx = { align = { light = 1 } } },
-        { text = "Your past is yours. I care about results.", next = "camp_judge", fx = { align = { light = -1 } } },
+        { text = "A cultist is a cultist. I don't trust you.", next = "camp_judge", fx = { align = { light = 1 } }, reply = "Nor should you, entirely, and I did not tell you my past to win your trust." },
+        { text = "Your past is yours. I care about results.", next = "camp_judge", fx = { align = { light = -1 } }, reply = "Results you shall have, mortal, if you can match the Windseeker's patience. I told you my past for my own sake, not yours." },
         { text = "What do you gain by telling me this?", next = "camp_judge" },
       },
     },

@@ -145,8 +145,8 @@ P:NPC {
       big = true,
       lines = { { id = "rub_default", text = "Hurt it? Rust is the best friend a goblin smith ever had, because a blade that rusts comes back to the anvil, and a blade that comes back is money twice. Some smiths build to last and some build to come back, and I'll let you guess which sort eats better." } },
       choices = {
-        { text = "A smith's name is on every blade. Build it to last.", next = "rust_which", fx = { align = { honor = 1 } } },
-        { text = "Build it to come back. That's just good business.", next = "rust_which", fx = { align = { honor = -1 } } },
+        { text = "A smith's name is on every blade. Build it to last.", next = "rust_which", fx = { align = { honor = 1 } }, reply = "Ha! You and my grandpappy both, pal." },
+        { text = "Build it to come back. That's just good business.", next = "rust_which", fx = { align = { honor = -1 } }, reply = "That's my cousin talking, pal, and he's got the bigger house to prove it." },
         { text = "Which sort are you, Brikk?", next = "rust_which" },
       },
     },
@@ -954,7 +954,7 @@ P:NPC {
       lines = { { id = "pi_default", text = "The Blackwater, gladly, and the Bloodsail never through the front door, though I'll admit a red sash or two has gone out the back at a premium. A Goodstitch is neutral, sweetheart, and neutral means the coin's the same color whoever's holding it." } },
       choices = {
         { text = "Selling to the Bloodsail behind the Baron's back is shameful.", next = "pirates_baron", fx = { align = { honor = 1 }, learn = { "bloodsail" } } },
-        { text = "Coin is coin. The back door is good business.", next = "pirates_baron", fx = { align = { honor = -1 }, learn = { "bloodsail" } } },
+        { text = "Coin is coin. The back door is good business.", next = "pirates_baron", fx = { align = { honor = -1 }, learn = { "bloodsail" } }, reply = "Now that's a customer after my own heart, sweetheart. And between us, it isn't really behind anybody's back." },
         { text = "Does the Baron know about the back door?", next = "pirates_baron" },
       },
     },

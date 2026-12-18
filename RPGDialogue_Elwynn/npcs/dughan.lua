@@ -55,8 +55,8 @@ P:NPC {
         { id = "dd_mcbride_a", text = "For a while, aye, and that's all any of us win out here. They breed in the mines faster than we can count them, and Fargodeep and Jasperlode are both crawling, so the work you did up the hill is the same work waiting for you down here." },
       },
       choices = {
-        { text = "Then put me to it. I'd rather finish the job.", next = "dd_mcbride_2", fx = { align = { order = 1 } } },
-        { text = "Seal the mines and let the kobolds rot inside.", next = "dd_mcbride_2", fx = { align = { order = -1, light = -1 } } },
+        { text = "Then put me to it. I'd rather finish the job.", next = "dd_mcbride_2", fx = { align = { order = 1 } }, reply = "I'll put you to it gladly, because there's precious few others left to ask." },
+        { text = "Seal the mines and let the kobolds rot inside.", next = "dd_mcbride_2", fx = { align = { order = -1, light = -1 } }, reply = "Seal them with what, and with whose hands? I haven't the men to dig the kobolds out, let alone wall them in." },
         { text = "Where have all the soldiers gone?", next = "dd_mcbride_2" },
       },
     },

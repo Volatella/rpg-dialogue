@@ -624,7 +624,7 @@ P:NPC {
       },
       choices = {
         { text = "The Darkspear should take the isles back by force.", next = "isles_take", fx = { align = { order = -1 } } },
-        { text = "Vol'jin's wise to wait. The Horde needs Sen'jin strong.", next = "isles_take", fx = { align = { order = 1 } } },
+        { text = "Vol'jin's wise to wait. The Horde needs Sen'jin strong.", next = "isles_take", reply = "Some of the young ones say we should cross now, spears and all, and they be tired of waitin'.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

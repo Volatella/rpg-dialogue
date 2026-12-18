@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "hi_default", text = "I've no wish to hold a bow for anyone, and Astranaar is full of Sentinels who want every elf holding one. Ashenvale is a war now, with orcs in the south and satyrs in the east." } },
       choices = {
         { text = "The forest needs everyone to defend it.", next = "hide2", fx = { align = { order = 1 } } },
-        { text = "A man has the right to keep to himself.", next = "hide2", fx = { align = { order = -1 } } },
+        { text = "A man has the right to keep to himself.", next = "hide2", fx = { align = { order = -1 } }, reply = "Kind of you, though the Sentinels would call it cowardice to my face." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

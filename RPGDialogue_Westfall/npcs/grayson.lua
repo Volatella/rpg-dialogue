@@ -38,7 +38,7 @@ P:NPC {
         { id = "dd_grayson_d_a", text = "You know the cold of it, and the quiet at the bottom where the light doesn't reach. I've been in that quiet for a long while now, and I keep the flame lit so nobody else has to learn it the way we did." },
       },
       choices = {
-        { text = "Your watch is a noble thing, Captain. Your crew would be proud.", next = "dd_grayson_d2", fx = { align = { light = 1 } } },
+        { text = "Your watch is a noble thing, Captain. Your crew would be proud.", next = "dd_grayson_d2", fx = { align = { light = 1 } }, reply = "Kind words, though my crew might ask why the old fool still keeps a lamp lit for them. Some say I've earned my rest." },
         { text = "You could rest instead. The sea will take who it takes.", next = "dd_grayson_d2", fx = { align = { light = -1 } } },
       },
     },

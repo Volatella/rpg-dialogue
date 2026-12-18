@@ -74,8 +74,8 @@ P:NPC {
       big = true,
       lines = { { id = "sw_default", text = "Knowledge, of course. The Highborne knew things about magic that our kingdoms have spent ten thousand years forgetting, and they're happy to share, if one is polite. Some would say the dead should be left in peace, but I think they're lonely, and I'm a good listener." } },
       choices = {
-        { text = "Let the dead rest. That knowledge is theirs.", next = "speak_end", fx = { align = { light = 1 } } },
-        { text = "If they'll share it, take it. Knowledge is knowledge.", next = "speak_end", fx = { align = { light = -1 } } },
+        { text = "Let the dead rest. That knowledge is theirs.", next = "speak_end", fx = { align = { light = 1 } }, reply = "They rest quite comfortably, I assure you, and they rather enjoy a visitor. You'd be surprised how much they have to say." },
+        { text = "If they'll share it, take it. Knowledge is knowledge.", next = "speak_end", fx = { align = { light = -1 } }, reply = "My thoughts exactly, and the Highborne seem to agree. You would be astonished how much they've already shared." },
         { text = "What have they told you?", next = "speak_end" },
       },
     },

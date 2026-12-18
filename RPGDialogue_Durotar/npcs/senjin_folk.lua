@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Then you'll die with everything you know.", next = "ap_die" },
         { text = "A master should teach whoever comes. That's the duty.", next = "ap_die", fx = { align = { order = 1 } } },
-        { text = "Good. Knowledge should go only to those who earn it.", next = "ap_die", fx = { align = { order = -1 } } },
+        { text = "Good. Knowledge should go only to those who earn it.", next = "ap_die", reply = "Dat be Vornal's own thinkin', mon, though Gadrin would call it stubborn.", fx = { align = { order = -1 } } },
       },
     },
     ap_die = {
@@ -157,8 +157,8 @@ P:NPC {
       big = true,
       lines = { { id = "id_default", text = "When we flee the isles, we leave the loa idols behind, and Zalazane's people scatter them in the sand like old bones. Offendin' a loa be a grave thing, mon, and the tribe cannot afford a loa who turn its face away." } },
       choices = {
-        { text = "I'll bring every one back with respect.", next = "id_more", fx = { align = { light = 1 } } },
-        { text = "Idols are wood and stone. The fighting matters more.", next = "id_more", fx = { align = { light = -1 } } },
+        { text = "I'll bring every one back with respect.", next = "id_more", reply = "Respect be all the loa ask, mon, and you bring it already.", fx = { align = { light = 1 } } },
+        { text = "Idols are wood and stone. The fighting matters more.", next = "id_more", reply = "Wood and stone, you say, but the loa be listenin', so keep dat thought behind your teeth.", fx = { align = { light = -1 } } },
         { text = "Which loa are they?", next = "id_more" },
       },
     },
@@ -328,8 +328,8 @@ P:NPC {
       big = true,
       lines = { { id = "cu_default", text = "When the herd be thin, you stop, and when the herd be fat, you take. There be a great many reasons we hunt the tigers and a great many reasons we let them thrive, and a hunter who forget the second list soon have no first list." } },
       choices = {
-        { text = "The land comes first. We take only what we need.", next = "cull_more", fx = { align = { order = 1 } } },
-        { text = "The tribe comes first. If we need more, we take more.", next = "cull_more", fx = { align = { order = -1 } } },
+        { text = "The land comes first. We take only what we need.", next = "cull_more", reply = "Dat be the hunter's way, mon, but you can't take only what you need if you don't know what be out there.", fx = { align = { order = 1 } } },
+        { text = "The tribe comes first. If we need more, we take more.", next = "cull_more", reply = "Take more and the tigers be gone in three seasons, and then the tribe go hungry anyway, so we count.", fx = { align = { order = -1 } } },
         { text = "Who decides when the herd is thin?", next = "cull_more" },
       },
     },

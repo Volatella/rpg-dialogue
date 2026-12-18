@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you deserved the cage.", next = "tale_judge", fx = { align = { light = -1 } } },
-        { text = "What you did then isn't all you are.", next = "tale_judge", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "What you did then isn't all you are.", next = "tale_judge", fx = { align = { light = 1 }, affinity = 1 }, reply = "That is a mercy I have never learned to give myself." },
         { text = "And then?", next = "tale_vision" },
       },
     },

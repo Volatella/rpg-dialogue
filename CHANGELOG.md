@@ -2,6 +2,10 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.128.0 (2026-12-18): Words Taken to Heart
+
+- About 200 stances now get a short lead-in reply before the NPC's answer, so the NPC reacts to what you said instead of answering a neighbouring question (Ormer Ironbraid, Thrall, Mor'zul, Kaga, Bellowfiz and many more). Only Lua data inside existing files changed, so /reload is enough.
+
 ## 0.127.0 (2026-12-17): Answers That Fit
 
 - About 110 questions that shared one answer with a different question now get an answer that fits: 64 are reworded and about 55 get a short answer of their own (Baine on whether the peace with Theramore will hold, Norman on going back to his inn, Tinkerwiz on charging for eyebrows).

@@ -93,8 +93,8 @@ P:NPC {
         { id = "lw_default", text = "They wanted to call up a thing in the Arathi hills, a princess of the earth chained in a prison of stone, and I saw what she'd do if she woke. So I stole the scroll that could call her and ran, and I haven't stopped running since." },
       },
       choices = {
-        { text = "That took courage, whatever came before.", next = "lost_judge", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A thief and a cultist. Courage isn't the word.", next = "lost_judge", fx = { align = { light = -1 } } },
+        { text = "That took courage, whatever came before.", next = "lost_judge", fx = { align = { light = 1 }, affinity = 1 }, reply = "Courage, is it? Kind words, an' I've no' heard many since my old brothers turned on me." },
+        { text = "A thief and a cultist. Courage isn't the word.", next = "lost_judge", fx = { align = { light = -1 } }, reply = "Cultist I was, an' thief I am, an' I'll wear both names gladly, for my old brothers call me worse an' want me dead for it." },
         { text = "Do they still hunt you?", next = "lost_judge" },
       },
     },

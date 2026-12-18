@@ -39,8 +39,8 @@ P:NPC {
         { id = "dd_keeshan_d_a", text = "I know, and so does everyone in Lakeshire, because Keeshan won't stop telling it. He's not the same lad who rode out with the 12th Sabres, mind; he jumps when the door bangs and he won't sit with his back to the window." },
       },
       choices = {
-        { text = "Give him time. The men who come back need patience.", next = "dd_keeshan_d2", fx = { align = { light = 1 } } },
-        { text = "He's a soldier. He'll need to toughen up and get back out there.", next = "dd_keeshan_d2", fx = { align = { light = -1 } } },
+        { text = "Give him time. The men who come back need patience.", next = "dd_keeshan_d2", fx = { align = { light = 1 } }, reply = "I'm giving him all the time I've got, and a quiet corner besides, because he's earned both." },
+        { text = "He's a soldier. He'll need to toughen up and get back out there.", next = "dd_keeshan_d2", fx = { align = { light = -1 } }, reply = "Toughen up? He's tougher than either of us, friend, and you'd not say that if you'd heard him at night." },
         { text = "What happened to the rest of his squad?", next = "dd_keeshan_d2" },
       },
     },

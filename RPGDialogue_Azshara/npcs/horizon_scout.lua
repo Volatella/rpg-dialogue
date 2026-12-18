@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "sw_default", text = "The naga patrol the water around the wreck, and the last sailor who tried came back in pieces. The captain says we wait for help, and I follow orders. But some nights I think we should all go down together and drag them out, naga or no naga." } },
       choices = {
         { text = "Follow your captain. A rash rescue loses everyone, so let me scout first.", next = "swim_end", fx = { align = { order = 1 } } },
-        { text = "Orders be damned. Your crew is drowning, and I'll go myself.", next = "swim_end", fx = { align = { order = -1 } } },
+        { text = "Orders be damned. Your crew is drowning, and I'll go myself.", next = "swim_end", reply = "Go yourself, then, and I'll not stop you, though the captain will have words for us both. Only don't throw yourself on the naga spears for nothing.", fx = { align = { order = -1 } } },
         { text = "Could I help?", next = "swim_end" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "ou_default", text = "Picture a great glowing sign that says 'snacks', with the naga circling underneath it; that's my ward the moment it leaves the ship. I could get myself out, perhaps, but not the crew, and I'm not leaving them. Some of them think I should go and fetch help, and they may be right." } },
       choices = {
         { text = "Stay with them. A crew doesn't abandon its own.", next = "out_end", fx = { align = { honor = 1 } } },
-        { text = "Go. One saved is better than all lost.", next = "out_end", fx = { align = { honor = -1 } } },
+        { text = "Go. One saved is better than all lost.", next = "out_end", reply = "Maybe so, and I've told myself the same at three in the morning, more than once.", fx = { align = { honor = -1 } } },
         { text = "What will you do?", next = "out_end" },
       },
     },

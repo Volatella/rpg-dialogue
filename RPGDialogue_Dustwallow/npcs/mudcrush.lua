@@ -97,8 +97,8 @@ P:NPC {
       big = true,
       lines = { { id = "ee_default", text = "Mud ate a boot once, with a foot still in it, but the foot belonged to a raptor, so it does not count. Raptors taste like boots anyway." } },
       choices = {
-        { text = "Threatening people is no way to get fed.", next = "eat_stance", fx = { align = { light = 1 } } },
-        { text = "A threat gets things done, Mudcrush.", next = "eat_stance", fx = { align = { light = -1 } } },
+        { text = "Threatening people is no way to get fed.", next = "eat_stance", fx = { align = { light = 1 } }, reply = "Mud does not threaten. Mud only says what Mud's belly says, and the belly is very honest." },
+        { text = "A threat gets things done, Mudcrush.", next = "eat_stance", fx = { align = { light = -1 } }, reply = "Ha! Mud likes you. A hungry ogre is the biggest threat in the whole swamp, and everybody knows it." },
         { text = "What else do you eat?", next = "eat_stance" },
       },
     },

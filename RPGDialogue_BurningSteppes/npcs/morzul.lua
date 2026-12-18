@@ -186,8 +186,8 @@ P:NPC {
           text = "I've nothing more to teach you about steeds, for you've done the thing itself. Go and show the world what a warlock is, and don't let them forget it." },
       },
       choices = {
-        { text = "Power like that is worth any price.", next = "xsteed_price", fx = { align = { light = -1 } } },
-        { text = "I'll bind it, but I won't let it rule me.", next = "xsteed_price", fx = { align = { light = 1 } } },
+        { text = "Power like that is worth any price.", next = "xsteed_price", fx = { align = { light = -1 } }, reply = "Any price? Xoroth adores a warlock who talks like that, and it always collects in full. Here is the bill." },
+        { text = "I'll bind it, but I won't let it rule me.", next = "xsteed_price", fx = { align = { light = 1 } }, reply = "Good, because Xoroth tests exactly that, and it tests it hard. Here is what the binding will cost you." },
         { text = "What sort of price?", next = "xsteed_price" },
         { text = "What happens in the circle at Dire Maul?", next = "xsteed_ritual", when = { minLevel = 58 } },
       },

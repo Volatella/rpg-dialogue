@@ -178,8 +178,8 @@ P:NPC {
       },
       choices = {
         { text = "Is he all right now?", next = "son" },
-        { text = "Every goblin I've met would sell his own mother.", next = "son", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "The Venture Company's crimes aren't every goblin's.", next = "son", fx = { align = { light = 1 } } },
+        { text = "Every goblin I've met would sell his own mother.", next = "son", fx = { affinity = 1, align = { light = -1 } }, reply = "I would not say every goblin, but those ones would sell the hills out from under us, and they nearly took my son's leg with them." },
+        { text = "The Venture Company's crimes aren't every goblin's.", next = "son", fx = { align = { light = 1 } }, reply = "You are fairer than I can be, and maybe you are right, but I still see that shredder when I close my eyes." },
       },
     },
     son = {

@@ -199,8 +199,8 @@ P:NPC {
     team_wait = {
       lines = { { id = "tw_default", text = "Months, that's how long Ironforge takes, an' my lads havenae got months. If I'm a fool for goin', then I'm a fool." } },
       choices = {
-        { text = "A leader goes after his people. You're right.", next = "team_end", fx = { align = { honor = 1 } } },
-        { text = "Dead leaders save no one. Wait for an army.", next = "team_end", fx = { align = { honor = -1 } } },
+        { text = "A leader goes after his people. You're right.", next = "team_end", fx = { align = { honor = 1 } }, reply = "Aye, an' I'm glad somebody sees it. Mind, I ken fine the Dark Irons might be waitin' for me." },
+        { text = "Dead leaders save no one. Wait for an army.", next = "team_end", fx = { align = { honor = -1 } }, reply = "An army'd come too late, an' I'll no' leave my lads tae rot waitin' on one. I ken it might be a trap, mind." },
         { text = "What if it's a trap?", next = "team_end" },
       },
     },

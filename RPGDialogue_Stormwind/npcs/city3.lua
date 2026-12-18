@@ -981,7 +981,7 @@ P:NPC {
       lines = { { id = "rogue_l", text = "Not mine, I hope, or I'd have to write a report about how you got out. Which locks, if you don't mind my asking, purely so I can change them?" } },
       choices = {
         { text = "The north block. The hinges are rusted.", next = "rogue2", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "A rogue never tells, Warden.", next = "rogue2", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "A rogue never tells, Warden.", next = "rogue2", reply = "Which means it's one of mine, and that grin has told me as much.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
       },
     },
     rogue2 = {

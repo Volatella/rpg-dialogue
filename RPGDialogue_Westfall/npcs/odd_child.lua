@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "A potion that hurts you is no good. Make better.", next = "orange_better", fx = { align = { light = 1 } } },
-        { text = "Every potion has a price. That's alchemy.", next = "orange_better", fx = { align = { light = -1 } } },
+        { text = "Every potion has a price. That's alchemy.", next = "orange_better", fx = { align = { light = -1 } }, reply = "That's what I think! The orange ones make my tummy hurt, but that's just the price." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

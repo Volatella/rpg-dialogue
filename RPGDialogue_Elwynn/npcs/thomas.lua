@@ -44,7 +44,7 @@ P:NPC {
         { id = "dd_murloc_t_a", text = "Thinner, aye, but not gone, and they never are. They took Rolf and his men out there, and every one you put down is one less that'll do it to the next patrol." },
       },
       choices = {
-        { text = "Then I'll keep at it until the lake is clean.", next = "dd_murloc_t2", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep at it until the lake is clean.", next = "dd_murloc_t2", fx = { align = { order = 1 } }, reply = "Good, because there are soft-hearted folk in Eastvale who say we ought to leave the murlocs to their lake." },
         { text = "They were there first. We should leave them to their lake.", next = "dd_murloc_t2", fx = { align = { order = -1 } } },
       },
     },

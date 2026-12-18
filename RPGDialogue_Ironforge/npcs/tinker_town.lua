@@ -350,8 +350,8 @@ P:NPC {
         { id = "tw_default", text = "The radiation, I suspect, or the troggs, or being alone too long in a dead city. Machines aren't supposed to mind being alone, but I built him to like people, and perhaps that was the flaw." },
       },
       choices = {
-        { text = "Building him to care was no flaw.", next = "techbot_save", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
-        { text = "Then the next one shouldn't feel anything.", next = "techbot_save", fx = { align = { light = -1 }, trait = { practical = 1 } } },
+        { text = "Building him to care was no flaw.", next = "techbot_save", reply = "Thank you. I've told myself that a hundred times, and it sounds better when someone else says it.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
+        { text = "Then the next one shouldn't feel anything.", next = "techbot_save", reply = "A machine that feels nothing is only a clock with ideas, and I've plenty of those already.", fx = { align = { light = -1 }, trait = { practical = 1 } } },
       },
     },
     techbot_save = {
@@ -1055,8 +1055,8 @@ P:NPC {
         { id = "xsc_default", text = "Artificials, extrapolators, anything with a gear in it that isn't glowing! But I'll only buy what the troggs had, and not what some poor family left on a workbench, because the High Tinker says that's the difference between salvage and theft." },
       },
       choices = {
-        { text = "Parts don't belong to anyone once the city falls, and you can't tell anyway.", next = "xorig_scav2", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "I leave friends' workbenches alone, but you can't tell whose parts are whose.", next = "xorig_scav2", fx = { align = { honor = 1 } } },
+        { text = "Parts don't belong to anyone once the city falls, and you can't tell anyway.", next = "xorig_scav2", reply = "Don't belong to anyone? I'd like to think every cog in that city still remembers a name.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "I leave friends' workbenches alone, but you can't tell whose parts are whose.", next = "xorig_scav2", reply = "That's decent of you, and more than most scavengers bother with.", fx = { align = { honor = 1 } } },
         { text = "How would you even tell the difference?", next = "xorig_scav2" },
       },
     },

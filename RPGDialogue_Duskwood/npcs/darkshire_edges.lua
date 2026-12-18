@@ -189,7 +189,7 @@ P:NPC {
         { id = "dd_dodds_w_a", text = "I know, and it shows, because the men at the crossroads came back with all their fingers this week. That doesn't happen often in Duskwood, and they asked me to pass on their thanks, though they'd not say it to your face." },
       },
       choices = {
-        { text = "Tell your men they don't owe me anything.", next = "dd_dodds_w2", fx = { align = { honor = 1 } } },
+        { text = "Tell your men they don't owe me anything.", next = "dd_dodds_w2", reply = "Owe me nothing, is it? They'll hear that and buy you a drink at the Raven anyway, mark me.", fx = { align = { honor = 1 } } },
         { text = "They can thank me with a drink at the Scarlet Raven.", next = "dd_dodds_w2", fx = { align = { honor = -1 } } },
       },
     },

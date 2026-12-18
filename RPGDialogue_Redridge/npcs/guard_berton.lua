@@ -69,7 +69,7 @@ P:NPC {
         { id = "dd_berton_f_a", text = "No trial, and no waiting for letters from Stormwind, and no clever talk about who's paying whom. That's the kind of justice I understand, and I'll not pretend I'm sorry about it." },
       },
       choices = {
-        { text = "A beast like that deserved no better.", next = "dd_berton_f2", fx = { align = { order = -1 } } },
+        { text = "A beast like that deserved no better.", next = "dd_berton_f2", fx = { align = { order = -1 } }, reply = "No better at all, and I'd say as much to the magistrate's face if he ever asked me." },
         { text = "I'd still rather the law had done it.", next = "dd_berton_f2", fx = { align = { order = 1 } } },
       },
     },

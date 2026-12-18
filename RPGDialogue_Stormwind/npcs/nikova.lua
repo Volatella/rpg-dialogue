@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope the man who did it was caught.", next = "death_who" },
-        { text = "The Defias have earned the rope, every one.", next = "death_who", fx = { align = { light = -1 } } },
+        { text = "The Defias have earned the rope, every one.", next = "death_who", reply = "They'd have to catch the one who did it first, and you'd think that would be easy.", fx = { align = { light = -1 } } },
         { text = "Some of those prisoners are just hungry men, Nikova.", next = "death_hungry", fx = { affinity = -2, align = { light = 1 } } },
       },
     },

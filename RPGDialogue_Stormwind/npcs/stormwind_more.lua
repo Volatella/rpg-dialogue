@@ -952,7 +952,7 @@ P:NPC {
         { text = "A barkeep should keep what he sees to himself, out of honour.", next = "BACK", reply = "That's how I've kept this bar so long, friend, and how I'll keep it longer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell what you know about the cellar to whoever pays most.", next = "BACK", reply = "Then I'd be found floating in the canal by morning, and rightly too.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then maybe someone should take notes on them.", next = "dd_jarel_m2", fx = { align = { order = 1 } } },
-        { text = "Their business is their own. I'll leave them be.", next = "dd_jarel_m2", fx = { align = { order = -1 } } },
+        { text = "Their business is their own. I'll leave them be.", next = "dd_jarel_m2", reply = "Wise of you, and wiser still to say nothing at all about them.", fx = { align = { order = -1 } } },
       },
     },
     dd_jarel_m2 = {
@@ -3006,7 +3006,7 @@ P:NPC {
         { id = "dd_mattingly_hk_a", text = "So have I, longer ago than I like, in the Second War when the orcs came over the hills with their wolves. It's different now, with this Thrall and his Horde across the sea, but an orc's axe is still an orc's axe." },
       },
       choices = {
-        { text = "The Horde is still the enemy. Nothing has changed.", next = "dd_mattingly_hk2", fx = { align = { light = -1 } } },
+        { text = "The Horde is still the enemy. Nothing has changed.", next = "dd_mattingly_hk2", reply = "I'd say the same, but there's those who swear blind they've seen orcs keep their word. Maybe you've seen it too.", fx = { align = { light = -1 } } },
         { text = "Some of them want peace. I've seen it.", next = "dd_mattingly_hk2", fx = { align = { light = 1 } } },
       },
     },

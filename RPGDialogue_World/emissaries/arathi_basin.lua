@@ -136,8 +136,8 @@ P:NPC {
         { id = "dd_default", text = "The basin is full of graves, Arathorian graves, some of them older than Stormwind's first stone. We find the barrows opened after the Defilers have held a point for a day, and nobody at the Hall wants to guess what the apothecaries took out of them." },
       },
       choices = {
-        { text = "Then we fight for the dead too, whatever they took.", next = "defilers_den", fx = { align = { order = 1 } } },
-        { text = "Graves are just dirt, whatever's taken. Fight for what the living need.", next = "defilers_den", fx = { align = { order = -1 } } },
+        { text = "Then we fight for the dead too, whatever they took.", next = "defilers_den", reply = "That's the Hall's own creed, and it's harder to keep than you'd think.", fx = { align = { order = 1 } } },
+        { text = "Graves are just dirt, whatever's taken. Fight for what the living need.", next = "defilers_den", reply = "Dirt, maybe, but whatever the Defilers dig out of it ends up on the field against us.", fx = { align = { order = -1 } } },
         { text = "Do you know what they took?", next = "defilers_den" },
       },
     },

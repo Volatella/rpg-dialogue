@@ -196,8 +196,8 @@ P:NPC {
     timber_sus = {
       lines = { { id = "ts_default", text = "That Teldrassil was planted without nature's blessing, and the land knows it. I say that quietly, for not everyone in Darnassus would like to hear it." } },
       choices = {
-        { text = "Then the Archdruid must be told plainly.", next = "timber_end", fx = { align = { order = -1 } } },
-        { text = "The Archdruid knows best. Trust his judgment.", next = "timber_end", fx = { align = { order = 1 } } },
+        { text = "Then the Archdruid must be told plainly.", next = "timber_end", fx = { align = { order = -1 } }, reply = "Told plainly, and by whom? A druid who comes before Fandral with a hunch and no proof is sent back to his seedlings." },
+        { text = "The Archdruid knows best. Trust his judgment.", next = "timber_end", fx = { align = { order = 1 } }, reply = "I trust him as far as my own eyes allow, and my eyes see sick roots. So I will do the only honest thing left to me." },
         { text = "What will you do?", next = "timber_end" },
       },
     },
@@ -400,8 +400,8 @@ P:NPC {
     cave_clear = {
       lines = { { id = "cc_default", text = "Some say so, since they've grown bold and many. Others say the cave was theirs first, and I was the one who trespassed." } },
       choices = {
-        { text = "The forest is theirs too. Leave them in peace.", next = "cave_end", fx = { align = { light = 1 } } },
-        { text = "They nearly killed you. Burn them out.", next = "cave_end", fx = { align = { light = -1 } } },
+        { text = "The forest is theirs too. Leave them in peace.", next = "cave_end", fx = { align = { light = 1 } }, reply = "You may be right; I was the one who wandered into their home, after all." },
+        { text = "They nearly killed you. Burn them out.", next = "cave_end", fx = { align = { light = -1 } }, reply = "Burn them, and the next fool who wanders in finds only ash and a bigger nest somewhere else. I'd rather learn from my own mistake." },
         { text = "What do you think?", next = "cave_end" },
       },
     },

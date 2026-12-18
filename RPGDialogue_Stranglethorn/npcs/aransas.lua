@@ -345,7 +345,7 @@ P:NPC {
       choices = {
         { text = "What did he say about the compound?", next = "q_after2" },
         { text = "It was nothing, Captain. Kurzen's men sleep heavily.", next = "q_after_cook", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It was dangerous work. I trust your sack was worth it.", next = "q_after_cook", fx = { align = { honor = -1 } } },
+        { text = "It was dangerous work. I trust your sack was worth it.", next = "q_after_cook", fx = { align = { honor = -1 } }, reply = "Worth every copper, and ye'll have yer coin, never fear. But coin's not the half of it." },
       },
     },
     q_after2 = {

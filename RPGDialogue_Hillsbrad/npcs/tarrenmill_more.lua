@@ -358,8 +358,8 @@ P:NPC {
       big = true,
       lines = { { id = "r_default", text = "When the charged rod strikes his grave he will rise, and his anger will fall on Southshore like rain. I don't need him to obey me; I only need him to remember who put him in the ground." } },
       choices = {
-        { text = "Let him loose. Southshore earned it.", next = "rising_after", fx = { align = { light = -1 } } },
-        { text = "An uncontrolled lich is a danger to us all.", next = "rising_after", fx = { align = { light = 1 } } },
+        { text = "Let him loose. Southshore earned it.", next = "rising_after", fx = { align = { light = -1 } }, reply = "At last, someone who sees it as I do. Southshore will pay for its hangman's rope, and then comes the part I truly care about." },
+        { text = "An uncontrolled lich is a danger to us all.", next = "rising_after", fx = { align = { light = 1 } }, reply = "A danger to Southshore, certainly, and that is rather the point. He'll rage himself out on the humans long before he thinks of us." },
         { text = "And afterward?", next = "rising_after" },
       },
     },

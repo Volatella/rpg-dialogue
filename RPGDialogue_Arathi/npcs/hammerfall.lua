@@ -673,7 +673,7 @@ P:NPC {
       lines = { { id = "s_default", text = "You don't know Drum. He'd rush off the moment he heard the name, and he'd go alone; that's who he is. I hid the signs of the ogre from him, and I'll go on hiding them until someone else has dealt with it." } },
       choices = {
         { text = "He'd want to know, Korin. You should tell him.", next = "secret_tell", fx = { align = { honor = 1 } } },
-        { text = "A wise lie keeps him alive. I'll say nothing.", next = "secret_tell", fx = { align = { honor = -1 }, affinity = 2 } },
+        { text = "A wise lie keeps him alive. I'll say nothing.", next = "secret_tell", fx = { align = { honor = -1 }, affinity = 2 }, reply = "Then we're two liars together, and I'm glad of the company. Not a word of it at the fire." },
         { text = "He must suspect something.", next = "secret_suspect" },
       },
     },

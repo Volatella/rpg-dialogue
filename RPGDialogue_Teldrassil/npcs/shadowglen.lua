@@ -675,8 +675,8 @@ P:NPC {
           text = "Start with the grells and wolves at the glade's edge, soldier's stance or not, and I'd guess Auberdine taught you that stance. The glade will feel small after a coast watch, but its lessons are older than any watch." },
       },
       choices = {
-        { text = "I'll go straight for the strongest thing, then find Elanaria.", next = "warrior_tn2", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "I'll take it in order, as you say, then find Elanaria.", next = "warrior_tn2", fx = { align = { order = 1 } } },
+        { text = "I'll go straight for the strongest thing, then find Elanaria.", next = "warrior_tn2", fx = { align = { order = -1 }, trait = { brave = 1 } }, reply = "Go for the strongest, then, and I'll keep a bandage ready for when you limp back up the path." },
+        { text = "I'll take it in order, as you say, then find Elanaria.", next = "warrior_tn2", fx = { align = { order = 1 } }, reply = "Good, that is the patient road, and it is the one that tends to reach Darnassus." },
         { text = "Who is Elanaria?", next = "warrior_tn2" },
       },
     },

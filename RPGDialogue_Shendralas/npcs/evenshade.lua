@@ -493,8 +493,8 @@ P:NPC {
         { id = "rt_default", text = "It breaks my heart to say it, but the tears of my fallen kin, the anguished Highborne at Lake Kel'Theril, will serve best. Their sorrow is pure enough to thin the corruption without poisoning the rest." },
       },
       choices = {
-        { text = "Their suffering will mend something. That's mercy, of a kind.", next = "ritual", fx = { align = { light = 1 } } },
-        { text = "If tears are needed, I'll take tears. They're beyond caring.", next = "ritual", fx = { align = { light = -1 } } },
+        { text = "Their suffering will mend something. That's mercy, of a kind.", next = "ritual", fx = { align = { light = 1 } }, reply = "Mercy of a kind, yes; I tell myself the same when the guilt grows loud. Let me set the whole of the ritual before you again." },
+        { text = "If tears are needed, I'll take tears. They're beyond caring.", next = "ritual", fx = { align = { light = -1 } }, reply = "They may be beyond caring, but I am not, and I would thank you to remember it. Here is the whole of the ritual again." },
         { text = "And the rest?", next = "ritual" },
       },
     },

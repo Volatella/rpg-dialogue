@@ -90,8 +90,8 @@ P:NPC {
       },
       choices = {
         { text = "Grief like that is hard to put down.", next = "ryan_grief" },
-        { text = "He was right to fight. The orcs owed him blood.", next = "ryan_grief", fx = { align = { light = -1 } } },
-        { text = "Hatred like that destroys the one who carries it.", next = "ryan_grief", fx = { align = { light = 1 } } },
+        { text = "He was right to fight. The orcs owed him blood.", next = "ryan_grief", reply = "Perhaps they did, but he paid for it far more than they ever did.", fx = { align = { light = -1 } } },
+        { text = "Hatred like that destroys the one who carries it.", next = "ryan_grief", reply = "It did, and I watched it happen, and I tried to pull him out of it.", fx = { align = { light = 1 } } },
       },
     },
     ryan_grief = {
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "He's holding that keep with almost nothing.", next = "demar_defend" },
-        { text = "He sent Ryan to die. You're right to hate him.", next = "demar_defend", fx = { align = { order = -1 } } },
+        { text = "He sent Ryan to die. You're right to hate him.", next = "demar_defend", reply = "Hate's a strong word, and I've worn mine thin already.", fx = { align = { order = -1 } } },
         { text = "Ryan chose to stay. Demar only led him.", next = "demar_defend", fx = { align = { order = 1 } } },
       },
     },
@@ -333,8 +333,8 @@ P:NPC {
         { id = "xr_default", text = "Then you know the shape of it, the way it sits in your chest when you're trying to eat your supper. Did it make you hate them, the way it did Ryan, or did you find something else to carry?" },
       },
       choices = {
-        { text = "I hate them still. I won't pretend otherwise.", next = "xrefugee_after", fx = { align = { light = -1 } } },
-        { text = "I put it down. I had to, to go on living.", next = "xrefugee_after", fx = { align = { light = 1 } } },
+        { text = "I hate them still. I won't pretend otherwise.", next = "xrefugee_after", reply = "At least you own it. Ryan never would; he called it duty to the end.", fx = { align = { light = -1 } } },
+        { text = "I put it down. I had to, to go on living.", next = "xrefugee_after", reply = "I'm glad of it, truly, and I wish he'd learned the same trick.", fx = { align = { light = 1 } } },
         { text = "I don't know yet.", next = "xrefugee_after" },
       },
     },
@@ -1060,7 +1060,7 @@ P:NPC {
       },
       choices = {
         { text = "History should be told honestly, even the ugly parts.", next = "reading_hist", fx = { align = { honor = 1 } } },
-        { text = "Some things are better left out of books.", next = "reading_hist", fx = { align = { honor = -1 } } },
+        { text = "Some things are better left out of books.", next = "reading_hist", reply = "Perhaps, though I'd rather read the ugly parts than have them forgotten.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

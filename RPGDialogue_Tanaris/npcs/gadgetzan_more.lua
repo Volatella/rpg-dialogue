@@ -89,8 +89,8 @@ P:NPC {
       big = true,
       lines = { { id = "re_default", text = "For finding the ones who haven't quite moved on, pal, and talking to 'em! Think of the market: lost inheritances, unfinished business, a buried chest nobody ever told the family about. Every ghost's a customer with a story and no wallet, so the family pays." } },
       choices = {
-        { text = "The dead should be left in peace.", next = "re_more", fx = { align = { light = 1 } } },
-        { text = "If the dead know something, I want to hear it.", next = "re_more", fx = { align = { light = -1 } } },
+        { text = "The dead should be left in peace.", next = "re_more", fx = { align = { light = 1 } }, reply = "Peace, sure, and who's gonna pay for all that peace and quiet, pal? I'll tell ya who's payin' for my end of it." },
+        { text = "If the dead know something, I want to hear it.", next = "re_more", fx = { align = { light = -1 } }, reply = "Now that's a customer talkin'! Course, hearin' 'em costs money, and you'd be amazed who's payin' for it." },
         { text = "Who pays you for all this?", next = "re_more" },
       },
     },
@@ -504,8 +504,8 @@ P:NPC {
       big = true,
       lines = { { id = "di_default", text = "Not every Dark Iron bows to Thaurissan and his fire lord, see. The Brotherhood work fer ourselves, and some of us work out here where the sun's hot and nobody's sacrificin' anybody to Ragnaros." } },
       choices = {
-        { text = "Good. Breaking with a tyrant takes courage.", next = "di_more", fx = { align = { order = -1 } } },
-        { text = "A clan should stand together, even under a bad king.", next = "di_more", fx = { align = { order = 1 } } },
+        { text = "Good. Breaking with a tyrant takes courage.", next = "di_more", fx = { align = { order = -1 } }, reply = "Courage or a short temper, depends who ye ask, and I've asked a few." },
+        { text = "A clan should stand together, even under a bad king.", next = "di_more", fx = { align = { order = 1 } }, reply = "Stand together, aye, right into Ragnaros's belly. I'll stand out here, thanks, and take the stares." },
         { text = "Do other Dark Irons trust you?", next = "di_more" },
       },
     },
@@ -770,7 +770,7 @@ P:NPC {
       lines = { { id = "sa_default", text = "It's in the name! Well, mostly safe, sometimes there's a small side effect, like arriving somewhere slightly different, or arriving as a chicken for a moment, but everyone's turned back so far." } },
       choices = {
         { text = "Then you should warn people before they use it.", next = "sa_more", fx = { align = { honor = 1 } } },
-        { text = "Don't mention the chickens. Nobody would buy it.", next = "sa_more", fx = { align = { honor = -1 } } },
+        { text = "Don't mention the chickens. Nobody would buy it.", next = "sa_more", fx = { align = { honor = -1 } }, reply = "Oh, the chickens stay off the pamphlet, believe me, and nobody's complained to my face yet." },
         { text = "So far?", next = "sa_more" },
       },
     },

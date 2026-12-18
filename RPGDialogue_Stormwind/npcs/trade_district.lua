@@ -1117,7 +1117,7 @@ P:NPC {
       lines = { { id = "skyborne_l", text = "Only the one notice, and I've cried it a hundred times: elves from the sky, friends of the Kirin Tor, welcome in Stormwind! Nobody's given me a second notice, so I'd be glad of anything you'd let me proclaim." } },
       choices = {
         { text = "Proclaim that we keep our word.", next = "skyborne2", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Proclaim nothing. Let them wonder.", next = "skyborne2", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
+        { text = "Proclaim nothing. Let them wonder.", next = "skyborne2", reply = "Nothing? A crier can't cry nothing, friend, so I'll cry that you've nothing to say, and make it sound grand.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
       },
     },
     skyborne2 = {

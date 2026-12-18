@@ -198,8 +198,8 @@ P:NPC {
         { id = "xom_default", text = "Him and a hundred others, and I knew a good few of them by their mark on the stone. Some went west in masks when the House of Nobles laughed at the bill, and some, like me, swallowed it and took the Crown's next job, because a bridge doesn't care who's owed." },
       },
       choices = {
-        { text = "The ones in masks had a point, Foreman.", next = "xorig_mason2", fx = { align = { order = -1 }, trait = { skeptical = 1 } } },
-        { text = "Masks and murder don't settle a debt.", next = "xorig_mason2", fx = { align = { order = 1 } } },
+        { text = "The ones in masks had a point, Foreman.", next = "xorig_mason2", fx = { align = { order = -1 }, trait = { skeptical = 1 } }, reply = "Maybe they did, and I think of them whenever I pass a Westfall wall." },
+        { text = "Masks and murder don't settle a debt.", next = "xorig_mason2", fx = { align = { order = 1 } }, reply = "No, they don't, and I told a few of them so before they went west." },
         { text = "Did you ever see any of them again?", next = "xorig_mason2" },
       },
     },

@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "ga_default", text = "Hard? Every grunt eats like it's his last meal, because out here it might be. The ones posted on the Tiragarde road get fed first, and the ones who sit in the barracks get what's left, and I don't care who outranks who." } },
       choices = {
         { text = "That's right. Those on the line eat first.", next = "ga_more", fx = { align = { honor = 1 } } },
-        { text = "Rank has its privileges. Feed the officers first.", next = "ga_more", fx = { align = { honor = -1 } } },
+        { text = "Rank has its privileges. Feed the officers first.", next = "ga_more", reply = "Officers first? Say that in my kitchen again and you'll be scrubbing the pots with your tusks.", fx = { align = { honor = -1 } } },
         { text = "Who complains about that?", next = "complaints" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "re_default", text = "Kargal holds the outpost across the bridge with too few grunts, and the centaur and the quilboar both know it. I know you want to do what's right for the Horde, so take this letter to him and see if he'll sign it." } },
       choices = {
         { text = "The Horde calls, and I'll answer.", next = "re_more", fx = { align = { order = 1 } } },
-        { text = "I'll go west for my own reasons, not for orders.", next = "re_more", fx = { align = { order = -1 } } },
+        { text = "I'll go west for my own reasons, not for orders.", next = "re_more", reply = "Your reasons are your own business, so long as the letter reaches Kargal.", fx = { align = { order = -1 } } },
         { text = "What's in it for me?", next = "re_more", fx = { trait = { greedy = 1 } } },
       },
     },

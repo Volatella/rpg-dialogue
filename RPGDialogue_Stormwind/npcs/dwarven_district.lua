@@ -368,8 +368,8 @@ P:NPC {
       big = true,
       lines = { { id = "b_default", text = "Import fees! They buy from Ironforge, tack on a fee for the long road, an' sell it tae ye as if they'd carried it on their backs over the mountains. There's no long road any more; there's a tunnel. If they try it on ye, tell them ye're buyin' from me." } },
       choices = {
-        { text = "Good. Somebody should undercut them.", next = "bazaar_more", fx = { align = { order = -1 } } },
-        { text = "They've the right to set their prices.", next = "bazaar_more", fx = { align = { order = 1 } } },
+        { text = "Good. Somebody should undercut them.", next = "bazaar_more", reply = "Somebody does, an' that somebody's me, an' the whole district knows it.", fx = { align = { order = -1 } } },
+        { text = "They've the right to set their prices.", next = "bazaar_more", reply = "Set their prices, aye, but no' lie about the road, an' they know fine they're lyin'.", fx = { align = { order = 1 } } },
         { text = "I'd guess they don't know you say this.", next = "bazaar_more" },
       },
     },
@@ -785,8 +785,8 @@ P:NPC {
         { id = "xom_default", text = "Aye, I did, an' they were the finest human masons I ever cut stone beside. The nobles signed for the work an' then forgot their own signatures, an' some o' the lads went west in masks over it, an' I'll no' pretend I didnae understand why." },
       },
       choices = {
-        { text = "The nobles owe them still, and your masons too, I'd wager.", next = "xorig_mason2", fx = { align = { order = -1 } } },
-        { text = "Understanding is one thing. The Defias are murderers, paid or not.", next = "xorig_mason2", fx = { align = { order = 1 } } },
+        { text = "The nobles owe them still, and your masons too, I'd wager.", next = "xorig_mason2", reply = "Owe them they do, {g:lad|lass}, an' the debt's only grown wi' the years. Ask whether we dwarves got our coin either.", fx = { align = { order = -1 } } },
+        { text = "Understanding is one thing. The Defias are murderers, paid or not.", next = "xorig_mason2", reply = "Murderers now, aye, I'll grant ye that. But ask whether the rest o' us ever got our coin.", fx = { align = { order = 1 } } },
         { text = "Did Ironforge's masons ever get paid?", next = "xorig_mason2" },
       },
     },
@@ -803,8 +803,8 @@ P:NPC {
       big = true,
       lines = { { id = "ho_default", text = "Truth be told, I'm homesick. Stormwind's sky is too blasted big, its ale's too thin, an' I miss the sound o' the Great Forge through the walls. I came tae help, an' I've helped, so it's time somebody else carried the pick." } },
       choices = {
-        { text = "You've earned your rest.", next = "home_more", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "You'd be leaving the city half taught.", next = "home_more", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "You've earned your rest.", next = "home_more", reply = "Earned it twice over, an' my knees agree wi' ye. Only I cannae go till I've someone tae hand the pick tae.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "You'd be leaving the city half taught.", next = "home_more", reply = "Aye, that's what keeps me up at night. I cannae go till there's someone fit tae take the pick.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Someone will have to take over.", next = "home_more" },
       },
     },

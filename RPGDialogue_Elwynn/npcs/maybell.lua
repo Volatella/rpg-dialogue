@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "How did you two meet?", next = "tommy_meet" },
         { text = "He's a Stonefield, though.", next = "tommy_stonefield", fx = { align = { order = 1 } } },
-        { text = "His family name shouldn't matter to anyone.", next = "tommy_stonefield", fx = { align = { order = -1 } } },
+        { text = "His family name shouldn't matter to anyone.", next = "tommy_stonefield", fx = { align = { order = -1 } }, reply = "Tell that to my father, because to him it's the only thing about Tommy that matters." },
         { text = "He sounds lovely.", next = "BACK", fx = { affinity = 1, learn = { "maybell_tommy" } } },
       },
     },

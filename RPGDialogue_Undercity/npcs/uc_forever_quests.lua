@@ -416,7 +416,7 @@ P:NPC {
       big = true,
       lines = { { id = "as_default", text = "I don't know. I'm only a beggar, and the Dark Lady's work must be terrible important, to keep them all so busy. But I'd trade every bit of it for one apothecary and an afternoon." } },
       choices = {
-        { text = "The war comes first. That's hard, but it's right.", next = "apoth_after", fx = { align = { order = 1 } } },
+        { text = "The war comes first. That's hard, but it's right.", next = "apoth_after", fx = { align = { order = 1 } }, reply = "Maybe it is right, and maybe the Dark Lady would thank you for saying it. Merra's only a few feet away, though, and she can still hear." },
         { text = "A kingdom that can't mend one wife isn't worth much.", next = "apoth_after", fx = { align = { order = -1 } } },
       },
     },

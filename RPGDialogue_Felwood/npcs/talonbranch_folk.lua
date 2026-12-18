@@ -298,7 +298,7 @@ P:NPC {
       lines = { { id = "be_default", text = "It makes them grow big and angry, and then it makes them rot while they're still walking. Some hunters here won't tame anything in Felwood at all. Others say a beast that survives the corruption is the strongest companion there is." } },
       choices = {
         { text = "A corrupted beast should be put down, not tamed.", next = "beasts_end", fx = { align = { order = 1 } } },
-        { text = "If it's strong and survives, I'll tame it.", next = "beasts_end", fx = { align = { order = -1 } } },
+        { text = "If it's strong and survives, I'll tame it.", next = "beasts_end", reply = "Tame it, and you'll watch it rot at your heel within a season. I've seen it happen.", fx = { align = { order = -1 } } },
         { text = "What do you do?", next = "beasts_end" },
       },
     },

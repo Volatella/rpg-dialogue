@@ -245,8 +245,8 @@ P:NPC {
     fall_why = {
       lines = { { id = "fw_default", text = "Ironforge has a dozen fires to put out, and ours wasnae the biggest until it was too late. I'll no' curse the King for it, but I'll no' pretend it didnae hurt." } },
       choices = {
-        { text = "The King should have come. Loyalty runs both ways.", next = "fall_end", fx = { align = { honor = -1 } } },
-        { text = "You've held your post anyway, with mud to your knees.", next = "fall_end", fx = { align = { honor = 1 } } },
+        { text = "The King should have come. Loyalty runs both ways.", next = "fall_end", fx = { align = { honor = -1 } }, reply = "Mebbe so, but cursin' the King won't lift a single stone o' Dun Algaz. There's work tae do instead." },
+        { text = "You've held your post anyway, with mud to your knees.", next = "fall_end", fx = { align = { honor = 1 } }, reply = "Held it, aye, wi' fewer beards every month, an' holdin' isnae enough. The bridge is still theirs." },
         { text = "What happens now?", next = "fall_end" },
       },
     },
@@ -456,8 +456,8 @@ P:NPC {
     why_do = {
       lines = { { id = "wd_default", text = "Find the ones who did it and send them back to their Emperor Thaurissan in pieces. Or at least in chains, if Longbraid's watching." } },
       choices = {
-        { text = "In chains. They should face the King's justice.", next = "why_end", fx = { align = { order = 1 } } },
-        { text = "In pieces. They earned every one.", next = "why_end", fx = { align = { order = -1 } } },
+        { text = "In chains. They should face the King's justice.", next = "why_end", fx = { align = { order = 1 } }, reply = "Chains, then, if Longbraid has his way, an' I'll grant ye it's the cleaner road. I've turned it over often enough." },
+        { text = "In pieces. They earned every one.", next = "why_end", fx = { align = { order = -1 } }, reply = "Pieces suits me fine, though I've pictured it so often I could draw ye the map." },
         { text = "You've thought about this a lot.", next = "why_end" },
       },
     },
@@ -642,8 +642,8 @@ P:NPC {
     raptors_rev = {
       lines = { { id = "rv_default", text = "Worth it? I dinnae know, but it's what I've got. Some say I should let it lie, and they werenae there." } },
       choices = {
-        { text = "Vengeance won't bring him back. Guard the living instead.", next = "raptors_end", fx = { align = { light = 1 } } },
-        { text = "He'd want the beasts dead. Make them pay.", next = "raptors_end", fx = { align = { light = -1 } } },
+        { text = "Vengeance won't bring him back. Guard the living instead.", next = "raptors_end", fx = { align = { light = 1 } }, reply = "It won't, I know that, an' ye're no' the first tae ask me tae lay it down." },
+        { text = "He'd want the beasts dead. Make them pay.", next = "raptors_end", fx = { align = { light = -1 } }, reply = "Aye, he would, an' I'll see it done. Folk keep askin' me about him, mind." },
         { text = "What was his name?", next = "raptors_end" },
       },
     },

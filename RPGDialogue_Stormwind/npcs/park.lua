@@ -532,8 +532,8 @@ P:NPC {
       big = true,
       lines = { { id = "d_default", text = "Knowledge kept behind a barrier is knowledge wasted, and I don't care how many archmagi disagree. No one else has seen what centuries of mana in the soil do to a living thing, and the Kirin Tor won't tell anyone." } },
       choices = {
-        { text = "Agreed. Knowledge shouldn't be locked away.", next = "dalaran_more", fx = { align = { order = -1 } } },
-        { text = "The Kirin Tor have their reasons.", next = "dalaran_more", fx = { align = { order = 1 } } },
+        { text = "Agreed. Knowledge shouldn't be locked away.", next = "dalaran_more", reply = "Then you'll not mind my guessing at what they've kept from us.", fx = { align = { order = -1 } } },
+        { text = "The Kirin Tor have their reasons.", next = "dalaran_more", reply = "Reasons, yes, and none they'll share with a herbalist, so I guess at it myself.", fx = { align = { order = 1 } } },
         { text = "You must expect to find something there.", next = "dalaran_more" },
       },
     },

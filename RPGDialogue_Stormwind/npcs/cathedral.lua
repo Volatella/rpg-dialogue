@@ -442,7 +442,7 @@ P:NPC {
       choices = {
         { text = "Only someone to know.", next = "rogue_know" },
         { text = "It was necessary. I don't need absolution.", next = "BACK", reply = "Perhaps it was, and I'll not offer absolution unasked. But you came here, and that means something.", fx = { align = { light = -1, order = 1 } } },
-        { text = "Absolution, if the Light will give it.", next = "rogue_know", fx = { align = { light = 1 } } },
+        { text = "Absolution, if the Light will give it.", next = "rogue_know", reply = "The Light forgave you before you walked through those doors, child; absolution is only you hearing it. What I can add is to know.", fx = { align = { light = 1 } } },
       },
     },
     rogue_know = {

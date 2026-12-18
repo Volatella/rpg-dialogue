@@ -579,7 +579,7 @@ P:NPC {
         { id = "dd_barnil_b_a", text = "Writing about it? He's written a whole chapter, {g:lad|lass}, and it's mostly about how the great cat moved through the grass, and very little about you. That's Hemet; the hunt's the story, and the hunter's only the one who was lucky enough to be there." },
       },
       choices = {
-        { text = "That's how it should be. Bangalash deserves the chapter.", next = "dd_barnil_b2", fx = { align = { honor = 1 } } },
+        { text = "That's how it should be. Bangalash deserves the chapter.", next = "dd_barnil_b2", fx = { align = { honor = 1 } }, reply = "Aye, Hemet would agree with you, and buy you an ale for saying it. Your name's in there too, mind, somewhere near the end." },
         { text = "I'd like my name in there, at least once.", next = "dd_barnil_b2", fx = { align = { honor = -1 } } },
       },
     },

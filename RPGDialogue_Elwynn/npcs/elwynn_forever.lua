@@ -988,7 +988,7 @@ P:NPC {
         { id = "pk_default", text = "Take the leaves and the flowers and leave the root in the ground, and it'll come back next spring. Rip it all up and you'll have one harvest and then nothing but mud." },
       },
       choices = {
-        { text = "Leave the root in, always.", next = "picking_root", fx = { align = { light = 1 } } },
+        { text = "Leave the root in, always.", next = "picking_root", fx = { align = { light = 1 } }, reply = "That's easy enough to say standing in my garden with me watching." },
         { text = "I take what I need. The land is wide.", next = "picking_root", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1170,7 +1170,7 @@ P:NPC {
         { id = "cr_default", text = "A sharp knife and a steady hand, and respect for the beast. You cut slowly along the grain, and you don't waste anything, because the animal didn't have a choice about giving it up." },
       },
       choices = {
-        { text = "Respect for the beast. I like that.", next = "craft_respect", fx = { align = { light = 1 } } },
+        { text = "Respect for the beast. I like that.", next = "craft_respect", fx = { align = { light = 1 } }, reply = "Glad to hear it, though there's plenty who'll tell you a dead wolf doesn't care how you cut it." },
         { text = "A dead wolf doesn't care how you cut it.", next = "craft_respect", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -322,8 +322,8 @@ P:NPC {
     burn = {
       lines = { { id = "b_default", text = "It is. Magic is a current, and it runs through everything; I wrote a book on the flows of it, which three people have read. Draw on it without discipline and it draws on you, and I've buried students who didn't believe me." } },
       choices = {
-        { text = "Students like yours are why magic should be tightly controlled.", next = "burn_control", fx = { align = { order = 1 } } },
-        { text = "Whatever happened to them, anyone should be free to learn it.", next = "burn_control", fx = { align = { order = -1 } } },
+        { text = "Students like yours are why magic should be tightly controlled.", next = "burn_control", reply = "Control helps, though the Sanctum's rules didn't save mine.", fx = { align = { order = 1 } } },
+        { text = "Whatever happened to them, anyone should be free to learn it.", next = "burn_control", reply = "Free to learn, yes, but never free of the price, and you'd do well to hear what it cost them.", fx = { align = { order = -1 } } },
         { text = "What happened to them?", next = "burn_control" },
       },
     },
@@ -652,8 +652,8 @@ P:NPC {
       big = true,
       lines = { { id = "s_default", text = "Quel'Thalas burned when the Scourge came north, and the forests I knew are grey now. I was here, teaching, and I chose to keep teaching; there are those who say I should have gone home, and perhaps they're right." } },
       choices = {
-        { text = "Your work here matters, whatever's left back there.", next = "stay_more", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Your people needed you more, with so little left there.", next = "stay_more", fx = { align = { honor = -1 } } },
+        { text = "Your work here matters, whatever's left back there.", next = "stay_more", reply = "Kind of you to say, and I tell myself the same most mornings.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Your people needed you more, with so little left there.", next = "stay_more", reply = "Perhaps they did, and I carry that. Not that there's much left to go home to.", fx = { align = { honor = -1 } } },
         { text = "What's left there now?", next = "stay_more" },
       },
     },

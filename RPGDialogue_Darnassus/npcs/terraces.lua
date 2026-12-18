@@ -1202,7 +1202,7 @@ P:NPC {
       },
       choices = {
         { text = "The berserker's way, when I'm ready.", next = "stances2", fx = { align = { order = -1 } } },
-        { text = "Defense. A wall teaches patience.", next = "stances2", fx = { align = { order = 1 } } },
+        { text = "Defense. A wall teaches patience.", next = "stances2", fx = { align = { order = 1 } }, reply = "A sound choice, and rarer than you'd think among the young." },
         { text = "Why least willingly?", next = "stances2" },
       },
     },

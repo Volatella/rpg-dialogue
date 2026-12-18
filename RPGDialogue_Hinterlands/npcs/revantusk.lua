@@ -965,7 +965,7 @@ P:NPC {
       choices = {
         { text = "Someone should stop them.", next = "vilebranch_tribes" },
         { text = "Cannibals have no place among trolls. They have to end.", next = "vilebranch_end", fx = { align = { light = 1 } } },
-        { text = "Their mojo is strong. I'd learn what they know first.", next = "vilebranch_end", fx = { align = { light = -1 } } },
+        { text = "Their mojo is strong. I'd learn what they know first.", next = "vilebranch_end", fx = { align = { light = -1 } }, reply = "Learn from cannibals? You learn their mojo by breakin' it, mon, and dat be all de study it deserve." },
       },
     },
     vilebranch_tribes = {

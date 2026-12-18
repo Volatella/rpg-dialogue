@@ -190,7 +190,7 @@ P:NPC {
       lines = { { id = "d_default", text = "I answer their letters. That's all, really. The court decided long ago that Duskwood was too costly to defend, and the Night Watch has held it ever since with farmers, lanterns and very little sleep. I can't send them soldiers, but I can make sure they're not forgotten." } },
       choices = {
         { text = "Stormwind should be ashamed of that.", next = "darkshire_shame", fx = { align = { order = -1 } } },
-        { text = "The crown can't defend every village.", next = "darkshire_shame", fx = { align = { order = 1 } } },
+        { text = "The crown can't defend every village.", next = "darkshire_shame", reply = "So the court tells itself, and perhaps it's even true, but it's no comfort to a widow in Darkshire.", fx = { align = { order = 1 } } },
         { text = "What do they write to you about?", next = "darkshire_letters" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
         fx = { learn = { "morbent_fel" } } } },
       choices = {
         { text = "Then the Light is a weapon too.", next = "fel_weapon", fx = { align = { light = 1 } } },
-        { text = "I'd sooner trust steel than prayers.", next = "fel_weapon", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
+        { text = "I'd sooner trust steel than prayers.", next = "fel_weapon", reply = "Steel alone won't touch him, {g:brother|sister}; I've just told you as much.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
         { text = "He sounds hard to beat.", next = "fel_weapon" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "p_default", text = "I teach them that a priest who only heals in the Cathedral has learned only the easy part of the craft. The rest is out where the wounded can't walk to us: Darkshire, the Wetlands, the roads between. Go where you're least comfortable, and you'll find the Light was there first." } },
       choices = {
         { text = "I'll go where I'm needed, even where the Light isn't.", next = "priest_where", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "My skills are wasted on backwater villages. The Light isn't even there.", next = "priest_where", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "My skills are wasted on backwater villages. The Light isn't even there.", next = "priest_where", reply = "Wasted? If the Light isn't there, that's exactly why someone must carry it in.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "And when the Light isn't there?", next = "priest_where" },
       },
     },
@@ -1247,8 +1247,8 @@ P:NPC {
       big = true,
       lines = { { id = "w_default", text = "From every war the kingdom has fought in my lifetime: the orcs, then the plague in the north, and now the Defias in Westfall, who make orphans as fast as they make thieves. Each war sends us a few more than the last." } },
       choices = {
-        { text = "Then the wars must end.", next = "where_end", fx = { align = { light = 1 } } },
-        { text = "Wars make soldiers of orphans. That's the way of it.", next = "where_end", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Then the wars must end.", next = "where_end", reply = "From your lips to the Light's ears, though I've prayed that since the Second War. Until it does, we take in whoever comes.", fx = { align = { light = 1 } } },
+        { text = "Wars make soldiers of orphans. That's the way of it.", next = "where_end", reply = "It is the way of it, more's the pity, and I'd change it if wishing could. Meanwhile the children keep coming, and we keep them.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "You'll have a houseful by now, I expect.", next = "where_end" },
       },
     },

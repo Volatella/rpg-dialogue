@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "ap_default", text = "I make a barrel, and I seal it, and I hand it over empty, and what happens after is between them and the Dark Lady. Some casks come back to be burned instead of mended, and I've learned not to wonder why." } },
       choices = {
         { text = "A crafter should know what her work is used for.", next = "apoth_after", fx = { align = { light = 1 } } },
-        { text = "Not knowing is safer, and you're wise to keep it that way.", next = "apoth_after", fx = { align = { light = -1 } } },
+        { text = "Not knowing is safer, and you're wise to keep it that way.", next = "apoth_after", fx = { align = { light = -1 } }, reply = "Safer for me, certainly, though I'll not stop anyone braver from finding out." },
         { text = "Have you ever looked inside one?", next = "apoth_look" },
       },
     },
@@ -666,7 +666,7 @@ P:NPC {
       big = true,
       lines = { { id = "na_default", text = "My mother picked it, and she was a plain woman who didn't believe in much, so she must have hoped for something when she picked it. Plenty of us threw our names away when we woke up, and I understand why, but mine's the last thing she gave me." } },
       choices = {
-        { text = "Keep it. The past is worth carrying.", next = "name_after", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Keep it. The past is worth carrying.", next = "name_after", fx = { align = { order = 1 }, affinity = 1 }, reply = "Good, because I've carried mine since Dalaran, and it's lighter than people think." },
         { text = "A new life deserves a new name.", next = "name_after", fx = { align = { order = -1 } } },
         { text = "What did Rakkamar used to be called?", next = "rak_name" },
       },

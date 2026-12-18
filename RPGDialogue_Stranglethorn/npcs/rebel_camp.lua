@@ -383,7 +383,7 @@ P:NPC {
       },
       choices = {
         { text = "Both, maybe.", next = "done_now", fx = { align = { order = -1 }, affinity = 2, trait = { kind = 1 } } },
-        { text = "He stopped being your colonel a long time ago.", next = "done_now", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "He stopped being your colonel a long time ago.", next = "done_now", fx = { align = { order = 1 }, trait = { stern = 1 } }, reply = "I know it, and the men know it, but it still sits strange to hear it said aloud." },
       },
     },
     done_now = {

@@ -109,8 +109,8 @@ P:NPC {
       big = true,
       lines = { { id = "tmt_default", text = "By killing Deadwood, mostly, which is a sad thing to say about a people I love. Nafien and Grazle at the hold will take the feathers and beads as proof, and the Timbermaw count every one." } },
       choices = {
-        { text = "The Deadwood are lost. Ending them is mercy.", next = "tm_mercy", fx = { align = { light = -1 } } },
-        { text = "I'll fight them, but I won't call it mercy.", next = "tm_mercy", fx = { align = { light = 1 } } },
+        { text = "The Deadwood are lost. Ending them is mercy.", next = "tm_mercy", reply = "Lost, perhaps, though I'd rather not decide that while there's any chance I'm wrong.", fx = { align = { light = -1 } } },
+        { text = "I'll fight them, but I won't call it mercy.", next = "tm_mercy", reply = "That's honest, and I'd sooner fight beside someone who still feels the weight of it.", fx = { align = { light = 1 } } },
         { text = "Is there no cure for them?", next = "tm_mercy" },
       },
     },

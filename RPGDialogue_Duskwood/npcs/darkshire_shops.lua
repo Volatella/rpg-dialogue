@@ -779,8 +779,8 @@ P:NPC {
       choices = {
         { text = "Gossip heard through the floorboards should stay under them.", next = "BACK", reply = "Oh, you're no fun, but you're right, and Madame Eva would say the same. I'll keep the worst of it to myself, mostly.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A secret overheard is a secret worth selling.", next = "BACK", reply = "Ooh, wicked! Don't tell Sheri you said that, she'd faint, and then I'd have to do the accounts myself.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Sad. Whatever she became, she was a person once.", next = "dd_danielle_c2", fx = { align = { light = 1 } } },
-        { text = "Frightening. Some things are best left in the dark.", next = "dd_danielle_c2", fx = { align = { light = -1 } } },
+        { text = "Sad. Whatever she became, she was a person once.", next = "dd_danielle_c2", reply = "A person once. I hadn't let myself think of her that way, and now I don't suppose I'll stop.", fx = { align = { light = 1 } } },
+        { text = "Frightening. Some things are best left in the dark.", next = "dd_danielle_c2", reply = "Best left in the dark, yes, and I'm happy to leave her there with the shutters closed.", fx = { align = { light = -1 } } },
       },
     },
     dd_danielle_c2 = {

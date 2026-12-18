@@ -617,8 +617,8 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "Would you lend your family to a stranger? A kodo carries the trust of the whole tribe on its back, and we give that trust only to those who have earned it from all of us. Your wolves and raptors are fine beasts, but a kodo is family." } },
       choices = {
-        { text = "That's right. Trust must be earned.", next = "wh_more", fx = { align = { order = 1 } } },
-        { text = "A beast is a beast. The rule is just pride.", next = "wh_more", fx = { align = { order = -1 } } },
+        { text = "That's right. Trust must be earned.", next = "wh_more", reply = "You understand, then, and that is the first step on a long road.", fx = { align = { order = 1 } } },
+        { text = "A beast is a beast. The rule is just pride.", next = "wh_more", reply = "Pride, perhaps, but it is our pride, and you will not ride our kodo by scorning it. If you would earn one anyway, listen.", fx = { align = { order = -1 } } },
         { text = "How do I earn it?", next = "wh_more" },
       },
     },
@@ -778,8 +778,8 @@ P:NPC {
       big = true,
       lines = { { id = "lo_default", text = "Sometimes, and then I keep the beast until it's clear nobody is coming. Some stable masters sell them on, but I find them a new hunter who will care for them, even if it takes a whole season." } },
       choices = {
-        { text = "That's the right thing to do.", next = "lo_more", fx = { align = { honor = 1 } } },
-        { text = "Feeding a beast that long costs too much.", next = "lo_more", fx = { align = { honor = -1 } } },
+        { text = "That's the right thing to do.", next = "lo_more", reply = "I think so too, and I have kept count of every one.", fx = { align = { honor = 1 } } },
+        { text = "Feeding a beast that long costs too much.", next = "lo_more", reply = "It costs, yes, but I have kept count, and it has never cost more than I could give.", fx = { align = { honor = -1 } } },
         { text = "How many have you kept?", next = "lo_more" },
       },
     },

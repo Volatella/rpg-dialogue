@@ -326,7 +326,7 @@ P:NPC {
       lines = { { id = "co_default", text = "A coward's weapon? Friend, a coward runs away. A poisoner walks up close enough to be seen, does the work, and walks away again, and I'd like to see a knight try that. Still, plenty of honest folk think the way you do." } },
       choices = {
         { text = "They're right. Face your enemy and fight fair.", next = "coward_end", fx = { align = { honor = 1 } } },
-        { text = "Winning matters more than fairness. Poison wins.", next = "coward_end", fx = { align = { honor = -1 } } },
+        { text = "Winning matters more than fairness. Poison wins.", next = "coward_end", fx = { align = { honor = -1 } }, reply = "Now you sound like somebody who's been out to the hives." },
         { text = "What do you think, Dirk?", next = "coward_end" },
       },
     },

@@ -524,7 +524,7 @@ P:NPC {
       choices = {
         { text = "Is it a friendly rivalry?", next = "rj_th_friendly" },
         { text = "What makes your brew different?", next = "rj_th_diff" },
-        { text = "Stick to the old recipes. They're old because they work.", next = "rj_th_old", fx = { align = { order = 1 } } },
+        { text = "Stick to the old recipes. They're old because they work.", next = "rj_th_old", reply = "Oh, they work, I'll grant ye, an' they taste perfectly fine.", fx = { align = { order = 1 } } },
         { text = "Experiment! The perfect stout won't brew itself.", next = "rj_th_new", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

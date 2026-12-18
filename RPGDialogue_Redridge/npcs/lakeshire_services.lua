@@ -253,8 +253,8 @@ P:NPC {
       big = true,
       lines = { { id = "hu_default", text = "He's a good man, steady as a post, and he stands on that bridge between the town and the gryphons all day, rain or shine. I tell him he should ask for a post inside the walls, but he says somebody has to stand there, so it might as well be him." } },
       choices = {
-        { text = "He's right. Someone has to stand there.", next = "hu_more", fx = { align = { honor = 1 } } },
-        { text = "He should look after himself first.", next = "hu_more", fx = { align = { honor = -1 } } },
+        { text = "He's right. Someone has to stand there.", next = "hu_more", fx = { align = { honor = 1 } }, reply = "So he tells me, dear, and I know he's right, but knowing it doesn't help me sleep." },
+        { text = "He should look after himself first.", next = "hu_more", fx = { align = { honor = -1 } }, reply = "I've told him that a hundred times, and he only smiles and buckles his belt." },
         { text = "Is he in danger?", next = "hu_more" },
       },
     },

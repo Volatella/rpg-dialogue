@@ -104,8 +104,8 @@ P:NPC {
       big = true,
       lines = { { id = "hys_default", text = "No. Hrrm, no. The forest we died for is dying now, poisoned by demons who came back after we were gone. Some say the dead should leave the living to their own wars, but I could not leave while the Legion's filth still crawled through my roots." } },
       choices = {
-        { text = "The dead have done enough. You've earned your rest.", next = "hyjal_end", fx = { align = { order = 1 } } },
-        { text = "A guardian guards until the work is done. You were right to stay.", next = "hyjal_end", fx = { align = { order = -1 } } },
+        { text = "The dead have done enough. You've earned your rest.", next = "hyjal_end", reply = "Rest. Hrrm. A kind word, and the wind in my branches has whispered it to me before.", fx = { align = { order = 1 } } },
+        { text = "A guardian guards until the work is done. You were right to stay.", next = "hyjal_end", reply = "Hrrm, yes. Stay I did, and stay I will, though even a guardian dreams of rest.", fx = { align = { order = -1 } } },
         { text = "Will you ever rest?", next = "hyjal_end" },
       },
     },

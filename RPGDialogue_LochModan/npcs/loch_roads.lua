@@ -239,8 +239,8 @@ P:NPC {
     mine_why = {
       lines = { { id = "mw_default", text = "Dun Algaz eats men like bread, and the troggs keep us busy at every gate. So I hire strangers, and I don't apologise for it." } },
       choices = {
-        { text = "Hiring strangers is how the Loch stays free. Good.", next = "mine_end", fx = { align = { order = -1 } } },
-        { text = "The King should send more soldiers, not rely on strays.", next = "mine_end", fx = { align = { order = 1 } } },
+        { text = "Hiring strangers is how the Loch stays free. Good.", next = "mine_end", reply = "Aye, an' strangers come cheaper than funerals, I'll grant ye that.", fx = { align = { order = -1 } } },
+        { text = "The King should send more soldiers, not rely on strays.", next = "mine_end", reply = "Tell that tae the King, then, for he's no' listenin' tae me, an' until he does I hire who I can get.", fx = { align = { order = 1 } } },
         { text = "What happens when the mine's clear?", next = "mine_end" },
       },
     },
@@ -693,8 +693,8 @@ P:NPC {
     pass_few = {
       lines = { { id = "pf_default", text = "It takes stubbornness, mostly, and a good wall. Ironforge sends what it can, but Gnomeregan and the Dark Irons take the rest." } },
       choices = {
-        { text = "Ironforge should hold its borders before anything else.", next = "pass_end", fx = { align = { honor = 1 } } },
-        { text = "Then cut what corners you must to survive.", next = "pass_end", fx = { align = { honor = -1 } } },
+        { text = "Ironforge should hold its borders before anything else.", next = "pass_end", reply = "Ironforge would agree wi' ye, if it had the men tae spare. It doesnae, so I make do.", fx = { align = { honor = 1 } } },
+        { text = "Then cut what corners you must to survive.", next = "pass_end", reply = "Corners are all we've got left tae cut, friend, an' I've cut most o' them already.", fx = { align = { honor = -1 } } },
         { text = "You must need more than a good wall out here.", next = "pass_end" },
       },
     },
@@ -885,8 +885,8 @@ P:NPC {
     lost_murlocs = {
       lines = { { id = "lm_default", text = "Some of them, and the rest are lying about the shore where the blast threw them. Murlocs love shiny things, you see, and my tools are very shiny." } },
       choices = {
-        { text = "Then the murlocs are thieves. They'll answer for it.", next = "lost_end", fx = { align = { order = 1 } } },
-        { text = "You blew up their shore first. Fair's fair.", next = "lost_end", fx = { align = { order = -1 } } },
+        { text = "Then the murlocs are thieves. They'll answer for it.", next = "lost_end", reply = "Thieves, yes, shiny-fingered little thieves, and I want every last wrench back!", fx = { align = { order = 1 } } },
+        { text = "You blew up their shore first. Fair's fair.", next = "lost_end", reply = "Well, technically, yes, but it was an accident, and they still have my tools!", fx = { align = { order = -1 } } },
         { text = "Where should I start looking?", next = "lost_end" },
       },
     },

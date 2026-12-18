@@ -338,8 +338,8 @@ P:NPC {
         { id = "xos_default", text = "Mostly, says the smuggler, an' the tax men in Thelsamar would laugh tae hear it. I chased ye three nights runnin' past the dam once an' never caught ye, so I'll grant ye were good at it, whatever else ye were." },
       },
       choices = {
-        { text = "The tax men were slow. Somebody had to keep the ale moving.", next = "xorig_smug2", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "I'm not proud of it. I'd rather work the right side now.", next = "xorig_smug2", fx = { align = { honor = 1 } } },
+        { text = "The tax men were slow. Somebody had to keep the ale moving.", next = "xorig_smug2", reply = "Aye, an' I'd half a mind tae let ye keep it movin', once. Then things changed.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "I'm not proud of it. I'd rather work the right side now.", next = "xorig_smug2", reply = "That's good tae hear, for things have changed since those nights.", fx = { align = { honor = 1 } } },
         { text = "What made you give up the chase?", next = "xorig_smug2" },
       },
     },

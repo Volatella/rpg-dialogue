@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Does he talk about it?", next = "gnomeregan_talk" },
         { text = "The gnomes brought that on themselves.", next = "gnomeregan_blame", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "They lost everything. Ironforge owes them shelter.", next = "gnomeregan_blame", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They lost everything. Ironforge owes them shelter.", next = "gnomeregan_blame", reply = "Owes them, aye, an' there's dwarves in Kharanos who'd spit tae hear ye say it.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     gnomeregan_talk = {
@@ -537,8 +537,8 @@ P:NPC {
       },
       choices = {
         { text = "Someone should bring them home.", next = "mountaineers_home" },
-        { text = "Then the Dark Irons will answer for them.", next = "mountaineers_home", fx = { align = { honor = -1 } } },
-        { text = "We don't know it was the Dark Irons.", next = "mountaineers_home", fx = { align = { honor = 1 } } },
+        { text = "Then the Dark Irons will answer for them.", next = "mountaineers_home", reply = "Maybe they will, an' I'd like tae see it, but vengeance can wait a day. The lads come home first.", fx = { align = { honor = -1 } } },
+        { text = "We don't know it was the Dark Irons.", next = "mountaineers_home", reply = "No, we dinnae, an' I'll no' swear tae it. The dead dinnae care who killed them, though; they'd sooner be brought home.", fx = { align = { honor = 1 } } },
       },
     },
     mountaineers_home = {

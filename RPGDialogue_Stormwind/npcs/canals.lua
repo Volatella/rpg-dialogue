@@ -467,7 +467,7 @@ P:NPC {
       lines = { { id = "silverhand_l", text = "Has it? Then where was it the week the grain carts came, dearie, and the sickness after? Your sort rode through our village once, all shining, and never came back when we needed you." } },
       choices = {
         { text = "You're right, and I'm sorry. We failed you.", next = "silverhand2", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "The Hand bled for Lordaeron. Don't forget that.", next = "silverhand2", fx = { affinity = -1, align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "The Hand bled for Lordaeron. Don't forget that.", next = "silverhand2", reply = "I've not forgotten a thing, dearie; that's my whole trouble. Speeches don't fill the trough, though.", fx = { affinity = -1, align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
     silverhand2 = {

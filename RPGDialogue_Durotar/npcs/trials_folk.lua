@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "ea_default", text = "Earth protect you, but only if shown the proper respect, mon. A shaman who call it to crush his enemies and never thank it soon find the ground very soft under his feet." } },
       choices = {
         { text = "Respect first. The elements are not tools.", next = "ea_more", fx = { align = { light = 1 } } },
-        { text = "The elements serve the strong. That's how it works.", next = "ea_more", fx = { align = { light = -1 } } },
+        { text = "The elements serve the strong. That's how it works.", next = "ea_more", reply = "The earth be stronger than any of us, mon, and it remember who thank it.", fx = { align = { light = -1 } } },
         { text = "How do you thank the earth?", next = "ea_more" },
       },
     },

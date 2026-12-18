@@ -278,8 +278,8 @@ P:NPC {
       big = true,
       lines = { { id = "ftr_default", key = true, text = "No orcs, no dragon, no cards. The rent went up and the rain didn't come, and when I refused the men in red masks a share of the harvest, they burned the barn to show me what no costs. So I put Elsie in the cart with a sack of seed potatoes, drove out before dawn and never went back." } },
       choices = {
-        { text = "You kept your wife alive. That's what mattered.", next = "f_elsie", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "You left your neighbours to face them alone.", next = "f_elsie", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "You kept your wife alive. That's what mattered.", next = "f_elsie", reply = "I kept her alive, aye, and then I couldn't keep her fed.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "You left your neighbours to face them alone.", next = "f_elsie", reply = "I did, friend, and I hear about it in my sleep. But I had Elsie to think of.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "You keep mentioning Elsie.", next = "f_elsie" },
       },
     },
@@ -517,7 +517,7 @@ P:NPC {
       lines = { { id = "lwk_default", text = "I've tried, friend. I hauled stone for the masons till the masons went west in masks, and I swept the Pig and Whistle till they found a cheaper boy. Now I'm fifty-six with one good knee, and there's not a lot of call for a farmer in a city with no fields." } },
       choices = {
         { text = "A man who can work should keep looking.", next = "lv_work2", fx = { align = { order = 1 } } },
-        { text = "This city owes you more than you owe it.", next = "lv_work2", fx = { align = { order = -1 } } },
+        { text = "This city owes you more than you owe it.", next = "lv_work2", reply = "Owes me, friend? The city doesn't know my name. Still, you've got me wondering if there's somewhere left to look.", fx = { align = { order = -1 } } },
         { text = "Is there nothing at all for you in this city?", next = "lv_work2" },
         { text = "The People's Militia might take you.", next = "lv_militia" },
       },
@@ -1024,7 +1024,7 @@ P:NPC {
       lines = { { id = "og_default", text = "One of the stove-builders! I've a debt to your people, friend, or a burn, depending how you look at it. Do you think you'll ever get it back, your city?" } },
       choices = {
         { text = "We will. Gnomeregan will be ours again.", next = "o_gnomeregan2", fx = { align = { light = 1 } } },
-        { text = "No. Some things are gone for good.", next = "o_gnomeregan2", fx = { align = { light = -1 } } },
+        { text = "No. Some things are gone for good.", next = "o_gnomeregan2", reply = "That's a hard thing to say out loud, friend, and you said it without a wobble.", fx = { align = { light = -1 } } },
         { text = "I don't know, Topper. I hope so.", next = "o_gnomeregan2" },
       },
     },
@@ -1157,8 +1157,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not much frightens me anymore, friend, after losing the farm and sleeping out here through a Stormwind winter. I'll say this for your {pet}, it gives off more warmth than my blanket, so if you're stopping a while, I'd not mind it standing a touch closer." },
       },
       choices = {
-        { text = "Here's a coin, Topper. Never take a bargain from my little friend.", next = "xlock2", fx = { align = { light = 1 } } },
-        { text = "My little friend eats first. Don't make it any bargains, Topper.", next = "xlock2", fx = { align = { light = -1 } } },
+        { text = "Here's a coin, Topper. Never take a bargain from my little friend.", next = "xlock2", reply = "Bless you for the coin, friend. And you needn't fret; it's made me no offers.", fx = { align = { light = 1 } } },
+        { text = "My little friend eats first. Don't make it any bargains, Topper.", next = "xlock2", reply = "Eats first, does it? Then I'll keep my crusts in my pocket. It's made me no offers, mind.", fx = { align = { light = -1 } } },
         { text = "Has anyone like me ever offered you a bargain, Topper?", next = "xlock2" },
       },
     },
@@ -1186,8 +1186,8 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a loaf, and I got caught before I'd eaten half of it, which taught me I was a farmer and not a thief. I've begged ever since, because at least the guards only laugh at a beggar." } },
       choices = {
-        { text = "Begging's more honest than thieving, Topper, so you chose well.", next = "xrogue2", fx = { align = { honor = 1 } } },
-        { text = "You were only caught once. You could have learned the trade.", next = "xrogue2", fx = { align = { honor = -1 } } },
+        { text = "Begging's more honest than thieving, Topper, so you chose well.", next = "xrogue2", reply = "Kind of you to say, friend, though the guards might not agree.", fx = { align = { honor = 1 } } },
+        { text = "You were only caught once. You could have learned the trade.", next = "xrogue2", reply = "Learned it? I'd have been hanged by Winter Veil, friend.", fx = { align = { honor = -1 } } },
         { text = "Anything a rogue should know around here?", next = "xrogue2" },
       },
     },
@@ -1202,8 +1202,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It's bread, isn't it, and bread's bread, though I've heard it sits in your belly like a promise from the House of Nobles. I'd still take it, because an hour's a long time when you're hungry." } },
       choices = {
-        { text = "A hungry man deserves real bread, not a spell.", next = "xmage2", fx = { align = { light = 1 } } },
-        { text = "Conjured or not, a meal's a meal, so take what you can.", next = "xmage2", fx = { align = { light = -1 } } },
+        { text = "A hungry man deserves real bread, not a spell.", next = "xmage2", reply = "Real bread's dearer than spells, friend, and I'll not turn my nose up at either.", fx = { align = { light = 1 } } },
+        { text = "Conjured or not, a meal's a meal, so take what you can.", next = "xmage2", reply = "That's my thinking exactly, though I had one go strange on me.", fx = { align = { light = -1 } } },
         { text = "I'd guess a mage has never fed you before.", next = "xmage2" },
       },
     },
@@ -1262,7 +1262,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Drive the Defias out of Moonbrook, give the farms back to the folk who worked them, and make the nobles pay what they owe. I know it's not so simple, but you did ask, and an old man's allowed his dreams." } },
       choices = {
         { text = "Westfall deserves justice. I'll go and fight for it.", next = "xapala2", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The People's Militia can handle it. Westfall must save itself.", next = "xapala2", fx = { align = { honor = -1 } } },
+        { text = "The People's Militia can handle it. Westfall must save itself.", next = "xapala2", reply = "Gryan's lads do their best, friend, but they're farmers with sticks, same as I was.", fx = { align = { honor = -1 } } },
         { text = "Is the Silver Hand still welcome in Westfall?", next = "xapala2" },
       },
     },

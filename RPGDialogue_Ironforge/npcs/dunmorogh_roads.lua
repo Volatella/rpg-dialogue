@@ -154,8 +154,8 @@ P:NPC {
     yeti_mtn = {
       lines = { { id = "ym_default", text = "The Mountaineers have troggs at Gnomeregan and Frostmane at every pass, so a farmer's yeti comes last. I don't blame them, but I'll no' sit and watch my herd thin either." } },
       choices = {
-        { text = "Then the farmers should look after themselves.", next = "yeti_end", fx = { align = { order = -1 } } },
-        { text = "The Mountaineers should answer to every dwarf, farmer or not.", next = "yeti_end", fx = { align = { order = 1 } } },
+        { text = "Then the farmers should look after themselves.", next = "yeti_end", reply = "Look after ourselves, aye, an' so I am, wi' yer help, if ye've the stomach for it.", fx = { align = { order = -1 } } },
+        { text = "The Mountaineers should answer to every dwarf, farmer or not.", next = "yeti_end", reply = "They should, an' maybe one day they will, but my herd cannae wait on the Senate. So I'm askin' you.", fx = { align = { order = 1 } } },
         { text = "What would you have me do?", next = "yeti_end" },
       },
     },
@@ -377,8 +377,8 @@ P:NPC {
     bear_den = {
       lines = { { id = "bd_default", text = "Up in the hills where the snow's deepest, and ye'll smell my sausages before ye see him. Mind his claws, for he's bigger than ye think." } },
       choices = {
-        { text = "A thief's a thief. He'll pay for it.", next = "bear_end", fx = { align = { order = 1 } } },
-        { text = "He's only a hungry bear. I'll just take it back.", next = "bear_end", fx = { align = { order = -1 } } },
+        { text = "A thief's a thief. He'll pay for it.", next = "bear_end", reply = "Make him pay if ye must, an' I'll no' weep for him. But mind one thing.", fx = { align = { order = 1 } } },
+        { text = "He's only a hungry bear. I'll just take it back.", next = "bear_end", reply = "Ha, ye're a gentler soul than me, an' I'll no' quarrel wi' it. There's just one thing tae mind.", fx = { align = { order = -1 } } },
         { text = "Anything else I should know?", next = "bear_end" },
       },
     },
@@ -598,8 +598,8 @@ P:NPC {
     jet_safe = {
       lines = { { id = "js_default", text = "Safe is a strong word, and I prefer 'thrilling.' I've only crashed her twice, and both times the ground was in the wrong place." } },
       choices = {
-        { text = "Machines like that should be inspected before they fly.", next = "jet_end", fx = { align = { order = 1 } } },
-        { text = "Fly first and fix it after. That's the spirit!", next = "jet_end", fx = { align = { order = -1 } } },
+        { text = "Machines like that should be inspected before they fly.", next = "jet_end", reply = "Inspected! Inspection is just crashing slowly, on paper. Besides, she's due a good landing.", fx = { align = { order = 1 } } },
+        { text = "Fly first and fix it after. That's the spirit!", next = "jet_end", reply = "Exactly! Every great engine was fixed after, and two crashes is practically a warm-up.", fx = { align = { order = -1 } } },
         { text = "And the third time?", next = "jet_end" },
       },
     },

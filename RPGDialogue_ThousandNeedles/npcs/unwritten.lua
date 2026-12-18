@@ -588,7 +588,7 @@ P:NPC {
     escort = {
       lines = { { id = "e_default", text = "An escort is slow, and slow news is worse than none. A runner runs alone, and trusts the Earth Mother to keep the ground under his hooves." } },
       choices = {
-        { text = "Speed matters more than safety.", next = "escort_end", fx = { align = { order = -1 } } },
+        { text = "Speed matters more than safety.", next = "escort_end", fx = { align = { order = -1 } }, reply = "You talk like a runner, friend, and the elders at Freewind would call us both reckless." },
         { text = "Foolish. One runner is easy prey.", next = "escort_end", fx = { align = { order = 1 } } },
       },
     },

@@ -158,8 +158,8 @@ P:NPC {
       },
       choices = {
         { text = "You wish you'd stayed with him.", next = "trelane_guilt" },
-        { text = "He chose well. A teacher should save his students.", next = "trelane_guilt", fx = { align = { honor = -1 } } },
-        { text = "A real master would have saved himself and the tower both.", next = "trelane_guilt", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "He chose well. A teacher should save his students.", next = "trelane_guilt", reply = "He did save us, and it cost him the tower and his life.", fx = { align = { honor = -1 } } },
+        { text = "A real master would have saved himself and the tower both.", next = "trelane_guilt", reply = "Easy to say from a warm room in Stormwind, and I've said it to myself in harsher words.", fx = { affinity = -1, align = { honor = 1 } } },
       },
     },
     trelane_guilt = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they belong in a Stormwind vault.", next = "arathi_vault", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some things are better broken than kept.", next = "arathi_vault", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Some things are better broken than kept.", next = "arathi_vault", reply = "Broken magic leaks, and I'd rather not learn what an ember agate does when it cracks.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "What would you do with them?", next = "arathi_vault" },
       },
     },

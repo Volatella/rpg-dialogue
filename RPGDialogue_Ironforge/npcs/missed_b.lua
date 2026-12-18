@@ -438,7 +438,7 @@ P:NPC {
         { id = "ks_gnome", when = { race = "Gnome" }, text = "So ye have, an' Muren tells me ye went up against Vejrek at Frostmane Hold when the troll stood three times yer height. Now ye'll learn that takin' a stance is the easy bit, an' holdin' it is the work." },
       },
       choices = {
-        { text = "Then I'll hold it, whatever walks round me.", next = "k_stance_hold", fx = { align = { order = 1 } } },
+        { text = "Then I'll hold it, whatever walks round me.", next = "k_stance_hold", reply = "Brave words, an' ye'll need more than words when the third troll's at yer back. So listen.", fx = { align = { order = 1 } } },
         { text = "I'd sooner kill them fast than hold anything.", next = "BACK", reply = "Then ye'll kill two, an' the third'll be eatin' yer healer. Think on it.", fx = { align = { order = -1 } } },
         { text = "How do I keep them from walking round me?", next = "k_stance_hold" },
       },

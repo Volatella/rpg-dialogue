@@ -194,8 +194,8 @@ P:NPC {
     exile_regret = {
       lines = { { id = "er_default", text = "Some days I miss the forges of Blackrock, and the noise of them. Most days I'm glad to be shot of the lot of them." } },
       choices = {
-        { text = "An orc owes his clan loyalty, even when it's wrong.", next = "exile_end", fx = { align = { order = 1 } } },
-        { text = "You were right to go your own way.", next = "exile_end", fx = { align = { order = -1 } } },
+        { text = "An orc owes his clan loyalty, even when it's wrong.", next = "exile_end", fx = { align = { order = 1 } }, reply = "I gave them loyalty for years, and they paid me for it with the door. Would I go back to them, you're wondering?" },
+        { text = "You were right to go your own way.", next = "exile_end", fx = { align = { order = -1 } }, reply = "Right or wrong, it's done, and I don't lose sleep over it. Folk do ask whether I'd ever go back, though." },
         { text = "Would you ever go back?", next = "exile_end" },
       },
     },

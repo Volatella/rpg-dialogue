@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.45.0 (2026-12-18): Words Taken to Heart
+- Stances get a lead-in reply so the NPC answers what you said.
+
 ## 1.44.0 (2026-12-17): Answers That Fit
 - Questions that shared someone else's answer now get one that fits.
 
